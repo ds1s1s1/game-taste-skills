@@ -5,7 +5,10 @@
 <h1 align="center">Game Taste Skills</h1>
 
 <p align="center">
-  <b>ذائقة تصميم ألعاب لوكلاء البرمجة: 750 ذائقة في 5 تصنيفات، ومع كل تصنيف بوابة رفض</b><br>
+  <b>ذائقة تصميم ألعاب لوكلاء البرمجة: 750 ذائقة في 5 تصنيفات، ومع كل تصنيف بوابة رفض</b>
+</p>
+
+<p align="center">
   Game design taste for coding agents: 750 principles across 5 genres, each genre with its own rejection gate.
 </p>
 
@@ -42,7 +45,7 @@
 
 ## التثبيت
 
-**Claude Code**
+**في Claude Code**
 
 </div>
 
@@ -53,7 +56,7 @@
 
 <div dir="rtl">
 
-**Antigravity**: انسخ المستودع كإضافة كاملة.
+**في Antigravity**: انسخ المستودع كإضافة كاملة.
 
 </div>
 
@@ -75,7 +78,7 @@ cp -r game-taste-skills/skills/psychological-horror-taste my-game/.agents/skills
 
 <div dir="rtl">
 
-مجلد المهارات في Claude Code هو `.claude/skills`، وفي Cursor يصلح `.cursor/skills` أو `.agents/skills`. إذا ما ظهرت لك المهارة فراجع توثيق أداتك، لأن المسارات تتغير بين الإصدارات.
+مجلد المهارات في Claude Code هو <code dir="ltr">.claude/skills</code>، وفي Cursor يصلح <code dir="ltr">.cursor/skills</code> أو <code dir="ltr">.agents/skills</code>. إذا ما ظهرت لك المهارة فراجع توثيق أداتك، لأن المسارات تتغير بين الإصدارات.
 
 بعدها اطلب عادي:
 
@@ -86,7 +89,7 @@ cp -r game-taste-skills/skills/psychological-horror-taste my-game/.agents/skills
 ## المهارات
 
 | المهارة | التصنيف | من ألعابها المعيارية |
-| :--- | :--- | :--- |
+| --- | --- | --- |
 | [`narrative-mystery-taste`](skills/narrative-mystery-taste/SKILL.md) | مغامرة سردية وغموض | Inscryption، Mouthwashing، Firewatch، Outer Wilds |
 | [`noir-detective-taste`](skills/noir-detective-taste/SKILL.md) | تحقيق واستنتاج ومكتب نوار | Papers, Please، Obra Dinn، Golden Idol، Disco Elysium |
 | [`cozy-sim-story-taste`](skills/cozy-sim-story-taste/SKILL.md) | محاكاة وإدارة بقصة وشخصيات | Stardew Valley، Spiritfarer، Dave the Diver، Potion Craft |
@@ -111,7 +114,7 @@ cp -r game-taste-skills/skills/psychological-horror-taste my-game/.agents/skills
 
 بوابة الرفض ملف مستقل في كل مهارة، اسمه `TASTE_GATE.md`. فيه عشر علامات رفض فوري، وعشرة أسئلة كل جواب فيها يحتاج دليلاً، وفحص للعربية.
 
-مثال من تجربة فعلية: طلبنا نظام حوار لشخصية تستقبل البطلة بعد كل موت. شرط الرفض في الذائقة `03: 1` أسقط السطر الاحتياطي العام «أهلاً بعودتك»، فصار لكل نوع عدو جمل تخصه، من الرائحة والصوت وما يقطر من ملابسها.
+مثال من تجربة فعلية: طلبنا نظام حوار لشخصية تستقبل البطلة بعد كل موت. شرط الرفض في الذائقة <code dir="ltr">03: 1</code> أسقط السطر الاحتياطي العام «أهلاً بعودتك»، فصار لكل نوع عدو جمل تخصه، من الرائحة والصوت وما يقطر من ملابسها.
 
 الأرقام داخل الذوائق (مللي ثانية، نسب، أطوال أسطر) نقاط بداية للتجربة وليست قوانين. ورؤيتك للعبتك تغلب أي ذائقة هنا.
 
@@ -127,7 +130,7 @@ cp -r game-taste-skills/skills/psychological-horror-taste my-game/.agents/skills
 
 <div dir="rtl">
 
-النص الكامل في [`03_dialogue_taste.md`](skills/psychological-horror-taste/references/03_dialogue_taste.md)، الذائقة 23.
+النص الكامل في <a href="skills/psychological-horror-taste/references/03_dialogue_taste.md"><code dir="ltr">03_dialogue_taste.md</code></a>، الذائقة 23.
 
 ## المصادر
 
