@@ -1,0 +1,7 @@
+{
+  "name": "game-taste-skills",
+  "version": "1.0.0",
+  "description": "Five genre-specific game design taste skills: 750 long-form principles (Arabic, with English terms) across gameplay, story, dialogue, visuals/UI/environment, and characters, plus a rejection gate per genre.",
+  "license": "MIT",
+  "keywords": ["game-design", "narrative-design", "arabic", "localization", "skills"]
+}

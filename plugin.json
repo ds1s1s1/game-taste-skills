@@ -1,0 +1,11 @@
+{
+  "name": "game-taste-skills",
+  "displayName": "Game Taste Skills — 5-Genre Human Craft Library",
+  "version": "1.0.0",
+  "description": "Five genre-specialized human game-design taste skills (750+ long-form principles across Gameplay, Story, Dialogue, Color/UI/Environment, and Character Design) built from real developer postmortems, GDC talks, and Steam player research.",
+  "suggestedPrompts": [
+    "Review my game concept and dialogue using the matching genre taste skill and Taste Gate",
+    "Design a memorable boss, NPC, or core loop using our genre's 30 human craft tastes",
+    "Audit this scene's lighting, color palette, and environmental storytelling for AI slop"
+  ]
+}

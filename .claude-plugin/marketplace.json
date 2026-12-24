@@ -1,0 +1,12 @@
+{
+  "name": "game-taste-skills",
+  "owner": { "name": "ds1s1s1" },
+  "description": "Game design taste skills for five genres",
+  "plugins": [
+    {
+      "name": "game-taste-skills",
+      "source": "./",
+      "description": "Five genre-specific game design taste skills with a rejection gate per genre"
+    }
+  ]
+}
