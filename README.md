@@ -1,24 +1,25 @@
+<div align="center">
+
+**English** &middot; [العربية](README.ar.md)
+
+</div>
+
 <p align="center">
-  <img src="assets/banner.png" alt="ورقة سيناريو: سطر الرعب المكرر «الظلام يعرف اسمك» مشطوب بالقلم الأحمر، ومكتوب بدله بخط اليد «نسيتي النور فوق المغسلة». A clichéd horror line struck out in red pen and rewritten by hand.">
+  <img src="assets/banner.png" alt="A clichéd horror line struck out in red pen and rewritten by hand: 'The darkness knows your name' replaced with 'You left the light on over the sink.'">
 </p>
 
 <h1 align="center">Game Taste Skills</h1>
 
 <p align="center">
-  <b>ذائقة تصميم ألعاب لوكلاء البرمجة: 750 ذائقة في 5 تصنيفات، ومع كل تصنيف بوابة رفض</b>
+  <b>Game design taste for coding agents: 750 principles across 5 genres, each genre with its own rejection gate.</b>
 </p>
 
 <p align="center">
-  Game design taste for coding agents: 750 principles across 5 genres, each genre with its own rejection gate.
-</p>
-
-<p align="center">
-  <a href="#التثبيت">التثبيت</a> ·
-  <a href="#المهارات">المهارات</a> ·
-  <a href="#كيف-تشتغل">كيف تشتغل</a> ·
-  <a href="#داخل-كل-ذائقة">داخل كل ذائقة</a> ·
-  <a href="#المصادر">المصادر</a> ·
-  <a href="#english">English</a>
+  <a href="#installation">Install</a> ·
+  <a href="#skills">Skills</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#inside-each-entry">Inside each entry</a> ·
+  <a href="#sources">Sources</a>
 </p>
 
 <p align="center">
@@ -29,46 +30,33 @@
   <img alt="sources: 204" src="https://img.shields.io/badge/sources-204-0f3d33">
 </p>
 
-<div dir="rtl">
+Coding agents write clean dialogue systems, working UIs, and solid procedural generation — and then you launch the game and it feels lifeless. Characters explain their feelings, the monster is a patrol path, and the shop is a spreadsheet. The code works; what's missing is taste.
 
-وكيل البرمجة يكتب لك نظام حوار نظيف وواجهة شغالة وخوارزمية توليد سليمة، ثم تفتح اللعبة وتلقاها ميتة. الشخصيات تشرح مشاعرها، والوحش مسار دورية، والمتجر جدول بيانات. الكود صحيح، والذي ناقص هو الذائقة.
-
-هذه المكتبة تعطي الوكيل ذائقة محددة يقدر يطبّقها ويُحاسَب عليها. هذه أمثلة من داخلها:
-
-</div>
+This library gives your agent concrete, checkable taste principles for one genre at a time. Here are a few examples from inside:
 
 <p align="center">
-  <img src="assets/dead-vs-alive.png" alt="أربعة أسطر حوار من أربعة تصنيفات. في كل صف النسخة الميتة مشطوبة والنسخة الحيّة بجانبها. Four dialogue lines from four genres, each shown dead and then alive.">
+  <img src="assets/dead-vs-alive.png" alt="Four dialogue lines from four genres, each shown dead and crossed out next to the alive version.">
 </p>
 
-<div dir="rtl">
+> [!NOTE]
+> The entry body text inside `skills/` is written in Arabic, with English titles, technical terms, and many English dialogue samples. English prompts work cleanly with Claude, and the dialogue files also include dedicated guidance for writing and localizing game text in Arabic.
 
-## التثبيت
+## Installation
 
-**في Claude Code**
-
-</div>
+**In Claude Code**
 
 ```text
 /plugin marketplace add ds1s1s1/game-taste-skills
 /plugin install game-taste-skills@game-taste-skills
 ```
 
-<div dir="rtl">
-
-**في Antigravity**: انسخ المستودع كإضافة كاملة.
-
-</div>
+**In Antigravity:** clone the repo as a full plugin.
 
 ```bash
 git clone https://github.com/ds1s1s1/game-taste-skills ~/.gemini/config/plugins/game-taste-skills
 ```
 
-<div dir="rtl">
-
-**أي أداة تدعم `SKILL.md`** (Cursor وCodex وغيرها): انسخ المهارة التي تحتاجها إلى مجلد المهارات داخل مشروعك. كل مجلد مهارة مكتفٍ بنفسه.
-
-</div>
+**Any tool that supports `SKILL.md`** (Cursor, Codex, and others): copy the skill folder you need into your project's skills directory. Each skill folder is self-contained.
 
 ```bash
 git clone https://github.com/ds1s1s1/game-taste-skills
@@ -76,71 +64,59 @@ mkdir -p my-game/.agents/skills
 cp -r game-taste-skills/skills/psychological-horror-taste my-game/.agents/skills/
 ```
 
-<div dir="rtl">
+In Claude Code the skills folder is `.claude/skills`, and in Cursor `.cursor/skills` or `.agents/skills` works. If a skill doesn't show up, check your tool's docs since paths can shift between versions.
 
-مجلد المهارات في Claude Code هو <code dir="ltr">.claude/skills</code>، وفي Cursor يصلح <code dir="ltr">.cursor/skills</code> أو <code dir="ltr">.agents/skills</code>. إذا ما ظهرت لك المهارة فراجع توثيق أداتك، لأن المسارات تتغير بين الإصدارات.
+Then prompt naturally:
 
-بعدها اطلب عادي:
+> Design the boss for zone two using the action roguelite skill, and run it through the taste gate.
 
-> صمّم زعيم المنطقة الثانية بمهارة الأكشن روقلايت، ومرّره على بوابة الذائقة.
+> Review the dialogue in scene three. It reads like AI wrote it.
 
-> راجع حوار المشهد الثالث. أحسّه مكتوب بالذكاء الاصطناعي.
+## Skills
 
-## المهارات
-
-| المهارة | التصنيف | من ألعابها المعيارية |
+| Skill | Genre | Benchmark games |
 | --- | --- | --- |
-| [`narrative-mystery-taste`](skills/narrative-mystery-taste/SKILL.md) | مغامرة سردية وغموض | Inscryption، Mouthwashing، Firewatch، Outer Wilds |
-| [`noir-detective-taste`](skills/noir-detective-taste/SKILL.md) | تحقيق واستنتاج ومكتب نوار | Papers, Please، Obra Dinn، Golden Idol، Disco Elysium |
-| [`cozy-sim-story-taste`](skills/cozy-sim-story-taste/SKILL.md) | محاكاة وإدارة بقصة وشخصيات | Stardew Valley، Spiritfarer، Dave the Diver، Potion Craft |
-| [`action-roguelite-story-taste`](skills/action-roguelite-story-taste/SKILL.md) | أكشن روقلايت واستكشاف بقصة | Hades، Hollow Knight، Nine Sols، Katana ZERO |
-| [`psychological-horror-taste`](skills/psychological-horror-taste/SKILL.md) | رعب نفسي وبقاء سردي | Signalis، Silent Hill 2، SOMA، Darkwood |
+| [`narrative-mystery-taste`](skills/narrative-mystery-taste/SKILL.md) | Narrative adventure & mystery | Inscryption, Mouthwashing, Firewatch, Outer Wilds |
+| [`noir-detective-taste`](skills/noir-detective-taste/SKILL.md) | Investigation, deduction & noir | Papers, Please, Obra Dinn, Golden Idol, Disco Elysium |
+| [`cozy-sim-story-taste`](skills/cozy-sim-story-taste/SKILL.md) | Cozy management sim with story | Stardew Valley, Spiritfarer, Dave the Diver, Potion Craft |
+| [`action-roguelite-story-taste`](skills/action-roguelite-story-taste/SKILL.md) | Story-rich action roguelite | Hades, Hollow Knight, Nine Sols, Katana ZERO |
+| [`psychological-horror-taste`](skills/psychological-horror-taste/SKILL.md) | Psychological horror & survival | Signalis, Silent Hill 2, SOMA, Darkwood |
 
-كل مهارة فيها 150 ذائقة مقسومة على خمسة محاور، 30 لكل محور: اللعب، القصة، الحوار، الألوان والواجهات والبيئات، الشخصيات. محور الحوار فيه ذوائق مخصصة للعربية: مستوى اللغة، والضمائر، وتعريب السخرية والتورية، واتجاه RTL داخل الفقاعات.
+Each skill has **150 entries**, split evenly into 30 per pillar: gameplay, story, dialogue, visuals/UI/environment, and characters. The dialogue pillar also includes Arabic-specific entries covering register, pronouns, localizing sarcasm and wordplay, and RTL layout inside dialogue bubbles.
 
-المحتوى كله نحو 465 ألف كلمة، و204 مصادر مختلفة.
+The whole library is about **465,000 words** and cites **204 unique sources**.
 
-## كيف تشتغل
+## How it works
 
-المكتبة كبيرة، فالوكيل لا يقرأها كلها. `SKILL.md` فيه جدول يربط كل مهمة (زعيم، تويست، متجر، غرفة آمنة) بأرقام الذوائق المرشحة لها، فيقرأ القليل الذي يخصها.
-
-</div>
+The library is large, so the agent never loads it all. Each `SKILL.md` contains a routing table that maps a task (boss fight, twist, shop, safe room) to the exact entry numbers that apply, so the agent reads only the handful it needs.
 
 <p align="center">
-  <img src="assets/how-it-works.png" alt="أربع خطوات: تطلب طلبك، يقرأ الوكيل من 3 إلى 5 ذوائق من 150، يكتب النسخة الميتة أولاً، ثم يمر على بوابة الرفض. Four steps: you ask, the agent reads 3 to 5 of 150 entries, writes the dead version first, then passes the rejection gate.">
+  <img src="assets/how-it-works.png" alt="Four steps: you ask, the agent reads 3 to 5 of 150 entries, writes the dead version first, then passes the rejection gate.">
 </p>
 
-<div dir="rtl">
+Each skill also ships a standalone `TASTE_GATE.md`: ten instant-reject tells, ten review questions where every answer requires concrete evidence, and an Arabic localization check.
 
-بوابة الرفض ملف مستقل في كل مهارة، اسمه `TASTE_GATE.md`. فيه عشر علامات رفض فوري، وعشرة أسئلة كل جواب فيها يحتاج دليلاً، وفحص للعربية.
+Example from a real run: when asked for a character who greets the protagonist after each death, the rejection condition in entry `03: 1` threw out the generic fallback line ("Welcome back") and forced enemy-specific lines tied to smell, sound, and what was dripping off her clothes.
 
-مثال من تجربة فعلية: طلبنا نظام حوار لشخصية تستقبل البطلة بعد كل موت. شرط الرفض في الذائقة <code dir="ltr">03: 1</code> أسقط السطر الاحتياطي العام «أهلاً بعودتك»، فصار لكل نوع عدو جمل تخصه، من الرائحة والصوت وما يقطر من ملابسها.
+Numbers inside entries (milliseconds, ratios, line lengths) are starting points to test, not hard laws. Your vision for your game overrides any entry here.
 
-الأرقام داخل الذوائق (مللي ثانية، نسب، أطوال أسطر) نقاط بداية للتجربة وليست قوانين. ورؤيتك للعبتك تغلب أي ذائقة هنا.
+## Inside each entry
 
-## داخل كل ذائقة
-
-سبعة أقسام ثابتة. هذه ذائقة من مهارة الرعب، مختصرة:
-
-</div>
+Every entry uses the same seven sections. Here is an annotated entry from the horror skill:
 
 <p align="center">
-  <img src="assets/taste-anatomy.png" alt="ذائقة واحدة بأقسامها السبعة: الجوهر البشري، التنفيذ العملي، حيّ مقابل ميت، أمثلة موثّقة، الإنتاج، حدود الاستخدام، واختبار الذائقة. One entry with its seven sections annotated.">
+  <img src="assets/taste-anatomy.png" alt="One entry with its seven sections annotated: human core, practical execution, alive vs dead, sourced examples, production, limits, and taste test.">
 </p>
 
-<div dir="rtl">
+The full text is in [`03_dialogue_taste.md`](skills/psychological-horror-taste/references/03_dialogue_taste.md), entry 23.
 
-النص الكامل في <a href="skills/psychological-horror-taste/references/03_dialogue_taste.md"><code dir="ltr">03_dialogue_taste.md</code></a>، الذائقة 23.
+## Sources
 
-## المصادر
+Every skill includes `references/00_sources_and_benchmarks.md`, covering the genre's audience, benchmark games, why copycats fall flat, and the source list: GDC talks, developer blogs and postmortems, interviews, and Steam review analyses. Every external link inside an entry must be registered in this file, and the validator rejects unregistered URLs.
 
-في كل مهارة ملف `references/00_sources_and_benchmarks.md` يشرح جمهور التصنيف وألعابه المعيارية ولماذا تموت الألعاب المقلدة فيه، ومعه قائمة المصادر: محاضرات GDC، ومقالات المطورين ومدوناتهم، ومقابلات، وتحليلات مراجعات Steam. كل رابط داخل أي ذائقة لازم يكون مسجّلاً في هذا الملف، والفحص الآلي يرفض غير ذلك.
+Attributed statements were checked against the page or talk itself. Descriptions of what happens in-game are written as observations without attributing quotes. A few pages block automated reading and could not be checked that way.
 
-الجمل المنسوبة لمصدر قورنت بنص الصفحة أو المحاضرة نفسها. ووصف ما يحدث داخل اللعبة مكتوب كملاحظة، بلا نسبة لأحد. بقيت صفحات قليلة تمنع القراءة الآلية ولم تُراجع بهذه الطريقة.
-
-## محتويات المستودع
-
-</div>
+## Repository layout
 
 ```text
 skills/<name>/
@@ -156,39 +132,17 @@ skills/<name>/
 scripts/validate_skills.py
 ```
 
-<div dir="rtl">
-
-## الفحص
-
-</div>
+## Validation
 
 ```bash
 python scripts/validate_skills.py
 ```
 
-<div dir="rtl">
+Uses the standard library only. Checks that each pillar has 30 entries in order with all seven sections, that internal links and routing-table entry numbers are valid, and that every external URL is registered in the sources file. It does not grade writing quality.
 
-بدون أي مكتبات إضافية. يتأكد أن كل محور فيه 30 ذائقة بترتيبها وأقسامها السبعة، وأن الروابط الداخلية وأرقام الذوائق في الجداول صحيحة، وأن كل رابط خارجي مسجّل في ملف المصادر. لا يقيس جودة الكتابة نفسها.
+## Contributing
 
-## المساهمة
-
-لقيت رابطاً ميتاً، أو كلاماً منسوباً لمصدر ما قاله، أو مثالاً غير دقيق عن لعبة؟ [افتح بلاغاً](https://github.com/ds1s1s1/game-taste-skills/issues/new/choose) برقم الذائقة. وقبل أي تعديل اقرأ [CONTRIBUTING.md](CONTRIBUTING.md).
-
-</div>
-
-## English
-
-Coding agents write clean dialogue systems and working UIs, and the game still comes out lifeless. This is a set of five agent skills that give them concrete, checkable taste for one genre at a time: narrative mystery, noir detective, cozy management sim, story-rich action roguelite, and psychological horror.
-
-The banner shows the idea with one entry from the horror skill. An anonymous text message, first draft: *"The darkness knows your name... No one escapes their past..."* After the entry: *"You left the light on over the sink." / "Who is this?" / "I got it for you."*
-
-Each skill has 150 entries, 30 for each of gameplay, story, dialogue, visuals/UI/environment, and characters. An entry covers why the idea works on people, how to do it with starting numbers, the same moment written dead and alive, sourced examples from the genre, when it backfires, and a pass/fail question. `SKILL.md` routes a task to the few entries that matter, so the agent never loads a whole file, and `TASTE_GATE.md` is the review it has to pass before showing you the result.
-
-The body text is in Arabic. Titles, terms, and many dialogue samples are also in English, and an English prompt worked without trouble when tested with Claude. The dialogue files include guidance on writing and localizing game text in Arabic.
-
-The library is about 465,000 words and cites 204 sources. Attributed statements were checked against the page or talk they cite; a few pages block automated reading and were not.
-
-Install in Claude Code with the two `/plugin` commands above, or copy any folder from `skills/` into your tool's skills directory (`.agents/skills`, `.claude/skills`, `.cursor/skills`).
+Found a dead link, a misattributed quote, or an inaccurate game example? [Open an issue](https://github.com/ds1s1s1/game-taste-skills/issues/new/choose) with the entry number. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before sending changes.
 
 ## License
 
