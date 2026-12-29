@@ -8,3 +8,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/validate_skills.py
+  tools:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y xvfb python3-numpy ffmpeg libgl1-mesa-dri libxcursor1 libxinerama1 libxrandr2 libxi6
+      - run: |
+          curl -sSfL -o godot.zip https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip
+          unzip -q godot.zip
+      - run: /usr/bin/python3 tests/test_tools.py
+        env:
+          GODOT: ${{ github.workspace }}/Godot_v4.8-stable_linux.x86_64

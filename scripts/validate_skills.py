@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Deterministic quality validator for the 5-genre Game Taste Skills repository.
+"""Deterministic quality validator for the Game Taste Skills repository.
 
 Checks:
 - plugin.json and .claude-plugin/*.json validity
-- All 5 expected skills exist with SKILL.md (valid YAML frontmatter).
+- game-director has valid frontmatter and working links (its tools are tested by tests/test_tools.py)
+- All 5 genre skills exist with SKILL.md (valid YAML frontmatter).
 - Both editions (English in references/, Arabic in references/ar/) have TASTE_GATE.md,
   00_sources_and_benchmarks.md, and the 01..05 pillar files.
 - Each pillar file has 30 entries numbered in order (## 01. ... ## 30.),
@@ -205,6 +206,13 @@ def main() -> int:
             json.loads((ROOT / ".claude-plugin" / manifest).read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError) as e:
             all_errors.append(f".claude-plugin/{manifest}: {e}")
+
+    director = ROOT / "skills" / "game-director" / "SKILL.md"
+    if not director.exists():
+        all_errors.append("Missing skill: game-director")
+    else:
+        all_errors.extend(validate_frontmatter(director, "game-director"))
+        all_errors.extend(validate_refs(director))
 
     for skill in SKILLS:
         sdir = ROOT / "skills" / skill

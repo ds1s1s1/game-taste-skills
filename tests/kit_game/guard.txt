@@ -1,0 +1,13 @@
+GUARD: Shop's shut. Has been since the--
+YOU: Since the flood. I know. I used to sweep in there.
+(wait 0.5)
+- I left something behind. -> left
+- Never mind. -> bye
+= left
+(if never) GUARD: This line must not show.
+GUARD: Everybody did.
+(set asked)
+(if asked) GUARD: Go on, then. Two minutes.
+-> end
+= bye
+GUARD: Night.
