@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  <img src="assets/banner.png" alt="ورقة سيناريو: سطر الرعب المكرر «الظلام يعرف اسمك» مشطوب بالقلم الأحمر، ومكتوب بدله بخط اليد «نسيتي النور فوق المغسلة».">
+  <img src="assets/ar/banner.png" alt="ورقة سيناريو: سطر الرعب المكرر «الظلام يعرف اسمك» مشطوب بالقلم الأحمر، ومكتوب بدله بخط اليد «نسيتي النور فوق المغسلة».">
 </p>
 
 <h1 align="center">Game Taste Skills</h1>
@@ -25,9 +25,6 @@
 <p align="center">
   <a href="https://github.com/ds1s1s1/game-taste-skills/actions/workflows/validate.yml"><img alt="validate" src="https://github.com/ds1s1s1/game-taste-skills/actions/workflows/validate.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-0f3d33"></a>
-  <img alt="tastes: 750" src="https://img.shields.io/badge/tastes-750-d92f24">
-  <img alt="genres: 5" src="https://img.shields.io/badge/genres-5-d92f24">
-  <img alt="sources: 204" src="https://img.shields.io/badge/sources-204-0f3d33">
 </p>
 
 <div dir="rtl">
@@ -39,14 +36,26 @@
 </div>
 
 <p align="center">
-  <img src="assets/dead-vs-alive.png" alt="أربعة أسطر حوار من أربعة تصنيفات. في كل صف النسخة الميتة مشطوبة والنسخة الحيّة بجانبها.">
+  <img src="assets/ar/dead-vs-alive.png" alt="أربعة أسطر حوار من أربعة تصنيفات. في كل صف النسخة الميتة مشطوبة والنسخة الحيّة بجانبها.">
 </p>
 
 <div dir="rtl">
 
 ## التثبيت
 
-**في Claude Code**
+**أي وكيل يدعم `SKILL.md`** (Claude Code وCodex وCursor وغيرها):
+
+</div>
+
+```bash
+npx skills add ds1s1s1/game-taste-skills
+```
+
+<div dir="rtl">
+
+أضف <code dir="ltr">--skill psychological-horror-taste</code> إذا تبي تصنيف لعبتك فقط.
+
+**في Claude Code كإضافة**
 
 </div>
 
@@ -67,19 +76,7 @@ git clone https://github.com/ds1s1s1/game-taste-skills ~/.gemini/config/plugins/
 
 <div dir="rtl">
 
-**أي أداة تدعم `SKILL.md`** (Cursor وCodex وغيرها): انسخ المهارة التي تحتاجها إلى مجلد المهارات داخل مشروعك. كل مجلد مهارة مكتفٍ بنفسه.
-
-</div>
-
-```bash
-git clone https://github.com/ds1s1s1/game-taste-skills
-mkdir -p my-game/.agents/skills
-cp -r game-taste-skills/skills/psychological-horror-taste my-game/.agents/skills/
-```
-
-<div dir="rtl">
-
-مجلد المهارات في Claude Code هو <code dir="ltr">.claude/skills</code>، وفي Cursor يصلح <code dir="ltr">.cursor/skills</code> أو <code dir="ltr">.agents/skills</code>. إذا ما ظهرت لك المهارة فراجع توثيق أداتك، لأن المسارات تتغير بين الإصدارات.
+**يدوياً**: كل مجلد داخل <code dir="ltr">skills/</code> مكتفٍ بنفسه. انسخ الذي تحتاجه إلى مجلد المهارات في مشروعك (<code dir="ltr">.claude/skills</code> في Claude Code، و<code dir="ltr">.agents/skills</code> في أغلب الأدوات).
 
 بعدها اطلب عادي:
 
@@ -99,7 +96,7 @@ cp -r game-taste-skills/skills/psychological-horror-taste my-game/.agents/skills
 
 كل مهارة فيها 150 ذائقة مقسومة على خمسة محاور، 30 لكل محور: اللعب، القصة، الحوار، الألوان والواجهات والبيئات، الشخصيات. محور الحوار فيه ذوائق مخصصة للعربية: مستوى اللغة، والضمائر، وتعريب السخرية والتورية، واتجاه RTL داخل الفقاعات.
 
-المحتوى كله نحو 465 ألف كلمة، و204 مصادر مختلفة.
+المكتبة بنسختين كاملتين بنفس أرقام الذوائق: الإنجليزية في <code dir="ltr">references/</code> وهي التي يقرأها الوكيل، والعربية في <code dir="ltr">references/ar/</code>. إذا تبيه يقرأ العربية فاطلبها منه.
 
 ## كيف تشتغل
 
@@ -108,12 +105,12 @@ cp -r game-taste-skills/skills/psychological-horror-taste my-game/.agents/skills
 </div>
 
 <p align="center">
-  <img src="assets/how-it-works.png" alt="أربع خطوات: تطلب طلبك، يقرأ الوكيل من 3 إلى 5 ذوائق من 150، يكتب النسخة الميتة أولاً، ثم يمر على بوابة الرفض.">
+  <img src="assets/ar/how-it-works.png" alt="أربع خطوات: تطلب طلبك، يقرأ الوكيل من 3 إلى 5 ذوائق من 150، يكتب النسخة الميتة أولاً، ثم يمر على بوابة الرفض.">
 </p>
 
 <div dir="rtl">
 
-بوابة الرفض ملف مستقل في كل مهارة، اسمه `TASTE_GATE.md`. فيه عشر علامات رفض فوري، وعشرة أسئلة كل جواب فيها يحتاج دليلاً، وفحص للعربية.
+بوابة الرفض ملف مستقل في كل مهارة، اسمه `TASTE_GATE.md`. فيه عشر علامات رفض فوري، وعشرة أسئلة كل جواب فيها يحتاج دليلاً، وفحص للنص المكتوب، ومنه العربية.
 
 مثال من تجربة فعلية: طلبنا نظام حوار لشخصية تستقبل البطلة بعد كل موت. شرط الرفض في الذائقة <code dir="ltr">03: 1</code> أسقط السطر الاحتياطي العام «أهلاً بعودتك»، فصار لكل نوع عدو جمل تخصه، من الرائحة والصوت وما يقطر من ملابسها.
 
@@ -126,12 +123,12 @@ cp -r game-taste-skills/skills/psychological-horror-taste my-game/.agents/skills
 </div>
 
 <p align="center">
-  <img src="assets/taste-anatomy.png" alt="ذائقة واحدة بأقسامها السبعة: الجوهر البشري، التنفيذ العملي، حيّ مقابل ميت، أمثلة موثّقة، الإنتاج، حدود الاستخدام، واختبار الذائقة.">
+  <img src="assets/ar/taste-anatomy.png" alt="ذائقة واحدة بأقسامها السبعة: الجوهر البشري، التنفيذ العملي، حيّ مقابل ميت، أمثلة موثّقة، الإنتاج، حدود الاستخدام، واختبار الذائقة.">
 </p>
 
 <div dir="rtl">
 
-النص الكامل في <a href="skills/psychological-horror-taste/references/03_dialogue_taste.md"><code dir="ltr">03_dialogue_taste.md</code></a>، الذائقة 23.
+النص الكامل في <a href="skills/psychological-horror-taste/references/ar/03_dialogue_taste.md"><code dir="ltr">03_dialogue_taste.md</code></a>، الذائقة 23.
 
 ## المصادر
 
@@ -146,7 +143,7 @@ cp -r game-taste-skills/skills/psychological-horror-taste my-game/.agents/skills
 ```text
 skills/<name>/
   SKILL.md                 routing table: task -> entry numbers
-  TASTE_GATE.md            instant rejects, 10 questions, Arabic check
+  TASTE_GATE.md            instant rejects, ten questions, text check
   references/
     00_sources_and_benchmarks.md
     01_gameplay_taste.md
@@ -154,6 +151,7 @@ skills/<name>/
     03_dialogue_taste.md
     04_visuals_ui_env_taste.md
     05_character_taste.md
+    ar/                    the same files in Arabic
 scripts/validate_skills.py
 ```
 
@@ -169,11 +167,11 @@ python scripts/validate_skills.py
 
 <div dir="rtl">
 
-بدون أي مكتبات إضافية. يتأكد أن كل محور فيه 30 ذائقة بترتيبها وأقسامها السبعة، وأن الروابط الداخلية وأرقام الذوائق في الجداول صحيحة، وأن كل رابط خارجي مسجّل في ملف المصادر. لا يقيس جودة الكتابة نفسها.
+بدون أي مكتبات إضافية. يتأكد أن كل محور فيه 30 ذائقة بترتيبها وأقسامها السبعة، وأن الروابط الداخلية وأرقام الذوائق في الجداول صحيحة، وأن كل رابط خارجي مسجّل في ملف المصادر، وأن روابط كل ذائقة متطابقة في النسختين. لا يقيس جودة الكتابة نفسها.
 
 ## المساهمة
 
-لقيت رابطاً ميتاً، أو كلاماً منسوباً لمصدر ما قاله، أو مثالاً غير دقيق عن لعبة؟ [افتح بلاغاً](https://github.com/ds1s1s1/game-taste-skills/issues/new/choose) برقم الذائقة. وقبل أي تعديل اقرأ [CONTRIBUTING.md](CONTRIBUTING.md).
+لقيت رابطاً ميتاً، أو كلاماً منسوباً لمصدر ما قاله، أو مثالاً غير دقيق عن لعبة؟ [افتح بلاغاً](https://github.com/ds1s1s1/game-taste-skills/issues/new/choose) برقم الذائقة. وقبل أي تعديل اقرأ [دليل المساهمة](CONTRIBUTING.ar.md).
 
 ## الرخصة
 
