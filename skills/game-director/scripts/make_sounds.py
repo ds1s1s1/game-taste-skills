@@ -400,6 +400,7 @@ def main():
         else:
             save(folder / f"music_{w[6:]}.wav", song(w[6:]), .55, True)
     sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     print(f"{len(want)} sounds in {folder}")
     if wrong:
         sys.exit(f"No recipe for: {' '.join(wrong)}. There are: {' '.join([*SHORT, *LOOPS, *('music:' + s for s in SONGS)])}")
