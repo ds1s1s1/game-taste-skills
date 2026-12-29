@@ -1,7 +1,22 @@
 {
   "name": "game-taste-skills",
-  "version": "1.0.0",
-  "description": "Five genre-specific game design taste skills: 750 long-form principles (Arabic, with English terms) across gameplay, story, dialogue, visuals/UI/environment, and characters, plus a rejection gate per genre.",
+  "version": "2.0.0",
+  "description": "Five game design taste skills for coding agents, one per genre: narrative mystery, noir detective, cozy sim, action roguelite, and psychological horror. 750 entries on gameplay, story, dialogue, visuals, and characters, with a rejection gate per genre. English, with a full Arabic edition.",
+  "author": {
+    "name": "ds1s1s1",
+    "url": "https://github.com/ds1s1s1"
+  },
+  "homepage": "https://github.com/ds1s1s1/game-taste-skills",
+  "repository": "https://github.com/ds1s1s1/game-taste-skills",
   "license": "MIT",
-  "keywords": ["game-design", "narrative-design", "arabic", "localization", "skills"]
+  "keywords": [
+    "game-design",
+    "game-development",
+    "narrative-design",
+    "game-writing",
+    "level-design",
+    "localization",
+    "godot",
+    "skills"
+  ]
 }

@@ -1,12 +1,14 @@
 {
   "name": "game-taste-skills",
-  "owner": { "name": "ds1s1s1" },
-  "description": "Game design taste skills for five genres",
+  "owner": {
+    "name": "ds1s1s1"
+  },
+  "description": "Game design taste skills for coding agents, in five genres",
   "plugins": [
     {
       "name": "game-taste-skills",
       "source": "./",
-      "description": "Five genre-specific game design taste skills with a rejection gate per genre"
+      "description": "Five game design taste skills for coding agents, one per genre: narrative mystery, noir detective, cozy sim, action roguelite, and psychological horror. 750 entries on gameplay, story, dialogue, visuals, and characters, with a rejection gate per genre. English, with a full Arabic edition."
     }
   ]
 }
