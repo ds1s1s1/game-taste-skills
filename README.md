@@ -163,6 +163,7 @@ The same request went to the same small model twice: once plain, once with this 
 What this does not prove:
 
 - **That the games are fun.** No person has played them yet. Test yours on [real people](skills/game-director/references/people.md).
+- **That you get all you asked for.** The horror game can be played to its end, but it takes about a minute and a half, and the request said four.
 - **Anything about games it has never seen.** The skill was tuned on earlier tries at these same three requests, and the faults are counted by its own tool.
 - **That a strong model needs it for the looks.** Claude Opus at high effort made finished, handsome games from these requests without any skill. There the report still found faults the model had missed, and that is what the skill is for.
 
