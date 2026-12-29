@@ -387,7 +387,8 @@ def main():
     if want == ["all"]:
         want = [*SHORT, *LOOPS, *("music:" + s for s in SONGS)]
     wrong = [w for w in want if w not in SHORT and w not in LOOPS and w.removeprefix("music:") not in SONGS]
-    if wrong:
+    want = [w for w in want if w not in wrong]
+    if wrong and not want:
         sys.exit(f"No recipe for: {' '.join(wrong)}. There are: {' '.join([*SHORT, *LOOPS, *('music:' + s for s in SONGS)])}")
     folder.mkdir(parents=True, exist_ok=True)
     for w in want:
@@ -400,6 +401,8 @@ def main():
             save(folder / f"music_{w[6:]}.wav", song(w[6:]), .55, True)
     sys.stdout.reconfigure(encoding="utf-8")
     print(f"{len(want)} sounds in {folder}")
+    if wrong:
+        sys.exit(f"No recipe for: {' '.join(wrong)}. There are: {' '.join([*SHORT, *LOOPS, *('music:' + s for s in SONGS)])}")
 
 
 if __name__ == "__main__":

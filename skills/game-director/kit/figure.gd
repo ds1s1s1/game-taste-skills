@@ -11,6 +11,9 @@ extends Node2D
 ## hold: blade axe spear staff torch lantern cup tray book broom gun shield
 ## Two figures must differ as black shapes: change build, head and height, not only the color.
 
+# A lamp in the hand must not burn the colors out: people take half of the light, and more of the dark (Stage.lift).
+const SKIN := "shader_type canvas_item;
+void light() { LIGHT = vec4(COLOR.rgb * LIGHT_COLOR.rgb * LIGHT_ENERGY * 0.45, LIGHT_COLOR.a); }"
 const HOLDS := ["", "blade", "axe", "spear", "staff", "torch", "lantern", "cup", "tray", "book", "broom", "gun", "shield"]
 
 @export var build := "coat"
@@ -44,6 +47,15 @@ var _down := 0.0                 # 1 is lying on the floor
 var _lift := 0.0
 var _nod := Vector2.ZERO
 var _busy: Tween
+static var _lit: ShaderMaterial  # one for all
+
+
+func _init() -> void:
+	if _lit == null:
+		_lit = ShaderMaterial.new()
+		_lit.shader = Shader.new()
+		_lit.shader.code = SKIN
+	material = _lit
 
 
 static func make(look: Dictionary) -> Figure:

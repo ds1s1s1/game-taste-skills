@@ -165,9 +165,8 @@ def main():
         if want:
             made = subprocess.run([sys.executable, str(HERE / "make_sounds.py"), str(audio), *want], capture_output=True, text=True, encoding="utf-8")
             if made.returncode:
-                left_out.append(f"all sounds. {made.stderr.strip()[-900:]}")
-            else:
-                done.append(f"{len(want)} sounds")
+                left_out.append(f"some sounds. {made.stderr.strip()[-900:]}")
+            done += made.stdout.split(" in ")[:1]
     print("Added: " + (", ".join(done) or "nothing new") + ". How to use each part is at the top of its file in res://kit/.")
     if left_out:
         print("Left out:\n" + "\n".join(f"- {x}" for x in left_out))

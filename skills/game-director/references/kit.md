@@ -64,7 +64,7 @@ Feel.shake(0.3); Feel.freeze(0.06)
 
 ```gdscript
 Sound.play("slash", self)              # one of four variations, from where `self` stands
-Sound.place("rain", "room")            # the sound of this place: one or two loop files, played together
+Sound.place("rain", "room")            # the sound of this place: one or two loop files, played together (make them: --sounds rain room)
 Sound.music("hunt")                    # crossfade; Sound.music("") ends it
 Sound.duck(3.0)                        # under an important line
 Sound.hush(1.5)                        # silence, right before the biggest moment
