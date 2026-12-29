@@ -198,7 +198,7 @@ def analyse(d, log):
             if seen < 0.12:
                 add(3, "The player gets lost in the picture", f"it differs from what is behind it by {seen:.2f}; 0.2 or more reads at a glance")
         elif len(hero) >= 3:
-            add(3, "The player cannot be seen", "taking it out of the picture changes nothing")
+            add(3, "The player cannot be seen", "taking it out changes nothing the eye would catch")
         grids = [l["grid"] for l in looks]
         if len(grids) >= 6 and end >= 40:
             change = max(statistics.fmean(abs(x - y) for x, y in zip(a, b)) / 255 for a in grids for b in grids)

@@ -19,6 +19,8 @@ The player wants to be the detective. They pay for the moment they work it out i
 
 The project owner's vision outranks every entry here. When they conflict, follow the owner and mention the conflict in one line.
 
+To build the game itself, play it and polish it, work with the `game-director` skill next to this one, if it is installed. This file is the taste; that one is the work.
+
 ## How to work
 
 1. **Name the task.** Take the closest row in "Start here." If two rows fit, or none does, choose by title before you open anything: `grep '^## [0-9]' references/0[1-5]_*.md` lists all 150 titles. Still 3 to 5 in total.

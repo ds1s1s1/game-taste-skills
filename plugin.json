@@ -2,10 +2,10 @@
   "name": "game-taste-skills",
   "displayName": "Game Taste Skills",
   "version": "2.0.0",
-  "description": "Five game design taste skills for coding agents, one per genre: narrative mystery, noir detective, cozy sim, action roguelite, and psychological horror. 750 entries on gameplay, story, dialogue, visuals, and characters, with a rejection gate per genre. English, with a full Arabic edition.",
+  "description": "Makes a coding agent work like a game director: it plays your Godot game with a bot, looks at pictures and film of the run, measures what the player sees, hears and waits for, and fixes the worst faults in rounds. With a kit of places, people, light, hit feel, sound, music and dialogue made by code, and 750 design entries for five genres: mystery, noir, cozy sim, action roguelite and psychological horror. English, with an Arabic edition of the entries.",
   "suggestedPrompts": [
-    "Review my game concept and dialogue with the matching genre taste skill and its gate",
-    "Design a memorable boss, character, or core loop for my game's genre",
-    "Find out why this scene feels generic or AI-written, and fix it"
+    "Make me a small horror game about closing a public pool alone at night",
+    "My game works but it feels like a prototype. Play it, show me what is wrong, and fix it",
+    "Review the dialogue and the boss of my game with the matching genre skill"
   ]
 }

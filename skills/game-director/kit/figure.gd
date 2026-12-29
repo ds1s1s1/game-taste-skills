@@ -208,7 +208,8 @@ func _draw_head(at: Vector2, h: float, back: bool) -> void:
 	var turn := Vector2(_face.x * r * 0.42, clampf(_face.y, -0.6, 1.0) * r * 0.16)
 	var tone := skin if build != "ghost" else main.lightened(0.45)
 	if head == "long":
-		_shape(_smooth(PackedVector2Array([at + Vector2(-r * 1.15, -r * 0.4), at + Vector2(-r * 1.2, r * 1.7) + _lag * 0.6, at + Vector2(0, r * 1.95) + _lag * 0.6, at + Vector2(r * 1.2, r * 1.7) + _lag * 0.6, at + Vector2(r * 1.15, -r * 0.4)]), true), hair.darkened(0.15))
+		_shape(_smooth(PackedVector2Array([at + Vector2(-r * 1.15, -r * 0.4), at + Vector2(-r * 1.25, r * 1.7) + _lag * 0.6, at + Vector2(-r * 0.62, r * 1.8) + _lag * 0.6, at + Vector2(-r * 0.6, r * (1.8 if back else 0.5)),
+			at + Vector2(r * 0.6, r * (1.8 if back else 0.5)), at + Vector2(r * 0.62, r * 1.8) + _lag * 0.6, at + Vector2(r * 1.25, r * 1.7) + _lag * 0.6, at + Vector2(r * 1.15, -r * 0.4)]), true), hair.darkened(0.15))
 	if head == "bun":
 		_oval(at + Vector2(-turn.x * 1.6, -r * 1.2), Vector2(r * 0.5, r * 0.46), hair, true)
 	if head == "hood":

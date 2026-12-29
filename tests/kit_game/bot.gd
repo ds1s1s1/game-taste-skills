@@ -14,12 +14,14 @@ func play() -> void:
 		await tap("attack")
 		await wait(0.35)
 	for i in 3:
-		await tap("dance")
+		await tap("dash")
 		await wait(0.4)
-	await tap("ui_cancel")
+	if not await walk(find("Player"), Vector2(1300, 420), ["move_left", "move_right", "move_up", "move_down"]):
+		return fail("the hero did not get across the room")
+	await tap("pause")
 	await wait(0.4)
 	if not get_tree().paused:
-		return fail("Escape did not open the pause menu")
+		return fail("the pause key did not open the pause menu")
 	shot("the pause menu")
 	await tap("ui_down")
 	await tap("ui_left")

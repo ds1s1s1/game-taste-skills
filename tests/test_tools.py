@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Plays two small games with the game-director tools and checks what they report.
 
-  python tests/test_tools.py            needs Godot 4.4+ (GODOT or in the PATH) and numpy; takes about a minute
+  python tests/test_tools.py            needs Godot 4.4+ (GODOT or in the PATH) and numpy; takes a minute or two
 
 broken_game has one of every fault; all of them must be found. kit_game uses the kit; nothing serious may be found.
 """
@@ -12,7 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SCRIPTS = HERE.parent / "skills" / "game-director" / "scripts"
 FAULTS = ["Buttons that nothing answers", "Hits on Dummy land softly", "The game is silent", "text is too small", "text is hard to see", "text is cut off",
-          "text leaves before anyone can read it", "engine's default gray", "The player gets lost", "default font", "No light and dark", "nothing is asked of the player"]
+          "text leaves before anyone can read it", "engine's default gray", "The player cannot be seen", "default font", "No light and dark", "nothing is asked of the player"]
 
 
 def tool(name, *args):
@@ -30,8 +30,8 @@ def broken(tmp):
 def kit(tmp):
     game = tmp / "kit_game"
     shutil.copytree(HERE / "kit_game", game)
-    code, said = tool("add_kit.py", game, "--font", "narrow", "--sounds", "hit", "rain", "music:night")
-    if code:
+    code, said = tool("add_kit.py", game, "--new", "Kit game", "--font", "narrow", "--sounds", "hit", "rain", "music:night")
+    if code or "Imported without errors" not in said:
         return [f"add_kit.py: {said[-1500:]}"]
     code, said = tool("playtest.py", game, "--bot", game / "bot.gd", "--film")
     wrong = [f"kit_game: {line}" for line in said.splitlines() if "[!!!]" in line]

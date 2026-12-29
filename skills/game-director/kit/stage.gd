@@ -27,7 +27,12 @@ uniform float size = 1.0;
 uniform float wear = 0.5;
 uniform float face = 0.0;
 varying vec2 p;
-float h(vec2 v) { return fract(sin(dot(v, vec2(127.1, 311.7))) * 43758.5453); }
+float h(vec2 v) {  // whole numbers only: the usual sin() trick tears on some cards
+	ivec2 i = ivec2(round(v));
+	uint k = uint(i.x) * 374761393u + uint(i.y) * 668265263u;
+	k = (k ^ (k >> 13u)) * 1274126177u;
+	return float((k ^ (k >> 16u)) & 65535u) / 65535.0;
+}
 float n(vec2 v) {
 	vec2 i = floor(v), f = fract(v);
 	f = f * f * (3.0 - 2.0 * f);
@@ -158,6 +163,8 @@ func thing(parent: Node, kind: String, at: Vector2, look := {}) -> Node2D:
 	t.ink = ink
 	t.line = line
 	t.seed_ = hash(at)
+	if kind in ["rug", "puddle"]:
+		t.z_index = -1  # it lies on the floor, under everything that stands
 	parent.add_child(t)
 	var foot: Vector2 = t.foot()
 	if look.get("solid", t.lift == 0.0) and foot != Vector2.ZERO:
@@ -169,7 +176,7 @@ func thing(parent: Node, kind: String, at: Vector2, look := {}) -> Node2D:
 		body.add_child(s)
 		t.add_child(body)
 	if look.has("light") or kind in ["lamp", "candle", "stove"]:
-		light(t, t.glow_at(), look.get("light", Color("ffb454")), look.get("reach", 340.0 if kind == "lamp" else 180.0) * t.size, {"flicker": 0.0 if kind == "lamp" else 0.25})
+		light(t, t.glow_at(), look.get("light", Color("ffb454")), look.get("reach", 340.0 if kind == "lamp" else 180.0) * t.size, {"energy": look.get("energy", 1.3), "flicker": 0.0 if kind == "lamp" else 0.25})
 	return t
 
 
