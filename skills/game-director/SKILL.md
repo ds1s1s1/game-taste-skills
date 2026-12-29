@@ -54,7 +54,7 @@ Then open the genre skill next to this one, if it is installed (`action-roguelit
 
 Before the second room, the menu or the story: one place, one verb, one answer, at the quality of the finished game. Real light, real sound, real font. If these ten seconds are not a pleasure with nothing at stake, more content will not help.
 
-Put the kit in now, not at the end. Read [references/kit.md](./references/kit.md) once: it saves you from drawing circles on a grid. Bring your own art direction; the kit is the floor, not the style. The hero is 9 to 20% of the height of the screen, and the place is larger than the screen.
+Put the kit in now, not at the end. Read [references/kit.md](./references/kit.md) once: it saves you from drawing circles on a grid. The kit is the floor, not the ceiling. If you can give this game a look of its own that holds together (ink on paper, cut cloth, a small 3D set with real light), do that, and take from the kit only the feel, the sound, the words and the menu. The hero is 9 to 20% of the height of the screen, and the place is larger than the screen.
 
 Every action gets an answer inside 0.1 second, through at least three of these: sound, movement of the thing, movement of the picture, light, a word. An action that is refused gets one too. The biggest answer belongs to the biggest event, and it only looks big because the small ones are small.
 
