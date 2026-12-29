@@ -10,6 +10,7 @@ func _ready() -> void:
 	player.position = Vector2(300, 400)
 	player.draw.connect(func(): player.draw_rect(Rect2(-18, -18, 36, 36), Color(0.37, 0.37, 0.4)))  # nearly the color of the floor
 	add_child(player)
+	add_to_group("stage_rooms")  # a place made with the kit, and nothing in it
 	spawn()
 	label("This help text is far too small to read", Vector2.ZERO).add_theme_font_size_override("font_size", 9)
 	label("You can hardly see this line", Vector2(200, 160)).modulate = Color(0.36, 0.36, 0.36)

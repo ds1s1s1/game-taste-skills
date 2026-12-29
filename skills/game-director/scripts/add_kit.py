@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Adds the kit to a Godot 4 project: places, people, hit feel, sound, dialogue, a pause menu, a font.
 
-  python add_kit.py <folder> --new "Name of the game" --font round     starts a project: window, keys and gamepad, main scene, kit
+  python add_kit.py <folder> --new "Name of the game" --place crypt --font round     starts a project: window, keys and gamepad, a furnished place, kit
   python add_kit.py <project> --font narrow --sounds hit slash parry hurt step_stone rain music:hunt
-  python add_kit.py <project> --only feel sound --no-font
+  python add_kit.py <project> --only feel sound
 
+Places: shop, crypt, pool, office (indoors), street (snow), forest
 Fonts: book (story, letters), narrow (action), round (cozy), pixel, typewriter (files, noir), hand (notes), plain (menus, Arabic and Latin)
 Sounds: see `python make_sounds.py list`. The interface sounds are always added.
 Nothing that is already in the project is overwritten. Run it again to add more. It imports the project when it finds Godot.
@@ -29,7 +30,7 @@ def write(file, text):
     file.write_bytes(text.encode("utf-8"))  # the same line ends on every system
 
 
-def new_project(folder, name):
+def new_project(folder, name, place):
     """A project that runs: window, input for keyboard and gamepad, a main scene with one figure to walk around."""
     base = '"resource_local_to_scene":false,"resource_name":"","device":-1,'
     held = '"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,'
@@ -73,7 +74,16 @@ environment/defaults/default_clear_color=Color(0.05, 0.05, 0.07, 1)
     if not (folder / "main.tscn").exists():
         write(folder / "main.tscn", '[gd_scene load_steps=2 format=3]\n\n[ext_resource type="Script" path="res://main.gd" id="1"]\n\n[node name="Main" type="Node2D"]\nscript = ExtResource("1")\n')
         if not (folder / "main.gd").exists():
-            shutil.copyfile(KIT / "main_example.gd", folder / "main.gd")
+            write(folder / "main.gd", example(place))
+
+
+def places():
+    """name -> its code, from kit/places.gd"""
+    return dict(re.findall(r"^func place_(\w+)(.*?)(?=^func |\Z)", (KIT / "places.gd").read_text(encoding="utf-8"), re.M | re.S))
+
+
+def example(place):
+    return (KIT / "main_example.gd").read_text(encoding="utf-8") + "\n\nfunc build_place" + places()[place].rstrip() + "\n"
 
 
 def taken_names(project, text):
@@ -113,6 +123,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("project")
     p.add_argument("--new", metavar="NAME", help="start a new project in this folder")
+    p.add_argument("--place", choices=places(), default="shop", help="what the new project starts in")
     p.add_argument("--only", nargs="+", choices=PARTS, default=ORDER)
     p.add_argument("--font", choices=sorted(f.stem for f in (KIT / "fonts").glob("*.ttf")))
     p.add_argument("--font-size", type=int, default=26)
@@ -124,7 +135,7 @@ def main():
     if not settings.exists():
         if not a.new:
             sys.exit(f"{project} has no project.godot. To start a project there: --new \"Name of the game\"")
-        new_project(project, a.new)
+        new_project(project, a.new, a.place)
     text = settings.read_text(encoding="utf-8").replace("\r\n", "\n")
     done, left_out = [], []
     taken = taken_names(project, text)

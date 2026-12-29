@@ -24,7 +24,7 @@ The owner's vision outranks everything here. Ask at most one question, and only 
 | `python D/scripts/playtest.py <project>` | A bot mashes the buttons for 60 seconds, unseen and silent, in about 15. You get `<project>/.taste/mash/sheet.png` and `report.md` |
 | `... --bot <project>/.taste/bot.gd` | Your own bot plays the game to its end |
 | `... --film` | Also a video with sound, and a measure of the mix |
-| `python D/scripts/add_kit.py <folder> --new "Name" --font narrow --sounds hit parry rain music:hunt` | Starts a project that runs, with input, a lit room, a figure, and the whole kit |
+| `python D/scripts/add_kit.py <folder> --new "Name" --place crypt --font narrow --sounds hit parry rain music:hunt` | Starts a project that runs, with input, a furnished place (shop, crypt, pool, office, street, forest), a figure, and the whole kit |
 | `python D/scripts/add_kit.py <project> --sounds ...` | Adds the kit to a game that exists: `Stage` and `Figure` (places and people drawn by code), `Feel`, `Sound`, `Talk`, `Settings`, `Look`. Overwrites nothing, and says what it left out |
 | `python D/scripts/make_sounds.py list` | 43 sounds in four variations each, 10 loops, 7 pieces of music |
 | `python D/scripts/read_lines.py <project>` | Every text in the game, with the lines that read as written by a machine |

@@ -197,6 +197,9 @@ def analyse(d, log):
             add(2, "No light and dark", f"the middle 90% of the picture sits between {med('p5'):.2f} and {med('p95'):.2f} brightness")
         if med("hues") >= 7:
             add(1, "Too many colors at once", f"{med('hues'):.0f} of 12 hue families share a typical shot; nothing owns a color")
+        things = [l["things"] for l in looks if "things" in l]
+        if things and statistics.median(things) < 5:
+            add(2, "The place is bare", f"{statistics.median(things):.0f} of the kit's things stand in a typical picture. A place somebody uses shows 8 or more at once, in groups: what the work needs, what the people left, what the years did. Make the room smaller or fill it, and leave the way of the player free")
         hero, tall = [l["hero"] for l in looks if "hero" in l], [l["hero_size"] for l in looks if "hero_size" in l]
         if len(tall) >= 3:
             size, seen = statistics.median(tall), statistics.median(hero)

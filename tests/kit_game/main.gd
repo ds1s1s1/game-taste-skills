@@ -14,6 +14,13 @@ class Foe extends Node2D:
 
 
 func _ready() -> void:
+	for file in DirAccess.get_files_at("res://"):  # the places a new project can start in
+		if file.begins_with("place_") and file.ends_with(".gd"):
+			var place: Node = load("res://" + file).new()
+			add_child(place)
+			if get_tree().get_nodes_in_group("stage_things").filter(place.is_ancestor_of).size() < 12:
+				push_error(file + " is bare")
+			place.free()
 	Look.style("clean")
 	Look.grade(Color("1b2440"), Color("ffd9a0"), 0.3)
 	Stage.dark(self, Color("8088a8"))

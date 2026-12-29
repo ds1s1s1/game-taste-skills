@@ -1,11 +1,11 @@
 # The kit
 
 ```bash
-python D/scripts/add_kit.py <folder> --new "Lamplight" --font round --sounds pour cup spoon shop_bell rain music:cozy
+python D/scripts/add_kit.py <folder> --new "Lamplight" --place shop --font round --sounds pour cup spoon shop_bell rain music:cozy
 python D/scripts/add_kit.py <project> --sounds hit parry
 ```
 
-`--new` starts a project that already runs: a window, the actions `move_left move_right move_up move_down use attack dash pause` for keyboard, mouse and gamepad, and a lit room with one figure to walk around. Look at its `main.gd` first: it is the shortest example of the whole kit.
+`--new` starts a project that already runs: a window, the actions `move_left move_right move_up move_down use attack dash pause` for keyboard, mouse and gamepad, and a furnished, lit place with one figure to walk around. `--place` is one of `shop`, `crypt`, `pool`, `office`, `street` (snow), `forest`; none of them is your game, so take the nearest and change its colors and things. Look at its `main.gd` first: it is the shortest example of the whole kit. Take the actions out that your game does not use, or the report calls them dead buttons.
 
 Without `--new` it adds the kit to a game that exists: scripts in `res://kit/` as autoloads, the font of the whole game, sounds in `res://audio/`. Nothing in the project is overwritten, so run it again when you need more. The scripts belong to the project from then on: change them.
 
@@ -18,12 +18,12 @@ Fonts: `book` stories and letters, `narrow` action, `round` cozy, `pixel`, `type
 ```gdscript
 Stage.ink = Color("1a1020"); Stage.line = 2.5      # one line for the whole game; 0 looks like cut paper
 Stage.dark(self, Color("7a80a4"))                  # first: lights only show in the dark. It multiplies, so floors and walls get their colors of the day
-var room := Stage.room(self, Rect2(0, 0, 1400, 760), {"floor": "tiles", "wall": "brick", "colors": [dark_floor, light_floor, wall]})
-Stage.thing(room, "counter", Vector2(420, 330), {"wide": 300, "color": Color("7a4a32"), "second": Color("c99a62")})
-Stage.thing(room, "cup", Vector2(440, 331), {"lift": 76})          # lies on the counter
-Stage.thing(room, "window", Vector2(700, 0), {"light": Color("7fa8ff"), "reach": 260})
-Stage.light(room, Vector2(900, 300), Color("ffb454"), 320, {"flicker": 0.2, "shadows": true})
-Stage.air(self, Rect2(0, 0, 1400, 760), "dust")
+var room := Stage.room(self, Rect2(0, 0, 880, 400), {"floor": "tiles", "wall": "brick", "colors": [dark_floor, light_floor, wall]})
+Stage.thing(room, "counter", Vector2(420, 70), {"wide": 210, "color": Color("7a4a32"), "second": Color("c99a62")})
+Stage.thing(room, "cup", Vector2(440, 71), {"lift": 76})          # lies on the counter
+Stage.thing(room, "window", Vector2(600, 0), {"light": Color("7fa8ff"), "reach": 260})
+Stage.light(room, Vector2(700, 200), Color("ffb454"), 320, {"flicker": 0.2, "shadows": true})
+Stage.air(self, Rect2(0, 0, 880, 400), "dust")
 ```
 
 - `room()` gives a floor, four walls that stop you, and returns the node to put people and things under: whoever stands lower is in front. `ground()` and `wall()` build other shapes, and a street or a forest. Walls and large things stop a body that moves with `move_and_slide()`; `{"solid": false}` lets it through. A body seen from above needs `motion_mode = CharacterBody2D.MOTION_MODE_FLOATING`, or it sticks to them.
@@ -31,6 +31,8 @@ Stage.air(self, Rect2(0, 0, 1400, 760), "dust")
 - Things: table, counter, crate, barrel, shelf, locker, bench, stool, bed, lamp, candle, plant, tree, bush, rock, pillar, sign, rug, window, door, fence, grave, puddle, grass, stove, kettle, cup, book, papers, bones, statue, banner. Options: `color second size wide lift solid light reach`.
 - Air: dust, motes, rain, snow, steam, embers, leaves.
 - What your game needs and the list does not have, draw in the same way: a `Node2D` with `_draw()`, feet at the origin, two tones, the same ink and line. `Stage.Thing` shows how.
+
+**A place is as large as the screen shows, and furnished.** 880 x 400 with the camera at 1.35 puts all of it into every picture. A larger world is more places behind doors, not a larger floor: three things on 1400 pixels of boards look like nobody finished it. Put 12 to 18 things in, in groups: along the walls, around the spot where the work or the fight happens, one thing that is out of order and makes you ask why. Small things lie on large ones (`lift`). The way of the player stays free, and an arena keeps its middle empty and its edges full.
 
 **Your colors, not the ones of the example.** A brown room with an orange lamp is what everybody builds. Take the three colors from `TASTE.md`.
 

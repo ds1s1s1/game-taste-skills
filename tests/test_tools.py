@@ -11,8 +11,12 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SCRIPTS = HERE.parent / "skills" / "game-director" / "scripts"
+sys.path.insert(0, str(SCRIPTS))
+sys.dont_write_bytecode = True
+import add_kit
+
 FAULTS = ["Buttons that nothing answers", "Hits on Dummy land softly", "The game is silent", "text is too small", "text is hard to see", "text is cut off",
-          "text leaves before anyone can read it", "engine's default gray", "The player gets lost", "The player is a plain shape", "The enemies are hard to see", "An empty box stands", "default font", "No light and dark", "nothing is asked of the player"]
+          "text leaves before anyone can read it", "engine's default gray", "The player gets lost", "The player is a plain shape", "The place is bare", "The enemies are hard to see", "An empty box stands", "default font", "No light and dark", "nothing is asked of the player"]
 
 
 def tool(name, *args):
@@ -31,6 +35,8 @@ def kit(tmp):
     game = tmp / "kit_game"
     shutil.copytree(HERE / "kit_game", game)
     code, said = tool("add_kit.py", game, "--new", "Kit game", "--font", "narrow", "--sounds", "hit", "rain", "music:night")
+    for place in add_kit.places():
+        (game / f"place_{place}.gd").write_text(add_kit.example(place), encoding="utf-8")
     if code or "Imported without errors" not in said:
         return [f"add_kit.py: {said[-1500:]}"]
     code, said = tool("playtest.py", game, "--bot", game / "bot.gd", "--film")

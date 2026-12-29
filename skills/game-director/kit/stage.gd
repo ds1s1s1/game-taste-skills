@@ -102,6 +102,7 @@ func room(parent: Node, area: Rect2, look := {}) -> Node2D:
 	var people := Node2D.new()
 	people.name = "OnTheFloor"
 	people.y_sort_enabled = true
+	people.add_to_group("stage_rooms")  # the playtester counts what stands in view
 	parent.add_child(people)
 	var w: String = look.get("wall", "plaster")
 	wall(people, Rect2(area.position.x - thick, area.position.y - thick, area.size.x + thick * 2.0, thick), w, c[2], {"height": high})
@@ -153,6 +154,7 @@ func thing(parent: Node, kind: String, at: Vector2, look := {}) -> Node2D:
 	if kind not in THINGS:
 		push_error("Stage: no thing called '%s'. There are: %s" % [kind, ", ".join(THINGS)])
 	var t := Thing.new()
+	t.add_to_group("stage_things")
 	t.kind = kind
 	t.name = kind.capitalize().replace(" ", "")
 	t.position = at

@@ -389,6 +389,9 @@ func _nearest_foe(hero: Node) -> Node:
 
 
 func _measure_people(look: Dictionary) -> void:
+	if get_first_node_in_group("stage_rooms") and not paused:
+		var view := root.get_visible_rect().grow(20.0)
+		look.things = get_nodes_in_group("stage_things").filter(func(t): return t.is_visible_in_tree() and view.has_point(t.get_global_transform_with_canvas().origin)).size()
 	var hero := _find_hero()
 	if hero == null or paused:
 		return

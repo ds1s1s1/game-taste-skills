@@ -11,8 +11,8 @@ func play() -> void:
 		if b.size() > 0 and randf() < 0.6:
 			await click_on(b.pick_random())
 			await wait(0.6)
-		elif actions.is_empty() or randf() < 0.1:
-			await tap(["ui_accept", "ui_left", "ui_right", "ui_up", "ui_down"].pick_random())
+		elif actions.is_empty() or randf() < 0.25:
+			await tap(["ui_accept", "ui_accept", "ui_accept", "ui_left", "ui_right", "ui_up", "ui_down"].pick_random())  # most dialogues wait for it
 			await wait(0.4)
 		else:
 			var held = actions.pick_random()
