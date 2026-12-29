@@ -1,1189 +1,1066 @@
-# ذائقة الحوارات والكتابة (Dialogue, Subtext & Voice — عربي + إنجليزي) — تحقيق واستنتاج / ألعاب مكتب نوار
-
-> **ملاحظة تحريرية للوكيل والمصمّم:** في ألعاب التحقيق النوار وألعاب المكتب، الحوار ليس «شرحاً للقصة» بل هو مسرح جريمة صوتيّ ولغويّ تُختبر فيه الأكاذيب والمصالح والانكسارات البشرية. راجع هذا الملف قبل كتابة أي شجرة استجواب أو وثيقة أو ترجمة عربية، ومرّر كل مشهد عبر «اختبار الذائقة»؛ فسطر واحد مترجم حرفياً أو خالٍ من النص الباطني كفيل بتحويل لغز عبقري إلى نموذج آلي ميت. كل ذائقة هنا تضع لك المثال العربي الحيّ ونظيره الإنجليزي جنباً إلى جنب حتى لا يسقط النص في فخ الفصحى المسرحية أو الترجمة البلاستيكية.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-|---:|---|---|---|
-| 01 | جدول «ما يُقال وما يُقصد» قبل كتابة أي جملة حوارية | Subtext Table: Surface Line vs. Hidden Intent | قبل كتابة أول سطر في أي استجواب أو مكالمة |
-| 02 | تحريم الإجابة المباشرة أو تصريح الشخصية بمشاعرها | Never Answer Straight, Never State Emotions | حين تبدو ردود الشهود آلية أو مشبعة بالشرح العاطفي |
-| 03 | تعدد الأصوات الداخلية كحوار درامي متصارع داخل ذهن المحقق | Polyphonic Internal Monologue as Active Dialogue | عند تصميم مونولوج المحقق أو نظام المهارات النفسية |
-| 04 | الاستغناء عن الحوار النفعي لصالح الميكرو-تفاعلية الحيّة | Non-Transactional Micro-Reactive Dialogue | حين تشعر أن الحوار مجرد «استلم المهمة واذهب» |
-| 05 | تدمير أسلوب الكتابة الآلي المسطّح عبر انحياز لغوي طبقي ومهني | Anti-AI Voice Specificity Through Class & Jargon | عندما تتكلم كل الشخصيات بنفس الأسلوب المحايد المصقول |
-| 06 | اختصار الجمل التدريجي مع تصاعد محاصرة المتهم | Shrinking Sentence Cadence Under Interrogation Pressure | أثناء بناء تصعيد المواجهة وكسر ذريعة المتهم |
-| 07 | القوة الهادئة للسلطة: المدير المهذب أكثر رعباً من المهدِّد | Polite Authority Menace Over Cartoonish Threats | عند كتابة الرؤساء، القضاة، أو رجال النظام الفاسدين |
-| 08 | استثمار كلام اللاعب السابق كسلاح يرتدّ عليه في التحقيق | Weaponizing the Player's Own Lies & Past Words | عند تصميم خيارات الكذب أو التحقيق ذي الذاكرة الحية |
-| 09 | قاعدة المعلومة المحورية الواحدة في كل محادثة تحقيق | One Pivotal Clue Per Conversation Rule | عند تشذيب مشاهد التحقيق المترهلة وحذف الحشو |
-| 10 | الدرع اللغوي للشاهد: السخرية أو البيروقراطية كقناع دفاعي | Linguistic Armor Masking Psychological Vulnerability | عند تصميم شهود مراوغين يخفون صدمة أو ذنباً |
-| 11 | التفصيل الزائد عن الحاجة كعلامة فضح للكذبة المحضَّرة | Over-Rehearsed Detail as a Deception Tell | عند زرع ثغرات ذكية داخل شهادة متماسكة ظاهرياً |
-| 12 | الحوار الذي يغيّر حالة اللعب: كل مكالمة لا ينفع تخطيها | Consequential Dialogue That Punishes Blind Skipping | حين تلاحظ أن اللاعب يضغط «تخطي» دون خسارة شيء |
-| 13 | تمييز صوت المتحدث من إيقاع الجملة قبل قراءة اسمه | Name-Tag-Free Voice Recognition Test | في مرحلة مراجعة النص وتدقيق تمايز الشخصيات |
-| 14 | استدراج الزلّة عبر التكرار والاستفزاز الصامت | Slip-of-the-Tongue Baiting Through Press Probing | عند بناء ميكانيك الضغط وإعادة السؤال على الشهادات |
-| 15 | الكوميديا السوداء والانكسار الإنساني لكسر كآبة النوار | Gallows Humor & Absurdity Counterbalancing Noir Gloom | حين يصبح الجو النوار خانقاً أو سوداوياً بابتذال |
-| 16 | الحوار المسموع مرة واحدة لرفع تركيز الأذن والانتباه | Single-Pass Ephemeral Dialogue Weight | عند تحديد هل تُعاد شجرة الحوار أم تُستهلك بوزن حقيقي |
-| 17 | تباين سجل النص بين المذكرة الرسمية والكلام العفوي | Register Contrast: Bureaucratic Report vs. Raw Speech | عند الجمع بين ملفات المكتب والرسائل والشهادات الشفهية |
-| 18 | الصمت والانقطاع المتعمد كسطر حواري يحمل أعمق اعتراف | Ellipses, Pauses & Cut-Offs as Confessional Subtext | عند إخراج توقيت الحوار والنقاط المتقطعة والمقاطعة |
-| 19 | خيوط الحوار الخادعة: أنصاف حقائق متماسكة لا أكاذيب ساذجة | Plausible Half-Truths Over Obvious Cartoon Lies | عند كتابة الرنجة الحمراء وشهادات المشتبه بهم الأذكياء |
-| 20 | تقشف النص في ألعاب التحقيق: ربع الكلمات يضاعف التوتر | Radical Dialogue Compression for Noir Tension | في جولة التحرير النهائية لتقليص النص ورفع حدّته |
-| 21 | تطور أسلوب الكذبة من نفس الحقيقة التي ثبتت قبلها | Adaptive Lies Mutating Around Proven Facts | عند كتابة مراحل مواجهة متعددة الطبقات مع خصم ذكي |
-| 22 | الحوار البيئي المقتضب داخل الذكريات المجمدة | Micro-Dialogue Anchors Inside Frozen Memories | عند كتابة لقطات صوتية قصيرة تسبق الجريمة أو توثقها |
-| 23 | كشف الخلفية الاجتماعية عبر العبارات العابرة لا سيرة ذاتية | Worldbuilding Through Offhand Idioms, Not Lore Dumps | لتمرير تاريخ المدينة والسياسة دون إلقاء محاضرات |
-| 24 | حرية اختيار ردود محرجة أو متهورة تبني شخصية المحقق | Vulnerability & Self-Sabotage Dialogue Choices | عند تصميم خيارات اللاعب حتى لا يكون بطلاً معقّماً |
-| 25 | مطابقة طول الحوار مع زمن الحركة لمنع الانتظار السلبي | Dialogue Pacing Synchronized With Physical Action | عند ربط الحوار بحركة اللاعب أو فحص الأوراق على المكتب |
-| 26 | السجل الهجين في الحوار العربي: فصحى بيضاء للوثائق ولسان حيّ للتحقيق | Hybrid Arabic Register: Crisp MSA Files vs. Living Spoken Dialogue | عند اختيار مستوى اللغة العربية بين المكتب والاستجواب |
-| 27 | تفادي فخ الضمائر والتذكير والتأنيث الكاشف للجاني في العربية | Avoiding Grammatical Gender Spoilers in Arabic Mysteries | عند كتابة أو توطين ألغاز تعتمد على هوية مجهولة الجنس |
-| 28 | إعادة ابتكار التورية والألغاز اللفظية بالعربية بدل الترجمة الحرفية | Transcreating Wordplay & Idiom Clues in Arabic | عند التعامل مع لغز قائم على جناس أو اختصار أو مثل |
-| 29 | صيغ المخاطبة والألقاب العربية لرسم ميزان القوة في الاستجواب | Arabic Honorifics & Register Shifts in Interrogations | عند ضبط نبرة الاحترام والتعالي والوقاحة باللغة العربية |
-| 30 | تفكيك تراكيب الجمل الديناميكية وقواعد المثنى والجمع في دفاتر الأدلة العربية | Arabic Dynamic Clue-Board Syntax, Dual/Plural & BiDi Integrity | عند بناء لوحة استنتاج عربية أو جمل أدلة مركّبة برمجياً |
-
----
-
-## 01. جدول «ما يُقال وما يُقصد» قبل كتابة أي جملة حوارية (Subtext Table: Surface Line vs. Hidden Intent)
-
-### 1. الجوهر البشري
-في غرفة التحقيق النوار، لا أحد يتكلم لكي ينقل لك معلومات صافية؛ كل شخص يتكلم لكي ينجو، أو يشتري وقتاً، أو يختبر حجم ما تعرفه فعلاً. عقل اللاعب البشري يلتقط الفجوة بين «السطح المهذب» و«النية المتوترة» قبل أن يحللها منطقياً، وهذا الاحتكاك الصامت هو ما يجعل استجواباً من خمس جمل أكثر إثارة من مطاردة كاملة. حين تختفي تلك الفجوة ويتطابق المنطوق مع المقصود، تموت الدراما ويتحول الشاهد إلى صفحة ويكيبيديا ناطقة.
-
-### 2. التنفيذ العملي
-- قبل كتابة أي مشهد استجواب، أنشئ جدولاً إلزامياً من **3 أعمدة**: `ما يعرفه/يخفيه الشاهد` | `ما يريد أن يصدّقه المحقق` | `الجملة المنطوقة فعلياً`.
-- امنع تكرار الكلمة المفتاحية من العمود الثاني داخل العمود الثالث؛ إذا كانت النية «أريدك أن ترحل قبل أن تفتح الدرج»، يجب ألا يظهر لفظ «رحيل» أو «درج» في السطر.
-- قسّم كل محادثة تحقيق إلى **4–6 نبضات (Beats)** تتغير فيها النية الخفية مرة واحدة على الأقل (مثلاً: من استهانة بالمحقق → إلى حذر → إلى محاولة رشوة مبطّنة).
-- راجع السطر النهائي بصوت عالٍ؛ إذا فُهم بالكامل بدون سياق المشهد، فالنص الباطني فيه صفر.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* «أنا لا أريدك أن تفتش مكتبي لأنني أخفي شيئاً سيجلب لي المتاعب، لذا من فضلك غادر الآن!»
-  - *English Slop:* "I don't want you searching my desk because I'm hiding something incriminating, so please leave now."
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:* «قهوتك بردت يا حضرة المحقق... وحرام نضيّع وقتك على فواتير مقاولين. الباب على يمينك، والجو برّا رايق.» *(النية الخفية: أغلق الملف واخرج قبل أن تلاحظ ختم الميناء تحت كوب القهوة).*
-  - *English Craft:* "Your coffee's gone cold, Detective. Hate to waste your evening on plumbing invoices. Door's on your right."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يشرح **Jon Ingold** (مصمّم *Overboard!*) في محاضرته [Sparkling Dialogue Masterclass](https://www.youtube.com/watch?v=_vRfNtvFVRo&t=900) كيف تُبنى مشاهد التحقيق عبر عمود ثابت للنص الباطني يوجّه صراع القوة تحت السطور، مستشهداً بتحليل حوار *Blade Runner*، وترى أثر ذلك في *Overboard!* حيث تخفي البطلة جريمتها خلف مجاملات الصباح الأرستقراطية، وهي لعبة يصفها إنغولد في [Overboard! عبر Game Developer](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) بأنها كوميديا تظلّ فيها متأخراً خطوة وتحاول اللحاق.
-- يعرض فريق *Hades* في [محاضرة GDC عن حواره، الدقيقة 35](https://www.youtube.com/watch?v=m5KJSAj4afg&t=2100) جدول التسجيل الذي يستعمله منذ *Bastion*: لكل سطر عمود سياق، وعمود يقول ما الذي تقصده الشخصية فعلاً، لأن المخرج الصوتي يسجّل غالباً دون الكاتب.
-- في *Lacuna* يدور حديث المحقق مع زميله والمصادر السياسية حول «قواعد العمل والواجب» بينما النية الحقيقية في كل سطر هي اختبار الولاء وتجنّب التورّط في حرب أهلية وشيكة. ويقول فريقها في [مدوّنة التطوير](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) إن كل حوار فيها لا يُسمع إلا مرة واحدة.
-
-### 5. تطبيقها في الإنتاج
-أضف عموداً باسم `hidden_intent` داخل جدول الحوارات (CSV / Ink comments / Articy custom property) يُكتب ويُراجع قبل كتابة عمود `line_ar` و`line_en`. في Godot أو محرك التوطين، مرّر `hidden_intent` كملاحظة إلزامية للمترجم والممثل الصوتي حتى لا يُقرأ السطر المهذب بنبرة ودودة ساذجة تفقد التهديد الكامن تحته.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا حوّلت كل سطر في اللعبة — بما في ذلك تعليمات الواجهة أو شهادة طفل مذعور أو ورقة قضية — إلى ألغاز رمزية غامضة، سيتعب اللاعب من فك الشيفرة المستمر ويشعر بالتصنّع. النص الباطني يزدهر حين يكون لدى المتكلم *سبب إنساني ملموس* للإخفاء (خوف، كبرياء، مصلحة، ذنب)، لا لمجرد التظاهر بالعمق.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمكن تلخيص «ما تقصده الشخصية حقاً» بجملة مختلفة تماماً عن «ما نطقت به حرفياً» في 70% على الأقل من سطور هذا الاستجواب؟
-> **شرط الرفض:** إذا استطعت لصق النص الحرفي في خانة «النية الخفية» دون تغيير المعنى، أو إذا أخبرت الشخصية اللاعب بنواياها صراحةً، فالمشهد ميت ويجب إعادة كتابته من جدول النص الباطني.
-
----
-
-## 02. تحريم الإجابة المباشرة أو تصريح الشخصية بمشاعرها (Never Answer Straight, Never State Emotions)
-
-### 1. الجوهر البشري
-البشر تحت الضغط نادراً ما يجيبون بـ «نعم» أو «لا» نظيفة، وأندر من ذلك أن يعلنوا حالتهم النفسية كبطاقة تعريف («أنا غاضب جداً!»). حين تسأل مشتبهاً «أين كنت منتصف الليل؟» فيرد عليك «ومن الذي أعطاك هذا الوقت أصلاً؟»، أنت لا تحصل فقط على مراوغة؛ بل تشعر بنبض إنسان حيّ يدافع عن نفسه. التصريح المباشر بالمشاعر هو التوقيع الأول للكتابة الآلية الرديئة، لأنه يسرق من اللاعب متعة قراءة الإشارات النفسية بنفسه.
-
-### 2. التنفيذ العملي
-- طبّق قاعدة **«الإجابة المائلة» (Oblique Response)**: في كل 4 أسئلة تحقيق، يجب أن تنحرف 3 إجابات على الأقل عبر واحدة من 5 استراتيجيات: سؤال مضاد، تصحيح تفصيل تافه، إنكار مبالغ فيه، تحويل اللوم، أو التظاهر بعدم الفهم.
-- احظر قائمة كلمات «التصريح العاطفي الخام» من أفواه الشخصيات: `أشعر بالغضب`، `أنا خائف جداً`، `هذا يحزنني`، `أنا متوتر`، `أثق بك تماماً` — واستبدلها بسلوك جسدي أو تفصيل حسي أو قفزة في الموضوع.
-- عندما تُجبر الشخصية على إعطاء حقيقة مباشرة، اجعلها تلقيها بصيغة دفاعية أو مشروطة («لو قصدك مكتب الحسابات... ما طبيته من الثلاثاء»).
-- قِس الفارق بين السؤال والجواب؛ كلما كان الجواب مستقيماً كاستمارة حكومية، خنقت الإحساس بالتحقيق الحيّ.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* «أنا أشعر بالغضب الشديد الآن لأنك تتهمني بالكذب! لقد كنت في المنزل الساعة العاشرة وكنت خائفاً للغاية.»
-  - *English Slop:* "I feel extremely angry right now because you are accusing me of lying! I was at home at ten o'clock and I was very scared."
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:* «اتهام حلو... سجّلته عندك ولا لسه؟ العاشرة بالضبط كانت سيارتي واقفة قدام بيتي، اسأل البواب لو فاضي تضيع ليلتك.» *(الغضب والخوف يقطران من اللهجة الدفاعية والقفزة للبواب دون ذكر كلمة غضب أو خوف).*
-  - *English Craft:* "Nice theory. Writing that down, or just rehearsing? Ten o'clock my car was out front—go bother the night guard if you've got hours to burn."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Her Story* لا تصرّح البطلة أبداً بأنها تغار أو تكذب أو تنهار؛ بل تبتسم بتكلف، وترشف الشاي عند الأسئلة الحساسة، وتجيب على أسئلة المحقق غير المسموع بلفات جانبية تجعل اللاعب يعيد تشغيل المقطع لالتقاط الكذبة من التواء الإجابة. ويصفها [مقال The Guardian حول سردها غير الخطي](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) بأنها شديدة الذكاء، لا تقول الحقيقة كاملة، وحافلة بالعادات الجسدية.
-- يضع **Hasson** في [Story Design Tips: 10 Dialogue Don'ts](https://www.gamedeveloper.com/design/story-design-tips-10-dialogue-don-ts) منع «الإجابات الروبوتية المباشرة» و«إعلان المشاعر» على رأس ما ينقذ حوار الألعاب، ويؤكد [مقال Monte Cook عن Subtext in Game Writing](https://montecook.substack.com/p/subtext-in-game-writing) أن استبدال التصريح العاطفي بسلوك مائل يجعل اللاعب مشاركاً نشطاً في التأويل، وهو ما تتقنه *Disco Elysium* حين يخفي الضابط كيم كيتسوراغي خيبته خلف تعديل نظارته وتدوين ملاحظة مقتضبة.
-
-### 5. تطبيقها في الإنتاج
-أنشئ ملف تدقيق نصي بسيط (`lint_dialogue.py` أو بحث Regex في المحرر) يلتقط في المسودات العربية عبارات مثل `أشعر بـ`، `أنا غاضب`، `أنا خائف`، `أنا حزين`، `الحقيقة هي أنني`، ويعلّمها كتحذيرات تحريرية (`Lint Warning`). في شجرة الحوار، اربط كل رد مراوغ بحالة نفسية (`evasion_tag`) تقود تعبير الوجه في البورتريه أو حركة اليد على المكتب بدل كتابة الشعور في النص.
+# Noir detective: dialogue
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Write the hidden intent before the line](#01-write-the-hidden-intent-before-the-line) | You are about to write the first line of any interrogation or phone call. |
+| 02 | [Bend the answer and never name the feeling](#02-bend-the-answer-and-never-name-the-feeling) | Witness replies sound mechanical or explain their own emotions. |
+| 03 | [Let the detective's inner voices disagree](#03-let-the-detectives-inner-voices-disagree) | You are designing the detective's monologue or a system of psychological skills. |
+| 04 | [Have characters notice small things the player did](#04-have-characters-notice-small-things-the-player-did) | Your dialogue feels like "take the quest and go." |
+| 05 | [Give each speaker a class and a trade](#05-give-each-speaker-a-class-and-a-trade) | Every character talks in the same neutral, polished style. |
+| 06 | [Shorten the suspect's sentences as evidence lands](#06-shorten-the-suspects-sentences-as-evidence-lands) | You are building the escalation of a confrontation and breaking a suspect's alibi. |
+| 07 | [Let powerful people threaten politely](#07-let-powerful-people-threaten-politely) | You are writing bosses, judges, or corrupt officials. |
+| 08 | [Turn the player's own words against them](#08-turn-the-players-own-words-against-them) | You are designing lying options or an investigation that remembers. |
+| 09 | [Build each interview around one pivotal clue](#09-build-each-interview-around-one-pivotal-clue) | You are trimming flabby investigation scenes and cutting filler. |
+| 10 | [Give each witness verbal armor that cracks once](#10-give-each-witness-verbal-armor-that-cracks-once) | You are designing evasive witnesses who hide a trauma or guilt. |
+| 11 | [Give the liar one detail too many](#11-give-the-liar-one-detail-too-many) | You are planting a gap inside a testimony that looks solid. |
+| 12 | [Make skipping a conversation cost something](#12-make-skipping-a-conversation-cost-something) | You notice that players press skip and lose nothing. |
+| 13 | [Recognize every speaker with the name tag hidden](#13-recognize-every-speaker-with-the-name-tag-hidden) | You are reviewing the script and checking that characters sound different. |
+| 14 | [Draw the slip out by pressing](#14-draw-the-slip-out-by-pressing) | You are building a mechanic for pressing witnesses and repeating questions. |
+| 15 | [Break the gloom with dry humor](#15-break-the-gloom-with-dry-humor) | The noir mood turns suffocating or its darkness becomes a cliché. |
+| 16 | [Let key conversations play only once](#16-let-key-conversations-play-only-once) | You are deciding whether a dialogue tree repeats or gets used up. |
+| 17 | [Contrast cold documents with raw speech](#17-contrast-cold-documents-with-raw-speech) | You are combining office files, letters, and spoken testimony. |
+| 18 | [Write silence and cut-offs as lines](#18-write-silence-and-cut-offs-as-lines) | You are directing dialogue timing, ellipses, and interruptions. |
+| 19 | [Build lies out of mostly true statements](#19-build-lies-out-of-mostly-true-statements) | You are writing red herrings and testimony for clever suspects. |
+| 20 | [Cut interrogation dialogue to a quarter](#20-cut-interrogation-dialogue-to-a-quarter) | You are doing the final edit to shorten and sharpen the text. |
+| 21 | [Let the culprit's lie absorb each proof](#21-let-the-culprits-lie-absorb-each-proof) | You are writing a multi-stage confrontation with a clever opponent. |
+| 22 | [Keep frozen memories to three lines of dialogue](#22-keep-frozen-memories-to-three-lines-of-dialogue) | You are writing short audio clips that precede or document the crime. |
+| 23 | [Slip history into passing complaints](#23-slip-history-into-passing-complaints) | You need to convey the city's history and politics without lectures. |
+| 24 | [Offer embarrassing and reckless dialogue choices](#24-offer-embarrassing-and-reckless-dialogue-choices) | You are designing player options and the hero feels sterilized. |
+| 25 | [Fit the line to the length of the walk](#25-fit-the-line-to-the-length-of-the-walk) | You are tying dialogue to player movement or to document checks at the desk. |
+| 26 | [Write Arabic files formally and Arabic speech naturally](#26-write-arabic-files-formally-and-arabic-speech-naturally) | You are choosing the level of Arabic for the desk and for interrogations. |
+| 27 | [Hide the culprit's gender in Arabic grammar](#27-hide-the-culprits-gender-in-arabic-grammar) | You are writing or localizing a mystery whose unknown person's gender must stay hidden. |
+| 28 | [Rebuild wordplay clues for Arabic players](#28-rebuild-wordplay-clues-for-arabic-players) | A puzzle depends on a pun, an acronym, or a proverb. |
+| 29 | [Show power shifts through Arabic forms of address](#29-show-power-shifts-through-arabic-forms-of-address) | You are tuning respect, condescension, and rudeness in Arabic. |
+| 30 | [Design deduction sentences in Arabic from the start](#30-design-deduction-sentences-in-arabic-from-the-start) | You are building an Arabic deduction board or assembling clue sentences in code. |
+
+## 01. Write the hidden intent before the line
+
+**Use when:** you are about to write the first line of any interrogation or phone call.
+
+### 1. Human core
+Nobody in a noir interview room talks to inform you. They talk to survive, to buy time, or to find out how much you already know. Players feel the gap between the polite surface and the nervous purpose before they can explain it, and that gap can carry a five-line scene. When the words match the purpose, the witness turns into an encyclopedia page.
+
+### 2. In practice
+- Before the scene, fill in a table with 3 columns: `what the witness knows or hides` | `what they want the detective to believe` | `the line they actually say`.
+- Keep the keywords of the hidden intent out of the third column. If the intent is "leave before you open the drawer," neither "leave" nor "drawer" may appear in the line.
+- Cut every interview into 4 to 6 beats, and change the hidden intent at least once (contempt, then caution, then a veiled bribe).
+- Read the final line aloud. If it is fully clear without the scene around it, it has no subtext.
+
+### 3. Dead vs alive
+A contractor wants the detective gone before they notice the port stamp under the coffee cup.
+- **Dead:** "I don't want you searching my desk because I'm hiding something incriminating, so please leave now."
+- **Alive:** "Your coffee's gone cold, Detective. Hate to waste your evening on plumbing invoices. Door's on your right."
+
+### 4. In real games
+- Jon Ingold, designer of *Overboard!*, explains in his [Sparkling Dialogue: A Masterclass](https://www.youtube.com/watch?v=_vRfNtvFVRo&t=900) how a fixed subtext column steers the power struggle under an interrogation scene, using dialogue from *Blade Runner*. In *Overboard!* the heroine hides her crime behind upper-class morning pleasantries. Ingold describes the game [on Game Developer](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) as a comedy where you are always a step behind and trying to catch up.
+- The *Hades* team shows its recording sheet in [a GDC talk on its dialogue, at minute 35](https://www.youtube.com/watch?v=m5KJSAj4afg&t=2100). In use since *Bastion*, it gives each line a context column and a column for what the character means, because the voice director often records without the writer present.
+- In *Lacuna*, the detective's talks with his colleague and his political sources are about work rules and duty, while each line tests loyalty or avoids being pulled into a looming civil war. The team says in its [devlog](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) that every conversation can be heard only once.
+
+### 5. In production
+Add a `hidden_intent` column to the dialogue table (CSV, Ink comments, or an Articy custom property). Write and review it before `line_ar` and `line_en`. Pass it to translators and voice actors as a required note in Godot or your localization tool, so a polite threat is not read as friendliness.
+
+### 6. Limits
+If interface instructions, a terrified child's statement, and a case sheet all become riddles, players tire of decoding. Subtext needs a speaker with a concrete reason to hide something: fear, pride, profit, or guilt.
+
+### 7. Taste test
+> **Ask:** In at least 70% of the lines in this interrogation, can you sum up what the character means in a sentence completely different from what they say?
+>
+> **Reject if:** the spoken line fits in the hidden intent column with no change of meaning, or a character tells the player their intentions outright. Rewrite the scene from the table.
+
+## 02. Bend the answer and never name the feeling
+
+**Use when:** witness replies sound mechanical or explain their own emotions.
+
+### 1. Human core
+People under pressure rarely give a clean yes or no, and they almost never announce their mood. Ask a suspect where they were at midnight and get "Who gave you midnight?" back, and you have met someone defending themselves. A stated emotion takes away the player's job, which is reading the signs.
+
+### 2. In practice
+- Out of every 4 questions, at least 3 answers must bend in one of these 5 ways: a counter-question, a correction of a trivial detail, an oversized denial, shifted blame, or pretending not to understand.
+- Ban raw emotional statements from every mouth: `I feel angry`, `I'm so scared`, `this makes me sad`, `I'm nervous`, `I trust you completely`. Replace them with a physical action, a sensory detail, or a jump to another subject.
+- When a character has to give a straight fact, make it defensive or conditional: "If you mean the accounts office, I haven't set foot in there since Tuesday."
+- Compare each question with its answer. A reply that fits like a government form is too straight.
+
+### 3. Dead vs alive
+- **Dead:** "I feel extremely angry right now because you are accusing me of lying! I was at home at ten o'clock and I was very scared."
+- **Alive:** "Nice theory. You writing that down, or still rehearsing it? Ten o'clock, my car was out front. Go bother the doorman if you've got a night to burn." The anger and fear sit in the jump to the doorman.
+
+### 4. In real games
+- In *Her Story* the woman never says that she is jealous, lying, or falling apart. She forces a smile, sips tea at sensitive questions, and answers the unheard detective sideways, so players replay a clip to catch the lie in the detour. [The Guardian's piece on its nonlinear storytelling](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) describes her as very intelligent, never telling the whole truth, and full of physical habits.
+- Hasson's [Story Design Tips: 10 Dialogue Don'ts](https://www.gamedeveloper.com/design/story-design-tips-10-dialogue-don-ts) puts avoiding direct, robotic answers and announced feelings at the top of what saves game dialogue. [Monte Cook's article on subtext in game writing](https://montecook.substack.com/p/subtext-in-game-writing) argues that swapping a stated emotion for oblique behavior makes the player an active interpreter. *Disco Elysium* does this when Kim Kitsuragi hides disappointment behind adjusting his glasses and writing a short note.
+
+### 5. In production
+Write a small checker (`lint_dialogue.py`, or a regex search in your editor) that flags drafts containing phrases like `I feel`, `I'm angry`, `I'm scared`, `I'm sad`, or `the truth is that I` as a `Lint Warning`. In the dialogue tree, give each evasive reply an `evasion_tag` that drives the portrait's expression or a hand movement on the desk.
+
+### 6. Limits
+Endless evasion with nothing to hold frustrates players quickly. Even a bent answer must drop a small bone or a concrete contradiction in time. A late confession sometimes deserves one bare, direct line after hours of circling.
+
+### 7. Taste test
+> **Ask:** If you delete every emotion word from the draft, does the reader still sense the anger, fear, and guilt from the way the character dodges?
+>
+> **Reject if:** any character declares a feeling in the form "I feel... because...", or answers three questions in a row literally, with no friction or defensiveness.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المراوغة المستمرة بلا أي معلومة قابلة للإمساك تتحول بسرعة إلى إحباط قاتل يشعر فيه اللاعب أنه يضرب الهواء. حتى الإجابة المائلة يجب أن تسقط «عظمة صغيرة» أو تناقضاً زمنياً ملموساً، كما أن الاعترافات المتأخرة بعد انهيار المشتبه به تستحق أحياناً سطراً عارياً ومباشراً يصفع اللاعب بصدقه بعد ساعات من اللف والدوران.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا حذفت أسماء المشاعر من مسودة الحوار بالكامل، هل لا يزال القارئ يحسّ بالغضب والخوف والذنب من طريقة مراوغة الشخصية وحدها؟
-> **شرط الرفض:** وجود أي شخصية تعلن شعورها بصيغة «أنا أشعر بـ... لأن...» أو تجيب على ثلاثة أسئلة متتالية بإجابات حرفية مطابقة للسؤال دون احتكاك أو دفاعية.
-
----
-
-## 03. تعدد الأصوات الداخلية كحوار درامي متصارع داخل ذهن المحقق (Polyphonic Internal Monologue as Active Dialogue)
-
-### 1. الجوهر البشري
-المحقق الحقيقي ليس عقلاً حاسوبياً محايداً يجمع البيانات بسلام؛ عقله ساحة معركة بين غريزة الشك، والتعب، والتعاطف الساذج، والأنا المتضخمة. حين يقرأ اللاعب مونولوجاً داخلياً من صوت واحد بارد («هذا الدليل مهم جداً، ربما يعني كذا»)، يشعر أن الكاتب يلقّنه الحل. أما حين تنقسم أفكار البطل إلى أصوات متشاكسة يقاطع بعضها بعضاً — أحدها يحذّره والآخر يجرّه للتهور — يصبح التفكير نفسه حواراً مسرحياً حيّاً وموثوقيته نفسها جزءاً من اللغز.
-
-### 2. التنفيذ العملي
-- إن كنت تبني نظاماً ذا أصوات داخلية (أو حتى مفكرة ذهنية مزدوجة)، حدّد **3 إلى 6 أصوات** متمايزة الأجندة على الأقل (مثلاً: المنطق البارد، الحدس المرتاب، الإرهاق الجسدي، النزعة الأخلاقية) بدلاً من راوٍ واحد معقّم.
-- اعطِ كل صوت داخلي **خطيئة مفضّلة (Cognitive Bias)**: صوت المنطق يستهين بالعاطفة فيخطئ الدافع، وصوت الحدس يرى مؤامرات حتى في كوب شاي بريء؛ هكذا لا يعود الصوت الداخلي «غشّاً مجانياً» يخبرك بالحقيقة دوماً.
-- اجعل الصوتين يتصادمان داخل نفس المشهد في **سطرين متتابعين (10–18 كلمة لكل صوت)** قبل أن يختار اللاعب رده على الشاهد.
-- اربط مقاطعة الأصوات بعتبة حالة حقيقية (مستوى الإرهاق، وجود دليل سابق، أو اختيار أخلاقي اتخذه اللاعب).
+## 03. Let the detective's inner voices disagree
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* *(صوت المحقق الداخلي):* «همم، يبدو أنه يكذب لأن يده ترتجف. يجب أن أضغط عليه أكثر لأكتشف الحقيقة الكاملة.»
-  - *English Slop:* *(Internal Thought):* "Hmm, he seems to be lying because his hand is shaking. I should press him harder to uncover the full truth."
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:*
-    - **[الشك الميداني]:** «يده ترجف على الولّاعة. كذاب. اسلخه بالسؤال الثاني فوراً.»
-    - **[التعب المهني]:** «أو يمكن آخر وجبة أكلها كانت أمس زيك تماماً. لا تخسر الشاهد الوحيد عشان تعمل فيها بطل.»
-  - *English Craft:*
-    - **[STREET PARANOIA]:** "Hand's shaking on the lighter. He's lying. Gut him with the next question."
-    - **[BURNOUT]:** "Or he hasn't eaten since Tuesday, just like you. Don't burn your only witness playing tough."
+**Use when:** you are designing the detective's monologue or a system of psychological skills.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- قسّم الاستوديو ذهن المحقق إلى **24 مهارة** تعمل كشخصيات مستقلة تماماً لها نزوات وصراعات، تتدخل في الحوار تلقائياً عبر فحوصات كامنة (`Passive Checks`) فتدفع اللاعب أحياناً نحو استنتاج عبقري وأحياناً نحو كارثة اجتماعية مضحكة. ويذكر كتّابها في [Articy Showcase لـ Disco Elysium](https://www.articy.com/en/showcase/disco-elysium/) أن أي صوت جديد لمهارة كان يجب أن ينعكس في كل حوار.
-- تحوّل «السلطة» (`Authority`) أو «الدراما» (`Drama`) إلى رفاق غير موثوقين داخل الرأس ألغى حاجة اللعبة للراوي التعليمي التقليدي، وجعل حتى فحص جثة أو سؤال نادل حواراً جماعياً مشحوناً بالتوتر. وصاحب مقال [Disco Elysium Is Blowing My Mind](https://fanfare.pub/disco-elysium-is-blowing-my-mind-301aec682891) يضع كتابتها وأداءها فوق كل ما يخرج من Netflix.
+### 1. Human core
+A tired investigator is suspicious, sympathetic, and vain at the same moment. One cool inner voice saying "this clue is important" sounds like the writer feeding the player the solution. Split those thoughts into voices that interrupt each other, one urging caution and one pulling toward recklessness, and the detective's own reliability becomes part of the puzzle.
 
-### 5. تطبيقها في الإنتاج
-لا تحاول تقليد 24 صوتاً في مشروع إندي صغير؛ **3 إلى 4 أصوات مصممة بحدّة** تكفي وتفوق 20 صوتاً مكرراً. مثّلها في Godot كمصفوفة `VoiceProfile` تحمل لون اسم، نغمة SFX مميزة عند الظهور، وعتبة تفعيل (`threshold`) مربوطة بمتغيرات اللاعب، واجعل «تدخل الصوت الداخلي» يضخّ خياراً حوارياً إضافياً غير آمن بجانب الخيارات القياسية.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-حين تقاطع الأصوات الداخلية كل سطرين في مشهد استجواب متوتر، ينكسر إيقاع الشاهد ويغرق اللاعب في قراءة ثرثرة ذهنية تسرق الأضواء من الجريمة. اجعل المقاطعة الداخلية نادرة وحاسمة (مرة أو مرتين في المحادثة)، ولا تجعلها أبداً تحل اللغز نيابة عن اللاعب فتتحول إلى «رؤية محقق» مقنّعة بنص أدبي.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمكن لصوتين داخل عقل المحقق أن يختلفا على تفسير نفس الدليل فيقف اللاعب حائراً ومجبراً على اختيار من يصدّق؟
-> **شرط الرفض:** أن يكون المونولوج الداخلي صوتاً واحداً حكيماً يخبر اللاعب باستمرار «هذا مريب، افحص هذا، إنه يكذب» كمرشد تعليمي مقنّع.
-
----
-
-## 04. الاستغناء عن الحوار النفعي لصالح الميكرو-تفاعلية الحيّة (Non-Transactional Micro-Reactive Dialogue)
-
-### 1. الجوهر البشري
-اللاعب المخضرم يشمّ رائحة «الحوار النفعي» من أول ثلاث كلمات: شخصية تقف كآلة بيع تنتظر أن تضغط خيار «أخبرني عن الضحية» لتسقط لك الدليل ثم تعود للصمت. ما يحيي عالم النوار فعلاً هو اللحظة التي يعلّق فيها سائق التاكسي على بقعة الحبر فوق كمّك، أو يتذكر فيها الحانوتي أنك رفضت سيجارته أمس، أو يسألك الكاتب الإداري بسخرية عن سبب عودتك لنفس الدرج ثلاث مرات. هذه اللمسات التي لا تمنحك «نقاط خبرة» ولا «مفتاحاً» هي التي تقنع عقلك أن المدينة تراقبك وتتذكرك.
-
-### 2. التنفيذ العملي
-- تتبّع **10–15 متغيراً صغيراً لسلوك اللاعب (`Micro-Flags`)** لا علاقة لها مباشرة بحل الجريمة (مثل: هل يدخن؟ هل يعتذر كثيراً؟ هل يفتش قمامة الآخرين أمامهم؟ هل يقبل الرشوة التافهة؟ كم مرة كرر السؤال؟).
-- أدرج **ردّاً ميكرو-تفاعلياً واحداً على الأقل** في كل مشهد استجواب يلتقط واحداً من هذه المتغيرات داخل جملة عابرة (6–14 كلمة) قبل الدخول في صلب القضية.
-- امنع بنية «قائمة الأسئلة البلاستيكية» التي تفتح 5 مواضيع متساوية الوزن وتُغلقها بعلامة صح؛ اربط الأسئلة بتطور العلاقة ومزاج المتحدث.
-- كافئ فضول اللاعب بأسطر «غير نفعية» تكشف نفسية الشاهد أو سخف البيروقراطية دون أن تكون مرتبطة بمهمة فرعية.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* «مرحباً أيها المحقق. هل لديك أسئلة حول قضية الميناء؟ اختر أحد المواضيع التالية: [1] الضحية [2] السلاح [3] الخروج.»
-  - *English Slop:* "Hello, Detective. Do you have questions about the harbor case? Please select a topic: [1] The Victim [2] The Weapon [3] Leave."
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:* «رجعت ثاني... ولسه لابس المعطف المبلول نفسه. لو جاي تسأل عن الرصيف الرابع، عالأقل لا تنقّط موية على دفتر الجرد. إيش عندك؟» *(تتبع متغير `player_soaked_coat` + `visited_clerk_twice`).*
-  - *English Craft:* "Back again—and still in that soaked coat. If it's Pier Four, fine, just stop dripping on my ledger. What do you want?"
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يشرح الكاتب **Justin Keenan** في مقاله المرجعي [Understanding the 'Meaningless', Micro-Reactive, and Marvellous Writing of Disco Elysium](https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-) كيف تخلّت *Disco Elysium* عمداً عن الحوار النفعي التقليدي (`Transactional Dialogue`)، وبنت ما يقدّره بالآلاف من لحظات التفاعل مع أتفَه قرارات اللاعب (كأن تحلق لحيتك فيتغير رد كيم حين تُذكر) فتتحول المدينة إلى مرآة ساخرة لشخصيته.
-- ومثاله صاحب محل الرهن Roy: تحفر في ماضيه فتجده شارك يوماً في تنظيف كارثة نفايات نووية، وله آراء غريبة في الموسيقى والمهلوسات؛ لا علاقة لذلك بالقضية لكنه يجعله إنساناً ذا ثقل لا عمود إرشاد.
-
-### 5. تطبيقها في الإنتاج
-لا تبنِ فروعاً كاملة لكل تفصيل صغير وإلا انفجر النطاق؛ استخدم **سطور حقن شرطية (`Inline Reactive Snippets`)** داخل Ink أو Godot Dialogue Manager تُبدّل الجملة الافتتاحية أو الملاحظة الجانبية فقط (`{flag_drank_coffee: ريحة قهوة المخفر سبقتك.}`). 30 سطر حقن ذكي موزعة على اللعبة أرخص إنتاجياً بعشر مرات من فرعين سرديين كاملين، وتأثيرها النفسي مضاعف.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تكدست الثرثرة غير النفعية في وقت يلهث فيه اللاعب وراء تناقض محدد أو مؤقت زمني ضاغط (مثل مكتب مزدحم في *Papers, Please*)، ستتحول الميكرو-تفاعلية إلى تشويش مستفز. ضعها في «لحظات التنفس» والمداخل والافتتاحيات، وأبقِ قلب المواجهة المنطقية حاداً ونظيفاً.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل لاحظت أي شخصية في آخر 3 مشاهد حوارية تفصيلاً صغيراً فعله اللاعب سابقاً لم يكن شرطاً مباشراً لحل اللغز؟
-> **شرط الرفض:** أن تعمل شخصيات اللعبة كقائمة أسئلة وأجوبة ثابتة (`Topic Menu Bot`) تعيد نفس الترحيب البارد مهما فعل اللاعب أو ارتدى أو كذب قبلها بدقيقتين.
-
----
-
-## 05. تدمير أسلوب الكتابة الآلي المسطّح عبر انحياز لغوي طبقي ومهني (Anti-AI Voice Specificity Through Class & Jargon)
-
-### 1. الجوهر البشري
-أسرع ما يفضح «كتابة الذكاء الاصطناعي» في ألعاب التحقيق هو «صوت المذيع المصقول المحايد»: الحمال، والقاضي، واللص، والممرضة المنهكة يتحدثون جميعاً بنفس البنية النحوية المتوازنة ونفس المفردات الوسطية الخالية من الندوب. في الواقع — وفي أدب النوار تحديداً — اللغة ليست وعاءً محايداً؛ إنها بطاقة الطبقة والمهنة والتعب. عامل الميناء يقيس العالم بالساعات والورديات والأجور المقطوعة، والمحامي يقيسه بالمسؤولية والإخلاء، والطبيب الشرعي يقيسه بالأنسجة والبرودة. حين تتسرب مهنة الشخص وتحيزه الاقتصادي إلى تشبيهاته وعصبيته، ينبض النص بدم حقيقي.
-
-### 2. التنفيذ العملي
-- أنشئ لكل شخصية رئيسية **بطاقة «بصمة صوتية» من 5 بنود** قبل كتابة أي سطر لها:
-  1. **الطبقة والضغط الاقتصادي** (خائف من الفصل؟ وارث متعجرف؟ مهاجر حذر؟).
-  2. **قاموس مهني من 6–10 كلمات** تتسرب لاشعورياً إلى حديثه العادي (مثلاً محاسب يقول: «الرصيد ما يقفل»، «فيها عجز»، «تسوية»).
-  3. **طول الجملة المعتاد** (متقطع سريع؟ جمل مركبة متعالية؟).
-  4. **انحيازه الأعمى** (يكره الشرطة؟ يحتقر الفقراء؟ يقدّس اللوائح؟).
-  5. **مفردة محظورة عليه** (مثلاً عامل الشحن لا يقول «يؤسفني إزعاجك يا سيدي»، والقاضي لا يقول «بصراحة خربت الدنيا»).
-- أجرِ تمرير تحرير خاصاً («جولة التوسيع الطبقي») تحذف فيه العبارات الفضفاضة المصقولة (`في الواقع`، `من المهم أن نفهم`، `بكل صراحة`) وتستبدلها بتعبير نابع من مهنة المتحدث.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً (عامل شحن منهك):* «بصراحة يا حضرة المحقق، الوضع الاقتصادي هنا صعب للغاية والمدير لا يعاملنا بعدالة، مما يسبب لي الكثير من التوتر النفسي.»
-  - *English Slop (Exhausted Dockworker):* "Honestly, Detective, the economic situation here is very difficult and the manager treats us unfairly, which causes me a lot of stress."
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ (نفس العامل):* «اثناعشر ساعة على الرافعة وبآخر الشهر يخصم حق القفازات؟ خله يشتكي للمخفر إن فيه صندوق ناقص... ما همّني.» *(إيقاع مهني جاف، تفاصيل أجر وقفازات، انحياز طبقي صريح بلا خطابة).*
-  - *English Craft:* "Twelve hours on the crane and he docks us for gloves? Let him cry to the precinct over one missing crate—see if I lose sleep."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- شخصيات *Revachol* تكتسب صدقها لأن كل فرد يتكلم من جرح تاريخي وموقعه الطبقي؛ خطاب النقابيين يختلف جذرياً في قاموسه وبنيته عن خطاب المليونيرة المتغربة أو المرتزق المنهار. وتقول **Helen Hindpere** في [Platypus Review](https://platypus1917.org/2025/02/01/forward-looking-return-an-interview-with-disco-elysium-writer-helen-hindpere/) إن الفريق أراد لمس شعور الهزيمة بعد حلم فشل، وبحسب تحليل [Game Developer لكتابة Disco Elysium](https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-) دفع الاستوديو كل شريحة حوار لتكون خاصة وغريبة ووفية لصاحبها.
-- وفي *Pentiment* يتعاضد الأسلوب اللغوي الطبقي (لاتينية الرهبان مقابل كلام الفلاحين المقتضب وخطاب الحرفيين) مع شكل الخط نفسه ليحس اللاعب بالهوة الطبقية قبل أن يقرأ جملة كاملة. ويشرح [تقرير Game Developer عن الخطوط الديناميكية](https://www.gamedeveloper.com/design/pentiment-director-explains-how-going-all-in-on-fonts-helped-elevate-the-medieval-detective-rpg-) أن الفريق صمّم ستة خطوط تعكس اختلاف الطبقات والرؤى.
-
-### 5. تطبيقها في الإنتاج
-أرفق «بطاقة البصمة الصوتية» في ملف التصميم (`character_voices.md`) ومرّرها كمرجع إلزامي لأي كاتب أو مترجم يعمل على اللعبة. إذا كنت تستخدم نظام بطاقات حوار، أضف صفة `lexicon_hint` لكل متحدث بحيث تُراجع جميع سطوره دفعة واحدة (بتصفية الجدول حسب `speaker_id`) لا مشهدًا بمشهد؛ التصفية حسب المتحدث تكشف فوراً التماثل الآلي بين الأصوات.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المبالغة في حشو المصطلحات المهنية أو الكاريكاتير الطبقي تحوّل الشخصية إلى نكتة ساذجة (طبيب يدخل مصطلحاً تشريحياً في كل جملة، أو بحّار يصرخ «يا قرصان!»). يكفي **لمسة مهنية واحدة كل 3–4 سطور**؛ القوة في «طريقة رؤية العالم» لا في استعراض القاموس.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أخذت سطراً من شاهد غني وأعطيته لحارس أمن فقير في نفس القضية، هل يبدو السطر غريباً ومفضوحاً فوراً؟
-> **شرط الرفض:** أن تتمكن من تبديل سطور نصف شخصيات اللعبة بين بعضها دون أن يلاحظ القارئ اختلالاً في القاموس أو النبرة أو الطبقة.
-
----
-
-## 06. اختصار الجمل التدريجي مع تصاعد محاصرة المتهم (Shrinking Sentence Cadence Under Interrogation Pressure)
-
-### 1. الجوهر البشري
-حين يكون المتهم واثقاً وممسكاً بزمام الكذبة، يتكلم بجمل طويلة مرتاحة ومزخرفة، بل ويبتسم وهو يضيف حكايات جانبية. لكن مع كل دليل يُوضع فوق المكتب، يضيق نفسه، ويبدأ عقله بحساب المخارج بدل تنميق الكلام؛ فتتقلص جمله إلى شظايا لاهثة ومبتورة. هذا التدرج الإيقاعي يخلق شعوراً جسدياً مذهلاً بالانتصار لدى اللاعب: أنت *تسمع* دفاعات خصمك تتكسر في طول سطوره قبل أن يعترف بكلمة واحدة.
-
-### 2. التنفيذ العملي
-- صمّم كل استجواب كبير وفق **منحنى إيقاع ثلاثي الأطوار**:
-  - **الطور 1 (الثقة والسيطرة):** جمل من **14–22 كلمة**، جمل مركبة، تعليقات جانبية مهذبة أو متعالية.
-  - **الطور 2 (التصدّع وإعادة الحساب):** جمل من **7–12 كلمة**، أسئلة مضادة سريعة، وتصحيح متوتر لتفاصيل صغيرة.
-  - **الطور 3 (المحاصرة والانكسار):** جمل من **2–6 كلمات**، شظايا، تكرار لفظي، أو صمت متبوع بانفجار قصير.
-- زامن تقلّص الجمل مع **سرعة ظهور النص (`typewriter speed`)** أو فواصل صوتية أقصر ونبض موسيقي مشدود، حتى يطابق الإيقاع البصري الإيقاع اللغوي.
-- احذر أن تنهار الجمل فجأة في السطر الثاني؛ التدرّج عبر 3 ضربات أدلة هو ما يبني اللذة الدرامية.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً (بعد كشف التناقض الثالث):* «أوه لا! يبدو أنني وقعت في الفخ الآن ولم أعد أستطيع الاستمرار في إنكار أنني كنت في المخزن ليلة الجريمة!»
-  - *English Slop:* "Oh no! It appears I have fallen into your trap now and can no longer keep denying that I was at the warehouse on the night of the crime!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:*
-    - *(بداية الاستجواب):* «يا أستاذ، أنا راجل لي عشرين سنة في السوق، ما أضيّع سمعتي عشان فاتورة شحن تافهة.»
-    - *(بعد الدليل الثاني):* «توقيعي؟ مستحيل... الورق يمر على ثلاث مكاتب قبلي.»
-    - *(لحظة الحصار):* «لا. ما دخلت. قلت لك... القفل كان مكسور أصلاً.»
-  - *English Craft:*
-    - *(Opening):* "Twenty years in this trade, Inspector—I don't risk my name over a single manifest."
-    - *(Evidence 2):* "My signature? Impossible. Three desks stamp those before me."
-    - *(Cornered):* "No. I wasn't there. The lock—it was already broken."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في سلسلة *Ace Attorney* تعتمد ذروة الاستجواب على تحوّل الشاهد من خطب استعراضية واثقة إلى صرخات قصيرة متقطعة متزامنة مع تغير تعابيره المبالغ فيها، مما يصنع إيقاعاً مسرحياً يشعر معه اللاعب أنه يخنق الكذبة خطوة بخطوة. ويذكر **Shu Takumi** وفريقه في [أرشيف حوارات Gyakuten Saiban Library](https://gyakutensaibanlibrary.blogspot.com/2017/02/drunkard-takumi-shu-x-final-boss-inaba.html) أن محكمة يكشف فيها محامٍ التناقضات كانت شبه محسومة قبل وجود أي قصة.
-- والمواجهات النفسية (`Logic Chess`) تستثمر تغيّر سرعة الرد وإيقاع كلام الخصم تحت الضغط كإشارة مقروءة مباشرة يبني عليها اللاعب هجومه التالي. ويقول **Motohide Eshiro** في [Portraying Mitsurugi Reiji's Conflict](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) إن التحدي كان ألا تصير الآلية تجريباً لكل الخيارات.
-
-### 5. تطبيقها في الإنتاج
-أضف حقل `pressure_stage` (`1`, `2`, `3`) لبيانات كل سطر حواري في مشاهد الاستجواب، واربطه في Godot بمضاعِف خفيف لسرعة الطباعة (`cps_multiplier`) وتبديل البورتريه (`calm` → `sweat` → `cornered`) ومؤثر صوتي متصاعد التوتر. هكذا تتكامل الكتابة مع الإخراج دون كتابة كود مخصّص لكل سطر.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا انطبق هذا الإيقاع بصيغة ميكانيكية متماثلة على *كل* مشتبه به، سيصبح النمط متوقعاً. المشتبه السايكوباثي البارد مثلاً قد يفعل العكس تماماً — يزداد هدوؤه وطول جمله حين يُحاصر — لكن حتى ذلك الكسر للقاعدة لا يعمل إلا لأن القاعدة الأساسية محفورة في أذن اللاعب أولاً.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل ينخفض متوسط عدد كلمات المتهم بنسبة لا تقل عن 40–50% بين أول جولة استجواب ولحظة محاصرته بالدليل القاطع؟
-> **شرط الرفض:** أن يلقي المتهم المحاصر فقرة اعتراف طويلة متماسكة النحو والترتيب كأنه يقرأ بياناً صحفياً معداً مسبقاً.
-
----
-
-## 07. القوة الهادئة للسلطة: المدير المهذب أكثر رعباً من المهدِّد (Polite Authority Menace Over Cartoonish Threats)
-
-### 1. الجوهر البشري
-الشخصية التي تصرخ وتضرب الطاولة وتصيح «سأدمّرك أيها المحقق الغبي!» تبدو ضعيفة وكرتونية؛ الصراخ حيلة من فقد السيطرة. الرعب الحقيقي في عالم النوار والمكاتب البيروقراطية يأتي من الرجل ذي البدلة المكوية الذي يبتسم، يصحح لك رقم المادة القانونية بصوت خافت، ويسألك بلطف بالغ عن صحة ابنتك أو قرض شقتك. الأدب البارد يرسّخ في بطن اللاعب حقيقة مرعبة: هذا الخصم لا يحتاج لأن يغضب ليسحقك؛ توقيع واحد منه يكفي.
-
-### 2. التنفيذ العملي
-- امنع شخصيات السلطة العليا (رئيس القسم، القاضي الفاسد، رجل المخابرات، مدير الشركة) من الصراخ أو استخدام الشتائم أو علامات التعجب (`!`)؛ دع علامة الترقيم المفضلة لهم تكون النقطة الهادئة (`.`) والفاصلة المنقوطة.
-- استبدل التهديد الصريح بـ **«الاهتمام الإداري البارد»**: الحديث عن الميزانية، النقل إلى أرشيف ناءٍ، التأمين الطبي، أو «حماية سمعتك المهنية».
-- اجعل صاحب السلطة **يمدح عمل اللاعب أولاً** في أول جملة قبل أن يسحب البساط من تحت قدميه بهدوء في الجملة الثانية.
-- استخدم أسلوباً نظيفاً مرتّباً في مقابل فوضى المحقق وإرهاقه، فتتضاعف الهوة النفسية بينهما دون طلقة واحدة.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* «اسمعني جيداً أيها المحقق الأحمق! إذا لم تغلق هذه القضية فوراً فسأدمر حياتك المهنية وأجعلك تندم أشد الندم!»
-  - *English Slop:* "Listen to me closely, you foolish detective! If you don't close this case immediately, I will destroy your career and make you regret it!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:* «تقريرك ممتاز كالعادة، ومجهودك واضح. بس بيني وبينك... قسم الأرشيف في الجنوب محتاج ناس نشيطة مثلك، وسمعت إن مدرسة بنتك هنا قريبة ومريحة. نغلق الملف اليوم، تمام؟»
-  - *English Craft:* "Thorough report, as always. Though between us—the southern archive needs sharp people, and I'd hate for your daughter to switch schools mid-term. Let's sign this off today, shall we?"
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يحلّل **Jon Ingold** في محاضرته [Sparkling Dialogue Masterclass](https://www.youtube.com/watch?v=_vRfNtvFVRo&t=990) دخول تايريل في *Blade Runner*: راشيل تسيطر على المشهد كله، ثم تتراجع خطوة وتقف خلفه لحظة دخوله، فنفهم أنه الأقوى قبل أن يقول شيئاً مهماً. وخلاصته أن قوته تعفيه من التعبير عنها.
-- في *Papers, Please* ينبع الرعب البيروقراطي من برودة الآلة الإدارية؛ إيصال العقوبة (`Citation`) وملاحظات المشرف لا تصرخ بك أبداً، بل تخاطبك بأدب حكومي جاف يذكّرك أن أسرتك ستتجمد جوعاً إذا خالفت اللوائح. ويقول [Lucas Pope في Devlog 05](https://dukope.com/devlogs/papers-please/tig-05/) إن اللعبة بلا هذه الإيصالات الفورية «مكسورة وغير ممتعة».
-- وفي *Lacuna* تحمل محادثات الشخصيات السياسية الرفيعة هدوءاً متحضراً يفرض على المحقق خيارات أخلاقية ساحقة دون حاجة لأشرار كرتونيين يضحكون بشرّ. ويشرح فريقها في [مدونة التطوير على Game Developer](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) أن حواراتها تتفرع بقرارات اللاعب إلى عواقب تظهر لاحقاً.
-
-### 5. تطبيقها في الإنتاج
-أعطِ شخصيات السلطة **إيقاعاً بصرياً وصوتياً أبطأ قليلاً** (`typewriter speed` أقل بـ 10–15% مع نغمة صوتية منخفضة هادئة)، وامنع اهتزاز الشاشة (`screen shake`) أثناء كلامهم مهما كانت خطورة التهديد المبطن. الهدوء الإخراجي نفسه هو الذي يوقظ القشعريرة في جسد اللاعب.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كان *كل* مجرم وبلطجي في اللعبة يتكلم ببرود أرستقراطي، سيفقد أسلوب «السلطة المهذبة» هيبته ويتحول إلى كليشيه مكرر. احتفظ بهذه النبرة لمن يملك سلطة مؤسسية أو مالية حقيقية فقط، واجعل صغار المجرمين والمأجورين أكثر توتراً وفجاجة حتى يصنع التباين صدمته.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أزلت الموسيقى وصورة الشخصية، هل يبدو تهديد صاحب السلطة على الورق كـ «نصيحة لطيفة من مدير مهتم» ومع ذلك يقبض صدر القارئ؟
-> **شرط الرفض:** وجود علامات تعجب متكررة أو وعيد صريح («سأقتلك / سأدمرك / ستندم») في فم مسؤول كبير أو رئيس جهاز نافذ.
-
----
-
-## 08. استثمار كلام اللاعب السابق كسلاح يرتدّ عليه في التحقيق (Weaponizing the Player's Own Lies & Past Words)
-
-### 1. الجوهر البشري
-أقوى لحظة استيقاظ في أي لعبة تحقيق هي حين يبتسم لك شاهد هادئ ويقتبس *حرفياً* كذبة صغيرة أو تصريحاً متهوراً أطلقته قبل عشرين دقيقة في غرفة أخرى. فجأة يدرك اللاعب أن اختيارات الحوار ليست أزراراً تجميلية تختفي بعد الضغط عليها؛ كل كلمة يقولها تسجّل في ذاكرة العالم ويمكن أن تتحول إلى حبل مشنقة حول عنقه. هنا تتلاشى لامبالاة اللاعب ويبدأ في التفكير قبل كل جملة كأنها شهادة حقيقية تحت القسم.
-
-### 2. التنفيذ العملي
-- حدّد **3 إلى 5 «ادعاءات قابلة للتوثيق» (`Tracked Claims`)** في كل قضية (مثلاً: كيف قدمت نفسك؟ هل ادعيت أنك تعرف الضحية؟ ما الوقت الذي أخبرت به الشاهد الأول؟).
-- خزّن كل ادعاء كقيمة صريحة في حالة القضية (`claim_alibi_time`, `claim_identity`) بدلاً من مجرد رقم علاقة (`trust += 1`).
-- عندما يصطدم ادعاء اللاعب لاحقاً بدليل مادي أو بشهادة شخصية ثانية تحدثت مع الأولى، اجعل الشاهد **يقتبس عبارة اللاعب السابقة بوضوح** ثم يطلب تفسيراً.
-- امنح اللاعب مخرجاً تفاعلياً حياً بعد انكشاف تناقضه: إما الارتجال بكذبة أعمق (تفتح مخاطرة جديدة)، أو الاعتراف بالخطأ (يكلفه الثقة لكنه يغلق الفجوة).
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* *(اللاعب قال للسكرتيرة إنه قريب الضحية، ثم قال للمدير إنه محقق شرطة؛ المدير لا يلاحظ شيئاً):* «أهلاً بك أيها المحقق، كيف يمكنني مساعدتك في هذه القضية؟»
-  - *English Slop:* *(Player told the receptionist they're a cousin, then told the boss they're police; boss ignores it):* "Welcome, Detective. How can I help you with this case?"
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:* «محقق جنائي؟ غريبة... الاستقبال تحت اتصلت قبل دقيقتين تقول إن *ابن خالته* واقف على الباب. تحب نكمّل الكلام كشرطة، ولا كعائلة؟»
-  - *English Craft:* "Homicide? Funny—reception rang up two minutes ago saying his *cousin* was downstairs. Shall we talk as police, or as family?"
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يشرح **Jon Ingold** في مقابلته [How to Get Away with Murder in Overboard!](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) أن اللعبة تتتبّع ما تعرفه أنت وما تعرفه الشخصيات وتصدّقه، وأن الركاب يجتمعون في المشهد الختامي ويتبادلون ما يعرفون فيركّب محقّق أقوى اتهام ضد المشتبه الأرجح (أنتِ غالباً)، وأن على الآخرين أن يكشفوا أكاذيبك ويستعملوا كلامك ضدك.
-- وفي *Disco Elysium* ترتدّ تصريحات اللاعب الغريبة أو الوعود الفارغة التي يطلقها أمام كيم أو الشهود لاحقاً في المحكمة الاجتماعية للمدينة، مما يمنح كل اختيار لفظي وزناً درامياً حقيقياً. ويقدّر الكاتب Justin Keenan في [مقال Game Developer عن الميكرو-تفاعلية](https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-) لحظات هذا التفاعل المجهري بالآلاف.
-
-### 5. تطبيقها في الإنتاج
-لا تحفظ نصوصاً حرة؛ خزّن **معرّفات دلالية (`Enum Claims`)** في قاموس واحد (`CaseMemory.player_claims`)، مثل `{"intro_cover": "journalist"}`. في شجرة الحوار، أضف فحصاً بسيطاً قبل عقدة التحقيق المحورية يبدّل السطر الافتتاحي إلى `confrontation_node` إن وُجد تعارض بين `player_claims` ومعلومة وصلت للشاهد (`witness_heard_from_reception == true`). هذا التصميم صغير الكود لكنه يولّد إحساساً بذكاء خارق في العالم.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا عاقبت اللاعب بشكل قاسٍ على تناقض لفظي قاله قبل 4 ساعات من اللعب دون أن توفر له «سجل ادعاءاتك» أو تذكيراً واضحاً في دفتر القضية، سيشعر بالظلم لا بالذنب. كما يجب أن يكون ارتداد الكلام منطقياً (الشاهدان التقيا أو اتصلا فعلاً)، لا «تخاطراً ذهنياً» يعرف فيه الغرباء ما قلته في غرفة مغلقة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا كذب اللاعب في بداية الفصل الأول ثم غيّر روايته لاحقاً، هل توجد لحظة ملموسة في اللعبة تُمسكه من ياقته وتذكّره بما قاله؟
-> **شرط الرفض:** أن يتاح للاعب الكذب في خيارات الحوار دون أي متغير يخزّن الكذبة أو أي شاهد يواجهه بها لاحقاً.
-
----
-
-## 09. قاعدة المعلومة المحورية الواحدة في كل محادثة تحقيق (One Pivotal Clue Per Conversation Rule)
-
-### 1. الجوهر البشري
-اللاعب في ألعاب التحقيق يعيش داخل سعة محدودة للذاكرة العاملة؛ حين تحشو محادثة واحدة بأربع تواريخ، وثلاثة أسماء جديدة، وسرين عائليين، ومهمتين جانبيتين، لا يخرج اللاعب «ذكياً» بل يخرج مشوشاً ويضطر لفتح السجل كل ثلاثين ثانية. وعلى النقيض، حين يمضي ثلاث دقائق في محادثة لطيفة ثم يخرج منها بـ *صفر* معلومات تغيّر فرضيته، يشعر أن اللعبة تهدر وقته. السحر الحقيقي في هندسة المحادثة هو **محور واحد حاد**: كل مقابلة تهز قطعة واحدة في لوحة الاستنتاج وتغيّر نظرة اللاعب للقضية.
-
-### 2. التنفيذ العملي
-- اكتب في أعلى ملف كل مشهد حواري سطراً واحداً بعنوان `PIVOTAL_SHIFT`: **«قبل هذه المحادثة يظن اللاعب (أ)، وبعدها سيكتشف (ب)»**.
-- إذا وُجد في المشهد **صفر** تحولات استنتاجية، احذفه أو ادمجه في مشهد آخر (إلا إذا كان مشهداً قصيراً جداً لبناء علاقة/تهدئة إيقاع أقل من 60 ثانية).
-- إذا وُجد في المشهد **3 حقائق محورية** دفعة واحدة، فكّكها؛ أبقِ حقيقة واحدة رئيسية داخل الحوار وانقل الثانية إلى وثيقة مادية على المكتب والثالثة إلى شاهد آخر.
-- اختم المحادثة مباشرةً أو بعد نبضة واحدة من سقوط المعلومة المحورية؛ لا تترك الشخصية تثرثر خمس دقائق بعد أن قالت أهم جملة عندها.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* «توفي السيد رامي الساعة التاسعة، بالمناسبة شقيقه طارق يكرهه بسبب الميراث، وأيضاً المفتاح الذهبي ضاع يوم الثلاثاء، والسكرتيرة سافرت للميناء بسيارة زرقاء، وعندي صداع من المطر!»
-  - *English Slop:* "Mr. Rami died at nine, by the way his brother Tariq hated him over the inheritance, also the gold key went missing Tuesday, the secretary drove a blue car to the port, and I have a headache!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:* «ما أدري من قتله، ولا يهمني... كل اللي أعرفه إن سيارة الشحن طلعت من البوابة تسعة إلا ربع، والراجل كان لسه يصرخ عالسواق.» *(معلومة محورية واحدة نظيفة تهدم توقيت الوفاة الرسمي فوراً).*
-  - *English Craft:* "Don't know who did it, don't care. All I know is the delivery truck rolled out at eight forty-five—and the dead man was still yelling at the driver."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في حديث **Shu Takumi** حول ولادة *Ace Attorney* ([Nintendo Everything](https://nintendoeverything.com/ace-attorney-creator-on-initial-prototype-and-nearly-suspending-development-maya-and-mias-origins-more/))، يروي كيف تاه مختبرو النموذج الأول حين كان عليهم العثور على تناقض واحد عبر المحاكمة كلها، فحدد الفريق وقت الاستجواب وحصر الأدلة في خمسة.
-- وصل فريق *Deathloop* إلى القاعدة نفسها في مكالمات الراديو بين كولت وجوليانا: مقاطع من نحو 15 ثانية، ومعلومة واحدة في كل محادثة، كما يحكي في [محاضرته في GDC](https://www.youtube.com/watch?v=LqC0TfPmgbA&t=2160). وفي *Lacuna* توضّح [مدوّنة التطوير](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) أن الحوار من قنوات القرائن التي تصبّ في ورقة القضية (`Case Sheet`)، وأن بعض ما يُقال فيه حشو لبناء العالم أو تضليل متعمّد وبعضه دليل مهم.
-
-### 5. تطبيقها في الإنتاج
-أضف عمود `clue_unlocked_id` وعمود `hypothesis_challenged` لكل عقدة محادثة في جدول التخطيط السردي (`narrative_beat_sheet.csv`). إذا وجدت صفين متتاليين يفتحان نفس المعلومة بعبارات مختلفة («التكرار الملل»)، احذف أحدهما. وإذا وجدت صفاً يفتح 4 أدلة دفعة واحدة، قسّمه قبل أن يبدأ الرسام أو المبرمج في بنائه.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-قاعدة «المعلومة المحورية الواحدة» لا تعني تجريد المحادثة من النكهة الإنسانية أو تحويلها إلى برقية جافة بلا طعم. يمكن أن تحتوي المقابلة على تفصيل ثانوي عابر يظهر أثره بعد فصلين (`foreshadowing`)، بشرط ألا ينافس هذا التفصيلُ الضوءَ المسلط على المعلومة المحورية للمشهد الحالي.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب بعد إغلاق شاشة الحوار أن يقول بصوت عالٍ في جملة واحدة: «اكتشفت الآن أن ...»؟
-> **شرط الرفض:** أن يخرج اللاعب من محادثة دامت 3 دقائق وهو إما فارغ اليدين تماماً بلا أي تحول في فهمه، أو غارقاً في 5 حقائق متزاحمة لا يتذكر أولها من آخرها.
-
----
-
-## 10. الدرع اللغوي للشاهد: السخرية أو البيروقراطية كقناع دفاعي (Linguistic Armor Masking Psychological Vulnerability)
-
-### 1. الجوهر البشري
-أعمق شهود النوار ليسوا أشراراً ولا قديسين؛ هم أناس مذعورون أو مثقلون بالذنب بنوا حول أنفسهم «درعاً لغوياً» ليحتموا من الفضيحة أو الانهيار. أحدهم يختبئ خلف النكتة الساخرة السوداء، وآخر يتحصّن خلف لوائح المكتب والأرقام الجامدة، وثالث يختبئ خلف اللطف المفرط والضيافة. المتعة النفسية القصوى للمحقق ليست في سحق هذا الشاهد، بل في اللحظة الدقيقة التي تلمس فيها الدليل الصحيح فينكسر الدرع فجأة، ويسقط القناع، ويظهر تحت السخرية أو البيروقراطية صوت إنسان مكسور يرتجف.
-
-### 2. التنفيذ العملي
-- حدّد لكل شاهد محوري **قناعاً لغوياً واضحاً (`Linguistic Armor`)** و**نقطة كسر واحدة (`Crack Trigger`)**:
-  - *قناع البيروقراطية:* يتحدث بالبنود والتواريخ وصيغة المبني للمجهول («تم استلام المظروف وفق المادة 4») ← *نقطة الكسر:* ذكر اسم الشخص الذي مات بسبب ذلك البند.
-  - *قناع السخرية:* يقلب كل سؤال جدي إلى دعابة تهكمية ← *نقطة الكسر:* إثبات أنه كان يهتم حقاً بالضحية (مثل احتفاظه بصورة أو رسالة قديمة).
-- حافظ على الدرع صلباً طوال أول **70–80%** من المحادثة حتى يعتاد اللاعب عليه.
-- عند لحظة الكسر، **غيّر النحو والضمير فجأة**: من المبني للمجهول إلى «أنا»، ومن التهكم السريع إلى جملة واحدة بسيطة، عارية، وبلا أي تزيين.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً (موظف سجلات):* «أوه، أنا أتظاهر بالصرامة الإدارية لأنني في الحقيقة أشعر بالذنب العميق تجاه ما حدث لزميلي سامي!»
-  - *English Slop:* "Oh, I only pretend to be a strict bureaucrat because deep down I feel terrible guilt about what happened to my colleague Sami!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:*
-    - *(بالدرع):* «المادة تسعة تمنع تسليم كشوفات الوردية بلا إذن نيابة. الإجراء إجراء يا أستاذ.»
-    - *(بعد وضع ساعة سامي المكسورة على المكتب):* «...هو اللي علّمني أمسك الدفتر هذا. قفّل الباب وراك لو سمحت. ما أبغى أحد يشوفني كذا.»
-  - *English Craft:*
-    - *(Armored):* "Section Nine prohibits releasing shift logs without a warrant. Procedure is procedure."
-    - *(After Sami's cracked watch hits the desk):* "...He's the one who taught me to keep this ledger. Shut the door behind you. Please."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Disco Elysium* ترتدي شخصيات مثل **Klaasje** و**Garte** و**Measurehead** دروعاً لغوية متقنة (برودة متهكمة، أو حرص مهني جاف، أو رطانة أيديولوجية متعالية) لا تتصدع إلا حين يخترق اللاعب قشرتها بدليل محدد أو فحص تعاطف ناجح، فينقلب السجل اللغوي فجأة إلى اعتراف إنساني موجع. ويقول أحد كتّابها في [Articy Showcase](https://www.articy.com/en/showcase/disco-elysium/) إن تعليقاً جانبياً قصيراً من كيم أو من مهاراتك يصنع السحر أحياناً.
-- وفي *Her Story* تستخدم الشخصية المستجوبة درع «الزوجة المتعاونة الهادئة» عبر معظم جلسات التسجيل، ثم يتشقق القناع لثوانٍ خاطفة في عبارات متناثرة حين يلامس السؤال علاقتها بأختها التوأم، مما يحوّل اللغز إلى تشريح نفسي مؤثر. وتلاحظ [مراجعة The Guardian](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) أن أداءها غالباً هادئ ومقنع عاطفياً حتى حين تكون التفاصيل صادمة.
-
-### 5. تطبيقها في الإنتاج
-أدرج حالتين نصيتين (`voice_mode = armored | cracked`) لكل شاهد رئيسي، واربط التحول بينهما بحدث مادي ملموس (`present_evidence(item_id)` أو سماع تسجيل). غيّر مع هذا التحول الإضاءة الصوتية (إسكات طبقة موسيقية أو صوت آلة كاتبة في الخلفية) ووضعية بورتريه الشخصية، فيشعر اللاعب أن الغرفة نفسها تبدلت هواءً ونبرةً.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا انكسر درع كل شاهد بعد سؤالين اثنين وتحول الجميع إلى بكاء واعترافات عاطفية، تصبح اللعبة ميلودراما مبتذلة تفقد صلابة النوار. بعض الشخصيات تخرج من المشهد بدرعها سليماً ولا ينكسر إلا في شق صغير بالكاد يلاحظه المحقق المنتبه — وأحياناً يكون ثبات الدرع حتى النهاية هو أشد لحظة قسوة في القضية.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد فارق لغوي ملموس (في القاموس، الضمير، وطول الجملة) بين كلام الشاهد قبل لحظة الكسر وكلامه بعدها؟
-> **شرط الرفض:** أن تشرح الشخصية بنفسها سبب تمسكها بالقناع، أو أن يظل أسلوبها اللغوي مطابقاً تماماً قبل صدمة الدليل وبعدها.
-
-
-## 11. التفصيل الزائد عن الحاجة كعلامة فضح للكذبة المحضَّرة (Over-Rehearsed Detail as a Deception Tell)
-
-### 1. الجوهر البشري
-الصادق حين يُسأل «ماذا فعلت البارحة؟» يجيب بإهمال طبيعي وثغرات ذاكرة عادية («رجعت البيت، أكلت أي شيء ونمت»). أما الكاذب الذي قضى الليل يحفظ ذريعةً متماسكة، فيقع في فخ إنساني مفضوح: يرشّ تفاصيل دقيقة لم يطلبها أحد («وصلت تمام الثامنة وسبع دقائق، أخذت المظلة الزرقاء، وكان الجو يمطر رذاذاً خفيفاً»). عين اللاعب المحقق تلمع فوراً أمام هذا الإفراط الهندسي؛ لأن الذريعة «المرتّبة أكثر من اللازم» تصرخ بالزيف دون أن تحتاج اللعبة لوميض أحمر فوق رأس الكاذب.
-
-### 2. التنفيذ العملي
-- عند كتابة شهادة كاذبة، ازرع **تفصيلاً واحداً غير مطلوب** (دقيقة محددة، لون معطف، رقم طاولة، حالة طقس) داخل جملة عادية تبدو بريئة.
-- صمّم الشهادات الصادقة في المقابل بقدر صحي من **«الغباش البشري»** (تقريب الوقت: «حوالي تسعة»، نسيان اسم السائق، أو تردد بسيط) حتى يبرز الكاذب بتطرف دقته لا بعكس ذلك.
-- اربط التفصيل الزائد بدليل مادي قابل للفحص في المكتب (نشرة أرصاد، إيصال مطعم، سجل كاميرا) ينسف ذلك التفصيل الصغير تحديداً.
-- لا تبرز الكلمة المريبة بلون أصفر فاقع؛ اترك اللاعب يبتسم حين يلاحظ أن الشاهد يتذكر ماركة الشاي ولا يتذكر من كان يجلس أمامه.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* «أنا بريء تماماً! لم أكن في المكتب الساعة العاشرة، *وأقسم لك أنني لم ألمس الخزنة أبداً ولم أعرف رقمها السري إطلاقاً!*» *(كذبة فجة تفضح نفسها بالصراخ).*
-  - *English Slop:* "I'm completely innocent! I wasn't at the office at ten, and I swear I never touched the safe or knew its combination!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:* «عشرتي كانت في مقهى النيل، الطاولة اللي جنب الشباك، طلبت شاي بالنعناع والحساب طلع اثناعشر ريال... حتى الكاشير كان لابس ساعة جلد بني. ما لي دخل بالمكتب أصلاً.» *(دقة مريبة مصطنعة — ثم يكتشف اللاعب أن المقهى أغلق للتجديد قبل يومين).*
-  - *English Craft:* "I was at Nile Café—window booth, mint tea, twelve bucks exact. Cashier wore a brown leather watch. Never went near the office."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Her Story* ينكشف توتر الروايات المحضّرة عبر إفراط البطلة في وصف تفاصيل مريحة ومرتبة لحياتها الزوجية مقارنةً بارتباكها حين تُفاجأ بتفصيل خارج النص المحفوظ. وتذكر [مراجعة The Guardian](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) أن مظهرها يتبدّل تبدلاً حاداً بين الجلسات السبع، وأن أحد أزيائها جزء من أسلوب جديد في مخاطبة الشرطة.
-- وفي *Ace Attorney* تُبنى أعظم الشهادات الكاذبة على تفصيل زائد يتباهى الشاهد بدقته (مثل ساعة معطلة أو صوت طلقة معيّن) بينما يشدد [مقال 10 Dialogue Don'ts](https://www.gamedeveloper.com/design/story-design-tips-10-dialogue-don-ts) على ألا تصرّح الشخصية بهدفها الحقيقي وهي تسعى إليه؛ فالتفصيل المدسوس بمهارة يتفوق على الشرح الفج لنواياها. ويقول [Shu Takumi عبر Nintendo Everything](https://nintendoeverything.com/ace-attorney-creator-on-initial-prototype-and-nearly-suspending-development-maya-and-mias-origins-more/) إنه بنى قضايا اللعبة الأولى من قائمة تناقضاته المفضلة، كضحية أكلت لحماً بعظمه ولا أثر للعظم.
-
-### 5. تطبيقها في الإنتاج
-أدرج في ملف القضية حقلاً باسم `rehearsed_anchor` يربط سطراً حوارياً واحداً بوثيقة مكتب مقابلة (`evidence_id`). عند المراجعة، تأكد أن نفس الشاهد يتكلم بتقريب طبيعي في المواضيع التي لا يكذب فيها، ولا تظهر «دقته المصطنعة» إلا حين يقترب التحقيق من نافذة الجريمة الزمنية.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كان *كل* شاهد دقيق الذاكرة في لعبتك هو القاتل حتماً، سيتعلم اللاعب القاعدة الآلية ويُدين المحاسبين والمهووسين بالتفاصيل تلقائياً! ضع شاهداً صادقاً واحداً على الأقل ذا طبع وسواسي دقيق فعلاً (مثل موظف أرشيف أو ساعاتي) حتى يظل الاستنتاج قائماً على الدليل لا على كليشيه كتابي.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستند اكتشاف الكذبة إلى تفصيل صغير غير مطلوب تبرّع به الشاهد من تلقاء نفسه ثم نقضته وثيقة أخرى؟
-> **شرط الرفض:** أن يكشف المتهم كذبته عبر التأتأة الكرتونية المفتعلة («أ-أ-أنا لم أفعل شيئاً!»)، أو عبر تصريح غبي يناقض نفسه داخل نفس الجملة.
-
----
-
-## 12. الحوار الذي يغيّر حالة اللعب: كل مكالمة لا ينفع تخطيها (Consequential Dialogue That Punishes Blind Skipping)
-
-### 1. الجوهر البشري
-في اللحظة التي يكتشف فيها اللاعب أنه يستطيع النقر المتسارع (`Skip-Mashing`) عبر كل الحوارات ثم حل القضية من أيقونات الخريطة أو «قائمة المهام» الجاهزة، تموت لعبة التحقيق إكلينيكياً. الحوار في ألعاب النوار والمكتب ليس «غلافاً تجميلياً فوق اللغز»؛ إنه جزء عضوي من آلية اللعب. حين تضطر للإنصات فعلاً لأن نبرة المتصل تخفي رمز الملف، أو لأن توقيت قبولك للمعلومة يغلق باباً ويفتح آخر، يتحول زر الفأرة من أداة تخطي إلى أداة إصغاء متوتر.
-
-### 2. التنفيذ العملي
-- اجعل **كل محادثة أو مكالمة هاتفية** تغيّر حالة اللعب عبر واحد من **3 آثار ملموسة** على الأقل:
-  1. تغيّر قاعدة أو معلومة لا تُنسخ تلقائياً حرفياً في «مهمة جاهزة» (مثل رقم جواز نُطق شفوياً أو استثناء مؤقت في المكتب).
-  2. تعدّل سلوك شاهد آخر أو موقفاً مستقبلياً بناءً على ردك (إغلاق مصدر معلومات، تحذير مشتبه، كسب تصريح دخول).
-  3. تزرع تناقضاً صوتياً أو لفظياً لا يظهر في الوثائق المكتوبة وحدها.
-- احذف نظام «ملخص المهمة الذي يكتب الاستنتاج نيابة عن اللاعب» (`Task: Go accuse Khalid because he lied`)؛ اكتفِ بتدوين الخام فقط («خالد قال إنه غادر التاسعة»).
-- اجعل مدة المكالمات والمشاهد مضغوطة (45–90 ثانية) حتى لا يملّ اللاعب فيضطر للتخطي أصلاً.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* *(شخصية تثرثر 12 سطراً عن الطقس وحالتها الصحية ثم يظهر صندوق أصفر تلقائي):* `[تحديث المهمة: المفتاح مخبأ تحت المصعد — اضغط متابعة].`
-  - *English Slop:* *(12 lines of fluff, then popup):* `[Quest Updated: Key is hidden under the elevator — Click Continue].`
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:* «اسمعني زين، ما بأعيد الكلام: الراجل اللي وقّع التصريح ما يستخدم ختم أزرق، ختمه أسود ودايماً مائل لليسار. لو مرّت عليك ورقة بختم أزرق اليوم، حوّلها للتفتيش فوراً. سلام.» *(لا إشعار مهمة أوتوماتيكي؛ إذا تخطى اللاعب المكالمة سيُخطئ في التفتيش بعد دقيقتين).*
-  - *English Craft:* "Listen once, I'm not repeating it: the guy signing permits never uses blue ink—black only, tilted left. You see a blue stamp today, flag it. Bye."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- من أقسى ما يُعاب على ألعاب التحقيق أن تحشو حواراً طويلاً يمكن تخطيه كله دون خسارة قرينة أو أثر، مقارنةً بتصميم *Lacuna* ([مدونة التطوير على Game Developer](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-)) حيث لا يُعاد أي حوار، فيصير الإصغاء جزءاً من جمع القرائن لورقة القضية.
-- وفي *Papers, Please* قد يبدو تحذير عابر من مسافرة بشأن الرجل الذي يليها حواراً جانبياً، لكن تجاهله يغيّر ما تقرؤه في جريدة اليوم التالي. وقد ناقش لاعبو النسخة التجريبية هذه الحالة نفسها في [Lucas Pope Devlog 05](https://dukope.com/devlogs/papers-please/tig-05/).
-
-### 5. تطبيقها في الإنتاج
-أجرِ **«اختبار التخطي الأعمى» (`Skip-Mash Test`)** في كل جولة QA: العب المشهد وأنت تضغط زر التخطي بسرعة، ثم راقب إن كنت ما تزال قادراً على إتمام القرار الصحيح من الواجهة وحدها. إذا نجحت في الحل دون قراءة سطر واحد من المحادثة، فالمشهد إما زائد عن الحاجة ويجب حذفه، أو أن واجهتك تفسد الحوار بتسريب خلاصته.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-لا تخلط بين «أهمية الحوار» وبين «تعذيب اللاعب بضعف إمكانية الوصول». إذا نطق شاهد برقم أو تفصيل محوري، لا تحرم اللاعب من سجل نصي (`Transcript Log`) يستطيع الرجوع إليه بعينه إن تشتت انتباهه؛ الفرق أن السجل يحفظ **كلام الشاهد الخام** لا **الحل الجاهز**.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا حذفت هذا المشهد الحواري بالكامل من اللعبة، هل تتعطل قرينة أو يتغير مسار قرار واحد ملموس في القضية؟
-> **شرط الرفض:** إمكانية الضغط المتكرر على «تخطي» طوال المحادثة ثم حل القضية بنسبة 100% من نافذة المهام أو العلامات المضيئة وحدها.
-
----
-
-## 13. تمييز صوت المتحدث من إيقاع الجملة قبل قراءة اسمه (Name-Tag-Free Voice Recognition Test)
-
-### 1. الجوهر البشري
-افتح أي رواية بوليسية عظيمة أو مشهد تحقيق متقن، وغطِّ أسماء المتحدثين بيدك: بعد ثلاث جمل فقط، ستعرف من يتكلم دون أن تنظر إلى الاسم. ذلك لأن كل إنسان يمتلك بصمة إيقاعية فريدة: هذا يبدأ كل جملة باستدراك حذر، وتلك تقطع كلامها بأسئلة ساخرة قصيرة، والثالث يتحدث كأن كل كلمة تكلّفه مالاً. حين تتلاشى هذه البصمة وتحتاج عينا اللاعب للعودة إلى بطاقة الاسم فوق الصندوق في كل سطر ليعرف من المتكلم، يكون النص قد فقد روحه الفردية.
-
-### 2. التنفيذ العملي
-- طبّق **«قاعدة الأبعاد الأربعة للبصمة اللفظية»** لتفريق كل شخصية رئيسية عن البقية:
-  1. **متوسط طول الجملة:** قصير مبتور (4–7 كلمات) مقابل ممتد استطرادي (15+ كلمة).
-  2. **اللازمة التركيبية (لا الكلمة الكرتونية المكررة):** مثلاً شخصية تبدأ بالنتيجة ثم تبرّرها، وأخرى تحوم حول النقطة ولا تبلغها.
-  3. **درجة الرسمية والتأدّب:** ألقاب ثقيلة مقابل مخاطبة مباشرة خشنة.
-  4. **اتجاه التوتر:** هل تهاجم حين تتوتر أم تعتذر أم تغيّر الموضوع؟
-- قبل إدخال النص للمحرك، صدّر كل مشهد مهم إلى ملف نصي عادي **مع إخفاء عمود `speaker_name`**، واطلب من شخص آخر في الفريق أن يخمّن من قال كل سطر.
-- إذا تطابق صوت شخصيتين بنسبة تتجاوز 30%، غيّر إيقاع إحداهما جذرياً لا مجرد تبديل كلمتين.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً (بدون أسماء — مستحيل تمييز المتكلم):*
-    - «أعتقد أن هذه القضية معقدة جداً وتحتاج إلى المزيد من الأدلة.»
-    - «نعم، أنا أتفق معك تماماً، يجب علينا البحث بجدية أكبر في هذا المكان.»
-  - *English Slop:* "I think this case is very complex and needs more evidence." / "Yes, I completely agree, we must search this place more thoroughly."
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ (بدون أسماء — الهوية مفضوحة فوراً):*
-    - *(الضابط المتعب):* «الورق ناقص، والوقت ضايع، والضحية ما رح يقوم يشرح لنا. اقلب الدرج الثاني.»
-    - *(المتدرّب المتوتر):* «عفواً بس—يعني لو سمحت، ما المفروض ننتظر إذن النيابة قبل ما نفتح أدراج خاصة؟»
-  - *English Craft:*
-    - *(Burned-out Veteran):* "Files are thin, clock's bleeding, corpse isn't talking. Flip the second drawer."
-    - *(Nervous Rookie):* "Uh—excuse me, shouldn't we, like, wait for the warrant before breaking into private drawers?"
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Disco Elysium* لا تحتاج لحظة واحدة لتعرف الفارق بين اقتضاب **Kim Kitsuragi** المهني المنظم، وعشوائية **Cuno** السوقية الصاخبة، ونبرة **Joyce Messier** الهادئة المتعالية حتى لو أُخفيت البورتريهات والأسماء بالكامل. ويذكر [تحليل Game Developer](https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-) أن الفريق سعى لأن تكون كل شريحة حوار خاصة وغريبة ووفية لشخصيتها.
-- وفي *Pentiment*، يوثّق [تقرير PC Gamer](https://www.pcgamer.com/how-pentiments-hand-crafted-fonts-give-pen-and-ink-a-voice/) و[دراسة Lettermatic](https://lettermatic.com/custom/pentiment) كيف عززت اللعبة تمايز الإيقاع اللغوي بين النبلاء والرهبان والفلاحين بخطوط طباعية مخصّصة لكل شريحة، فيُقرأ «صوت» المتكلم بالعين والإيقاع في آن واحد.
-
-### 5. تطبيقها في الإنتاج
-أضف سكريبت مراجعة بسيطاً يقرأ ملف حوارات المشهد ويطبع النص بأسماء مستعارة (`A:`, `B:`, `C:`). أجرِ «اختبار القراءة العمياء» هذا على أول 5 مشاهد في اللعبة قبل إرسال النص للتوطين أو التسجيل الصوتي؛ إصلاح تشابه الأصوات على الورق يستغرق ساعة، بينما يظل عيباً ملازماً للعبة للأبد بعد التسجيل.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الحذر كل الحذر من «اللوازم الكاريكاتيرية المزعجة» (شخصية تنهي كل جملة بكلمة «يا صاحبي!» أو تتأتئ في كل حرف). البصمة الصوتية الراقية تأتي من **بنية التفكير وترتيب الجملة**، لا من تكرار تيك لفظي يرهق اللاعب بعد خمس دقائق.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أخفيت أسماء الشخصيات وصورها في حوار ثلاثي، هل يستطيع قارئ جديد تمييز كل متحدث بنسبة نجاح تفوق 80%؟
-> **شرط الرفض:** أن تبدو سطور المحقق والطبيب الشرعي والسكرتيرة وكأنها كُتبت بنفس القلم ونفس طول الجملة ونفس البرود المحايد.
-
----
-
-## 14. استدراج الزلّة عبر التكرار والاستفزاز الصامت (Slip-of-the-Tongue Baiting Through Press Probing)
-
-### 1. الجوهر البشري
-الشاهد الذكي لا يرمي لك التناقض على طبق من فضة في أول شهادة؛ روايته الأولى متماسكة وناعمة كالزجاج. المتعة العميقة التي يقدّمها ميكانيك «الضغط وإعادة الاستجواب» (`Pressing`) هي أنك تمسك بجملة تبدو بريئة وتضغط عليها مرة أخرى — أو تلتزم الصمت محدّقاً في عينيه — فتضطره لملء الفراغ بكلام إضافي. وفي محاولة «ترقيع» جملته الأولى، ينزلق لسانه بكلمة صغيرة تفضح أنه كان يعرف شيئاً لا يمكن لبريء أن يعرفه.
-
-### 2. التنفيذ العملي
-- ابنِ كل شهادة محورية على **طبقتين نصيتين**:
-  - **الطبقة السطحية (Initial Statement):** 4–5 جمل خالية من أي تناقض فجّ، لا ينجح معها تقديم دليل مباشر بعد.
-  - **الطبقة المستدرَجة (Pressed Statement):** جملة واحدة تُضاف أو تتعدل داخل الشهادة فقط حين يضغط اللاعب على العبارة الضعيفة أو يكرر السؤال بنبرة استفزاز صامت («وهذا كل شيء؟»).
-- صمّم الزلّة كـ **معرفة محرّمة (`Guilty Knowledge`)**: ذكر لون حقيبة لم تُذكر في الصحف، أو الإشارة لطريقة القتل قبل إعلان التقرير الشرعي، أو استخدام صيغة الماضي عن شخص يُفترض أنه مفقود فقط.
-- كافئ اللاعب بصرياً/سمعياً بلحظة «التقاط» واضحة حين يلتفت الشاهد مدركاً أنه قال أكثر مما ينبغي فيحاول التراجع فوراً («أقصد... هكذا سمعت في الأخبار!»).
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* *(الشهادة الأولى فوراً):* «لم أقتل المدير، لقد سقط من الشرفة بعد أن تعثر في السلك الأزرق في الظلام!» *(الزلّة مرمية مجاناً بلا ضغط ولا استدراج).*
-  - *English Slop:* "I didn't kill the boss—he just tripped over the blue wire in the dark and fell off the balcony!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:*
-    - *(السطح):* «سمعت صرخة من فوق، ركضت للحوش ولقيته ممدد... منظر يوقف القلب.»
-    - *(بعد الضغط على «سمعت صرخة» + صمت المحقق):* «إيه صرخة! يعني... مع صوت القفل وهو ينكسر—أقصد صوت الزجاج! الظلام كان دامس ما شفت شي.» *(زلّة «القفل» تكشف أنه كان في الطابق العلوي خلف الباب، لا في الحوش!).*
-  - *English Craft:*
-    - *(Surface):* "Heard a scream upstairs, ran to the yard, found him on the tiles."
-    - *(After Press + silent stare):* "Yes, a scream! Right after the lock snapped—I mean the glass! It was pitch black, I didn't see anything!"
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- حلقة «اضغط على الشهادة لاستدراج التعديل ثم واجه بالدليل» (`Press → Amend → Present`) تصنع الإحساس المسرحي بأنك أوقعت الخصم بلسانه هو، لا بذكاء مفتعل من البطل. ويقول **Shu Takumi** ورفاقه في [Gyakuten Saiban Library](https://gyakutensaibanlibrary.blogspot.com/2017/02/drunkard-takumi-shu-x-final-boss-inaba.html) إن محامياً يكشف التناقضات كان ميكانيكاً شبه محسوم قبل وجود أي قصة، ويذكر المخرج يامازاكي في [Portraying Mitsurugi Reiji's Conflict](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) أنهم أرادوا لإيدجوورث أن يصير السائل الذي ينتزع الشهادة.
-- وفي *Her Story* لا تسمع أسئلة المحققين، بل تستنتجها من إجاباتها، فتتكشف أخطر زلّاتها حين تملأ الفراغ من عندها. وترى [The Guardian](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) أن هذا يجعلك مشاهداً لا مستجوِباً، فتنجو من إحباط العجز عن سؤال ما تريد.
-
-### 5. تطبيقها في الإنتاج
-في هيكل بيانات الشهادة (`TestimonyStatement`), أضف مصفوفة `press_branches` وحقلاً منطقياً `unlocks_amended_line`. عندما يضغط اللاعب على العبارة الصحيحة، استبدل السطر داخل دفتر الشهادة بتأثير بصري طفيف (شطب السطر القديم أو إدراج سطر مائل بحبر أحمر تحته) حتى يرى اللاعب الزلّة بعينه ويستطيع مواجهتها بالدليل.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أصبحت كل شهادة تتطلب الضغط الأعمى على *كل* جملة بالترتيب (`Press-All Grind`) قبل أن يتقدم المشهد، يتحول الاستدراج من ذكاء نفسي إلى روتين ممل. امنح الجملة القابلة للضغط إشارةً نصيةً دقيقة (انقطاع، تردد، أو فجوة منطقية صغيرة) يستطيع اللاعب المنتبه التقاطها بعقله بدل الضغط العشوائي على كل الأسطر.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تحتوي شهادات الخصوم الكبار على زلّة لسان لا تظهر إلا بعد الضغط الموضعي أو الاستفزاز الصامت، ثم يحاول الشاهد ترقيعها فوراً؟
-> **شرط الرفض:** أن يلقي الشاهد بالتناقض المكشوف من أول مرور دون أن يضغط عليه اللاعب، أو أن يضطر اللاعب للضغط على 10 جمل مملة بالتتابع بلا أي مؤشر منطقي.
-
----
-
-## 15. الكوميديا السوداء والانكسار الإنساني لكسر كآبة النوار (Gallows Humor & Absurdity Counterbalancing Noir Gloom)
-
-### 1. الجوهر البشري
-أكبر عدو لأجواء النوار ليس المرح، بل «السوداوية المراهقة الخانقة» (`Edgelord Melodrama`): ثلاث ساعات متواصلة من الجمل الجنائزية، والمطر الأبدي، والمحقق الذي يتكلم بصوت خشن عن «هذه المدينة القذرة التي تبتلع الأرواح». بدون شقّ صغير من السخرية السوداء أو العبث البشري اليومي — موظف أرشيف ينوح على ضياع دبّاسته وسط جريمة قتل، أو محقق يجد فاتورة غسيل ملابس داخل ملف مخابرات سري — يتخدر حسّ اللاعب وتتحول التراجيديا إلى كآبة رتيبة مضحكة دون قصد.
-
-### 2. التنفيذ العملي
-- طبّق قاعدة **«تخفيف الضغط كل 15–20 دقيقة»**: بعد كل مشهد ثقيل أو صادم (فحص جثة، اتهام مؤلم، خيانة)، افتح نافذة صغيرة للعبث اليومي أو الكوميديا السوداء الجافة (2–4 سطور فقط).
-- اجعل مصدر الفكاهة **الاحتكاك بين فداحة الجريمة وتفاهة الحياة اليومية** (البيروقراطية، الجوع، آلة القهوة المعطلة، نرجسية شاهد صغير)، لا النكات التهريجية الرخيصة التي تكسر جدية العالم.
-- امنح المحقق أو شريكه **نبرة جافة مقتضبة (`Deadpan`)**: كلما قيلت النكتة السوداء بوجه جامد وبلا علامة تعجب، كانت أضحك وأكثر نواراً.
-- لا تسمح للسخرية بالتهام لحظة المأساة؛ اجعلها تسبق السقوط أو تلي الصدمة لتضاعف التباين العاطفي.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً (كآبة مصطنعة بلا روح):* «الظلام يلتهم هذه المدينة الفاسدة كالوحش الجائع، والعدالة مجرد وهم ميت في شوارع الألم والدموع...»
-  - *English Slop:* "Darkness devours this rotten city like a hungry beast, and justice is merely a dead illusion in these streets of pain and tears..."
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:* «جثة في المخزن، وتقارير مفقودة، والضابط المناوب مصرّ إني أوقّع استمارة استعارة قلم رصاص قبل ما أدخل مسرح الجريمة. المدينة هذي لو احترقت بيطلبون منك نموذج إطفاء ثلاث نسخ.»
-  - *English Craft:* "Corpse in the warehouse, missing ledgers, and the desk sergeant won't let me past the tape until I sign a form for a borrowed pencil. If this city burned down, they'd ask for the fire in triplicate."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- عبثية انكسارات المحقق في *Disco Elysium* — من مساومته المضحكة على فاتورة تحطيم غرفته الفندقية إلى تعليقاته المأساوية الساخرة — هي التي تجعل لحظات الحزن السياسي والشخصي فيها تهزّ القلب بصدق نادر. وتقول **Helen Hindpere** في [Platypus Review](https://platypus1917.org/2025/02/01/forward-looking-return-an-interview-with-disco-elysium-writer-helen-hindpere/) إن الفريق أراد لمس شعور الهزيمة بعد حلم فشل.
-- وفي *Overboard!* ([Jon Ingold على Game Developer](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard))، تنقذ الكوميديا السوداء اللاذعة البطلةَ القاتلة من أن تكون مجرد مجرمة كئيبة، فتتحول كل محادثة إفطار على ظهر السفينة إلى مبارزة ماكرة تجمع بين التوتر القاتل والابتسامة الخبيثة.
-
-### 5. تطبيقها في الإنتاج
-أضف عمود `emotional_temperature` (`bleak`, `tense`, `dry_humor`, `tender`) في مخطط الفصول. راجع التوزيع البصري: إذا تتابعت **4 مشاهد متصلة** بوسم `bleak` دون استراحة `dry_humor` أو لحظة دفء إنساني عابرة، ازرع تفصيلاً ساخراً جافاً في وثيقة مكتب أو حوار عابر يكسر رتابة السواد ويعيد حساسية اللاعب للصدمة القادمة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّلت السخرية إلى «أسلوب مارفل الساخر» الذي يسخر من خطورة الجريمة نفسها في لحظة الذروة ويلقي نكتة فوق جثة بريء، تنهار هيبة النوار وتفقد اللعبة ثقلها الأخلاقي. الكوميديا السوداء تسخر من *سخف النظام وعجز البشر*، لا من *ألم الضحية*.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد خلال أول ساعة لعب لحظة واحدة على الأقل تجعل اللاعب يبتسم بمرارة من سخف البيروقراطية أو هشاشة البشر دون أن تكسر جدية القضية؟
-> **شرط الرفض:** مونولوجات نوار كليشيهية متواصلة عن «الظلام والألم والمدينة القذرة» بلا أي ذرة سخرية جافة أو دفء إنساني، أو تهريج فجّ يقتل هيبة المأساة.
-
----
-
-## 16. الحوار المسموع مرة واحدة لرفع تركيز الأذن والانتباه (Single-Pass Ephemeral Dialogue Weight)
-
-### 1. الجوهر البشري
-في معظم ألعاب التحقيق التقليدية، تستطيع العودة لنفس الشاهد عشر مرات والضغط على نفس السؤال فيعيد لك نفس الأسطر كمسجّل مكسور؛ هذا الأمان الزائف يدرّب دماغ اللاعب على الكسل القرائي. حين يدرك اللاعب أن المقابلة مع هذا الشاهد تمرّ **مرة واحدة فقط** — أو أن هذا الخيار يُغلق الباب خلفه ولا يُعاد كقائمة مطعم — يتغير جلوسه أمام الشاشة فوراً: يميل للأمام، ينصت لكل كلمة، ويقرأ بين السطور كما لو كان فعلاً في غرفة استجواب لا تُعاد فيها اللحظة.
-
-### 2. التنفيذ العملي
-- طبّق قاعدة **«سؤالان من أصل أربعة»** في المقابلات الحرجة: الشاهد يملك صبراً محدوداً (مثلاً قبل وصول القطار أو انتهاء الاستراحة)، فلا يمكنك استنفاد جميع الأزرار الرمادية في شجرة الحوار؛ اختيارك لسؤال يعني التنازل عن آخر.
-- امنع إعادة تشغيل نفس المحادثة من الصفر عند النقر على الشخصية مجدداً؛ استبدلها برد مقتضب يعكس نفاد الصبر أو انشغالها («قلت لك كل اللي عندي. لو ما عندك دليل جديد، خلّني أشتغل»).
-- وفّر **سجل حوار مقروء (`Conversation Log`)** للمراجعة اللاحقة لما *قيل فعلاً*، حتى يكون التوتر في «اختيار الأسئلة والإنصات اللحظي» لا في عقاب الذاكرة الضعيفة.
-- اعطِ اللاعب إشارةً واضحة قبل المقابلة ذات الطلقة الواحدة («عنده خمس دقائق قبل ما يدخل المحامي») حتى يشعر بعدالة الوزن لا بالمفاجأة الرخيصة.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* *(اللاعب يضغط على الشاهد للمرة الرابعة فيعيد نفس الجمل الحرفية بابتسامة ميتة):* «كما قلت سابقاً، رأيت رجلاً غريباً قرب البوابة! هل تريد السؤال عن موضوع آخر؟ [1] البوابة [2] الضحية [3] المطر [4] وداعاً.»
-  - *English Slop:* "As I said before, I saw a strange man near the gate! Would you like to ask about another topic? [1] Gate [2] Victim [3] Rain [4] Goodbye."
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:*
-    - *(اللقاء الأول — صبر محدود):* «عندي باص بعد دقيقتين، اسأل سؤال واحد واضح وخلّصنا: تبغى تعرف عن المفتاح، ولا عن اللي صار مع أخته؟»
-    - *(عند محاولة الكلام معه مجدداً لاحقاً):* «انتهينا يا حضرة المحقق. الكلام الزايد ما يجيب إلا وجع الراس.»
-  - *English Craft:*
-    - *(First pass):* "Bus leaves in two minutes. One question—you want the key, or what happened with his sister?"
-    - *(Re-click later):* "We're done, Detective. Talking twice just buys trouble."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يشرح مطوّرو *Lacuna* في [مدونة التصميم على Game Developer](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) أن جعل كل حوار يُسمع مرة واحدة، بلا عودة لاستنفاد فروع الأسئلة، نتيجة مباشرة لمبدأ «لا تراجع» الذي أرادوا به أن تتصدر الخيارات وعواقبها التصميم والقصة، بالتوازي مع مبدأ «الفشل المتقدم».
-- وعلى الضفة المقابلة التكميلية في *Her Story*، ورغم أن الأرشيف قابل لإعادة المشاهدة، فإن عدم وجود قائمة أسئلة مكررة والاعتماد على كلمة بحث محدودة النتائج (أول 5 مقاطع فقط) يجبر اللاعب على الإنصات الدقيق لكل كلمة منطوقة لاستخراج مفتاح البحث التالي. ويحكي كاتب [مراجعة The Guardian](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) أنه لعبها ودفتره بيده يدوّن القرائن ويحوّط الكلمات.
-
-### 5. تطبيقها في الإنتاج
-أضف متغير `patience_points` (عادة `2` أو `3`) لكل مشهد استجواب رئيسي. كل خيار سؤال جوهري يستهلك نقطة، وعند بلوغ الصفر ينتقل المشهد لخاتمة الإغلاق (`exhausted_state`) ويحفظ الحوارات المنطوقة في سجل القضية (`CaseTranscript`). في الوقت نفسه، تأكد أن الأدلة المفقودة من سؤال لم يُطرح لها مسار استنتاج بديل (من وثيقة مكتب أو شاهد آخر) حتى لا تتسبب بانسداد غير عادل (`Soft-Lock`).
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-حوار «المرة الواحدة» كارثة قاتلة إذا كان يحتوي على كلمة سر عشوائية أو معلومة وحيدة لا تُحفظ في سجل ولا يوجد لها بديل، فيخسر اللاعب القضية لمجرد أن جرس هاتفه رنّ في الحياة الواقعية! اجعل «عدم التكرار» يحكم *التفاعل والفرص المتاحة*، بينما يحفظ السجلُ النصَ الذي سُمع فعلاً.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يضطر اللاعب للتوقف والتفكير قبل اختيار سؤاله لأن صبر الشاهد محدود ولن يُسمح له بالضغط على كل أزرار الشجرة كآلة؟
-> **شرط الرفض:** قوائم حوار كلاسيكية من 6 أسئلة رمادية يضغطها اللاعب واحداً تلو الآخر بلا ثمن، وشاهد يعيد نفس الخطاب الحرفي إلى ما لا نهاية.
-
----
-
-## 17. تباين سجل النص بين المذكرة الرسمية والكلام العفوي (Register Contrast: Bureaucratic Report vs. Raw Speech)
-
-### 1. الجوهر البشري
-في ألعاب المكتب والأرشيف، أنت تعيش بين عالمين متصادمين: برودة الأوراق الحكومية المطبوعة بآلة كاتبة («يُشار إلى المواطن المذكور أدناه بمخالفة البند 7»)، وحرارة الكلام البشري المرتبك والمكسور («أرجوك... بنتي ما عندها غيري»). حين يتجاور هذان السجلّان فوق نفس المكتب — جثة موصوفة بثلاثة سطور طبية باردة، وإلى جانبها رسالة شخصية بخط يد مهتز ومليئة بالشطب — يولد التوتر العاطفي تلقائياً من *الاحتكاك بين البرودة والنبض* دون أن يصرخ الكاتب بسطر ميلودرامي واحد.
-
-### 2. التنفيذ العملي
-- افصل نصوص لعبتك صراحةً إلى **3 سجلات لغوية متباينة تماماً**:
-  1. **السجل البيروقراطي/الرسمي:** جمل اسمية جافة، مبني للمجهول، أرقام مرجعية وتواريخ، صفر مشاعر (`تم إغلاق المحضر لعدم كفاية الأدلة`).
-  2. **السجل الصحفي/الأرشيفي:** نبرة عامة منمقة ومحايدة ظاهرياً لكنها تخفي انحيازاً ناعماً (`مصادر مطلعة تؤكد استقالة المدير لأسباب صحية`).
-  3. **السجل البشري الخام (ملاحظات هامشية، رسائل خاصة، استجواب مرتبك):** جمل قصيرة، حذوفات، تردد، شتائم خفيفة، وأخطاء بشرية (`كذبوا. ما استقال. طردوه بعد ما فتح دفتر الشحن`).
-- ضع دائماً **وثيقة باردة بجانب شهادة ساخنة** لنفس الحادثة؛ الفجوة بينهما هي الدليل وهي المأساة معاً.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً (تقرير شرطة ومذكرة شخصية بنفس الأسلوب الآلي):*
-    - *تقرير الشرطة:* «لقد وجدنا العامل المسكين ميتاً بحزن شديد في المصنع يوم الخميس.»
-    - *مذكرة زوجته:* «تم تسجيل اختفاء زوجي يوم الخميس الموافق 12 مارس وفقاً لما أبلغت به الجهات المختصة.»
-  - *English Slop:* Police report sounds emotional; wife's private note reads like an automated corporate press release.
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:*
-    - *تقرير الأمن (فصحى إدارية باردة):* «بلاغ رقم 409-ج: إصابة عمل قاتلة بالرافعة رقم 2. أُغلق الملف كخطأ فردي. لا توجد شبهة جنائية.»
-    - *ورقة مطوية في جيب الضحية (لسان بشري مكسور):* «لو صار لي شي يا أم طارق لا توقّعين لهم ورقة التعويض. الفرامل مقصوصة من أمس والمهندس عارف.»
-  - *English Craft:*
-    - *Incident Memo:* "File #409-C: Fatal crane mishap, Bay 2. Closed as operator error. No further inquiry."
-    - *Folded Pocket Note:* "If anything happens to me, don't sign their settlement. Brakes were cut yesterday and the foreman knows."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Papers, Please* يأتي أعمق أثر إنساني من الاصطدام اليومي بين اللوائح الوزارية الحجرية على كتيّب القواعد وبين توسّلات المسافرين المرتبكة المقتضبة عبر زجاج الكشك، مما يحوّل الفارق بين السجلين إلى قلب المأساة. ومنذ المخططات الأولى جعل لوكاس بوب دفتر القواعد وسجلّ كلام المسافر وثيقتين تُقلَّبان على المكتب نفسه ([Lucas Pope Devlog 00](https://dukope.com/devlogs/papers-please/tig-00/) و[Devlog 01](https://dukope.com/devlogs/papers-please/tig-01/)).
-- وفي *The Roottrees are Dead* تكمن متعة التنقيب الأرشيفي في الانتقال الدائم بين مقالات مجلات الأعمال المصقولة، وصفحات إنترنت عام 1998 الفوضوية العفوية؛ إذ إن الكذبة المصقولة في البيان الصحفي تتفتت أمام تعليق عفوي غاضب. ويذكر [مقال Robin Ward](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/) أن نص اللعبة نحو 90 ألف كلمة.
-
-### 5. تطبيقها في الإنتاج
-أنشئ **دليل سجلات من صفحة واحدة (`register_matrix.md`)** يربط كل نوع وثيقة (`memo`, `press_clip`, `handwritten_note`, `interrogation`) بخط مختلف (تايبوغرافي)، وحجم جملة مختلف، وقواعد ترقيم مختلفة. في التوطين العربي، يزداد هذا التباين سحراً إذا خُصّصت الوثائق بفصحى إدارية دقيقة والرسائل/الكلام بلسان حيّ مرن (انظر الذائقة 26).
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا بالغت في تعقيد السجل البيروقراطي بمصطلحات قانونية مستغلقة وفقرات من 200 كلمة، سيصاب اللاعب بصداع إداري ويهمل قراءة الوثائق. البيروقراطية الجيدة في الألعاب **مقتضبة وجافة كختم حديدي** (30–70 كلمة للوثيقة)، ليست أطروحة دكتوراه في القانون.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تستطيع بنظرة واحدة على ثلاث جمل (تقرير رسمي، خبر صحفي، رسالة خاصة) معرفة نوع كل وثيقة من أسلوبها النحوي قبل رؤية تصميمها البصري؟
-> **شرط الرفض:** أن تُكتب مذكرة الضحية الخاصة وتقرير الشرطة والمقال الصحفي بنفس النبرة الوسطية المتشابهة.
-
----
-
-## 18. الصمت والانقطاع المتعمد كسطر حواري يحمل أعمق اعتراف (Ellipses, Pauses & Cut-Offs as Confessional Subtext)
-
-### 1. الجوهر البشري
-الكتّاب المبتدئون يخافون من الفراغ، فيملؤون كل ثانية بكلام يشرح كل شيء. لكن في غرفة التحقيق، **المسافة بين الكلمات هي التي تفضح القلب**. حين تسأل شاهداً «هل كنت تحب أخاك؟» فيسكت ثانيتين كاملتين، ثم يبتلع ريقه ويقول «كان يدفع إيجار المحل»، فإن تلك الثانيتين الصامتتين قالتا من القسوة والخذلان أكثر من مونولوج من أربع صفحات. وكذلك الانقطاع المفاجئ قبل نطق اسم معين (`—`) يُشعر اللاعب بأن الشخصية سحبت لسانها في آخر جزء من الثانية قبل أن تعترف.
-
-### 2. التنفيذ العملي
-- عامِل **الوقفة الزمنية (`Pause`)** كعنصر نصي مقصود بمقاسات واضحة:
-  - وقفة خفيفة للتردد أو البحث عن كذبة: `0.4–0.6` ثانية.
-  - وقفة ثقيلة (صمت مشحون بعد سؤال صادم): `1.2–1.8` ثانية مع تثبيت البورتريه وصمت الموسيقى الخلفي أو تنهيدة خافتة.
-- ميّز بدقة بين علامتي ترقيم مختلفتين تماماً في الوظيفة:
-  - **النقاط الثلاث (`...`)**: تلاشي، حذر، إخفاء، أو ابتلاع جملة ثقيلة.
-  - **الشرطة القاطعة (`—`)**: مقاطعة مفاجئة من طرف آخر، أو توقّف فجائي من المتحدث حين يدرك أنه كاد يفضح نفسه.
-- اسمح للاعب نفسه أحياناً بخيار حواري وحيد اسمه **`[ابقَ صامتاً]`** أو **`[حدّق في الورقة ولا ترد]`**، واجعل الصمت ينجح أحياناً في كسر الشاهد أفضل من أي سؤال عنيف.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* «توقفت عن الكلام قليلاً لأنني تذكرت أنني كنت أكرهه، ثم قررت ألا أخبرك بالحقيقة الكاملة أيها المحقق!»
-  - *English Slop:* "I paused for a moment because I remembered I hated him, and then decided not to tell you the whole truth, Detective!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:*
-    - *المحقق:* «آخر مرة شفت فيها خالد... تمنّيت يرجع؟»
-    - *الشاهد:* `[... صمت 1.5 ثانية ...]` «القهوة تبغى سكر زيادة ولا وسط؟»
-    - *(أو لحظة انقطاع كاشفة):* «ما كان فيه أحد بالقبو غيري وغير— قصدي كنت لحالي، متأكد!»
-  - *English Craft:*
-    - *Detective:* "Last time you saw Khalid—did you want him to come back?"
-    - *Witness:* `[1.5s silence]` "You take sugar in your coffee, or black?"
-    - *(Cut-off):* "Nobody was in the cellar except me and— I mean I was alone. Definitely alone."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Her Story* تُعدّ لحظات الصمت القصيرة التي تسبق إجابة البطلة — ونظرتها الخاطفة بعيداً عن الكاميرا قبل أن تستجمع ابتسامتها — من أقوى المؤشرات التي تدفع اللاعب لإعادة المقطع والشك في الرواية. وتقول [مراجعة The Guardian](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) إن أداء Viva Seifert يصبّ حياة الشخصية الداخلية في مئات المشاهد القصيرة المكثفة.
-- ويتوقف **Jon Ingold** في [Sparkling Dialogue Masterclass](https://www.youtube.com/watch?v=_vRfNtvFVRo&t=953) عند تعارف *Blade Runner*: تقول راشيل اسمها بلا لقب، فيرد ديكارد بكلمة واحدة هي اسمه، أقل حتى من كلماتها. يعدّه إنغولد رداً بارعاً، فالاقتصاد في الكلام هنا ضربة مضادة. ويضيف أحد كتّاب *Disco Elysium* في [Articy Showcase](https://www.articy.com/en/showcase/disco-elysium/) أن تعليقاً جانبياً قصيراً يصنع السحر أحياناً.
-
-### 5. تطبيقها في الإنتاج
-أضف وسوم توقيت صريحة في محرك الحوار (`[wait=1.4]` و`[cut]`) بدلاً من ترك علامات `...` تُطبع بنفس سرعة الحروف العادية. في Godot، اجعل `RichTextLabel` مع مؤقت `typewriter` يبطئ فعلياً عند علامة الوقفة ويوقف صوت النقر (`text_blip`) أثناء الصمت، ويقطع الطباعة فجأة عند `—` بدخول سطر المقاطِع فوراً دون انتظار ضغطة اللاعب.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الإفراط في علامات `...` في كل سطر («مرحباً... كيف حالك... الجو ممطر...») يجعل النص متثاقلاً ومترهلاً كرواية رومانسية رديئة، ويجعل اللاعب ينقر بعصبية لتجاوز البطء. احجز الصمت الثقيل (`> 1.2s`) لثلاث أو أربع لحظات مفصلية في الفصل كله، واجعله قابلاً للتجاوز بعد نصف ثانية عند الإعادة حتى لا يزعج من يعيد اللعب.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد في استجوابك الحاسم لحظة صمت أو جملة مبتورة واحدة تفهم منها الحقيقة المؤلمة دون أن ينطق بها الشاهد؟
-> **شرط الرفض:** إما نصوص ممتلئة بالكلام المتواصل دون أي فراغ وتنفس، أو انتشار عشوائي لعلامات `...` في أكثر من نصف سطور المشهد بلا دلالة نفسية.
-
----
-
-## 19. خيوط الحوار الخادعة: أنصاف حقائق متماسكة لا أكاذيب ساذجة (Plausible Half-Truths Over Obvious Cartoon Lies)
-
-### 1. الجوهر البشري
-الكذبة الساذجة («لم أزر تلك المدينة طوال حياتي» بينما تذكرة القطار في جيبه) تُشعر اللاعب أنه يواجه طفلاً في السابعة لا خصماً محترماً في قصة نوار. الكذبة التي تجعل اللاعب يحترم ذكاء اللعبة — ويتوهج حين يكسرها أخيراً — هي **نصف الحقيقة المبنية على 90% من الصدق**: الشاهد يعترف فعلاً أنه ركب القطار، بل ويعترف أنه تشاجر مع الضحية! ثم يُخفي فقط الـ 10% القاتلة (متى غادر، أو لمن سلّم الظرف). حين يلتقط اللاعب التواءً صغيراً وسط بحر من الحقائق القابلة للتثبت، يشعر بنشوة انتصار حقيقية.
-
-### 2. التنفيذ العملي
-- طبّق **«قاعدة 90/10 للأكاذيب المحترفة»**: في كل شهادة مضلّلة، اجعل 4 حقائق من أصل 5 قابلة للتحقق وتثبت صدق الشاهد (توقيت وصوله، فاتورة الفندق، شجار مسموع)، ثم أَخفِ الكذبة في **تغيير طفيف واحد** (الترتيب الزمني، هوية الطرف الثالث، أو سبب الغضب).
-- اسمح للمشتبه به أن **يعترف بـ «ذنب أصغر»** ليحمي الذنب الأكبر («نعم، سرقت المال من الدرج! بس أقسم لك إني لقيته ميت أصلاً»). هذا التكنيك الذهبي يفسّر توتره وتخبئته للأدلة ويجعل اللاعب يعيد التفكير مرتين قبل اتهامه بالقتل.
-- راجع كل «رنجة حمراء» (`Red Herring`) وتأكد أن لها تفسيراً منطقياً بشرياً كاملاً (خيانة، تهريب، خوف من الفضيحة) حتى لا يشعر اللاعب أن المشتبه البريء كان يتصرف بغرابة لمجرد تضليله.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* «أنا لم أعرف الضحية إطلاقاً، ولم أتشاجر معه أبداً، ولم أقترب من منزله في حياتي!» *(ينكشف من أول صورة تجمعهم معاً).*
-  - *English Slop:* "I never knew the victim at all, never argued with him, and never went near his house in my life!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:* «إيه، كنت في شقته تسعة ونص، وتضاربنا بصوت عالي—العمارة كلها سمعتنا. هددني يبلّغ الشركة عن العجز، فكسرت الكوب وطلعت وأنا أشتم. بس يوم قفلت الباب وراي... كان واقف على رجوله ويضحك عليّ.» *(90% صدق موثق بالجيران والكوب المكسور، والـ 10% الكاذبة أن الباب كان يُقفل بمفتاح من الخارج فقط).*
-  - *English Craft:* "Yeah, I was in his flat at nine-thirty. We screamed loud enough for the whole floor to hear. I smashed a glass and walked out—and when I slammed that door, he was still standing there laughing at me."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Overboard!*، من أنجح الطرق للنجاة بجريمة القتل ليست إنكار وجودك على السطح — لأن الشهود رأوك — بل نسج رواية قريبة من الحقيقة تحوّل الشجار إلى «قلق زوجة مخلصة»، فالآخرون، كما يقول إنغولد ([Jon Ingold على Game Developer](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard))، يكشفون أكاذيبك ويستعملون كلامك ضدك؛ وهذا يعكس نفس القاعدة التي يشرحها [Monte Cook عن Subtext](https://montecook.substack.com/p/subtext-in-game-writing).
-- وفي *Pentiment*، يخفي المشتبه بهم أسراراً حقيقية (علاقة محرمة، دين مالي، انتقام قديم) تجعلهم يكذبون جزئياً ويبدون مذنبين جداً، رغم أن ذنبهم الحقيقي قد لا يكون جريمة القتل، وهو ما يصنع معضلة الاتهام الخالدة في اللعبة. ويقول سوير ([Game Developer](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment)) إنه استحسن أن تكتفي أحياناً بأفضل تخمين دون أن تعرف القاتل يقيناً.
-
-### 5. تطبيقها في الإنتاج
-أضف في ملف كل مشتبه به حقلين منفصلين: `minor_guilt` (الذنب الصغير الذي يبرر كذبه وتستره) و`actual_crime_role` (دوره الحقيقي في الجريمة). هكذا لن تضطر لكتابة «أبرياء يتصرفون كأشرار بلا سبب»، بل كل توتر وحيلة كلامية ستجد جذراً منطقياً حياً داخل القصة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا احتوى كل سطر في كل شهادة على التواءات فلسفية دقيقة لدرجة يتعذر فيها على اللاعب تجميع أرضية ثابتة واحدة يثق بها، يتحول التحقيق إلى رمال متحركة مستفزة. تأكد أن الأدلة المادية الصلبة (الزمن، المكان، الفيزياء) تبقى مرساة موضوعية حاسمة تفصل بوضوح بين الـ 90% الصادقة والـ 10% الكاذبة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع المشتبه الكاذب أن يعترف بجزء محرج من الحقيقة (دافع أو شجار أو وجود في المكان) ليحمي الكذبة الجوهرية؟
-> **شرط الرفض:** أكاذيب مطلقة وساذجة («لم أره في حياتي!») تنهار أمام أول دليل تافه، أو أبرياء يكذبون بلا أي دافع إنساني مقنع.
-
----
-
-## 20. تقشف النص في ألعاب التحقيق: ربع الكلمات يضاعف التوتر (Radical Dialogue Compression for Noir Tension)
-
-### 1. الجوهر البشري
-في ألعاب التحقيق، اللاعب يقرأ كثيراً بالفعل: وثائق، خرائط، أسماء، تواريخ، وملاحظات دفتر. كل جملة مترهلة ومطاطة في الحوار تسرق من «ميزانية القراءة» الثمينة لدى اللاعب وتطفئ شرارة التوتر النوار. أدب النوار العظيم — من هاميت وتشاندلر إلى أفضل ألعاب المكتب المستقلة — يعمل بفيزياء الطلقة: كلما شطبت المقدمات المهذبة والموصلات الزائدة وحذفت ثلاثة أرباع الكلمات، ارتفع ضغط الهواء داخل الجملة الباقية، وصارت كل مفردة تضرب كالرصاص.
-
-### 2. التنفيذ العملي
-- طبّق **«مقص الربع» (`The 25% Compression Pass`)** على المسودة الأولى لكل مشهد تحقيق:
-  1. احذف كل تحيات الدخول والخروج الروتينية (`أهلاً بك يا سيدي، كيف حالك اليوم؟ تفضل بالجلوس... شكراً لوقتك، إلى اللقاء`). ادخل المشهد متأخراً واخرج منه مبكراً (`Enter late, leave early`).
-  2. احذف كلمات الحشو الميتة في العربية (`في الحقيقة`، `بصراحة تامة`، `كما تعلم جيداً`، `أود أن أقول لك إن`).
-  3. حوّل الجملة ذات الفعلين والوصفين إلى فعل واحد حاد وصورة واحدة ملموسة.
-- ضع سقفاً عملياً لصندوق الحوار الواحد: **12–28 كلمة كحد أقصى في النقرة الواحدة** (سطران إلى ثلاثة أسطر مقروءة بلمحة عين دون تمرير أو جدار نصي).
-- اقرأ الجملة بعد القصّ: إن لم تفقد المعلومة ولا النبرة ولا النص الباطني، فالكلمات المحذوفة كانت جثة ميتة تبطئ المشهد.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — 44 كلمة مترهلة):**
-  - *عربي مترجم آلياً:* «مساء الخير يا حضرة المحقق. بصراحة تامة، أود أن أخبرك بأنني في الحقيقة لم أكن أريد أن أصل إلى هذه النقطة، ولكن كما تعلم جيداً، إذا لم توقف تحقيقك حول الميناء الآن، فإن عواقب وخيمة للغاية سوف تحدث لك ولعائلتك.»
-  - *English Slop (43 words):* "Good evening, Detective. To be completely honest, I want to tell you that I truly didn't want things to reach this point, but as you well know, if you don't stop investigating the harbor now, very severe consequences will happen."
-- **حيّ ✅ (ذائقة بشرية — 11 كلمة كالطلقة):**
-  - *عربي طبيعي حيّ:* «الميناء خط أحمر. اترك الملف الليلة، قبل ما تتعب أنت والبيت.»
-  - *English Craft (11 words):* "The harbor's off limits. Drop the file tonight—for your family's sake."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يعرض **Jon Ingold** في محاضرته [Sparkling Dialogue Masterclass](https://www.youtube.com/watch?v=_vRfNtvFVRo&t=480) مشهداً من *Assassin's Creed* ثم مشهد راشيل وديكارد من *Blade Runner*، ويقدّر أن الثاني بطول الأول تقريباً وفيه **ربع عدد الكلمات** ربما، وكل كلمة فيه تؤدي عدة أعمال معاً.
-- وفي *Papers, Please* ([Lucas Pope Devlog 00](https://dukope.com/devlogs/papers-please/tig-00/)) و*Return of the Obra Dinn*، تتفجر المآسي البشرية كاملة في كلمات قليلة (توسّل من أجل ابن مريض أو صرخة قبل الموت)، فتعلق في ذاكرة اللاعب لسنوات أكثر من آلاف الكلمات التفسيرية.
-
-### 5. تطبيقها في الإنتاج
-ضع عدّاد كلمات آلياً في أداة التحقق من نصوص اللعبة (`dialogue_lint.py`): أي سطر حواري واحد يتجاوز **32 كلمة عربية** (أو 35 إنجليزية) يرفع تنبيهاً للمراجعة (`Split or Trim`). هذا القيد الهندسي البسيط يمنع «جدران النص» داخل واجهات المكتب ويحفظ إيقاع النقر السلس في المحرك.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التقشف ليس ديناً أعمى لكل لعبة؛ في ألعاب أدبية-فلسفية قائمة أساساً على لذة اللغة مثل *Disco Elysium*، قد تكون الفقرة الطويلة المتدفقة هي المتعة نفسها — بشرط أن تكون كل جملة فيها مشحونة بالصورة والذكاء، لا ترهلاً وتحيةً وتكراراً. احذف *الدهن الزائد* دائماً، ولا تحذف *الشخصية والنكهة*.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا حذفت 35% من كلمات هذا المشهد الحواري، هل صار المشهد أسرع وأكثر توتراً دون أن تضيع أي قرينة؟
-> **شرط الرفض:** وجود تحيات افتتاحية ووداعات روتينية في كل مشهد، أو صناديق حوار تمتلئ بجدران نصية من 50+ كلمة يمكن اختصار معناها في سطرين حادّين.
-
-
-## 21. تطور أسلوب الكذبة من نفس الحقيقة التي ثبتت قبلها (Adaptive Lies Mutating Around Proven Facts)
-
-### 1. الجوهر البشري
-لا شيء يقتل هيبة الخصم في لعبة تحقيق أسرع من أن ينهار ويبكي ويعترف بمجرد أن ترمي في وجهه أول تناقض صغير. الخصم الذي يحترمه اللاعب — ويظل قلبه يدق وهو يحاوره — هو كذاب ذكي يمتصّ الضربة في جزء من الثانية: «صحيح! كانت ساعتي في الغرفة، لكن ذلك يثبت فقط أن الضحية سرقها مني قبل وفاته!». حين تتحور الكذبة لتبتلع دليلك الجديد وتعيد توظيفه ضدك، يتحول الاستجواب إلى مباراة شطرنج حقيقية تتطلب ثلاث نقلات قاتلة لا نقلة واحدة.
-
-### 2. التنفيذ العملي
-- صمّم كل مواجهة كبرى ضد الجاني الرئيسي في **3 جولات تحوّر (`Mutation Rounds`)**:
-  - **الجولة 1 (الإنكار الأنيق):** ينفي وجوده في المكان أو معرفته بالتفصيل.
-  - **الجولة 2 (الابتلاع والتبرير):** يعترف بالدليل الذي قدمته للتو، ويحوك حوله تفسيراً بريئاً جديداً يقلب الزاوية (مثلاً: «نعم دخلت، لأني سمعت صرخة وحاولت إنقاذه!»).
-  - **الجولة 3 (التضحية الجزئية ثم الإغلاق التام):** يعترف بذنب أخلاقي أصغر أو يرمي التهمة على طرف ثالث، ولا ينهار إلا حين يصطدم التحوّر الأخير بفيزياء الدليل القاطع الذي يستحيل تبريره.
-- اربط كل تحوّر بـ **«تغيير طفيف في الرواية يفتح ثغرة جديدة»**؛ الكذبة المحوّرة ليست جداراً مسدوداً، بل هي رقعة قماش كلما شددتها لتغطي ساقاً كشفت الساق الأخرى.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* *(بعد تقديم فاتورة الصيدلية):* «آه! لقد كشفتني أيها المحقق العبقري! نعم أنا من اشتريت السم وقتلت عمي طمعاً في الميراث، خذني للسجن!»
-  - *English Slop:* "Ah! You caught me, brilliant detective! Yes, I bought the poison and murdered my uncle for the inheritance—arrest me!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:*
-    - *(الجولة 1):* «ما أعرف أي دواء تتكلم عنه، أنا أصلاً ما أطيق الصيدليات.»
-    - *(بعد إبراز توقيعه على الفاتورة — تحوّر ذكي):* «إيه، اشتريته له فعلاً... طلب مني أجيبه بالسر عشان ما تعرف زوجته بمرضه. لو هذا يسمى قتل، فكل قريب يساعد مريضه مجرم!» *(تبرير ذكي يبتلع الدليل، لكنه يفتح ثغرة جديدة: التقرير الطبي يثبت أن الضحية لم يكن مريضاً بهذا المرض أصلاً!).*
-  - *English Craft:*
-    - *(Round 1):* "No idea what medicine you mean. Never stepped into that pharmacy."
-    - *(After signed receipt):* "Fine—I bought it for him. He begged me to keep his condition quiet from his wife. Since when is honoring a dying man's privacy murder?"
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- لذة المواجهة الكبرى في *Ace Attorney* تقوم على خصوم شرسين لا يستسلمون عند أول اعتراض (`Objection!`)، بل يعيدون بناء حجتهم فوراً فوق نفس الدليل الذي قدّمته لتضطر إلى كسر ثلاث طبقات متتالية من التبرير. ويذكر صنّاعها في [Portraying Mitsurugi Reiji's Conflict](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) أنهم جعلوا منافِسة الجزء الجديدة قاضية تتلقى هجمات إيدجوورث بابتسامة، ويقول **Shu Takumi** في [حوارات Gyakuten Saiban Library](https://gyakutensaibanlibrary.blogspot.com/2017/02/drunkard-takumi-shu-x-final-boss-inaba.html) إنه قرر منذ البداية أن تكون لعبة غموض.
-
-### 5. تطبيقها في الإنتاج
-مثّل الجاني في نهاية الفصل كـ **آلة حالات ثلاثية (`DefensePhase = 1..3`)**، بحيث يفتح كل دليل صحيح شهادةً محدّثةً (`AmendedTestimony`) بدلاً من القفز مباشرة إلى شاشة الاعتراف. هذا يعيد استخدام نفس غرفة الاستجواب ونفس الأصول الفنية بينما يضاعف الإحساس بالتفوق الذهني ثلاث مرات.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التحوّرات غير العادلة التي تمتد لسبع جولات متتالية بحجج عبثية («ربما طار السكين من النافذة بفعل الريح!») تُشعر اللاعب بأن الكاتب يماطل ويرفض الاعتراف بذكائه. **جولتان إلى ثلاث جولات كحد أقصى** للمتهم الرئيسي، وجولة واحدة للشاهد الثانوي الخائف.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل ينجح الجاني الرئيسي في امتصاص أول دليل قوي يقدمه اللاعب عبر «كذبة محوّرة» مقنعة تفتح بدورها التناقض النهائي؟
-> **شرط الرفض:** انهيار الجاني واعترافه الكامل من أول دليل يُعرض عليه، أو اختراع تبرير هزلي مستحيل لمجرد إطالة عمر المشهد.
-
----
-
-## 22. الحوار البيئي المقتضب داخل الذكريات المجمدة (Micro-Dialogue Anchors Inside Frozen Memories)
-
-### 1. الجوهر البشري
-هناك سحر نوار لا يُضاهى في سماع 5 إلى 12 ثانية فقط من آخر كلام نُطق في الغرفة قبل وقوع الجريمة — صرخة، همسة، نداء باسم، أو نبرة لهجة — ثم يتجمد الزمن ويُلقى بك داخل المشهد الصامت لتفحص الوجوه والأيادي. هذا الحوار المقتضب ليس «مشهد قصة»؛ إنه **مرساة صوتية مشفّرة** تزرع ثلاث قرائن في نفس واحد: من يأمر ومن يطيع، أي لغة أو لهجة تُستخدم، وما العلاقة العاطفية التي انكسرت قبل الطلقة بثانية واحدة.
-
-### 2. التنفيذ العملي
-- حدّد سقف كل «ذكرى مجمدة» أو «تسجيل مسرح جريمة» بـ **1 إلى 3 سطور فقط (5–15 ثانية صوتية أو 10–25 كلمة)**.
-- حمّل كل سطر مقتضب بـ **قرينتين متقاطعتين على الأقل**:
-  1. **قرينة هوية/رتبة:** لقب وظيفي (`يا قبطان!`، `دكتور!`)، اسم أول، صلة قرابة (`أخي!`)، أو لهجة جغرافية.
-  2. **قرينة فعل/توقيت:** إشارة لحركة ستراها مجمدة بعد ثانية («ارمِ المفتاح!» ← فتبحث في المشهد المجمد عمّن يده ممدودة نحو مفتاح).
-- لا تضع اسم المتحدث على شاشة النص أثناء الذكرى المجمدة؛ دع اللاعب يطابق الصوت والنص مع الأفواه المفتوحة أو الوضعيات في الفضاء ثلاثي/ثنائي الأبعاد.
-- اجعل آخر كلمة تُقطع فجأة بصوت الحدث المادي (طلقة، ارتطام، انكسار زجاج، صرير باب).
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً (يفسد اللغز ويحوله لمسرحية إذاعية):*
-    - `[سالم المحاسب]:` «يا طارق يا ابن عمي، لماذا تحمل هذا الخنجر وتريد قتلي في المكتبة الساعة العاشرة؟!»
-  - *English Slop:* `[Salim the Accountant]:` "Tariq, my cousin, why are you holding that dagger to kill me in the library at ten o'clock?!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ (مجهول الاسم — 8 كلمات تفتح 3 أدلة):*
-    - `[صوت أول — لهجة ساحلية متوترة]:` «يا خال، القفل ما ينفتح—»
-    - `[صوت ثانٍ — يلهث]:` «اترك الخزنة! الصوت جاي من الدرج!» *(صوت ارتطام باب معدني... ثم يتجمد المشهد).*
-  - *English Craft:*
-    - `[Voice 1]:` "Uncle, the latch won't turn—"
-    - `[Voice 2]:` "Leave the safe! Boots on the stairs!" *(Heavy iron slam—scene freezes).*
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- توثّق **Emily Short** في [تحليلها لـ Return of the Obra Dinn](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) لعبةً تقوم على مشاهد مجمّدة قصيرة. وعبقرية لوكاس بوب في لحظات الموت هي تقليص الحوار إلى همسة أو صرخة خاطفة في ظلام شاشة سوداء قبل تجميد الديوراما؛ نداء باسم واحد أو لهجة اسكتلندية أو فرنسية عابرة يكفي لربط شخصين من طاقم ستين بحاراً دون سطر شرح واحد.
-
-### 5. تطبيقها في الإنتاج
-أدرج في بيانات الذكرى (`MemoryClip`) توقيت الإظهار النصي مع **تمييز بصري لرقم المتحدث المجهول** (`صوت 1` / `صوت 2` أو علامة تموج صوتي فوق الشخصية فقط إن كان اللاعب يرى المشهد) دون كشف اسمه الحقيقي حتى يملأه اللاعب بنفسه في الدفتر. وفّر زر «إعادة الاستماع للذكرى» بضغطة واحدة من دفتر القضية لأن اللاعب سيحتاج لمقارنة النبرة بالوجوه مراراً.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تكرر الاعتماد على «اللهجة الصوتية وحدها» كدليل وحيد دون دعم نصي مكتوب واضح (`Subtitles` تلمح للغة أو المصطلح الإقليمي)، فستُقصي اللاعبين الصم وضعاف السمع ومن لا يميزون اللهجات الأجنبية (وهي إحدى الملاحظات الدقيقة على بعض ألغاز *Obra Dinn*). أرفق دائماً دليلاً بصرياً أو لفظياً مسانداً بجانب النبرة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستغرق مقطع الذكرى المجمدة أقل من 15 ثانية، ومع ذلك يمدّ اللاعب بقرينة هوية أو علاقة أو حركة يحتاج لمطابقتها بصرياً؟
-> **شرط الرفض:** حوار «كما تعرف يا أخي فلان» الاستعراضي الذي يعلن الأسماء والدوافع بشكل مفتعل، أو مقطع يتجاوز 45 ثانية من الشرح المسرحي قبل تجميد المشهد.
-
----
-
-## 23. كشف الخلفية الاجتماعية عبر العبارات العابرة لا سيرة ذاتية (Worldbuilding Through Offhand Idioms, Not Lore Dumps)
-
-### 1. الجوهر البشري
-في الحياة الحقيقية، لا يقف سائق شاحنة ليقول لك: «كما تعلم، في عام 1984 وقعت الحرب الأهلية وانهارت العملة المحلية مما أدى إلى تدهور حيّ الميناء». بدلاً من ذلك، ينظر إلى الورقة النقدية في يدك ويبصق بضجر: «هذي فئة التسعينات؟ ما تجيب حتى نص علبة دخان من بعد إغلاق المصنع». بناء العالم النوار الحقيقي يتسرب في **شتيمة عابرة، مثل شعبي، شكوى ضرائب، أو مقارنة ساخرة**؛ هكذا يشعر اللاعب أنه دخل مدينة لها تاريخ حيّ قبل قدومه بقرن، لا متحفاً يلقي عليه محاضرة تاريخية.
-
-### 2. التنفيذ العملي
-- حوّل كل صفحة «لور / خلفية تاريخية» (`Lore Doc`) في مستند التصميم إلى **5–8 عبارات عابرة (`Offhand Idioms`)** موزعة على أفواه شخصيات مختلفة.
-- طبّق قاعدة **«تأثير جبل الجليد»**: اذكر الحدث التاريخي أو القانون أو الأزمة الاقتصادية كأمر *مسلّم به* يعرفه أهل المدينة بالفعل، دون أن توقف المشهد لتشرحه للمحقق.
-- استخدم 4 قنوات طبيعية لحقن العالم دون خطابة:
-  1. **المال والغلاء:** تعليق على سعر قهوة أو تذكرة أو رشوة.
-  2. **المكان والطقس:** إشارة عابرة لسور قديم، أو دخان مصنع، أو حيّ أُغلق بعد الإضراب.
-  3. **المثل أو القسم المحلي:** تعبير شعبي يخص هذه المدينة وحدها.
-  4. **الاحتكاك السياسي الصامت:** نظرة اشمئزاز من شعار على الحائط أو خوف من اسم جهاز أمني.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — محاضرة ويكيبيديا مقنّعة بحوار):**
-  - *عربي مترجم آلياً:* «كما تعلم أيها المحقق، بعد أن خصخصت شركة الشمال الميناء قبل سبع سنوات، فقد آلاف العمال وظائفهم وانتشرت البطالة والجريمة في هذا الحي الفقير.»
-  - *English Slop:* "As you know, Detective, after Northern Corp privatized the port seven years ago, thousands lost their jobs and crime spread through this poor district."
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:* «شركة الشمال؟ الله يعينك... آخر مفتش حاول يراجع دفاترهم بعد التخصيص صار يبيع جرايد عند المحطة. اشرب شايك قبل ما يبرد.»
-  - *English Craft:* "Northern Corp? Good luck. Last auditor who poked their books after the buyout sells newspapers at Central Station now. Drink your tea."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يحذّر **Hasson** في [Story Design Tips: 10 Dialogue Don'ts](https://www.gamedeveloper.com/design/story-design-tips-10-dialogue-don-ts) من أن تنطق الشخصية نصّها الباطني وهدفها الحقيقي صراحةً، وهي خطيئة قريبة من `As you know, Bob` (شخصية تشرح لأخرى ما يعرفه كلاهما أصلاً لأجل اللاعب) التي تتفاداها *Disco Elysium* عبر دس تاريخ ثورة Revachol وانقساماتها الطبقية في شتائم المراهقين وحنين العجائز وأسعار الخمور.
-- وفي *Pentiment*، يتعرف اللاعب على توترات الضرائب والطباعة والكنيسة في بافاريا القرن السادس عشر عبر ثرثرة وجبة العشاء مع عائلة فلاحين وشكوى الخباز من ضريبة الدير، لا عبر موسوعة جافة تُفرض عليه عند البداية. وتقول المخرجة الإبداعية هانا كينيدي ([Game Developer](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment)) إن الفريق ركّز على كثرة اللحظات القصصية الصغيرة.
-
-### 5. تطبيقها في الإنتاج
-إذا اضطررت لشرح مصطلح تاريخي أو اسم مؤسسة يجهله اللاعب الجديد، لا تحشُ الشرح داخل فم الشاهد؛ استخدم **تلميح المصطلح الاختياري (`Inline Glossary Tooltip`)** مثل نظام *Pentiment* عند تمرير المؤشر فوق الكلمة المميّزة. هكذا يبقى الحوار نفسه حياً وطبيعياً بنسبة 100% ومن أراد الخلفية التاريخية نقر عليها برغبته.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أغرقت الحوار بـ 12 مصطلحاً خيالياً مخترعاً في أول خمس دقائق دون أي سياق مفهوم (`"الكرونارخ منع تداول الفيليوم في قطاع الباراكس"`), سيشعر اللاعب أنه يقرأ لغة فضائية وينفر من العالم. قاعدة الأمان: **مصطلح واحد غريب في المشهد محاط بتفاصيل إنسانية مألوفة** (إيجار، جوع، خوف، غيرة) يشرح نفسه تلقائياً.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تعلم اللاعب حقيقة اجتماعية أو سياسية واحدة عن المدينة من خلال شكوى شخصية أو مثل عابر دون أن تشرحها له أي شخصية كدرس تاريخ؟
-> **شرط الرفض:** ظهور صيغة «كما تعلم... قبل خمس سنوات حدث كذا...» أو فقرة شرح موسوعية تفوق 40 كلمة يلقيها شاهد لإبلاغ اللاعب بخلفية العالم.
-
----
-
-## 24. حرية اختيار ردود محرجة أو متهورة تبني شخصية المحقق (Vulnerability & Self-Sabotage Dialogue Choices)
-
-### 1. الجوهر البشري
-معظم الألعاب تصمّم خيارات حوار المحقق كواجهة لشخص مثالي مقصوص بالمسطرة: `[1] سؤال لطيف`، `[2] سؤال صارم`، `[3] سؤال ذكي`. هذه الخيارات المعقّمة تجعل البطل دُمية بلا نبض. أعظم لحظة تقمّص في ألعاب النوار هي حين ترى بين خياراتك رداً محرجاً، أو يائساً، أو فظاً بتهور، أو يعترف بجهلك وهشاشتك — وتجد نفسك تبتسم وتضغط عليه لأن هذا بالضبط ما سيفعله محقق محطم يعيش على القهوة الباردة منذ ثلاثة أيام. حين تسمح للاعب أن يخفق اجتماعياً ويسخر من نفسه، يمتلك البطل روحاً بشرية لا تُنسى.
-
-### 2. التنفيذ العملي
-- في كل 3–4 شاشات اختيار حواري، أضف **خياراً واحداً «خارج المعيار المهني النظيف»** ينتمي لواحد من 4 أنماط إنسانية:
-  1. **الهشاشة الصادقة:** («بصراحة؟ ما عندي أدنى فكرة عن اللي قاعد أسويه هنا»).
-  2. **التهور الفظ أو السخرية الذاتية:** («ادفع لي ثمن البدلة اللي خربتها مطركم وأنا أتركك بحالك»).
-  3. **المراهنة العبثية / التظاهر المفضوح:** محاولة التظاهر بمعرفة موضوع يجهله المحقق تماماً فيرتد عليه الإحراج.
-  4. **الاعتراف بالذنب أو التعب:** التوقف وسط التحقيق لسؤال الشاهد عن حياته بصدق غير مهني.
-- كافئ اختيار الهشاشة أو التهور بـ **رد فعل أصيل لا عقوبة «خسارة لعبة»**: الشاهد قد يضحك ويلين دفاعه، أو يشفق على المحقق فيسقط قناعه هو الآخر، أو يغلق مساراً ويفتح مساراً جانبياً أطرف وأصدق (`Failing Upwards`).
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — ثلاث نكهات لنفس الروبوت المثالي):**
-  - `[1]` «من فضلك أخبرني أين كنت ليلة أمس.» *(لطيف)*
-  - `[2]` «أخبرني فوراً أين كنت ليلة أمس!» *(صارم)*
-  - `[3]` «دعنا نحلل منطقياً مكان وجودك ليلة أمس.» *(ذكي)*
-  - *English Slop:* `[1] Please tell me where you were. / [2] Tell me now! / [3] Let's logically analyze your whereabouts.`
-- **حيّ ✅ (ذائقة بشرية — اختيارات تبني إنساناً مكسوراً):**
-  - `[1]` «وين كنت أمس الساعة عشر؟ خلّصنا ودي أرجع أنام.» *(تعب نوار)*
-  - `[2]` «اسمع، أنا غبي شوي في شغلة البنوك هذي... اشرحها لي كأني طالب ابتدائي.» *(تواضع محرج يكسر دفاع المحاسب المغرور!)*
-  - `[3]` «لو قلت لك إني أصلاً مضيّع مسدسي من الصباح، بتساعدني رحمةً فيني؟» *(هشاشة وتخريب ذاتي حيّ)*
-  - *English Craft:* `[1] Where were you at ten? Help me go home. / [2] Look, I'm an idiot with banking—explain it like I'm ten. / [3] If I admit I lost my badge this morning, will you pity-talk to me?`
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- أعظم خيارات *Disco Elysium* هي تلك التي تتيح للمحقق الاعتراف بأنه نسي اسمه، أو التوسل للحصول على نقود الغرفة، أو التهديد الفاشل الذي ينقلب عليه؛ إذ تحوّل الفشل والإحراج نفسه إلى ذروة المتعة العاطفية والقصصية. وتقول **Helen Hindpere** في [Platypus Review](https://platypus1917.org/2025/02/01/forward-looking-return-an-interview-with-disco-elysium-writer-helen-hindpere/) إنهم أرادوا أن يكتشف اللاعب مواقفه من أفعاله وخيارات حواره.
-
-### 5. تطبيقها في الإنتاج
-أدرج في قائمة المراجعة الخاصة بخيارات اللاعب قاعدة **«تنوع النبضة النفسية»**: لا يُسمح بأي مجموعة خيارات فيها 3 أزرار تقول نفس الجملة بثلاث نغمات مهذبة فقط. اربط خيار التخريب الذاتي (`vulnerable_choice`) أحياناً بتخفيض `intimidation` ورفع `disarm_witness` بحيث يكتشف اللاعب أن الهشاشة أحياناً تفتح أبواباً تعجز عنها الصرامة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت خيارات التهور والمزاح الفجّ تتحول إلى سلوك مراهق عبثي لا ينسجم مع نبرة القصة، أو إذا جعلت المحقق يبدو عاجزاً ذهنياً بالكامل في لحظة يفترض أن يثبت فيها كفاءته، فسيفقد اللاعب احترامه للشخصية التي يقودها. اجعل الهشاشة **صادقة وإنسانية ومختارة بإرادة اللاعب**، لا غباءً مفروضاً عليه.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل توجد في أول قضية خيارات حوارية محرجة أو هشة أو متهورة تغري اللاعب بالضغط عليها لمجرد رؤية كيف سينجو من فوضاها؟
-> **شرط الرفض:** خيارات حوار مكررة بنمط `[لطيف / صارم / محايد]` لا تعكس أي عيب أو ضعف أو مزاج بشري حقيقي للمحقق.
-
----
-
-## 25. مطابقة طول الحوار مع زمن الحركة لمنع الانتظار السلبي (Dialogue Pacing Synchronized With Physical Action)
-
-### 1. الجوهر البشري
-من أكثر اللحظات قتلاً للانغماس في ألعاب التحقيق تلك اللحظة المبتذلة التي تصل فيها إلى الباب في ثانيتين، ثم تقف متصلباً تحدق في الحائط لمدة أربعين ثانية كاملة لأن شريكك في المكالمة ما زال يلقي فقرة طويلة لم تنتهِ بعد — أو العكس، أن تسحب جواز سفر من الدرج وتقلّبه بينما النص يختفي سريعاً قبل أن ترفع عينيك من الختم. في ألعاب المكتب والمشي النوار، الحوار ليس ملفاً نصياً معزولاً؛ إنه **شريك إيقاعي لحركة اليد والقدم والعين**. حين تنتهي الجملة بالضبط لحظة وصول المصعد أو لحظة ارتطام الختم بالورقة، يشعر اللاعب بتدفق سينمائي خفي لا يدرك سببه لكنه يعشقه.
-
-### 2. التنفيذ العملي
-- قِس **متوسط زمن القراءة/السماع بدقة** أثناء التصميم:
-  - القراءة العربية المريحة في صندوق غير محجوز: **~2.5 إلى 3 كلمات في الثانية** (أي سطر من 15 كلمة يستغرق ~5–6 ثوانٍ).
-  - الحوار أثناء المشي (`Walk-and-Talk`): اضبط طوله على **75–85% فقط من زمن المسار الفعلي** حتى ينتهي قبل وصول اللاعب للباب بـ 2–3 ثوانٍ؛ لا تجعل اللاعب ينتظر الحوار أبداً.
-- في ألعاب المكتب (`Desk-Mystery`)، افصل **«زمن فحص الورق» عن «زمن تدفق الكلام»**: لا تشغّل 4 سطور حوارية متتالية مؤقتة تلقائياً بينما عين اللاعب مشغولة بمقارنة رقم جواز أو خريطة؛ اجعل التقدم إما بضغطة يدوية أو بفقاعات قصيرة جداً (5–8 كلمات) تبقى مقروءة فوق الكشك حتى يختم اللاعب.
-- إذا قاطع اللاعب حواراً أثناء المشي بدخول غرفة جديدة، اكتب **جملة استئناف أو قطع طبيعية** («نكملها بعد ما نشوف إيش داخل المكتب») بدل قطع الصوت فجأة أو تجميد الباب بسور غير مرئي.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *عربي مترجم آلياً:* *(اللاعب يعبر ممراً طوله 5 ثوانٍ، لكن الشريك يبدأ محاضرة من 95 كلمة، والباب مقفل برمجياً حتى ينتهي الكلام، فيظل اللاعب يركض ضد الباب المغلق 30 ثانية).*
-  - *English Slop:* Player reaches the door in 5 seconds, hits an invisible lock, and stands staring at the doorknob for 30 seconds waiting for an unskippable 90-word radio monologue to finish.
-- **حيّ ✅ (ذائقة بشرية):**
-  - *عربي طبيعي حيّ:* *(ممر 6 ثوانٍ ← سطران من 14 كلمة ينتهيان قبل لمس المقبض بثانية):*
-    - «انتبه للسكرتيرة. سمعت إنها شغالة عند أخو الضحية من عشر سنين... لا تذكر الوصية.» *(ينتهي الصوت تماماً لحظة فتح الباب).*
-  - *English Craft:* *(6-second walk, 14 words):* "Watch the secretary. Ten years working for the victim's brother—don't mention the will." *(Ends right as hand hits the door).*
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- عدم مزامنة عدد الكلمات مع زمن الفعل الجسدي يخلق «وقت انتظار ميت» يقطع الاندماج، فاضبط طول فقاعات المشي في الشوارع والقطارات لتساير خطوة البطل وتدخينه.
-- وفي *Papers, Please* جمل المسافرين قصيرة للغاية فلا يتصارع النص مع حركة اليد؛ فاللعب كله سحب وإفلات للأوراق على المكتب كما استقر عليه بوب في [Lucas Pope Devlog 00](https://dukope.com/devlogs/papers-please/tig-00/).
-
-### 5. تطبيقها في الإنتاج
-أضف عمود `action_duration_sec` لجدول حوارات المشي والمشاهد التفاعلية، ومعادلة تحقق تلقائية تحسب `word_count / 2.6` وتقارنها بـ `0.8 * action_duration_sec`. في Godot، اجعل حوارات الخلفية غير حاجزة (`non-blocking`) مع نقطة مقاطعة نظيفة عند انتقال المشهد (`Area2D/Area3D trigger`)، بينما تبقى استجوابات المواجهة بيد اللاعب (`manual advance`).
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أصبحت كل جملة في اللعبة مضغوطة لتناسب مشياً سريعاً من 3 ثوانٍ، ستفقد اللعبة قدرتها على لحظات التأمل البطيء والجلوس الثقيل في غرفة التحقيق. المزامنة تعني **مطابقة النص لنوع الفعل**: سطور خاطفة أثناء الحركة وفحص الأوراق، ونفس أوسع (مع تحكم كامل للاعب بالتقدم) حين يجلس وجهاً لوجه مع المشتبه به.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل اضطر اللاعب في أي لحظة خلال اختبار اللعب للتوقف أمام باب أو انتظار شريط صوتي كي ينتهي كلامه، أو فاتته جملة لأنه كان يقرأ وثيقة على المكتب؟
-> **شرط الرفض:** إغلاق باب بـ «حاجز انتظار كلام» يتجاوز 3 ثوانٍ، أو تدفّق نص تلقائي سريع يتنافس مع قراءة اللاعب لمستند في نفس الثانية.
-
----
-
-## 26. السجل الهجين في الحوار العربي: فصحى بيضاء للوثائق ولسان حيّ للتحقيق (Hybrid Arabic Register: Crisp MSA Files vs. Living Spoken Dialogue)
-
-### 1. الجوهر البشري
-المأساة الكبرى في معظم الألعاب المعرّبة — وحتى كثير من الألعاب العربية الأصل — هي «فصحى الدبلجة التراثية المتخشبة»: سائق تاكسي في حيّ شعبي متآكل يقول لمحقق منهك «يا إلهي! إنني حقاً أرتعد خوفاً، دعني أخبرك بما حدث أيها المحقق النبيل!». هذا الصوت الميت يقتل الواقعية النوار في أول ثلاث ثوانٍ. في المقابل، إغراق التقارير الرسمية وواجهات المكتب بلهجة محلية ضيقة يُفقد اللعبة هيبتها وإمكانية قراءتها عبر العالم العربي. الحل الذي يصنع السحر الحقيقي هو **«السجل العربي الهجين»**: فصحى بيضاء معاصرة رشيقة (أو إدارية جافة) لكل ما يُكتب على الورق والواجهة، مقابل **لسان حيّ متخفف** (عربية بيضاء منطوقة أو لهجة مهذبة مفهومة عربياً تبعاً لهوية البيئة) في غرف التحقيق والشوارع.
-
-### 2. التنفيذ العملي
-- اعتمد **خريطة سجلات عربية ثنائية واضحة** منذ اليوم الأول للإنتاج:
-  1. **الوثائق، الواجهة، تقارير الشرطة، الدفتر الرسمي:** فصحى معاصرة مقتضبة وخالية من التقعّر المعجمي (قل «محضر معاينة» لا «تقرير المعاينة الموقّر»، وقل «مغلق» لا «موصد الإغلاق»).
-  2. **حوار الاستجواب والشارع:** «العربية الوسطى الحيّة / البيضاء» — جمل قصيرة، أدوات استفهام وربط طبيعية، حذف المبالغات الإنشائية (`إنني حقاً`، `يا للعجب`، `تباً لك أيها الوغد`)، واستخدام مفردات يتداولها الناس فعلاً (`المخفر، الشقة، الورق، الدرج، الوردية، الحساب`).
-- إن كانت اللعبة تدور في مدينة عربية محددة (القاهرة، الرياض، عمّان، بيروت، الدار البيضاء)، اعطِ الحوار نكهة لهجتها الحقيقية بمفردات مألوفة للجميع وتجنّب الكلمات الموغلة في المحلية التي تغلق المعنى على بقية القراء العرب.
-- **اقرأ كل سطر عربي بصوت مسموع**؛ أي جملة تشعر بالخجل لو نطقها ممثل في مسلسل جريمة عربي محترم يجب تمزيقها فوراً.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — فصحى دبلجة/ترجمة حرفية ميتة):**
-  - *عربي مترجم آلياً:* «تباً! يبدو أن الشاهد قد فرّ هارباً عبر الزقاق المظلم! هيا بنا نلحق به قبل أن يلوذ بالفرار ويضيع منا الدليل الثمين!»
-  - *English Parallel (Stiff Textbook):* "Darn! It appears the witness has fled through the dark alley! Let us pursue him before he escapes with the precious clue!"
-- **حيّ ✅ (ذائقة بشرية — سجل هجين حيّ):**
-  - *في وثيقة المكتب (فصحى بيضاء حادة):* «البلاغ 14: اختفى الشاهد من بوابة الشحن الساعة 22:10. ترك سترته خلف الحاجز.»
-  - *في لسان المحقق بالشارع (لسان عربي حيّ):* «طار الشاهد... نزل من الزقاق الخلفي. الحقني قبل ما يضيع في الزحمة، جاكيته لسه هنا.»
-  - *English Craft:* *Memo:* "Report 14: Witness fled loading gate 22:10. Jacket left by barrier." / *Speech:* "He bolted—down the back alley. Move, before he hits the crowd. Left his coat right here."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يشرح دليلا التوطين العربي المرجعيان في [LocPick](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity) و[GTE Localize](https://gtelocalize.net/arabic-game-localization/) أن من أبرز تحديات العربية فجوة الازدواجية اللغوية (`Diglossia`)؛ فالعبارة المتكلفة تبدو بعيدة عن اللاعب، والعامية المفرطة غير طبيعية، والمطلوب توازن بين وضوح الفصحى الحديثة وانغماس اللهجة حيث يقتضيه المشهد.
-- ويلتقي هذا المبدأ تماماً مع بنية *Papers, Please* ([Lucas Pope Devlog 00](https://dukope.com/devlogs/papers-please/tig-00/)) و*Lacuna* و*Disco Elysium*، حيث يصنع الفرق بين لغة الملف الإداري ولغة اللسان المتعب في الميدان نصف الهوية السردية للعبة.
-
-### 5. تطبيقها في الإنتاج
-أدرج عمود `ar_register` (`official_msa`, `clean_white_ar`, `street_colloquial`) في جدول التوطين (`localization.csv`) بجوار كل سطر. هذا العمود يمنع المترجم أو الكاتب من «توحيد الأسلوب بالخطأ» وتنعيم كل النصوص إلى فصحى صحفية واحدة، ويضمن أن التقرير الإداري يظل بارداً ومقروءاً بينما يظل الشاهد حياً ومتوتراً.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المزج العشوائي داخل *نفس الجملة* بدون منطق («إنني أعتقد إن الراجل ده مش مضبوط إطلاقاً») يبدو ركيكاً ومهلهلاً، كما أن اللهجة المحلية المغرقة في الغموض تحوّل الدليل اللغوي إلى لغز مفردات غير عادل للاعبين من دول عربية أخرى. اختر لكل شخصية/وثيقة سجلها الثابت والتزم بصفائه.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند قراءة حوار الاستجواب العربي بصوت عالٍ، هل يشبه حوار فيلم/مسلسل تحقيق عربي ممتاز أم يشبه دبلجة كرتون قديم وترجمة آلية؟
-> **شرط الرفض:** وجود عبارات الدبلجة الميتة (`تباً لك`، `يا للعجب`، `إنني أشعر بـ`، `هيا بنا الآن`، `بالفعل يا سيدي`) في فم شخصيات الشارع والمخفر، أو اختفاء الفارق الأسلوبي بين الوثيقة الرسمية والكلام الشفهي.
-
----
-
-## 27. تفادي فخ الضمائر والتذكير والتأنيث الكاشف للجاني في العربية (Avoiding Grammatical Gender Spoilers in Arabic Mysteries)
-
-### 1. الجوهر البشري
-في اللغة الإنجليزية، تستطيع كتابة جملة كاملة عن مشتبه به مجهول دون أن تكشف جنسه: *"The killer left their coat"* أو *"Someone entered the room and locked the door"*. لكن في اللغة العربية، كل فعل وصفة وضمير تقريباً يصرخ بالتذكير أو التأنيث! كم من لعبة تحقيق عظيمة فُسدت بالكامل للاعب العربي لأن مترجماً كتب «دخل القاتلُ وأخذت معطفها» أو لأن جملةً ما في فصل مبكر صرّفت الفعل بالمؤنث (`فعلت / تركت`) فحذفت فوراً 80% من المشتبهين الذكور وحرقت اللغز قبل بدايته بساعتين!
-
-### 2. التنفيذ العملي
-- حدّد في ملف القصة جميع **«الهويات المجهولة الحساسة للجنس» (`Gender-Masked Entities`)** قبل كتابة أو ترجمة حرف واحد (القاتل المجهول، المتصل المجهول، صاحب الظرف، الخائن داخل المكتب).
-- استخدم **4 أدوات نحوية عربية ذكية لإخفاء الجنس طبيعياً** دون كسر سلامة اللغة:
-  1. **الأسماء المحايدة الوظيفية مع التذكير التغليبي الصريح في الصفة المهنية فقط:** `الشخص المسؤول`، `صاحب التوقيع`، `الطرف الثالث`، `المتصل`، مع تذكير ثابت لكل مشتبه مجهول (`الشخص الذي دخل الغرفة...`) لا يتغير مهما كان الجنس الحقيقي للقاتل.
-  2. **المبني للمجهول والمصادر الصريحة:** بدلاً من «دخل القاتل وفتح الخزنة» ← «فُتحت الخزنة من الداخل وتُرك المفتاح على الطاولة» أو «ثمة من اقتحم الغرفة عند العاشرة».
-  3. **التركيز على الأثر لا الفاعل:** «آثار حذاء عند الشباك، وظرف بلا توقيع» بدل «وقف الجاني قرب الشباك».
-  4. **الجمع غير المحدد عند الاشتباه بجهة:** «أحد الموجودين في الطابق الثالث» (تُعامل نحوياً بالتغليب المذكر حتى لو كانت المشتبهة امرأة).
-- لا تعتمد على حيل قبيحة تكسر جو النوار مثل `القاتل/ة` أو `دخل(ت)` في وسط نص درامي — فهذه العلامات تشتت القارئ وتبدو كاستمارة توظيف لا قصة تحقيق.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — حرق قاتل للجنس أو تشويه بصري):**
-  - *عربي مترجم آلياً (يحرق أن القاتل امرأة مبكراً):* «الشاهد رأى ظلاً غامضاً عند الباب، *وكانت تحمل* حقيبة سوداء قبل أن *تهرب* سريعاً!» *(أو بصيغة مشوّهة):* «*دخل(ت) القاتل(ة)* الغرفة...»
-  - *English Source:* "The witness saw a shadowy figure by the door carrying a black bag before fleeing."
-- **حيّ ✅ (ذائقة بشرية — غموض نحوي نظيف وطبيعي 100%):**
-  - *عربي طبيعي حيّ:* «الشاهد لمح هيئة غامضة عند الباب... معها حقيبة سوداء، واختفت بسرعة في الممر.» *(التأنيث هنا يعود نحوياً على كلمة «هيئة» لا على جنس الجاني!)* أو: «أحدهم كان واقفاً عند الباب بحقيبة سوداء، ثم اختفى في الزقاق.»
-  - *English Craft:* "Witness caught a silhouette by the door—black bag in hand—gone down the hall in seconds."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- ينبّه دليل [LocalizeDirect لتوطين الألعاب العربية](https://www.localizedirect.com/posts/arabic-game-localization/) صراحةً إلى أن غياب السياق الجنسي للمتكلم والمخاطَب والغائب في الجداول النصية يؤدي إلى أخطاء تصريف فادحة في العربية؛ وهو ما يتضاعف خطره في ألعاب الاستنتاج حيث تسبّب الترجمات السيئة كسر الألغاز كما رصدت مراجعات [VaporLens لـ The Case of the Golden Idol](https://vaporlens.app/app/1677770/the_case_of_the_golden_idol).
-- وفي ألعاب تعتمد على إخفاء الهويات عبر اللعب بالكلمات والضمائر مثل *Return of the Obra Dinn* و*Her Story*، يصبح الحفاظ على الغموض الصرفي في العربية شرطاً لبقاء اللغز قابلاً للحل العادل أصلاً.
-
-### 5. تطبيقها في الإنتاج
-أضف عمودين إلزاميين في ملف التوطين (`localization.csv`): `speaker_gender` و`target_gender` مع قيمة صريحة اسمها **`HIDDEN_SPOILER`**. أي سطر يحمل وسم `HIDDEN_SPOILER` يُمنع تمريره لترجمة سريعة ويدخل مراجعة مصمم الألغاز نفسه للتأكد أن الصياغة العربية تحجب الجنس (باستخدام «هيئة / طرف / أحدهم / مبني للمجهول») دون تضليل غير عادل ودون حرق.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-احذر من **«الخداع النحوي غير العادل»**: إذا استخدمت مثلاً كلمة مؤنثة أو مذكرة توحي بشكل قاطع في سياق الكلام أن الشاهد رأى وجه الجاني وحدّد جنسه (`رأيت رجلاً يرتدي معطفاً`) ثم تكتشف لاحقاً أنها كانت امرأة لم تتنكر، فهذه ليست ذكاءً بل غش وكسر لثقة اللاعب. استعمل صيغ التغليب أو المحايد فقط حين يكون الجنس مجهولاً فعلاً داخل عالم القصة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب عربي ذكي استبعاد نصف المشتبه بهم من مجرد تاء تأنيث أو تصريف فعل في جملة يفترض أنها عن شخص مجهول الهوية؟
-> **شرط الرفض:** تسرّب جنس الجاني عبر ضمير أو فعل عربي في لغز مبكر، أو استخدام صيغ استمارات قبيحة مثل `القاتل/ة` و`قام(ت)` داخل السرد النوار.
-
----
-
-## 28. إعادة ابتكار التورية والألغاز اللفظية بالعربية بدل الترجمة الحرفية (Transcreating Wordplay & Idiom Clues in Arabic)
-
-### 1. الجوهر البشري
-في ألعاب التحقيق، الكلمة أحياناً ليست مجرد حوار — إنها **مفتاح الخزنة نفسه**. فإذا كان اللغز الإنجليزي قائماً على تورية مثل `"Red Herring"` أو اختصار حروف أولى (`Acrostic`) يهجّئ اسم المجرم، أو اسم متلاعب بلفظه على طريقة *Ace Attorney* (مثل *Redd White* أو *Frank Sahwit*)، فإن ترجمته حرفياً إلى العربية تقتل اللغز إكلينيكياً: يحدّق اللاعب العربي في جملة بلا معنى ويعجز عن الحل رغم ذكائه! هنا لا ينفع «المترجم الأمين»؛ تحتاج إلى **«إعادة خلق إبداعية» (`Transcreation`)** تبني لغزاً عربياً جديداً بنفس درجة الذكاء ونفس المنطق الوظيفي.
-
-### 2. التنفيذ العملي
-- صنّف كل لغز لفظي في اللعبة بوسم صريح (`WORDPLAY_CLUE`) وحدّد **وظيفته المنطقية المجردة** قبل كتابته بالعربية (مثلاً: «العبارة الأولى يجب أن تملك معنيين: مهنة + مكان»، أو «أول حرف من كل سطر يشكّل اسم الشارع»).
-- عند التوطين أو الكتابة الثنائية (عربي + إنجليزي)، طبّق **قاعدة «المكافئ الوظيفي لا المعجمي»**:
-  - **ألغاز الحروف الأولى (`Acrostics`) والشيفرات:** أعد كتابة الرسالة بالكامل بالعربية بحيث تصنع الحروف الأولى للأبيات أو السطور الكلمة العربية المطلوبة بالضبط.
-  - **التورية والجناس (`Puns / Double Meanings`):** استثمر ثراء الجذور العربية الهائل (`عين` = بصر / جاسوس / نبع، `ساعة` = وقت / آلة، `دم` / `ذمة`، `حساب` = مال / عقاب، `مفتاح` = حديدي / دليل).
-  - **الأمثال والكنايات الخادعة:** استبدل المثل الإنجليزي بمثل عربي حيّ يحمل نفس الفخ المنطقي دون ترجمته كلمة بكلمة.
-- اختبر اللغز العربي وحده مع لاعب لم يقرأ النسخة الإنجليزية قط؛ إذا احتاج لمعرفة الأصل الإنجليزي ليفهمه فقد فشل التوطين.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — ترجمة حرفية تقتل اللغز):**
-  - *الأصل الإنجليزي (تورية على كلمة Watch = ساعة / راقب):* `"He told me to keep a close watch on the safe."` *(الدليل: ساعة يد مخبأة فوق الخزنة).*
-  - *عربي مترجم حرفياً (ميت تماماً):* «أخبرني أن أراقب الخزنة عن كثب.» *(ضاعت كلمة «ساعة» بالكامل واستحال على اللاعب العربي فهم العلاقة بالخزنة!).*
-- **حيّ ✅ (ذائقة بشرية — إعادة ابتكار وظيفية عربية):**
-  - *عربي مُعاد ابتكاره بذكاء:* «قال لي بالحرف: *حطّ عينك وساعتك* عالخزنة... ووقتها فهمت إنه يمزح!» *(أو في لغز كلمة `الحساب`:* «قال: *الحساب* داخل الدرج الأخير» ← فظن الجميع أنه يعني الانتقام، بينما الدليل الفعلي هو «دفتر الحسابات» داخل الدرج).*
-  - *English Parallel:* `"He said the reckoning—the account—was in the bottom drawer."`
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- ينبّه دليل [LocPick](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity) إلى أن الترجمة الحرفية كثيراً ما تبدو متخشبة أو غامضة، خصوصاً في الحوار التفاعلي، ويفصل دليل [GTE Localize](https://gtelocalize.net/arabic-game-localization/) بين وضوح الفصحى وانغماس اللهجة؛ ومع التورية والأمثال في الألعاب اللغزية يصير `Transcreation` ضرورة لحفظ متعة اللاعب العربي؛ بينما تثبت شكاوى الترجمة في [VaporLens لـ The Case of the Golden Idol](https://vaporlens.app/app/1677770/the_case_of_the_golden_idol) أن ترجمات غير دقيقة (الصينية واليابانية خصوصاً) طمست أدلة حاسمة وجعلت بعض الألغاز عصية على الحل.
-- وفي سلسلة *Ace Attorney*، اشتهرت عملية التوطين التاريخية من اليابانية للإنجليزية بإعادة ابتكار أسماء الشهود والتوريات اللفظية من الصفر لتعمل في ذهن اللاعب المستهدف دون الحاجة لفهم اليابانية، وهو بالضبط المعيار الذهبي المطلوب للنسخة العربية.
-
-### 5. تطبيقها في الإنتاج
-افصل ملفات الألغاز اللفظية في جدول مستقل (`wordplay_puzzles_spec.md`) يشرح للكاتب/الموطّن: (1) ما التورية؟ (2) ما الوثيقة البصرية المرتبطة بها؟ (3) هل يتطلب التعديل العربي تحديث رسمة أو ملصق داخل المشهد (مثل ورقة مكتوبة بخط اليد على المكتب)؟ لا تغلق أصول الفن قبل اعتماد النص العربي للألغاز اللفظية حتى تتطابق الصورة مع الشيفرة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في التورية الكلامية الذكية في كل حوار عادي خارج سياق الألغاز، سيبدو شهود النوار كشعراء يتسابقون في البديع والجناس لا كأشخاص مذعورين. احتفظ بالتلاعب اللفظي الكثيف لـ **الرسائل المشفّرة، الوصايا الغامضة، الألقاب، والزلات الذكية** حيث يكون له وظيفة استنتاجية أو طابع شخصي واضح.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب عربي لا يعرف كلمة إنجليزية واحدة حلّ كل لغز لفظي وتورية في اللعبة بمتعة ووضوح تام دون العودة للنسخة الأجنبية؟
-> **شرط الرفض:** وجود تورية أو لغز حروف أو كناية مترجمة حرفياً لا يعمل معناها المزدوج في العربية، أو إجبار اللاعب على التفكير بكلمة إنجليزية داخل واجهة عربية.
-
----
-
-## 29. صيغ المخاطبة والألقاب العربية لرسم ميزان القوة في الاستجواب (Arabic Honorifics & Register Shifts in Interrogations)
-
-### 1. الجوهر البشري
-اللغة الإنجليزية تفتقر اليوم إلى تدرج ضمائر المخاطبة؛ الكل يقال له `"You"`. أما العربية فتمتلك سلاحاً نفسياً درامياً لا يُقدّر بثمن في غرف التحقيق: **خريطة الألقاب وصيغ المخاطبة** (`يا طويل العمر / سيادتك / حضرتك / يا أستاذ / يا أخ / اسمع أنت`). في ثقافتنا العربية، انتقال شاهد واحد في منتصف الاستجواب من «تحت أمرك يا حضرة المحقق» إلى «اسمعني زين يا أستاذ...» ثم إلى «أنت مين أصلاً عشان تسألني؟» هو زلزال درامي كامل يخبرك من يملك الغلبة في الغرفة ومن سقطت هيبته دون كلمة شرح واحدة.
-
-### 2. التنفيذ العملي
-- ارسم **سلّماً واضحاً لـ 4 درجات مخاطبة عربية** ووزّع شخصيات القضية عليه حسب ميزان القوة الحالي:
-  1. **الدرجة العليا (خضوع أو سخرية مهذبة خطيرة):** `سيادتك`، `سعادتك`، `حضرة المحقق`، `يا باشا` (تُستخدم بصدق من الموظف الخائف، وبسمّ بارد من المتنفذ الساخر).
-  2. **الدرجة المهنية المتكافئة:** `يا أستاذ`، `يا دكتور`، `يا مهندس`، `حضرتك` (مسافة محترمة لكن بلا خضوع).
-  3. **الدرجة الحميمية أو الشعبية الحذرة:** `يا خوي`، `يا ابن الناس`، `يا عمي`، `يا بنتي` (محاولة استعطاف أو تقليص المسافة لتمرير كذبة).
-  4. **الدرجة الصدامية (إسقاط الهيبة):** `أنت` المباشرة، نداء المحقق باسمه الأول مجرداً، أو تجاهل لقبه تماماً (`اسمع يا طارق، الورق هذا ما يمشي هنا`).
-- اجعل **تحوّل اللقب (`Honorific Shift`)** حدثاً مقصوداً يرافق تحوّل السيطرة في المشهد:
-  - شاهد يبدأ بـ `يا حضرة المحقق` ثم ينزل إلى `يا أستاذ` لحظة يكتشف أنك لا تملك إذن تفتيش.
-  - أو متهم متغطرس يبدأ بندائك `يا شاطر` ثم ينزلق فجأة إلى `يا حضرة الضابط، أرجوك` حين تضع دليل الإدانة أمامه.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — تسطيح إنجليزي بارد يضيع سلاح العربية):**
-  - *عربي مترجم آلياً (نفس النداء الآلي طوال المشهد من الجميع):*
-    - *(المدير الثري):* «أنت لا تملك دليلاً أيها المحقق.»
-    - *(الحارس الفقير):* «أنت لا تفهم ما حدث أيها المحقق.»
-    - *(القاتل المحاصر):* «أنت مخطئ أيها المحقق!»
-  - *English Flatness:* Repeating "you, Detective" identically across class and dominance shifts.
-- **حيّ ✅ (ذائقة بشرية — تحوّل اللقب يكشف انقلاب ميزان القوة):**
-  - *عربي طبيعي حيّ (مقاول متنفذ أمام المحقق):*
-    - *(قبل الدليل — تعالٍ مهذب):* «يا ولدي، الدنيا ما تمشي كذا... قهوتك وعشاك عندي، وسيب الأوراق هذي للي يفهمون فيها.»
-    - *(بعد إبراز كشف الحساب المهرّب — ارتباك وتراجع للرسمية):* «لحظة... يا حضرة المحقق، هذا الكشف ما يخصني، خلّنا نتفاهم بهدوء يا أستاذ.»
-  - *English Craft:*
-    - *(Dominant):* "Listen, kid, that's not how this town works. Leave the ledgers to grown-ups."
-    - *(Cornered):* "Wait—Inspector, please. That account isn't mine. Let's talk like professionals, sir."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- الإحساس الفوري بالتراتبية الاجتماعية (من يخاطب من، وبأي قدر من الخشوع أو الاستعلاء) يصنع التوتر الحقيقي في التحقيق داخل مجتمع طبقي، وكذلك في *Disco Elysium* و*Papers, Please*. وفي [تقرير Game Developer عن Pentiment](https://www.gamedeveloper.com/design/pentiment-director-explains-how-going-all-in-on-fonts-helped-elevate-the-medieval-detective-rpg-) أن خطوط الحوار صُمّمت لتعكس اختلاف الطبقات والثقافات والرؤى.
-- وتوصي مراجع التوطين العربي بلغة محترمة متوازنة ([LocPick](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity))، وتنبّه إلى أن العربية تُجنّس الأفعال والصفات والأسماء ([GTE Localize](https://gtelocalize.net/arabic-game-localization/))؛ ومن هنا تصير الألقاب وصيغ الاحترام أداة سردية غنية تُفقد عند الترجمة الحرفية لضمائر الإنجليزية المحايدة.
-
-### 5. تطبيقها في الإنتاج
-أدرج في بطاقة كل شخصية جدولاً مصغراً بعنوان `address_forms` يحدد: (كيف تخاطب المحقق وهي مسيطرة؟ كيف تخاطبه وهي خائفة؟ كيف تخاطب من هم أدنى منها طبقة؟). احرص في مراجعة التوطين العربي ألا يتحول كل `Sir / Detective` تلقائياً إلى `سيدي` أو `أيها المحقق` المكررة؛ بدّلها بدقة بين `يا أستاذ` و`حضرة الضابط` و`طال عمرك` و`أنت` وفق المشهد.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-حشو كل سطر بلقب مكرر (`نعم يا حضرة المحقق... لا يا حضرة المحقق... أرجوك يا حضرة المحقق`) يثقل الإيقاع ويجعل الجمل رتيبة. استعمل اللقب في **بداية المشهد** لتأسيس المقام، وفي **لحظة الانعطاف الدرامي** حين يتغير ميزان القوة، ثم اترك بقية السطور تتدفق بحرية.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يتغير لقب مخاطبة المحقق أو صيغة الاحترام على لسان الخصم لحظةَ انقلاب السيطرة داخل الاستجواب؟
-> **شرط الرفض:** تكرار لقب واحد آلي (`أيها المحقق` / `سيدي`) على ألسنة الغني والفقير والمسيطر والمهزوم بنفس النبرة طوال اللعبة.
-
----
-
-## 30. تفكيك تراكيب الجمل الديناميكية وقواعد المثنى والجمع في دفاتر الأدلة العربية (Arabic Dynamic Clue-Board Syntax, Dual/Plural & BiDi Integrity)
-
-### 1. الجوهر البشري
-في ألعاب الاستنتاج الحديثة على غرار *The Case of the Golden Idol* و*The Roottrees are Dead*، يصبح «بناء الجملة الاستنتاجية» هو اللعب ذاته: يسحب اللاعب بطاقة اسم وبطاقة فعل وبطاقة غرض ليكمل عبارة مثل `[سالم] [سمّم] [الكأس]`. هذه الآلية تعمل بسلاسة في الإنجليزية لأن الفعل فيها نادراً ما يتصرف بالجنس أو المثنى، لكنها **تتحول إلى كابوس لغوي مكسور في العربية** إن لم تُصمم من البداية بالعربية! لصق كلمات منفصلة برمجياً يُنتج كوارث مضحكة مثل `[سارة] [قتل] [الضحيان] بـ [2 سكين]` مع انقلاب اتجاه الأرقام وتقطّع الحروف — فتنهار هيبة التحقيق في لحظة الذروة الاستنتاجية بالذات.
-
-### 2. التنفيذ العملي
-- لا تترجم قوالب الجمل الديناميكية (`Fill-in-the-Blank Templates`) حرفياً من ترتيب الإنجليزية (`Subject + Verb + Object`)؛ صمّم **قالب جملة عربية أصلية** يحل مشكلات التصريف والعدد بأناقة:
-  1. **حيّد التذكير والتأنيث في خانات «املأ الفراغ» باستخدام الصياغة الاسمية أو الجدولية (`Case Card`):** بدلاً من `[الفاعل] + [فعل متصرف] + [المفعول]` التي تفضح جنس الفاعل أو تكسر النحو، استخدم بنية البطاقة التحقيقية:
-     - `الجاني: [بطاقة اسم] | الأداة: [بطاقة غرض] | الدافع: [بطاقة سبب]`
-     - أو صيغة مصدرية محايدة نحوياً: `تورّط [الاسم] في [الفعل المصدري: تسميم / تزوير / سرقة] [الهدف] باستخدام [الأداة].` *(هنا «تورّط» أو «جريمة» لا تفضح الجنس وتصلح للمذكر والمؤنث إن استُخدمت بنية: `الفاعل في جريمة [المصدر]: [الاسم]`)*.
-  2. **ادعم قواعد العدد العربية الـ 6 الكاملة (`CLDR Plural Rules`)** في كل عدّاد أدلة أو ملفات (`0، 1، 2 مثنى، 3–10 جمع، 11–99 تمييز مفرد، 100+`): قل `دليلان` و`3 أدلة` و`12 دليلاً`، لا `2 دليل` أو `12 أدلة`!
-  3. **احمِ سلامة ثنائية الاتجاه (`BiDi`) والاتصالية:** استخدم علامات العزل (`LRI/RLI/PDI`) حول الأرقام والتواريخ وأكواد الملفات اللاتينية (`ملف #409-C`) حتى لا ينقلب ترتيب الرمز والأرقام، وتحقق أن الخط العربي يدعم `HarfBuzz/ICU` للاتصالية الكاملة دون حروف مقطّعة أو معكوسة.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — لصق برمجي مكسور يقتل الاستنتاج):**
-  - *عربي مكسور برمجياً:* `[ليلى] [أطلق النار على] [خالد] في [الساعة 00:9] باستخدام [2 رصاصة] — (تبقى 1 أدلة غير محلولة).` *(خطأ تأنيث يفضح الجنس أو يفسد النحو + وقت معكوس BiDi + كسر المثنى والجمع).*
-  - *English Pitfall Analog:* Hardcoded string concatenation (`"{name} {verb} {count} clues"`) assuming zero inflection or gender agreement.
-- **حيّ ✅ (ذائقة بشرية — لوحة استنتاج عربية نقية):**
-  - *عربي مصمم بوعي هندسي ونحوي:*
-    - `وقعت جريمة [التسميم] عند الساعة 9:00، والمنفّذ: [ليلى]، والأداة: [قنينة الأنسولين]، والضحية: [خالد].`
-    - *عدّاد التقدم:* `بقي دليل واحد` ← `بقي دليلان` ← `بقيت 3 أدلة` ← `بقي 11 دليلاً`.
-  - *English Craft:* Structured deduction clauses (`Method / Perpetrator / Weapon / Victim`) + full pluralized counter states and clean BiDi-isolated timestamps.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يستعرض مقالا [LocalizeDirect](https://www.localizedirect.com/posts/arabic-game-localization/) و[LocPick](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity) بالتحليل التقني كيف أن المثنى وصيغ الجمع في العربية، وتغيّر المتغيرات بحسب الجنس والعدد (ومنه خطر الدمج البرمجي `String Concatenation`)، وانكسار النصوص المختلطة اللغة (`BiDi`) مواضع متكررة لكسر واجهات الألعاب العربية.
-- وفي ألعاب ألواح الاستنتاج مثل *The Case of the Golden Idol* ([Thinky Games](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/)) و*The Roottrees are Dead* ([Robin Ward](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/))، يرتكز «طور التفكير» كله على وضوح النص على اللوحة وتدفقه القرائي (وقد صدّر مطوّر Roottrees الحقول المعدّة للترجمة إلى ملف CSV منذ البناء)؛ لذا فإن أي خلل نحوي أو اتجاهي في لوحة الأدلة العربية يضرب صميم متعة اللعبة نفسها.
-
-### 5. تطبيقها في الإنتاج
-في Godot 4 (الذي يدمج `TextServerAdvanced` مع دعم `HarfBuzz/ICU` وRTL)، فعّل `layout_direction = RTL` لجذر لوحة الاستنتاج (`CaseBoard`)، واستخدم دالة مساعدة صغيرة `format_ar_count(n, forms)` تطبق قواعد العدد الست على كل عدّاد أدلة وصفحات. وللجمل المركّبة (`Golden Idol style`)، صمّم القالب العربي كـ **بيانات مهيكلة (بطاقة: الحدث / المنفذ / الضحية / السبب)** أو أضف حقل `verb_f` و`verb_m` فقط *بعد* إقفال الإجابة الصحيحة في ملخص القضية حتى لا يفضح القالب جنس الجاني أثناء التفكير!
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا حولت كل جملة استنتاجية إلى نموذج جدول إكسل بارد بلا روح (`الخانة 1 / الخانة 2 / الخانة 3`) فقط هرباً من النحو العربي، ستفقد لذة قراءة «حكاية الجريمة تتكشف كجملة متكاملة». الصيغ المصدرية الذكية (`حدثت واقعة [السرقة] في [المخزن] بتدبير من [الاسم] بدافع [السبب]`) تحفظ جمال الجملة السردية العربية وسلامتها النحوية وحيادها الجنسي في آنٍ واحد.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند ملء لوحة الاستنتاج بأسماء ذكور وإناث وأرقام `1، 2، 3، 11` وأكواد ملفات لاتينية، هل تُقرأ كل عبارة عربية بسلاسة نحوية كاملة واتجاه RTL سليم دون كسر مثنى أو فضح جنس؟
-> **شرط الرفض:** ظهور أي خطأ مثل `2 أدلة`، أو تذكير فعل مع اسم مؤنث، أو انقلاب رقم الساعة (`00:9`)، أو تقطّع حرف عربي داخل بطاقة دليل.
+### 2. In practice
+- Define 3 to 6 voices with distinct agendas, for example cold logic, paranoid instinct, physical exhaustion, and conscience. This works even for a two-sided mental notebook. Do not use one sterile narrator.
+- Give each voice a favorite sin (a `Cognitive Bias`). Logic dismisses emotion and gets the motive wrong. Instinct sees a conspiracy in an innocent cup of tea. The voices then stop being a free cheat that always tells the truth.
+- Make two voices collide inside the scene in two consecutive lines, 10 to 18 words each, before the player picks a reply to the witness.
+- Trigger each interruption from a real state: fatigue level, a clue already found, or a moral choice the player made.
+
+### 3. Dead vs alive
+- **Dead:** *(internal thought)* "Hmm, he seems to be lying because his hand is shaking. I should press him harder to uncover the full truth."
+- **Alive:**
+  - **[STREET PARANOIA]:** "Hand's shaking on the lighter. He's lying. Gut him with the next question."
+  - **[BURNOUT]:** "Or he hasn't eaten since Tuesday, just like you. Don't burn your only witness playing tough."
+
+### 4. In real games
+- *Disco Elysium* splits the detective's mind into 24 skills that behave as independent characters with whims and conflicts. They cut into dialogue through hidden `Passive Checks` and push the player toward a sharp deduction one time and a funny social disaster the next. Its writers say in the [Articy showcase](https://www.articy.com/en/showcase/disco-elysium/) that any new skill voice had to be reflected in every dialogue.
+- Skills such as `Authority` and `Drama` act as unreliable companions inside the head, so the game needs no traditional explaining narrator. Examining a corpse or questioning a waiter becomes a tense group conversation. The author of [Disco Elysium Is Blowing My Mind](https://fanfare.pub/disco-elysium-is-blowing-my-mind-301aec682891) ranks its writing and acting above everything coming out of Netflix.
+
+### 5. In production
+A small indie project should not imitate 24 voices. Three or 4 sharply designed ones do more than 20 that repeat each other. In Godot, store them as an array of `VoiceProfile` with a name color, a distinct SFX tone on appearance, and an activation `threshold` tied to player variables. When a voice cuts in, have it add one extra, unsafe dialogue option next to the standard ones.
+
+### 6. Limits
+If voices interrupt every two lines of a tense interrogation, the witness loses their rhythm and the crime drowns in mental chatter. Keep interruptions rare and decisive, once or twice per conversation. A voice must never solve the puzzle for the player. That is detective vision in literary clothes.
+
+### 7. Taste test
+> **Ask:** Can two voices in the detective's head disagree about the same clue and leave the player forced to choose which one to believe?
+>
+> **Reject if:** the monologue is a single wise voice that keeps telling the player "this is suspicious, check this, he's lying," like a tutorial in disguise.
+
+## 04. Have characters notice small things the player did
+
+**Use when:** your dialogue feels like "take the quest and go."
+
+### 1. Human core
+Experienced players recognize a vending-machine character within three words: it waits for "Tell me about the victim," drops the clue, and goes quiet. A noir city feels alive when a taxi driver mentions the ink stain on your sleeve, the undertaker remembers that you refused his cigarette yesterday, or a clerk asks why you are back at the same drawer for the third time. None of that pays out a key or experience points. It shows the player that the city is watching.
+
+### 2. In practice
+- Track 10 to 15 small player habits (`Micro-Flags`) that have no direct link to solving the crime. Do they smoke? Apologize a lot? Go through people's trash in front of them? Take petty bribes? How many times did they repeat a question?
+- Put at least one micro-reactive line in every interrogation scene. It picks up one of those flags in a passing sentence of 6 to 14 words before the scene gets to the case.
+- Do not build a plastic question list that opens 5 topics of equal weight and ticks them off. Tie questions to the relationship and the speaker's mood.
+- Reward curiosity with lines that serve no quest, and that reveal the witness's state of mind or the absurdity of the bureaucracy.
+
+### 3. Dead vs alive
+- **Dead:** "Hello, Detective. Do you have questions about the harbor case? Please select a topic: [1] The Victim [2] The Weapon [3] Leave."
+- **Alive:** "Back again, and still in that soaked coat. If it's Pier Four, fine, but stop dripping on my ledger. What do you want?" The line reads `player_soaked_coat` and `visited_clerk_twice`.
+
+### 4. In real games
+- Writer Justin Keenan explains in [an article on *Disco Elysium*'s micro-reactive writing](https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-) how the game deliberately dropped `Transactional Dialogue` and built what he estimates as thousands of reactions to the player's most trivial decisions. Shave your beard, for example, and Kim's reply changes when it comes up.
+- Dig into the past of Roy, the pawnshop owner, and you learn that he once helped clean up a nuclear waste disaster, and that he has odd opinions on music and hallucinogens. None of it bears on the case. It makes him a person instead of a signpost.
+
+### 5. In production
+Do not build full branches for small details, or the scope explodes. Use conditional snippets (`Inline Reactive Snippets`) in Ink or Godot Dialogue Manager that swap only the opening line or an aside: `{flag_drank_coffee: Smelled the precinct coffee before I saw you.}` As a rough budget, 30 of these spread across the game cost about a tenth of two full story branches.
+
+### 6. Limits
+Chatter becomes noise when the player is chasing a specific contradiction or racing a timer, as at the crowded booth in *Papers, Please*. Put micro-reactions in breathing moments, entrances, and openings. Keep the center of a logical confrontation clean.
+
+### 7. Taste test
+> **Ask:** In the last 3 dialogue scenes, did any character notice something small the player did earlier that was not required to solve the puzzle?
+>
+> **Reject if:** characters work as a fixed question-and-answer list (a `Topic Menu Bot`) that repeats the same cold greeting whatever the player did, wore, or lied about two minutes before.
+
+## 05. Give each speaker a class and a trade
+
+**Use when:** every character talks in the same neutral, polished style.
+
+### 1. Human core
+Generated dialogue gives itself away when the porter, the judge, the thief, and the exhausted nurse all speak in balanced sentences with the same middle-of-the-road vocabulary. Speech carries class, trade, and fatigue. A dockworker measures the world in hours, shifts, and docked pay. A lawyer measures it in liability and disclaimers, and a coroner in tissue and temperature. Let that leak into what they compare things to and what makes them snap.
+
+### 2. In practice
+- Before writing any line for a major character, fill in a voice card with 5 items:
+  1. **Class and money pressure:** afraid of being fired, an arrogant heir, a cautious immigrant?
+  2. **Trade vocabulary:** 6 to 10 words that slip into ordinary talk. An accountant says "it doesn't balance," "there's a shortfall," "settlement."
+  3. **Usual sentence length:** short and clipped, or long and condescending?
+  4. **Blind bias:** hates the police, despises the poor, worships regulations?
+  5. **Forbidden phrase:** a freight worker never says "I regret to trouble you, sir," and a judge never says "honestly, it all went to hell."
+- Do one editing pass for class alone. Delete polished filler (`in fact`, `it is important to understand`, `quite frankly`) and replace it with something from the speaker's trade.
+
+### 3. Dead vs alive
+An exhausted dockworker is asked about a missing crate.
+- **Dead:** "Honestly, Detective, the economic situation here is very difficult and the manager treats us unfairly, which causes me a lot of stress."
+- **Alive:** "Twelve hours on the crane and he docks us for gloves? Let him cry to the precinct over one missing crate. See if I lose sleep."
+
+### 4. In real games
+- People in Revachol, the city of *Disco Elysium*, speak from a historical wound and a class position. The union men differ in vocabulary and structure from the expatriate millionaire or the broken mercenary. Helen Hindpere says in the [Platypus Review](https://platypus1917.org/2025/02/01/forward-looking-return-an-interview-with-disco-elysium-writer-helen-hindpere/) that the team wanted to touch the feeling of defeat after a failed dream. According to [Game Developer's analysis of the writing](https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-), the studio pushed every piece of dialogue to be specific, strange, and faithful to its speaker.
+- *Pentiment* pairs class language (the monks' Latin, the peasants' terse talk, the craftsmen's speech) with the lettering itself, so the gap shows before a full sentence is read. [Game Developer's report on its dynamic fonts](https://www.gamedeveloper.com/design/pentiment-director-explains-how-going-all-in-on-fonts-helped-elevate-the-medieval-detective-rpg-) says the team designed six fonts to reflect differences of class and outlook.
+
+### 5. In production
+Keep the voice cards in `character_voices.md` and make them required reading for every writer and translator. Add a `lexicon_hint` property per speaker. Review all of one speaker's lines together by filtering the table on `speaker_id`, instead of scene by scene. That view exposes voices that sound alike.
+
+### 6. Limits
+Stuffed jargon turns people into jokes, like a doctor with an anatomical term in every sentence or a sailor yelling "Ahoy, matey!" One trade touch every 3 to 4 lines is enough. The strength is in how the character sees the world.
+
+### 7. Taste test
+> **Ask:** If you give a rich witness's line to a poor security guard in the same case, does it sound wrong immediately?
+>
+> **Reject if:** you can swap lines among half the cast and a reader notices no break in vocabulary, tone, or class.
+
+## 06. Shorten the suspect's sentences as evidence lands
+
+**Use when:** you are building the escalation of a confrontation and breaking a suspect's alibi.
+
+### 1. Human core
+A confident liar speaks in long, comfortable sentences and adds side stories with a smile. Each piece of evidence on the desk makes them count exits instead of polishing words, and the sentences shrink to fragments. The player hears the defense breaking in the length of the lines before anything is admitted.
+
+### 2. In practice
+- Build every major interrogation on a three-phase curve:
+  - **Phase 1, control:** sentences of 14 to 22 words, compound, with polite or condescending asides.
+  - **Phase 2, cracking:** 7 to 12 words, quick counter-questions, nervous corrections of small details.
+  - **Phase 3, cornered:** 2 to 6 words, fragments, repeated words, or silence followed by a short outburst.
+- Match the shrinking lines with the text speed (`typewriter speed`) or with shorter audio gaps and a tighter musical pulse, so the eye and ear get the same rhythm.
+- Do not let the sentences collapse in the second line. Spread the drop over 3 evidence hits.
+
+### 3. Dead vs alive
+- **Dead:** *(after the third contradiction)* "Oh no! It appears I have fallen into your trap and can no longer deny that I was at the warehouse on the night of the crime!"
+- **Alive:**
+  - *(opening)* "Twenty years in this trade, Inspector, and I'd risk my name over one shipping manifest?"
+  - *(second piece of evidence)* "My signature? Three desks stamp those before they ever reach mine."
+  - *(cornered)* "No. Never went in. I told you. The lock was already broken."
+
+### 4. In real games
+- The peak of an *Ace Attorney* cross-examination moves the witness from confident showpiece speeches to short, broken cries timed with exaggerated changes of expression, so the player feels the lie being squeezed step by step. Shu Takumi and his team say in [an interview archived by Gyakuten Saiban Library](https://gyakutensaibanlibrary.blogspot.com/2017/02/drunkard-takumi-shu-x-final-boss-inaba.html) that a court where a lawyer exposes contradictions was close to settled before any story existed.
+- The `Logic Chess` confrontations use the opponent's changing reply speed and speech rhythm under pressure as a readable signal for the player's next attack. Motohide Eshiro says in [Portraying Mitsurugi Reiji's Conflict](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) that the challenge was keeping the mechanic from becoming a matter of trying every option.
+
+### 5. In production
+Add a `pressure_stage` field (`1`, `2`, `3`) to every line in interrogation scenes. In Godot, link it to a light text speed multiplier (`cps_multiplier`), a portrait swap (`calm` → `sweat` → `cornered`), and a sound effect that grows tenser. Writing and staging then move together without custom code per line.
+
+### 6. Limits
+Applied the same way to every suspect, the pattern becomes predictable. A cold psychopath may do the reverse and grow calmer and longer-winded when cornered. That exception works only after the player's ear has learned the basic rule.
+
+### 7. Taste test
+> **Ask:** Does the suspect's average word count drop by at least 40 to 50% between the first round and the moment the decisive evidence corners them?
+>
+> **Reject if:** the cornered suspect delivers a long confession with tidy grammar and order, as if reading a prepared press statement.
+
+## 07. Let powerful people threaten politely
+
+**Use when:** you are writing bosses, judges, or corrupt officials.
+
+### 1. Human core
+A character who pounds the table and yells "I'll destroy you" looks weak, because shouting is what people do when they have lost control. The one to fear has a pressed suit, corrects your citation of the statute in a low voice, and asks kindly about your daughter or your mortgage. Their signature is enough to finish you, so they have no need to be angry.
+
+### 2. In practice
+- Ban shouting, insults, and exclamation marks (`!`) for senior authority: the department head, the corrupt judge, the intelligence officer, the company director. Their punctuation is the quiet period (`.`) and the semicolon.
+- Replace the open threat with cold administrative concern: the budget, a transfer to a remote archive, health insurance, "protecting your professional reputation."
+- Have them praise the player's work in the first sentence, then calmly pull the rug in the second.
+- Write them clean and orderly against the detective's mess and exhaustion. The contrast widens the gap without a shot fired.
+
+### 3. Dead vs alive
+- **Dead:** "Listen to me closely, you foolish detective! If you don't close this case immediately, I will destroy your career and make you regret it!"
+- **Alive:** "Thorough report, as always. Between us, the southern archive needs sharp people, and I'd hate for your daughter to switch schools mid-term. Let's sign this off today, shall we?"
+
+### 4. In real games
+- In his [Sparkling Dialogue: A Masterclass](https://www.youtube.com/watch?v=_vRfNtvFVRo&t=990), Jon Ingold analyzes Tyrell's entrance in *Blade Runner*. Rachael controls the whole scene, then steps back and stands behind him as he enters, so we know he is the stronger one before he says anything important. Ingold's conclusion is that Tyrell's power spares him from having to express it.
+- The bureaucratic dread of *Papers, Please* comes from the coldness of the machine. The `Citation` slip and the supervisor's notes never shout. They state the violation and the penalty in dry official language, and the fines come out of the money for your family's heat and food. Lucas Pope says in [Devlog 05](https://dukope.com/devlogs/papers-please/tig-05/) that without these immediate slips the game is broken and no fun.
+- Senior politicians in *Lacuna* speak with a civilized calm that forces crushing moral choices on the detective, with no cackling villains. The team explains in its [Game Developer devlog](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) that conversations branch on the player's decisions into consequences that appear later.
+
+### 5. In production
+Give authority figures a slightly slower rhythm: `typewriter speed` 10 to 15% lower, with a low, calm voice tone. Block `screen shake` while they speak, however serious the veiled threat is. The stillness of the staging is what unsettles.
+
+### 6. Limits
+If every thug in the game speaks with aristocratic coolness, the voice loses its weight and becomes a cliché. Reserve it for people with real institutional or financial power. Make petty criminals and hired hands more nervous and crude, so the contrast works.
+
+### 7. Taste test
+> **Ask:** With the music and portrait removed, does the threat read on paper like kind advice from a caring manager and still tighten the reader's chest?
+>
+> **Reject if:** a senior official or the head of a powerful agency uses repeated exclamation marks or an explicit threat ("I'll kill you," "I'll destroy you," "you'll regret this").
+
+## 08. Turn the player's own words against them
+
+**Use when:** you are designing lying options or an investigation that remembers.
+
+### 1. Human core
+A calm witness smiles and repeats, word for word, a small lie you told twenty minutes ago in another room. From then on the player knows that dialogue choices are recorded and can come back as a noose. They start weighing each sentence as if it were testimony under oath.
+
+### 2. In practice
+- Pick 3 to 5 `Tracked Claims` per case. How did you introduce yourself? Did you claim to know the victim? What time did you give the first witness?
+- Store each claim as an explicit value in the case state (`claim_alibi_time`, `claim_identity`), instead of a bare relationship number (`trust += 1`).
+- When a claim later collides with physical evidence, or with a second character who talked to the first, have the witness clearly quote the player's earlier phrase and ask for an explanation.
+- Give the player a live way out once they are caught. They can improvise a deeper lie, which opens new risks, or admit it, which costs trust but closes the gap.
+
+### 3. Dead vs alive
+The player told the receptionist they were the victim's cousin, then told the boss they were police.
+- **Dead:** "Welcome, Detective. How can I help you with this case?"
+- **Alive:** "Homicide? Funny. Reception rang two minutes ago to say his *cousin* was downstairs. Shall we talk as police, or as family?"
+
+### 4. In real games
+- Jon Ingold explains in [How to Get Away with Murder in Overboard!](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) that the game tracks what you know and what the characters know and believe. In the final scene the passengers gather and trade what they know, and a detective assembles the strongest accusation against the likeliest suspect, usually you. It is up to the others to expose your lies and use your words against you.
+- In *Disco Elysium*, odd statements and empty promises made in front of Kim or the witnesses come back later as the city judges you socially, which gives a spoken choice dramatic weight. Writer Justin Keenan estimates these tiny reactions in the thousands in [Game Developer's article on micro-reactivity](https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-).
+
+### 5. In production
+Do not save free text. Store semantic IDs (`Enum Claims`) in one dictionary, `CaseMemory.player_claims`, for example `{"intro_cover": "journalist"}`. Before the pivotal interview node, add a simple check that swaps the opening line to `confrontation_node` when `player_claims` conflicts with something that reached the witness (`witness_heard_from_reception == true`). It takes little code, and the world seems to be paying attention.
+
+### 6. Limits
+Punishing a contradiction from 4 hours of play earlier feels unfair unless the game offers a log of your claims or a clear reminder in the case notebook. The comeback also has to be logical: the two witnesses met or phoned each other. Strangers who know what you said in a closed room are telepaths.
+
+### 7. Taste test
+> **Ask:** If the player lies early in chapter one and changes their story later, is there a concrete moment when the game grabs them by the collar and reminds them what they said?
+>
+> **Reject if:** the dialogue options allow lying, but no variable stores the lie or no witness ever confronts the player with it.
+
+## 09. Build each interview around one pivotal clue
+
+**Use when:** you are trimming flabby investigation scenes and cutting filler.
+
+### 1. Human core
+A player can hold only so much at once. Four dates, three new names, two family secrets, and two side quests in one talk send them to the log every thirty seconds. Three pleasant minutes that change nothing about their theory feel like wasted time. Each interview should move one piece on the deduction board.
+
+### 2. In practice
+- Put one line at the top of every scene file, titled `PIVOTAL_SHIFT`: "Before this conversation the player thinks A. After it they discover B."
+- If the scene has zero shifts in deduction, delete it or merge it into another. The exception is a very short scene, under 60 seconds, that builds a relationship or slows the pace.
+- If the scene delivers 3 pivotal facts at once, split them. Keep one in the dialogue, move the second to a physical document on the desk, and give the third to another witness.
+- End the conversation when the pivotal fact lands, or one beat later. Do not let the character chatter for five minutes after their most important sentence.
+
+### 3. Dead vs alive
+The official report says the man died at half past eight.
+- **Dead:** "Mr. Rami died at nine, by the way his brother Tariq hated him over the inheritance, also the gold key went missing Tuesday, the secretary drove a blue car to the port, and this rain gives me a headache!"
+- **Alive:** "Don't know who did it, don't care. All I know is the delivery truck rolled out at quarter to nine, and he was still yelling at the driver." One clean fact, and the official time of death is gone.
+
+### 4. In real games
+- Shu Takumi, talking about the birth of *Ace Attorney* ([Nintendo Everything](https://nintendoeverything.com/ace-attorney-creator-on-initial-prototype-and-nearly-suspending-development-maya-and-mias-origins-more/)), recalls testers of the first prototype getting lost when they had to find a single contradiction across the whole trial. The team then set a time for cross-examination and limited the evidence to five pieces.
+- The *Deathloop* team reached the same rule for the radio calls between Colt and Julianna: clips of about 15 seconds and one piece of information per conversation, as told in [its GDC talk](https://www.youtube.com/watch?v=LqC0TfPmgbA&t=2160).
+- The *Lacuna* [devlog](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) explains that dialogue is one of the clue channels feeding the `Case Sheet`. Some of what is said is worldbuilding filler or deliberate misdirection, and some is important evidence.
+
+### 5. In production
+Add `clue_unlocked_id` and `hypothesis_challenged` columns for every conversation node in `narrative_beat_sheet.csv`. If two consecutive rows unlock the same fact in different words, delete one. If a row unlocks 4 clues at once, split it before an artist or programmer starts building it.
+
+### 6. Limits
+One pivotal clue does not mean a dry telegram with no human flavor. An interview can also carry a passing detail that pays off two chapters later (`foreshadowing`), as long as it does not compete with the clue this scene is about.
+
+### 7. Taste test
+> **Ask:** After the dialogue screen closes, can the player say aloud in one sentence, "Now I know that..."?
+>
+> **Reject if:** the player leaves a 3-minute conversation either empty-handed, with no shift in understanding, or buried under 5 competing facts they cannot put in order.
+
+## 10. Give each witness verbal armor that cracks once
+
+**Use when:** you are designing evasive witnesses who hide a trauma or guilt.
+
+### 1. Human core
+The best noir witnesses are scared or guilty people who protect themselves with a way of talking. One hides behind black jokes, another behind office rules and numbers, a third behind too much hospitality. The reward for the detective is the moment the right piece of evidence touches them, the manner drops, and a shaken person is speaking.
+
+### 2. In practice
+- Give every key witness a clear `Linguistic Armor` and one `Crack Trigger`:
+  - **Bureaucracy:** speaks in clauses, dates, and the passive voice ("The envelope was received in accordance with Article 4"). It cracks when you name the person who died because of that clause.
+  - **Sarcasm:** turns every serious question into a mocking joke. It cracks when you prove that they cared about the victim (a photo or old letter they kept).
+- Hold the armor firm for the first 70 to 80% of the conversation, so the player gets used to it.
+- At the crack, change the grammar and the pronoun suddenly: from the passive to "I," or from quick sarcasm to one plain, undecorated sentence.
+
+### 3. Dead vs alive
+A records clerk is asked for the shift logs.
+- **Dead:** "Oh, I only pretend to be a strict bureaucrat because deep down I feel terrible guilt about what happened to my colleague Sami!"
+- **Alive:**
+  - *(armored)* "The release of shift logs without a warrant is prohibited under Section Nine. Procedure is procedure."
+  - *(after Sami's cracked watch is set on the desk)* "...I learned to keep this ledger from him. Shut the door behind you. Please."
+
+### 4. In real games
+- In *Disco Elysium*, Klaasje, Garte, and Measurehead wear elaborate verbal armor: sardonic coolness, dry professional caution, and condescending ideological jargon. It cracks only when the player gets through with specific evidence or a successful empathy check, and the register turns into a painful human admission. One of the writers says in the [Articy showcase](https://www.articy.com/en/showcase/disco-elysium/) that a short aside from Kim or from your skills is sometimes what makes a moment work.
+- In *Her Story*, the interviewed woman keeps up the calm, cooperative wife through most sessions. The mask slips for seconds, in scattered phrases, when a question touches her relationship with her twin sister. [The Guardian's review](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) notes that her performance is mostly calm and emotionally convincing even when the details are shocking.
+
+### 5. In production
+Write two text states for each main witness (`voice_mode = armored | cracked`). Tie the switch to a concrete event: `present_evidence(item_id)` or the playback of a recording. Change the sound with it (mute a music layer or a typewriter in the background) and change the portrait's pose.
+
+### 6. Limits
+If every witness breaks after two questions and starts crying, the game becomes melodrama and loses its noir hardness. Let some characters leave with their armor intact, or with one small crack that only an attentive detective catches. Armor that holds to the end is sometimes the cruelest moment in the case.
+
+### 7. Taste test
+> **Ask:** Is there a concrete difference in vocabulary, pronoun, and sentence length between the witness's speech before the crack and after it?
+>
+> **Reject if:** the character explains why they cling to the mask, or their style is identical before and after the evidence hits.
+
+## 11. Give the liar one detail too many
+
+**Use when:** you are planting a gap inside a testimony that looks solid.
+
+### 1. Human core
+Ask an honest person about last night and you get ordinary holes: "Went home, ate something, slept." A liar who spent the night memorizing an alibi volunteers what nobody asked for, such as the exact minute, the blue umbrella, the light drizzle. The player notices the excess without any red flash over the witness's head.
+
+### 2. In practice
+- In a false testimony, plant one unrequested detail (an exact minute, a coat color, a table number, the weather) inside an ordinary, innocent sentence.
+- Give honest testimonies a healthy human blur: "around nine," a forgotten driver's name, a small hesitation. The liar should stand out by being too precise.
+- Tie the extra detail to physical evidence the player can check at the desk (a weather bulletin, a restaurant receipt, a camera log) that destroys that one detail.
+- Do not highlight the suspicious word in bright yellow. Let the player notice that the witness remembers the brand of tea but not who sat across from them.
+
+### 3. Dead vs alive
+- **Dead:** "I'm completely innocent! I wasn't at the office at ten, and I swear I never touched the safe or knew its combination!"
+- **Alive:** "I was at the Nile Café. Window booth, mint tea, twelve even. Cashier had a brown leather watch. Never went near the office." The player later finds out that the café closed for renovation two days earlier.
+
+### 4. In real games
+- In *Her Story*, rehearsed accounts show when the woman over-describes the neat, comfortable details of her marriage, then gets confused by a detail outside the script. [The Guardian's review](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) mentions that her appearance changes sharply across the seven sessions, and that one outfit is part of a new way of addressing the police.
+- False testimony in *Ace Attorney* often rests on an extra detail the witness is proud of, such as a stopped clock or a particular gunshot sound. [10 Dialogue Don'ts](https://www.gamedeveloper.com/design/story-design-tips-10-dialogue-don-ts) insists that a character should not state their real goal while pursuing it. Shu Takumi says [via Nintendo Everything](https://nintendoeverything.com/ace-attorney-creator-on-initial-prototype-and-nearly-suspending-development-maya-and-mias-origins-more/) that he built the first game's cases from a list of his favorite contradictions, such as a victim who ate meat on the bone with no bone to be found.
+
+### 5. In production
+Add a `rehearsed_anchor` field to the case file that links one line of dialogue to a matching desk document (`evidence_id`). In review, check that the same witness speaks in natural approximations wherever they are not lying. The artificial precision appears only when questions get close to the time window of the crime.
+
+### 6. Limits
+If every witness with a precise memory is the killer, players learn the rule and convict accountants on sight. Include at least one honest witness who is obsessively exact by nature, such as an archive clerk or a watchmaker, so the deduction rests on evidence.
+
+### 7. Taste test
+> **Ask:** Is the lie exposed through a small, unrequested detail that the witness volunteered and another document then disproved?
+>
+> **Reject if:** the suspect gives themselves away with cartoon stuttering ("I-I-I didn't do anything!") or with a silly statement that contradicts itself in the same sentence.
+
+## 12. Make skipping a conversation cost something
+
+**Use when:** you notice that players press skip and lose nothing.
+
+### 1. Human core
+Once players find out they can mash through every conversation (`Skip-Mashing`) and solve the case from map icons or a task list, nobody is investigating anymore. If the caller's tone hides the file code, or the moment you accept a fact closes one door and opens another, players start to listen.
+
+### 2. In practice
+- Every conversation or phone call must change the state of play in at least one of 3 ways:
+  1. It changes a rule or fact that is not copied word for word into a ready-made task, such as a passport number spoken aloud or a temporary exception at the desk.
+  2. It changes another witness's behavior or a later situation based on your reply: a source closes, a suspect is warned, an entry permit is won.
+  3. It plants a contradiction in the voice or wording that the written documents alone do not show.
+- Delete any task summary that writes the deduction for the player (`Task: Go accuse Khalid because he lied`). Record only the raw material: "Khalid said he left at nine."
+- Keep calls and scenes to 45 to 90 seconds, so players are not bored into skipping.
+
+### 3. Dead vs alive
+- **Dead:** a character rambles for 12 lines about the weather and their health, then a yellow box pops up: `[Quest Updated: Key is hidden under the elevator. Click Continue]`
+- **Alive:** "Listen, I'm not saying it twice. The man who signs those permits never uses a blue stamp. Black, always tilted left. You see blue today, send it to inspection. Bye." No task notification follows. A player who skipped the call makes a wrong inspection two minutes later.
+
+### 4. In real games
+- Detective games are often criticized for long dialogue that can be skipped with no loss of a clue or consequence. *Lacuna* is built the other way: no conversation repeats, so listening is part of gathering clues for the case sheet ([devlog on Game Developer](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-)).
+- In *Papers, Please*, a traveler's passing warning about the man behind her can look like side chatter, but ignoring it changes what you read in the next day's newspaper. Players of the test version discussed this same case in [Lucas Pope's Devlog 05](https://dukope.com/devlogs/papers-please/tig-05/).
+
+### 5. In production
+Run a `Skip-Mash Test` in every QA round. Play the scene while hammering the skip button, then see whether you can still reach the right decision from the interface alone. If you can, either the scene is redundant and should be deleted, or your interface is leaking its conclusion.
+
+### 6. Limits
+Dialogue that matters is no excuse for poor accessibility. If a witness says a number or a pivotal detail, keep a `Transcript Log` the player can return to after a distraction. The log stores the witness's raw words and never the finished solution.
+
+### 7. Taste test
+> **Ask:** If you delete this whole scene, does a clue break or does one concrete decision in the case change course?
+>
+> **Reject if:** a player can mash skip through the conversation and still solve the entire case from the task window or glowing markers.
+
+## 13. Recognize every speaker with the name tag hidden
+
+**Use when:** you are reviewing the script and checking that characters sound different.
+
+### 1. Human core
+Cover the names in a well-written detective scene and after three sentences you still know who is talking. One person starts with a cautious correction, another breaks off into short sarcastic questions, a third talks as if each word costs money. If players must look up at the name tag on every line, those rhythms are missing.
+
+### 2. In practice
+- Separate each main character from the others on four dimensions:
+  1. **Average sentence length:** clipped (4 to 7 words) or long and rambling (15+).
+  2. **Structural habit, instead of a repeated catchphrase:** one starts with the conclusion and then justifies it, another circles the point and never reaches it.
+  3. **Formality:** heavy titles or blunt direct address.
+  4. **Direction of stress:** do they attack, apologize, or change the subject?
+- Before importing the text, export every important scene to a plain text file with the `speaker_name` column hidden. Ask someone else on the team to guess who said each line.
+- If two voices match in more than 30% of their lines, change the rhythm of one of them fundamentally. Swapping two words will not fix it.
+
+### 3. Dead vs alive
+Names are hidden in both versions.
+- **Dead:** "I think this case is very complex and needs more evidence." / "Yes, I completely agree, we must search this place more thoroughly."
+- **Alive:** "File's thin, clock's running. Corpse won't explain it. Check the second drawer." / "Uh, sorry, it's just, aren't we supposed to, you know, wait for the warrant before we open somebody's private drawers?" One is the burned-out veteran, the other the nervous rookie, and nobody needs a tag to tell.
+
+### 4. In real games
+- In *Disco Elysium* you can tell Kim Kitsuragi's orderly professional brevity from Cuno's loud, vulgar chaos and Joyce Messier's calm condescension with names and portraits hidden. [Game Developer's analysis](https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-) says the team wanted every piece of dialogue to be specific, strange, and faithful to its character.
+- [PC Gamer's report](https://www.pcgamer.com/how-pentiments-hand-crafted-fonts-give-pen-and-ink-a-voice/) and [Lettermatic's study](https://lettermatic.com/custom/pentiment) document how *Pentiment* reinforced the different speech rhythms of nobles, monks, and peasants with custom typefaces for each group.
+
+### 5. In production
+Write a small review script that reads a scene's dialogue file and prints it with aliases (`A:`, `B:`, `C:`). Run this blind reading on the first 5 scenes before the text goes to localization or voice recording. Fixing similar voices on paper takes an hour. After recording, the flaw stays in the game.
+
+### 6. Limits
+Avoid caricature tics, like a character who ends every sentence with "my friend!" or stutters on every letter. A good voice comes from the structure of the thinking and the order of the sentence. A repeated verbal tic is tiring within five minutes.
+
+### 7. Taste test
+> **Ask:** With names and portraits hidden in a three-way conversation, can a new reader identify each speaker more than 80% of the time?
+>
+> **Reject if:** the detective, the coroner, and the secretary seem written with the same pen, the same sentence length, and the same neutral coolness.
+
+## 14. Draw the slip out by pressing
+
+**Use when:** you are building a mechanic for pressing witnesses and repeating questions.
+
+### 1. Human core
+A smart witness gives a smooth first testimony. The pleasure of `Pressing` is to lean on a sentence that looks innocent, or say nothing and stare, until the witness fills the gap. While patching it, they let out one small word that an innocent person could not know.
+
+### 2. In practice
+- Build every pivotal testimony in two text layers:
+  - **Initial Statement:** 4 to 5 sentences with no obvious contradiction, where presenting evidence does not work yet.
+  - **Pressed Statement:** one sentence that is added or changed only when the player presses the weak phrase or repeats the question as a quiet provocation ("And that's everything?").
+- Design the slip as `Guilty Knowledge`: the color of a bag the newspapers never mentioned, the method of killing before the forensic report is out, or the past tense for someone who is supposedly only missing.
+- Give the player a clear visual or audio catch when the witness realizes they said too much and backs off at once: "I mean... that's what they said on the news!"
+
+### 3. Dead vs alive
+- **Dead:** *(first testimony, no pressing)* "I didn't kill the boss, he just tripped over the blue wire in the dark and fell off the balcony!"
+- **Alive:**
+  - *(surface)* "Heard a scream upstairs, ran out to the yard, found him on the tiles."
+  - *(after pressing "heard a scream," then a silent stare)* "Yes, a scream! Right after the lock snapped. The glass, I mean the glass! It was pitch black, I didn't see a thing!" The lock puts them upstairs, nowhere near the yard.
+
+### 4. In real games
+- The *Ace Attorney* loop of `Press → Amend → Present` makes you feel that you caught the opponent with their own tongue. Shu Takumi and his colleagues say in [Gyakuten Saiban Library](https://gyakutensaibanlibrary.blogspot.com/2017/02/drunkard-takumi-shu-x-final-boss-inaba.html) that a lawyer exposing contradictions was a nearly settled mechanic before any story existed. Director Yamazaki says in [Portraying Mitsurugi Reiji's Conflict](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) that they wanted Edgeworth to become the one who asks and draws the testimony out.
+- In *Her Story* you never hear the detectives' questions. You infer them from the answers, and the worst slips come when she fills the gap herself. [The Guardian](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) argues that this makes you a viewer instead of an interrogator, which spares you the frustration of not being able to ask what you want.
+
+### 5. In production
+In the testimony data (`TestimonyStatement`), add a `press_branches` array and a boolean `unlocks_amended_line`. When the player presses the right phrase, replace the line in the testimony notebook with a light visual effect: strike out the old one, or insert an italic line in red ink below it.
+
+### 6. Limits
+If every testimony requires pressing every sentence in order (`Press-All Grind`), baiting becomes routine. Give the pressable sentence a subtle textual cue (a break, a hesitation, a small logical gap) that an attentive player can catch.
+
+### 7. Taste test
+> **Ask:** Do the major opponents' testimonies contain a slip that appears only after targeted pressing or silent provocation, and does the witness try to patch it at once?
+>
+> **Reject if:** the witness exposes the contradiction on the first pass with no pressing, or the player has to press 10 dull sentences in a row with no logical cue.
+
+## 15. Break the gloom with dry humor
+
+**Use when:** the noir mood turns suffocating or its darkness becomes a cliché.
+
+### 1. Human core
+Three hours of funeral sentences, endless rain, and a gravel voice on "this filthy city that swallows souls" is `Edgelord Melodrama`. Players go numb and the tragedy becomes funny by accident. An archive clerk mourning a lost stapler in the middle of a murder, or a laundry bill inside a secret intelligence file, keeps them able to feel the next blow.
+
+### 2. In practice
+- Release pressure every 15 to 20 minutes. After a heavy scene (a body examined, a painful accusation, a betrayal), open a small window of everyday absurdity or dry black comedy, 2 to 4 lines only.
+- Take the humor from the friction between the gravity of the crime and the pettiness of daily life: bureaucracy, hunger, a broken coffee machine, a minor witness's vanity. Avoid slapstick jokes that break the world's seriousness.
+- Give the detective or their partner a `Deadpan` voice. A black joke works best with a straight face and no exclamation mark.
+- Do not let the joke eat the tragic moment. Place it before the fall or after the shock.
+
+### 3. Dead vs alive
+- **Dead:** "Darkness devours this rotten city like a hungry beast, and justice is merely a dead illusion in these streets of pain and tears..."
+- **Alive:** "Corpse in the warehouse, ledgers missing, and the desk sergeant won't let me past the tape until I sign for a borrowed pencil. If this city burned down, they'd want the fire in triplicate."
+
+### 4. In real games
+- The detective's absurd failures in *Disco Elysium*, from haggling over the bill for his wrecked hotel room to his tragic, sarcastic remarks, give its political and personal grief its force. Helen Hindpere says in the [Platypus Review](https://platypus1917.org/2025/02/01/forward-looking-return-an-interview-with-disco-elysium-writer-helen-hindpere/) that the team wanted to touch the feeling of defeat after a failed dream.
+- In *Overboard!* ([Jon Ingold on Game Developer](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard)), biting black comedy keeps the murderous heroine from being a gloomy criminal. A breakfast conversation on the ship becomes a sly duel, tense and amused at the same time.
+
+### 5. In production
+Add an `emotional_temperature` column (`bleak`, `tense`, `dry_humor`, `tender`) to the chapter plan and look at the distribution. If 4 scenes in a row are `bleak` with no `dry_humor` break or passing human warmth, plant a dry comic detail in a desk document or a side conversation.
+
+### 6. Limits
+Marvel-style quipping that mocks the crime at its climax, or drops a joke over an innocent person's body, costs the game its moral weight. Black comedy makes fun of the absurd system and of human helplessness. It never makes fun of the victim's pain.
+
+### 7. Taste test
+> **Ask:** In the first hour, is there at least one moment that makes the player smile bitterly at bureaucracy or human frailty without breaking the seriousness of the case?
+>
+> **Reject if:** clichéd monologues about darkness, pain, and the filthy city run on with no dry humor or human warmth, or crude clowning kills the tragedy.
+
+## 16. Let key conversations play only once
+
+**Use when:** you are deciding whether a dialogue tree repeats or gets used up.
+
+### 1. Human core
+If you can return to a witness ten times, press the same question, and hear the same lines, you learn to read lazily. When the player knows that an interview happens once, or that one option closes the door behind it, they lean forward and read between the lines.
+
+### 2. In practice
+- Use a "two questions out of four" rule in critical interviews. The witness has limited patience (a train is coming, a break is ending), so the player cannot exhaust every gray button.
+- Never replay the conversation from the start when the character is clicked again. Use a short reply that shows impatience or a busy person: "Told you all I've got. Unless you have something new, let me work."
+- Provide a readable `Conversation Log` of what was actually said. The tension belongs in choosing and listening, so do not punish a weak memory.
+- Signal a one-shot interview clearly beforehand ("He's got five minutes before the lawyer walks in"), so its weight feels fair.
+
+### 3. Dead vs alive
+- **Dead:** *(fourth click, same smile)* "As I said before, I saw a strange man near the gate! Would you like to ask about another topic? [1] Gate [2] Victim [3] Rain [4] Goodbye."
+- **Alive:**
+  - *(first meeting)* "Bus leaves in two minutes, so that's two questions. What do you want? The key, the gate, the money, or what happened with his sister?"
+  - *(clicked again later)* "We're done, Detective. Talking twice just buys trouble."
+
+### 4. In real games
+- The *Lacuna* developers explain in their [design devlog on Game Developer](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) that hearing every conversation once, with no return to exhaust its branches, follows directly from their principle of no going back. They wanted choices and consequences to lead both design and story, alongside a principle of failing forward.
+- *Her Story* complements this from the other side. Its archive can be rewatched, but there is no list of repeating questions, and a search shows only the first 5 clips. The player has to listen to every spoken word to find the next search term. The writer of [The Guardian's review](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) describes playing with a notebook in hand, writing down clues and circling words.
+
+### 5. In production
+Give each main interrogation scene a `patience_points` variable, usually `2` or `3`. Every substantial question costs one point. At zero, the scene moves to its closing state (`exhausted_state`) and saves the spoken lines to the case log (`CaseTranscript`). Make sure that evidence lost with an unasked question has another route, through a desk document or a second witness, so the case cannot `Soft-Lock`.
+
+### 6. Limits
+A one-time conversation is a disaster if it holds a random password or a unique fact with no log and no alternative. The player then loses the case because their real phone rang. Let the no-repeat rule govern the interaction and the opportunities, while the log keeps the text that was heard.
+
+### 7. Taste test
+> **Ask:** Does the player have to stop and think before choosing a question, because the witness's patience is limited and the tree cannot be exhausted?
+>
+> **Reject if:** the game offers a classic menu of 6 gray questions to press one after another for free, with a witness who repeats the same speech forever.
+
+## 17. Contrast cold documents with raw speech
+
+**Use when:** you are combining office files, letters, and spoken testimony.
+
+### 1. Human core
+Desk and archive games put two worlds on the same table: a typed notice about a citizen in violation of Clause 7, and a voice saying "Please, my daughter has no one else." Put three cold medical lines about a body next to a private letter in shaky, crossed-out handwriting, and the friction carries the emotion without a melodramatic line.
+
+### 2. In practice
+- Split the game's text into 3 clearly different registers:
+  1. **Official:** dry noun phrases, passive voice, reference numbers and dates, zero feelings. "File closed for insufficient evidence."
+  2. **Press and archive:** polished, public, neutral on the surface, with a soft bias underneath. "Informed sources confirm the director's resignation for health reasons."
+  3. **Raw human** (margin notes, private letters, flustered interviews): short sentences, omissions, hesitation, mild swearing, human mistakes. "They lied. He didn't resign. They threw him out after he opened the shipping book."
+- Always place a cold document next to a hot testimony about the same event. The gap between them is the evidence and the tragedy.
+
+### 3. Dead vs alive
+- **Dead:** *(police report)* "We very sadly found the poor worker dead at the factory on Thursday." *(his wife's private note)* "My husband's disappearance was recorded on Thursday, March 12, as reported to the competent authorities."
+- **Alive:**
+  - *(security report)* "Report 409-C. Fatal workplace injury, Crane 2. Closed as operator error. No criminal suspicion."
+  - *(folded note in the victim's pocket)* "If anything happens to me, don't sign their settlement. Brakes got cut yesterday and the engineer knows."
+
+### 4. In real games
+- The deepest human effect in *Papers, Please* comes from the daily collision between the ministry's stony rulebook and the travelers' short, confused pleas through the booth glass. From the earliest sketches, Lucas Pope made the rulebook and the transcript of the traveler's speech two documents to flip through on the same desk ([Devlog 00](https://dukope.com/devlogs/papers-please/tig-00/) and [Devlog 01](https://dukope.com/devlogs/papers-please/tig-01/)).
+- The archive digging in *The Roottrees are Dead* moves constantly between polished business magazine articles and messy, spontaneous web pages from 1998. A smooth lie in a press release falls apart against an angry offhand comment. [Robin Ward's article](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/) puts the game's text at about 90 thousand words.
+
+### 5. In production
+Write a one-page register guide (`register_matrix.md`) that gives each document type (`memo`, `press_clip`, `handwritten_note`, `interrogation`) its own typeface, sentence length, and punctuation rules. In an Arabic localization the contrast grows stronger when documents use precise administrative Standard Arabic and letters and speech use a flexible, living voice (see entry 26).
+
+### 6. Limits
+Sealed legal jargon and 200-word paragraphs give players an administrative headache, and they stop reading documents. Good game bureaucracy is as short and dry as an iron stamp: 30 to 70 words per document.
+
+### 7. Taste test
+> **Ask:** From three sentences (an official report, a news item, a private letter), can you name each document type by its grammar before seeing its visual design?
+>
+> **Reject if:** the victim's private note, the police report, and the newspaper article share the same middle tone.
+
+## 18. Write silence and cut-offs as lines
+
+**Use when:** you are directing dialogue timing, ellipses, and interruptions.
+
+### 1. Human core
+Ask a witness "Did you love your brother?" and let them go quiet for a second and a half, swallow, and say "He paid the shop's rent." The silence tells the player more than a four-page monologue. A line that breaks off right before a name shows someone who caught their tongue just in time.
+
+### 2. In practice
+- Treat a `Pause` as a deliberate text element with set lengths:
+  - Light pause, for hesitation or searching for a lie: `0.4–0.6` seconds.
+  - Heavy pause, a charged silence after a shocking question: `1.2–1.8` seconds, with the portrait held still and the music silent, or a faint sigh.
+- Separate two punctuation marks with different jobs:
+  - **Ellipsis (`...`):** fading out, caution, hiding, swallowing a heavy sentence.
+  - **Em dash:** a sudden interruption by someone else, or a speaker who stops dead on realizing they almost gave themselves away.
+- Sometimes give the player a single option, `[Stay silent]` or `[Stare at the paper and don't answer]`. Let silence break the witness better than an aggressive question now and then.
+
+### 3. Dead vs alive
+- **Dead:** "I paused for a moment because I remembered I hated him, and then decided not to tell you the whole truth, Detective!"
+- **Alive:**
+  - Detective: "Last time you saw Khalid, did you want him to come back?" / Witness: `[1.5s silence]` "You take sugar in your coffee?"
+  - *(a revealing cut-off)* "Nobody was in the cellar except me and `[cut]` I mean I was alone. Definitely alone."
+
+### 4. In real games
+- In *Her Story*, the short silences before an answer, and the quick look away from the camera before the smile returns, are some of the strongest cues to replay a clip and doubt the story. [The Guardian's review](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) says Viva Seifert's performance pours the character's inner life into hundreds of short, intense scenes.
+- Jon Ingold stops in his [Sparkling Dialogue: A Masterclass](https://www.youtube.com/watch?v=_vRfNtvFVRo&t=953) at the introductions in *Blade Runner*. Rachael gives her name without a surname, and Deckard answers with one word, his own name, fewer words than hers. Ingold counts it as a skillful reply, a counterpunch made by saying less. A *Disco Elysium* writer adds in the [Articy showcase](https://www.articy.com/en/showcase/disco-elysium/) that a short aside is sometimes what makes a moment work.
+
+### 5. In production
+Add explicit timing tags to the dialogue engine (`[wait=1.4]` and `[cut]`) instead of printing `...` at normal letter speed. In Godot, have a `RichTextLabel` with a `typewriter` timer slow down at the pause mark and mute the typing sound (`text_blip`) during silence. At an em dash, stop typing abruptly and bring in the interrupting line without waiting for a click.
+
+### 6. Limits
+Ellipses in every line ("Hello... how are you... it's raining...") make the text sag and players click through in irritation. Save heavy silence (`> 1.2s`) for three or four pivotal moments in a whole chapter, and make it skippable after half a second on replay.
+
+### 7. Taste test
+> **Ask:** Does your decisive interrogation have one silence or broken sentence that reveals the painful truth without the witness saying it?
+>
+> **Reject if:** the text is wall-to-wall talk with no room to breathe, or `...` is scattered over more than half of the scene's lines with no psychological meaning.
+
+## 19. Build lies out of mostly true statements
+
+**Use when:** you are writing red herrings and testimony for clever suspects.
+
+### 1. Human core
+"I've never been to that city," with the train ticket in his pocket, is a child's lie. A lie players respect is about 90% true. The witness admits he took the train, even admits he fought with the victim, and hides only the fatal 10%: when he left, or who he handed the envelope to.
+
+### 2. In practice
+- Apply the 90/10 rule. In every misleading testimony, let 4 out of 5 facts check out and support the witness (arrival time, hotel bill, an overheard fight). Hide the lie in one slight change to the fifth: the order of events, the identity of a third person, or the reason for the anger.
+- Let the suspect confess to a smaller guilt to protect the bigger one: "Fine, I took the money from the drawer! But I swear he was already dead." That explains the nerves and the hidden evidence, and makes the player think twice about a murder charge.
+- Give every `Red Herring` a complete human explanation (an affair, smuggling, fear of scandal).
+
+### 3. Dead vs alive
+- **Dead:** "I never knew the victim at all, never argued with him, and never went near his house in my life!" The first photo of them together ends it.
+- **Alive:** "Yeah, I was in his flat at nine-thirty. The whole building heard us. He said he'd tell the company about the shortfall, so I smashed a glass and walked out swearing. And when I slammed that door, he was on his feet, laughing at me." The neighbors and the broken glass confirm almost all of it. But that door was found locked, and it only locks with a key from the outside.
+
+### 4. In real games
+- In *Overboard!*, one of the most successful ways to get away with murder is to admit you were on deck, since witnesses saw you, and spin a near-true story in which the quarrel was a devoted wife's worry. The others, as [Jon Ingold says on Game Developer](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard), expose your lies and use your words against you. [Monte Cook's piece on subtext](https://montecook.substack.com/p/subtext-in-game-writing) explains the same principle.
+- Suspects in *Pentiment* hide real secrets (a forbidden relationship, a debt, an old grudge) that make them lie in part and look very guilty, though their real guilt may not be the murder. Sawyer says ([Game Developer](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment)) that he liked the idea of sometimes settling for your best guess without knowing the killer for certain.
+
+### 5. In production
+Give every suspect file two separate fields: `minor_guilt` (the small guilt that justifies the lying and covering up) and `actual_crime_role` (their real part in the crime). No innocent then acts like a villain for no reason.
+
+### 6. Limits
+If every line of every testimony is subtly twisted, the investigation becomes quicksand. Keep hard physical evidence (time, place, physics) as the objective anchor that clearly separates the true 90% from the false 10%.
+
+### 7. Taste test
+> **Ask:** Can the lying suspect admit an embarrassing part of the truth (a motive, a fight, being at the scene) to protect the central lie?
+>
+> **Reject if:** lies are absolute and naive ("I've never seen him in my life!") and collapse at the first trivial clue, or innocents lie with no convincing human motive.
+
+## 20. Cut interrogation dialogue to a quarter
+
+**Use when:** you are doing the final edit to shorten and sharpen the text.
+
+### 1. Human core
+Detective players already read a lot: documents, maps, names, dates, notebook entries. Every loose sentence of dialogue spends that same reading budget. Hammett, Chandler, and the best indie desk games show that when the polite openings and connecting phrases go, each remaining word hits harder.
+
+### 2. In practice
+- Run `The 25% Compression Pass` on the first draft of every investigation scene:
+  1. Delete all routine greetings and goodbyes ("Welcome, sir, how are you today? Please have a seat... thank you for your time"). `Enter late, leave early`.
+  2. Delete dead filler: "as a matter of fact," "to be completely honest," "as you well know," "I would like to tell you that."
+  3. Turn a sentence with two verbs and two adjectives into one sharp verb and one concrete image.
+- Keep one dialogue box to 12 to 28 words per click: two or three lines readable at a glance, with no scrolling.
+- Read the line again after the cut. If the information, tone, and subtext are still there, the deleted words were dead weight.
+
+### 3. Dead vs alive
+- **Dead:** (44 words) "Good evening, Detective. To be honest, I want to tell you that I really didn't want things to reach this point, but as you well know, if you don't stop investigating the harbor now, very severe consequences will happen to you and your family."
+- **Alive:** (11 words) "Harbor's off limits. Drop the file tonight, for your family's sake."
+
+### 4. In real games
+- In his [Sparkling Dialogue: A Masterclass](https://www.youtube.com/watch?v=_vRfNtvFVRo&t=480), Jon Ingold shows a scene from *Assassin's Creed* and then the Rachael and Deckard scene from *Blade Runner*. He estimates that the second runs about as long with maybe a quarter of the words, and that every word in it does several jobs at once.
+- *Papers, Please* ([Lucas Pope, Devlog 00](https://dukope.com/devlogs/papers-please/tig-00/)) and *Return of the Obra Dinn* tell whole human tragedies in a few words: a plea for a sick child, a scream before a death.
+
+### 5. In production
+Put an automatic word counter in the text checker (`dialogue_lint.py`). Any single line over 35 words in English (32 in Arabic) raises a `Split or Trim` review alert. The 28-word cap is the writing target, and the alert catches whatever slipped past it before it becomes a wall of text on the desk UI.
+
+### 6. Limits
+Compression is not a rule for every game. In a literary, philosophical game built on the pleasure of language, such as *Disco Elysium*, a long flowing paragraph can be the pleasure itself, provided every sentence carries an image or wit instead of greetings and repetition. Always cut the fat. Never cut the character and flavor.
+
+### 7. Taste test
+> **Ask:** If you delete another 35% of this scene's words, does it get faster and tenser without losing a clue? If so, keep cutting.
+>
+> **Reject if:** every scene has routine greetings and goodbyes, or dialogue boxes hold 50+ word walls of text that two sharp lines could replace.
+
+## 21. Let the culprit's lie absorb each proof
+
+**Use when:** you are writing a multi-stage confrontation with a clever opponent.
+
+### 1. Human core
+An opponent who cries and confesses at the first small contradiction loses all standing. The one players respect takes the hit in a second: "Right, my watch was in the room. That only proves he stole it from me before he died." When the lie swallows your evidence and turns it against you, you need three good moves to win.
+
+### 2. In practice
+- Design every major confrontation with the main culprit in 3 `Mutation Rounds`:
+  - **Round 1, elegant denial:** they were not there, or do not know the detail.
+  - **Round 2, swallow and justify:** they admit the evidence you just showed and weave a new innocent explanation around it. "Yes, I went in, because I heard a scream and tried to save him!"
+  - **Round 3, partial sacrifice, then lockdown:** they confess to a smaller moral guilt or blame a third party. They collapse only when the last mutation hits physical evidence that cannot be explained away.
+- Tie every mutation to a slight change in the story that opens a new gap. The mutated lie is a short blanket: pull it over one leg and the other is bare.
+
+### 3. Dead vs alive
+The player presents a pharmacy receipt.
+- **Dead:** "Ah! You caught me, brilliant detective! Yes, I bought the poison and murdered my uncle for the inheritance. Arrest me!"
+- **Alive:**
+  - *(round 1)* "No idea what medicine you mean. I can't stand pharmacies."
+  - *(after seeing their signature on the receipt)* "Fine, I bought it for him. He begged me to keep it from his wife that he was sick. If that's murder, lock up everyone who ever ran an errand for a dying man." The new gap: the medical report shows that he never had that illness.
+
+### 4. In real games
+The big confrontations in *Ace Attorney* rest on fierce opponents who do not give in at the first `Objection!`. They rebuild their argument on top of the evidence you just presented, so you break three layers of justification in a row. Its makers say in [Portraying Mitsurugi Reiji's Conflict](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) that they made that installment's new rival a judge who takes Edgeworth's attacks with a smile. Shu Takumi says in [an interview on Gyakuten Saiban Library](https://gyakutensaibanlibrary.blogspot.com/2017/02/drunkard-takumi-shu-x-final-boss-inaba.html) that he decided from the start that it would be a mystery game.
+
+### 5. In production
+Model the end-of-chapter culprit as a three-state machine (`DefensePhase = 1..3`). Each correct piece of evidence opens an updated testimony (`AmendedTestimony`) instead of jumping to the confession screen. The same room and the same art assets then carry three victories.
+
+### 6. Limits
+Seven rounds of absurd excuses ("Maybe the wind blew the knife out the window!") feel like the writer is stalling and refusing to credit the player. Use two to three rounds at most for the main suspect, and one round for a frightened minor witness.
+
+### 7. Taste test
+> **Ask:** Does the main culprit absorb the player's first strong evidence with a convincing mutated lie that in turn opens the final contradiction?
+>
+> **Reject if:** the culprit collapses and fully confesses at the first evidence shown, or invents an impossible comic excuse only to make the scene longer.
+
+## 22. Keep frozen memories to three lines of dialogue
+
+**Use when:** you are writing short audio clips that precede or document the crime.
+
+### 1. Human core
+The player hears 5 to 15 seconds of the last words spoken in a room: a scream, a whisper, a name, an accent. Then time freezes and they walk among the silent faces and hands. Those few words carry coded evidence about who commands and who obeys, which language or dialect is spoken, and which relationship broke a second before the shot.
+
+### 2. In practice
+- Cap every frozen memory or crime scene recording at 1 to 3 lines (5 to 15 seconds of audio, or 10 to 25 words).
+- Load each line with at least two crossing clues:
+  1. **Identity or rank:** a job title ("Captain!", "Doctor!"), a first name, a family tie ("Brother!"), or a regional accent.
+  2. **Action or timing:** a reference to a movement the player will see frozen a second later. "Throw the key!" sends them looking for a hand stretched toward a key.
+- Do not show the speaker's name during the memory. Let the player match voice and text to open mouths and poses in the 3D or 2D space.
+- Cut the last word off with the sound of the physical event: a shot, a thud, breaking glass, a creaking door.
+
+### 3. Dead vs alive
+- **Dead:** `[Salim the Accountant]:` "Tariq, my cousin, why are you holding that dagger to kill me in the library at ten o'clock?!"
+- **Alive:**
+  - `[Voice 1]:` *(tense, coastal accent)* "Uncle, the latch won't turn."
+  - `[Voice 2]:` *(out of breath)* "Leave the safe! There's boots on the..." An iron door slams over the last word and the scene freezes.
+
+### 4. In real games
+Emily Short's [analysis of *Return of the Obra Dinn*](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) documents a game built on short frozen scenes. At the moments of death, Lucas Pope reduces dialogue to a whisper or a brief cry over a black screen before the diorama freezes. One name called out, or a passing Scottish or French accent, is enough to link two of the sixty people on board with no line of explanation.
+
+### 5. In production
+Store text timing in the memory data (`MemoryClip`), with a visual marker for the unknown speaker's number (`Voice 1` / `Voice 2`, or a sound-wave mark above the character only if the player can see the scene). Never reveal the real name, so the player fills it in the notebook. Offer a one-press replay button in the case notebook, because players will compare tone and faces again and again.
+
+### 6. Limits
+Accent as the only evidence, without clear text support (`Subtitles` that hint at the language or regional term), shuts out deaf and hard of hearing players and anyone who cannot tell foreign accents apart. Some *Obra Dinn* puzzles have drawn this criticism. Always pair the tone with a supporting visual or verbal clue.
+
+### 7. Taste test
+> **Ask:** Does the clip run under 15 seconds and still give the player a clue to identity, relationship, or movement that they must match by eye?
+>
+> **Reject if:** the dialogue is staged exposition ("As you know, brother so-and-so") that announces names and motives, or the clip exceeds 45 seconds of theatrical explanation before the freeze.
+
+## 23. Slip history into passing complaints
+
+**Use when:** you need to convey the city's history and politics without lectures.
+
+### 1. Human core
+No truck driver says, "As you know, the civil war of 1984 collapsed the currency and the harbor district declined." He looks at the banknote in your hand and spits: "That old thing? Won't buy half a pack of smokes since the factory shut." History leaks out through an insult, a proverb, a tax complaint, or a sour comparison, and the city feels a century older than the player's arrival.
+
+### 2. In practice
+- Turn every page of lore (`Lore Doc`) in the design document into 5 to 8 `Offhand Idioms` spread across different characters.
+- Mention the historical event, law, or economic crisis as something locals take for granted. Never stop the scene to explain it to the detective.
+- Use 4 natural channels:
+  1. **Money and prices:** a remark on the cost of a coffee, a ticket, or a bribe.
+  2. **Place and weather:** a passing reference to an old wall, factory smoke, or a district closed after the strike.
+  3. **Local proverb or oath:** an expression that belongs to this city alone.
+  4. **Silent political friction:** a disgusted look at a slogan on a wall, or fear at the name of a security agency.
+
+### 3. Dead vs alive
+- **Dead:** "As you know, Detective, after Northern Corp privatized the port seven years ago, thousands lost their jobs and crime spread through this poor district."
+- **Alive:** "Northern Corp? God help you. Last inspector who went through their books after the sell-off is selling newspapers outside the station. Drink your tea before it's cold."
+
+### 4. In real games
+- Hasson warns in [Story Design Tips: 10 Dialogue Don'ts](https://www.gamedeveloper.com/design/story-design-tips-10-dialogue-don-ts) against characters who state their subtext and real goal outright. A close relative is `As you know, Bob`, where one character tells another what both already know, for the player's sake. *Disco Elysium* avoids it by hiding the history of Revachol's revolution and its class divides in teenagers' insults, old people's nostalgia, and liquor prices.
+- In *Pentiment*, players learn about tensions over tax, printing, and the Church in sixteenth-century Bavaria through dinner chatter with a peasant family and the baker's complaint about the abbey's tax. No dry encyclopedia is forced on them at the start. Art director Hannah Kennedy says ([Game Developer](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment)) that they focused on having many small story moments.
+
+### 5. In production
+If you must explain a historical term or an institution, keep the explanation out of the witness's mouth. Use an optional `Inline Glossary Tooltip` on the highlighted word, like the hover system in *Pentiment*. The dialogue stays natural, and players who want the background can ask for it.
+
+### 6. Limits
+Twelve invented terms in the first five minutes ("The Chronarch banned Phylium trade in the Barax sector") read like an alien language and push players away. The safe rule is one strange term per scene, surrounded by familiar human details (rent, hunger, fear, jealousy) that explain it.
+
+### 7. Taste test
+> **Ask:** Did the player learn one social or political fact about the city from a personal complaint or passing proverb, with no character teaching it as a history lesson?
+>
+> **Reject if:** anyone says "As you know... five years ago...", or a witness delivers more than 40 words of encyclopedic background for the player's benefit.
+
+## 24. Offer embarrassing and reckless dialogue choices
+
+**Use when:** you are designing player options and the hero feels sterilized.
+
+### 1. Human core
+A menu of nice question, tough question, and clever question describes an ideal person with no pulse. Players connect with the detective when one option is embarrassing, desperate, reckless, or admits ignorance, and they pick it because someone who has lived on cold coffee for three days would say exactly that.
+
+### 2. In practice
+- In every 3 to 4 choice screens, add one option outside clean professional behavior, from one of 4 human types:
+  1. **Honest vulnerability:** "Honestly? I have no idea what I'm doing here."
+  2. **Rude recklessness or self-mockery:** "Pay for the suit your rain ruined and I'll leave you alone."
+  3. **An absurd bluff:** the detective pretends to know a subject they know nothing about, and the embarrassment bounces back.
+  4. **Admitted guilt or fatigue:** they stop mid-investigation and ask the witness about their life with unprofessional sincerity.
+- Answer vulnerability or recklessness with an authentic reaction and never with a game over. The witness may laugh and soften, pity the detective and drop their own mask, or close one path and open a funnier, more honest side path (`Failing Upwards`).
+
+### 3. Dead vs alive
+- **Dead:** `[1] Please tell me where you were. / [2] Tell me now! / [3] Let's logically analyze your whereabouts.` Three flavors of the same robot.
+- **Alive:**
+  - `[1]` "Where were you at ten? Come on, I'd like to sleep tonight." *(fatigue)*
+  - `[2]` "Look, I'm a little stupid about banks. Explain it like I'm in third grade." *(humility that disarms a vain accountant)*
+  - `[3]` "If I told you I've been missing my gun since this morning, would you help me out of pity?" *(self-sabotage)*
+
+### 4. In real games
+Some of the best options in *Disco Elysium* let the detective admit that he forgot his own name, beg for money for his room, or make a threat that fails and turns on him. Failure and embarrassment become the emotional and narrative high point. Helen Hindpere says in the [Platypus Review](https://platypus1917.org/2025/02/01/forward-looking-return-an-interview-with-disco-elysium-writer-helen-hindpere/) that they wanted players to discover their own positions through their actions and dialogue choices.
+
+### 5. In production
+Add a variety rule to your review checklist: no choice set may consist of 3 buttons that say the same sentence in three polite tones. Sometimes tie the self-sabotaging option (`vulnerable_choice`) to a drop in `intimidation` and a rise in `disarm_witness`, so players find out that vulnerability can open doors that toughness cannot.
+
+### 6. Limits
+Players lose respect for the detective if reckless options turn into juvenile clowning that clashes with the story's tone, or if they make the character look incompetent at the moment they should prove their skill. Keep vulnerability honest, human, and chosen by the player. Stupidity must never be forced on them.
+
+### 7. Taste test
+> **Ask:** Does the first case contain embarrassing, fragile, or reckless options that tempt the player to click them, only to see how the detective survives the mess?
+>
+> **Reject if:** choices repeat the `[Nice / Tough / Neutral]` pattern and show no flaw, weakness, or real human mood in the detective.
+
+## 25. Fit the line to the length of the walk
+
+**Use when:** you are tying dialogue to player movement or to document checks at the desk.
+
+### 1. Human core
+You reach the door in two seconds, then stare at the wall for forty while your partner finishes a paragraph on the phone. Or you pull a passport from the drawer and the text is gone before you look up from the stamp. A line that finishes just before the elevator arrives feels right.
+
+### 2. In practice
+- Measure average reading and listening time during design:
+  - Comfortable reading of Arabic in a non-blocking box runs at about 2.5 to 3 words per second, so a 15-word line takes about 5 to 6 seconds.
+  - Size `Walk-and-Talk` dialogue to only 75 to 85% of the real path time, so it ends 2 to 3 seconds before the player reaches the door. Never make the player wait for dialogue.
+- In a `Desk-Mystery`, separate paper-checking time from speech time. Do not auto-play 4 timed lines in a row while the player compares a passport number or a map. Advance by manual click, or use very short bubbles (5 to 8 words) that stay readable above the booth until the player stamps.
+- If the player enters a new room mid-conversation, write a natural break or resume line, such as "We'll finish this after we see what's in the office." Do not cut the audio or freeze the door behind an invisible wall.
+
+### 3. Dead vs alive
+- **Dead:** the player crosses a corridor in 5 seconds, hits an invisible lock, and stares at the doorknob for 30 seconds while an unskippable 90-word radio monologue finishes.
+- **Alive:** an 8-second corridor and 14 words: "Watch the secretary. Ten years working for the victim's brother. Don't mention the will." The voice ends about 2 seconds before the player's hand touches the door.
+
+### 4. In real games
+- Travelers in *Papers, Please* speak in very short sentences, so the text does not fight the hand. All of the play is dragging and dropping papers on the desk, as Pope settled it in [Lucas Pope's Devlog 00](https://dukope.com/devlogs/papers-please/tig-00/).
+
+### 5. In production
+Add an `action_duration_sec` column to the table for walking and interactive scenes, with an automatic check that compares `word_count / 2.6` to `0.8 * action_duration_sec`. In Godot, make background dialogue `non-blocking`, with a clean interruption point at the scene transition (`Area2D/Area3D trigger`). Leave confrontations in the player's hands (`manual advance`).
+
+### 6. Limits
+If every sentence is squeezed to fit a 3-second fast walk, the game loses slow reflection and the heavy sitting of an interview room. Match the text to the type of action: quick lines during movement and paper checks, longer breath with full player control when they sit face to face with a suspect.
+
+### 7. Taste test
+> **Ask:** During playtesting, did the player ever stop at a door or wait for audio to finish, or miss a line because they were reading a document on the desk?
+>
+> **Reject if:** a door is held by a speech barrier for more than 3 seconds, or fast automatic text competes with a document the player is reading at the same second.
+
+## 26. Write Arabic files formally and Arabic speech naturally
+
+**Use when:** you are choosing the level of Arabic for the desk and for interrogations.
+
+### 1. Human core
+Written Arabic (Modern Standard Arabic, MSA) and spoken Arabic differ far more than written and spoken English. Many games in Arabic use stiff MSA everywhere, in the style of old dubbed cartoons, so a taxi driver in a run-down district talks like a costume drama. The opposite mistake fills police reports with narrow local dialect, which costs them authority and readers in other Arab countries. The answer is a hybrid: light modern MSA on paper, living speech in the room.
+
+### 2. In practice
+- Fix a two-part register map on day one of production:
+  1. **Documents, interface, police reports, official notebook:** short contemporary MSA with no archaic vocabulary. Write «محضر معاينة» (inspection record), without a pompous adjective attached. Write «مغلق» (closed), not «موصد الإغلاق» (an overwrought "sealed shut").
+  2. **Interrogation and street talk:** "white" Arabic, a neutral spoken form understood across the region. Use short sentences, natural question words and connectors, and everyday nouns such as المخفر (precinct), الشقة (flat), الوردية (shift). Delete theatrical phrases: `إنني حقاً` (verily I), `يا للعجب` (what a wonder), `تباً لك أيها الوغد` (curse you, scoundrel).
+- If the game is set in a specific city (Cairo, Riyadh, Amman, Beirut, Casablanca), flavor the dialogue with its real dialect. Use words everyone knows and avoid deep local terms.
+- Have every Arabic line read aloud. Cut any line that would embarrass an actor in a respectable Arabic crime series.
+
+### 3. Dead vs alive
+- **Dead:** «تباً! يبدو أن الشاهد قد فرّ هارباً عبر الزقاق المظلم!» ("Curses! It appears the witness has taken flight through the dark alley!")
+- **Alive:**
+  - *(desk file, MSA)* «اختفى الشاهد من بوابة الشحن الساعة 22:10.» ("Witness disappeared from the loading gate at 22:10.")
+  - *(detective, spoken)* «طار الشاهد... الحقني قبل ما يضيع في الزحمة.» ("He's gone. Move, before we lose him in the crowd.")
+
+### 4. In real games
+- Two Arabic localization guides, from [LocPick](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity) and [GTE Localize](https://gtelocalize.net/arabic-game-localization/), explain that this gap (`Diglossia`) is one of the main challenges of Arabic. Stilted phrasing feels distant and excessive slang feels unnatural. The target is a balance between the clarity of MSA and the immersion of dialect where the scene needs it.
+- The principle matches *Papers, Please* ([Lucas Pope, Devlog 00](https://dukope.com/devlogs/papers-please/tig-00/)), *Lacuna*, and *Disco Elysium*, where the difference between office language and a tired voice in the field carries much of the narrative identity.
+
+### 5. In production
+Add an `ar_register` column (`official_msa`, `clean_white_ar`, `street_colloquial`) beside every line in `localization.csv`. It stops a translator or writer from smoothing everything into one journalistic MSA, so the report stays cold and readable while the witness stays alive and nervous.
+
+### 6. Limits
+Mixing both levels at random in one sentence reads as clumsy: «إنني أعتقد إن الراجل ده مش مضبوط» starts in formal MSA ("I do believe") and ends in Cairo street talk ("that guy's off"). Obscure dialect also turns a language clue into an unfair vocabulary quiz for players from other countries. Give each character and document one register and keep to it.
+
+### 7. Taste test
+> **Ask:** Read aloud, does the Arabic interrogation sound like an excellent Arabic crime film or series, or like an old cartoon dub and machine translation?
+>
+> **Reject if:** street and precinct characters use dead dubbing phrases (`تباً لك` curse you, `يا للعجب` what a wonder, `إنني أشعر بـ` I verily feel, `هيا بنا الآن` let us go now, `بالفعل يا سيدي` indeed, sir), or official documents and speech share one style.
+
+## 27. Hide the culprit's gender in Arabic grammar
+
+**Use when:** you are writing or localizing a mystery whose unknown person's gender must stay hidden.
+
+### 1. Human core
+English can say "Someone entered the room and locked the door" and reveal nothing. In Arabic almost every verb, adjective, and pronoun is masculine or feminine. A translator who writes «تركت» (she left) where the source has "left" clears every male suspect hours before the solution.
+
+### 2. In practice
+- Before writing or translating anything, list all `Gender-Masked Entities` in the story file: the unknown killer, the anonymous caller, the owner of the envelope, the traitor in the office.
+- Use 4 grammatical tools that hide gender naturally:
+  1. **Neutral role nouns with the default masculine:** `الشخص المسؤول` (the person responsible), `صاحب التوقيع` (the signatory), `الطرف الثالث` (the third party), `المتصل` (the caller). Keep the same masculine agreement for every unknown suspect, whatever the killer's real gender.
+  2. **Passive voice and verbal nouns:** instead of "the killer entered and opened the safe," write «فُتحت الخزنة من الداخل» (the safe was opened from the inside).
+  3. **The trace instead of the actor:** «آثار حذاء عند الشباك» (shoe prints by the window) instead of "the culprit stood by the window."
+  4. **An indefinite member of a group:** «أحد الموجودين في الطابق الثالث» (one of those present on the third floor), masculine by default even if the suspect is a woman.
+- Avoid slashed forms such as `القاتل/ة` or `دخل(ت)`, the equivalent of "he/she" and "s/he." They read like a job application.
+
+### 3. Dead vs alive
+Source line: "The witness saw a shadowy figure by the door carrying a black bag before fleeing."
+- **Dead:** «رأى ظلاً غامضاً عند الباب، وكانت تحمل حقيبة سوداء» ("saw a mysterious shadow by the door, and *she* was carrying a black bag"). The verb gives the woman away.
+- **Alive:** «لمح هيئة غامضة عند الباب... معها حقيبة سوداء، واختفت بسرعة» ("caught a vague figure by the door, black bag in hand, gone in seconds"). The word هيئة (figure) is grammatically feminine, so the feminine verb agrees with the noun and says nothing about the culprit.
+
+### 4. In real games
+- [LocalizeDirect's Arabic guide](https://www.localizedirect.com/posts/arabic-game-localization/) warns explicitly that string tables without gender context for the speaker, the addressee, and the person spoken about lead to serious inflection errors. The risk grows in deduction games, where bad translations break puzzles, as reviews collected on [VaporLens for *The Case of the Golden Idol*](https://vaporlens.app/app/1677770/the_case_of_the_golden_idol) report.
+- In games that hide identities through words and pronouns, such as *Return of the Obra Dinn* and *Her Story*, the puzzle stays fair in Arabic only if this ambiguity survives.
+
+### 5. In production
+Add two required columns to `localization.csv`, `speaker_gender` and `target_gender`, with an explicit value `HIDDEN_SPOILER`. A line with that tag never goes to quick translation. The puzzle designer reviews it, to confirm that the Arabic hides the gender (through "figure," "party," "someone," or the passive) without spoiling or unfairly misleading.
+
+### 6. Limits
+Do not cheat with grammar. If a witness says «رأيت رجلاً يرتدي معطفاً» (I saw a man wearing a coat) and the culprit turns out to be a woman who wore no disguise, you broke the player's trust. Use the default masculine or neutral forms only when the gender is unknown inside the story.
+
+### 7. Taste test
+> **Ask:** Could a smart Arabic player rule out half the suspects from one feminine ending or verb form in a sentence about an unknown person?
+>
+> **Reject if:** an Arabic pronoun or verb leaks the culprit's gender in an early puzzle, or form-style spellings like `القاتل/ة` and `قام(ت)` appear in the narration.
+
+## 28. Rebuild wordplay clues for Arabic players
+
+**Use when:** a puzzle depends on a pun, an acronym, or a proverb.
+
+### 1. Human core
+Sometimes a word is the key to the safe. If the English puzzle rests on a double meaning like "Red Herring", an `Acrostic` that spells the criminal's name, or an *Ace Attorney* style name (*Redd White*, *Frank Sahwit*), a literal Arabic translation leaves a smart player staring at a meaningless sentence. You need `Transcreation`: a new Arabic puzzle that is as clever and does the same logical job.
+
+### 2. In practice
+- Tag every verbal puzzle `WORDPLAY_CLUE` and write its abstract logical function before any Arabic. For example: "The phrase must have two meanings, a profession and a place," or "The first letter of each line spells the street name."
+- Look for a functional equivalent instead of a dictionary one:
+  - **Acrostics and ciphers:** rewrite the whole message so that the Arabic initials spell exactly the needed Arabic word.
+  - **`Puns / Double Meanings`:** use the range of Arabic words: `عين` (eye, spy, spring), `ساعة` (hour, watch), `حساب` (money account, reckoning), `مفتاح` (metal key, clue), or a near-rhyme such as `دم` / `ذمة` (blood / conscience).
+  - **Deceptive proverbs:** swap the English proverb for a living Arabic one that sets the same logical trap.
+- Test the Arabic puzzle alone with a player who has never read the English version. If they need the English to understand it, the localization failed.
+
+### 3. Dead vs alive
+Source clue: "He told me to keep a close watch on the safe." A wristwatch is hidden on top of the safe.
+- **Dead:** «أخبرني أن أراقب الخزنة عن كثب.» ("He told me to monitor the safe closely.") The Arabic verb has no link to a wristwatch, so the clue is gone.
+- **Alive:** «قال لي بالحرف: حطّ عينك وساعتك عالخزنة.» ("He told me, word for word: put your eye and your watch on the safe.") It sounds like an odd joke, and it names the watch. Another working clue: «الحساب داخل الدرج الأخير» ("the *hisab* is in the bottom drawer"). Everyone hears "reckoning" and thinks of revenge. The evidence is the account book in the drawer.
+
+### 4. In real games
+- [LocPick's guide](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity) warns that literal translation often sounds stiff or unclear, especially in interactive dialogue. [GTE Localize's guide](https://gtelocalize.net/arabic-game-localization/) separates the clarity of MSA from the immersion of dialect. Translation complaints on [VaporLens for *The Case of the Golden Idol*](https://vaporlens.app/app/1677770/the_case_of_the_golden_idol) show that inaccurate versions, Chinese and Japanese in particular, erased decisive clues and made some puzzles unsolvable.
+- The Japanese to English localization of *Ace Attorney* is known for reinventing witness names and puns from scratch. Hold the Arabic version to that standard.
+
+### 5. In production
+Keep verbal puzzles in a separate file (`wordplay_puzzles_spec.md`) that tells the writer or localizer: (1) What is the pun? (2) Which visual document is tied to it? (3) Does the Arabic change require a new drawing or poster in the scene, such as a handwritten note on the desk? Do not lock art assets before the Arabic text of these puzzles is approved.
+
+### 6. Limits
+Clever puns in ordinary dialogue make frightened witnesses sound like competing poets. Keep dense wordplay for coded letters, cryptic wills, nicknames, and clever slips, where it has a deductive function or a clear personal character.
+
+### 7. Taste test
+> **Ask:** Can an Arabic player who knows no English solve every verbal puzzle and pun with pleasure and full clarity, without the foreign version?
+>
+> **Reject if:** a pun, letter puzzle, or figure of speech is translated literally and its double meaning fails in Arabic, or the player has to think of an English word inside an Arabic interface.
+
+## 29. Show power shifts through Arabic forms of address
+
+**Use when:** you are tuning respect, condescension, and rudeness in Arabic.
+
+### 1. Human core
+Modern English calls everyone "you." Arabic has a ladder of titles, from سيادتك (Your Excellency) down to a bare أنت (you). A witness who moves from «تحت أمرك يا حضرة المحقق» ("at your service, honorable detective") to «أنت مين أصلاً عشان تسألني؟» ("who are you to question me?") has told the player who now holds the room.
+
+### 2. In practice
+- Draw a ladder of 4 levels and place the case's characters on it by current power:
+  1. **Top (submission, or dangerous polite mockery):** `سيادتك`, `سعادتك` (Your Excellency), `حضرة المحقق` (honorable detective), `يا باشا` (pasha). A frightened clerk means it. A powerful cynic says it with venom.
+  2. **Professional equals:** `يا أستاذ` (sir, mister), `يا دكتور` (doctor), `يا مهندس` (engineer), `حضرتك` (polite you). Respectful distance without submission.
+  3. **Intimate or folksy:** `يا خوي` (brother), `يا عمي` (uncle), `يا بنتي` (my girl). They seek sympathy, or shrink the distance to slip a lie past.
+  4. **Confrontational:** a direct `أنت`, the detective's bare first name, or no title at all: «اسمع يا طارق» ("Listen, Tariq").
+- Make every `Honorific Shift` a deliberate event that marks a change of control:
+  - A witness drops from `يا حضرة المحقق` to `يا أستاذ` the moment they find out you have no search warrant.
+  - An arrogant suspect opens with `يا شاطر` ("clever boy") and slides to «يا حضرة الضابط، أرجوك» ("Officer, please") when the damning evidence lands.
+
+### 3. Dead vs alive
+- **Dead:** the rich manager, the poor guard, and the cornered killer all say «أيها المحقق» ("O Detective"), the textbook vocative, from the first scene to the last.
+- **Alive:** a powerful contractor.
+  - *(before the evidence)* «يا ولدي، الدنيا ما تمشي كذا... سيب الأوراق هذي للي يفهمون فيها.» ("Son, that's not how the world works. Leave these papers to people who understand them.")
+  - *(after the smuggled account statement)* «لحظة... يا حضرة المحقق، هذا الكشف ما يخصني.» ("Wait. Detective, sir, that statement isn't mine.")
+
+### 4. In real games
+- Hearing at once who addresses whom, and with how much reverence or contempt, creates the tension of an investigation in a class society, *Disco Elysium* and *Papers, Please* included. [Game Developer's report on *Pentiment*](https://www.gamedeveloper.com/design/pentiment-director-explains-how-going-all-in-on-fonts-helped-elevate-the-medieval-detective-rpg-) says its dialogue fonts were designed to reflect differences of class, culture, and outlook.
+- Arabic localization references recommend respectful, balanced language ([LocPick](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity)) and note that Arabic genders its verbs, adjectives, and nouns ([GTE Localize](https://gtelocalize.net/arabic-game-localization/)). Titles are a narrative tool that disappears when English's neutral pronouns are translated literally.
+
+### 5. In production
+Put a small `address_forms` table in every character card: how do they address the detective when in control, when afraid, and how do they address people below them? In localization review, do not let every `Sir / Detective` become a repeated `سيدي` (my lord) or `أيها المحقق`. Choose among `يا أستاذ`, `حضرة الضابط` (officer), `طال عمرك` (a Gulf honorific, "long may you live"), and `أنت` to fit the scene.
+
+### 6. Limits
+A title in every line ("Yes, Detective... No, Detective... Please, Detective") drags the rhythm. Use it at the start of the scene to set the rank and at the turn when power changes. Leave the other lines free of it.
+
+### 7. Taste test
+> **Ask:** Does the opponent's title or form of respect for the detective change at the moment control flips?
+>
+> **Reject if:** one mechanical title (`أيها المحقق` or `سيدي`) repeats in the same tone from rich and poor, dominant and defeated, through the whole game.
+
+## 30. Design deduction sentences in Arabic from the start
+
+**Use when:** you are building an Arabic deduction board or assembling clue sentences in code.
+
+### 1. Human core
+In games like *The Case of the Golden Idol* and *The Roottrees are Dead*, building the sentence is the play. English survives gluing `[Salem] [poisoned] [the cup]` together because its verbs rarely inflect. Arabic verbs agree in gender, nouns have a dual form, and numbers change the noun after them. Glued words come out broken.
+
+### 2. In practice
+- Do not translate `Fill-in-the-Blank Templates` from English word order (`Subject + Verb + Object`). Design an original Arabic template:
+  1. **Neutralize gender with nouns or a `Case Card`:** `الجاني: [اسم] | الأداة: [غرض] | الدافع: [سبب]` (Culprit: [name] | Tool: [object] | Motive: [reason]). A verbal noun also works for men and women: `الفاعل في جريمة [التسميم]: [الاسم]` (Perpetrator of the [poisoning]: [name]).
+  2. **Support all 6 number forms (`CLDR Plural Rules`) in every counter:** 0, 1, 2 (dual), 3–10 (plural), 11–99 (singular noun), 100+. Write `دليلان` (two clues), `3 أدلة`, `12 دليلاً`, never `2 دليل` or `12 أدلة`. CLDR goes by the last two digits, so 103 takes the 3–10 form.
+  3. **Protect mixed direction (`BiDi`) and letter joining:** wrap numbers, dates, and Latin file codes such as `#409-C` in isolation marks (`LRI/RLI/PDI`). Check that the font works with `HarfBuzz/ICU` shaping, with no detached or reversed letters.
+
+### 3. Dead vs alive
+- **Dead:** `[ليلى] [أطلق النار على] [خالد] في [الساعة 00:9]`, then `تبقى 1 أدلة` ("[Layla] [shot, masculine] [Khaled] at [00:9]", then "1 clues left"). A masculine verb for a woman, a reversed time, and a wrong count, all from concatenation like `"{name} {verb} {count} clues"`.
+- **Alive:** `وقعت جريمة [التسميم] عند الساعة 9:00، والمنفّذ: [ليلى]، والأداة: [قنينة الأنسولين]، والضحية: [خالد].` ("A [poisoning] took place at 9:00. Perpetrator: [Layla]. Weapon: [insulin vial]. Victim: [Khaled].") The counter runs `بقي دليل واحد` → `بقي دليلان` → `بقيت 3 أدلة` → `بقي 11 دليلاً` (1, 2, 3, and 11 clues left).
+
+### 4. In real games
+- Articles by [LocalizeDirect](https://www.localizedirect.com/posts/arabic-game-localization/) and [LocPick](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity) describe where Arabic game interfaces often break: dual and plural forms, variables that change with gender and number (hence the danger of `String Concatenation`), and mixed-direction text.
+- In *The Case of the Golden Idol* ([Thinky Games](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/)) and *The Roottrees are Dead* ([Robin Ward](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/)), the thinking phase depends on clear, readable text on the board. The *Roottrees* developer exported the translatable fields to a CSV file as part of the build.
+
+### 5. In production
+Godot 4 includes `TextServerAdvanced` with `HarfBuzz/ICU` and RTL support. Set `layout_direction = RTL` on the root of the `CaseBoard`, and run every clue and page counter through a small helper, `format_ar_count(n, forms)`, that applies the six rules. For `Golden Idol style` sentences, store the Arabic template as structured data (event, perpetrator, victim, reason). Or add `verb_f` and `verb_m` fields that appear only after the correct answer locks, so the template never leaks the culprit's gender.
+
+### 6. Limits
+If every deduction becomes a cold spreadsheet (slot 1, slot 2, slot 3) to escape the grammar, players lose the pleasure of a crime unfolding as a full sentence. Verbal nouns keep both: `حدثت واقعة [السرقة] في [المخزن] بتدبير من [الاسم] بدافع [السبب]` (A [theft] took place in [the storeroom], arranged by [name], motivated by [reason]).
+
+### 7. Taste test
+> **Ask:** Fill the board with male and female names, the numbers `1, 2, 3, 11`, and Latin file codes. Does every Arabic phrase read with correct grammar and direction, and no gender leak?
+>
+> **Reject if:** you see an error like `2 أدلة`, a masculine verb with a feminine name, a reversed clock (`00:9`), or a detached Arabic letter inside a clue card.

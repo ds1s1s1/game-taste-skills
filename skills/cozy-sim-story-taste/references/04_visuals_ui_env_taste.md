@@ -1,987 +1,1019 @@
-# ذائقة الألوان والواجهات وتصميم البيئات (Color, UI/UX & Environment Art) — محاكاة وإدارة مع قصة وشخصيات قوية
-
-> **ملاحظة تحريرية للوكيل والمخرج الفني:** هذا المرجع ليس قائمة «تزيين بصري» تضيفها بعد انتهاء البرمجة، بل هو دستور **الحضور الحسي والوضوح العاطفي** لألعاب الإدارة والمتاجر السردية. ارجع إليه عند تأسيس اللوحة اللونية، بناء أي واجهة حِرفة أو تسعير، أو إضاءة المقرّ الآمن والبيئات الخارجية، وطبّق **اختبار الذائقة (Taste Gate)** في نهاية كل بند كحكم قطعي قبل اعتماد أي مشهد أو شاشة. إذا بدا المشهد مثل قالب «باستيل عشوائي» أو واجهة تطبيق إداري معقّم، أوقِفه فوراً وأعِد بناءه من الداخل.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-| :-: | :--- | :--- | :--- |
-| 01 | التحول الحراري للوحة اللونية بين الاستكشاف والإدارة | Day/Night Palette Temperature Flip | عند تصميم ثنائية مغامرة نهارية مقابل إدارة متجر أو مطعم ليلي. |
-| 02 | اللوحة اللونية المنقسمة لمفارقة الرعب اللطيف | Split-Palette Cute-Horror Contrast | عند مزج شخصيات جذابة ومحبوبة بعالم داكن أو دهاليز خطرة. |
-| 03 | تليين ثقل الفقد بلوحة باستيل شفقية دافئة | Storybook Pastel Cushioning for Heavy Themes | عند تغليف موضوعات حزينة كالموت والفقد والوحدة دون كآبة منفّرة. |
-| 04 | انضباط ألوان الرقّ والحبر لإبراز العناصر التفاعلية | Parchment & Ink Desaturated Palette Discipline | عند بناء ألعاب كيمياء أو نباتات أو مكاتب ورقية كثيفة العناصر. |
-| 05 | النيون الخافت والمطر الليلي لصناعة دفء الملاذ | Muted Midnight Neon & Rainy Cafe Palette | عند تصميم مقهى ليلي أو حانة أو متجر صغير وسط مدينة ممطرة. |
-| 06 | تبدّل اللوحة الموسمية كساعة وجدانية للعام | Seasonal Palette Shifts as Emotional Calendar | عند إدارة بلدة أو مزرعة تمرّ بفصول متعاقبة تصنع ذاكرة زمنية. |
-| 07 | فصل إشباع العناصر القابلة للتفاعل عن الخلفية | Interactive-Object Saturation Pop | عندما تتوه الأسماك أو الأعشاب أو الأدوات داخل خلفية مزخرفة. |
-| 08 | الترميز اللوني الدلالي للمكونات والتأثيرات | Color-Coded Ingredient & Effect Semantics | عند تصميم وصفات ومكونات ومشروبات يتكرر تركيبها عشرات المرات. |
-| 09 | تناغم اللوحة الحنينية لرفع قيمة البساطة الهندسية | Warm Nostalgic Low-Poly / Retro Color Harmony | عند استخدام نماذج Low-Poly أو بيكسل اقتصادي وتريد طابعاً فنياً فاخراً. |
-| 10 | انعكاس المزاج العاطفي في نبض ألوان المشهد | Ambient Color Mood Mirroring | عند ربط الإضاءة ومسحة الجو بالحالة النفسية للأرواح أو تصاعد الغموض. |
-| 11 | الواجهة المدمجة بالكامل داخل أدوات العالم (Diegetic UI) | World-Embedded Diegetic Tool Interface | عند تحويل الحِرفة والطبخ والكيمياء من قوائم أزرار إلى أدوات ملموسة. |
-| 12 | ثقل المواد والفيزياء المصغّرة لعناصر الواجهة | Tactile Skeuomorphic Weight & Micro-Physics | عند تصميم سحب الأوراق وقلب الصفحات وتحريك الأصص والأكواب. |
-| 13 | الموسوعة ودفتر الوصفات كواجهة بحث قابلة للوسم | Annotatable Field-Guide & Recipe Book UI | عند بناء نظام استنتاج نباتي أو دفتر وصفات يرجع إليه اللاعب باستمرار. |
-| 14 | الهاتف داخل العالم كمركز قوائم غير كاسر للانغماس | In-Universe Phone as Diegetic Menu Hub | عند تجميع الموسيقى والأخبار والتواصل والطلبات داخل جهاز من العالم. |
-| 15 | انسيابية واجهة التسعير وإدارة القائمة بأقل نقرات | Zero-Friction Price-Tag & Shelf Readability | عند تصميم شاشات عرض البضائع وتسعيرها واختيار قائمة المساء بسرعة. |
-| 16 | شاشة نظيفة تتنفس بإخفاء المؤشرات غير الضرورية | Minimalist HUD & Clean Viewport Breathing | عندما تزدحم الشاشة بأشرطة وأرقام تخنق وجوه الشخصيات وجمال المشهد. |
-| 17 | فقاعات الرموز الفورية لقراءة حالة المكان بنصف ثانية | Iconographic Thought-Bubbles for Fast Parsing | عند إدارة زبائن أو أتباع كثر يحتاجون استجابة سريعة بلا فتح قوائم. |
-| 18 | تدرج كثافة المعلومات عند الطلب فقط | On-Demand Information Density Layering | عند الموازنة بين بساطة السطح الهادئ وعمق الجداول والتقارير للمخططين. |
-| 19 | خطوط طباعة متسقة مع روح العالم وقابلة للتمدد | Cohesive Handcrafted Typography & Scaling | عند اختيار خطوط الحوار والمخطوطات وضبط التوطين العربي واللغات الأخرى. |
-| 20 | إشباع حركي وصوتي مضاعف عند التحصيل والترقية | Juicy Tactile Payoff Micro-Animations | عند تصميم لحظة البيع والقطف والطبخ والترقية لتشعر اليد بلذة الإنجاز. |
-| 21 | دمج البيكسل ثنائي الأبعاد مع بيئة ثلاثية الأبعاد عميقة | 2D Pixel Sprites in 3D Volumetric Depth | عند المزج بين شخصيات بيكسل معبّرة وبيئات ثلاثية الأبعاد مضاءة بحجمية. |
-| 22 | القاعدة أو السفينة كسيرة ذاتية حية للرحلة | Evolving Home-Base as Living Biography | عند تصميم مقرّ أو سفينة أو متجر يحتفظ بأثر الشخصيات والتاريخ العاطفي. |
-| 23 | الطقس خلف الزجاج كصانع فوري للأمان والانتماء | Window-Framed Weather & Cozy Shelter Contrast | عند تأطير المطر والضباب والليل عبر نافذة لتضخيم دفء الداخل. |
-| 24 | تدرّج إضاءة الأعماق كسرد بصري للخطر والمجهول | Depth-Graded Volumetric Lighting Storytelling | عند تصميم استكشاف رأسي أو تدريجي يزداد خطورة بلا خرائط تحذير مزعجة. |
-| 25 | فوضى التفاصيل المنزلية لصناعة «المكان المأهول» | Lived-In Environmental Clutter & Prop Narrative | عند تحويل متجر أو مطبخ معقّم إلى فضاء يبدو مأهولاً منذ سنوات. |
-| 26 | المعالم البصرية الموجهة للفضول بلا أسهم مهمات | Sightline Landmarks Over Quest Markers | عند بناء جزيرة أو بلدة مفتوحة مصغّرة تقود اللاعب بالفضول لا بالأسهم. |
-| 27 | دورة الضوء اليومي كساعة عضوية للمزاج والوقت | Dynamic Time-of-Day Light & Mood Progression | عند جعل مرور الصباح والغروب والليل تجربة جسدية تتنفس بها اللعبة. |
-| 28 | تأطير طاولة الحرفة ببؤرة ضوء دافئة مركّزة | Focused Pool-of-Light Workbench Framing | عند توجيه تركيز العين إلى المكتب أو المرجل أو لوح التقطيع وسط زوايا هادئة. |
-| 29 | التباين المعماري بين الموطن الآمن والبرية الخطرة | Safe-Haven vs. Frontier Architectural Contrast | عند فصل هندسة القرية الدافئة عن قسوة الدهاليز والجزر المنسية. |
-| 30 | حياة الخلفيات الصامتة عبر الحركات المحيطية الرقيقة | Ambient Background Micro-Life | عند إحياء المشاهد الساكنة بحركات صغيرة متواصلة تمنع إحساس اللوحة الميتة. |
+# Cozy sim with story: color, UI, and environments
+
+30 entries. Read the index, then only the entries you need. Entries 1 to 10 cover color, 11 to 20 UI, 21 to 30 environments and light.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Flip color temperature between expedition and shop](#01-flip-color-temperature-between-expedition-and-shop) | You are designing a loop of daytime adventure and nighttime shop or restaurant management. |
+| 02 | [Split the palette between cute hero and corrupt world](#02-split-the-palette-between-cute-hero-and-corrupt-world) | You are putting lovable characters into a dark world or dangerous dungeons. |
+| 03 | [Carry grief in warm twilight pastels](#03-carry-grief-in-warm-twilight-pastels) | You are wrapping death, loss or loneliness in a game that should not push players away. |
+| 04 | [Mute the desk so the ingredients glow](#04-mute-the-desk-so-the-ingredients-glow) | You are building an alchemy, botany or paperwork game with many small objects on screen. |
+| 05 | [Keep the rain cold and the counter warm](#05-keep-the-rain-cold-and-the-counter-warm) | You are designing a late-night café, bar or small shop in a rainy city. |
+| 06 | [Give each season its own readable palette](#06-give-each-season-its-own-readable-palette) | You run a town or farm through repeating seasons that should build memories. |
+| 07 | [Save strong saturation for things players can use](#07-save-strong-saturation-for-things-players-can-use) | Fish, herbs or tools get lost against a decorated background. |
+| 08 | [Make ingredient color predict the effect](#08-make-ingredient-color-predict-the-effect) | You are designing recipes, ingredients or drinks the player will combine dozens of times. |
+| 09 | [Let one warm palette unify simple models](#09-let-one-warm-palette-unify-simple-models) | You use low-poly models or economical pixel art and want it to look rich. |
+| 10 | [Let the light change before anyone speaks](#10-let-the-light-change-before-anyone-speaks) | You are tying lighting and atmosphere to a character's emotional state or a rising mystery. |
+| 11 | [Put the interface inside the tools](#11-put-the-interface-inside-the-tools) | You are turning crafting, cooking or alchemy from button menus into things the player handles. |
+| 12 | [Give paper, wood and pottery different weight](#12-give-paper-wood-and-pottery-different-weight) | You are designing dragged letters, turning pages, or pots and cups that move. |
+| 13 | [Let players annotate the field guide](#13-let-players-annotate-the-field-guide) | You are building a plant deduction system or a recipe book the player opens constantly. |
+| 14 | [Put menus on a phone inside the world](#14-put-menus-on-a-phone-inside-the-world) | You are gathering music, news, social feeds and orders into one device the characters own. |
+| 15 | [Price and restock in three clicks](#15-price-and-restock-in-three-clicks) | You are designing screens for displaying goods, setting prices or choosing the evening menu. |
+| 16 | [Show HUD elements only when they change](#16-show-hud-elements-only-when-they-change) | Bars and numbers crowd out the characters' faces and the scenery. |
+| 17 | [Show needs with one icon bubble per character](#17-show-needs-with-one-icon-bubble-per-character) | You manage many customers or followers who need a fast response without opening menus. |
+| 18 | [Reveal numbers in three layers](#18-reveal-numbers-in-three-layers) | You are balancing a calm surface against the depth planners want. |
+| 19 | [Choose readable fonts that survive localization](#19-choose-readable-fonts-that-survive-localization) | You are choosing fonts for dialogue and manuscripts, or preparing for Arabic and other languages. |
+| 20 | [End every small task with a soft pop](#20-end-every-small-task-with-a-soft-pop) | You are designing the moment of selling, picking, cooking or upgrading. |
+| 21 | [Light pixel characters inside the 3D scene](#21-light-pixel-characters-inside-the-3d-scene) | You are mixing expressive pixel characters with volumetrically lit 3D environments. |
+| 22 | [Let the home base remember people](#22-let-the-home-base-remember-people) | You are designing a base, ship or shop that should keep traces of characters and history. |
+| 23 | [Muffle the storm behind a window](#23-muffle-the-storm-behind-a-window) | You are framing rain, fog or night through a window to make the interior feel warmer. |
+| 24 | [Let fading light warn about depth](#24-let-fading-light-warn-about-depth) | You are designing vertical or gradual exploration that grows dangerous without warning signs. |
+| 25 | [Leave traces of daily life in every room](#25-leave-traces-of-daily-life-in-every-room) | You are turning a sterile shop or kitchen into a place that looks lived in for years. |
+| 26 | [Guide players with landmarks instead of arrows](#26-guide-players-with-landmarks-instead-of-arrows) | You are building a small open island or town that should lead players by curiosity. |
+| 27 | [Tell the time with light](#27-tell-the-time-with-light) | You want morning, sunset and night to be something the player feels. |
+| 28 | [Put one warm light over the workbench](#28-put-one-warm-light-over-the-workbench) | You want the eye on the desk, cauldron or cutting board while the corners stay quiet. |
+| 29 | [Build home and wilderness from different shapes](#29-build-home-and-wilderness-from-different-shapes) | You are separating a warm village from harsh dungeons and forgotten islands. |
+| 30 | [Keep something moving in still scenes](#30-keep-something-moving-in-still-scenes) | You are bringing static scenes to life with small, continuous motion. |
+
+## 01. Flip color temperature between expedition and shop
+
+**Use when:** you are designing a loop of daytime adventure and nighttime shop or restaurant management.
+
+### 1. Human core
+A two-phase day asks the player to switch from hunting to hosting. A flip from cold turquoise and navy to amber and lit wood tells them the danger is over the moment they step through the shop door, with no line of explanation. Coming home then feels like a reward before any gold is counted.
+
+### 2. In practice
+- Keep daytime exploration in a cool, fresh range (HSL hue `175°–215°`: turquoise, navy, stone gray), with a brighter key light and clear edge contrast so hazards read.
+- Flip evening management to a tight warm range (`22°–45°`: amber, copper, oak, toasted cream). Light it with local warm sources (lanterns, kitchen lamps, ovens) instead of a general sun.
+- Stop colors leaking between the halves. During exploration, warm colors belong only to dangers or rare treasure (`<= 10%` of the screen), so full warmth stays tied to home.
+- Add a short transition (`1.2–2.5` seconds) that passes through a gold and purple dusk gradient. A hard cut strains the eye.
+
+### 3. Dead vs alive
+- **Dead:** one neutral white light covers both the forest and the shop. At nightfall the sky in the corner turns dark blue, and the shop feels like another menu in the same place.
+- **Alive:** the player surfaces from cool, sunlit water full of fish and threats, then walks into a wooden restaurant soaked in orange lantern light and broth steam. Their shoulders drop before the first customer sits down.
+
+### 4. In real games
+- [ArtStation — Dave the Diver Art Breakdown](https://www.artstation.com/retrostyle-games1/blog/9A23g/dave-the-diver-mixing-pixel-art-with-3d) documents how MINTROCKET used sunny turquoise and blue gradients underwater to create space and curiosity without gloom, then switched to intimate amber and wood lighting in Bancho Sushi at night to strengthen the sense of celebration and payoff.
+- *Moonlighter* separates the cold, tainted stone of its dungeons from Will's shop, with its candlelight and honey-colored wood.
+
+### 5. In production
+In Godot, make two `ColorCorrection` LUTs (`16x16x16`) or two `Environment` resources (`explore_env.tres` and `shop_env.tres`). Bind them to the day state (`DayPhase`), and use a `Tween` to move the `CanvasModulate` value and the `DirectionalLight` temperature. Put two thumbnail screenshots side by side. Any tester should be able to tell the hunting phase from the shop phase at two meters while squinting.
+
+### 6. Limits
+Too much dense orange in the evening erases the color differences between ingredients and dishes, and interactive items sink into yellow fog. If the whole game happens in one room with no outside exploration, skip the hard flip and contrast a cold window with a warm interior.
+
+### 7. Taste test
+> **Ask:** With both screenshots under a Gaussian blur, no characters and no UI, can a viewer tell danger from refuge by color temperature alone?
+>
+> **Reject if:** the two phases sit at similar temperatures, or both share the same white office light, so the player feels no shift on returning to the shop.
+
+## 02. Split the palette between cute hero and corrupt world
+
+**Use when:** you are putting lovable characters into a dark world or dangerous dungeons.
+
+### 1. Human core
+A skull next to a doll does not make cute horror. A planned color clash does. When the hero and home base own clean crimson, cream and gold while the dungeons sink into sickly purple and moldy green, the eye goes to the hero and the dark joke lands without a word. The same split keeps combat readable and stops the game from turning to mud.
+
+### 2. In practice
+- Divide colors into two camps that do not overlap. **Hero and sanctuary:** clean cream white, saturated crimson (`S: 75–90%`), warm gold, sharp ink black for lines. **Danger and wilds:** bruise purple, swamp green, charcoal gray, held to `S: 20–45%`.
+- Keep a value gap of at least `25%` between the hero and the dungeon floor, so the white and crimson silhouette can be tracked through 15 projectiles and effects.
+- Let the dark environment borrow the hero's crimson only for critical warnings or for rituals tied directly to the hero's power. The color has to keep meaning something.
+- Draw thick, consistent outlines around characters and anything that can be hit. Make background lines thinner or tint them with the shadow color, so the layers stay apart.
+
+### 3. Dead vs alive
+- **Dead:** everything sits under black, brown and gray shadow "because the story is dark." Or the opposite: rainbow dungeons that swallow the hero and leave no tension.
+- **Alive:** a small white sheep in a crimson cloak and gold crown stands in a bleak purple forest, while doll-like followers with shining eyes wait on sunny grass at home. The contrast is funny, and the battlefield reads at once.
+
+### 4. In real games
+[ArtStation — Cult of the Lamb Art Style](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained) credits the instantly recognizable look of *Cult of the Lamb* to a split palette: crimson, white, gold and black are reserved for the lamb and the camp's icons, against sickly purple and green backgrounds on crusades. The interview [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) adds how the team kept cuteness dominant even inside the dark rituals.
+
+### 5. In production
+Start production with a two-row palette lock sheet: `Hero & Sanctuary` and `Corruption & Dungeon`. Add a quick check shader in the Godot editor that turns the screen to grayscale, and confirm that the hero and enemies sit at the ends of the value range, away from the mid-value floor. In 2D or 2.5D art, forbid pure black `#000000` in backgrounds and reserve it for character ink.
+
+### 6. Limits
+In a warm, realistic game with no satirical or gothic side, a hard split looks forced and too cartoonish. Overbright colors in the base with no calm ground beneath them tire the eye after thirty minutes of camp building.
+
+### 7. Taste test
+> **Ask:** In a crowded combat screenshot, once in black and white and once in color for half a second, do you catch the hero and the edges of the attacks at once, and still feel the clash of cute and dark?
+>
+> **Reject if:** the hero melts into the floor color, or uniform dark tones make it one more gray dungeon game.
 
----
-
-## 01. التحول الحراري للوحة اللونية بين الاستكشاف والإدارة (Day/Night Palette Temperature Flip)
-
-### 1. الجوهر البشري
-في ألعاب الثنائية اليومية التي تجمع بين المخاطرة والإدارة، يحتاج دماغ اللاعب إلى مفتاح فوري ينقله من حالة «اليقظة والصيد» إلى حالة «السكينة والضيافة» دون جملة شرح واحدة. انقلاب درجة حرارة الألوان من برودة الفيروز والأزرق البحري نهاراً إلى دفء العنبر والخشب المضاء ليلاً يعمل كتحول فسيولوجي حقيقي يخفض نبض اللاعب في لحظة الدخول من باب المتجر. هذا التضاد الحراري يجعل العودة إلى المقرّ بعد مغامرة متوترة مكافأةً حسية تُذاق بالعين قبل أن تُحسب بالذهب.
-
-### 2. التنفيذ العملي
-- اضبط لوحة الاستكشاف النهاري على نطاق بارد-منعش (درجة لون بين `175°–215°` في نظام HSL: فيروزي، أزرق بحري، رمادي حجري) مع ضوء مفتاحي أعلى سطوعاً وتباين حواف واضح لقراءة المخاطر.
-- اقلب لوحة الإدارة المسائية إلى نطاق دافئ محكم (`22°–45°`: عنبري، نحاسي، خشب سنديان، كريمي محمّص) واجعل مصادر الضوء موضعيةً دافئة (فوانيس، مصابيح مطبخ، أفران) بدلاً من ضوء شمسي عام.
-- امنع التسرب اللوني بين النصفين: احصر الألوان الدافئة في طور الاستكشاف داخل عناصر الخطر أو الكنوز النادرة (`<= 10%` من الشاشة) حتى يظل الدفء الكامل مقترناً بالبيت والمتجر.
-- صمّم مشهد انتقال بصري قصير (`1.2–2.5` ثانية) يمرّ فيه الغسق عبر تدرّج شفق ذهبي-أرجواني يهيّئ العين للانقلاب الحراري بدل قطع مفاجئ يجهد البصر.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** استخدام فلتر إضاءة أبيض محايد واحد فوق الغابة والمتجر معاً، والاكتفاء بتبديل لون السماء في الزاوية إلى أزرق داكن عند حلول الليل؛ فيشعر اللاعب أن المتجر مجرد قائمة أخرى داخل المكان نفسه بلا طعم عودة.
-- **حيّ ✅ (ذائقة بشرية):** الخروج من مياه زرقاء مشمسة مائلة للبرودة حيث تحيطك الأسماك والخطر، ثم دخول مطعم خشبي غارق في ضوء فوانيس برتقالي وبخار مرق دافئ يجعل كتفي اللاعب يرتخيان تلقائياً قبل استقبال أول زبون.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Dave the Diver**، يوثّق تحليل [ArtStation — Dave the Diver Art Breakdown](https://www.artstation.com/retrostyle-games1/blog/9A23g/dave-the-diver-mixing-pixel-art-with-3d) كيف اعتمدت MINTROCKET تدرجات فيروزية وزرقاء مشمسة تحت الماء لتوليد اتساع وفضول دون كآبة، ثم قلبت المشهد كلياً إلى إضاءة عنبرية وخشبية حميمية داخل مطعم «بانشو سوشي» ليلاً لتعزيز حسّ الاحتفال والعائد.
-- في **Moonlighter**، تفصل Digital Sun بوضوح بين حجارة الدهاليز الباردة والملوثة نهاراً أو أثناء الغارات وبين دفء أرضيات متجر «ويل» المضاءة بالشموع والأخشاب العسلية.
-
-### 5. تطبيقها في الإنتاج
-في Godot، أنشئ ملفَي `ColorCorrection` (LUT بحجم `16x16x16`) أو موردي `Environment` منفصلين (`explore_env.tres` و`shop_env.tres`) واربطهما بمتغير حالة اليوم (`DayPhase`) مع انتقال `Tween` سلس لقيمة `CanvasModulate` ودرجة حرارة `DirectionalLight`. اختبر اللوحتين جنباً إلى جنب على شكل لقطتَي شاشة مصغّرتين؛ يجب أن يستطيع أي مختبِر التمييز بين «طور الصيد» و«طور المتجر» من بُعد مترين وهو يضيّق عينيه.
+## 03. Carry grief in warm twilight pastels
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في صبغ المشهد المسائي بالبرتقالي الكثيف فستضيع فروق ألوان المكونات والأطباق وتتشابه العناصر التفاعلية في ضباب أصفر خانق. كذلك لا تطبّق انقلاباً حرارياً حاداً إذا كانت لعبتك تقع بالكامل داخل غرفة واحدة بلا استكشاف خارجي؛ حينها استبدله بتباين بين نافذة باردة وداخل دافئ.
+**Use when:** you are wrapping death, loss or loneliness in a game that should not push players away.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو عُرضت لقطتان مشوّشتان (Gaussian Blur) من الاستكشاف ومن المتجر دون شخصيات ولا واجهة، هل يميّز المشاهد فوراً أيهما طور الخطر وأيهما طور الملاذ من حرارة اللون وحدها؟
-> **شرط الرفض:** تقارب القيم الحرارية بين الطورين أو اعتماد ضوء «غرفة مكتب بيضاء» متشابه في كلا المشهدين بحيث لا يشعر اللاعب بأي نقلة نفسية عند العودة إلى المتجر.
+### 1. Human core
+Gray skies, black rain and funeral music announce a sad story so loudly that players put their guard up in the first minute. A warm storybook twilight (dreamy indigo, sunset orange, peach pink, soft cream) lets them relax first. The farewell then reaches them as tenderness instead of shock.
 
----
+### 2. In practice
+- Work at mid-to-high value with polite saturation. Keep background lightness at `62%–82%` and saturation at `28%–52%`, so it feels like watercolor paper without looking washed out.
+- Remove harsh black and dead metallic gray from shadows. Use warm indigo or plum-leaning violet (`#3E3556` to `#584B6E`), so sad places feel gentle instead of desolate.
+- Save a quiet gold-to-blue twilight gradient over still water for the heaviest moments, such as a farewell, and cut the visual noise around the scene by more than `60%`.
+- Give skin and faces a light cream or apricot wash so characters stay alive against the twilight sky.
 
-## 02. اللوحة اللونية المنقسمة لمفارقة الرعب اللطيف (Split-Palette Cute-Horror Contrast)
+### 3. Dead vs alive
+- **Dead:** each time a character is sad, saturation drops to nearly zero and the world turns blue-gray under thick fog. The third time it happens, the player is tired and quits.
+- **Alive:** a calm sea reflects apricot sunset and velvet indigo beneath a plain round gate. The player says goodbye to a spirit who traveled with them for hours, in soft gold light, and smiles while tearing up.
 
-### 1. الجوهر البشري
-سحر «الرعب اللطيف» (Cute Horror) لا يولد من وضع جمجمة بجوار دمية، بل من **صدام لوني متعمد ومدروس** يجعل البراءة تلمع وسط الفساد. عندما يرتدي البطل أو مقرّ الطائفة ألواناً دافئة عالية النقاء مثل القرمزي والكريمي والذهبي بينما تغرق الدهاليز في بنفسجي مريض وأخضر عفن منخفض الإشباع، ينجذب بصر اللاعب تلقائياً إلى البطل وتنفجر الكوميديا السوداء دون كلمة واحدة. هذه المفارقة تحافظ على الوضوح القتالي في الفوضى وتحمي اللعبة من التحول إلى طين قاتم يرهق العين.
+### 4. In real games
+In [Game Developer — Inside the Thoughtful Design of Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-), the creative director of *Spiritfarer* says the team wanted to treat death with warmth and kindness, and the game's twilight storybook pastels hold the subject with the same care. [University of Cambridge — Spiritfarer Reflection](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) describes its liminal pastel sea and its calm sunrises and sunsets, and finds the game tender and painful at once.
 
-### 2. التنفيذ العملي
-- قسّم الألوان حرفياً إلى معسكرَين غير متداخلين: **لوحة البطل والملاذ** (أبيض كريمي نقي، قرمزي مشبع `S: 75–90%`، ذهبي دافئ، وأسود حبري حاد للخطوط) مقابل **لوحة الخطر والبرية** (بنفسجي كدمي، أخضر مستنقعي، رمادي فحمي بإشباع مضبوط `S: 20–45%`).
-- حافظ على فجوة سطوع (Value Separation) لا تقل عن `25%` بين البطل والأرضية في الدهاليز، بحيث يظل خيال البطل الأبيض-القرمزي قابلاً للتتبع حتى وسط 15 مقذوفاً وتأثيراً بصرياً.
-- لا تسمح للبيئة المظلمة بسرقة «القرمزي البطولي» إلا في إشارات التحذير الحاسمة أو الطقوس المرتبطة مباشرة بقوة البطل، لتبقى السيادة اللونية دلالية لا عشوائية.
-- اجعل خطوط التحبير (Outlines) سميكة ومتسقة حول الشخصيات والعناصر القابلة للضرب، وأنحف أو ملونة بالظل في تفاصيل الخلفية لتثبيت الانفصال الطبقي.
+### 5. In production
+Make a twilight gradient ramp texture, `256px` wide, for each emotional region of the game. Feed it to the sky, water and distant fog shaders, so hand-drawn art and dynamic lighting share the same colors. Lay a very light watercolor paper texture over the screen (`Opacity 4–7%`, `Multiply/Soft Light`) to break up smooth digital gradients and give the intimacy of a picture book.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غمر اللعبة كلها بظلال سوداء وبنية ورمادية «لأن القصة مظلمة»، أو العكس بتلوين الدهاليز بألوان قوس قزح فاقعة تبتلع البطل وتُفقد الفكرة أي توتر أو مفارقة.
-- **حيّ ✅ (ذائقة بشرية):** خروف صغير أبيض ناصع بعباءة قرمزية وتاج ذهبي يقف وسط غابة بنفسجية موحشة ودمى أتباع بأعين لامعة فوق أرض عشبية مشمسة، فتضحك العين من التناقض وتقرأ ساحة المعركة في جزء من الثانية.
+### 6. Limits
+If every pastel has the same lightness and there are no dark anchors, the scene loses depth and turns into foggy cotton candy where platforms and tools vanish. Pastel needs `10–15%` deep, warm shadow to stay readable.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Cult of the Lamb**، يكشف تفكيك [ArtStation — Cult of the Lamb Art Style](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained) أن سرّ الهوية البصرية الفورية هو استراتيجية **اللوحة المنقسمة (Split Palette)**: احتكار الأحمر القرمزي والأبيض والذهبي والأسود للحَمَل وأيقونات المعسكر، مقابل خلفيات بنفسجية وخضراء مريضة في الحملات القتالية، وهو ما أكملته مقابلة [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) حول إبقاء اللطف طاغياً حتى وسط الطقوس المظلمة.
+### 7. Taste test
+> **Ask:** Does the palette of the saddest scene make the player want to stay in the frame one more minute, instead of hurrying to the next scene?
+>
+> **Reject if:** the scene slides into funeral gray, or into pale, contrast-free pastel that dissolves the characters into the sky.
 
-### 5. تطبيقها في الإنتاج
-أعدّ وثيقة قفل لوني (Palette Lock Sheet) من صفّين فقط في بداية الإنتاج: صف `Hero & Sanctuary` وصف `Corruption & Dungeon`، وأضف Shader تحقّق سريع في محرر Godot يقلب الشاشة إلى تدرّج رمادي (Grayscale) للتأكد من أن البطل والأعداء يحتلون طرفَي القيم الضوئية بعيداً عن منتصف الأرضية. في الرسوم ثنائية الأبعاد أو 2.5D، امنع الفنانين من استخدام الأسود النقي `#000000` في الخلفيات واحتفظ به حصراً لتحبير الشخصيات.
+## 04. Mute the desk so the ingredients glow
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت لعبتك دافئة واقعية بلا طابع ساخر أو قوطي، فإن اللوحة المنقسمة الحادة ستبدو مفتعلة وكرتونية أكثر من اللازم. كذلك فإن المبالغة في لمعان الألوان الفاقعة داخل القاعدة مع تجاهل تهدئة الأرضية يسبب إرهاقاً بصرياً بعد ثلاثين دقيقة من بناء المعسكر.
+**Use when:** you are building an alchemy, botany or paperwork game with many small objects on screen.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند تحويل لقطة قتال مزدحمة إلى أبيض وأسود، وعند النظر إليها بالألوان لمدة نصف ثانية فقط، هل تلتقط عينك البطل وحدود الضربات فوراً مع إحساس واضح بمفارقة اللطف والظلمة؟
-> **شرط الرفض:** ذوبان البطل في لون الأرضية أو استخدام ألوان داكنة موحّدة تُحوّل «الرعب اللطيف» إلى لعبة دهاليز رمادية مكتئبة لا تميزها عن عشرات الألعاب الأخرى.
+### 1. Human core
+A desk game shows dozens of small things at once: bottles, dried herbs, letters, labels, maps. If the surface under them is bright or ornate, reading collapses and the player tires before solving one puzzle. Old parchment, brown ink and quiet wood act as a silent stage where a rare green leaf or a ruby potion stands out like a jewel on plain velvet.
 
----
+### 2. In practice
+- Hold `70–75%` of the screen (desk, pages, map, shelves) in a restrained warm earth palette: parchment beige (`#E6D6B8` to `#CBB692`), dull oak, and dark gray-brown ink at no more than `25%` saturation.
+- Reserve high saturation (`S: 55–85%`) for things the player touches or reasons from: petals, chemical liquids, red wax seals, map markers.
+- Separate with texture instead of loud color. Give the background light paper grain and hand-drawn ink edges. Give draggable items a soft `Drop Shadow` that lifts them `2–4px` off the table.
+- Avoid pure `#FFFFFF` on long reading surfaces. Warm ivory is easier on the eyes in a two-hour deduction session.
 
-## 03. تليين ثقل الفقد بلوحة باستيل شفقية دافئة (Storybook Pastel Cushioning for Heavy Themes)
+### 3. Dead vs alive
+- **Dead:** a glossy brown table, bright white papers, neon blue panel borders and glowing green buttons. The UI fights the herbs for attention, and the desk looks like a messy slide deck.
+- **Alive:** a warm parchment manuscript with woodcut ink. A blue or crimson bottle moves across it like a gemstone, and in a row of dark pots one small yellow flower quietly points to its own secret.
 
-### 1. الجوهر البشري
-اللاعبون يهربون غالباً من الألعاب التي تصرخ في وجوههم «هذه قصة كئيبة عن الموت!» عبر سماء رمادية ومطر أسود وموسيقى جنائزية؛ لأن هذا القصف المباشر يُغلق دفاعاتهم العاطفية منذ الدقيقة الأولى. على العكس، عندما تغلّف موضوعات الفقد والوداع والشيخوخة بلوحة باستيل شفقية دافئة مستلهمة من كتب الحكايات المصوّرة — نيلي حالم، برتقالي غروب، وردي خوخي، وكريمي ناعم — ينفتح قلب اللاعب بطمأنينة، فتصل لحظة الوداع إلى أعمق نقطة فيه بحزن نقي يشبه العناق لا الصدمة.
+### 4. In real games
+- In *Strange Horticulture* the table, letters and encyclopedia form a low-saturation background of paper and wood, so small differences in leaf color and petal spots can be seen by eye and through the magnifier. Rob Donkin says in [PC Gamer — Strange Horticulture Dev Story](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/) that the two developers invented the plants so they could control exactly how each one looks and give every puzzle a single solution.
+- In *Potion Craft*, a medieval manuscript look supports the alchemy map: ingredient paths and potion effects show in clean jewel colors over quiet parchment.
 
-### 2. التنفيذ العملي
-- اعتمد قاعدة **القيمة المتوسطة-المرتفعة والإشباع المهذّب**: أبقِ السطوع (Lightness) في الخلفيات بين `62%–82%` والإشباع بين `28%–52%` لتوليد إحساس الورق المصبوغ بألوان مائية دون أن تبدو الصورة باهتة أو مغسولة.
-- أزل الأسود القاسي والرمادي المعدني الميت من الظلال؛ استبدلهما بظلال نيلية دافئة أو بنفسجية مائلة للبرقوقي (`#3E3556` إلى `#584B6E`) حتى تبدو الأماكن الحزينة حانية لا موحشة.
-- خصّص ذروات المشاعر الثقيلة (مثل لحظة الوداع) لتدرّج شفق ذهبي-أزرق هادئ يعكس سطح ماء ساكن ويخفّض الضجيج البصري في محيط المشهد بنسبة تتجاوز `60%`.
-- حافظ على دفء بشرة أو ملامح الشخصيات بمسحة كريمية أو مشمشية خفيفة تمنحها حضوراً حياً أمام سماء الشفق.
+### 5. In production
+Set a saturation ceiling (`Max Saturation Cap = 0.28`) on background and furniture materials in Godot or Photoshop/Aseprite. Give interactive ingredients a standard "ink jewel" palette of only 6 to 8 colors. Paint every new plant or herb directly over a screenshot of the real table, never on neutral gray, and check that it reads at first glance without an ugly bright outline.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** سحب شريط التشبع إلى قرب الصفر وتحويل العالم إلى أزرق رمادي قاتم وضباب كثيف كلما مرّت الشخصية بلحظة حزن، ما يحوّل اللعبة إلى دراما ثقيلة مستهلكة تبعث على الإرهاق النفسي والانسحاب.
-- **حيّ ✅ (ذائقة بشرية):** بحر هادئ يعكس ألوان الغروب المشمشية والنيلي المخملي فوق بوابة دائرية بسيطة، حيث تودّع روحاً رافقتك ساعات في ضوء ذهبي ناعم يجعلك تبتسم وسط الدموع.
+### 6. Limits
+Muting the interactive items too gives you brown-beige soup. Similar herbs become hard to tell apart and the player leans on text labels. The background is quiet so that the ingredients can be vivid.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Spiritfarer**، يقول المخرج الإبداعي في [Game Developer — Inside the Thoughtful Design of Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن الفريق أراد تناول الموت بدفء ولطف، فجاءت لوحة حكايات باستيلية شفقية تحتضن موضوع الموت برقة وكرامة؛ وتصف قراءة [University of Cambridge — Spiritfarer Reflection](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) بحرها الباستيلي البرزخي وشروقه وغروبه الهادئين، وترى اللعبة حانية ومؤلمة معاً.
+### 7. Taste test
+> **Ask:** With all text and floating hints hidden, does your eye land on every draggable or inspectable item within one second, without getting lost in background ornament?
+>
+> **Reject if:** the paper is a stinging bright white, or the table colors are so busy that you need artificial glow outlines before players can find the objects.
 
-### 5. تطبيقها في الإنتاج
-صمّم «خريطة تدرّج شفقية» (Gradient Ramp Texture) بعرض `256px` لكل منطقة وجدانية في اللعبة، ومرّرها إلى Shader السماء والماء والضباب البعيد لتوحيد تناغم الألوان بين الرسوم المرسومة يدوياً والإضاءة الديناميكية. أضف طبقة ملمس ورق مائي خفيفة جداً (`Opacity 4–7%` بوضع `Multiply/Soft Light`) فوق الشاشة لكسر قسوة التدرّجات الرقمية الملساء ومنح الإحساس الحميمي لكتاب مصوّر.
+## 05. Keep the rain cold and the counter warm
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تساوت درجات الباستيل كلها في السطوع بلا نقاط ارتكاز داكنة (Anchors) فإن المشهد يفقد العمق ويتحول إلى «حلوى قطنية ضبابية» يتعذّر فيها تمييز المنصات أو الأدوات. الباستيل الحقيقي يحتاج دائماً `10–15%` من الظلال العميقة الدافئة ليبقى مقروءاً ومتماسكاً.
+**Use when:** you are designing a late-night café, bar or small shop in a rainy city.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تجعل اللوحة اللونية في أكثر مشهد حزين باللعبة اللاعب يرغب في البقاء داخل الإطار دقيقةً إضافيةً للتأمل بدلاً من الهروب سريعاً إلى المشهد التالي؟
-> **شرط الرفض:** انزلاق المشهد إلى رمادية جنائزية كئيبة، أو العكس بتحوله إلى باستيل باهت عديم التباين يذيب الشخصيات داخل السماء.
+### 1. Human core
+Watching a cold, wet street from behind warm glass with a hot cup in hand is an old pleasure. Night café games use it by setting a cold city with faint neon outside against a warm lamp, wood and coffee inside. That split turns one static screen into a "third place" where the player feels safe before reading a line of dialogue.
 
----
+### 2. In practice
+- Build the view through the window from three cold parts: midnight blue (`#141B2D`), wet asphalt gray, and faint pink and cyan neon reflections at `Alpha 30–50%`, so they never steal light from the room.
+- Light the interior with warm local sources (`2700K–3200K`): amber pendant lamps, a dark walnut counter, warm white steam rising in front of faces.
+- Give characters near the window a faint blue-violet rim light, `1–2px` wide. It ties them to the street while the side facing the counter stays warm.
+- Drop the contrast of street detail `35–45%` below the customers' faces, so the street stays a whisper.
 
-## 04. انضباط ألوان الرقّ والحبر لإبراز العناصر التفاعلية (Parchment & Ink Desaturated Palette Discipline)
+### 3. Dead vs alive
+- **Dead:** purple and cyan neon in every corner, in cheap gaming-setup cyberpunk style. The street and the room are equally cold, and the café looks like an electronics store.
+- **Alive:** rain-streaked glass catches the dim lights of Seattle far away. A warm ceiling lamp hangs over the espresso machine and the recipe book. The rain belongs to everyone else; this counter belongs to the player.
 
-### 1. الجوهر البشري
-في ألعاب المكتب والكيمياء وعلم النبات، تقع عشرات العناصر الصغيرة أمام عين اللاعب في لحظة واحدة: قوارير، أعشاب مجففة، رسائل، ملصقات، وخرائط. لو كانت الخلفية نفسها زاهية أو مزركشة، لانهارت القراءة في ثوانٍ وأصيب اللاعب بإجهاد معرفي قبل أن يحلّ لغزاً واحداً. انضباط ألوان الرقّ العتيق والحبر البني والخشب الهادئ يصنع «مسرحاً صامتاً» تشتعل فوقه خضرة نبتة نادرة أو ياقوتية جرعة سحرية كأنها جوهرة موضوعة على قماش مخملي محايد.
+### 4. In real games
+- *Coffee Talk* sets its retro night café on a contrast between intimate warm lighting and a quiet rainy night outside the window. That gave it the "third place" identity players loved, and the team held on to it in the second game.
+- *VA-11 Hall-A* sets Jill's small bar apart with a muted, dim cyberpunk neon palette, so it reads as a warm, worn-out human pocket in a harsh city. [Class & Games — If These Drinks Could Speak](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee) describes the game as using the look of a dive bar as its front.
 
-### 2. التنفيذ العملي
-- ثبّت `70–75%` من مساحة الشاشة (المكتب، الصفحات، الخريطة، الرفوف) ضمن لوحة ترابية دافئة مقيدة: بيج الرقّ (`#E6D6B8` إلى `#CBB692`)، خشب سنديان مطفأ، وحبر بني-رمادي داكن بإشباع لا يتجاوز `25%`.
-- احتفظ بالإشباع العالي (`S: 55–85%`) حصراً للأشياء التي يلمسها اللاعب أو يستنتج منها: بتلات الأعشاب، ألوان السوائل الكيميائية، أختام الشمع الأحمر، وعلامات الخريطة.
-- استخدم تباين الملمس بدل تباين الصراخ اللوني: امنح الخلفية حبيبات ورق خفيفة وحواف حبر مرسومة يدوياً، وأعطِ العناصر القابلة للسحب ظلاً ساقطاً ناعماً (`Drop Shadow`) يرفعها بصرياً بمقدار `2–4px` فوق سطح الطاولة.
-- تجنّب الأبيض الرقمي الصارخ `#FFFFFF` على مساحات القراءة الطويلة؛ فاللون العاجي الدافئ يقلل إجهاد العين في جلسات الاستنتاج التي تمتد ساعتين.
+### 5. In production
+Split the Godot scene into two lighting layers. `ExteriorParallax` gets a cold tint, slight blur and a raindrop shader on `GlassPane`. `InteriorStage` gets warm `PointLight2D` sources with a soft falloff (wide `TextureScale`, energy `0.6–0.85`). Keep the Bloom/Glow Threshold above `0.95`, so only raindrops and distant neon shine and the dialogue text stays sharp.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** طاولة بنية لامعة مع أوراق بيضاء ساطعة ورسوم واجهة بحدود زرقاء نيونية وأزرار خضراء مشعّة، فتتنافس الواجهة والأعشاب على انتباه العين ويبدو المكتب كملف عرض تقديمي مبعثر.
-- **حيّ ✅ (ذائقة بشرية):** مخطوطة عتيقة بلون الرقّ الدافئ وحبر الحفر الخشبي تتحرك فوقها قارورة سائل زرقاء أو قرمزية كأنها حجر كريم، وأصص نباتات داكنة تبرز فوقها زهرة صفراء صغيرة تشير بصمت إلى سرّها.
+### 6. Limits
+A night scene too dark to show customers' eyes and expressions has lost the backbone of a narrative café game. Heavy neon bloom ruins long dialogue and bothers people playing in dark rooms.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Strange Horticulture**، حوّل المطوران الطاولة والرسائل والموسوعة إلى خلفية ورقية-خشبية خافتة الإشباع، ما جعل الفروق الدقيقة في لون أوراق النباتات وبقع بتلاتها قابلة للملاحظة بالعين المجردة والمكبّر دون تشويش. ويقول Rob Donkin في [PC Gamer — Strange Horticulture Dev Story](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/) إنهما ابتكرا النباتات ليتحكما في شكلها بدقة فيكون لكل لغز حلّ واحد.
-- في **Potion Craft**، تدعم جمالية المخطوطة القروسطية خريطة الكيمياء الفضائية، بحيث تبرز مسارات المكونات وتأثيرات الجرعات بألوان جواهر صافية فوق خلفية الرقّ الهادئ.
+### 7. Taste test
+> **Ask:** With the sound off and one still frame of the café, do you feel the temperature difference between the wet street behind the glass and the warm counter in front of you?
+>
+> **Reject if:** bright purple neon takes over the characters' faces, or flat, cold interior light makes inside and outside equal and removes the feeling of shelter.
 
-### 5. تطبيقها في الإنتاج
-حدّد نطاق إشباع أقصى (`Max Saturation Cap = 0.28`) في ملف مواد الخلفيات والأثاث داخل Godot أو Photoshop/Aseprite، وطبّق لوحة «جواهر حبرية» من 6 إلى 8 ألوان معيارية فقط للمكونات القابلة للتفاعل. عند رسم كل نبتة أو عشبة جديدة، ضعها مباشرة فوق لقطة الطاولة الحقيقية لا على خلفية رمادية محايدة، للتحقق من أنها تُقرأ بوضوح من النظرة الأولى دون حاجة إلى إطار تحديد لامع قبيح.
+## 06. Give each season its own readable palette
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المبالغة في كتم الألوان حتى في العناصر التفاعلية تحوّل اللعبة إلى «حساء بني-بيج» يصعب فيه تمييز الأعشاب المتقاربة ويدفع اللاعب للاعتماد الأعمى على التسميات النصية. تذكّر أن هدوء الخلفية موجود **ليُبرز** حيوية المكونات لا ليقتل ألوانها معها.
+**Use when:** you run a town or farm through repeating seasons that should build memories.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند إخفاء كل النصوص والتلميحات العائمة فوق المكتب، هل تقع عينك خلال ثانية واحدة على كل عنصر قابل للسحب أو الفحص دون أن يتوه في زخارف الخلفية؟
-> **شرط الرفض:** خلفية ورقية ناصعة البياض تلسع العين، أو ألوان طاولة مزدحمة تجبرك على إضافة هالات توهّج مصطنعة (Glow Outlines) كي يجد اللاعب الأغراض.
+### 1. Human core
+In a town or farm game that runs for dozens of hours, losing the sense of passing time hurts more than difficulty. Spring green with pink buds, golden summer, amber autumn and blue-white winter renew the world every few hours without a new map. Each season gets its own rituals and memories.
 
----
+### 2. In practice
+- Changing the grass hue is not enough. Recalibrate a full set of three per season: plant and ground color; light and shadow color (warm gold in summer, rusty orange in autumn, clear blue in winter); and airborne particles (petals, light dust, falling leaves, snowflakes).
+- Give each season a color signature that reads in half a second. Spring: dewy green and light pink. Summer: deep green, sun yellow, plain sky blue. Autumn: amber, burnt orange, leaf crimson. Winter: bluish white, warm wood brown, and doubled orange window glow.
+- Keep roofs and character clothing steady enough that the town stays familiar, and let nature change around them.
+- Tie seasons to visible routine: smoking chimneys in winter, open balconies in summer, flowers on the windowsills in spring.
 
-## 05. النيون الخافت والمطر الليلي لصناعة دفء الملاذ (Muted Midnight Neon & Rainy Cafe Palette)
+### 3. Dead vs alive
+- **Dead:** a full-screen tint, orange for autumn and blue for winter. It stains faces and shop goods along with the grass, and looks like a broken monitor setting.
+- **Alive:** on the first morning of autumn the player opens the front door to amber and copper trees, leaves sliding through the air, and a sunset that now comes earlier. They change their plan for the day.
 
-### 1. الجوهر البشري
-يملك الإنسان غريزة قديمة تلتذّ بسماع المطر ورؤية الشارع المبلل البارد من خلف زجاج دافئ وبيده كوب ساخن. ألعاب المقاهي الليلية والحانات السردية تستثمر هذه الغريزة تحديداً عبر مقابلة **ليل حضري بارد بلمسات نيون خافتة في الخارج** مع **مصباح داخلي دافئ ومشبع بالأخشاب والقهوة في الداخل**. هذا الانقسام المكاني يحوّل الشاشة الثابتة إلى ملاذ وجداني («المكان الثالث») يجعل اللاعب يشعر بالأمان والانتماء قبل أن يقرأ السطر الأول من الحوار.
+### 4. In real games
+- In *Stardew Valley*, a living town includes changing schedules, seasons and weather. The sharp color shift between seasons, along with each season's music and particles, is a main support of its pull through the year.
+- *A Short Hike* divides one small island into graded color climates, from sunny autumn beaches to a cold snowy peak, so a short trip carries both a change of season and an emotional climb. [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) says the music changes instruments depending on where you are on the island.
 
-### 2. التنفيذ العملي
-- اجعل الخارج (ما وراء النافذة) مبنياً على ثلاثية باردة: أزرق منتصف الليل (`#141B2D`)، رمادي أسفلت مبلل، وانعكاسات نيون خافتة وردية/سماوية مضبوطة الشفافية (`Alpha 30–50%`) حتى لا تسرق الضوء من الداخل.
-- اضبط الداخل على ضوء دافئ محلي (`2700K–3200K`): مصابيح معلّقة عنبرية، منضدة خشب جوز داكن، وأبخرة بيضاء دافئة ترتفع أمام الوجوه.
-- أضف انعكاسات لونية دقيقة على حواف الشخصيات الجالسة قرب النافذة (Rim Light أزرق-أرجواني خفيف بعرض `1–2px`) لربط الشخصية بالشارع الممطر دون كسر دفء وجهها المواجه للمنضدة.
-- اخفض تباين تفاصيل الشارع الخلفي بمقدار `35–45%` مقارنةً بملامح الزبائن أمامك، كي يظل الشارع همساً بصرياً يحمي الحميمية ولا يتحول إلى ضوضاء.
+### 5. In production
+Build a `TileSet` or texture-swap system on a palette swap shader that affects only the nature layers (`Foliage`, `Ground`, `Water`) and skips characters and UI. Mix in seasonal `GPUParticles2D/3D` driven by the signal `season_changed(season_id)`. Aim for four complete looks at under `25%` of the art cost of redrawing the maps from scratch.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حشو المقهى بأضواء نيون بنفسجية وفيروزية صارخة في كل زاوية (أسلوب «سايبربانك جيمينغ» الرخيص) تلسع العين وتساوي بين برودة الشارع ودفء المكان حتى يبدو المقهى كمتجر إلكترونيات لا ملاذاً إنسانياً.
-- **حيّ ✅ (ذائقة بشرية):** زجاج مطلي بخطوط المطر يعكس أضواء سياتل الليلية الخافتة من بعيد، بينما يحتضنك مصباح سقف دافئ فوق ماكينة الإسبريسو ودفتر الوصفات فيشعر اللاعب أن المطر خارجاً يخصّ العالم، أما هنا فله وحده.
+### 6. Limits
+Winter is the usual trap. A screen flooded with bright snow (`L > 92%`) hurts the eyes within ten minutes and hides paths and dropped items. Bring snow down to a soft bluish white (`#DCE6F2`) and draw warm mud or wood paths to rest the eye.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Coffee Talk**، بُني المقهى الليلي الرجعي على تضاد مدروس بين الإضاءة الدافئة الحميمية للمكان وهدوء الليل الممطر خارج النافذة، ما صنع هوية «المكان الثالث» التي أحبها اللاعبون وتمسّك بها الفريق في الجزء الثاني.
-- في **VA-11 Hall-A**، تُعزل حانة جيل الصغيرة بلوحة نيون سايبربانك خافتة ومكبوحة الإضاءة، فتبدو الحانة كجيب إنساني دافئ ومُنهك وسط مدينة قاسية بلا صخب ألوان مفتعل. وتصف قراءة [Class & Games — If These Drinks Could Speak](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee) اللعبة بأنها تتخذ من جمالية الحانة الشعبية واجهة لها.
+### 7. Taste test
+> **Ask:** Shown four screenshots of the same place in four seasons, with no calendar and no text, does the player feel a different mood and a different urge to play in each?
+>
+> **Reject if:** a full-screen tint distorts character colors, or the seasons are so alike that only the day number in the corner reveals a new one.
 
-### 5. تطبيقها في الإنتاج
-افصل المشهد في Godot إلى طبقتَي إضاءة: طبقة `ExteriorParallax` بدرجة لونية باردة ومعدّل ضبابية طفيف مع شادر قطرات مطر على زجاج `GlassPane`، وطبقة `InteriorStage` مضاءة بمصادر `PointLight2D` دافئة ذات تدرّج ناعم (`TextureScale` واسع وطاقة `0.6–0.85`). حافظ على سقف بريق (Bloom/Glow Threshold) أعلى من `0.95` لكي تلمع فقط نقطتا المطر والنيون البعيد دون تغبيش النص الحواري.
+## 07. Save strong saturation for things players can use
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في ظلام المشهد الليلي لدرجة إخفاء ملامح العيون وتعابير الزبائن، فقدتَ العمود الفقري لألعاب المقاهي السردية. كذلك فإن المبالغة في لمعان النيون المتوهج (Bloom الثقيل) يدمّر قراءة الحوارات الطويلة ويزعج اللاعبين في الغرف المظلمة.
+**Use when:** fish, herbs or tools get lost against a decorated background.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو كتمت الصوت ونظرت إلى لقطة ثابتة للمقهى، هل تحسّ فوراً بفرق درجة الحرارة بين رطوبة الشارع خلف الزجاج ودفء المنضدة أمامك؟
-> **شرط الرفض:** طغيان النيون البنفسجي الفاقع على وجوه الشخصيات، أو إضاءة داخلية مسطحة وباردة تساوي بين الداخل والخارج وتقتل شعور الاحتماء.
+### 1. Human core
+Gathering, diving, farming or arranging a shop should not feel like finding Waldo. The eye catches the largest difference in saturation and contrast before it reads any button icon. Calm the floors and walls, give the fish and crops cleaner color and light, and the player can read the world without dancing arrows and question marks.
 
----
+### 2. In practice
+- Apply a saturation ladder. Distant backgrounds and floors: `S: 15–35%`, low internal contrast. Nearby props and decoration that do nothing: `S: 30–48%`. Things to pick, catch or drag: `S: 60–88%`, with a value that differs from the surface behind them.
+- Check edge contrast. Give interactive items a cleaner outline or a brighter `Highlight Rim`, and let the inner edges of floor stones and wallpaper melt into one quiet texture.
+- Never put bright decorative flowers next to crops or herbs of the same saturation. Every loud object that ignores a click teaches players to distrust their eyes.
+- Signal twice, with color plus shape or slight motion, so color-blind players can read it too.
 
-## 06. تبدّل اللوحة الموسمية كساعة وجدانية للعام (Seasonal Palette Shifts as Emotional Calendar)
+### 3. Dead vs alive
+- **Dead:** bright green grass full of red, yellow and blue flowers nobody can touch. A pickable herb with the same saturation sits among them, so a vertical light beam and a huge floating `[E]` get added over every item.
+- **Alive:** a coral reef and water in calm, even blues and purples. An orange-gold pixel fish in clean, full color swims across it, and the player's hand moves before any prompt appears.
 
-### 1. الجوهر البشري
-في ألعاب إدارة البلدات والمزارع الممتدة لعشرات الساعات، أخطر عدو ليس صعوبة النظام بل **موت الإحساس بمرور الزمن**. عندما تتغير ألوان العالم بين فصول العام الأربعة — من خضرة الربيع النضرة وبراعمه الوردية، إلى ذهب الصيف المشبع، فعنبر الخريف الدافئ، فهدوء الشتاء الثلجي الأزرق-الأبيض — يتجدد دم اللعبة في عروق اللاعب كل بضع ساعات دون الحاجة لخريطة جديدة. كل فصل يصبح مرحلة نفسية لها طقوسها ومزاجها وذكرياتها الخاصة مع سكان البلدة.
+### 4. In real games
+- [ArtStation — Dave the Diver Art Style](https://www.artstation.com/retrostyle-games1/blog/9A23g/dave-the-diver-mixing-pixel-art-with-3d) shows how MINTROCKET set a 3D sea background with calm values and graded light against 2D fish and pickups with clearer saturation and edges, so catches read at once in crowded water.
+- *Stardew Valley* and *Strange Horticulture* keep soil and table wood quiet, so ripe crops and rare plant details stand out as things to use.
 
-### 2. التنفيذ العملي
-- لا تكتفِ بتبديل درجة لون واحدة على عشب الأرض؛ أعد معايرة **ثلاثية الفصل** بالكامل: لون النباتات والأرض، لون الضوء والظل (دافئ ذهبي في الصيف، برتقالي مائل للصدأ في الخريف، أزرق صافي في الشتاء)، ولون الجسيمات العائمة في الهواء (بتلات ربيعية، غبار ضوئي، أوراق متساقطة، ندف ثلج).
-- امنح كل فصل «توقيعاً لونياً فورياً» يُقرأ خلال نصف ثانية: الربيع = أخضر نديّ + وردي فاتح؛ الصيف = أخضر عميق + أصفر شمسي + أزرق سماء صريح؛ الخريف = عنبري + برتقالي محروق + قرمزي أوراق؛ الشتاء = أبيض مزرق + بني أخشاب دافئ + وهج نوافذ برتقالي مضاعف.
-- راعِ استمرارية الهوية: أبقِ ألوان أسقف المباني وملابس الشخصيات ثابتة بما يكفي لتظل البلدة مألوفة، واجعل الطبيعة حولها هي التي تتنفس وتتبدل.
-- اربط الفصول بتغيّر بصري في روتين الحياة (مداخن الشتاء تدخّن، شرفات الصيف مفتوحة، أزهار الربيع على النوافذ) ليكتمل التقويم الوجداني.
+### 5. In production
+Build an automated test panel or a check node in Godot that applies two measures to a scene capture: a Saturation Map and a Value Map. In the saturation map, interactive items must show as clean bright spots over a dark sea of background. Give the `Interactable` node group a material that raises brightness by only `+12%` when the player comes near, in place of heavy glows.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ضرب شاشة اللعبة كلها بفلتر لوني رخيص (Tint برتقالي للخريف وأزرق للشتاء) يلوّن وجوه الشخصيات وألوان البضائع مع العشب، فيبدو الفصل وكأنه خلل في إعدادات الشاشة لا تغيّراً حقيقياً في الطبيعة.
-- **حيّ ✅ (ذائقة بشرية):** صباح اليوم الأول من الخريف حين تخرج من باب بيتك فتصدمك لوحة عنبرية ونحاسية للأشجار مع أوراق تنزلق في الهواء وضوء غروب أبكر، فتشعر بقشعريرة الحنين وتغيّر تلقائياً خطتك وإيقاع يومك.
+### 6. Limits
+In visual investigation games, where the pleasure is finding a hidden detail, an object that shouts like a traffic light spoils the discovery. Shrink the saturation gap until an attentive player notices it and a careless one does not.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Stardew Valley**، يمتد بناء البلدة الحية إلى تغيّر الجداول والفصول والمناخ، حيث تشكّل النقلة اللونية الحادة بين الربيع والصيف والخريف والشتاء — بمصاحبة موسيقى وجسيمات كل فصل — عموداً رئيسياً لإدمان التقدم السنوي.
-- وفي **A Short Hike**، قُسمت الجزيرة الصغيرة نفسها إلى مناطق مناخية لونية متدرجة — من شواطئ خريفية مشمسة ودافئة إلى قمة ثلجية باردة — لتمنح رحلة قصيرة إحساس تغيّر الفصول والارتفاع العاطفي معاً. ويذكر [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) أن الموسيقى تتبدل آلاتها حسب موقعك على الجزيرة.
+### 7. Taste test
+> **Ask:** With every icon and floating hint turned off, can a new player point to 90% of the interactive items on screen within 3 seconds?
+>
+> **Reject if:** any background decoration is more saturated or higher in contrast than the items you can pick up, or the game always needs bright glows to hide failed color separation.
 
-### 5. تطبيقها في الإنتاج
-ابنِ `TileSet` أو نظام تبديل خامات يعتمد على **Palette Swap Shader** مخصص حصراً لطبقات الطبيعة (`Foliage`, `Ground`, `Water`) مع استثناء طبقة الشخصيات والواجهات، ومزج معها `GPUParticles2D/3D` موسمية مرتبطة بإشارة `season_changed(season_id)`. بهذه التقنية المقتصدة تحصل على أربعة عوالم بصرية متكاملة بتكلفة رسم أقل من `25%` من إعادة رسم الخرائط من الصفر.
+## 08. Make ingredient color predict the effect
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الشتاء هو الفخ الأشهر: إذا غمرت الشاشة ببياض ثلجي ناصع `L > 92%` فسيعمي العين خلال عشر دقائق ويمحو حدود المسارات والأغراض الملقاة على الأرض؛ خفّض سطوع الثلج إلى أبيض مزرق ناعم (`#DCE6F2`) وارسم مسارات طينية/خشبية دافئة تريّح النظر.
+**Use when:** you are designing recipes, ingredients or drinks the player will combine dozens of times.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أريتنا أربع لقطات للمكان نفسه في أربعة فصول دون تقويم ولا نص، هل يحسّ اللاعب بمزاج مختلف ورغبة مختلفة في اللعب أمام كل لقطة؟
-> **شرط الرفض:** الاعتماد على فلتر صبغة شامل (Full-Screen Tint) يشوّه ألوان الشخصيات، أو تشابه فصول العام بحيث لا يلاحظ اللاعب دخول فصل جديد إلا من رقم اليوم في زاوية الشاشة.
+### 1. Human core
+Nobody wants a five-line stat card each time they reach for the shelf. Repeated craft becomes enjoyable when the player develops a sense for color: a fiery red petal promises heat, sharpness or a pull to the left, and soft green leaves promise healing or calm. The interface stops being a memory test.
 
----
+### 2. In practice
+- Build a fixed color dictionary of no more than `5–7` functional families. For example: fire/hot = crimson-orange; water/cold = blue-turquoise; herbal/healing = emerald; stimulant/electric = yellow-gold; night/mystery = dark purple; milky/soothing = warm cream.
+- Carry the color down the whole chain. The plant or coffee bean on the shelf matches its powder in the mortar, the bubbles in the cauldron or the gradient in the cup, and the effect icon in the recipe book.
+- Pair each family with a distinct shape or icon (drop, flame, leaf, star, crescent) for color-blind access and faster reading.
+- Do not paint a calming herb crimson because it looks nice, unless it is a deliberate story trick the world's rules announce.
 
-## 07. فصل إشباع العناصر القابلة للتفاعل عن الخلفية (Interactive-Object Saturation Pop)
+### 3. Dead vs alive
+- **Dead:** twenty ingredients in pretty, random colors. The blue herb raises heat and the yellow powder cools the drink, so the player opens a tooltip before every drag.
+- **Alive:** one look at the shelf suggests where the mix will go. The player adds something amber, the cup fills with a honey gleam, and they expect cinnamon before serving it.
 
-### 1. الجوهر البشري
-في ألعاب الجمع والغوص والزراعة وترتيب المتاجر، يجب ألا يبحث اللاعب عن الشيء القابل للتفاعل وكأنه يحلّ لغز «أين والدو؟» وسط خلفية مزخرفة. العين البشرية تلتقط تلقائياً **أعلى فرق في الإشباع والتباين** قبل أن تقرأ أي أيقونة زر فوق الغرض. عندما تهدئ الخلفيات والأرضيات والجدران وتمنح الأسماك والمحاصيل والأعشاب القابلة للقطف إشباعاً أوضح ولمسة ضوء أنقى، يصبح العالم كله مقروءاً بغريزة الصيّاد والحرفي دون الحاجة لتلويث الشاشة بأسهم وعلامات استفهام متراقصة.
+### 4. In real games
+- In *Potion Craft*, ingredient colors and shapes connect directly to directions and effects on the alchemy map, which speeds up learning without long text lists.
+- In *Coffee Talk*, ingredient colors (dark coffee, green tea, milk, honey, and the crimson hibiscus added in Episode 2) give each mix an instant visual identity, and the finished cup shows layers that fit the mood the customer asked for. The team says in [80.lv — Coffee Talk Postmortem](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk) that it wants to touch the emotional side through retro pixel art. [Game Developer — Cozy Therapeutic Experience](https://www.gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-) explains that the images of the preparation steps are there to make the player feel like the barista.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة هرم الإشباع (Saturation Hierarchy): الخلفيات البعيدة والأرضيات (`S: 15–35%`، تباين داخلي منخفض)، عناصر البيئة القريبة والديكور غير التفاعلي (`S: 30–48%`)، والعناصر القابلة للقطف أو الصيد أو السحب (`S: 60–88%` مع قيمة ضوئية متباينة عن السطح خلفها).
-- اختبر التباين عند الحافة (Edge Contrast): أعطِ العناصر التفاعلية تحديداً أنظف أو تدرجاً ضوئياً أعلى (`Highlight Rim`) بينما تذوب الحواف الداخلية لأحجار الأرضية وأوراق الجدران في نسيج موحّد لا يشتت العين.
-- امتنع عن وضع أزهار ديكورية زاهية لا تُقطف بجوار محاصيل أو أعشاب تُقطف بنفس درجة التشبع؛ فكل عنصر يصرخ لونياً ولا يستجيب للنقر يدرّب اللاعب على عدم الثقة في عينيه.
-- استخدم لغة تباين مزدوجة (لون + شكل/حركة طفيفة) كي يظل العنصر التفاعلي مقروءاً للاعبين المصابين بعمى الألوان أيضاً.
+### 5. In production
+Store ingredient data in one central `Resource` (`IngredientData.tres`) with a `semantic_family` field (such as `HEAT`, `CALM`, `BLOOM`). Derive the tint of particles, steam and liquid, plus the notebook icon, from that field instead of typing colors by hand in five scenes. Ingredients added mid-production then cannot contradict the color language.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عشب أخضر فاقع مليء بزهور حمراء وصفراء وزرقاء ديكورية لا تُلمس، ثم إلقاء نبتة قابلة للقطف بنفس الإشباع فوقها والاضطرار لإضافة عمود ضوء عمودي وأيقونة `[E]` عملاقة تطفو فوق كل غرض لإنقاذ الفوضى.
-- **حيّ ✅ (ذائقة بشرية):** شعاب مرجانية ومياه خلفية بأزرق وأرجواني هادئ وموحّد التدرّج تسبح أمامها سمكة بيكسلية برتقالية-ذهبية عالية النقاء، فتمتد يدك تلقائياً نحوها قبل ظهور أي تلميح.
+### 6. Limits
+If the game is a deduction puzzle about telling poisonous herbs from useful ones, like *Strange Horticulture*, then "green heals, purple poisons" burns the puzzle. Make color one partial clue among several (smell, leaf shape, texture).
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Dave the Diver**، يبيّن تحليل [ArtStation — Dave the Diver Art Style](https://www.artstation.com/retrostyle-games1/blog/9A23g/dave-the-diver-mixing-pixel-art-with-3d) كيف استغلت MINTROCKET التضاد بين خلفية بحرية ثلاثية الأبعاد هادئة القيم ومتدرجة الإضاءة وبين أسماك ومقتنيات ثنائية الأبعاد أوضح إشباعاً وحوافّ، ما وفّر قراءة صيد فورية وسط أعماق مزدحمة.
-- في **Stardew Valley** و**Strange Horticulture**، تلتزم الأرضيات الطينية وخشب الطاولات بإشباع هادئ يجعل المحاصيل الناضجة وتفاصيل النباتات النادرة تبرز فوراً كعناصر تفاعل واضحة.
+### 7. Taste test
+> **Ask:** After only ten minutes of play, can the player guess the effect of a new ingredient or the flavor of a finished cup more than 75% of the time from color and shape, before reading the description?
+>
+> **Reject if:** ingredient colors are random, contradict their mechanical or emotional meaning, and force the player to read walls of text at every interaction.
 
-### 5. تطبيقها في الإنتاج
-أنشئ لوحة اختبار آلية أو عقدة فحص في Godot تطبّق مقياسين على لقطة المشهد: **خريطة الإشباع (Saturation Map)** و**خريطة السطوع (Value Map)**؛ في خريطة الإشباع يجب أن تظهر العناصر القابلة للتفاعل كبقع مضيئة صافية فوق بحر داكن من الخلفيات. اربط فئة العقد التفاعلية (`Interactable`) بمادة تسمح برفع السطوع بمقدار `+12%` فقط عند الاقتراب بدلاً من الهالات المبالغ فيها.
+## 09. Let one warm palette unify simple models
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-في ألعاب التحقيق البصري التي تعتمد على متعة العثور على تفصيل مخفي، قد يفسد «السطوع المبالغ فيه» متعة الاكتشاف إذا جعل الغرض يصرخ كإشارة مرور؛ هنا خفّض فرق الإشباع ليصبح فرقاً أنيقاً يلتقطه المتأمل دون أن ينفجر في وجهه.
+**Use when:** you use low-poly models or economical pixel art and want it to look rich.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أوقفت كل الأيقونات والتلميحات العائمة فوق الأغراض، هل يستطيع لاعب جديد الإشارة بإصبعه إلى 90% من العناصر القابلة للتفاعل في الشاشة خلال 3 ثوانٍ؟
-> **شرط الرفض:** وجود زخارف خلفية أكثر إشباعاً أو تبايناً من العناصر القابلة للقطف، أو الحاجة الدائمة لهالات توهّج ساطعة لإخفاء فشل الفصل اللوني.
+### 1. Human core
+Small teams often think a rich look needs millions of polygons and realistic 4K textures, and end up with stiff models. A warm, controlled palette with clear values can make a 40-polygon model or a `16x16` sprite look like a painting. The eye cares more about color harmony and readable masses than about pores in the bark, and simple shapes leave the player room to fill in the rest.
 
----
+### 2. In practice
+- Set one sunny master palette of `12–18` related colors. For a sunny autumn: pumpkin orange, mustard yellow, warm pine green, calm sea blue, reddish wood brown. Use hue shifting for shadow and light instead of mixing in black and white.
+- Fix the shift rule. Into shadow, move the hue `10°–20°` toward blue or warm violet and raise saturation slightly. Into light, move it `8°–15°` toward golden yellow.
+- Resist busy, high-frequency noise textures on simple models. Use vertex colors or soft flat textures (`Color Palette Atlas`) to keep surfaces clean and still.
+- If you lower the render resolution with a pixelation or retro filter, keep the horizon and shadows clean. Hold pixel size consistent and tied to camera movement so pixels do not shimmer.
 
-## 08. الترميز اللوني الدلالي للمكونات والتأثيرات (Color-Coded Ingredient & Effect Semantics)
+### 3. Dead vs alive
+- **Dead:** free low-poly assets from several stores. Each tree, rock and house has its own palette and saturation, under hard white light and dead black shadows. The screen says "asset pack, no art director."
+- **Alive:** a small island of very modest models and visible pixels, where a warm autumn sun and gentle blue shadows make every rock and tree look like a postcard from a place you miss.
 
-### 1. الجوهر البشري
-اللاعب في لعبة كيمياء أو مقهى أو مطبخ لا يريد قراءة بطاقة إحصاءات من خمسة أسطر في كل مرة يمدّ يده إلى رفّ المكونات. المتعة الحقيقية للحِرفة المتكررة تأتي حين تنمو في عقل اللاعب **حاسة سادسة لونية**: يرى بتلة حمراء نارية فيتوقع الدفء أو الاتجاه اليساري أو الحِدّة قبل أن يلمسها، ويرى أوراقاً خضراء ناعمة فيربطها بالشفاء أو التهدئة. هذا الترميز اللوني الدلالي يحوّل الواجهة من امتحان ذاكرة إلى عزف موسيقي سلس تندمج فيه العين بالحدس.
+### 4. In real games
+- In [GDC 2020 — Crafting A Tiny Open World](https://www.youtube.com/watch?v=ZW8gWgpptI8), Adam Robinson-Yu explains how the big, rough pixels of *A Short Hike* allowed simpler models that were faster to make, with colors taken from autumn photos of the Canadian Shield. The unified gold and green palette and matching light make the simplicity look chosen.
+- *Stardew Valley* keeps its emotional appeal with warm pixels, consistent lighting and related shadows. Eric Barone describes in [Game Developer — Road to the IGF](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) drawing them personally in Paint.NET.
 
-### 2. التنفيذ العملي
-- ابنِ «قاموساً لونياً دلالياً» ثابتاً لا يتجاوز `5–7` عائلات وظيفية (مثلاً: ناري/حار = قرمزي-برتقالي؛ مائي/بارد = أزرق-فيروزي؛ عشبي/شفائي = أخضر زمردي؛ منبّه/كهربائي = أصفر-ذهبي؛ ليلي/غامض = بنفسجي داكن؛ حليبي/ملطّف = كريمي دافئ).
-- وحّد اللون عبر السلسلة كلها: لون النبتة أو حبة البن على الرف يطابق لون مسحوقها في الهاون، ولون فقاعات المرجل أو تدرّج المشروب في الكوب، ولون أيقونة التأثير في دفتر الوصفات.
-- اقرن كل عائلة لونية بـ**شكل هندسي أو أيقونة مميزة** (قطرة، لهب، ورقة، نجمة، هلال) لضمان الإتاحة الكاملة لمرضى عمى الألوان وتقوية القراءة السريعة.
-- التزم بالاتساق الصارم: لا تلوّن عشبة «تهدئة» بالأحمر القرمزي لمجرد التجميل إلا إذا كان ذلك خدعة سردية مقصودة ومعلنة في قواعد العالم.
+### 5. In production
+In Blender, color every environment asset from one `64x64` image (`MasterPalette.png`) instead of making 40 separate materials. No asset can then leave the palette, and Godot can merge draw calls. In `WorldEnvironment`, add a warm sky (`ProceduralSkyMaterial`) and ambient light that leans warm blue in the shadows, so every model seems to share the same air.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عشرون مكوّناً مرسوماً بألوان جميلة عشوائية لا علاقة لها بتأثيرها؛ فالعشبة الزرقاء تزيد الحرارة، والمسحوق الأصفر يبرد المشروب، ما يجبر اللاعب على فتح نافذة Tooltip نصية مملة قبل كل سحبة يد.
-- **حيّ ✅ (ذائقة بشرية):** النظر إلى رف الأعشاب أو مكونات المقهى يكفي للتنبؤ برائحة المزيج واتجاهه؛ تضع مكوّناً عنبرياً دافئاً فيمتلئ الكوب بلمعة عسلية دافئة ويستشعر اللاعب نكهة القرفة والراحة قبل تقديمه.
+### 6. Limits
+A warm palette cannot rescue a scene of identical cubes, so do not use simplicity as an excuse to neglect varied silhouettes. A heavy pixel filter over 3D models makes heights and small text tiring to read unless you offer a resolution setting.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Potion Craft**، ترتبط ألوان المكونات وأشكالها مباشرة بالاتجاهات المكانية والتأثيرات على خريطة الكيمياء، ما يسرّع التعلّم الحدسي دون قوائم نصية طويلة.
-- في **Coffee Talk**، تمنح ألوان القواعد الأساسية (القهوة الداكنة، الشاي الأخضر، الكركديه القرمزي، الشاي بالحليب، العسل) هوية بصرية فورية لكل مزيج تتحول في الكوب النهائي إلى طبقات لونية تطابق المزاج المطلوب للزبون. ويقول الفريق في [80.lv — Coffee Talk Postmortem](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk) إنه يريد ملامسة الجانب العاطفي بفن بكسل رجعي، ويشرح [Game Developer — Cozy Therapeutic Experience](https://www.gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-) أن صور مراحل التحضير وُضعت ليشعر اللاعب بأنه الباريستا.
+### 7. Taste test
+> **Ask:** Shrunk to postage-stamp size (`200px`), does the scene look like one warm painting with solid masses, or a crowd of scattered, clashing models?
+>
+> **Reject if:** neighboring assets differ in saturation and temperature, or washed-out gray-black shadows reveal that they came from different sources with no shared master palette.
 
-### 5. تطبيقها في الإنتاج
-خزّن بيانات المكونات في `Resource` مركزي واحد (`IngredientData.tres`) يحتوي على `semantic_family` (مثلاً `HEAT`, `CALM`, `BLOOM`)، واستمدّ منه تلقائياً لون الـ Tint للجزيئات والبخار والسائل وأيقونة الدفتر بدلاً من كتابة ألوان يدوية متفرقة في خمسة مشاهد مختلفة. هذا يمنع أي تعارض بصري أثناء إضافة عشرات المكونات الجديدة في منتصف الإنتاج.
+## 10. Let the light change before anyone speaks
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت لعبتك تقوم على لغز استنتاجي غامض في التعرف على الأعشاب السامة والنافعة (مثل *Strange Horticulture*)، فإن الترميز اللوني الفاضح «الأخضر = شفاء، البنفسجي = سم» سيحرق اللغز؛ في هذه الحالة اجعل اللون قرينة جزئية ضمن مجموعة قرائن (رائحة، شكل ورقة، ملمس) لا إجابة مجانية.
+**Use when:** you are tying lighting and atmosphere to a character's emotional state or a rising mystery.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد عشر دقائق فقط من اللعب، هل يستطيع اللاعب تخمين تأثير مكوّن جديد أو نكهة كوب جاهز بنسبة دقة تفوق 75% بمجرد النظر إلى لونه وشكله قبل قراءة الوصف؟
-> **شرط الرفض:** ألوان مكونات عشوائية تتعارض مع دلالتها الميكانيكية أو العاطفية وتجبر اللاعب على قراءة جدران نصية في كل تفاعل.
+### 1. Human core
+A line saying the room feels tense arrives too late. Lamps that lose a little warmth, a sea that loses color before a goodbye, or pale green fog when a customer with a dangerous secret walks in prepare the player first.
 
----
+### 2. In practice
+- Define a small, separate set of mood lighting states (`4–6`, such as calm, nostalgia, uneasy tension, festive joy, quiet mourning). Never change color at random. Move between states gradually over `2.5–6` seconds.
+- Keep the change delicate: light temperature by `8–15%`, fog density or vignette by `0.08–0.15`, plus a slight adjustment to ambient particle speed, such as slower rain or a stilled swell.
+- Tie the change to real system and story triggers: the followers' faith dropping in the camp, a spirit entering the last chapter of its story, a dark ritual approaching the town.
+- Ease the scene back to normal after the event, so the player keeps an emotional baseline to measure the next change against.
 
-## 09. تناغم اللوحة الحنينية لرفع قيمة البساطة الهندسية (Warm Nostalgic Low-Poly / Retro Color Harmony)
+### 3. Dead vs alive
+- **Dead:** the screen flashes hard red at every problem. Or a cheerful festival sun keeps shining while a character says, in tears, that she is leaving for good, and the scene becomes accidentally funny.
+- **Alive:** a spirit asks to sail to the last gate, and the sea loses saturation while the sky leans to pale gold. As doubt or rebellion grows in the town, gray-green cloud thickens behind the window, and the player worries before opening the letter.
 
-### 1. الجوهر البشري
-يعتقد الكثير من الفرق الصغيرة أن «المظهر الفاخر» يتطلب ملايين المضلعات وخامات 4K واقعية، بينما يقعون بسبب ذلك في فخ النماذج الجامدة المرهقة. الحقيقة التي أثبتتها أعظم الألعاب المستقلة أن **تناغم اللوحة اللونية الدافئة وضبط القيم الضوئية يرفعان مجسماً من 40 مضلعاً أو بيكسلاً بحجم `16x16` إلى مستوى لوحة فنية ساحرة**. العين البشرية تتعلق بالانسجام الحراري وبساطة الكتل المقروءة أكثر مما تتعلق بعدد المسام على لحاء الشجرة؛ بل إن البساطة الهندسية تترك مساحة لخيال اللاعب كي يكمل الدفء بنفسه.
+### 4. In real games
+- In [Game Developer — Inside the Thoughtful Design of Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-), the creative director says the team wanted to balance drama and lightness. Its light shifts with the passengers' states of mind and the regions of the sea.
+- [ArtStation — Cult of the Lamb Art Style](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained) explains the shift in *Cult of the Lamb* between a lively camp and the sickly, ritual colors that rise in a crisis.
+- *Strange Horticulture* mirrors its growing Lovecraftian mystery in the changing weather and shadow of Undermere while the desk stays warm. Donkin says in [Game Developer — Finding the Right Plant](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture) that a plant may be identified by its drawing, by a description such as wrinkled leaves, or by its feel and smell.
 
-### 2. التنفيذ العملي
-- حدّد لوحة رئيسية مشمسة ومنضبطة من `12–18` لوناً مترابطاً (مثل خريف مشمس: برتقالي قرعي، أصفر خردلي، أخضر صنوبري دافئ، أزرق بحر هادئ، وبني أخشاب مائل للحمرة) واستخدم تدرجاً ضوئياً (Hue Shifting) في الظلال والأنوار بدل خلط الأبيض والأسود.
-- اجعل قاعدة التحوّل اللوني ثابتة: عند الانتقال إلى الظل، حرّك درجة اللون (Hue) `10°–20°` نحو الأزرق/البنفسجي الدافئ مع زيادة طفيفة في الإشباع؛ وعند الانتقال إلى الضوء، حرّكها `8°–15°` نحو الأصفر الذهبي.
-- قاوم إغراء الخامات المزدحمة (High-Frequency Noise Textures) فوق النماذج المبسطة؛ استخدم تلوين الرؤوس (Vertex Colors) أو خامات ألوان مسطحة ناعمة (`Color Palette Atlas`) لتحافظ على نظافة السطح وسكونه.
-- إذا أضفت تقليلاً لدقة العرض (Pixelation / Retro Filter)، حافظ على قراءة الأفق والظلال نظيفة واجعل حجم البيكسل متسقاً ومرتبطاً بحركة الكاميرا دون وميض مزعج (Pixel Shimmering).
+### 5. In production
+Build a central `MoodLightingController` that receives a `MoodProfile` (a custom resource holding the `CanvasModulate` color, a saturation factor, `Vignette` strength, and rain or particle density). Give it priorities: story event over weather, weather over time of day. Apply changes with a slow `Tween` the player does not notice. A writer can then call a mood with one line in the dialogue file.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** أصول Low-Poly مجانية مجمّعة من متاجر مختلفة، كل شجرة وصخرة ومنزل بلوحة ألوان وإشباع مستقلّين، تحت ضوء أبيض قاسٍ وظلال سوداء ميتة؛ فتصرخ الشاشة «لعبة أصول جاهزة بلا مخرج فني».
-- **حيّ ✅ (ذائقة بشرية):** جزيرة صغيرة بمجسمات هندسية متواضعة جداً وبيكسلات واضحة، لكن شمسها الخريفية الدافئة وظلالها الزرقاء اللطيفة تجعل كل صخرة وشجرة تبدو كبطاقة بريدية حنينية تشتاق لزيارتها.
+### 6. Limits
+If colors flip with each line of dialogue or minor reaction, it turns into overacted theater. Keep visible shifts for real psychological turning points, and make daily changes too subtle to spot.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **A Short Hike**، يكشف آدم روبنسون-يو في محاضرة [GDC 2020 — Crafting A Tiny Open World](https://www.youtube.com/watch?v=ZW8gWgpptI8) كيف أتاحت له البكسلات الكبيرة الخشنة نماذج أبسط يصنعها أسرع، وكيف استقى ألوانه من صور خريف «الدرع الكندي»؛ وتوحيد اللوحة الخريفية الذهبية-الخضراء والإضاءة المتناغمة جعل البساطة سحراً جمالياً مقصوداً لا تقشفاً إنتاجياً.
-- وفي **Stardew Valley**، تبدو بيكسلات دافئة متسقة الإضاءة ومترابطة الظلال محافظة على جاذبيتها العاطفية. ويقول إريك بارون في [Game Developer — Road to the IGF](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) إنه رسمها بنفسه في Paint.NET.
+### 7. Taste test
+> **Ask:** If a player enters an emotional or mysterious peak with the dialogue box hidden, do the room light and sky color clearly carry the mood?
+>
+> **Reject if:** the lighting stays frozen while the story rises, or the color shifts are crude and sudden, like disco lights.
 
-### 5. تطبيقها في الإنتاج
-في Blender، لوّن كل الأصول البيئية من صورة واحدة بحجم `64x64` (`MasterPalette.png`) بدلاً من إنشاء 40 خامة منفصلة؛ هذا يضمن استحالة خروج أي عنصر عن التناغم اللوني ويدمج استدعاءات الرسم (Draw Calls) في Godot. أضف في `WorldEnvironment` إضاءة سماء دافئة (`ProceduralSkyMaterial`) مع إضاءة محيطية مائلة للأزرق الدافئ للظلال لتوحيد كل النماذج تحت «هواء بصري واحد».
+## 11. Put the interface inside the tools
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت البساطة الهندسية ذريعة لإهمال تنوّع الأشكال الخارجية (Silhouettes)، فلن تنقذ اللوحة الدافئة مشهداً مكوّناً من مكعبات متشابهة. كذلك فإن المبالغة في تشويش فلتر البيكسل فوق نماذج 3D تجعل قراءة الارتفاعات أو النصوص الصغيرة متعبة إن لم توفر خياراً لضبط حدّة الدقة.
+**Use when:** you are turning crafting, cooking or alchemy from button menus into things the player handles.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو صغّرت لقطة من المشهد إلى حجم طابع بريد (`200px`)، هل تبدو كلوحة فنية دافئة متماسكة الكتل أم كحشد من المجسمات المبعثرة المتنافرة؟
-> **شرط الرفض:** تفاوت إشباع وحرارة الأصول المجاورة، أو ظلال رمادية-سوداء باهتة تكشف أن الأصول جُمعت من مصادر مختلفة دون لوحة أم موحدة.
+### 1. Human core
+Players quit a shop sim after twenty minutes when it feels like a tax form. Move "craft" and "inspect" into objects on the table (a mortar that grinds, bellows that blow on embers, a magnifier, drawers that slide open) and they start working as the alchemist or the plant seller.
 
----
+### 2. In practice
+- Turn every repeated action into a physical tool with a fixed place on the table. For example, keep the central `65–70%` of the screen as free work area and the outer `30–35%` for ingredient shelves and tools within a short reach.
+- Replace the progress bar with physical signs in the tool: embers glow brighter as the bellows press, the herb breaks down into fine powder, the liquid changes color and its bubbles rise higher.
+- Give tool hitboxes a hidden tolerance of `+6 to +10px` past the drawn edge. Change the cursor to a grabbing hand or a tool as it gets close.
+- Offer keyboard and controller shortcuts, such as a double click or quick button that returns a tool to its place, without removing the manual act.
 
-## 10. انعكاس المزاج العاطفي في نبض ألوان المشهد (Ambient Color Mood Mirroring)
+### 3. Dead vs alive
+- **Dead:** a gray pop-up titled "Alchemy Station" with an ingredient dropdown, a two-second blue loading bar and a "Confirm Craft" button. It is a spreadsheet decorated with bottle icons.
+- **Alive:** the player takes a wild root from the shelf, drops it in the mortar and crushes it to colored dust by hand. They tip it into the cauldron and press the bellows slowly, watching the path advance across the manuscript.
 
-### 1. الجوهر البشري
-الكتابة الجيدة لا تشرح لك أن الجوّ صار متوتراً أو أن الروح التي تجاورك قد دخلت لحظة سكينة؛ بل **الغرفة نفسها تهمس بذلك قبل أن ينطق الحرف الأول**. في ألعاب الإدارة السردية، يتنفس المشهد مع القلب البشري: انحراف طفيف في دفء الإضاءة، غيمة تميل إلى البنفسجي، هدوء تشبّع البحر عند اقتراب وداع، أو اشتداد ضباب أخضر شاحب حين يدخل متجرك زبون يحمل سراً خطيراً. هذا الانعكاس الصامت يغرس الإحساس في لاوعي اللاعب ويجعل العالم شريكاً وجدانياً لا خلفية مرسومة على ورق حائط.
+### 4. In real games
+- *Potion Craft* replaces click-to-craft menus with a mortar, ladle, bellows and cauldron in the scene. [Althera Games — Potion Crafting Mechanic Design](https://altheragames.com/en/blog/potion-crafting-mechanic-design) sums up the lesson as treating crafting as a space, not a list.
+- *Strange Horticulture* puts its whole interface on the shop desk (encyclopedia, magnifying lens, counter bell, letters), so moving between systems is part of playing the plant seller. Rob Donkin of Bad Viking says in [Game Developer — Deep Dive: Strange Horticulture](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture) that they chose a tactile interface: a real map you drag from drawer to desk, with the sound of crinkling paper.
 
-### 2. التنفيذ العملي
-- أنشئ «حالات مزاجية ضوئية» منفصلة ومحدودة (`4–6` حالات مثل: طمأنينة، حنين، توتر غامض، انشراح احتفالي، حداد هادئ)، بحيث لا يتغير لون المشهد عشوائياً بل يتحوّل تدريجياً عبر `2.5–6` ثوانٍ.
-- اجعل التغيير رقيقاً ومتدرّجاً: تعديل حرارة الضوء بمقدار `8–15%`، تعديل كثافة الضباب أو التظليل الجانبي (Vignette) بمقدار `0.08–0.15`، مع موازنة طفيفة في سرعة الجسيمات المحيطة (مثلاً تباطؤ المطر أو سكون الموج).
-- اربط التغيير اللوني بمحفّزات نظامية وسردية حقيقية: انخفاض إيمان الأتباع في المعسكر، دخول روح في فصل قصتها الأخير، أو اقتراب طقس مظلم في البلدة.
-- أعِد المشهد إلى نبضه الطبيعي بسلاسة بعد انتهاء الحدث حتى لا يفقد اللاعب خط الأساس العاطفي (Emotional Baseline) الذي يقيس عليه التغيّر.
+### 5. In production
+In Godot, build the worktable as an interactive space of `Area2D`/`CollisionObject3D` nodes. Give each tool a simple state script (`IDLE`, `HOVER`, `GRABBED`, `ACTIVE`) instead of laying a separate `Control` tree over the game. Use a fixed camera, or very light parallax (`<= 12px`, following the cursor). After half an hour the player should find the bellows with their eyes closed.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** وميض الشاشة بالأحمر العنيف عند كل مشكلة أو بقاء ضوء مشمس سعيد ومهرجاني ثابتاً بينما تخبرك الشخصية باكيةً أنها تستعد للرحيل الأخير، ما يصنع انفصاماً عاطفياً مضحكاً يقتل اللحظة.
-- **حيّ ✅ (ذائقة بشرية):** بمجرد أن تطلب الروح منك الإبحار نحو البوابة الأخيرة، يهدأ إشباع البحر وتميل السماء نحو ذهب شاحب مبلل بالسكينة، وحين يزداد التمرد أو الشك في البلدة يثقل الضوء خلف النافذة بسحابة رمادية-خضراء تشعرك بالقلق قبل فتح الرسالة.
+### 6. Limits
+Slow, complicated hand movements for a side task repeated a hundred times (opening three drawers in a row to see your money or reach the volume setting) turn charm into an obstacle. Make the core craft physical. Keep settings, saving and repeating saved recipes instant and short.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Spiritfarer**، يقول المخرج الإبداعي في [Game Developer — Inside the Thoughtful Design of Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن الفريق أراد الموازنة بين الدراما والخفة. وفي اللعبة ينسج الفريق تناوب الإضاءة والأجواء مع الحالات النفسية للركاب ومناطق البحر المختلفة حتى يتعاطف المشهد نفسه مع قصة كل روح.
-- وفي **Cult of the Lamb**، يشرح [ArtStation — Cult of the Lamb Art Style](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained) تبدّل الأجواء اللونية بين حيوية المعسكر وتصاعد الألوان المريضة والطقوسية عند الأزمات؛ بينما يوظّف **Strange Horticulture** تغيّر أجواء الطقس والظلال في أندرمير لتعكس تصاعد الغموض اللوفكرافتي دون إخراج اللاعب من دفء مكتبه. ويقول Donkin في [Game Developer — Finding the Right Plant](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture) إن النبتة قد تُعرف برسمها، أو بوصف كـ«أوراق مجعّدة»، أو بملمسها ورائحتها.
+### 7. Taste test
+> **Ask:** With every floating text button removed from the crafting screen, can the player still work out how to grind, inspect or heat from the shape and response of the tools?
+>
+> **Reject if:** a digital "Craft Now" button shortens the act to one dead click, or the tools are decoration on top of ordinary menus.
 
-### 5. تطبيقها في الإنتاج
-ابنِ عقدة مدير مزاج مركزي (`MoodLightingController`) يستقبل `MoodProfile` (مورد مخصص يضم: لون `CanvasModulate`، معامل تشبع، كثافة `Vignette`، وكثافة مطر/جسيمات) ويعمل بآلية أولويات (الحدث السردي يعلو على الطقس، والطقس يعلو على وقت اليوم) مع `Tween` بطيء غير محسوس. هذه البنية تتيح للكاتب أو مصمم المشهد استدعاء مزاج بصري بسطر واحد داخل ملف الحوار دون برمجة خاصة لكل مشهد.
+## 12. Give paper, wood and pottery different weight
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تكرر قلب الألوان مع كل جملة حوار أو ردّ فعل بسيط، فسيشعر اللاعب بـ«مسرحية متكلّفة» تفقد مصداقيتها سريعاً. احتفظ بالانحراف اللوني الواضح لنقاط التحوّل النفسية الحقيقية، وأبقِ التغيّرات اليومية خفية بحيث تُحَسّ ولا تُرى كخدعة.
+**Use when:** you are designing dragged letters, turning pages, or pots and cups that move.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا دخل لاعب إلى مشهد ذروة عاطفية أو غموض وأغلقنا مربع الحوار النصي، هل تنقل له إضاءة الغرفة ولون السماء النبرة النفسية للموقف بنسبة واضحة؟
-> **شرط الرفض:** إضاءة «مُجمّدة» لا تتجاوب مع تصاعد القصة، أو تحولات لونية فجّة ومفاجئة تشبه أضواء ديسكو تكسر هدوء السرد.
+### 1. Human core
+Real objects on a table have weight and friction. When a lifted letter sways and rustles, and a clay pot lands with a tiny bounce and a muffled knock, the player senses the material through a mouse, and tidying a shelf becomes pleasant on its own.
 
+### 2. In practice
+- Sort physical UI items into `3–4` weight classes. **Paper and cards:** fast response, tilt of `±6°–12°` in proportion to drag speed, high rustle. **Wood and books:** medium inertia, page turn on a nonlinear curve of `0.25–0.38s`. **Ceramic and glass:** trails the pointer slightly, settles in `40–70ms` with a tiny bounce, deeper impact sound.
+- Show the lift the moment an item is grabbed. Scale it to `1.04–1.08x`, move its shadow down and right by `+6 to +10px` with softer edges, then snap it back to the surface on release.
+- Give each material a Foley set of at least `4–6` random samples, with `±6–10%` pitch randomization, so no sound repeats mechanically.
+- Add soft pushing between papers or bottles. When one sheet lands on another, the lower one shifts a little instead of overlapping rigidly.
 
----
+### 3. Dead vs alive
+- **Dead:** a clay plant pot drags like a PNG glued to the cursor, with no lag, shadow or tilt. On release it vanishes and reappears in the next slot with a dry desktop click.
+- **Alive:** the corner of a letter curls gently with the direction of the hand. A pot scrapes along a wooden shelf, settles with its own weight, and its leaves shiver.
 
-## 11. الواجهة المدمجة بالكامل داخل أدوات العالم (Diegetic UI) (World-Embedded Diegetic Tool Interface)
+### 4. In real games
+- In *Strange Horticulture*, moving pots, dragging letters and leafing through the encyclopedia are central to the appeal. [PC Gamer — Strange Horticulture Dev Story](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/) describes its desk full of books, notes and letters and places it near the *Papers, Please* tradition. [GameDiscoverCo — Inside Strange Horticulture's Design](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures) reports its strong reception on Steam.
+- In *Potion Craft*, the small physics of mortar and pestle, crumbling herbs and a ladle that resists make a short crafting loop more satisfying. [Althera Games — Potion Crafting Mechanic Design](https://altheragames.com/en/blog/potion-crafting-mechanic-design) finds that the crafting minigame gives the craft a physical feel.
 
-### 1. الجوهر البشري
-السبب الذي يجعل اللاعب يغلق لعبة محاكاة متاجر بعد عشرين دقيقة هو إحساسه بأنه يملأ استمارة ضريبية لا أنه يمارس حِرفةً بيديه. حين تذيب القوائم الرقمية وأزرار «اصنع» و«افحص» داخل أدوات مادية حقيقية فوق طاولة اللعب — هاون يطحن العشبة، منفاخ ينفخ الجمر، مكبّر يقرّب الورقة، وأدراج تُفتح بالسحب — ينهار الجدار بين اللاعب والخيال التفاعلي. في هذه اللحظة لا «تشغّل واجهة» لتصنع جرعة أو تفحص نبتة، بل تصبح أنت الكيميائي وبائع النباتات بكل حواسك.
+### 5. In production
+In Godot, skip heavy physics on cards. A light `TactileDraggable` script with a damped spring (`Damped Spring`, or `lerp` plus `angular_velocity = clamp(drag_vx * 0.015, -0.22, 0.22)`) is enough. Add a sibling `Sprite2D` shadow whose offset and opacity change on grab, and an `AudioStreamPlayer` using an `AudioStreamRandomizer` with short paper, ceramic and wood samples (`< 250ms`).
 
-### 2. التنفيذ العملي
-- حوّل كل إجراء متكرر إلى **أداة مادية ذات موضع ثابت على الطاولة** (مثال: `65–70%` من وسط الشاشة لمنطقة العمل الحرّة، و`30–35%` في الأطراف لرفوف المكونات والأدوات التي تصل إليها يد اللاعب بمسار قصير).
-- استبدل شريط التقدم الرقمي بإشارات فيزيائية داخل الأداة نفسها: شدّة توهّج الجمر عند ضغط المنفاخ، تحوّل العشبة تدريجياً إلى مسحوق ناعم داخل الهاون، وتغيّر لون السائل وارتفاع فقاعاته داخل المرجل.
-- امنح مناطق التقاط الأدوات (Hitboxes) تسامحاً خفياً بمقدار `+6 إلى +10px` عن الحد المرسوم مع مؤشر فأرة يتغيّر شكله إلى قبضة أو أداة عند الاقتراب، حتى لا تتحول المادية إلى تعثّر محبط.
-- وفّر اختصارات لوحة مفاتيح ويد تحكم ذكية (مثلاً النقر المزدوج أو زر سريع لإعادة الأداة لمكانها) تحافظ على انسيابية الجلسات الطويلة دون إلغاء الفعل اليدوي.
+### 6. Limits
+Slow, heavy physics reads as input lag. The item must start moving on the first frame of the click (`< 16ms`). Put the weight in tilt, settling and sound, and never slow the pointer.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نافذة منبثقة رمادية بعنوان «محطة الكيمياء» تحتوي قائمة منسدلة للمكونات، وشريط تحميل أزرق مدته ثانيتان، وزر «تأكيد التصنيع»؛ فيتحول عالم السحر كله إلى جدول إكسل مزيّن بأيقونات قوارير.
-- **حيّ ✅ (ذائقة بشرية):** تمسك جذراً برياً من الرف وتُسقطه في الهاون، تسحقه بحركة يدك حتى يتفتت إلى غبار ملون، ترميه في المرجل ثم تضغط المنفاخ ببطء لتراقب المسار يتقدّم على المخطوطة، بينما المكبّر والمقص ينتظرانك على حافة المكتب.
+### 7. Taste test
+> **Ask:** With your eyes closed, if you click, drag and drop an item, can you tell its material (paper, clay, glass or wood) from its rhythm and sound within one second?
+>
+> **Reject if:** every item uses the same dead linear motion (Teleport / Rigid Snap), or the lifted shadow and the small landing bounce are missing.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Potion Craft**، ألغت اللعبة قوائم «انقر للتصنيع» بالكامل واستبدلتها بالهاون والمغرفة والمنفاخ والمغلي المدمجة مباشرة في المشهد، مما جعل الحِرفة اليومية تجربة لمسية ومكانية لا تُملّ. ويلخّص تحليل [Althera Games — Potion Crafting Mechanic Design](https://altheragames.com/en/blog/potion-crafting-mechanic-design) درسها بأن تُعامَل الحِرفة مساحةً لا قائمة.
-- وفي **Strange Horticulture**، اندمجت الواجهة كلها داخل المكتب الحقيقي للمتجر — الموسوعة، العدسة المكبّرة، المقص، جرس المنضدة، والرسائل — فأصبح التنقل بين الأنظمة جزءاً لا يتجزأ من تقمّص دور بائع النباتات. ويقول Rob Donkin من Bad Viking في [Game Developer — Deep Dive: Strange Horticulture](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture) إنهما اختارا واجهة ملموسة: خريطة حقيقية تسحبها من الدرج إلى المكتب مع صوت تجعّد الورق.
+## 13. Let players annotate the field guide
 
-### 5. تطبيقها في الإنتاج
-في Godot، ابنِ مشهد طاولة العمل كفضاء تفاعلي من عقد `Area2D`/`CollisionObject3D` تحمل كل أداة فيها سكربت حالة بسيط (`IDLE`, `HOVER`, `GRABBED`, `ACTIVE`) بدلاً من بناء شجرة `Control` معزولة فوق اللعبة. استخدم كاميرا ثابتة أو إزاحة بارالاكس خفيفة جداً (`<= 12px` استجابة لموقع المؤشر) لتثبيت الذاكرة العضلية لموضع كل أداة بحيث يعرف اللاعب مكان المنفاخ أو المكبّر بعينين مغمضتين بعد نصف ساعة.
+**Use when:** you are building a plant deduction system or a recipe book the player opens constantly.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أجبرت اللاعب على تنفيذ حركات يدوية معقدة وبطيئة لمهام ثانوية مكررة مئة مرة (كفتح ثلاثة أدراج متتالية فقط لمعرفة رصيدك من المال أو إعدادات الصوت)، تتحول الواجهة المدمجة من سحر إلى عائق مزعج. اجعل **الحِرفة الجوهرية** مدمجة وملموسة، وأبقِ الوصول إلى الإعدادات والحفظ وإعادة الوصفات المحفوظة فورياً ومختصراً.
+### 1. Human core
+In a game about plants, potions or cooking, the player wants a work notebook that shows their own thinking. Colored labels on pots, bookmarks on key pages and recipes saved under chosen names turn a help screen into an extension of their memory.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا حذفت كل أزرار النصوص الرقمية العائمة من شاشة الحِرفة، هل يظل اللاعب قادراً على فهم كيفية الطحن أو الفحص أو التسخين من شكل الأدوات واستجابتها وحدها؟
-> **شرط الرفض:** وجود زر «اصنع الآن» رقمي يختصر الفعل الحرفي في نقرة ميتة، أو أدوات مرسومة للزينة فقط فوق قائمة قوائم تقليدية.
+### 2. In practice
+- Use an open two-page spread layout. Left page: a clear drawing, visual traits and properties. Right page: a short description and space for the player's notes or `Tags` (sticky labels in `4–6` distinct colors).
+- Do not let the book cover the whole world (`Non-Blocking Dockable Overlay`). Let the player drag it beside the table or shelf and compare the drawn leaf with the real one.
+- Reach any entry in `<= 2` clicks through side alphabet tabs, a quick search field, and a jump from an item to its page by right click or a dedicated button.
+- Mark tested entries differently from guesses (solid dark ink versus slanted pencil or a question-mark sticker).
 
----
+### 3. Dead vs alive
+- **Dead:** a full-screen vertical text list on transparent black: 80 lines in random order, with no comparison pictures, search or markers. The player gets a real pen and paper, or opens a wiki.
+- **Alive:** a paper volume sits open in the corner of the desk. The player sticks a label in their own words on a strange pot, and hangs a red ribbon on the recipe a favorite customer orders each week.
 
-## 12. ثقل المواد والفيزياء المصغّرة لعناصر الواجهة (Tactile Skeuomorphic Weight & Micro-Physics)
+### 4. In real games
+- In *Strange Horticulture*, a hand-drawn encyclopedia and labels the player writes for each pot turn text and visual clues into an investigation each player records their own way. Donkin says in [Game Developer — Finding the Right Plant for the Job](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture) that the drawing is sometimes the most useful detail, or the only one.
+- *Potion Craft* has a physical recipe book with reorderable side tabs and custom icons and colors, a personal library that speeds up daily sales. [Althera Games' analysis](https://altheragames.com/en/blog/potion-crafting-mechanic-design) describes its recipe discovery as a hybrid of announcement and experiment.
+- *Dave the Diver* offers a sea creature log (Marinca) and dish cards that guide diving and cooking decisions. Its director says in [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) that the team kept each fish's distinguishing features in the sushi.
 
-### 1. الجوهر البشري
-الفرق بين لعبة تُحسّ أنها «أشياء حقيقية فوق طاولة خشبية» ولعبة تُحسّ أنها «ملصقات رقمية تنزلق على زجاج بارد» يسكن في **ميكروفيزياء الوزن والاحتكاك**. حين ترفع ورقة رسالة فتتمايل بخفة وتهمس بحفيف ناعم، ثم ترفع أصيصاً خزفياً فتلاحظ أنه أثقل حركةً ويهبط بارتداد طفيف وطقطقة طينية مكتومة، يستيقظ في دماغ اللاعب مركز اللمس الحسي دون أن يلمس شيئاً سوى الفأرة. هذه الاستجابة المادية تحوّل أبسط حركة روتينية — ترتيب رف أو قلب صفحة — إلى متعة مستقلة تبعث على الطمأنينة.
+### 5. In production
+Separate the fixed data (`EntryStaticData`: image, traits, description) from the player layer (`PlayerAnnotationData`: `user_label`, `tag_color`, `bookmarked`, `is_verified`). Save the second as light JSON in the save file. Make the book a draggable `Control` (with a `drag_handle` on the cover), and reopen it at the last page.
 
-### 2. التنفيذ العملي
-- صنّف عناصر الواجهة المادية إلى `3–4` فئات وزن متمايزة فيزيائياً: **الورق والبطاقات** (استجابة سريعة، ميلان زاوي `±6°–12°` متناسب مع سرعة السحب، حفيف عالي التردد)، **الخشب والكتب** (قصور ذاتي متوسط، قلب صفحة بمنحنى غير خطي `0.25–0.38s`)، و**الخزف والزجاج** (تتبّع أبطأ قليلاً للمؤشر، استقرار هبوط قصير `40–70ms` بلمسة ارتداد دقيقة، وصوت ارتطام أعمق).
-- فعّل إشارة «الارتفاع عن السطح» فور الإمساك: كبّر العنصر بنسبة `1.04–1.08x`، حرّك ظله الساقط للأسفل واليمين بمقدار `+6 إلى +10px` مع تنعيم حواف الظل، ثم أعِده للالتصاق بالسطح لحظة الإفلات.
-- اربط كل فئة مادة بمجموعة أصوات فولي (Foley) لا تقل عن `4–6` عينات عشوائية مع تفاوت نغمة (Pitch Randomization) بمقدار `±6–10%` لمنع تكرار الصوت الآلي الممِلّ.
-- أضف تصادماً ناعماً (Soft Pushing) بين الأوراق أو القوارير على الطاولة بحيث إذا وضعت ورقة فوق أخرى تتحرك قليلاً بتلقائية بدل التداخل الرقمي الجامد.
+### 6. Limits
+If every item carries 150 words of prose and hides the traits that matter (stem color, smell, habitat), players stop reading. Limit an entry to one very precise drawing and `2–4` focused sentences that serve play.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** سحب أصيص نباتات فخاري كأنه صورة PNG ملتصقة بالمؤشر بلا أي تأخر ولا ظل ولا إمالة، وعند إفلاته يختفي فجأة ليظهر في الخانة المجاورة بصوت نقرة واجهة ويندوز رقمية جافة.
-- **حيّ ✅ (ذائقة بشرية):** حين تسحب بطاقة رسالة تلتف زاويتها بلطف مع اتجاه يدك، وعندما تنقل أصيص نبتة على الرف الخشبي تسمع احتكاك الطين بالخشب وتراه يستقر بثقله المتزن مع هزة خفيفة في أوراق النبتة.
+### 7. Taste test
+> **Ask:** Can a player in their fifth hour find a plant or recipe they know only by its look, and compare it with the real item, in under 5 seconds without a web browser?
+>
+> **Reject if:** the book covers 100% of the screen and blocks visual comparison, or has no way to tag and sort, so the player scrolls blindly through dozens of similar pages.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Strange Horticulture**، كان الإحساس اللمسي بتحريك الأصص وسحب الرسائل وتصفّح الموسوعة فوق المكتب كان جزءاً محورياً من سحر التجربة الشبيهة بـ*Papers, Please* وإقبال جمهور Steam عليها. ويصف [PC Gamer — Strange Horticulture Dev Story](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/) مكتبها الممتلئ بالكتب والملاحظات والرسائل، ويضعها قريباً من تقليد Papers, Please، ويذكر [GameDiscoverCo — Inside Strange Horticulture's Design](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures) استقبالها القوي على Steam.
-- وفي **Potion Craft**، تضاعف الفيزياء المصغّرة للهاون والمدقة وتفتّت الأعشاب ومقاومة تحريك المغرفة الإشباع الحسي في حلقة التصنيع القصيرة. ويرى تحليل [Althera Games — Potion Crafting Mechanic Design](https://altheragames.com/en/blog/potion-crafting-mechanic-design) أن ميني-جيم الصنع يمنح الحِرفة إحساساً مادياً.
+## 14. Put menus on a phone inside the world
 
-### 5. تطبيقها في الإنتاج
-في Godot، لا تحتاج لمحرك فيزياء ثقيل على كل بطاقة؛ يكفي سكربت `TactileDraggable` خفيف يستخدم معادلة نابض مخمّد (`Damped Spring` أو `lerp` مع سرعة زاوية `angular_velocity = clamp(drag_vx * 0.015, -0.22, 0.22)`)، وظل `Sprite2D` شقيق يتغير إزاحته وشفافيته عند الإمساك، مع عقدة `AudioStreamPlayer` مربوطة بـ `AudioStreamRandomizer` تحوي عينات ورق/خزف/خشب قصيرة (`< 250ms`).
+**Use when:** you are gathering music, news, social feeds and orders into one device the characters own.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الفيزياء الثقيلة أو البطيئة أكثر من اللازم تتحول بسرعة إلى «تأخير استجابة مزعج» (Input Lag) يُفقد اللاعب شعور السيطرة؛ يجب أن يبدأ العنصر بالتحرك في الإطار الأول للنقرة (`< 16ms`) وأن يكون الثقل محصوراً في الميلان والاستقرار والصوت لا في إبطاء حركة المؤشر.
+### 1. Human core
+Pressing `Esc` and getting a black menu that lists Tasks, Music, News and Characters reminds the player they are using software. If the protagonist lifts a phone to change the song, read town news, browse customers' posts and follow orders, the player stays in the café. The phone also ties a small shop to the life outside.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أغلقت عينيك ونقرت على عنصر ثم سحبته وأفلته، هل يمكنك تمييز خامته (ورق أم فخار أم زجاج أم خشب) من إيقاع حركته وصوته خلال ثانية واحدة؟
-> **شرط الرفض:** حركة التصاق خطّية ميتة (Teleport / Rigid Snap) متطابقة لكل العناصر، أو غياب الظل المرفوع والارتداد الدقيق عند الهبوط.
+### 2. In practice
+- Slide the phone in from the bottom or side over `0.22–0.32` seconds and give it only `28–38%` of the screen width. The café, the rain and the customer's face stay visible.
+- Cap the home screen at `6–9` distinct apps with no nested folders. For example: music, newspaper, social network, recipe guide, messages, tasks/inventory.
+- Keep notifications polite: one small dot on the app and a short muted buzz when news or a message arrives, after the dialogue ends. Never force a pop-up into an emotional moment.
+- Add signs of life: a clock and date that match game time, yesterday's customers commenting under their photos, song titles that fit the world's culture.
 
----
+### 3. Dead vs alive
+- **Dead:** 22 fake apps, half of them "Coming Soon" or duplicates, in text too small for a TV or *Steam Deck*. Opening the phone pauses the game and cuts the music.
+- **Alive:** in a quiet moment the player lifts the phone to change the lo-fi track and notices a small dot on the social app. Inside is a photo of the cup they served a shy customer yesterday, with a comment thanking the café.
 
-## 13. الموسوعة ودفتر الوصفات كواجهة بحث قابلة للوسم (Annotatable Field-Guide & Recipe Book UI)
+### 4. In real games
+- In *Coffee Talk*, the in-world smartphone gathers the music player (Shuffld), the daily newspaper, character profiles (Tomodachill) and the drink guide, so the night café mood holds without a traditional menu.
+- *Dave the Diver* uses Dave's phone as a hub for Cooksta (ratings and social progression), messages from the boat crew, weapons and daily tasks. *VA-11 Hall-A* does something similar: [Medium — VA-11 Hall-A Game Notes](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) discusses Jill's phone and the news and blog apps in her apartment between shifts, which tie the bar to the city around it.
 
-### 1. الجوهر البشري
-اللاعب في ألعاب الاستنتاج النباتي أو الكيمياء أو الطبخ لا يريد موسوعةً مقفلة يقرأ فيها ما كتبه المطور فحسب؛ بل يريد **دفتر عمله الشخصي** الذي يحمل بصمة عقله. عندما تتيح له لصق بطاقات تسمية ملونة على الأصص، وتثبيت إشارات مرجعية على الصفحات المهمة، وحفظ وصفات مخصصة بأسماء وأيقونات يختارها، يتحول الدفتر من «شاشة مساعدة سلبية» إلى امتداد لذكاء اللاعب وذاكرته. هذا الامتلاك المعرفي هو ما يجعل كل استنتاج صحيح يضرب قلب اللاعب بشعور «أنا فعلاً أتقنت هذه الصنعة!».
+### 5. In production
+In Godot, make the phone its own `CanvasLayer` scene, with a `Control` anchored bottom right, a vertical slide `Tween`, and a `TabContainer` or simple app manager that shows one app at a time. Support full D-pad navigation (`focus_neighbor`). Keep phone text at `18–20px` or more at 1080p for handheld screens.
 
-### 2. التنفيذ العملي
-- صمّم الكتاب كصفحتين متقابلتين مفتوحتين (**Spread Layout**): الصفحة اليسرى للرسم التوضيحي الواضح والسمات البصرية والخصائص، والصفحة اليمنى للوصف الموجز ومساحة ملاحظات/وسوم اللاعب (`Tags` أو بطاقات لاصقة بألوان `4–6` واضحة).
-- اجعل الدفتر **غير حاجب للعالم بالكامل** (`Non-Blocking Dockable Overlay`): اسمح بسحبه جانباً أو إبقائه مفتوحاً بمحاذاة الطاولة أو الرف ليقارن اللاعب رسم الورقة في الكتاب مباشرةً مع النبتة الحقيقية أمامه دون فتح وإغلاق متكرر.
-- اختصر الوصول لأي مدخل إلى `<= 2` نقرة عبر فهرس أبجدي جانبي (Tabs) + حقل بحث سريع + خيار «الانتقال المباشر من العنصر إلى صفحته» بنقرة يمنى أو زر مخصص.
-- أضف علامة بصرية فورية تميّز بين المدخلات «المؤكّدة/المجرّبة» وبين «الفرضيات» (مثلاً حبر داكن ثابت مقابل خط رصاص مائل أو ملصق علامة استفهام)، لتشجيع التفكير الاستنتاجي وتنظيم الذاكرة.
+### 6. Limits
+In a medieval fantasy or historical setting, a smartphone (or an enchanted stone that behaves like an iPhone) breaks the world at once. Use a pocket notebook, a carrier-pigeon message board or an old radio that fits the period. Keep technical and graphics settings out of the phone.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قائمة نصوص عمودية جامدة تملأ الشاشة بالكامل بخلفية سوداء شفافة، تحتوي 80 سطراً مرتباً عشوائياً بلا صور مقارنة ولا بحث ولا قدرة على وضع علامة، فتُجبر اللاعب على إحضار ورقة وقلم حقيقيين أو فتح موقع Wiki خارجي.
-- **حيّ ✅ (ذائقة بشرية):** مجلّد ورقي دافئ تسحبه إلى زاوية المكتب وتقلّب صفحاته بيدك، تلصق بطاقة تعريف بخطك فوق أصيص نبتة غريبة، وتعلّق شريطاً أحمر على صفحة الوصفة التي يطلبها زبونك المفضل كل أسبوع.
+### 7. Taste test
+> **Ask:** When the phone opens, does the player feel they are checking the protagonist's own device in a living scene, and can they reach any app and read it comfortably within two clicks?
+>
+> **Reject if:** the phone covers the whole screen and freezes the rain and street behind it, or it has microscopic text and empty decorative apps with no story or gameplay function.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Strange Horticulture**، تشكّل الموسوعة النباتية المرسومة يدوياً — مع نظام الملصقات القابلة للكتابة واللصق على كل أصيص — العمود الفقري الذي يحوّل القرائن النصية والبصرية إلى تحقيق ممتع يحفظه اللاعب بطريقته الخاصة. ويقول Donkin في [Game Developer — Finding the Right Plant for the Job](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture) إن رسم النبتة يكون أحياناً أنفع تفصيل أو الوحيد.
-- وفي **Potion Craft**، يبرز دفتر الوصفات المادي ذي الألسنة الجانبية القابلة لإعادة الترتيب وتخصيص الأيقونات والألوان، مما يسمح للكيميائي بحفظ مساراته الناجحة وبناء مكتبة حِرفية شخصية تسرّع البيع اليومي (ويصف [تحليل Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) اكتشاف وصفاتها بأنه هجين بين الإعلان والتجريب)؛ وبروح مشابهة يمنح **Dave the Diver** سجل المخلوقات البحرية (Marinca) وبطاقات الأطباق لتوجيه قرارات الغوص والطبخ بوضوح. ويقول مخرجها في [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) إنهم حافظوا في السوشي على السمات المميزة لكل سمكة.
+## 15. Price and restock in three clicks
 
-### 5. تطبيقها في الإنتاج
-افصل بيانات الموسوعة الثابتة (`EntryStaticData`: صورة، سمات، وصف) عن طبقة بيانات اللاعب (`PlayerAnnotationData`: `user_label`, `tag_color`, `bookmarked`, `is_verified`) واحفظ الطبقة الثانية بصيغة JSON خفيفة ضمن ملف الحفظ. ابنِ مكوّن الكتاب كـ `Control` قابل للسحب (`drag_handle` في غلاف الكتاب) مع حفظ آخر صفحة فتحها اللاعب تلقائياً حتى يعود إليها دون بحث متكرر.
+**Use when:** you are designing screens for displaying goods, setting prices or choosing the evening menu.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أصبحت الموسوعة مزدحمة بفقرات نثرية من 150 كلمة لكل عنصر بلا إبراز للسمات المميزة (مثل لون الساق أو الرائحة أو الموطن)، سيتوقف اللاعب عن القراءة ويتحول الكتاب إلى عبء. احصر كل مدخل في رسمة شديدة الدقة و`2–4` جمل مركّزة تخدم اللعب مباشرة.
+### 1. Human core
+The fun of a shop is in decisions and in customers' reactions. If stocking and pricing five items takes fourteen clicks each evening, "one more day" collapses under paperwork within two hours. A glance at stock, a quick number change and a clear tag leave attention free for faces.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب في الساعة الخامسة من لعبتك أن يعثر على نبتة أو وصفة يعرف شكلها فقط، ويقارنها مباشرة بالعنصر الحقيقي أمامه خلال أقل من 5 ثوانٍ دون فتح متصفح ويب خارجي؟
-> **شرط الرفض:** دفتر يغطي 100% من الشاشة ويمنع المقارنة البصرية، أو غياب أي وسيلة للوسم والتبويب تجبر اللاعب على التمرير الأعمى عبر عشرات الصفحات المتشابهة.
+### 2. In practice
+- Allow three clicks at most to restock. Save the last price that worked for each item, so placing it on the shelf brings that price back, adjustable at once with digit arrows (ones/tens/hundreds) or an accelerating hold.
+- Limit the evening menu to `3` columns per dish: available stock (how many can be made), price and profit, and taste/popularity. Add one-press sort buttons (highest price, best taste, upgradable).
+- Add smart auto-supply or a quick-fill amount, so rare ingredients are not wasted and nobody adds 30 beans by hand every night.
+- Show price reactions above shelves and customers with sharp symbols that read from afar: `shining eyes` = too cheap, `smile` = fair, `frown` = expensive, `anger` = overpriced.
 
----
+### 3. Dead vs alive
+- **Dead:** every morning the player types each price from zero on a slow number pad. A second menu shows how many ingredients are left, and a third shows the price a customer refused yesterday.
+- **Alive:** the player sets a rare relic on the table. The interface suggests the last fair price they found, with a small icon for the market (high demand). Two arrow presses raise it `15%`, and the shop door opens within four seconds.
 
-## 14. الهاتف داخل العالم كمركز قوائم غير كاسر للانغماس (In-Universe Phone as Diegetic Menu Hub)
+### 4. In real games
+- *Moonlighter* makes pricing a game of reading faces: digits move quickly, and the price book records the customer's last reaction so nobody guesses the same price twice. [Medium — Moonlighter Game Design Breakdown](https://medium.com/@ceeyusvareed123/moonlighter-game-design-breakdown-part-1-2ccc98412cf4) notes that valuing an item rests on reading customers' expressions.
+- *Dave the Diver* makes menu preparation before each night shift quick, with instant sorting by price and taste and an auto-supply button that saves minutes of repetition. Its director describes in [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) personally testing the game and noting what players may find annoying or boring. The approach also draws on *Recettear* and its short trade rhythm.
 
-### 1. الجوهر البشري
-في اللحظة التي يضغط فيها اللاعب زر `Esc` لتخرج له قائمة سوداء مكتوب عليها «المهام — الموسيقى — الأخبار — الشخصيات»، تنكسر التعويذة السحرية فجأة ويتذكر أنه يجلس أمام برنامج حاسوب. لكن حين يرفع بطل القصة **هاتفه الشخصي داخل العالم** ليبدّل الأغنية، ويقرأ أخبار البلدة، ويتصفح منشورات الزبائن على الشبكة الاجتماعية، ويتابع طلبات التوصيل، يظل الانغماس متماسكاً بنسبة 100%. الهاتف هنا ليس مجرد غلاف جمالي للقوائم؛ إنه نافذة يومية حية تربط متجرك الصغير بنبض العالم الخارجي.
+### 5. In production
+In Godot, build a `PriceStepper` component with independent digits (`1 / 10 / 100`) and hold acceleration (a `Timer` that starts at `0.35s` per step and drops to `0.06s`). Connect it to a `PriceMemory` resource storing `{item_id: last_price, last_reaction, demand_trend}`. Prepare 6 shelves or an 8-dish menu using only a controller, with a stopwatch running. It must take no more than `20` seconds.
 
-### 2. التنفيذ العملي
-- اجعل الهاتف ينزلق برشاقة من أسفل أو جانب الشاشة خلال `0.22–0.32` ثانية ليشغل فقط `28–38%` من عرض الشاشة، بحيث يبقى المقهى والمطر ووجه الزبون مرئيين في الخلفية لا مخفيين خلف شاشة توقف سوداء.
-- التزم بسقف تطبيقي واضح على الشاشة الرئيسية للهاتف: `6–9` تطبيقات أيقونية مميزة بحد أقصى (مثال: الموسيقى، الجريدة، تواصل اجتماعي، دليل الوصفات، المراسلات، المهام/المخزون) دون مجلدات متداخلة.
-- استخدم إشعارات هادئة ومحترمة: نقطة تنبيه واحدة صغيرة فوق التطبيق ورنين مكتوم قصير عند وصول خبر أو رسالة جديدة بعد انتهاء الحوار، وامتنع تماماً عن النوافذ المنبثقة القسرية التي تقاطع لحظة عاطفية.
-- أضف تفاصيل إنسانية حيّة في واجهة الهاتف: ساعة وتاريخ يطابقان زمن اللعبة، تعليقات زبائن الأمس تحت صورهم في تطبيق التواصل، وأسماء أغانٍ تعكس ثقافة العالم.
+### 6. Limits
+Full automation from day one ("run the shop for me") kills the trading the player bought the game for. Remove the repeated clicks and leave the business decision (what to sell today, at what margin) to the player.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حشر 22 تطبيقاً وهمياً داخل هاتف افتراضي نصفها «قيد التطوير» أو مكرر الوظائف، مع خط صغير جداً يصعب قراءته على شاشات التلفاز و*Steam Deck*، وخلفية توقف اللعبة كلها وتقطع الموسيقى.
-- **حيّ ✅ (ذائقة بشرية):** ترفع هاتفك لحظة هدوء المقهى لتغيّر أسطوانة الـLo-Fi، فتلمح نقطة إشعار صغيرة على تطبيق التواصل الاجتماعي؛ تفتحه فتجد صورة الكوب الذي قدّمته أمس لزبونة خجولة مع تعليق لطيف يشكر المقهى على دفئه.
+### 7. Taste test
+> **Ask:** Can an experienced player prepare all the shelves or the evening menu in under 20 seconds with a controller or mouse, without backing through 3 screens to count stock?
+>
+> **Reject if:** the interface forgets the player's last price, or lacks sorting and quick fill, so evening preparation takes longer than selling.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Coffee Talk**، يعمل الهاتف الذكي داخل العالم كمحور يجمع مشغّل الموسيقى (Shuffld) والجريدة اليومية وملفات الشخصيات (Tomodachill) ودليل المشروبات، فيحافظ على أجواء المقهى الليلي دون قائمة تقليدية كاسرة للسحر.
-- وفي **Dave the Diver**، تستخدم اللعبة هاتف ديف كمركز متكامل لتطبيقات Cooksta (التقييمات والترقية الاجتماعية)، ورسائل طاقم القارب، والأسلحة، والمهام اليومية؛ وبروح متقاربة تستخدم **VA-11 Hall-A** كما يناقش [Medium — VA-11 Hall-A Game Notes](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) هاتف جيل وتطبيقات الأخبار والمدونات في شقتها بين الورديات لربط الحانة الصغيرة بالمدينة السايبربانكية حولها.
+## 16. Show HUD elements only when they change
 
-### 5. تطبيقها في الإنتاج
-ابنِ الهاتف في Godot كمشهد `CanvasLayer` مستقل يستخدم `Control` مثبت بالزاوية السفلية-اليمنى مع `Tween` انزلاق رأسي، وبداخله `TabContainer` أو مدير تطبيقات بسيط يعرض تطبيقاً واحداً في كل مرة. تأكد من دعم التنقل الكامل بلوحة الاتجاهات (D-Pad) في يد التحكم (`focus_neighbor`) ومنح نصوص الهاتف حجماً لا يقل عن `18–20px` على دقة 1080p كي يظل مريحاً على الشاشات المحمولة.
+**Use when:** bars and numbers crowd out the characters' faces and the scenery.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت لعبتك تدور في عالم فانتازي قروسطي أو تاريخي، فإن إقحام «هاتف ذكي» أو «حجر سحري يشبه الآيفون» سيكسر مصداقية العالم فوراً؛ استبدله حينها بدفتر جيب أو لوحة رسائل حمام زاجل أو راديو عتيق يناسب الحقبة. كذلك لا تحشر شاشة الإعدادات التقنية والرسوميات داخل هاتف ضيق يعقّد التعديل.
+### 1. Human core
+A minimap, a five-line task list, an energy bar, a level counter, a compass and four toolbars turn a calm sea or a rainy café into a cockpit. With open space on screen, the player starts to notice an eye twitch, the sunset on the water and the rain on the glass.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند فتح الهاتف داخل العالم، هل يشعر اللاعب أنه يتفقد جهاز البطل الحقيقي وسط المشهد الحي، ويستطيع الوصول إلى أي تطبيق وقراءة نصه براحة خلال نقرتين؟
-> **شرط الرفض:** هاتف يحجب كامل الشاشة ويجمّد حيوية المطر والشارع خلفه، أو نصوص مجهرية وتطبيقات زينة فارغة بلا وظيفة سردية أو ميكانيكية.
+### 2. In practice
+- Cap the persistent HUD at `8–12%` of the screen. Keep the central `65%` free of floating text and buttons while the player walks or listens.
+- Auto-fade money, climbing feathers and patience. Show the element when it changes (`0.18s`) and hide it after `1.8–2.5` seconds of stillness.
+- Move indicators into the world where you can. Steam or sunlight tells the time, a weaker jump or sweat tells fatigue, and a face tells mood.
+- Add a quick button that hides the rest too (Photo/Immersive HUD Mode) for sailing and quiet scenes.
 
----
+### 3. Dead vs alive
+- **Dead:** dark text boxes in all four corners. A minimap top right, 6 open tasks on the left, 10 huge inventory slots along the bottom, and achievement alerts that cover a character's face while they talk.
+- **Alive:** a ship crosses a calm twilight sea with nothing over it. Or a warm night café shows only the cup, the customer and a neat dialogue box when someone speaks.
 
-## 15. انسيابية واجهة التسعير وإدارة القائمة بأقل نقرات (Zero-Friction Price-Tag & Shelf Readability)
+### 4. In real games
+- *Coffee Talk*: Mohammad Fahmi explains in [Game Developer — Coffee Talk Devlog #1: Design by Subtraction](https://www.gamedeveloper.com/design/coffee-talk-devlog-1-how-the-game-came-to-be-the-seed-the-anxiety-and-the-belief-of-design-by-subtraction) how design by subtraction meant not adding features only to deepen gameplay, which kept the focus on story and mood.
+- *A Short Hike* has no minimap and no nagging quest arrows, and climbing feathers appear near the bird only while in use. Its developer describes in [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) wanting to reward the curiosity of players who take the less traveled path.
+- *Spiritfarer*, whose director says in [Game Developer — Inside the Thoughtful Design of Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that it set out to treat death with warmth, keeps a wide, clean sailing frame that shows off the hand-drawn art and the spirits moving on board.
 
-### 1. الجوهر البشري
-متعة إدارة متجر أو مطعم في الألعاب السردية تكمن في **القرار الذكي والتجاوب الحي مع الزبائن**، لا في الصراع مع الأزرار. لو احتاج اللاعب إلى أربع عشرة نقرة كل مساء لوضع خمس سلع على الرف وضبط أسعارها، أو لتحديث قائمة أطباق العشاء، فإن حلقة «يوم واحد إضافي» تنهار تحت ثقل العمل الإداري المملّ خلال ساعتين. الواجهة التجارية العظيمة تذوب تحت أصابع اللاعب: نظرة سريعة على المخزون، تعديل رقمي خاطف، وبطاقة سعر واضحة تترك طاقتك الذهنية لمراقبة وجوه الزبائن واغتنام الفرص.
+### 5. In production
+Build a `HUDController` layer in Godot with an `AutoFadeWidget` for every secondary counter (gold, clock, short inventory). It listens for `value_changed`, plays a fade-in `Tween`, then starts `Timer(2.0)` and fades to `modulate.a = 0.0` (or `0.25` when the "always show" accessibility option is on). Every sprint, compare the scene with and without the HUD. If removing an element does not hurt a moment-to-moment decision, move it to the on-demand menu (`Tab`) or delete it.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **الثلاث نقرات القصوى لإعادة التوريد**: احفظ تلقائياً آخر سعر نجح به اللاعب لكل سلعة، بحيث يكفي اختيار السلعة ووضعها على الرف لتنزل بسعرها الأخير القابل للتعديل الفوري بأسهم خانات (آحاد/عشرات/مئات) أو تسارع الضغط المستمر.
-- اختصر شاشة تجهيز قائمة المساء في `3` أعمدة بصرية حاسمة فقط لكل طبق: **المخزون المتاح** (كم طبقاً يمكن صنعه)، **السعر والربح**، و**مستوى الطعم/الشعبية**، مع أزرار فرز فورية بضغطة واحدة (الأعلى سعراً، الأعلى طعماً، القابل للترقية).
-- أضف خيار **التزويد التلقائي الذكي (Auto-Supply)** أو «تعبئة كمية سريعة» لمنع هدر المكونات النادرة ومنع ضياع وقت اللاعب في إضافة 30 حبة يدوياً كل ليلة.
-- اعرض إشارة السعر والطلب مباشرة فوق الرفوف والزبائن عبر رموز تعبيرية حادة (`عيون لامعة` = رخيص جداً، `ابتسامة` = عادل، `تقطيب` = غالٍ، `غضب` = مبالغ فيه) تُقرأ عن بُعد دون فتح أي سجل أرقام.
+### 6. Limits
+Never hide something the player needs right now, such as oxygen on a dive or a customer about to lose patience. Hide what does not affect the next `5` seconds of decisions, and show clearly what does.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** إجبار اللاعب كل صباح على كتابة سعر كل غرض من الصفر عبر لوحة أرقام بطيئة، ثم فتح قائمة فرعية منفصلة لحساب المكونات المتبقية في المستودع، وثالثة لمعرفة السعر السابق الذي رفضه الزبون أمس.
-- **حيّ ✅ (ذائقة بشرية):** تضع الأثر النادر على الطاولة فتقترح الواجهة آخر سعر عادل اكتشفته بجانبه أيقونة صغيرة لحالة السوق (طلب مرتفع)، وبضغطتي سهم ترفعه `15%` وتفتح باب المتجر خلال أربع ثوانٍ بحماس صافٍ.
+### 7. Taste test
+> **Ask:** In a random screenshot from calm play, do the world and characters fill more than 88% of the frame, and would it work as a picture without cropping the edges?
+>
+> **Reject if:** fixed task lists, minimaps and permanent stat bars crowd the screen and pull the eye from the world and the faces.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Moonlighter**، تحوّل التسعير إلى لعبة قراءة وجوه مرنة: تحريك الخانات الرقمية بسرعة، وتوثيق دفتر الأسعار تلقائياً لآخر رد فعل للزبون حتى لا يضطر اللاعب لتخمين السعر نفسه مرتين. ويذكر [Medium — Moonlighter Game Design Breakdown](https://medium.com/@ceeyusvareed123/moonlighter-game-design-breakdown-part-1-2ccc98412cf4) أن تقدير قيمة السلعة يقوم على قراءة تعابير الزبائن.
-- وفي **Dave the Diver**، تنساب عملية تجهيز قائمة مطعم السوشي قبيل كل وردية ليلية مع الفرز الفوري حسب السعر والطعم وزر التزويد التلقائي الذي يوفّر دقائق من التكرار (ويقول مخرجها في [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) إنه يختبر اللعبة بنفسه ويدوّن ما قد يجده اللاعب مزعجاً أو مملاً)؛ كما تستند هذه المدرسة إلى إرث **Recettear** في إبقاء الإيقاع التجاري قصيراً ومرضياً.
+## 17. Show needs with one icon bubble per character
 
-### 5. تطبيقها في الإنتاج
-في Godot، أنشئ مكوّن `PriceStepper` مخصصاً يعالج التعديل بخانات رقمية مستقلة (`1 / 10 / 100`) مع تسارع زمني (`Timer` يبدأ كل `0.35s` ثم ينخفض إلى `0.06s` عند الضغط المستمر) وربطه بمورد `PriceMemory` يخزّن `{item_id: last_price, last_reaction, demand_trend}`. اختبر تجهيز 6 رفوف أو قائمة من 8 أطباق بيد التحكم وحدها (دون فأرة) وقِس الزمن بساعة إيقاف؛ يجب ألا يتجاوز `20` ثانية.
+**Use when:** you manage many customers or followers who need a fast response without opening menus.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أتمتّ التسعير واختيار القائمة بالكامل بضغطة «أدر المتجر عني تلقائياً» منذ اليوم الأول، قتلتَ متعة التجارة واتخاذ القرار التي اشترى اللاعب اللعبة لأجلها. الاختصار الذكي يزيل **العقبات الحركية المملة** (النقرات المتكررة) ويبقي **القرار التجاري** (ما الذي أبيعه اليوم وبأي هامش ربح؟) في يد اللاعب.
+### 1. Human core
+With six customers in the dining room, fifteen followers in camp or three hungry spirits aboard, the player has no time to walk to each character and open a stat card. A simple picture over a head (a sushi plate, an empty stomach, a pale sick face, a smiling heart) reads far faster than words. The player scans the whole room in half a second and acts instead of panicking.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب متمرس تجهيز رفوف متجره أو قائمة طعام المساء بالكامل في أقل من 20 ثانية بيد التحكم أو الفأرة دون العودة للخلف عبر 3 شاشات لحساب المخزون؟
-> **شرط الرفض:** نسيان الواجهة لآخر سعر وضعه اللاعب، أو غياب الفرز والتعبئة السريعة ما يجعل التحضير المسائي أطول وأثقل من وقت البيع نفسه.
+### 2. In practice
+- Design each icon silhouette first. It must read clearly at `24x24` to `32x32px`, with at most `2–3` colors inside and no text.
+- Build urgency into the bubble. Calm: cream background, no motion. When patience falls or the need grows (`< 50%`), a ring fills or the color turns amber. When danger is close (`< 25%`), it turns crimson and pulses faster (`1.2Hz`, then `2.6Hz`).
+- Show one bubble per character at a time, using a strict priority ladder: `crisis/illness/rebellion > service request/hunger > chat/reward`. Four bubbles must never sprout from one head.
+- Add soft repulsion or distance scaling when characters cluster, so bubbles do not cover each other at rush hour.
 
----
+### 3. Dead vs alive
+- **Dead:** small text over every head: "Hunger: 34% / Happiness: 62% / Wants: Tuna Sushi." In a crowd the lines overlap and the dining room turns into flying spreadsheets.
+- **Alive:** one glance picks out a green tea cup trembling in the left corner, a finished fish dish on the counter, and a green skull over a sick follower. The player plans a route and moves.
 
-## 16. شاشة نظيفة تتنفس بإخفاء المؤشرات غير الضرورية (Minimalist HUD & Clean Viewport Breathing)
+### 4. In real games
+- In *Dave the Diver*, a shift at Bancho Sushi shows clear bubbles over each customer with a picture of the dish or green tea, a circular patience ring and a rising anger symbol.
+- In *Cult of the Lamb* and *Spiritfarer*, quick icon bubbles (hunger, illness, wanting a hug, droppings, a story exclamation mark) describe a whole community without dry management menus. Jay Armstrong, design director at Massive Monster, says in [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) that they preferred simplification to busywork. *Spiritfarer*'s director says in [Game Developer — Inside the Thoughtful Design of Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that the hug became central, to strengthen the ways players care for others.
 
-### 1. الجوهر البشري
-في ألعاب القصة والدفء البصري، الشاشة نفسها هي «النافذة التي يتنفس منها اللاعب»؛ فإذا طوّقت حوافها بخريطة مصغرة، وقائمة مهام من خمسة أسطر، وشريط طاقة، وعدّاد مستوى، وبوصلة، وأربعة أشرطة أدوات، اختنقت الصورة وتحوّل البحر الهادئ أو المقهى الممطر إلى لوحة قيادة طائرة. فلسفة «التصميم بالحذف» تثبت أن ما تحذفه من الشاشة يمنح ما تبقّى قيمةً مضاعفة: حين تتسع المساحة الفارغة أمام عين اللاعب، يبدأ أخيراً بملاحظة ارتجاف عين الشخصية، وانعكاس الغروب على الماء، وحركة المطر على الزجاج.
+### 5. In production
+Build one shared scene, `ThoughtBubble.tscn`, with a bubble background, a ring-shaped `TextureProgressBar` for urgency, a `TextureRect` for the icon, and a per-character priority filter (`PriorityQueue`). Draw all icons in one atlas (`IconAtlas.png`) with the same line thickness (`2px` at the reference resolution).
 
-### 2. التنفيذ العملي
-- افرض سقفاً صارماً لمساحة الواجهة الثابتة (Persistent HUD): يجب ألا تتجاوز **`8–12%`** من إجمالي مساحة الشاشة، مع إبقاء الـ **`65%`** الوسطى من الإطار نظيفة تماماً من النصوص والأزرار العائمة أثناء التجول أو الإصغاء.
-- طبّق قاعدة **الظهور السياقي والتلاشي التلقائي (Contextual Auto-Fade)**: لا تُبقِ عدّاد النقود أو ريش التسلق أو مقياس الصبر معروضاً طوال الوقت؛ أظهره بانسيابية عند التغيّر (`0.18s`) ثم أخفِه بهدوء بعد `1.8–2.5` ثانية من السكون.
-- انقل المؤشرات الرقمية إلى داخل العالم كلما أمكن: حالة البخار أو ضوء الشمس تحكي الوقت، وحركة القفز أو العرق تحكي التعب، وتعابير الوجه تحكي المزاج بدل لصق أرقام مئوية فوق كل رأس.
-- أضف خياراً بسيطاً في الواجهة أو زراً سريعاً لإخفاء حتى العناصر القليلة المتبقية (Photo/Immersive HUD Mode) في لحظات التأمل والإبحار والمشاهد الشاعرية.
+### 6. Limits
+Bubbles for trivial states ("I'm happy," "out for a walk") over ten people at once teach the player to ignore bubbles, including the real alarms. Show only what needs the player's attention or decision now.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حشو الزوايا الأربع بصناديق نصية داكنة: ميني-ماب في الأعلى يميناً، قائمة 6 مهام مفتوحة دائماً يساراً، 10 خانات مخزون ضخمة أسفل الشاشة، وتنبيهات إنجازات متكررة تغطي وجه الشخصية وهي تتحدث.
-- **حيّ ✅ (ذائقة بشرية):** شاشة مفتوحة على سفينة تبحر وسط بحر شفق هادئ أو مقهى ليلي دافئ لا يظهر فيه إلا الكوب والزبون وصندوق حوار أنيق عند الكلام؛ فتستريح العين وتشعر أن اللعبة تحترم هدوءك.
+### 7. Taste test
+> **Ask:** After one second with a crowded rush-hour screenshot, can a player say who must be helped or served first without reading a word?
+>
+> **Reject if:** bubbles share the same color and rhythm so urgent looks like calm, or tiny text and unreadable symbols overlap above the crowd.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Coffee Talk**، يشرح محمد فهمي في [Game Developer — Coffee Talk Devlog #1: Design by Subtraction](https://www.gamedeveloper.com/design/coffee-talk-devlog-1-how-the-game-came-to-be-the-seed-the-anxiety-and-the-belief-of-design-by-subtraction) كيف قادته فلسفة «التصميم بالحذف» إلى الامتناع عن إضافة ميزات لمجرد تعميق اللعب، ليبقى التركيز على القصة والأجواء.
-- وفي **A Short Hike** و**Spiritfarer**، يظهر أثر تنفّس المشهد بوضوح؛ حيث تبقى الجزيرة بلا خريطة مصغّرة ولا أسهم مهام خانقة مع ظهور ريش التسلق قرب الطائر فقط وقت استخدامها (ويقول مطورها في [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) إنه أراد مكافأة فضول من يسلك الطريق الأقل ارتياداً)، بينما تحافظ **Spiritfarer** — التي يقول مخرجها في [Game Developer — Inside the Thoughtful Design of Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إنها أرادت تناول الموت بدفء — على إطار إبحار رحب ونظيف يبرز جمال الرسوم اليدوية وحركة الأرواح على السفينة.
+## 18. Reveal numbers in three layers
 
-### 5. تطبيقها في الإنتاج
-أنشئ طبقة `HUDController` في Godot تعتمد مكوّن `AutoFadeWidget` لكل عداد ثانوي (الذهب، الساعة، المخزون المختصر)، يستمع لإشارة التحديث (`value_changed`) ليُشغّل `Tween` إظهار ثم يبدأ `Timer(2.0)` للتلاشي التدريجي إلى `modulate.a = 0.0` (أو `0.25` عند تفعيل خيار «إظهار دائم» في الإتاحة). نفّذ مراجعة «لقطة بدون واجهة» في كل سبرنت: قارن المشهد بـ HUD وبدونه، وكل عنصر لم يضرّ حذفه بالقرار اللحظي يُنقل إلى قائمة الطلب (`Tab`) أو يُحذف نهائياً.
+**Use when:** you are balancing a calm surface against the depth planners want.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التبسيط الأعمى يتحول إلى غموض مزعج إذا أخفيتَ معلومة حرجة يحتاجها اللاعب في قرار آني سريع (كالأكسجين المتبقي تحت الماء أثناء الغوص أو نفاذ الصبر الوشيك لزبون في ساعة الذروة). القاعدة الذهبية: أخفِ كل ما لا يؤثر في قرار الـ`5` ثوانٍ القادمة، وأظهِر ما يؤثر فيها بوضوح فوري.
+### 1. Human core
+The same player wants to water crops without a number in sight, and a minute later wants supply chains, margins, a loot map and a list of birthdays. Build a calm surface with full depth one deliberate press below it.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند التقاط لقطة شاشة عشوائية أثناء اللعب الهادئ، هل تشغل البيئة والشخصيات أكثر من 88% من الإطار بصرياً، وتصلح اللقطة لأن تكون لوحةً جميلةً دون قصّ الحواف؟
-> **شرط الرفض:** ازدحام الشاشة بقوائم مهام ثابتة وخرائط مصغرة وأشرطة إحصاءات دائمة تسرق النظر من العالم والوجوه.
+### 2. In practice
+- Sort every piece of information into three tiers:
+  - **Tier 0, the live scene:** zero tables, zero percentages, only sensory signals.
+  - **Tier 1, the quick peek card:** appears after hovering `150–250ms` or walking close. Shows `2–3` essential facts (name, price/effect, quantity) and no wall of text.
+  - **Tier 2, the deep ledger:** opens with one button (`Tab` or `M`, or by opening the notebook/phone). Holds the full tables, interactive map, upgrade tree and friendship log.
+- Put detailed numbers (profit, top sellers, financial progress) in an end-of-day receipt, a `10–20` second evening ritual.
+- Link tiers 1 and 2 with a direct shortcut ("press `F` for full details in the encyclopedia").
 
----
+### 3. Dead vs alive
+- **Dead:** hovering over an apple opens a card with every stat, property and price multiplier, covering half the screen. Or the game hides useful numbers entirely "because it's cozy," and nobody can plan an upgrade.
+- **Alive:** the player dives or farms with a clear screen. Resting the cursor on a fish or seed shows its name and rarity. Opening the ledger or the end-of-day screen brings up all the numbers, maps and relationships.
 
-## 17. فقاعات الرموز الفورية لقراءة حالة المكان بنصف ثانية (Iconographic Thought-Bubbles for Fast Parsing)
+### 4. In real games
+- *Potion Craft* pairs a simple alchemy table on the surface with deeper maps, layered supply chains, a recipe book and cost details that appear only while planning and trading. [Althera Games — Potion Crafting Mechanic Design](https://altheragames.com/en/blog/potion-crafting-mechanic-design) suggests supply chains of three to five layers, each with a different activity.
+- *Stardew Valley*, made by one person according to [Game Developer — Road to the IGF: Stardew Valley](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-), sets a simple daily farm screen against full tabs for relationships, skills, collections and the map.
+- *Strange Horticulture* keeps the desk quiet and lets the detailed map, encyclopedia and letters appear over it only when needed. Its publisher, in [GameDiscoverCo — Inside Strange Horticulture's Design](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures), describes the mood as oddly relaxing, a rainy-day experience with a great pace.
 
-### 1. الجوهر البشري
-حين تمتليء صالة المطعم بستة زبائن، أو يتجوّل خمسة عشر تابعاً في المعسكر، أو تجوع ثلاث أرواح على متن السفينة في لحظة واحدة، لا يملك اللاعب وقتاً للمشي نحو كل شخصية وفتح بطاقة إحصاءات نصية لمعرفة مشكلتها. الدماغ البشري يفكّ شفرة **الأيقونة البسيطة فوق الرأس** أسرع بخمس مرات من قراءة كلمة. فقاعة رمز واضحة — طبق سوشي، معدة خاوية، وجه شاحب مريض، أو قلب مبتسم — تحوّل فوضى الإدارة إلى «قراءة بصرية شاملة للمكان» في نصف ثانية، فيشعر اللاعب بالسيطرة الرشيقة بدل الذعر.
+### 5. In production
+Use one central `TooltipService` in Godot that takes a two-level dictionary: `summary_fields` (3 lines at most, shown by default after `0.18s`) and `extended_fields` (shown only while holding `Shift/L2` or opening the ledger). Tooltips then stay small as the game grows.
 
-### 2. التنفيذ العملي
-- صمّم كل أيقونة داخل فقاعة التفكير بقاعدة **الخيال الصريح (Silhouette-First)**: يجب أن تُقرأ بوضوح تام بحجم `24x24` إلى `32x32px` وبحد أقصى `2–3` ألوان داخلية دون أي نص مرافق.
-- ادمج **ترميز الإلحاح المتدرج** داخل الفقاعة نفسها: في الحالة الهادئة تكون الخلفية كريمية والإيقاع ساكناً؛ عند انخفاض الصبر أو تفاقم الحاجة (`< 50%`) يمتلئ إطار حلقي أو يتحول اللون إلى عنبري؛ وعند الخطر الوشيك (`< 25%`) يميل إلى القرمزي مع نبض حركي أسرع (`1.2Hz` ثم `2.6Hz`).
-- طبّق قاعدة **فقاعة واحدة لكل شخصية في اللحظة** عبر سلّم أولويات حاسم: `أزمة/مرض/تمرد > طلب خدمة/جوع > رغبة محادثة/مكافأة`، حتى لا تنبت شجرة من أربع فقاعات فوق رأس واحد.
-- أضف خوارزمية إزاحة خفيفة (Soft Repulsion) أو مقياس مسافة عند تجمّع الشخصيات كي لا تتراكب الفقاعات وتُخفي بعضها في ساعات الذروة.
+### 6. Limits
+If a fact that prevents an irreversible mistake ("this dish spoils if not used tonight," "demolishing does not return materials") is buried in tier 2, the player feels cheated. Any information that prevents permanent loss must rise to tier 1 at the moment of the action.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** أشرطة نصية صغيرة عائمة فوق رؤوس الشخصيات تكتب «الجوع: 34% — السعادة: 62% — يريد: سوشي تونة»، فتتداخل النصوص في الزحام وتتحول صالة المطعم إلى فوضى جداول رقمية طائرة.
-- **حيّ ✅ (ذائقة بشرية):** بنظرة عابرة واحدة على المطعم أو القاعدة، تلتقط عينك فوراً كوب شاي أخضر يرتجف في الزاوية اليسرى، وطبق سمكة جاهز على المنضدة، ورمز جمجمة خضراء فوق تابع مريض؛ فترسم مسارك الذهني وتتحرك برشاقة في لحظتها.
+### 7. Taste test
+> **Ask:** Can a casual player enjoy a full hour without pressure from numbers, while a planner pulls up ingredient cost, relationship history and the map with one button?
+>
+> **Reject if:** bloated hover cards cover the characters, or the lack of clear reports on demand sends planners to outside spreadsheets.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Dave the Diver**، يظهر تطبيق هذه اللغة البصرية بوضوح خلال وردية مطعم بانشو سوشي: فقاعات واضحة فوق كل زبون تعرض صورة الطبق أو كوب الشاي الأخضر مع حلقة صبر دائرية ورمز غضب متصاعد يتيح للاعب فرز الأولويات بسرعة خاطفة وسط الزحام.
-- وفي **Cult of the Lamb** و**Spiritfarer**، تترجم الفقاعات الرمزية السريعة (جوع، مرض، رغبة عناق، فضلات، أو علامة تعجب سردية) حالة مجتمع كامل دون إجبار اللاعب على الغوص في قوائم إدارية جافة. ويقول Jay Armstrong، مخرج التصميم في Massive Monster، في [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) إنهم فضّلوا التبسيط على الأشغال المملة، ويقول مخرج Spiritfarer في [Game Developer — Inside the Thoughtful Design of Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن العناق صار مركزياً ليعزّز طرق العناية بالآخرين.
+## 19. Choose readable fonts that survive localization
 
-### 5. تطبيقها في الإنتاج
-ابنِ مشهداً موحداً باسم `ThoughtBubble.tscn` يحتوي على خلفية فقاعة، ومقياس تقدّم `TextureProgressBar` محيطي لحالة الإلحاح، وعقدة `TextureRect` للأيقونة، ومُرشّح أولويات (`PriorityQueue`) على مستوى الشخصية. ارسم جميع الأيقونات ضمن أطلس موحد (`IconAtlas.png`) بسمك خط موحّد (`2px` عند الدقة المرجعية) لتجنّب التنافر البصري بين الأيقونات عند ازدحام المشهد.
+**Use when:** you are choosing fonts for dialogue and manuscripts, or preparing for Arabic and other languages.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا ظهرت فقاعات رمزية متكررة فوق رؤوس الشخصيات لأتفه الأسباب (مثلاً فقاعة «أنا سعيد» أو «أتنزه الآن» فوق عشرة أشخاص معاً)، سيفقد اللاعب حساسيته تجاه الإشارات الحقيقية ويصاب بـ«عمى الفقاعات». احصر الفقاعات في **ما يتطلب انتباه اللاعب أو قراره الآن**.
+### 1. Human core
+In a long narrative game the player may look at your font for 40 hours. Dry Arial over a medieval tale breaks the mood in the first sentence. A twisted decorative font gives a headache within fifteen minutes.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو ألقى لاعب نظرة مدتها ثانية واحدة فقط على لقطة ذروة مزدحمة في مطعمك أو قاعدتك، هل يستطيع تحديد «أول شخص يجب إسعافه أو خدمته» فوراً دون قراءة كلمة واحدة؟
-> **شرط الرفض:** فقاعات متشابهة اللون والإيقاع لا تميّز العاجل من الهادئ، أو تداخل النصوص والرموز الدقيقة غير المقروءة فوق الحشود.
+### 2. In practice
+- Use `Max 2 Typefaces`. One display font with personality for titles, chapter names and manuscripts (warm script, carefully drawn pixel or nostalgic serif). One highly readable body font for dialogue and long descriptions, no smaller than `18–22px` at 1080p, with `Line Height 1.35–1.5x`.
+- From the first UI draft, reserve `30–40%` localization headroom in button width, card titles and dialogue bubble height. Text length varies across Arabic, German, Russian and Asian languages, and none of it should clip or overlap.
+- Keep text contrast at `4.5:1` or better (WCAG AA). Use paper backings or warm dark dialogue boxes (`Opacity 78–88%`) instead of bare text over busy pixels or moving water.
+- Offer two accessibility options: font size (`100% / 115% / 130%`), and a switch from the decorative or pixel font to a clean, high-legibility sans-serif, without breaking box layouts.
 
----
+### 3. Dead vs alive
+- **Dead:** the engine's default font in menus and a tangled ornamental font in dialogue. Switch to Arabic and the letters, which should join within each word, come apart. Words run out of the button and over the portrait.
+- **Alive:** a warm pixel or storybook font sits comfortably in a roomy dialogue box, matched to the wood and parchment. In Arabic it becomes a real Arabic typeface with joined letters, read right to left (RTL), and the layout still holds.
 
-## 18. تدرج كثافة المعلومات عند الطلب فقط (On-Demand Information Density Layering)
+### 4. In real games
+- *Coffee Talk* matches warm pixel lettering to its retro night café and phone interface, so long reading sessions stay comfortable. The team says in [80.lv — Coffee Talk Sequel Postmortem](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk) that its games hold on to a retro pixel art style.
+- [Keywords Studios — Step-by-Step Guide to Game Localization](https://www.keywordsstudios.com/en/about-us/news-events/news/a-step-by-step-guide-to-game-localization/) stresses designing the interface for text expansion. [1StopTranslations — Dialogue & Narrative Localisation](https://www.1stoptranslations.com/video-games/dialogue-narrative-localisation/) stresses preserving character voices and narrative rhythm.
 
-### 1. الجوهر البشري
-جمهور ألعاب المحاكاة السردية منقسم في اللحظة الواحدة بين حالتين داخل الشخص نفسه: في لحظة يريد الاسترخاء والتنزه في البلدة أو سقي الزرع بلا رقم واحد يعكّر صفوه، وفي اللحظة التالية يستيقظ فيه «المخطّط الاستراتيجي» الذي يريد فحص سلسلة التوريد وهوامش الربح وخريطة الغنائم وجدول أعياد ميلاد السكان. الخطأ القاتل هو إرضاء أحد المزاجين على حساب الآخر؛ الذائقة الحقيقية تبني **عمارة معلومات ذات طبقات**: سطح خارجي هادئ كالماء الصافي، وتحته عمق كامل يطفو فوراً عند لمسة واحدة متعمّدة.
+### 5. In production
+In Godot 4, enable `TextServerAdvanced` (HarfBuzz + ICU), which handles Arabic letter shaping, joining and `RTL` direction automatically. Use `FontVariation` with one central `Theme`, and put `RichTextLabel` inside flexible containers (`MarginContainer` + `VBoxContainer`), with no `custom_minimum_size` locked to the length of the English text. Test every screen early with `Pseudo-Localization` (every string `35%` longer, plus a long Arabic text) before freezing the UI.
 
-### 2. التنفيذ العملي
-- صمّم كل معلومة في اللعبة ضمن **ثلاث طبقات كثافة منفصلة (3-Tier Progressive Disclosure)**:
-  - **الطبقة 0 (المشهد الحي):** صفر جداول، صفر نسب مئوية، إشارات بصرية حسية فقط.
-  - **الطبقة 1 (بطاقة النظرة السريعة / Peek Tooltip):** تظهر بعد تحويم المؤشر `150–250ms` أو الاقتراب من الغرض، وتعرض `2–3` حقائق جوهرية فقط (الاسم، السعر/الأثر، العدد المتوفر) دون جدار نصي.
-  - **الطبقة 2 (دفتر التخطيط العميق / Deep Ledger):** تُستدعى بزر واحد (`Tab` أو `M` أو فتح الدفتر/الهاتف) وتمنح اللاعب الجداول الكاملة، الخريطة التفاعلية، شجرة الترقيات، وسجل الصداقات.
-- خصّص «شاشة حصاد نهاية اليوم» (End-of-Day Receipt) كمساحة مريحة ومنظمة لجمع الأرقام التفصيلية (الأرباح، المبيعات الأعلى، التقدم المالي) في طقس مسائي يستغرق `10–20` ثانية ويكافئ الفضول الحسابي دون تلويث وقت اللعب.
-- اربط التنقل بين الطبقتين 1 و2 باختصار مباشر («اضغط `F` للتفاصيل الكاملة في الموسوعة») حتى لا يبحث اللاعب يدوياً عما لفت نظره لتوّه.
+### 6. Limits
+A tiny pixel font (`8px`, unscaled) ruins languages with fine detail, such as Arabic, Japanese and Chinese. Swap it for a high-resolution font with the same mood in those languages. Never trade the reader's comfort for pure pixel style.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** إما تفريغ كل إحصاءات اللعبة وخصائص العناصر ومضاعفات السعر في بطاقة Hover عملاقة تغطي نصف الشاشة عند مرور المؤشر على تفاحة، أو العكس بحجب الأرقام المفيدة كلياً «لأن اللعبة كوزي» فيعجز اللاعب عن التخطيط الذكي لترقياته.
-- **حيّ ✅ (ذائقة بشرية):** أثناء الغوص أو الزراعة ترى العالم بصفاء تام؛ وعندما توقف المؤشر للحظة على سمكة أو بذرة ترى اسمها وندرتها فقط؛ أما حين تفتح دفتر التخطيط أو شاشة نهاية اليوم فتنفتح أمامك كل الأرقام والخرائط والعلاقات بسلاسة واحترام لذكائك.
+### 7. Taste test
+> **Ask:** Can a player read dialogue and the notebook for ten minutes straight at desktop or *Steam Deck* distance, in both Arabic and English, without squinting or seeing any clipped text?
+>
+> **Reject if:** the cold engine default font is used, text leaves its button frame after localization, or light text sits on a bright background without enough contrast.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Potion Craft**، يجمع التصميم بين بساطة طاولة الكيمياء المباشرة على السطح وبين طبقات أعمق من الخرائط وسلاسل التوريد ذات الطبقات المتعددة ودفتر الوصفات وتفاصيل التكلفة التي تنكشف فقط عند التخطيط والتجارة. ويقترح تحليل [Althera Games — Potion Crafting Mechanic Design](https://altheragames.com/en/blog/potion-crafting-mechanic-design) سلاسل توريد من ثلاث إلى خمس طبقات، لكل طبقة نشاط مختلف.
-- وفي **Stardew Valley** و**Strange Horticulture**، يظهر التدرج نفسه؛ حيث (كما تظهر لعبة صنعها شخص واحد وفق [Game Developer — Road to the IGF: Stardew Valley](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-)) تظهر بساطة شاشة المزرعة اليومية مقابل عمق التبويبات الكاملة (العلاقات، المهارات، المجموعات، والخريطة) عند فتح القائمة، بينما تظل الطاولة هادئة بينما تنبثق الخريطة التفصيلية والموسوعة والرسائل فوقها عند الحاجة فقط. ويصف ناشرها في [GameDiscoverCo — Inside Strange Horticulture's Design](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures) أجواءها بأنها مريحة على نحو غريب، تجربة يوم ماطر بإيقاع رائع.
+## 20. End every small task with a soft pop
 
-### 5. تطبيقها في الإنتاج
-اعتمد نمط `TooltipService` مركزي في Godot يستقبل قاموساً من مستويين: `summary_fields` (بحد أقصى 3 أسطر تظهر افتراضياً بعد `0.18s`) و`extended_fields` (تظهر فقط عند الضغط المستمر على `Shift/L2` أو فتح الدفتر). هذا يمنع تضخّم بطاقات التلميح مع توسّع اللعبة، ويوحّد تناسق المعلومات في كل المتجر والمخزون.
+**Use when:** you are designing the moment of selling, picking, cooking or upgrading.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا دفنتَ معلومة أساسية لمنع خطأ غير قابل للتراجع (مثلاً: «هذا الطبق سيفسد إن لم يُستخدم الليلة» أو «تدمير المبنى لا يعيد المواد») داخل الطبقة 2 المخفية، فسيشعر اللاعب أن اللعبة خدعته. كل معلومة تمنع خسارة دائمة يجب أن تصعد فوراً إلى الطبقة 1 لحظة الفعل.
+### 1. Human core
+Players pick, sell and serve hundreds of times. If the fruit leaves the ground in silence, effort turns into cold routine. A springy hop, coins arcing into the purse, a light shine on a perfect dish and a chime that climbs in pitch tell the player that the work paid off.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب العفوي الاستمتاع بساعة كاملة دون الشعور بضغط الأرقام، وفي الوقت نفسه يستطيع اللاعب المخطّط استخراج تكلفة المكوّن وسجل علاقاته وخريطته بلمسة زر واحدة؟
-> **شرط الرفض:** بطاقات Hover متضخمة تغطي الشخصيات، أو غياب تقارير وبيانات واضحة عند الطلب تجبر المخطّطين على فتح جداول خارجية.
+### 2. In practice
+- Build each daily reward (pick, sale, served dish, finished potion) in three beats over `0.35–0.65` seconds, without freezing player control:
+  1. **Bounce:** quick `Squash & Stretch` (`1.0 -> 1.18 -> 0.94 -> 1.0`) on a `BackOut` curve. Add a very slight hit-stop (`20–35ms`) only for big achievements, such as a shop upgrade or a rare recipe.
+  2. **Arc:** `3–6` warm particles (gold glint, steam or petals), and coins or resources flying on a Bezier arc to the wallet counter, which pulses slightly as they land.
+  3. **Rising scale:** for rewards in a row (a line of crops, or 3 customers paying one after another), raise the chime step by step on a pentatonic scale, so collecting becomes a tune.
+- Separate reward levels. A common herb gets a soft, short pop. A weapon upgrade or a new room gets celebration lighting and short music (`1.5–2.2s`).
 
----
+### 3. Dead vs alive
+- **Dead:** the fruit vanishes in one frame and the gold in the corner goes from `120` to `145` in silence. Or every carrot sets off screen shake, fireworks and casino sounds until the player goes numb.
+- **Alive:** a crop hops out of the soil in a gentle arc with a warm wooden pop that rises with each one. A fine sushi plate glints, the cash box rings, and the customer gives a tiny hop of joy.
 
-## 19. خطوط طباعة متسقة مع روح العالم وقابلة للتمدد (Cohesive Handcrafted Typography & Scaling)
+### 4. In real games
+- In *Dave the Diver*, dish upgrades, serving and Cooksta ratings become short, lively celebrations that make each night hard to put down. [Unity Case Study — Dave the Diver](https://unity.com/resources/dave-diver) says the team took care that the game would not come across as scattered minigames.
+- In *Stardew Valley*, *Moonlighter* and *Potion Craft*, a small loop of 3–7 minutes ends in a clear trade and sensory reward (ringing cash, pleased faces, a glowing finished bottle) that invites the next one. [Althera Games — Potion Crafting Mechanic Design](https://altheragames.com/en/blog/potion-crafting-mechanic-design) asks for a fast, clear reward and a loop of 3 to 7 minutes.
 
-### 1. الجوهر البشري
-في ألعاب السرد الدافئ والحوارات الطويلة والمخطوطات، **الخط الطباعي ليس زينة جانبية؛ إنه صوت اللعبة المرئي الذي يقضي اللاعب 40 ساعة وهو يحدّق فيه**. اختيار خط رقمي جاف كـ Arial فوق حكاية سحرية قروسطية يكسر الحلم من أول جملة، تماماً كما أن اختيار خط زخرفي ملتوي يصعب فكّ حروفه يحوّل متعة القراءة إلى صداع حقيقي خلال ربع ساعة. الذائقة الرفيعة تزاوج بين شخصية خط دافئة منتمية لروح العالم وبين مقروئية فائقة ومرونة هندسية تحترم التوطين العربي والعالمي دون قصّ كلمة واحدة.
+### 5. In production
+Build a reusable Godot helper node (`JuiceFeedback.gd`) with three functions: `pop_scale(node, strength)`, `spawn_arc_pickup(from, to, icon)` and `play_combo_chime(combo_index)`, with a combo reset window of `0.9s`. Run every daily reward in a non-blocking `Tween`, so the player can click the next crop or customer at once.
 
-### 2. التنفيذ العملي
-- التزم بثنائية خطية منضبطة (`Max 2 Typefaces`): **خط عرض شخصي** للعناوين وأسماء الفصول والمخطوطات (مخطوطي دافئ، بيكسلي مرسوم بعناية، أو Serif حنيني) + **خط متن عالي المقروئية** للحوارات والوصف الطويل، بحيث لا يقل حجم خط المتن عن **`18–22px`** على دقة 1080p مع تباعد أسطر مريح (`Line Height 1.35–1.5x`).
-- احجز منذ تصميم الواجهة الأولى **هامش تمدد توطيني (Localization Headroom)** بنسبة **`30–40%`** في عرض الأزرار وعناوين البطاقات وارتفاع فقاعات الحوار لاستيعاب تفاوت طول العربية والألمانية والروسية واللغات الآسيوية دون اقتصاص (Clipping) أو تراكب.
-- حقّق نسبة تباين لوني لا تقل عن **`4.5:1`** بين النص وخلفيته (معيار WCAG AA) باستخدام بطانات ورقية أو صناديق حوار داكنة دافئة (`Opacity 78–88%`) بدلاً من إلقاء نص عارٍ فوق خلفية بيكسل مزدحمة أو ماء متحرك.
-- وفّر في إعدادات الإتاحة خيارين حاسمين: تكبير حجم الخط (`100% / 115% / 130%`) وتبديل الخط الزخرفي أو البيكسلي إلى خط نظيف عالي الوضوح (Accessible Sans-Serif) دون كسر تخطيط الصناديق.
+### 6. Limits
+Over-juicing (violent camera shake, bright white flashes, sharp repeated sounds) kills warmth and turns a relaxing game into a slot machine. Keep this genre's effects warm, round and gentle, and add a setting that reduces motion and shake.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** استخدام خط محرك الألعاب الافتراضي الباهت في القوائم، مع خط مزخرف متشابك في الحوارات يصعب قراءته، وعند تبديل اللغة إلى العربية تتفكك الحروف أو تخرج الكلمات خارج إطار الزر وتغطي صورة الشخصية.
-- **حيّ ✅ (ذائقة بشرية):** خط بيكسلي دافئ أو خط كتاب حكايات متناغم مع خامة الخشب والرقّ، يتنفس داخل صندوق حوار متسع الحواف بتباين مريح للعين، ويتحول بسلاسة إلى خط عربي أصيل مترابط الحروف ومحترم الاتجاه (RTL) دون خلل واحد.
+### 7. Taste test
+> **Ask:** Does the player spontaneously want to pick a whole row of crops, or make one more sale, only to hear and feel the game respond?
+>
+> **Reject if:** numbers change with no motion or sound, or overblown celebrations interrupt control and flood the screen with noise on every simple action.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Coffee Talk**، يهمّ انسجام الطباعة البيكسلية الدافئة مع المقهى الليلي الرجعي وواجهة الهاتف لضمان بقاء جلسات القراءة الطويلة مريحة وحميمية (ويقول الفريق في [80.lv — Coffee Talk Sequel Postmortem](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk) إن ألعابه تتمسك بطابع رجعي من فن البكسل)؛ بينما تشدد إرشادات [Keywords Studios — Step-by-Step Guide to Game Localization](https://www.keywordsstudios.com/en/about-us/news-events/news/a-step-by-step-guide-to-game-localization/) على تصميم الواجهة لتمدد النص، وتشدد [1StopTranslations — Dialogue & Narrative Localisation](https://www.1stoptranslations.com/video-games/dialogue-narrative-localisation/) على حفظ أصوات الشخصيات وإيقاع السرد (كما في مخطوطات **Potion Craft** وحكايات **Spiritfarer**).
+## 21. Light pixel characters inside the 3D scene
 
-### 5. تطبيقها في الإنتاج
-في Godot 4، فعّل `TextServerAdvanced` (HarfBuzz + ICU) لدعم تشكيل العربية وربط حروفها واتجاه `RTL` تلقائياً، واستخدم `FontVariation` مع `Theme` مركزي موحّد و`RichTextLabel` داخل حاويات مرنة (`MarginContainer` + `VBoxContainer` بلا أحجام `custom_minimum_size` مقفلة على طول النص الإنجليزي). اختبر كل شاشة مبكراً بـ«اختبار التمدد الوهمي» (`Pseudo-Localization` بزيادة طول كل نص `35%` + نص عربي طويل) قبل تجميد تصميم الواجهة.
+**Use when:** you are mixing expressive pixel characters with volumetrically lit 3D environments.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الخط البيكسلي الدقيق جداً (`8px` غير مكسور الأبعاد) يدمّر القراءة في اللغات ذات التفاصيل الدقيقة كالعربية واليابانية والصينية إذا لم يُستبدل بخط عالي الدقة متناغم الروح عند تلك اللغات. لا تضحِّ أبداً براحة عين القارئ لأجل «نقاء أسلوب بيكسلي» يسبّب إجهاداً بعد عشر دقائق.
+### 1. Human core
+2D pixel art is warm and good at comic and emotional faces, but on a flat screen it can lose the scale of a deep sea. Put the same characters in a real 3D space with sun shafts, distant fog and a perspective camera, and the player laughs at the hero's face while sensing how large the space behind them is.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب قراءة عشر دقائق متواصلة من الحوارات والدفتر من مسافة شاشة مكتب أو *Steam Deck* (وباللغة العربية والإنجليزية) دون تضييق عينيه أو رؤية نص واحد مقصوص عند الحافة؟
-> **شرط الرفض:** استخدام خط المحرك الافتراضي البارد، أو خروج النصوص عن أطر الأزرار عند التوطين، أو نص فاتح فوق خلفية لامعة بلا تباين كافٍ.
+### 2. In practice
+- Unify texel density between characters and environment (for example `16–32` pixels per world meter). A chunky pixel diver next to a rock with a smooth 4K texture breaks the picture. Use low-frequency or matching pixel textures on the environment.
+- Turn off linear smoothing on pixel images (`Nearest / Point Filtering`) and use a hard `Alpha Scissor` instead of blurry blending. Add normal maps or custom rim lighting to the sprite, so the 3D volumetric light really touches it.
+- Build depth on `3–4` spaced levels along the `Z` axis: a shaded foreground passing the camera, a sharp gameplay plane, a mid background with volumetric light, and a far horizon dissolving into colored fog. Tilt the camera slightly so depth shows in motion.
+- Send `Volumetric Light Shafts` and 3D floating particles (plankton, bubbles, dust) both in front of and behind the sprite, so it sits inside the air or water.
 
----
+### 3. Dead vs alive
+- **Dead:** a flat, unlit (`Unshaded`) pixel character over realistic store-bought 3D models of mixed resolution. It looks cut out with scissors and glued on a photograph.
+- **Alive:** a round, lovable pixel diver swims between 3D rocks cut by slanted sunbeams. Blurry seaweed passes in front, and the light of the water plays on the diver's suit.
 
-## 20. إشباع حركي وصوتي مضاعف عند التحصيل والترقية (Juicy Tactile Payoff Micro-Animations)
+### 4. In real games
+- [Unity Case Study — Dave the Diver](https://unity.com/resources/dave-diver) and [ArtStation — Mixing Pixel Art with 3D](https://www.artstation.com/retrostyle-games1/blog/9A23g/dave-the-diver-mixing-pixel-art-with-3d) explain how MINTROCKET combined 2D pixel characters and fish with 3D sea environments and the URP render pipeline, for cinematic depth with characters that read at once.
+- With a related hybrid, [ArtStation — Cult of the Lamb Art Style](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained) shows how flat 2D characters in a 3D world with depth, soft shadows and horizon fog give a theatrical pop-up book look that stays readable.
 
-### 1. الجوهر البشري
-في ألعاب الحصاد والتجارة والطبخ، يتكرر فعل القطف والبيع والتقديم مئات المرات عبر عمر اللعبة؛ ولو مرّت لحظة جني الثمرة أو تسليم الطبق بصمت وبلا نبض، لانهار الدافع العصبي للاستمرار وتحوّل الجهد إلى روتين بارد. الإشباع الحركي والصوتي المضاعف (Juicy Payoff) هو الذي يختم كل دورة عمل بقبلة حسية دافئة في يد اللاعب: قفزة مرنة للثمرة، قوس ذهبي للعملات نحو الكيس، بريق خفيف فوق الطبق المثالي، ورنين متصاعد النغمة يهمس للقلب: «تعبك أثمر للتو».
+### 5. In production
+In Godot 4, use `Sprite3D` nodes with `texture_filter = Nearest`, `alpha_cut = Discard` and `shaded = true`, and turn on cast shadows. Behind them, use a `FogVolume`, or a `DirectionalLight3D` with `VolumetricFog` at a soft density (`0.02–0.05`). Set `pixel_size` as one global factor for every `Sprite3D` in the project.
 
-### 2. التنفيذ العملي
-- صمّم كل مكافأة يومية (قطف، بيع، تقديم طبق، إتمام جرعة) على **رقصة ثلاثية النبضات تستغرق `0.35–0.65` ثانية دون أن تُجمّد تحكم اللاعب**:
-  1. **النبضة الأولى (الارتداد اللحظي):** تمدّد وانضغاط سريع (`Squash & Stretch`: `1.0 -> 1.18 -> 0.94 -> 1.0`) بإنحناء `BackOut`، مع توقف مصغّر شديد الرقة (`20–35ms` Hit-Stop) فقط عند الإنجازات الكبرى كترقية المتجر أو إتمام وصفة نادرة.
-  2. **النبضة الثانية (القوس البصري):** تطاير `3–6` جسيمات دافئة (بريق ذهبي، بخار، أو بتلات) وانطلاق العملات أو الموارد في قوس منحني (Bezier Arc) يلتقطه عدّاد المحفظة بنبضة تكبير خفيفة لحظة الوصول.
-  3. **النبضة الثالثة (السلم الصوتي المتصاعد):** عند التحصيل المتتابع (قطف صف محاصيل أو قبض ثمن 3 زبائن متتاليين)، ارفع نغمة الرنين خطوةً خطوةً على سلم خماسي مريح (Pentatonic Scale) ليتحول التجميع إلى لحن سعيد لا ضجيجاً مكرراً.
-- فرّق بدقة بين **مستويات المكافأة**: قطف عشبة عادية يحظى بـ«بوبة» ناعمة وقصيرة، بينما ترقية السلاح أو فتح غرفة جديدة يحظى بإضاءة احتفالية وموسيقى قصيرة (`1.5–2.2s`) تحفظ قيمة الإنجاز الكبير.
+### 6. Limits
+A camera that swings sharply or orbits a full `360°` around a 2D sprite reveals a thin sheet of paper. Limit camera movement to side slides or a nearly fixed `2.5D` view.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تختفي الثمرة من الأرض في إطار واحد فجأة، ويزيد رقم الذهب في الزاوية من `120` إلى `145` بصمت مطبق؛ أو العكس بتفجير شاشة اهتزاز عنيف وألعاب نارية وأصوات كازينو صاخبة مع كل جزرة يقطفها اللاعب فتصيبه بالتشبع الحسي.
-- **حيّ ✅ (ذائقة بشرية):** عند قطف المحصول يقفز من التربة بقوس لطيف وفرقعة خشبية دافئة تصعد نغمتها مع كل حبة متتالية؛ وعند تقديم طبق سوشي فاخر يلمع الصحن ببريق نجمي ويطنّ صندوق النقد برنين معدني حيّ مع قفزة سعادة صغيرة فوق رأس الزبون.
+### 7. Taste test
+> **Ask:** With the game paused on a dive or a walk, do the light and fog of the 3D environment seem to touch the pixel character's body, or does it look like a sticker floating over the background?
+>
+> **Reject if:** realistic high-resolution textures mix with rough pixels of varying size, or characters do not react to the ambient light color and the deep fog.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Dave the Diver**، تتحول لحظات ترقية الأطباق وخدمة الزبائن وتقييمات Cooksta إلى احتفالات بصرية وحركية قصيرة ومليئة بالحيوية تمنح كل ليلة طعماً إدمانياً. وتذكر [Unity Case Study — Dave the Diver](https://unity.com/resources/dave-diver) أن الفريق حرص ألا تبدو اللعبة مجرد ألعاب صغيرة متفرقة.
-- وفي **Stardew Valley** و**Moonlighter** و**Potion Craft**، تتوَّج نهاية الحلقة الصغرى (3–7 دقائق) بمكافأة تجارية وحسية ملموسة — رنين النقد، تعابير الرضا، وتوهّج القارورة المكتملة — لتثبيت الرغبة في خوض دورة جديدة فوراً. ويشترط تحليل [Althera Games — Potion Crafting Mechanic Design](https://altheragames.com/en/blog/potion-crafting-mechanic-design) أن تكون المكافأة سريعة وواضحة، وأن تستغرق الحلقة من 3 إلى 7 دقائق.
+## 22. Let the home base remember people
 
-### 5. تطبيقها في الإنتاج
-ابنِ عقدة مساعدة قابلة لإعادة الاستخدام في Godot (`JuiceFeedback.gd`) توفّر ثلاث دوال معيارية: `pop_scale(node, strength)`, `spawn_arc_pickup(from, to, icon)`, و`play_combo_chime(combo_index)` مع نافذة إعادة ضبط كومبو (`0.9s`). احصر كل حركة مكافأة يومية في `Tween` غير حاصر (Non-Blocking) حتى لا يضطر اللاعب للانتظار ثانية واحدة قبل النقر على المحصول أو الزبون التالي.
+**Use when:** you are designing a base, ship or shop that should keep traces of characters and history.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الإفراط في «العصارة البصرية» (Over-Juicing) — خصوصاً هزّ الكاميرا العنيف أو الوميض الأبيض الساطع أو الأصوات الحادة المتكررة — يقتل الدفء ويحوّل لعبتك المريحة إلى ماكينة قمار مرهقة للأعصاب. اجعل العصارة في هذا التصنيف **دافئة، مستديرة، ولطيفة**، وأضف خيار تقليل الحركة والاهتزاز في الإعدادات.
+### 1. Human core
+In a cold management game, a building goes the moment something more profitable is available. In a narrative one, the base is an album. A departed spirit's house with their favorite chair, or a shelf of gifts from villagers, reminds the player why they started.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يشعر اللاعب برغبة عفوية في قطف صف كامل من المحاصيل أو إتمام عملية بيع إضافية فقط ليسمع ويشعر بردّة فعل اللعبة في يده؟
-> **شرط الرفض:** انتقال جاف للأرقام بلا حركة ولا صوت، أو احتفالات مبالغ فيها تُعطّل التحكم وتغرق الشاشة بالضوضاء في كل عملية بسيطة.
+### 2. In practice
+- Make emotional traces permanent. When an important character leaves or a customer finishes their arc, keep a building or keepsake in place (a softly lit house, a painting, a gift plant on the counter). Never force the player to demolish it for production space.
+- Divide the base's growth into `3–5` visible, dramatic stages, from cracked wood and empty shelves to a thriving shop with rugs and lamps. The player should see their work in the building, beyond a "Level 4" label.
+- Tie social and story rewards to the environment. Helping the blacksmith repairs the square's sign. Befriending the baker adds steam and a bread table to the town. A successful shop brings visitors and new signs to nearby streets.
+- Link floors with bounce ropes or quick shortcuts, so twenty hours of buildings do not make the daily routine tiring.
 
+### 3. Dead vs alive
+- **Dead:** a base that looks the same in the first hour and the thirtieth except for the roof color. Or a game that makes you dismantle the room of a character you said goodbye to yesterday, to install a "Level 3 Smelter."
+- **Alive:** the player climbs the ship past the late aunt's house, her cushions still in place, then past the seed garden they planted with another friend.
 
----
+### 4. In real games
+- In *Spiritfarer*, the houses of spirits you take to the Everdoor are never torn down, so the ship becomes a floating town of memories of everyone who passed through Stella's life. Director Nicolas Guérin says in [Origin Story Podcast — Nicolas Guérin](https://www.originstory.show/episodes/nick-guerin) that the idea is for people who shaped us to stay with us after they leave, and in [Game Developer — Inside the Thoughtful Design of Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that those memories became the essence of the spirits.
+- In *Moonlighter* and *Stardew Valley*, trade income or completed Community Center bundles visibly restore Rynoka and Pelican Town. [Game Developer — The Moonlighter Story](https://www.gamedeveloper.com/design/launching-a-successful-indie-game-in-2018-the-i-moonlighter-i-story) describes the hero as a shopkeeper who kills monsters at night to stock the shop.
 
-## 21. دمج البيكسل ثنائي الأبعاد مع بيئة ثلاثية الأبعاد عميقة (2D Pixel Sprites in 3D Volumetric Depth)
+### 5. In production
+Build a `WorldBiographyFlags` table tied directly to save data. Each major story event enables a visible node (`PropUnlockNode`) or changes a building's stage (`BuildingStage: 0..3`), with a short `Inspect Bark` that recalls the keepsake's story when the player comes near. Add `5–8` small, cheap keepsakes with high emotional value to the shop and town.
 
-### 1. الجوهر البشري
-يمتلك فن البيكسل ثنائي الأبعاد دفئاً حميمياً وقدرةً خارقةً على التعبير الكوميدي والعاطفي في ملامح الشخصيات، لكنه حين يُحبس في شاشة مسطحة قد يفقد رهبة الاتساع وعمق المحيط. وعندما تضع شخصيات بيكسل معبّرة داخل فضاء ثلاثي الأبعاد حقيقي تغمره أشعة الشمس الحجمية والضباب البعيد وحركة الكاميرا المنظورية، تحصل على معجزة بصرية نادرة: **حميمية الرسوم الكلاسيكية مقترنةً برحابة السينما الحديثة**. اللاعب يضحك لملامح البطل القريبة ويحسّ في اللحظة نفسها بضخامة الأعماق والفضاء الممتد خلفه.
+### 6. Limits
+If permanent memories block building space, or add 40 seconds of walking to the crafting station every morning, nostalgia turns into complaints. Always give room to expand, or let the player rearrange memorial houses without deleting them.
 
-### 2. التنفيذ العملي
-- وحّد **كثافة البيكسل المكانية (Unified Texel Density)** بين الشخصيات والبيئة (مثلاً `16–32` بيكسل لكل متر عالمي) حتى لا يظهر غواص بيكسلي خشن بجوار صخرة ثلاثية الأبعاد بخامة 4K ملساء؛ فالانسجام يتطلب خامات بيئية منخفضة التردد أو بيكسلية متناغمة.
-- عطّل التنعيم الخطي (`Nearest / Point Filtering`) على صور البيكسل واستخدم قصّ شفافية حاد (`Alpha Scissor`) بدل المزج الضبابي، مع إلحاق خرائط تعامد (Normal Maps) أو إضاءة حواف مخصصة للسبرايت كي تلمسها الإضاءة الحجمية الثلاثية الأبعاد فعلياً ولا تبدو كملصق ورقي منفصل.
-- ابنِ الإحساس بالعمق على `3–4` مستويات متباعدة على محور `Z` (مقدمة مظلّلة عابرة أمام الكاميرا، مستوى اللعب الواضح الحاد، خلفية متوسطة بإضاءة حجمية، وأفق بعيد يذوب في الضباب اللوني) مع إمالة طفيفة للكاميرا تبرز العمق أثناء الحركة.
-- استخدم أشعة ضوء حجمية (`Volumetric Light Shafts`) وجسيمات عالقة ثلاثية الأبعاد (عوالق بحرية، فقاعات، غبار) تمرّ أمام السبرايت وخلفه لدمجه عضوياً داخل الهواء أو الماء.
+### 7. Taste test
+> **Ask:** Compare a screenshot of the base in hour one with hour twenty. Does the second tell the story of the player's relationships and journey, or is it a bigger, busier factory?
+>
+> **Reject if:** the base keeps no physical trace of past characters and decisions, or the system erases characters' traces when their tasks end.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** إسقاط شخصية بيكسل مسطحة غير متأثرة بالإضاءة (`Unshaded`) فوق نماذج 3D واقعية متباينة الدقة من متجر أصول جاهز، فتبدو الشخصية وكأنها قُصّت بالمقص ولُصقت فوق صورة فوتوغرافية لا تنتمي إليها.
-- **حيّ ✅ (ذائقة بشرية):** غواص بيكسلي ممتلئ ومحبوب يسبح وسط صخور ثلاثية الأبعاد تخترقها حزم نور شمسية مائلة وتمرّ أمامه أعشاب بحرية ضبابية، فينعكس ضوء الماء على بدلته وتتحول الشاشة إلى حوض بحر حيّ تتنفس فيه الحنين والدهشة معاً.
+## 23. Muffle the storm behind a window
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Dave the Diver**، تشرح دراسة الحالة التقنية [Unity Case Study — Dave the Diver](https://unity.com/resources/dave-diver) وتحليل التوجيه الفني في [ArtStation — Mixing Pixel Art with 3D](https://www.artstation.com/retrostyle-games1/blog/9A23g/dave-the-diver-mixing-pixel-art-with-3d) كيف جمعت MINTROCKET شخصيات وأسماك بيكسل 2D مع بيئات بحرية ثلاثية الأبعاد ومسار رسم URP لإنتاج عمق سينمائي ووضوح فوري للشخصيات يضاعف سحر الغوص والمطعم.
-- وبمنطق هجين قريب في البعد الثالث، يوضح [ArtStation — Cult of the Lamb Art Style](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained) كيف يثبّت وضع شخصيات ثنائية الأبعاد مسطحة داخل عالم 3D ذي عمق وظلال ناعمة وضباب أفق هويةً مسرحية «كتاب منبثق» (Pop-up Book) ساحرة لا تشتت القراءة.
+**Use when:** you are framing rain, fog or night through a window to make the interior feel warmer.
 
-### 5. تطبيقها في الإنتاج
-في Godot 4، ضع الشخصيات كعقد `Sprite3D` بخاصية `texture_filter = Nearest` و`alpha_cut = Discard` و`shaded = true` مع تفعيل الظلال الملقاة، ومرّر خلفها `FogVolume` أو `DirectionalLight3D` مع `VolumetricFog` مضبوط على كثافة ناعمة (`0.02–0.05`). اضبط قيمة `pixel_size` كمعامل عالمي موحّد لكل الـ `Sprite3D` في المشروع كي لا يتسلل أي تفاوت في أحجام البيكسلات بين المشاهد.
+### 1. Human core
+A room feels warm because the cold, rain and dark outside cannot reach you. Put steady rain, fog or snow behind a wide window, with brass lamps, warm cups and a sleeping cat on this side, and every conversation feels closer.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تدوّرت الكاميرا الثلاثية الأبعاد بزاوية حادة أو حرة `360°` حول سبرايت ثنائي الأبعاد دون تقييد زاوية الرؤية، ينكشف فوراً أن الشخصية ورقة مسطحة رقيقة وتنكسر الوهمية. احصر حركة الكاميرا في انزلاق جانبي أو منظور شبه ثابت (`2.5D`) يحمي جمال الخدعة البصرية.
+### 2. In practice
+- Give `20–35%` of the composition to clear glass that looks outside (shop window, café front, kitchen window over the garden). Let its wooden frame set off the characters in front of it.
+- Insulate the glass on three channels:
+  1. **Sight:** drops slide slowly down the pane, with light mist and low-contrast silhouettes passing under umbrellas.
+  2. **Sound:** run rain, wind and thunder through a `Low-Pass Filter` at `600–900Hz`, so they stay a muffled whisper. Let them turn clear and full for only about a second and a half when the door opens and the bell rings.
+  3. **Light:** a cool blue-gray reflects faintly on the glass edge and frame, against a warm glow over the table and faces.
+- Connect the weather to customers: rain shaken off a coat, a remark about tonight's storm, hotter orders on wet nights.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند إيقاف اللعبة في لقطة غوص أو تجول، هل يبدو أن إضاءة البيئة الثلاثية الأبعاد وضبابها يلامسان جسم الشخصية البيكسلية كأنها تنتمي للفضاء نفسه، أم تبدو كملصق طافٍ فوق الخلفية؟
-> **شرط الرفض:** اختلاط خامات واقعية عالية الدقة مع بيكسلات خشنة متباينة الحجم، أو شخصيات لا تتأثر بألوان الضوء المحيط والضباب العميق.
+### 3. Dead vs alive
+- **Dead:** a shop with four blank walls and no window. Or a window painted with a still blue night, where no rain moves and nothing sounds different when the door opens.
+- **Alive:** rain-wet glass in a plant shop looks onto a bleak, foggy dusk. The bell rings, the sound of rain rushes in for a moment, and the closing door muffles it again. The cat curls up beside the desk lamp.
 
----
+### 4. In real games
+- In *Coffee Talk*, the rainy night window behind the customers makes the café a warm refuge in nighttime Seattle. The Toge Productions team recounts in [80.lv — Coffee Talk Sequel Postmortem](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk) that the idea began in a game jam, to recapture the feeling of sitting in a café with a warm drink while it rains outside.
+- *Strange Horticulture* sets gloomy English rain behind the shop glass against a tidy wooden desk, a lamp and Hellebore the cat, which mixes safety with mystery. [PC Gamer — Strange Horticulture Dev Story](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/) describes how the game weaves creeping horror over its warm setup.
+- *Stardew Valley* uses rain and thunderstorms to send villagers to the saloon and their homes.
 
-## 22. القاعدة أو السفينة كسيرة ذاتية حية للرحلة (Evolving Home-Base as Living Biography)
+### 5. In production
+In Godot, put a light `CanvasItem` shader on the glass that draws two layers of rain streaks and slowing drops, with very slight refraction (`0.008–0.015`). On `ExteriorWeatherBus`, add an `AudioEffectLowPassFilter`. When `door_opened` fires, a `Tween` raises its cutoff from `750Hz` to `8000Hz` over `0.9s`, part of the second and a half the sound stays open. On `door_closed`, bring it back down.
 
-### 1. الجوهر البشري
-في ألعاب الإدارة الجامدة، المقرّ مجرد «لوحة شطرنج» تحذف منها المبنى القديم فور انتهاء وظيفته لتضع آلة أحدث وأعلى ربحاً. لكن في ألعاب الإدارة السردية، **البيت أو السفينة أو المتجر هو ألبوم الذكريات الذي يشهد على كل من عرفتهم وكل ما أنجزته**. حين يظل بيت الروح الراحلة قائماً فوق سطح سفينتك بكرسيها المفضل وزهرتها الهادئة، أو حين يمتلئ رفّ متجرك بتذكارات وهدايا من سكان القرية الذين أحييت بلدتهم، يتحوّل التجول اليومي في المقرّ إلى حنين صامت يذكّرك لماذا بدأت هذه الرحلة أصلاً.
+### 6. Limits
+Bright white, fast, high-contrast rain behind a speaking character's head pulls the eye and makes long dialogue tiring. Keep rain transparent (`Alpha 20–35%`) and moderate in speed, with drop sizes that fit the background's focal distance.
 
-### 2. التنفيذ العملي
-- اجعل **الأثر العاطفي دائماً لا يُمحى**: إذا رحلت شخصية مهمة أو أنهى زبون قوسه القصصي، أبقِ له شاهداً معمارياً أو تذكاراً ملموساً في المكان (بيت هادئ مضاء بضوء ناعم، لوحة معلّقة على الجدار، نبتة أهداها لك فوق المنضدة) ولا تُجبر اللاعب على هدمه لأجل مساحة إنتاج.
-- قسّم تطور المقرّ إلى **`3–5` أطوار مرئية درامية** (من خشب متشقق ورفوف خاوية إلى متجر دافئ مزدهر بسجاد ومصابيح وعلامات حِرفية)، بحيث يرى اللاعب ثمرة تعبه في هندسة المكان نفسه لا في رقم «المستوى 4» فقط.
-- اربط المكافآت السردية والاجتماعية بتحديثات بيئية مباشرة: مساعدة الحدّاد تُصلح لافتة الساحة، صداقة الخباز تضع رائحةً وبخاراً وطاولة خبز في البلدة، ونجاح المتجر يجلب زواراً ولافتات جديدة للشوارع المجاورة.
-- صمّم المقرّ بقابلية توسّع مريحة (طوابق مترابطة بحبال قفز أو اختصارات سريعة) كي لا يؤدي تراكم الذكريات والمباني بعد عشرين ساعة إلى إرهاق حركي أثناء الروتين اليومي.
+### 7. Taste test
+> **Ask:** If you leave the shop scene open for a full minute without clicking, do the weather behind the glass and its muffled sound make you feel sheltered and warm?
+>
+> **Reject if:** loud, distracting weather steals attention from faces, or the window is dead, with no moving rain and no difference in warmth or sound between inside and out.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مقرّ متطابق المظهر من الساعة الأولى حتى الساعة الثلاثين باستثناء تبديل لون السقف، أو لعبة تجبرك على تفكيك غرفة الشخصية التي ودّعتها بالأمس لتركيب «فرن صهر من المستوى 3» مكانها.
-- **حيّ ✅ (ذائقة بشرية):** تصعد سلالم سفينتك الضخمة فتمرّ بمنزل العمة الراحلة الذي ما زال محتفظاً بوسائدها، ثم بحديقة البذور التي زرعتها مع صديق آخر، فتبتسم بمرارة حلوة وأنت ترى تاريخ رحلتك كله يبحر معك فوق الماء.
+## 24. Let fading light warn about depth
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Spiritfarer**، بيوت الأرواح التي تودّعها عند بوابة Everdoor لا تُهدم أبداً، فتتحول السفينة تدريجياً إلى مدينة عائمة من الذكريات تحكي سيرة كل من مرّوا بحياة ستيلا. ويقول المخرج نيكولاس غيران في [Origin Story Podcast — Nicolas Guérin](https://www.originstory.show/episodes/nick-guerin) إن المقصود أن من شكّلونا يبقون معنا بعد رحيلهم، وفي [Game Developer — Inside the Thoughtful Design of Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن تلك الذكريات صارت جوهر الأرواح.
-- وفي **Moonlighter** و**Stardew Valley**، تتحول عوائد التجارة أو إتمام حزم المركز المجتمعي إلى تحوّل معماري ملموس يُعيد الحياة لقرية رينوكا وبلدة بيليكان، فيرى اللاعب أثره مجسداً في الجدران والساحات. وتصف [Game Developer — The Moonlighter Story](https://www.gamedeveloper.com/design/launching-a-successful-indie-game-in-2018-the-i-moonlighter-i-story) بطل Moonlighter بأنه صاحب متجر يقتل الوحوش ليلاً ليجلب بضاعته.
+**Use when:** you are designing vertical or gradual exploration that grows dangerous without warning signs.
 
-### 5. تطبيقها في الإنتاج
-ابنِ جدول «علامات السيرة البيئية» (`WorldBiographyFlags`) مرتبطاً مباشرة ببيانات الحفظ: كل حدث سردي كبير يفعّل عقدة مرئية (`PropUnlockNode`) أو يبدّل مرحلة مبنى (`BuildingStage: 0..3`) مع جملة تفحّص قصيرة (`Inspect Bark`) تذكّر اللاعب بقصة ذلك التذكار عند الاقتراب منه. أضِف `5–8` تذكارات صغيرة عالية القيمة العاطفية في المتجر والبلدة — تكلفتها الإنتاجية ضئيلة جداً لكن أثرها في قلب اللاعب لا يُقدّر بثمن.
+### 1. Human core
+Light can tell the player they are far from safety before any red sign does. As they go deeper, sunbeams scatter, the blue thickens and visibility shrinks, until only a narrow lamp and some glowing creatures remain. Returning to the bright surface feels like a breath of air.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحولت الذكريات الثابتة إلى عوائق فيزيائية تخنق مساحة البناء أو تجبر اللاعب على المشي 40 ثانية زائدة كل صباح للوصول إلى محطة الحِرفة، فسينقلب الحنين إلى تذمّر. امنح اللاعب دائماً مساحة توسّع مرنة أو حرية إعادة ترتيب البيوت التذكارية دون حذفها.
+### 2. In practice
+- Split the descent (underwater, or in layers of a mine or deep forest) into `3–4` distinct visual layers, each with its own light signature:
+  - **Safe/shallow (`0–50m`):** high ambient light (`0.80–0.90`), sunny turquoise, clear penetrating sunbeams.
+  - **Twilight/medium challenge (`50–130m`):** fading sunbeams, ambient light down to `0.40–0.50`, deep cobalt blue, fog that cuts visibility by `35%`.
+  - **Deep/dangerous unknown (`130m+`):** very low ambient light (`<= 0.15`). The hero's lamp cone does the work (`SpotLight3D`, or `PointLight2D` in 2D games), and cyan, purple or coral bioluminescence picks out hazards and rare fish.
+- Build transition bands of `15–25` meters, or a whole transition room, where light, fog and music change softly (`Smoothstep Interpolation`).
+- Pair the shrinking light with sound. Surface noise fades, echo deepens, and a quiet low ambient drone comes up.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو قارنّا لقطة لمقرّك في الساعة الأولى بلقطة في الساعة العشرين، هل تحكي اللقطة الثانية «قصة العلاقات والرحلة التي عاشها اللاعب» أم أنها مجرد مصنع أكبر وأكثر ازدحاماً؟
-> **شرط الرفض:** مقرّ جامد لا يحتفظ بأي أثر مادي للشخصيات والقرارات الماضية، أو نظام يمحو آثار الشخصيات بمجرد انتهاء مهامها.
+### 3. Dead vs alive
+- **Dead:** the same flat lighting at the surface and at the deepest point, plus red text: "Zone: Danger Level 3. Upgraded suit recommended!"
+- **Alive:** the player leaves turquoise water and colored fish under warm shafts of light. The color cools, the sun goes out overhead, and the eyes of something huge begin to shine in the blue dark. They check their oxygen before any alarm.
 
----
+### 4. In real games
+- In *Dave the Diver*, volumetric light and a water gradient from sunny turquoise to dark blue, then darkness lit by glowing creatures, are the first emotional and mechanical sign of growing danger and rarity. [Unity Case Study — Dave the Diver](https://unity.com/resources/dave-diver) says URP helped the team reach its high visual standards across platforms.
+- *A Short Hike* applies the idea upward. Light and climate shift from warm beaches to cold snow and summit wind, which tells the player the last challenge has begun. Its developer describes in [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) wanting to capture the moment of resting at the top and seeing the view from a new perspective.
 
-## 23. الطقس خلف الزجاج كصانع فوري للأمان والانتماء (Window-Framed Weather & Cozy Shelter Contrast)
+### 5. In production
+In Godot, tie `player_depth` (or `zone_danger_ratio` from `0.0` to `1.0`) to three `Curve` and `Gradient` resources: `ambient_energy_curve`, `fog_color_gradient` and `volumetric_shaft_alpha`. Update `WorldEnvironment` smoothly each frame by depth. Give dangerous deep creatures an `Emission` material that shows their movement in the dark, so combat stays fair.
 
-### 1. الجوهر البشري
-بصرياً ونفسياً، لا يُحسّ «الدفء» في الفراغ المطلق؛ الدفء يُحسّ لأن هناك **برداً ومطراً وظلاماً في الخارج عاجزاً عن الوصول إليك**. حين تفتح في جدار المتجر أو المقهى نافذة واسعة يضربها مطر إنجليزي متصل أو ضباب بحري بارد أو ثلج متساقط، بينما تسطع داخل الجدران مصابيح نحاسية ودفء أكواب وقطة نائمة، تنشط فوراً في دماغ اللاعب غريزة «المأوى الآمن» البدائية. النافذة هنا ليست ديكوراً معمارياً؛ إنها مكبّر عاطفي يضاعف حميمية كل حوار يدور داخل الغرفة.
+### 6. Limits
+Darkness that hides terrain, exits and hostile fish turns awe into anger at an unfair death. Even in the deepest zone, keep a light `Silhouette Rim` on the walls and a clear view ahead of the lamp of at least `4–5` times the character's height.
 
-### 2. التنفيذ العملي
-- خصّص **`20–35%`** من تكوين مشهد المتجر أو المقهى لإطار زجاجي واضح يطلّ على العالم الخارجي (نافذة متجر، واجهة مقهى، أو نافذة مطبخ مطلّة على الحديقة)، واجعل إطارها الخشبي يؤطّر اللقطة ويبرز الشخصيات أمامها.
-- طبّق **عازل الزجاج ثلاثي القنوات** لتجسيد الحماية المادية:
-  1. **بصرياً:** قطرات مطر تنزلق ببطء على الزجاج، ضباب خفيف، وظلال عابرين بمظلاتهم في الشارع بتباين منخفض.
-  2. **صوتياً:** تمرير صوت المطر والريح والرعد عبر مرشّح ترددات منخفضة (`Low-Pass Filter` عند `600–900Hz`) ليكون همساً ناعماً مكتوماً، ثم يرتفع وضوحه وتدفّقه لثانية ونصف فقط كلما فُتح الباب ورنّ جرس المتجر بدخول زبون جديد!
-  3. **ضوئياً:** برودة زرقاء-رمادية تنعكس بخفة على حافة الزجاج وإطار النافذة مقابل وهج دافئ يغمر الطاولة والوجوه.
-- اربط الطقس الخارجي بتفاصيل حيّة عند دخول الزبائن: زبون ينفض المطر عن معطفه، تعليق عفوي عن قسوة العاصفة الليلة، وطلب مشروب ساخن أكثر دفئاً في الليالي الممطرة.
+### 7. Taste test
+> **Ask:** With the depth meter and zone level hidden, can the player judge how dangerous their position is and how far they are from safety by light color and darkness alone?
+>
+> **Reject if:** flat, uniform light makes safe surface and dangerous depth look the same, or choking black blinds the player to path and enemy.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة متجر مغلقة بأربع جدران صمّاء بلا نافذة ولا صلة بالخارج، أو نافذة مرسومة بصورة ثابتة جامدة لليل أزرق لا يتحرك فيها مطر ولا يتغير صوتها حين يُفتح الباب.
-- **حيّ ✅ (ذائقة بشرية):** زجاج متجر النباتات المبلل بالمطر المستمر يطلّ على غسق ضبابي موحش، وفي اللحظة التي يرنّ فيها جرس الباب يندفع صوت المطر لحظةً ثم يعود مكتوماً دافئاً فور إغلاقه، بينما تلتفّ القطة قرب المصباح فوق المكتب.
+## 25. Leave traces of daily life in every room
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Coffee Talk**، تشكّل النافذة الليلية الممطِرة خلف الزبائن العمود الحسي الذي يخلق السكينة الفورية وهوية الملاذ الدافئ وسط سياتل الليلية. ويروي فريق Toge Productions في [80.lv — Coffee Talk Sequel Postmortem](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk) أن الفكرة بدأت في game jam لاستعادة إحساس الجلوس في مقهى بمشروب دافئ والمطر يهطل خارجه.
-- وفي **Strange Horticulture**، صنع التضاد بين المطر الإنجليزي الكئيب خلف زجاج المتجر وبين دفء المكتب الخشبي المنظّم والمصباح والقطة «هيليبور» الإحساس الخالد بالأمان الممزوج بالغموض (ويصف [PC Gamer — Strange Horticulture Dev Story](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/) كيف تنسج اللعبة رعباً زاحفاً فوق إعدادها الدافئ)؛ كما يستثمر **Stardew Valley** أيام المطر والعواصف الرعدية لتغيير روتين السكان نحو الحانة والبيوت ومضاعفة دفء المأوى.
+**Use when:** you are turning a sterile shop or kitchen into a place that looks lived in for years.
 
-### 5. تطبيقها في الإنتاج
-في Godot، استخدم شادر `CanvasItem` خفيفاً فوق عقدة الزجاج يرسم طبقتين من خطوط المطر وقطرات متباطئة مع معامل انكسار (Refraction) خفيف جداً (`0.008–0.015`). وعلى مسار الصوت `ExteriorWeatherBus` أضف تأثير `AudioEffectLowPassFilter` ترفع تردده عبر `Tween` من `750Hz` إلى `8000Hz` لمدة `0.9s` لحظة إشارة `door_opened` ثم تعيده للانخفاض فور `door_closed`؛ هذه الحيلة الصغيرة تصنع إحساساً مادياً خارقاً بتكلفة بضعة أسطر برمجية.
+### 1. Human core
+A room like a furniture catalog (spotless table, shelves lined up with a ruler) shows nobody lives there. A forgotten teacup beside an open book, a sticker peeling off the grinder and a cat who ignores the customers say this shop had a history before "New Game" was pressed.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت خطوط المطر خلف الزجاج ساطعة البياض وسريعة جداً وشديدة التباين خلف رأس الشخصية المتحدثة، فستشتت العين وتُرهق القراءة أثناء الحوارات الطويلة. أبقِ المطر شفافاً (`Alpha 20–35%`) ومعتدل السرعة وبحجم قطرات متناغم مع البعد البؤري للخلفية.
+### 2. In practice
+- Distribute space `60 / 30 / 10`. Keep `60%` of work and movement areas clear. Gather `30%` as warm clutter in tight visual clusters in corners, on high shelves and along table edges, never scattered evenly like noise. Save `10%` for micro-story anchors.
+- Arrange decoration in odd, asymmetrical groups of `3` or `5` objects of different sizes (a stack of books, a melted candle, an old cup). Rotate them slightly (`±2°–8°`) to break the grid.
+- Let each detail say something about the owner. An overdue rent notice on the fridge shows money trouble. Old cooking awards over the stove show a chef's pride. A cat asleep on a wooden crate eases the tension of a mystery.
+- Drop saturation and contrast of decorative clutter by `15–25%` compared with interactive items, so nobody clicks every ornamental cup.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا تركت مشهد المتجر مفتوحاً دقيقة كاملة دون النقر على شيء، هل يبعث منظر المطر أو الطقس خلف الزجاج مع صوته المكتوم إحساساً جسدياً بالاحتماء والدفء داخل الغرفة؟
-> **شرط الرفض:** طقس خارجي صاخب ومشتّت يسرق التركيز من الوجوه، أو نافذة ميتة جامدة بلا مطر متحرك ولا فرق حراري وصوتي بين الداخل والخارج.
+### 3. Dead vs alive
+- **Dead:** smooth bare walls, one coffee machine in the middle of an empty counter, and two identical chairs at a perfect `90°`.
+- **Alive:** the plant seller's table holds rusty scissors, a curled black cat you can pet, scattered letter scraps and dry leaves, and a copper watering can gleaming softly under the lamp.
 
----
+### 4. In real games
+- In *Strange Horticulture*, carefully arranged clutter (papers, drawers, pots, Hellebore the cat) gives the shop a history from the first moment. [PC Gamer — Strange Horticulture Dev Story](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/) describes its desk full of books, notes and letters and places it near the *Papers, Please* tradition. Its publisher, in [GameDiscoverCo — Inside Strange Horticulture's Design](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures), counts books, cats and plants among its hooks.
+- *Coffee Talk* and *VA-11 Hall-A* build a believable sense of class and "third place" warmth from counters, stickers, cups, books and Jill's lived-in apartment. The Toge Productions team says in [80.lv — Coffee Talk Sequel Postmortem](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk) that its goal is a third place, a warm corner that gives you a short break each time you play. [Class & Games — If These Drinks Could Speak](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee) analyzes how the work mechanics convey the player's social class.
 
-## 24. تدرّج إضاءة الأعماق كسرد بصري للخطر والمجهول (Depth-Graded Volumetric Lighting Storytelling)
+### 5. In production
+In Blender or Aseprite, prepare a `LivedInPropKit` of `12–18` small everyday objects (books, cups, pots, stickers, curtains). Put them in a separate `DecorClutterLayer` with no interactive collision (`Collision Disabled`). Leave `1–2` affectionate details interactive with no profit attached, such as petting the cat or turning on the radio.
 
-### 1. الجوهر البشري
-أرقى أنواع تصميم البيئات هو الذي يخبرك «أنت الآن بعيد جداً عن الأمان، احذر!» **دون أن يُظهر لافتة تحذير حمراء واحدة على الشاشة**. حين يغوص اللاعب أو يتوغل أعمق في منطقة مجهولة، تتكفّل فيزياء الضوء نفسها بسرد الخطر: تتبدد أشعة الشمس الذهبية شيئاً فشيئاً، يشتد زرقة الفضاء ويضيق مدى الرؤية، ثم تنطفئ الشمس كلياً ليصبح مصدر النور الوحيد مصباحك الضيق وبريق كائنات غريبة متوهجة في العتمة. هذا التدرج العضوي يرفع التوتر في صدر اللاعب طبيعياً ويجعل العودة نحو السطح المضيء شهقةَ نجاةٍ حقيقية.
+### 6. Limits
+Clutter over the drag-and-drop area, or dozens of floor details in the same colors as pickable items, destroys readability. Keep the warm mess around the frame and the action area clear.
 
-### 2. التنفيذ العملي
-- قسّم رحلة التعمّق (رأسياً تحت الماء، أو طبقياً داخل منجم أو غابة عميقة) إلى **`3–4` طبقات بصرية متمايزة** ولكل طبقة توقيعها الضوئي الخاص:
-  - **المنطقة الآمنة / الضحلة (`0–50m`):** إضاءة محيطية مرتفعة (`0.80–0.90`)، فيروز مشمس دافئ، وأشعة شمس مخترقة واضحة.
-  - **منطقة الشفق / التحدي المتوسط (`50–130m`):** تلاشي أشعة الشمس، انخفاض الإضاءة المحيطية إلى `0.40–0.50`، أزرق كوبالتي عميق، وتقليص مدى الرؤية بالضباب بمقدار `35%`.
-  - **الأعماق / المجهول الخطير (`130m+`):** إضاءة محيطية منخفضة جداً (`<= 0.15`)، اعتماد على مخروط مصباح البطل الضوئي (`SpotLight3D`، أو `PointLight2D` في الألعاب ثنائية الأبعاد) مع إبراز المخاطر والأسماك النادرة عبر إضاءة حيوية متوهجة (Bioluminescence بألوان سماوية أو أرجوانية أو مرجانية).
-- اصنع مناطق عبور تدريجية (Transition Bands) بطول `15–25` متراً أو غرفة انتقالية كاملة يتغير فيها الضوء والضباب والموسيقى بنعومة (`Smoothstep Interpolation`) بدل قفزة مفاجئة تشبه تغيير مستوى في لعبة قديمة.
-- اقرن ضيق الإضاءة بتحوّل صوتي موازٍ: تلاشي أصوات السطح، بروز صدى أعمق وترددات جهيرة هادئة (Low Ambient Drone) تُكمل السرد الضوئي للمجهول.
+### 7. Taste test
+> **Ask:** Could a stranger look at a picture of your shop or the hero's apartment, without playing, and name three traits or daily habits from the objects alone?
+>
+> **Reject if:** empty rooms look like an architectural model nobody has moved into, or random decoration gets in the way of clicking real tools.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** استخدام الإضاءة المسطحة نفسها في السطح وفي أعمق نقطة من البحر أو الدهليز، والاعتماد فقط على نص أحمر يكتب «المنطقة: خطر مستوى 3 — يوصى ببدلة غوص مطوّرة!».
-- **حيّ ✅ (ذائقة بشرية):** تغوص من مياه فيروزية تسبح فيها أسماك ملونة تحت حزم نور دافئة، ثم وأنت تهبط يبرد اللون وتنطفئ الشمس فوقك وتبدأ عيون كائن ضخم باللمعان وسط العتمة الزرقاء؛ فتشعر بقشعريرة المجهول وتتفحص خزان الأكسجين بغريزتك قبل أي إنذار.
+## 26. Guide players with landmarks instead of arrows
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Dave the Diver**، تستغل MINTROCKET الإضاءة الحجمية وتدرج ألوان الماء من الفيروزي المشمس إلى الأزرق الداكن ثم العتمة المضاءة بالكائنات المتوهجة في الأعماق، لتكون الإضاءة هي الدليل العاطفي والميكانيكي الأول على تصاعد الخطورة والندرة. وتذكر [Unity Case Study — Dave the Diver](https://unity.com/resources/dave-diver) أن URP أعان الفريق على بلوغ معاييره البصرية العالية عبر المنصات.
-- وبالمبدأ المعاكس رأسياً (الصعود بدل الغوص)، يستخدم **A Short Hike** تبدّل الإضاءة والمناخ من دفء الشواطئ إلى برودة الثلوج ورياح القمة لإبلاغ اللاعب جسدياً بأنه دخل مرحلة التحدي الأخيرة نحو الهدف. ويقول مطوره في [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) إنه أراد التقاط لحظة الاستراحة عند القمة ورؤية المشهد من منظور جديد.
+**Use when:** you are building a small open island or town that should lead players by curiosity.
 
-### 5. تطبيقها في الإنتاج
-في Godot، اربط متغير `player_depth` (أو `zone_danger_ratio` من `0.0` إلى `1.0`) بثلاثة موارد `Curve` و`Gradient`: منحنى `ambient_energy_curve`، تدرج `fog_color_gradient`، ومقياس `volumetric_shaft_alpha`. حدّث خصائص `WorldEnvironment` بسلاسة كل إطار حسب العمق، واجعل للمخلوقات الخطرة في الأعماق خامة `Emission` محددة تبرز حركتها وسط الظلام كي تبقى القراءة القتالية عادلة تماماً رغم العتمة.
+### 1. Human core
+A giant yellow arrow saying "walk 142 meters" turns a stroll into parcel delivery. People already follow what interests them on the horizon: a red lighthouse, smoke behind a hill, a path that disappears behind a rock. If the world leads the eye this way, each discovery feels like the player's own idea.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الظلام الكامل الذي يمنع اللاعب من رؤية التضاريس والمخارج والأسماك العدائية يتحول بسرعة من «رهبة جميلة» إلى «غضب بسبب موت غير عادل». حتى في أعمق منطقة مظلمة، حافظ على إضاءة حافة خفيفة (`Silhouette Rim`) للجدران ومدى رؤية واضح أمام مصباح البطل لا يقل عن `4–5` أضعاف طول شخصيته.
+### 2. In practice
+- Build the world on a three-tier landmark hierarchy:
+  1. **One primary anchor on the horizon:** a peak or lighthouse visible from `70%+` of the map, a compass without a minimap.
+  2. **`3–5` regional landmarks**, each with a distinct color and silhouette: boat dock, watchtower, golden beach, old cemetery.
+  3. **Small breadcrumbs every `20–35` seconds of walking:** painted wooden signs, a shiny coin on a rock ledge, chimney smoke, or the sound of a river inviting a detour.
+- Design paths with curved sightline reveals. Each bend opens a view framed by trees, with a new landmark in the middle.
+- Always reward the less traveled route. When the player leaves the paved path, give them a chest, a funny character or a great view within `10–20` seconds.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أخفيت عدّاد العمق ومستوى المنطقة من الشاشة، هل يستطيع اللاعب تقدير مدى خطورة موقعه وبعده عن الأمان من لون الضوء وكمية الظلام وحدها؟
-> **شرط الرفض:** إضاءة موحّدة مسطحة لا تفرّق بين السطح الآمن والعمق الخطر، أو ظلام أسود خانق يعمي اللاعب ويفقده قراءة المسار والعدو.
+### 3. Dead vs alive
+- **Dead:** a flat forest of identical trees with no height or landmarks, patched with a digital compass, a beam of light in the sky and arrows on the ground.
+- **Alive:** the player stands on a small island beach. A snowy peak shines far ahead, a wooden lighthouse is on the right, and on the left a sign points to the "River Trail" while someone fishing waves a rod.
 
----
+### 4. In real games
+- In [GDC 2020 — Crafting A Tiny Open World](https://www.youtube.com/watch?v=ZW8gWgpptI8), Adam Robinson-Yu explains how *A Short Hike* guides players gently: a cave or landmark that raises curiosity, a trail of coins that pulls you off the path, trails that lead back to the main areas, and signs as a last resort. The island needs no minimap or quest arrow.
+- Pelican Town in *Stardew Valley* has distinct landmarks (the fountain square, the Community Center, the beach and pier, the mountain bridge). Players hold a mental map of it within one in-game week.
 
-## 25. فوضى التفاصيل المنزلية لصناعة «المكان المأهول» (Lived-In Environmental Clutter & Prop Narrative)
+### 5. In production
+Before placing one tree in Godot or Blender, do a greybox sightline walk. Use the real player camera from 6 scattered points and check that the primary landmark or a regional one is clearly visible in the top third of the screen, not hidden by trees. Remove all waypoints from the early playtest build and watch where testers go. If they get lost, change the sightline, light and paths instead of adding a yellow arrow.
 
-### 1. الجوهر البشري
-أسرع ما يكشف أن بيئة لعبة ما صُنعت بآلية باردة أو بملء عشوائي هو **المظهر «المعقّم ككتالوج أثاث»**: طاولة خشبية نظيفة تماماً، جدار أملس بلا لوحة مائلة، وأرفف مرصوصة بمسطرة هندسية. الأماكن التي يعشقها البشر في الحقيقة هي الأماكن التي تحمل **آثار الحياة اليومية الصغيرة**: كوب شاي منسي بجانب كتاب مفتوح، ملصق قديم تآكلت زاويته على المطحنة، كومة فواتير مثبّتة بدبوس، وقطة نائمة لا تعبأ بمشاكل الزبائن. هذه «الفوضى الحانية» تهمس للاعب بأن هذا المتجر كان له تاريخ وروح قبل أن يضغط «لعبة جديدة».
+### 6. Limits
+Landmarks alone fail in closed, repetitive spaces (mazes, narrow corridors with no horizon), or when the story asks for a moving character on a huge map. There, give clear hints in the notebook or a map the player opens by choice.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **التوزيع المأهول `60 / 30 / 10`**: أبقِ `60%` من مساحات العمل والحركة نظيفة ومفتوحة لضمان وضوح التفاعل، وجمّع `30%` من تفاصيل الفوضى الدافئة في **تكتلات متقاربة (Visual Clusters)** عند الزوايا والرفوف العلوية وحواف الطاولة (لا تبعثرها بالتساوي كالضوضاء!)، واحتفظ بـ`10%` لـ«نقاط القصة المصغّرة» (Micro-Story Anchors).
-- رتّب الأشياء الديكورية في مجموعات فردية غير متماثلة (`3` أو `5` أغراض بأحجام مختلفة: مثلاً كومة كتب + شمعة ذائبة + كوب قديم) وأضف انحرافاً دورانياً دقيقاً (`±2°–8°`) لكسر خطوط الشبكة الهندسية الميتة.
-- اجعل كل تفصيل يحكي معلومة صامتة عن صاحب المكان: إيجار متأخر ملصق على الثلاجة يروي ضائقة البطل المادية، جوائز طهي قديمة فوق المطبخ تحكي كبرياء الشيف، وقطة نائمة فوق صندوق خشبي تكسر توتر الغموض.
-- أخفض إشباع وتباين تفاصيل الفوضى الديكورية بنسبة `15–25%` مقارنة بالعناصر القابلة للتفاعل حتى تُغني الجوّ دون أن تغري اللاعب بالنقر العبثي على كل كوب زينة.
+### 7. Taste test
+> **Ask:** With quest arrows and minimaps off and a broad goal ("climb the peak," "find the lighthouse"), does the player get there happily, finding 3 side discoveries on the way without getting lost and frustrated?
+>
+> **Reject if:** the terrain looks so similar everywhere that players get lost without floating arrows and glowing path lines.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مقهى أو متجر جدرانه ملساء خالية، طاولة عارية عليها ماكينة قهوة وحيدة في المنتصف، وكرسيان متطابقان بزاوية `90°` مثالية وكأن المكان لم يدخله بشر منذ تأسيسه.
-- **حيّ ✅ (ذائقة بشرية):** طاولة بائع النباتات المزدحمة بذكاء: مقص صدئ، قطة سوداء متكورة في الزاوية يمكنك ملاطفتها، قصاصات رسائل وأوراق جافة متناثرة، وإناء سقي نحاسي يلمع برفق تحت المصباح؛ فتحسّ برائحة التراب والورق القديم فور النظر.
+## 27. Tell the time with light
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Strange Horticulture**، حوّلت الفوضى المرتبة بعناية فوق المكتب — الأوراق، الأدراج، الأصص، والقطة هيليبور — المتجر إلى مكان مسكون له تاريخ عتيق يرسّخ الخيال التفاعلي منذ اللحظة الأولى. ويصف [PC Gamer — Strange Horticulture Dev Story](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/) مكتبها الممتلئ بالكتب والملاحظات والرسائل، ويضعها قريباً من تقليد Papers, Please، ويعدّ ناشرها في [GameDiscoverCo — Inside Strange Horticulture's Design](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures) الكتب والقطط والنباتات من خطّافاتها.
-- وفي **Coffee Talk** و**VA-11 Hall-A**، تُبنى المصداقية الطبقية ودفء «المكان الثالث» عبر تفاصيل المنضدة والملصقات والأكواب والكتب وشقة جيل المأهولة التي تعكس حياةً حقيقيةً منهكة ومحبوبة. ويقول فريق Toge Productions في [80.lv — Coffee Talk Sequel Postmortem](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk) إن هدفهم «مكان ثالث»: ركن دافئ يمنحك استراحة قصيرة كلما لعبت، ويحلل [Class & Games — If These Drinks Could Speak](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee) كيف تنقل آليات العمل طبقة اللاعب الاجتماعية.
+**Use when:** you want morning, sunset and night to be something the player feels.
 
-### 5. تطبيقها في الإنتاج
-أعدّ في Blender أو Aseprite «حزمة كتل مأهولة» (`LivedInPropKit`: `12–18` غرضاً يومياً صغيراً مثل كتب، أكواب، أوانٍ، ملصقات، ستائر) وضعها في طبقة مشهد منفصلة `DecorClutterLayer` بلا تصادم تفاعلي (`Collision Disabled`)، باستثناء `1–2` تفصيل حنون تفاعلي غير ربحي (مثل ملاطفة القطة أو تشغيل الراديو) يكافئ فضول اللاعب بلمسة إنسانية خالصة.
+### 1. Human core
+In real life evening arrives as a gold tint in the room, longer shadows and the first street lamps, before anyone checks a clock. A sim that carries this cycle replaces the pressure of a timer with a rhythm the player can feel.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الفوضى غير المنضبطة التي تغطي مساحات السحب والوضع على الطاولة، أو تُغرق الأرضية بعشرات التفاصيل المتشابهة في اللون مع العناصر القابلة للقطف، تدمّر القراءة البصرية وتصيب اللاعب بالتشتت. القاعدة: **فوضى دافئة في الإطار المحيط، وصفاء منضبط في ساحة الفعل**.
+### 2. In practice
+- Design the day around `5` distinct light stations, moving smoothly between them with color gradients and real shadow movement:
+  1. **Dawn:** soft lavender and pink, light mist, long cool shadows.
+  2. **Morning:** clear light gold, high clarity for work and farming.
+  3. **Noon:** peak clean brightness, short shadows, easy on the eye.
+  4. **Golden hour (sunset):** warm, saturated amber and orange (`28°–35°`) with dramatically longer shadows. Give it the last `20–25%` of the daylight, because it is the moment most tied to going home.
+  5. **Night:** deep, calm indigo. Street lanterns and house windows light up out of step, each after its own delay of up to `2.5s`, as if people lived there.
+- Match the light with sound and scenery. Morning birds fade into night insects and calmer waves, and chimney smoke rises at dusk.
+- Let the start of the golden hour be a soft natural warning, so the player heads home or prepares the evening shift without tense alarms.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو نظر شخص غريب إلى صورة متجرك أو شقة بطلك دون أن يلعب، هل يستطيع استنتاج ثلاث صفات من شخصية البطل وعاداته اليومية من الأغراض المنتشرة حوله وحدها؟
-> **شرط الرفض:** غرف وجدران فارغة ملساء تشبه نموذجاً معمارياً لم يُسكن بعد، أو ديكور مبعثر عشوائياً يربك العين ويعيق النقر على الأدوات الحقيقية.
+### 3. Dead vs alive
+- **Dead:** brightness stays fixed from six in the morning to eight at night, then drops to cold blue in one second, as if someone had cut the power.
+- **Alive:** during the harvest the light turns gold and tree shadows stretch across the path. The blacksmith's window glows, then the square's lanterns one after another. The player turns toward home, pleased with the day.
 
----
+### 4. In real games
+- In *Spiritfarer*, day, sunset and night over the ship set a meditative rhythm for sleep, sailing and the spirits' rituals. [University of Cambridge](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) describes this cycle of sunrise, sunset and starry nights when the player is encouraged to rest. The director says in [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that the music supports the relaxed action.
+- In *Stardew Valley*, which Eric Barone recounts making alone in [Game Developer — Road to the IGF](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-), the change from morning light to warm sunset and glowing village windows saves the player from staring at the clock.
+- The developer of *A Short Hike* describes in [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) wanting to recapture the quiet, meditative feeling of exploring.
 
-## 26. المعالم البصرية الموجهة للفضول بلا أسهم مهمات (Sightline Landmarks Over Quest Markers)
+### 5. In production
+In Godot, use a `GradientTexture1D` for the colors of `24` hours (`day_tint_gradient`), plus `Curve` resources for `DirectionalLight` angle and energy and for the lanterns (`lantern_energy_curve`). Put windows and street lamps in a `NightLights` group. When dusk crosses its threshold, give each light its own `random_delay = randf_range(0.0, 2.5)`.
 
-### 1. الجوهر البشري
-لا شيء يقتل متعة الاستكشاف الدافئ أسرع من **سهم أصفر عملاق فوق الشاشة يجرّك من أنفك قائلاً: «امشِ 142 متراً إلى هنا»**؛ ففي تلك اللحظة تتحول النزهة الساحرة إلى مهمة توصيل طرود ميكانيكية. الإنسان مبرمج بالفطرة على ملاحقة ما يثير فضوله في الأفق: قمة جبل ثلجية تطلّ فوق الأشجار، منارة حمراء بعيدة، دخان مخيم يتصاعد خلف تلّة، أو ممرّ ترابي متعرّج يختفي وراء صخرة. حين تصمّم عالمك ليقود العين بهذه المعالم الصامتة، يشعر اللاعب أن كل اكتشاف في لعبتك هو **فكرته الخاصة وعبقريته الشخصية**.
+### 6. Limits
+A full day shorter than `6–8` minutes looks like nervous fast-forward, spoils the sunset and makes time a constant worry. `12–18` minutes usually works. Keep crops and tools readable at night with gentle moonlight and warm lanterns, or players will hate evening work.
 
-### 2. التنفيذ العملي
-- ابنِ عالمك الاستكشافي على **هرم المعالم ثلاثي الطبقات (3-Tier Landmark Hierarchy)**:
-  1. **معلم أفق رئيسي واحد (Primary Anchor):** قمة جبل أو برج منارة يظل مرئياً من `70%+` من نقاط الخريطة، فيمنح اللاعب بوصلة ذهنية فطرية دون خريطة مصغّرة.
-  2. **`3–5` معالم إقليمية متمايزة الشكل واللون:** مرسى القوارب، برج المراقبة، الشاطئ الذهبي، المقبرة القديمة — لكل منها خيال (Silhouette) مختلف لا يلتبس بغيره.
-  3. **فتات فضول قريب (Micro-Breadcrumbs) كل `20–35` ثانية مشي:** لافتات خشبية مرسومة، عملة لامعة على حافة صخرة، دخان مدخنة، أو صوت نهر يدعوك للانعطاف عن الطريق الرئيسي.
-- صمّم الممرات بـ**خطوط رؤية منحنية وكاشفة (Curved Sightline Reveals)**: اجعل كل منعطف طريق يكشف عن لقطة مؤطّرة بالأشجار يظهر في وسطها معلم جديد يدعو اللاعب للتساؤل «ما هذا الشيء هناك؟».
-- استخدم «دلائل الطريق الأقل ارتياداً»: حين يخرج اللاعب عن المسار المعبّد ويتسلق هضبة جانبية، كافئه دائماً خلال `10–20` ثانية بصندوق أو شخصية طريفة أو منظر خلّاب، ليتعلم عقله أن الفضول مُجزٍ في هذا العالم.
+### 7. Taste test
+> **Ask:** With the digital clock hidden, can the player tell morning, afternoon and nearly bedtime from light color, shadow angle and window glow?
+>
+> **Reject if:** light changes like a switch, or a day of constant color relies entirely on clock digits to say it is over.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غابة مسطحة متشابهة الأشجار بلا ارتفاعات ولا معالم مميزة، يغطي فيها المطور فقره التصميمي ببوصلة رقمية في أعلى الشاشة وعمود نور سماوي وأسهم توجيه فوق الأرض.
-- **حيّ ✅ (ذائقة بشرية):** تقف على شاطئ جزيرة صغيرة فترى أمامك قمة الجبل المغطاة بالثلج تلمع في البعيد، وعلى يمينك منارة خشبية وعلى يسارك لافتة تشير إلى «طريق النهر» وصياد يلوّح بسنارته؛ فتنسى وجود المهام وتنطلق بدافع الفضول الصرف.
+## 28. Put one warm light over the workbench
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **A Short Hike**، يشرح آدم روبنسون-يو بالتفصيل في محاضرته [GDC 2020 — Crafting A Tiny Open World](https://www.youtube.com/watch?v=ZW8gWgpptI8) كيف وجّه اللاعبين برفق دون إجبار: كهف أو معلَم لافت يثير الفضول، وخيط من العملات يسحبك عن الدرب، ودروب تعيدك إلى المناطق الرئيسية، ولافتات ملاذاً أخيراً؛ فلا تحتاج الجزيرة خريطة مصغّرة ولا سهم مهمة.
-- وفي **Stardew Valley**، تمنح المعالم المميزة لبلدة بيليكان (ساحة النافورة، المركز المجتمعي، الشاطئ والرصيف، الجسر الجبلي) خارطة ذهنية راسخة يحفظها اللاعب خلال أسبوع واحد داخل اللعبة بلا حاجة لأسهم تتبّع.
+**Use when:** you want the eye on the desk, cauldron or cutting board while the corners stay quiet.
 
-### 5. تطبيقها في الإنتاج
-قبل وضع شجرة واحدة في مشهد Godot أو Blender، نفّذ **اختبار الكتلة البيضاء للرؤية (Greybox Sightline Walk)**: تجوّل بكاميرا اللاعب الحقيقية من 6 نقاط متفرقة وتأكد أن المعلم الرئيسي أو معلماً إقليمياً واحداً على الأقل مرئي بوضوح ضمن ثلث الشاشة العلوي دون أن تحجبه الأشجار. أزِل أي أسهم توجيه (Waypoints) من نسخة الاختبار المبكر (Playtest) وراقب أين يتجه المختبِرون تلقائياً؛ إذا تاهوا، عدّل خط الرؤية والإضاءة والممرات بدلاً من إضافة سهم أصفر!
+### 1. Human core
+Before delicate work, a craftsperson turns on the desk lamp and lets the rest of the room go dim. A warm pool of light does the same for the player. It gathers attention on the mortar, cutting board or unknown plant, and the shaded corners feel private.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التوجيه بالمعالم وحده يفشل في البيئات المغلقة المتشابهة (كالمتاهات أو الممرات الضيقة بلا أفق مفتوح) أو عندما يطلب السرد العثور على شخصية متحركة في خريطة شاسعة؛ عندها وفّر إشارات واضحة في الدفتر أو خريطة صامتة يفتحها اللاعب باختياره دون لصق أسهم دائمة فوق المشهد.
+### 2. In practice
+- Aim a soft oval or round warm light at the central hand-work area (the middle `55–65%` of the frame), `+18 to +25%` brighter than the edges.
+- Add a warm vignette (strength `0.25–0.38`) that wraps the far corners in dark brown-amber or warm indigo instead of dead black. Shelves and side drawers must still read.
+- Tie the light to a believable source: a brass desk lamp, a melting candle, lanterns over a cauldron, the hood light of a sushi kitchen. Give it a very faint organic pulse (energy `±2–4%` at a slow `0.8–1.5Hz`), like a flame and never a flicker.
+- Let the light respond a little to the craft: orange glow under the cauldron when the bellows press, a soft gleam under the magnifier near the petals.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أغلقت كل أسهم المهمات والخرائط المصغّرة وأعطيت اللاعب هدفاً عاماً («اصعد القمة» أو «ابحث عن المنارة»)، هل يصل إليه بسعادة وهو يكتشف 3 أشياء جانبية في طريقه دون أن يضيع ويشعر بالإحباط؟
-> **شرط الرفض:** عالم متشابه التضاريس يجبرك على وضع أسهم عائمة وخطوط مسار مضيئة على الأرض كي لا يتوه اللاعب.
+### 3. Dead vs alive
+- **Dead:** flat studio light at `100%` from the top left corner to the bottom right. The far storeroom wall is as bright as the herb in your hand.
+- **Alive:** a warm desk lamp pours honey-colored light over the encyclopedia pages, the plant and the magnifier. Distant shelves and a rainy window rest in soft shadow.
 
----
+### 4. In real games
+- In *Strange Horticulture*, warm light on the main desk amid a shadowed, rainy shop draws attention to clues and plants. [PC Gamer — Strange Horticulture Dev Story](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/) describes its desk full of books, notes and letters and places it near the *Papers, Please* tradition. Its publisher, in [GameDiscoverCo — Inside Strange Horticulture's Design](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures), describes the mood as oddly relaxing, a rainy-day experience with a great pace.
+- *Potion Craft* centers its visual warmth on the cauldron, manuscript and mortar. [Althera Games — Potion Crafting Mechanic Design](https://altheragames.com/en/blog/potion-crafting-mechanic-design) sums up its lesson as treating crafting as a space, not a list.
+- In *Dave the Diver*, as [ArtStation — Dave the Diver Art Breakdown](https://www.artstation.com/retrostyle-games1/blog/9A23g/dave-the-diver-mixing-pixel-art-with-3d) documents, warm amber pendant lights over the prep counter set the moment of hospitality apart and show off the dishes.
 
-## 27. دورة الضوء اليومي كساعة عضوية للمزاج والوقت (Dynamic Time-of-Day Light & Mood Progression)
+### 5. In production
+In Godot, place a `PointLight2D` over the table center, with a soft radial `GradientTexture2D` on a smooth curve (no banding). Add a light `CanvasModulate` for the room (such as `#C8BEB2`) and a light `Vignette` shader tinted with a warm shadow color (`#241A16`), never pure black. Check the side shelves at the darkest corner. The player must identify every bottle and pot without effort.
 
-### 1. الجوهر البشري
-في الحياة الحقيقية، لا نعرف أن المساء قد حلّ لأننا حدّقنا في أرقام الساعة الرقمية؛ بل لأن **ضوء الغرفة يميل فجأة نحو الذهب الدافئ، وتطول الظلال، وتشتعل أول مصابيح الشارع، وتبدأ نسمة الهدوء**. حين تنجح لعبة المحاكاة في نقل هذه الدورة الضوئية العضوية إلى العالم، يتوقف اللاعب عن الشعور بضغط «عدّاد وقت رقمي يطاردني» ويدخل في إيقاع طبيعي يتنفس مع النهار: نشاط الصباح الندي، استرخاء الظهيرة، حنين الغروب الذي يهمس بجمع المحاصيل والعودة، وسكينة الليل المضاء بالفوانيس.
+### 6. Limits
+Heavy corners (`Vignette > 0.55`) bury ingredient shelves and tools, and the player sweeps the mouse around blindly. Fast candle flicker strains the eye within minutes. Keep the contrast gentle enough for long reading.
 
-### 2. التنفيذ العملي
-- صمّم دورة اليوم على **`5` محطات ضوئية متميزة** تنتقل بينها الإضاءة بسلاسة عبر تدرّجات لونية وحركة ظل حقيقية:
-  1. **الفجر:** خزامي ووردي ناعم مع ضباب صباحي خفيف وظلال طويلة باردة.
-  2. **الصباح:** ضوء ذهبي فاتح نقي يبعث على النشاط والوضوح العالي للعمل والزراعة.
-  3. **الظهيرة:** ذروة سطوع صافية وظلال قصيرة مريحة للعين.
-  4. **الساعة الذهبية (الغروب):** عنبري وبرتقالي مشبع دافئ (`28°–35°`) مع استطالة درامية للظلال؛ **خصص لها `20–25%` من طول اليوم الكامل** لأنها اللحظة الأجمل والأكثر ارتباطاً بمشاعر الحنين والعودة للبيت.
-  5. **الليل:** أزرق نيلي عميق وهادئ مع **إشعال متدرّج غير متزامن** لفوانيس الطرق ونوافذ البيوت (تتأخر كل نافذة عن الأخرى بـ`0.2–1.5s` لتبدو كأن بشراً حقيقيين يضيئون غرفهم).
-- طابق التحوّل الضوئي مع تحوّل صوتي وبيئي صامت: تغريد عصافير الصباح يخفت في المساء لصالح صرير الليل وتلاطم موج أهدأ، وتتصاعد أعمدة الدخان من مداخن البيوت مع حلول الغسق.
-- اجعل الغروب بمثابة **إنذار ناعم فطري** قبل نهاية اليوم بنحو `25%` من وقته، فينتبه اللاعب للعودة للمنزل أو الاستعداد لوردية المساء دون صفارات تنبيه متوترة.
+### 7. Taste test
+> **Ask:** When the crafting or desk screen first opens, does the eye go to the work area within half a second because of the light alone, with no tutorial arrow?
+>
+> **Reject if:** flat, equal light across the screen leaves no center of visual weight, or a narrow, harsh halo swallows the side shelves and tools in black.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** سطوع ثابت لا يتغير من السادسة صباحاً حتى الثامنة مساءً ثم قفزة مفاجئة في ثانية واحدة إلى ظلام أزرق بارد كأن أحدهم أطفأ قاطع الكهرباء عن العالم كله.
-- **حيّ ✅ (ذائقة بشرية):** أثناء إبحارك أو حصادك يبدأ الضوء بالتلوّن بذهب الغروب وتمتد ظلال الأشجار عبر الممر، ثم تلمع نافذة بيت الحدّاد تليها فوانيس الساحة واحدةً تلو الأخرى، فتتجه تلقائياً نحو باب بيتك وأنت تشعر بنعمة انتهاء يوم مثمر.
+## 29. Build home and wilderness from different shapes
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Spiritfarer**، تتحول دورة النهار والغروب والليل فوق السفينة إلى إيقاع تأملي يضبط النوم والإبحار وطقوس الأرواح، بحيث تتغير السماء وانعكاساتها فوق البحر في لوحة مستمرة التنفس. وتصف قراءة [University of Cambridge](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) هذه الدورة من الشروق والغروب وليالي النجوم التي يُشجَّع فيها اللاعب على الراحة، ويقول مخرج اللعبة في [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن موسيقاها تسند الفعل المسترخي.
-- وفي **Stardew Valley** و**A Short Hike**، يصبح التبدل العضوي من ضوء الصباح إلى دفء الغروب وتوهّج نوافذ القرية ليلاً ساعة وجدانية تغني عن التحديق المستمر في عقارب الساعة. ويقول مطور A Short Hike في [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) إنه أراد استعادة الإحساس التأملي الهادئ للاستكشاف، ويروي بارون في [Game Developer — Road to the IGF](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) أنه صنع Stardew Valley وحده.
+**Use when:** you are separating a warm village from harsh dungeons and forgotten islands.
 
-### 5. تطبيقها في الإنتاج
-في Godot، استخدم مورد `GradientTexture1D` يمثل ألوان `24` ساعة (`day_tint_gradient`) ومورد `Curve` لزاوية وطاقة `DirectionalLight` وشدّة الفوانيس (`lantern_energy_curve`). اربط إضاءة نوافذ المباني ومصابيح الطرق بمجموعة `NightLights` مع قيمة `random_delay = randf_range(0.0, 2.5)` عند اجتياز عتبة الغسق؛ هذه اللمسة البسيطة تجعل القرية تستيقظ ليلاً ككائن حي.
+### 1. Human core
+Changing the background color between home and danger is not enough. A home speaks in warm sloped roofs, polished wood, curves and alleys at human scale. A wilderness speaks in broken stone, sharp angles, lonely tall columns and unbalanced geometry. Then the first step through the village gate after a hard trip feels like coming home.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت دورة اليوم سريعة جداً (أقل من `6–8` دقائق لليوم الكامل) فستبدو الإضاءة وكأنها «تسريع فيديو متوتر» يحرم اللاعب من الاستمتاع بالغروب ويجعل الوقت مصدر قلق دائم؛ وإذا أظلم الليل إلى درجة تعيق رؤية المحاصيل والأدوات، فسيكره اللاعب العمل المسائي. وازِن طول اليوم (`12–18` دقيقة غالباً) وأبقِ الليل مقروءاً بضوء قمري لطيف وفوانيس دافئة.
+### 2. In practice
+- Separate the two on three architectural axes:
+  1. **Shape language:** home uses rounded masses, warm squares, tiled roofs and gentle arches. The wilderness uses sharp triangles, jagged rocks, deep cracks and leaning ruins.
+  2. **Materials:** warm wood, woven cloth, clay tile, trimmed grass and careful paving in the village. Damp cracked stone, rusty iron, bones, thorny roots and wet mud outside.
+  3. **Scale and framing:** intimate human proportions at home, with rooms and doors `1.5–2.2x` the hero's height. Huge, imposing voids or cramped, irregular corridors in dungeons and abandoned islands.
+- Design a clear visual threshold between the worlds (an old stone arch, a sailing dock, a lantern-lit village gate), so each departure and return is a conscious crossing.
+- Let the warmth of home spread as the player progresses (restored buildings, new squares and shops).
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أخفيت الساعة الرقمية من الشاشة، هل يعرف اللاعب بدقة إن كان الوقت صباحاً أم عصراً أم قبيل النوم بمجرد النظر إلى لون الضوء وزاوية الظل وتوهّج النوافذ؟
-> **شرط الرفض:** تبدّل ضوئي فجائي كضغط زر، أو نهار ثابت اللون يعتمد كلياً على أرقام ساعة رقمية لإخبار اللاعب أن اليوم قد انتهى.
+### 3. Dead vs alive
+- **Dead:** the village and the dungeon share the same stone tile set and the same square shapes, with gray brick recolored brown. Entering brings no dread and returning brings no relief.
+- **Alive:** the player leaves a dungeon of shattered columns, sharp rock floors and threatening old machines, crosses the stone gate, and meets Rynoka's warm roofs, cloth shop awnings and lit, paved square.
 
----
+### 4. In real games
+- *Moonlighter* contrasts harsh, dangerous dungeons behind ancient gates with warm Rynoka and Will's shop, which visibly improves as expeditions bring in resources. [Game Developer — The Moonlighter Story](https://www.gamedeveloper.com/design/launching-a-successful-indie-game-in-2018-the-i-moonlighter-i-story) describes its hero as a shopkeeper who kills monsters in the dungeons at night to stock the shop.
+- [ArtStation — Cult of the Lamb Art Style](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained) explains the gap in *Cult of the Lamb* between the lively camp and the sickly, tangled forests outside. *Spiritfarer* has a similar gap between its warm wooden ship, full of handmade detail, and the industrial or forgotten islands it sails to.
 
-## 28. تأطير طاولة الحرفة ببؤرة ضوء دافئة مركّزة (Focused Pool-of-Light Workbench Framing)
+### 5. In production
+In the art bible, make a two-column shape and material table (`Sanctuary Kit` and `Frontier Kit`). Forbid reusing the wilderness's stone tiles or jagged trees inside the village. Use a slightly wider camera in the wilderness (zoomed out `10–15%`) to show the size of the danger, and a slightly closer one at home and in the shop.
 
-### 1. الجوهر البشري
-عندما يجلس الحرفي أو الطاهي أو عالم النباتات إلى مكتبه ليؤدي عملاً دقيقاً بيديه، فإن أول ما يفعله غريزياً هو إشعال مصباح المكتب فوق ساحة عمله وتهدئة إضاءة بقية الغرفة. **بؤرة الضوء الدافئة المركّزة (Pool of Light)** تفعل الشيء نفسه لعقل اللاعب في ثانية واحدة: تجمع انتباهه المشتت في وسط الطاولة حيث الهاون أو لوح التقطيع أو النبتة الغامضة، وتُغرق الزوايا الجانبية في ظل دافئ حميمي يحميه من الضجيج ويشعره بالخصوصية والاندماج العميق (Flow State).
+### 6. Limits
+If home and wilderness look like two games with different art directors (soft cartoon here, harsh realism there), the world falls apart. Share line thickness and shading technique. Change geometry, materials, scale and temperature.
 
-### 2. التنفيذ العملي
-- وجّه إضاءة دافئة بيضاوية أو دائرية ناعمة فوق مساحة الفعل اليدوي المركزية (`55–65%` الوسطى من الإطار) بسطوع أعلى بمقدار **`+18 إلى +25%`** من حواف المشهد، بحيث تقع العين على سطح العمل فوراً دون تفكير.
-- أضف تظليلاً محيطياً دافئاً (Warm Vignette بقوة `0.25–0.38`) يُغلف الزوايا البعيدة بدرجات بني-عنبر داكن أو نيلي دافئ بدلاً من السواد الميت، كي تبقى رفوف التخزين والأدراج الجانبية مرئية ومقروءة عند الالتفات إليها.
-- اربط البؤرة الضوئية بمصدر مادي مقنع داخل المشهد (مصباح مكتب نحاسي، شمعة ذائبة، فوانيس فوق مرجل، أو ضوء شفاط مطبخ السوشي) وأضف له نبضاً ضوئياً عضوياً بالغ الرقة (تذبذب طاقة `±2–4%` بتردد بطيء `0.8–1.5Hz` يحاكي اللهب أو الدفء دون أي وميض مزعج).
-- اسمح لبؤرة الضوء بالتفاعل الخفيف مع فعل الحِرفة: توهّج برتقالي يمتد من أسفل المرجل عند الضغط على المنفاخ، أو لمعان ناعم تحت العدسة المكبّرة عند تقريبها من بتلات النبتة.
+### 7. Taste test
+> **Ask:** Shown a black-and-white wireframe or silhouette of one home building and one wilderness scene, with no color or enemies, can a viewer tell safety from danger by shape alone?
+>
+> **Reject if:** the village and the wilderness recycle the same shapes and architecture under a surface color swap.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** إضاءة استوديو مسطحة موحدة السطوع `100%` من الزاوية اليسرى العليا حتى الزاوية اليمنى السفلى، فتتساوى قيمة جدار المستودع البعيد مع قيمة العشبة التي تفحصها بين يديك ويفقد المكتب كل سحر وحميمية.
-- **حيّ ✅ (ذائقة بشرية):** مصباح مكتب دافئ يصبّ هالته العسلية فوق أوراق الموسوعة والنبتة والمكبّر في وسط الطاولة، بينما ترتاح الرفوف الخشبية البعيدة والنافذة الممطرة في ظل ناعم دافئ يحتضن تركيزك.
+## 30. Keep something moving in still scenes
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Strange Horticulture**، حوّل تركيز الإضاءة الدافئة على سطح المكتب الرئيسي وسط ظلال المتجر الممطر مساحة العمل إلى مسرح حميمي يشدّ الانتباه نحو القرائن والنباتات. ويصف [PC Gamer — Strange Horticulture Dev Story](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/) مكتبها الممتلئ بالكتب والملاحظات والرسائل، ويضعها قريباً من تقليد Papers, Please، ويصف ناشرها في [GameDiscoverCo — Inside Strange Horticulture's Design](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures) أجواءها بأنها مريحة على نحو غريب، تجربة يوم ماطر بإيقاع رائع.
-- وفي **Potion Craft** و**Dave the Diver**، يظهر الأسلوب نفسه في تأطير ساحة الحِرفة؛ حيث يركّز **Potion Craft** الدفء البصري على المرجل والمخطوطة والهاون في قلب الكادر، بينما يُضيء مطعم السوشي في **Dave the Diver** — كما يوثّق [ArtStation — Dave the Diver Art Breakdown](https://www.artstation.com/retrostyle-games1/blog/9A23g/dave-the-diver-mixing-pixel-art-with-3d) — منضدة التحضير والطبخ بأضواء معلّقة عنبرية دافئة تعزل لحظة الضيافة وتبرز جمال الأطباق. ويلخّص تحليل [Althera Games — Potion Crafting Mechanic Design](https://altheragames.com/en/blog/potion-crafting-mechanic-design) درس Potion Craft بأن تُعامَل الحِرفة مساحةً لا قائمة.
+**Use when:** you are bringing static scenes to life with small, continuous motion.
 
-### 5. تطبيقها في الإنتاج
-في Godot، ضع عقدة `PointLight2D` (بملمس تدرج شعاعي ناعم `GradientTexture2D` مضبوط على منحنى سلس بلا حواف متدرجة Banding) فوق مركز الطاولة مع `CanvasModulate` خفيف للغرفة (`#C8BEB2` مثلاً)، وزاوجها مع شادر `Vignette` خفيف ملون بلون ظل دافئ (`#241A16`) لا أسود خالص. اختبر وضوح الرفوف الجانبية في أظلم نقطة بالزوايا للتأكد أن اللاعب يميّز كل قارورة وأصيص دون عناء.
+### 1. Human core
+In dialogue and shop games the player spends hours in front of the same counter, desk or ship. If the background is a frozen JPEG, the scene dies within two minutes. A thread of steam, a raindrop on the glass or a sleeping cat's twitching ear suggests the place goes on when nobody touches the keyboard.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أغلقت الزوايا بتعتيم مبالغ فيه (`Vignette > 0.55`) فستختفي رفوف المكونات الجانبية وأدوات الطاولة داخل سواد ثقيل يضطر اللاعب لتحريك الفأرة كالأعمى، كما أن ارتعاش الشمعة السريع يسبّب صداعاً بصرياً خلال دقائق. اجعل التباين بين البؤرة والزوايا حانياً ومريحاً للقراءة الطويلة.
+### 2. In practice
+- Put `3–5` independent ambient micro-loops in every still or slow scene, with durations that do not line up (such as `3.7s`, `6.4s`, `11.3s`, `23.0s`), so they never repeat in sync.
+- Vary the motion across three layers:
+  - **Near:** slow steam (`8–14px/s`) over cups or a cauldron, a slight sway of a leaf or hanging lamp (`±1.5°`), the slow breath or blink of a sleeping pet.
+  - **Middle:** raindrops on glass, a gentle flicker on a radio or coffee machine, dust floating in a sunbeam.
+  - **Far and rare:** a silhouette with an umbrella passing the window every `18–35` seconds, a seabird crossing the horizon, a distant lighthouse flash.
+- Ambient speed and contrast must not exceed `20%` of the energy of the main action or the speaking character's expressions.
+- Give portraits a breathing cycle and irregular blinks (every `3–6` seconds or so).
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند فتح شاشة الحِرفة أو المكتب لأول مرة، هل تنسحب عين اللاعب تلقائياً إلى قلب مساحة العمل خلال نصف ثانية دون أي سهم تعليمي بفضل توزيع الضوء وحده؟
-> **شرط الرفض:** إضاءة مسطحة متساوية السطوع في كامل الشاشة تفتقد أي مركز ثقل بصري، أو هالة ضوء ضيقة وقاسية تبتلع الرفوف والأدوات الجانبية في ظلام أسود.
+### 3. Dead vs alive
+- **Dead:** a detailed café background with no motion. The hot cup has no steam, the rain is painted lines, and characters never blink. Or fast, loud background motion competes with the dialogue.
+- **Alive:** during a late-night confession, steam rises from the latte and one slow drop slides down the window. A distant car sweeps faint light across the wall for a second.
 
----
+### 4. In real games
+- In *Coffee Talk* and *VA-11 Hall-A*, small pixel motions (steady rain, coffee steam, blinking characters, drink machine indicators) keep static dialogue scenes alive. The Toge Productions team says in [80.lv — Coffee Talk Sequel Postmortem](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk) that warmth and relatable stories are among the design pillars of the series.
+- In *Spiritfarer* and *Strange Horticulture*, small details (rippling sea, gulls and clouds; window rain, leaves and Hellebore the cat) make waiting pleasant. The Donkin brothers say in [PC Gamer — Strange Horticulture Dev Story](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/) that the cat became the glue that held everything together. *Spiritfarer*'s director describes its music in [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) as supporting the relaxed action at times.
 
-## 29. التباين المعماري بين الموطن الآمن والبرية الخطرة (Safe-Haven vs. Frontier Architectural Contrast)
+### 5. In production
+In Godot, skip hand-animating every plume and leaf. Write a simple `WindSway` shader with `sin(TIME * speed + phase)` for leaves and lamps. Use a light `GPUParticles2D` for steam and dust (`amount = 8..16`), a random timer (`randf_range(3.2, 6.8)`) for blinks, and a slower one (`randf_range(18.0, 35.0)`) for passersby. This takes under an hour of work and costs almost no performance.
 
-### 1. الجوهر البشري
-في الألعاب التي تمزج بين غارات الاستكشاف وبناء الموطن، لا يكفي أن يتغير لون الخلفية وحده بين المكانين؛ بل يجب أن **تحكي العمارة نفسها قصتَي عالمين متناقضين**. الموطن الآمن يُبنى بلغة الاحتضان الإنساني: سقوف دافئة مائلة، أخشاب مصقولة، خطوط منحنية، وأزقة منظمة بمقياس بشري حميمي؛ أما البرية أو الدهليز فيحكي لغة الاغتراب والخطر: أحجار متكسرة، زوايا حادة، أعمدة شاهقة موحشة، وهندسة غير متوازنة. هذا التباين المعماري هو الذي يجعل أول خطوة تخطوها داخل بوابة القرية بعد رحلة شاقة تبعث فيك ارتياحاً عميقاً وكأنك عدتَ فعلاً إلى بيتك.
+### 6. Limits
+If everything in the background moves at once, widely and fast, or the passerby appears exactly every 3 seconds, the illusion breaks and the player gets distracted or dizzy. Keep ambient life rare, slow and out of sync.
 
-### 2. التنفيذ العملي
-- افصل بين الموطن والبرية بوعي عبر **ثلاثة محاور معمارية متكاملة**:
-  1. **لغة الأشكال (Shape Language):** الموطن يعتمد الكتل المستديرة والمربعات الدافئة والأسقف القرميدية والأقواس اللطيفة؛ البرية تعتمد المثلثات الحادة، الصخور المسنّنة، الشقوق العميقة، والأنقاض المائلة.
-  2. **المواد والملامس (Material Contrast):** خشب دافئ، قماش منسوج، قرميد طيني، عشب مقصوص، وحجارة مرصوفة بعناية في القرية مقابل حجر رطب متشقق، حديد صدئ، عظام، جذور شائكة، وطين مبلل في الخارج.
-  3. **المقياس المكاني (Scale & Framing):** نسب إنسانية حميمية في الموطن (غرف وأبواب بارتفاع `1.5–2.2x` من قامة البطل تبعث على الاحتواء) مقابل فراغات ضخمة مهيبة أو ممرات خانقة غير منتظمة في الدهاليز والجزر المهجورة.
-- صمّم **بوابة عتبة بصرية واضحة (Threshold Architecture)** بين العالمين — قوس حجري عتيق، رصيف إبحار، أو بوابة قرية مضاءة بفوانيس — لتصنع لحظة عبور شعورية واعية في كل خروج وعودة.
-- اسمح لدفء الموطن بالتمدد التدريجي مع تقدم اللاعب (ترميم مبانٍ مهجورة، فتح ساحات وحوانيت جديدة) ليشعر بأن الحضارة والأمان ينتصران بفضل جهده.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بناء القرية والدهليز من مجموعة البلاطات الحجرية نفسها والأشكال المربعة نفسها مع تغيير لون الطوب من رمادي إلى بني فقط؛ فلا تشعر بأي رهبة حين تدخل الدهليز ولا بأي طمأنينة حين تعود إلى القرية.
-- **حيّ ✅ (ذائقة بشرية):** تخرج من دهليز مليء بأعمدة أثرية مهشّمة وأرضيات صخرية حادة وآلات قديمة مهدّدة، فتجتاز البوابة الحجرية لتستقبلك قرية رينوكا بسقوفها الدافئة ومظلات متاجرها القماشية وساحتها المرصوفة المضيئة.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Moonlighter**، يبرز التضاد البنائي المحوري بين دهاليز البوابات الأثرية الخطرة والقاسية وبين دفء قرية رينوكا ومتجر ويل الذي ينتعش معمارياً كلما ضخت رحلاتك موارد جديدة فيه. وبطلها، كما يصفها [Game Developer — The Moonlighter Story](https://www.gamedeveloper.com/design/launching-a-successful-indie-game-in-2018-the-i-moonlighter-i-story)، صاحب متجر يقتل الوحوش في الدهاليز ليلاً ليجلب بضاعة متجره.
-- وفي **Cult of the Lamb** و**Spiritfarer**، يشرح [ArtStation — Cult of the Lamb Art Style](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained) الفجوة الهندسية الصارخة بين حيوية المعسكر أو السفينة الدافئة المصنوعة بأخشاب وتفاصيل يدوية حميمة، وبين الغابات المريضة المتشابكة أو الجزر الصناعية والمنسية التي تبحر نحوها في الخارج.
-
-### 5. تطبيقها في الإنتاج
-أنشئ في دليل الفن (Art Bible) جدول «لغة الأشكال والمواد» من عمودين منفصلين (`Sanctuary Kit` و`Frontier Kit`) وامنع إعادة استخدام قطع التبليط الحجرية أو الأشجار المسننة للبرية داخل القرية. استخدم كاميرا أوسع قليلاً (Zoom Out بمقدار `10–15%`) في البرية لإبراز ضخامة الخطر والمجهول، وأقرب قليلاً وأكثر احتواءً داخل الموطن والمتجر لتضخيم الشعور بالحميمية.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا بالغت في الفصل الأسلوبي لدرجة أن يبدو الموطن والبرية وكأنهما من لعبتين مختلفتين لا يجمعهما مخرج فني واحد (مثلاً كرتون ناعم هنا وواقعية قاسية هناك)، سينكسر تماسك العالم. يجب أن يشترك العالمَان في سمك الخطوط وتقنية التظليل، ويختلفا في **الهندسة والمواد والمقياس والحرارة**.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو عُرضت رسوم خطوط أولية بالأبيض والأسود (Wireframe / Silhouettes) لمبنى من موطنك ولمشهد من بريتك دون ألوان ولا أعداء، هل يميّز المشاهد فوراً أيهما مكان الأمان وأيهما مكان الخطر من هندسة الأشكال وحدها؟
-> **شرط الرفض:** إعادة تدوير الأشكال والعمارة نفسها بين القرية والبرية مع تبديل طلاء لوني سطحي فقط لا يصنع شعوراً حقيقياً بالعودة إلى البيت.
-
----
-
-## 30. حياة الخلفيات الصامتة عبر الحركات المحيطية الرقيقة (Ambient Background Micro-Life)
-
-### 1. الجوهر البشري
-في ألعاب القصة والحوار وإدارة المتاجر، يقضي اللاعب ساعات طويلة أمام المشهد نفسه: منضدة مقهى، مكتب نباتات، سفينة تبحر، أو صالة حانة. إذا بقيت الخلفية ساكنة تماماً كصورة JPEG ميتة، تذبل الروح من الإطار خلال دقيقتين ويشعر اللاعب أنه يقرأ نصاً فوق لوحة جامدة. أما حين تتنفس الخلفية بحركات صامتة بالغة الرقة — خيط بخار يتلوّى من كوب، قطرة مطر تنساب على الزجاج، رمشة قطة نائمة واهتزاز أذنها، وموجة بحر تلمع وتخفت — يستقر في وجدان اللاعب شعور سحري بأن **هذا العالم مستمر في الحياة حتى لو رفع يديه عن لوحة المفاتيح**.
-
-### 2. التنفيذ العملي
-- ازرع في كل مشهد ثابت أو بطيء الإيقاع **`3–5` دورات حركة محيطية مستقلة (Ambient Micro-Loops)** بمدد زمنية غير متزامنة تشبه الأعداد الأولية (مثلاً `3.7s`، `6.4s`، `11.3s`، `23.0s`) كي لا يلتقط دماغ اللاعب أبداً تكراراً آلياً متزامناً.
-- نوّع مستويات الحركة المحيطية بين ثلاث طبقات:
-  - **قريبة وحميمة:** بخار صاعد بطيء (`8–14px/s`) فوق الأكواب أو المرجل، تمايل خفيف جداً لورقة نبتة أو مصباح معلّق (`±1.5°`)، وتنفّس بطيء أو رمشة عين لحيوان أليف نائم.
-  - **متوسطة:** قطرات مطر على الزجاج، وميض لطيف لشاشة راديو أو ماكينة قهوة، غبار ضوئي يسبح في حزمة الشمس.
-  - **بعيدة ونادرة:** ظل عابر بمظلة يمرّ خلف النافذة كل `18–35` ثانية، طائر بحر يعبر الأفق البعيد، أو وميض منارة نائية.
-- التزم بقاعدة **الهمس الحركي**: يجب ألا تتجاوز سرعة وتباين الحركات المحيطية `20%` من حيوية الفعل الرئيسي أو حركة تعابير الشخصية المتحدثة، حتى تتنفس الخلفية دون أن تسرق عين القارئ من السطر الحواري.
-- أوقف الإطارات الساكنة الجامدة على الشخصيات أيضاً عبر دورة تنفّس ورمشة عين غير منتظمة (`كل 3–6 ثوانٍ`) تمنح البورتريه حياة دافئة.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** خلفية مقهى عالية التفاصيل لكنها مجمّدة تماماً بلا ذرة حركة — كوب ساخن بلا بخار، مطر مرسوم كخطوط جامدة لا تهطل، وشخصيات تحدّق بعينين مفتوحتين بلا رمشة كدمى شمعية؛ أو العكس بحركات خلفية سريعة وصارخة تشتّت الانتباه عن الحوار.
-- **حيّ ✅ (ذائقة بشرية):** أثناء قراءتك لاعتراف مؤثر في منتصف الليل، يتصاعد البخار الهادئ من كوب اللاتيه، وتنزلق قطرة مطر بطيئة على زجاج النافذة، ويمرّ طيف سيارة بعيدة يمسح الجدار بضوء خافت لثانية ثم يعود السكون؛ فتحسّ أن اللحظة حقيقية مئة بالمئة.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Coffee Talk** و**VA-11 Hall-A**، تبثّ الحركات البيكسلية الرقيقة — هطول المطر المستمر، بخار القهوة، رمشات الشخصيات، ومؤشرات آلة المشروبات — نبضاً دافئاً في مشاهد ثابتة يغلب عليها الحوار. ويقول فريق Toge Productions في [80.lv — Coffee Talk Sequel Postmortem](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk) إن الدفء والقصص القريبة من الناس من ركائز تصميم السلسلة.
-- وفي **Spiritfarer** و**Strange Horticulture**، تؤدي التفاصيل المحيطية الصغيرة (تموّج البحر وحركة النوارس والغيم على السفينة، ومطر النافذة وحركات القطة هيليبور وأوراق النباتات على المكتب) في جعل الانتظار والتأمل متعة مستقلة بحد ذاتها. ويروي الأخوان Donkin في [PC Gamer — Strange Horticulture Dev Story](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/) أن القطة صارت الغراء الذي جمع كل شيء، ويصف مخرج Spiritfarer في [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) موسيقاها بأنها تسند الفعل المسترخي حيناً.
-
-### 5. تطبيقها في الإنتاج
-في Godot، لا تستهلك وقت رسامي الأنيميشن في تحريك كل بخار ونبتة يدوياً إطاراً بإطار؛ أنشئ شادر `WindSway` بسيطاً بدالة `sin(TIME * speed + phase)` لأوراق النباتات والمصابيح، وعقدة `GPUParticles2D` خفيفة لبخار الكوب والغبار الضوئي (`amount = 8..16`)، ومؤقتاً عشوائياً (`randf_range(3.2, 6.8)`) لرمشة العين ومرور العابرين خلف النافذة. بهذه الأدوات الأربع تحوّل أي خلفية ساكنة إلى لوحة حية في أقل من ساعة عمل وبكلفة أداء شبه صفرية.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحرّك كل شيء في الخلفية في آنٍ واحد بحركات واسعة وسريعة، أو تكرر ظهور «العابر خلف النافذة» كل 3 ثوانٍ بالضبط، ينكشف الوهم فوراً ويصاب اللاعب بالتشتت البصري والدوار. السرّ في الحياة المحيطية هو **الندرة، البطء، وعدم التزامن**.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا رفعت يديك عن الفأرة ولوحة المفاتيح وراقبت المشهد الصامت لمدة 15 ثانية كاملة، هل تشعر أن المكان يتنفس بحياة دافئة وطبيعية دون أن تلاحظ تكراراً آلياً مزعجاً؟
-> **شرط الرفض:** مشهد مجمّد كصورة ثابتة لا يتحرك فيه بخار ولا مطر ولا ضوء، أو خلفية مضطربة الحركات تسرق العين عن وجوه الشخصيات ونص الحوار.
+### 7. Taste test
+> **Ask:** Take your hands off the mouse and keyboard and watch the silent scene for 15 seconds. Does the place feel naturally alive, with no annoying mechanical repeat?
+>
+> **Reject if:** the scene is frozen, with no moving steam, rain or light, or a restless background pulls the eye from faces and dialogue.

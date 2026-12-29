@@ -1,1009 +1,1037 @@
-# ذائقة اللعبة وطرق اللعب (Gameplay, Core Loop & Game Feel) — تحقيق واستنتاج / ألعاب مكتب نوار
-
-> **ملاحظة تحريرية للوكيل والمطوّر:** هذا الملف ليس كتاب نظرية تصميم، بل ميزان حرفة يومي لمن يصنع لعبة تحقيق نوار أو استنتاج مكتبي. قبل كتابة كود أي شاشة تحقيق أو لغز أو استجواب، التقط من الفهرس الذوائق المرتبطة بمشهدك، وطبّق قواعد «التنفيذ العملي» بحذافيرها. إذا سقط تصميمك في «شرط الرفض» داخل أي ذائقة، أوقِف التنفيذ وأصلِح البنية فوراً — الجمال الشكلي لا ينقذ لغزاً ميتاً.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-|---:|---|---|---|
-| 01 | متعة ملامسة الورق والختم كفعل حسي مستقل | Tactile Paper & Stamp Physicality | عند بناء النموذج الأولي لسطح المكتب والوثائق قبل كتابة سطر قصة واحد |
-| 02 | اللاعب يحل اللغز برأسه لا عبر «رؤية المحقق» المضيئة | Player-Owned Deduction Over Detective Vision | عند تصميم مسرح الجريمة وأدوات الفحص لمنع البطل من التفكير نيابة عن اللاعب |
-| 03 | التحقق بالدفعات الثلاثية لمنع التخمين الأعمى | Batch Validation to Defeat Brute-Force Guessing | عند برمجة نظام تأكيد الهويات أو الجناة أو شجرة العلاقات |
-| 04 | قوالب ملء الفراغات اللغوية لتحويل النظرية إلى ميكانيك | Fill-in-the-Blank Syntax Deduction | عند تحويل فرضية اللاعب الذهنية إلى واجهة إجابة تقيس فهمه السببي |
-| 05 | فصل طور الاستكشاف الهادئ عن طور التفكير والتركيب | Dual-Mode Split: Exploring vs. Thinking | عند تشتّت اللاعب بين البحث داخل المشهد وترتيب استنتاجاته في آن واحد |
-| 06 | التصميم العكسي للقضية من الحقيقة الكاملة نحو الشظايا | Reverse-Engineered Mystery Architecture | عند تخطيط هيكل أي قضية جديدة قبل رسم الغرف أو كتابة الشهادات |
-| 07 | استثمار فضول البحث المتشعب عبر أرشيف وقواعد بيانات حرة | Freeform Database & Rabbit-Hole Inquiry | عند تصميم أرشيف شرطة أو متصفح قديم أو قاعدة تسجيلات غير خطية |
-| 08 | العمل هو اختيار بين أدلة متناقضة لا تمشيط ميكانيكي للنصوص | Curated Contradiction Selection Over Text Hunting | عند تحويل قراءة التقارير والمقالات من «مسح آلي» إلى قرارات حرجة |
-| 09 | الفشل المتقدم: تسليم الملف الخطأ يكمل القصة ولا يعيد المشهد | Failing Forward Without Retry Loops | عند تصميم لحظة تسليم تقرير الاتهام أو إغلاق القضية وتبعات الخطأ |
-| 10 | الإيصال الفوري للخطأ مع الأثر المتأخر في الصحيفة | Immediate Citation + Delayed Headline Consequence | عند ربط أخطاء اللاعب اللحظية على المكتب بعواقب سردية وأخلاقية مؤجّلة |
-| 11 | تصعيد شرط واحد جديد في كل يوم أو قضية | Single New Rule Escalation Per Case | عند تصميم منحنى الصعوبة عبر الأيام أو الفصول لكسر الرتابة المكتبية |
-| 12 | ساعة ضغط تُستنزف بالأفعال لا بوقت القراءة | Action-Bound Pressure Clock Over Reading Timers | عند الرغبة في خلق توتر زمني داخل تحقيق نصي دون خنق القراءة |
-| 13 | السكوت والتأني كخيار تكتيكي فعّال داخل المواجهة | Strategic Silence & Waiting as an Active Move | عند تصميم استجوابات نفسية يكون فيها الصمت والمراقبة سلاحاً فعلياً |
-| 14 | تسقيف الأدلة النشطة بحد أقصى للذاكرة العاملة | Working-Memory Cap on Active Evidence | عند ضبط حجم حقيبة الأدلة أو ملفات الطاولة في المواجهة الواحدة |
-| 15 | حلقة الضغط ثم المواجهة لكشف التصدع المنطقي | Press-and-Present Contradiction Loop | عند تصميم شاشات الاستجواب وكسر ذرائع الشهود الكاذبين |
-| 16 | الاستنتاج العكسي: هندسة الكذبة وحماية الذريعة كمجرم | Reverse-Mystery Alibi Engineering | عند قلب صيغة التحقيق وجعل اللاعب يدبّر الجريمة ويخفي آثارها |
-| 17 | تعدد المسارات الجهازية للوصول إلى الدليل في عالم محاكى | Systemic Multi-Path Evidence Acquisition | عند تصميم تحقيق شبه مفتوح أو مدينة محاكاة تسمح بحلول ناشئة |
-| 18 | التغذية الراجعة الجزئية بدلاً من الرفض الثنائي القاسي | Partial Correctness Feedback Over Binary Rejection | عند معالجة إحباط اللاعب حين يقترب من الحل الصحيح بفارق طفيف |
-| 19 | ضبط «سقف التعقيد» قبل تحول الاستنتاج إلى عمل كتابي ممل | Respecting the Roof of Complexity | عند توسّع القضية أو الـ DLC وزيادة عدد الشخصيات والأوراق المتداخلة |
-| 20 | تقاطع البيانات العرضي كشرط للاستنتاج لا الدليل اليتيم | Multi-Source Cross-Referencing Triangulation | عند تصميم استنتاجات عالية القيمة تجمع بين الصوت والصورة والوثيقة |
-| 21 | احتكاك الفوضى المكتبية كأداة لرفع التوتر الميكانيكي | Desk Clutter Friction as Difficulty Pacing | عند تصميم مساحة المكتب وتوزيع الأدوات واللوائح كعنصر صعوبة حسي |
-| 22 | الإخفاق الوظيفي كمصدر متعة واكتشاف لا عقوبة إغلاق | Failing Upwards Into Richer Outcomes | عند كتابة نتائج فشل اختبارات المهارة أو الحوار حتى لا يدمن اللاعب الحفظ |
-| 23 | تقييد الوقت اليومي لإجبار اللاعب على التضحية بخيوط التحقيق | Scarce Time-Slot Investigation Trade-offs | عند تصميم بنية يوم تحقيق تمنع استنفاد كل المشتبهين في دورة واحدة |
-| 24 | طريقة أداء الوظيفة هي قرار اللاعب بلا قوائم اختيارات | Action-as-Choice Without Dialogue Menus | عند تحويل القرارات الأخلاقية من أزرار نصية مبتذلة إلى فعل ميكانيكي صامت |
-| 25 | حذف التنقل الفارغ والقطع المباشر بين بؤر التحقيق | Eliminating Dead-Walk Transitions Between Leads | عند تقييم إيقاع التنقل بين مسارح الجريمة والمكتب والمشتبهين |
-| 26 | نظام التلميح المتدرج الذي يوجّه العين دون حرق الإجابة | Tiered Nudge Hints That Preserve the Eureka Moment | عند بناء نظام مساعدة ينقذ العالقين دون سرقة لذة الاستنتاج الشخصي |
-| 27 | إعادة توظيف الأدوات المألوفة في الذروة بدل إدخال ميكانيك جديد | Mastery Climax Using Existing Desk Tools | عند تصميم القضية الختامية أو المشهد الأخير في اللعبة |
-| 28 | التمييز الصارم في الاختبار بين عجز الفهم وغموض البداية | Playtesting for Start-Clarity vs. Puzzle Difficulty | عند قراءة ملاحظات المختبرين وفصل اللغز الذكي عن التصميم المشوّش |
-| 29 | قاعدة اللغز المستقر: حقيقة مادية لا تتغير بالصدفة العشوائية | Immutable Physical Evidence Consistency | عند دمج التوليد الإجرائي أو المحاكاة الحية في بناء الجرائم والأدلة |
-| 30 | الاختبار الميداني المبكر لكسر «انحياز المؤلف» في الربط المنطقي | Breaking Author Bias Through Blind Logic Playtests | عند التحقق من عدالة كل سلسلة استنتاجية قبل اعتماد القضية نهائياً |
-
----
-
-## 01. متعة ملامسة الورق والختم كفعل حسي مستقل (Tactile Paper & Stamp Physicality)
-
-### 1. الجوهر البشري
-في ألعاب المكتب النوار، الورق ليس وعاءً للنص؛ إنه جسد اللعبة نفسه. عندما يلتقط الإنسان جواز سفر أو ملفاً سرياً بيده، ينشأ رابط حسي مباشر بين حركة المعصم وثقل القرار — تماماً كما يشعر السائق بمقود السيارة قبل أن يعرف وجهته. إذا لم تكن عملية سحب الورقة وقلبها وضرب الختم فوقها لذيذة في ذاتها من دون حرف واحد من القصة، فالقصة مهما عَظُمت ستظل معلّقة فوق جدول بيانات بارد.
-
-### 2. التنفيذ العملي
-- اختبر «صندوق رمل المكتب» في أول 48 ساعة من التطوير: طاولة فارغة، ثلاث أوراق بأحجام مختلفة، وختمان — بلا قصة ولا نقاط ولا مؤقّت. إذا لم تستمتع بترتيبها ثلاث دقائق متواصلة، أعد ضبط الفيزياء والصوت قبل أي خطوة أخرى.
-- اربط كل ورقة بوزن وحركة مادية مميزة: إزاحة ملموسة عند الرفع (`4–8px` للأعلى مع ظلّ يتوسع تدريجياً خلال `60ms`)، دوران خفيف من `-2°` إلى `+2°` حسب سرعة السحب، واصطدام ناعم بحواف الطاولة بدل التصاقها رقمياً بالبكسل.
-- امنح الختم ثلاث مراحل حسّية منفصلة خلال `120–160ms`: سحب المقبض من حامله بصوت انزلاق معدني، الهبوط الثقيل بـ «ضربة ارتطام» (`Thud`) مع هزة دقيقة للمكتب (`1–2px` لـ `50ms`)، ثم بقاء أثر حبر رطب لا يختفي أبداً على الصفحة.
-- فرّق صوتياً بين الخامات: حفيف الورق الرخيص الرقيق، طقطقة البطاقة المقوّاة، خشخشة ملف الكرتون، وصرير درج المكتب — مع تنويع طبقة الصوت (`Pitch Randomization ±6%`) حتى لا تشعر الأذن بالتكرار الآلي.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نافذة `Modal Popup` تعرض صورة جواز ثابتة على اليمين، وزراً أزرق مسطحاً على اليسار مكتوباً عليه «موافقة» وآخر أحمر «رفض»، يختفي المستند بلمح البصر بمجرد النقر.
-- **حيّ ✅ (ذائقة بشرية):** تسحب الجواز بيدك إلى وسط الطاولة، تفتح صفحاته بالانزلاق، تضع تصريح الدخول بجانبه للمقارنة بالعين، تسحب شريط الختم الثقيل، وتغرس الختم الأخضر أو الأحمر فوق الصفحة المخصّصة بالذات قبل أن تعيد تسليمه للوافد عبر الفتحة.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في [سجل تطوير Papers, Please الأول (TIGSource)](https://dukope.com/devlogs/papers-please/tig-00/)، اعترف لوكاس بوب أن النسخة الأولى ذات المستندات القابلة للنقر بدت «بلا حياة» بعض الشيء، فاستبدلها بسحب المستندات وإفلاتها باليد على المكتب، فصارت أشبه بتقليب كومة أوراق حقيقية.
-- ارتطام الختم وتكديس الجوازات وسحبها يدوياً هو ما يجعل العمل البيروقراطي القاتم تجربة جسدية لا تُنسى بدل محاكي نماذج ممل. وبعد عشر سنوات قال لوكاس بوب في [ملف Game Informer عن Papers, Please](https://www.gameinformer.com/2024/01/02/papers-please-10-years-later) إن الفكرة استُلهمت في معظمها من الجانب الميكانيكي: مجرد تحريك الأوراق كان ممتعاً له فبنى عليه.
-
-### 5. تطبيقها في الإنتاج
-- في Godot، ابنِ مشهداً مستقلاً `DeskDocument.tscn` يعتمد على `Control` أو `Node2D` مع إدارة `z_index` ديناميكية (رفع آخر ورقة ممسوكة إلى المقدمة)، ومكوّن `DocumentFoley` يختار عشوائياً من 4–6 عينات صوتية قصيرة (`80–180ms`) لكل خامة.
-- ارسم أثر الحبر فعلياً على `SubViewport` أو كطبقة `Sprite2D` مرتبطة بموضع الضربة على المستند، بحيث يرى اللاعب ختمه المائل أو المتعجّل باقياً على الورقة عندما يسلمها.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الملمس المادي خادم للانتباه لا عدو له. إذا أجبرت اللاعب على سحب عشر أوراق ببطء شديد عبر شاشة عريضة في كل دقيقة، أو أضفت فيزياء انزلاق عشوائية ترمي الورقة خارج المكتب وتضيعها، فسيتحول الإحساس المادي إلى تعذيب حركي يُنفّر اللاعب خلال ربع ساعة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أطفأنا القصة وكل النصوص المكتوبة على الأوراق، هل يظل سحب المستندات وتقليبها وختمها ممتعاً حسياً لمدة دقيقتين متواصلتين؟
-> **شرط الرفض:** إذا استبدلت اللعبة حركة اليد والختم بأزرار واجهة مسطحة «قبول / رفض»، أو اختفت الوثائق بـ `Fade` رقمي بلا وزن أو صوت خامة أو أثر حبر، فالمكتب ميت ويُعاد بناؤه من الصفر.
-
----
-
-## 02. اللاعب يحل اللغز برأسه لا عبر «رؤية المحقق» المضيئة (Player-Owned Deduction Over Detective Vision)
+# Noir detective: gameplay
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Make paper and stamps fun without a story](#01-make-paper-and-stamps-fun-without-a-story) | You are building the first desk and document prototype, before a single line of story exists. |
+| 02 | [Leave the deduction to the player](#02-leave-the-deduction-to-the-player) | You are designing a crime scene and its inspection tools, and the hero must not think on the player's behalf. |
+| 03 | [Confirm answers in batches of three](#03-confirm-answers-in-batches-of-three) | You are coding how identities, culprits, or a family tree get confirmed. |
+| 04 | [Make the player complete a causal sentence](#04-make-the-player-complete-a-causal-sentence) | You are turning the player's theory into an answer screen that measures whether they understand cause and effect. |
+| 05 | [Separate searching from thinking](#05-separate-searching-from-thinking) | The player is torn between searching the scene and arranging deductions at the same time. |
+| 06 | [Write the full truth first, then break it](#06-write-the-full-truth-first-then-break-it) | You are planning the structure of a new case, before any room is drawn or testimony written. |
+| 07 | [Let players search the archive by curiosity](#07-let-players-search-the-archive-by-curiosity) | You are designing a police archive, an old web browser, or a non-linear database of recordings. |
+| 08 | [Make evidence a choice between contradictions](#08-make-evidence-a-choice-between-contradictions) | Reading reports and articles has become a sweep of the page and you want it to be a decision. |
+| 09 | [Let a wrong verdict carry the story forward](#09-let-a-wrong-verdict-carry-the-story-forward) | You are designing the moment the player submits an accusation or closes a case, and what follows a mistake. |
+| 10 | [Cite the error now, print the consequence tomorrow](#10-cite-the-error-now-print-the-consequence-tomorrow) | You are linking the player's desk mistakes to delayed narrative and moral consequences. |
+| 11 | [Change one rule per day](#11-change-one-rule-per-day) | You are designing the difficulty curve across days or chapters and desk work is going stale. |
+| 12 | [Charge time for actions, never for reading](#12-charge-time-for-actions-never-for-reading) | You want time pressure in a text-heavy investigation without choking the reading. |
+| 13 | [Make silence a move in interrogation](#13-make-silence-a-move-in-interrogation) | You are designing psychological interrogations where silence and watching should be a weapon. |
+| 14 | [Cap the active evidence at what memory holds](#14-cap-the-active-evidence-at-what-memory-holds) | You are setting the size of the evidence bag or the desk files for one confrontation. |
+| 15 | [Press the witness, then present the proof](#15-press-the-witness-then-present-the-proof) | You are designing interrogation screens where the player breaks a lying witness's alibi. |
+| 16 | [Let the player build the lie](#16-let-the-player-build-the-lie) | You are flipping the detective formula so the player commits the crime and hides the traces. |
+| 17 | [Give every vital fact three routes](#17-give-every-vital-fact-three-routes) | You are designing a semi-open investigation or a simulated city that allows emergent solutions. |
+| 18 | [Tell the player when they are close](#18-tell-the-player-when-they-are-close) | Players get frustrated because they are a hair away from the right solution. |
+| 19 | [Stop before deduction becomes bookkeeping](#19-stop-before-deduction-becomes-bookkeeping) | A case or DLC is growing and its characters and papers are multiplying. |
+| 20 | [Require two or three sources per deduction](#20-require-two-or-three-sources-per-deduction) | You are designing high-value deductions that combine sound, image, and document. |
+| 21 | [Let the desk get crowded](#21-let-the-desk-get-crowded) | You are laying out the desk, its tools, and its rulebooks, and want the space itself to carry difficulty. |
+| 22 | [Make failed checks worth playing](#22-make-failed-checks-worth-playing) | You are writing the results of failed skill or dialogue checks and do not want players addicted to reloading. |
+| 23 | [Give each day too few time slots](#23-give-each-day-too-few-time-slots) | You are structuring an investigation day so that one run cannot exhaust every suspect. |
+| 24 | [Put moral choices in the tools](#24-put-moral-choices-in-the-tools) | You are turning moral decisions from text buttons into a silent mechanical act. |
+| 25 | [Cut straight from lead to lead](#25-cut-straight-from-lead-to-lead) | You are judging the pace of movement between crime scenes, the desk, and suspects. |
+| 26 | [Offer hints in three steps](#26-offer-hints-in-three-steps) | You are building a help system that rescues stuck players without taking the deduction from them. |
+| 27 | [End the game with its first tool](#27-end-the-game-with-its-first-tool) | You are designing the final case or the last scene of the game. |
+| 28 | [Separate a hard puzzle from an unclear start](#28-separate-a-hard-puzzle-from-an-unclear-start) | You are reading tester feedback and need to tell a smart puzzle from a confusing design. |
+| 29 | [Freeze the facts of a generated crime](#29-freeze-the-facts-of-a-generated-crime) | You are mixing procedural generation or live simulation into crimes and evidence. |
+| 30 | [Test the logic on strangers before the art](#30-test-the-logic-on-strangers-before-the-art) | You are checking that every chain of deduction is fair before you approve a case for good. |
+
+## 01. Make paper and stamps fun without a story
+
+**Use when:** you are building the first desk and document prototype, before a single line of story exists.
+
+### 1. Human core
+Picking up a passport ties a wrist movement to the weight of a decision, the way a driver feels the wheel before knowing the route. If handling the paper gives no pleasure with the words removed, the story ends up sitting on a spreadsheet.
+
+### 2. In practice
+- Build a desk sandbox in the first 48 hours: an empty table, three sheets of different sizes, two stamps. No story, score, or timer. If tidying it for three minutes straight is not enjoyable, retune physics and sound before anything else.
+- Give every sheet weight. Lift it `4–8px` with a shadow that widens over `60ms`, rotate it between `-2°` and `+2°` depending on drag speed, and let it bump softly against the table edge instead of snapping to a pixel.
+- Give the stamp three separate stages within `120–160ms`: the handle leaves its holder with a metallic slide, the stamp lands with a `Thud` and a tiny desk shake (`1–2px` for `50ms`), and a wet ink mark stays on the page for good.
+- Give each material its own sound: rustling thin paper, snapping card, a rattling cardboard folder, a squeaking drawer. Add `Pitch Randomization ±6%` so the ear does not catch the loop.
+
+### 3. Dead vs alive
+- **Dead:** a `Modal Popup` with a static passport picture and two flat buttons, a blue "Approve" and a red "Deny". One click and the document vanishes.
+- **Alive:** you drag the passport to the middle of the table, slide it open, and lay the entry permit beside it to compare. You pull out the heavy stamp bar, press green or red onto the visa page, and push the passport back through the slot.
+
+### 4. In real games
+- In the [first Papers, Please devlog (TIGSource)](https://dukope.com/devlogs/papers-please/tig-00/), Lucas Pope admits the early version with clickable documents felt a bit lifeless. Clicking gave way to dragging and dropping by hand, closer to shuffling a real pile of paper.
+- Ten years later, in [Game Informer's Papers, Please feature](https://www.gameinformer.com/2024/01/02/papers-please-10-years-later), Pope says the idea came mostly from the mechanical side: just moving papers around was fun, and the game was built on that.
+
+### 5. In production
+- In Godot, make a standalone `DeskDocument.tscn` based on `Control` or `Node2D`, with dynamic `z_index` so the last sheet grabbed comes to the front. Add a `DocumentFoley` component that picks at random from 4–6 short samples (`80–180ms`) per material.
+- Draw the ink mark for real, on a `SubViewport` or as a `Sprite2D` layer where the stamp hit, so the player hands over a page with their own crooked, rushed stamp on it.
+
+### 6. Limits
+Tactility serves attention. Ten sheets dragged slowly across a wide screen every minute, or sliding physics that throws a sheet off the desk and loses it, becomes punishment and drives players away within a quarter of an hour.
+
+### 7. Taste test
+> **Ask:** With story and text removed, is dragging, turning, and stamping documents still enjoyable for two straight minutes?
+>
+> **Reject if:** flat "Accept / Deny" interface buttons replace the hand and the stamp, or documents disappear in a digital `Fade` with no weight, material sound, or ink mark.
+
+## 02. Leave the deduction to the player
+
+**Use when:** you are designing a crime scene and its inspection tools, and the hero must not think on the player's behalf.
+
+### 1. Human core
+People buy detective games to feel sharp. When a blue trail lights up, or the hero mutters that this mud could only have come from the harbor, the game has taken the deduction out of the player's head. What remains is a courier clicking shiny spots.
+
+### 2. In practice
+- Ban self-deducing monologues. The hero may say what the eye sees ("The glass broke from the inside") and never what it proves ("So nobody came in through the window").
+- Replace glowing detective vision with silent tools (magnifying glass, notebook, link table) that collect raw facts without drawing arrows or coloring the right answer.
+- Leave a deliberate gap between fact A and fact B. Put A in one room or statement and B in another document or scene. The bridge gets built only in the player's head.
+- Ask of each detail: if nobody said this was evidence, would the player have a visual or narrative reason to notice it? If not, improve the lighting and composition instead of floating an icon over it.
+
+### 3. Dead vs alive
+- **Dead:** the player presses `V`, the screen goes pale blue, and the cigarette butts glow yellow. Click, and the detective says: "An imported brand. Only the harbor merchant sells these. That proves the sailor was here that night!" The objective becomes "Confront the sailor."
+- **Alive:** the player notices a cigarette pack on the ashtray with an oddly colored stamp. The hero says nothing. Twenty minutes later, a shipping invoice in the customs office names the only man who ever imported that brand.
+
+### 4. In real games
+- Mark Brown argues in [the GMTK analysis of detective games](https://gmtk.substack.com/p/what-makes-a-great-detective-game) and in [the video on what makes a great detective game](https://www.youtube.com/watch?v=I7q363Ic26o) that a game should neither lead the player with suggestive questions nor let them guess. *Return of the Obra Dinn* and *The Case of the Golden Idol* leave the whole link to the player, while detective vision shrinks the work to following a lit path.
+- [Steam reviews of Return of the Obra Dinn collected by VaporLens](https://vaporlens.app/app/653530/return_of_the_obra_dinn) repeat one kind of praise: a hard but fair detective game that satisfies the detective fantasy and where every detail matters.
+
+### 5. In production
+- In the case data (`CaseData.json`), keep `RawObservation` (what the player literally sees or hears) separate from `DesignerSolution` (the deduction). Check in code and in editing that no `DesignerSolution` sentence ever appears in dialogue or automatic hints.
+- In the scene (Godot or Blender), draw the eye to important objects with local lighting and `Value Contrast`, with no neon `Outline Shader` around evidence.
+
+### 6. Limits
+Refusing to hold the player's hand does not mean hiding interaction. If inspectable objects look like silent decor, players fall back on `Pixel Hunting`. Show what is interactive with a gentle cue at close hover, and leave its *meaning* for the player to discover.
+
+### 7. Taste test
+> **Ask:** Could the player finish the case without the hero's voice and thoughts, using only raw facts, documents, and images?
+>
+> **Reject if:** the hero speaks a deduction before the player has entered it, or the screen lights a glowing path that links evidence to a suspect automatically.
 
-### 1. الجوهر البشري
-السبب الأعمق الذي يدفع إنساناً لشراء لعبة تحقيق هو رغبته في أن يشعر بأن عقله حادّ وخطير. اللحظة التي يضيء فيها خيط أزرق على الأرض، أو يتمتم فيها البطل «همم، هذا الطين لا ينتمي لهذه الحديقة، لا بد أن القاتل جاء من الميناء!»، هي لحظة سرقة علنية. إنها تسحب الاستنتاج من دماغ اللاعب وتضعه في فم شخصية افتراضية، فتحوّله من محقق حقيقي إلى عامل توصيل يضغط زر التفاعل على نقاط لامعة.
-
-### 2. التنفيذ العملي
-- احظر تماماً «منولوجات الاستنتاج الذاتي» للبطل: يجوز للشخصية أن تصف ما تراه العين المجردة فقط («الزجاجة مكسورة من الداخل»)، ويُمنع منعاً باتاً أن تربط الحقيقة بالنتيجة («إذن لم يقتحم أحد النافذة من الخارج»).
-- استبدل «رؤية المحقق» المتوهجة بأدوات تنظيم معلومات صامتة: عدسة تكبير، دفتر ملاحظات، أو جدول ربط يجمع الوقائع الخام من دون أن يرسم الأسهم أو يلوّن الإجابة الصحيحة.
-- اصنع فجوة منطقية مقصودة بين المعلومة «أ» والمعلومة «ب»؛ ضع «أ» في غرفة أو شهادة، وضع «ب» في وثيقة أو مشهد آخر، واترك جسر الربط ينبني حصراً داخل رأس اللاعب.
-- اسأل نفسك عند كل تفصيل تضعه في المسرح: «لو لم يخبره أحد أن هذا دليل، هل يملك اللاعب سبباً بصرياً أو سردياً للانتباه إليه؟» إذا كان الجواب لا، فحسّن الإضاءة والتكوين بدلاً من وضع أيقونة تلمع فوقه.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يضغط اللاعب مفتاح `V` فتتحول الشاشة إلى أزرق باهت، وتضيء أعقاب السجائر بالأصفر؛ ينقر عليها فيقول المحقق: «ماركة مستوردة لا يبيعها إلا تاجر الميناء، هذا يثبت أن البحّار كان هنا ليلة الجريمة!» وتُحدّث المهمة تلقائياً إلى «واجه البحّار».
-- **حيّ ✅ (ذائقة بشرية):** يلاحظ اللاعب بنفسه على المنفضة علبة سجائر تحمل ختماً بلون مميز؛ لا يعلّق البطل بشيء. وبعد عشرين دقيقة، أثناء تفتيش مكتب الجمارك، يقرأ اللاعب في فاتورة شحن اسم الرجل الوحيد الذي استورد تلك العلامة، فينتفض في مقعده وحده.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يشرح مارك براون في [تحليله لألعاب التحقيق (GMTK)](https://gmtk.substack.com/p/what-makes-a-great-detective-game) وفي [فيديو ما الذي يصنع لعبة تحقيق عظيمة](https://www.youtube.com/watch?v=I7q363Ic26o) أن على اللعبة ألا تقود اللاعب بأسئلة موحية ولا تتيح له التخمين؛ ولهذا تنجح *Return of the Obra Dinn* و*The Case of the Golden Idol* بترك الوصلة الذهنية كاملة للاعب، بخلاف «رؤية المحقق» التي تختصر التحقيق في تتبّع مسار مضيء.
-- في [مراجعات Steam المجمّعة لـ Return of the Obra Dinn عبر VaporLens](https://vaporlens.app/app/653530/return_of_the_obra_dinn)، يتكرر مديح يتجاوز كل المزايا التقنية: لعبة تحقيق صعبة لكنها عادلة، تُشبع خيال المحقق وكل تفصيلة فيها مهمة.
-
-### 5. تطبيقها في الإنتاج
-- افصل في جدول بيانات القضية (`CaseData.json`) بين حقل `RawObservation` (ما يراه اللاعب أو يسمعه حرفياً) وحقل `DesignerSolution` (الاستنتاج المطلوب). تأكد برمجياً وتحريرياً أن أي جملة من `DesignerSolution` لا تُعرض في الحوار أو التلميحات التلقائية أبداً.
-- في مستوى التصميم البصري للمشهد (Godot/Blender)، استخدم الإضاءة الموضعية وتباين اللون (`Value Contrast`) لجذب العين نحو الأشياء ذات الأهمية دون أي حدود نيون متوهجة (`Outline Shader`) حول الأدلة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-عدم الإمساك باليد لا يعني إخفاء التفاعل. إذا عجز اللاعب عن تمييز ما هو قابل للفحص من الديكور الصامت، فسيضطر للضغط العشوائي على كل بكسل (`Pixel Hunting`). اجعل حدود الأشياء التفاعلية واضحة بمؤشر لطيف عند التمرير القريب، لكن اترك *معنى* الشيء وقيمته الاستنتاجية سراً يكتشفه اللاعب وحده.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب إكمال القضية إذا أغلق صوت وعقل البطل واكتفى بالوقائع الخام والوثائق والصور فقط؟
-> **شرط الرفض:** إذا نطقت شخصية البطل بالاستنتاج قبل أن يُدخله اللاعب، أو أضاءت الشاشة مساراً متوهجاً يربط الدليل بالمشتبه به تلقائياً، فالقضية مسروقة من اللاعب وتُرفض فوراً.
+## 03. Confirm answers in batches of three
 
----
+**Use when:** you are coding how identities, culprits, or a family tree get confirmed.
 
-## 03. التحقق بالدفعات الثلاثية لمنع التخمين الأعمى (Batch Validation to Defeat Brute-Force Guessing)
+### 1. Human core
+Players take the shortest path a system offers. If every slot answers "right" or "wrong" the moment it is filled, they stop reasoning within five minutes and try the names one by one, like someone working through the combinations of a lock. Confirming in batches closes that path. The player has to hold several open theories at once, and gets the relief of all of them locking together.
 
-### 1. الجوهر البشري
-اللاعب البشري كسول بطبعه حين يجد ثغرة في النظام؛ إذا أخبرته اللعبة فوراً بعد كل خانة يملؤها «صح!» أو «خطأ!»، فسيغلق عقله التحليلي خلال خمس دقائق ويبدأ بتجربة كل الأسماء واحدًا تلو الآخر كمن يفتح قفلاً بالتجريب العشوائي. السحر النفسي للتحقق بالدفعات أنه يُغلق باب الكسل، ويدفع الدماغ للاحتفاظ بعدة فرضيات معلّقة حتى تتأكد معاً، ثم يفجّر مكافأة دماغية مضاعفة حين تُقفل الثلاثية دفعة واحدة بضربة إيقاعية مهيبة.
+### 2. In practice
+- Never lock a single answer in a multi-slot deduction. Lock at 3 complete, correct hypotheses together (4 when the lists are very short).
+- Keep unconfirmed entries freely editable as pencil (`Pencil State`): italic or faded. They turn to ink (`Ink Locked`) only when the correct batch completes.
+- Do the arithmetic on guessing: three slots with 10 options each is `1,000` combinations instead of `30` single tries, so thinking becomes the faster route.
+- Make one exception at the end. When fewer than 3 slots remain in the whole case, drop the threshold to whatever is left so the board cannot get stuck.
 
-### 2. التنفيذ العملي
-- لا تثبّت أي إجابة فردية (`Single-Slot Lock`) في ألعاب الاستنتاج متعددة الخانات؛ اضبط عتبة التثبيت على **3 فرضيات مكتملة ومتطابقة معاً** (أو 4 في حالات القوائم القصيرة جداً ذات الخيارات المحدودة).
-- اسمح ببقاء الفرضيات غير المثبتة قابلة للتعديل بحرية كـ «مسودة قلم رصاص» (`Pencil State`) بخط مائل أو لون باهت، ثم حوّلها إلى «حبر ثابت مقفول» (`Ink Locked`) فقط لحظة اكتمال الدفعة الصحيحة.
-- أبقِ هامش الاحتمالات العشوائية شبه مستحيل رياضياً: ثلاث خانات في كل منها 10 خيارات تعني `1,000` توليفة ممكنة بدل `30` محاولة فردية، مما يجعل التفكير الحقيقي أسرع وأمتع من التخمين بعشرات المرات.
-- استثنِ الحالات الختامية فقط حين يتبقى أقل من 3 خانات في كامل القضية (مثلاً آخر خانتين)؛ عندها تُخفض العتبة تلقائياً إلى العدد المتبقي حتى لا يعلق النظام.
+### 3. Dead vs alive
+- **Dead:** a board of 15 suspects. Drop a name on a photo and it flashes green and locks, or shakes red. The player clears the board in two minutes of dragging without reading one statement.
+- **Alive:** the player writes the first victim's name and cause of death in the notebook, and nothing happens. They go back to the diary, add theories about two companions, and the music drops out as three pages light up and take the ink stamp together.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لوحة تضم 15 مشتبهاً، كلما سحب اللاعب اسماً إلى صورة وأفلت الفأرة تومض الصورة بالأخضر وتُقفل فوراً أو تهتز بالأحمر؛ ينهي اللاعب اللوحة كلها في دقيقتين بالسحب العشوائي دون أن يقرأ شهادة واحدة.
-- **حيّ ✅ (ذائقة بشرية):** يضع اللاعب اسم الضحية الأولى وسبب موتها في الدفتر فلا يحدث شيء؛ يتوتر، يعيد مراجعة المذكرات، يضيف فرضيتين أخريين عن رفيقَيه؛ وفجأة تهدأ الموسيقى، تشتعل ثلاث صفحات معاً، ويُختم الثلاثي بالحبر الأسود الثابت وسط إحساس طاغٍ بالانتصار.
+### 4. In real games
+- *Return of the Obra Dinn* does not check answers until three records are right together, so no single fate can be confirmed by trial, as [Predy Games' comparison of Steam deduction games](https://www.predygames.com/en/media/articles/steam-deduction-games-comparison/) explains.
+- *The Roottrees are Dead* also locks family members in groups, which keeps names from being brute-forced against photos. The developer covered this locking logic with unit tests and has had no bug report about it since launch, according to [the Evil Trout development blog](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/).
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في [مقارنة ألعاب الاستنتاج على Steam (Predy Games)](https://www.predygames.com/en/media/articles/steam-deduction-games-comparison/)، يوضّح التحليل أن إجابات *Return of the Obra Dinn* لا تُفحص حتى تصحّ ثلاثة سجلات معاً، فلا يمكنك تأكيد مصير واحد بالتجريب؛ وهي القاعدة التي حوّلت جدول أسماء ضخماً من لعبة مطابقة عشوائية إلى تحفة منطق صارم.
-- وتعتمد The Roottrees are Dead التحقق بالدفعات لتثبيت أفراد شجرة العائلة معاً، مما يحفظ هيبة البحث الأرشيفي ويمنع «حرق» الأسماء عبر التجربة السريعة للصور. ويذكر [مدونة تطوير The Roottrees are Dead (Evil Trout)](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/) أن المطور غطّى منطق «التثبيت» هذا باختبارات وحدة، ولم يصله بعد الإطلاق بلاغ عن خلل فيه.
+### 5. In production
+- In `DeductionValidator.gd`, give each entry a state: `EMPTY`, `DRAFT`, or `LOCKED`. On every edit call `evaluate_pending_entries()`, which counts the correct entries in `DRAFT`. If the count is `>= batch_size` (or equals everything left in the puzzle), move them all to `LOCKED` and emit `batch_confirmed(entries)` for sound and animation.
+- Show the rule from the first tutorial case with a small indicator, such as 3 empty circles at the top of the notebook, instead of a wall of text.
 
-### 5. تطبيقها في الإنتاج
-- في كود نظام التحقق (`DeductionValidator.gd`), افصل حالة كل مدخل إلى `EMPTY` و`DRAFT` و`LOCKED`. عند كل تعديل، استدعِ دالة `evaluate_pending_entries()` التي تعدّ المدخلات الصحيحة في حالة `DRAFT`؛ إذا كان العدد `>= batch_size` (أو مساوياً لكل المتبقي في اللغز)، انقلها كلها إلى `LOCKED` وأطلق إشارة `batch_confirmed(entries)` لتشغيل الصوت والأنيميشن.
-- صمّم مؤشراً بصرياً أنيقاً يوضح مبدأ الدفعة منذ أول قضية تعليمية (مثل 3 دوائر فارغة أعلى الدفتر) دون الحاجة لجدار نصي يشرح القاعدة.
+### 6. Limits
+Oversized batches (6 or 8 answers) feel like shouting into a well: one trivial mistake hides 7 good deductions and the player freezes. Three is the balance for long cases. For a board that is one full sentence, add partial feedback (entry 18).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت الدفعة أكبر من اللازم (مثلاً 6 أو 8 إجابات دفعة واحدة)، سيشعر اللاعب أنه يصرخ في بئر صمّاء؛ خطأ واحد تافه في خانة سيعاقب 7 استنتاجات عبقرية ويصيبه بالشلل. التوازن الذهبي هو 3 إجابات في القضايا الطويلة، مع توفير تغذية راجعة جزئية (انظر الذائقة 18) إذا تعلّق الأمر بلوحة جملة كاملة واحدة.
+### 7. Taste test
+> **Ask:** If a tester who reads nothing tries names at random for 60 seconds, can they lock any slot?
+>
+> **Reject if:** one correct answer can be fixed by single random tries, or the game confirms a lone slot the moment it is filled.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو جلس مختبر لا يقرأ كلمة واحدة وبدأ يجرب الأسماء عشوائياً لمدة 60 ثانية، هل سينجح في إقفال أي خانة؟
-> **شرط الرفض:** إذا استطاع اللاعب تثبيت إجابة واحدة صحيحة بالتجربة العشوائية الفردية، أو أكّدت اللعبة له صحة خانة منفردة لحظة إدخالها، فالنظام مخترَق بالتخمين ويُرفض.
+## 04. Make the player complete a causal sentence
 
----
+**Use when:** you are turning the player's theory into an answer screen that measures whether they understand cause and effect.
 
-## 04. قوالب ملء الفراغات اللغوية لتحويل النظرية إلى ميكانيك (Fill-in-the-Blank Syntax Deduction)
+### 1. Human core
+Knowing the killer's name proves little. You show you understood a crime by telling it: who did what, to whom, with what, and why. A sentence with blanks makes that understanding something a computer can check, without multiple-choice options whose length gives away the answer.
 
-### 1. الجوهر البشري
-في التحقيق الحقيقي، معرفة «اسم القاتل» وحدها سطحية؛ ما يثبت أنك فهمت الجريمة هو قدرتك على حكاية *ما حدث بالفعل* بلسانك: من فعل ماذا، بمن، بأي أداة، ولأي دافع؟ قوالب ملء الفراغات اللغوية تصنع معجزة تصميمية: إنها تحول الفهم الحر داخل عقل اللاعب إلى بنية يمكن للكمبيوتر قياسها بدقة جراحية من دون سجن اللاعب في أربعة خيارات متعددة مبتذلة تفضح الإجابة من طول الجملة.
+### 2. In practice
+- Write the report as one full causal sentence with at least 4 linked parts: `[Actor]` + `[Act/Method]` + `[Object/Victim]` + `[Motive or condition]`. "Who is the killer?" is too little.
+- Fill the blanks with words picked up in the scene (names, verbs, objects, places), plus `30%–40%` real words from the same place that the sentence does not need (`Organic Distractors`), so words never match blanks 1:1.
+- Do not let grammar answer for the player. Arabic verbs agree with gender, so استخدم ("he used") against استخدمت ("she used") rules out suspects before any thinking. Prepositions leak too: في ("in") against على ("on"). Pick a verb or phrasing that is neutral or fits every candidate. In English, watch he/she and a/an.
+- Split large cases into two boards: a small one that fixes identities (`Who is each person?`), then a main one for the causal story (`What exactly happened?`).
 
-### 2. التنفيذ العملي
-- ابنِ قالب التقرير كجملة سببية كاملة تضم 4 عناصر مترابطة على الأقل: `[الفاعل]` + `[الفعل/الوسيلة]` + `[المفعول/الضحية]` + `[الدافع أو الشرط]`، وليس مجرد سؤال «من هو القاتل؟».
-- اربط مفردات القالب بما التقطه اللاعب بيده في المشهد (أسماء، أفعال، أغراض، أماكن)، مع إضافة `30%–40%` مفردات حقيقية موجودة في البيئة لكنها ليست جزءاً من الجملة النهائية (`Organic Distractors`) كي لا تصبح الكلمات المجمّعة متطابقة 1:1 مع الفراغات.
-- صُغ الجملة بحرص لغوي صارم حتى لا تفضح القواعد النحوية الإجابة قبل التفكير: في العربية، انتبه للتذكير والتأنيث والضمائر وحروف الجر (مثل «استخدم/استخدمت» أو «في/على»)؛ اجعل الفعل أو الصياغة محايدة أو قابلة للتطابق مع كل المرشحين.
-- قسّم القضايا الكبيرة إلى لوحتين متدرّجتين: لوحة أولى صغيرة لتثبيت الهويات (`من هو كل شخص؟`)، ولوحة ثانية رئيسية لبناء السرد السببي للحدث (`ماذا جرى بالضبط؟`).
+### 3. Dead vs alive
+- **Dead:** a multiple-choice question ends the scene. "How did the lord die? (a) Poisoned tea (b) Stabbed with a kitchen knife (c) Fell from the balcony." The player remembers a teacup and answers in three seconds.
+- **Alive:** an empty board reads "[____] used [____] on [____] in the [____] to hide [____]." The player sorts 24 words from office letters and servants' talk into a theory about medicine swapped for poison and a forged will.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** سؤال اختيار من متعدد في نهاية المشهد: «كيف مات اللورد؟ (أ) سُمّم في الشاي (ب) طُعن بسكين المطبخ (ج) سقط من الشرفة». يقرأ اللاعب الخيار الأول فيربطه فوراً بوجود كوب شاي ويجيب في ثلاث ثوانٍ.
-- **حيّ ✅ (ذائقة بشرية):** لوحة فارغة تقول: «قام [____] بـ [____] الـ [____] داخل [____] لإخفاء [____]». يبحث اللاعب بين 24 كلمة التقطها من رسائل المكتب ومحادثات الخدم ليصوغ نظرية كاملة حول استبدال الدواء بالسمّ وتزوير الوصية.
+### 4. In real games
+- In [Game Developer's design study of The Case of the Golden Idol](https://www.gamedeveloper.com/design/case-of-the-golden-idol), the developer says they first had players assemble full sentences from general phrases. Testing showed that giving a set of phrases and asking where each one fits worked much better.
+- Andrejs Klavins gives the goal in [the Thinky Games report on the two Golden Idol games](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/): games where you deduce, as opposed to playing someone who deduces.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في [دراسة تصميم The Case of the Golden Idol (Game Developer)](https://www.gamedeveloper.com/design/case-of-the-golden-idol)، يروي المطور أنهم جرّبوا أولاً «تركيب جمل كاملة من عبارات عامة»، ثم وجدوا بالاختبار أن «هذه مجموعة عبارات، أين تظنها تقع؟» أنجح بكثير؛ فصارت كل كلمة يجمعها اللاعب قطعة ميكانيكية تقيس فهمه للعلاقة السببية لا مجرد حفظه لاسم الجاني.
-- ويلخّص أندريس كلافينش هدفهما في [تقرير Thinky Games عن ثنائية Golden Idol](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/): ألعاب تجعلك أنت من يستنتج، لا أن تمثّل دور شخص يستنتج.
+### 5. In production
+- Store the template (`SentenceTemplate.tres` in Godot) as an array of text segments and blank keys. Give each blank an `accepted_variants` field for logically correct synonyms (both "strangled" and "suffocated" fit) and for equal partners in the crime entered in either order (`A and B` or `B and A`).
+- For Arabic, test each template with every option, wrong and right, so gender agreement and the definite article never act as a broken hint.
 
-### 5. تطبيقها في الإنتاج
-- في بنية البيانات (`SentenceTemplate.tres` في Godot)، خزّن القالب كمصفوفة مقاطع نصية ومفاتيح فراغات، وأنشئ حقل `accepted_variants` لكل فراغ يسمح بالمرادفات الصحيحة منطقياً (مثلاً إذا كان الجاني قد «خنق» أو «أغرق» في سياق يحتمل اللفظين، أو بدّل ترتيب شريكَين متساويَين في الجريمة `A و B` أو `B و A`).
-- في التوطين العربي، اختبر كل قالب مع كل خيار خاطئ وصحيح للتأكد أن التذكير والتأنيث وأدوات التعريف لا تعمل كـ «تلميح نحوي مكسور» يكشف الإجابة تلقائياً.
+### 6. Limits
+Never make players guess your wording. Someone who understands 100% of what happened but is stuck for ten minutes over "stole" versus "took", or over which blank takes the watch and which the ring, is being punished for language. Add logical synonyms and test the sentences on strangers before approving them.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الجملة الاستنتاجية تصبح جحيماً إذا تحولت إلى لغز «تخمين صياغة المؤلف». عندما يفهم اللاعب الحقيقة بنسبة 100% لكنه يعلق عشر دقائق لأنه كتب «سرق» بدلاً من «أخذ»، أو وضع «الساعة» في الفراغ الأول و«الخاتم» في الثاني، فأنت تعاقبه على لغته لا على منطقه. أضف المرادفات المنطقية واختبر الجمل على غرباء قبل اعتمادها.
+### 7. Taste test
+> **Ask:** Can a player who does not know *how* and *why* the crime happened fill in the sentence from the suspect's name alone?
+>
+> **Reject if:** the wording or grammatical agreement (such as gender) gives the answer away, or a player who understood everything fails over one synonym you did not accept.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب لم يفهم *كيف* و*لماذا* وقعت الجريمة أن يملأ الجملة الصحيحة بمجرد معرفة اسم المشتبه به؟
-> **شرط الرفض:** إذا كشفت صيغة السؤال أو التطابق النحوي (تذكير/تأنيث) الإجابة تلقائياً، أو إذا فشل لاعب فهم الحقيقة كاملة بسبب مرادف لغوي واحد غير مقبول، فالقالب مكسور ويُعاد تحريره.
+## 05. Separate searching from thinking
 
----
+**Use when:** the player is torn between searching the scene and arranging deductions at the same time.
 
-## 05. فصل طور الاستكشاف الهادئ عن طور التفكير والتركيب (Dual-Mode Split: Exploring vs. Thinking)
+### 1. Human core
+Investigation uses two kinds of attention: snooping through pockets, letters, and corners, and stepping back to connect things. Put a big deduction board on top of the crime scene and neither works. Split them, and the eye gets a clean room to search while the mind gets a quiet one to think in.
 
-### 1. الجوهر البشري
-الدماغ البشري يعمل في حالتين متعارضتين أثناء التحقيق: «حالة الصياد الميداني» التي تتلصص على التفاصيل البصرية والجيوب والرسائل بفضول حسي، و«حالة القاضي الهادئ» التي تنعزل لتربط الخيوط وتبني الفرضيات. حين تحشر لوحة التحقيق الضخمة والنماذج والأزرار فوق مسرح الجريمة نفسه في لحظة واحدة، يختنق المشهد البصري ويضطرب التركيز؛ الفصل الصريح بين الطورَين يمنح العين متعة التفتيش النظيف، ويمنح العقل غرفة هادئة للتأمل الصرف.
+### 2. In practice
+- Switch between `Exploring` and `Thinking` with one instant control (`Tab`, `Space`, or a clear notebook icon) in no more than `150–220ms`. No loading screen and no long animation.
+- While exploring, give `85%+` of the screen to the scene and open documents. Keep only a small strip or quiet notification that catches new words and evidence without covering the picture.
+- While thinking, shift the light or palette gently (dark paper, a cork table) and show only the deduction templates and sorted evidence. Include quick review through `Peek` or pinnable thumbnails, so no face or detail is lost in the switch.
+- Change the sound too. Exploring has rain, room murmur, and paper. Thinking drops the ambience by `-6dB` and brings up a calm musical pulse or a ticking clock.
 
-### 2. التنفيذ العملي
-- اجعل للانتقال بين «الاستكشاف» (`Exploring`) و«التفكير» (`Thinking`) زراً واحداً فوري الاستجابة (`Tab` أو `Space` أو أيقونة دفتر واضحة) بزمن انتقال لا يتجاوز `150–220ms`، بلا شاشات تحميل ولا أنيميشن طويل يقتل الإيقاع.
-- في طور الاستكشاف: نظّف الشاشة بنسبة `85%+` لصالح مسرح الجريمة والوثائق المفتوحة؛ أبقِ فقط شريطاً صغيراً أو إشعاراً هادئاً يلتقط الكلمات والأدلة الجديدة دون تغطية اللوحة.
-- في طور التفكير: اقلب الإضاءة أو اللوحة اللونية بلطف (مثلاً خلفية ورقية داكنة أو طاولة فلين)، واعرض فقط قوالب الاستنتاج والأدلة المصنّفة مع ميزة «المراجعة السريعة» (`Peek` أو مصغّرات قابلة للتثبيت) حتى لا ينسى اللاعب وجهاً أو تفصيلاً عند التبديل.
-- غيّر الإيقاع الصوتي بلطف بين الطورَين: في الاستكشاف تسمع المطر وهمهمة الغرفة وصوت الورق، وفي التفكير تنخفض ضوضاء البيئة بمقدار `-6dB` وتبرز نبضة موسيقية هادئة أو تكتكة ساعة توحي بالانغماس الذهني.
+### 3. Dead vs alive
+- **Dead:** a "Deduction Report" box permanently covers half the crime scene, with an inventory list on the left and dialogue boxes along the bottom. The player can neither see the room properly nor find space to work.
+- **Alive:** the player's eye wanders a silent Victorian parlor, collecting words and letters. They press `Tab`, a curtain closes, and a clean "Thinking" board opens where those fragments become one case.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شاشة مزدحمة يغطي فيها مربع «تقرير الاستنتاج» نصف مسرح الجريمة باستمرار، ومعه قائمة جرد على اليسار ومربعات حوار في الأسفل، فلا يرى اللاعب الغرفة بوضوح ولا يجد مساحة مريحة للتركيب.
-- **حيّ ✅ (ذائقة بشرية):** يمشي اللاعب بعينيه بحرية تامة في مشهد صالون فكتوري صامت يجمع منه الكلمات والرسائل بمتعة بصرية كاملة، ثم يضغط `Tab` فتنغلق الستارة على لوحة «التفكير» النظيفة حيث تتحول تلك الشظايا إلى قضية متكاملة.
+### 4. In real games
+- *The Case of the Golden Idol* divides play openly into an "Exploring" screen and a "Thinking" screen, so even a beginner knows where to collect and where to deduce. However, [Thinky Games' feature with the developers](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/) reports that the single thinking screen later constrained them, and the sequel dropped it for flexible pop-up windows.
+- [Golden Idol reviews on VaporLens](https://vaporlens.app/app/1677770/the_case_of_the_golden_idol) record complaints about an uneven difficulty curve and complicated late chapters. In cases that dense, constant switching becomes a burden unless images and documents can be previewed quickly.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تقسم The Case of the Golden Idol اللعب صراحة إلى شاشة «Exploring» وشاشة «Thinking»، فيعرف حتى المبتدئ أين يجمع وأين يستنتج. غير أن [تحقيق Thinky Games مع مطوّري The Case of the Golden Idol](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/) يذكر أن شاشة التفكير الواحدة قيّدتهما لاحقاً، فاستغنى الجزء الثاني عنها بنوافذ منبثقة مرنة.
-- وفي الوقت ذاته، ترصد [مراجعات Golden Idol على VaporLens](https://vaporlens.app/app/1677770/the_case_of_the_golden_idol) شكوى من تفاوت منحنى الصعوبة وتعقّد الفصول المتأخرة؛ وفي مثل هذه القضايا الكثيفة يصير التبديل المتكرر بين الشاشتين عبئاً إن لم تُتَح معاينة سريعة للصور والمستندات.
+### 5. In production
+- In Godot, build two sibling nodes, `ExploreLayer` and `ThinkLayer`, under one scene manager. Save the camera position and open documents in `ExploreLayer` on every switch, so the player returns to the exact spot without reopening envelopes.
+- Add `Pin Snippet`: the player drags one document or face photo to the margin of the thinking screen, where it stays as a thumbnail for direct comparison.
 
-### 5. تطبيقها في الإنتاج
-- ابنِ في Godot عقدتَين شقيقتَين `ExploreLayer` و`ThinkLayer` تحت مدير مشهد واحد، مع حفظ موضع الكاميرا والوثائق المفتوحة داخل `ExploreLayer` عند التبديل حتى يعود اللاعب إلى النقطة نفسها التي توقف عندها دون إعادة فتح المظاريف.
-- أضف ميزة «دبوس مرجعي» (`Pin Snippet`) تسمح للاعب بسحب وثيقة واحدة أو صورة وجه لتظهر مصغّرة على هامش طور التفكير عند الحاجة للمقارنة المباشرة.
+### 6. Limits
+Strict separation becomes friction when the player must switch 25 times to check a date or the color of a hat. If a case needs direct comparison between 4 documents and the board, allow a pinned mini reference window in thinking mode.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الفصل الصارم ينقلب إلى احتكاك مزعج إذا أُجبر اللاعب على التنقل 25 مرة بين الشاشتين لمجرد التأكد من رقم تاريخ أو لون قبعة. إذا تطلبت القضية مقارنة بصرية مباشرة بين 4 وثائق واللوحة الاستنتاجية، فاسمح بتثبيت نافذة مرجعية مصغّرة داخل طور التفكير بدل إجبار الذاكرة القصيرة على حفظ تفاصيل تافهة.
+### 7. Taste test
+> **Ask:** Does moving between the crime scene and the deduction board take less than a quarter of a second, with each screen kept clean for its own job?
+>
+> **Reject if:** the deduction interface hides more than `20%` of the crime scene during a search, or the player has to jump back and forth every 5 seconds to remember one visual detail.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستغرق الانتقال بين مسرح الجريمة ولوحة الاستنتاج أقل من ربع ثانية مع الحفاظ الكامل على نظافة كل شاشة لغرضها؟
-> **شرط الرفض:** إذا حجبت واجهة الاستنتاج أكثر من `20%` من مسرح الجريمة أثناء التفتيش، أو اضطر اللاعب للقفز ذهاباً وإياباً كل 5 ثوانٍ لتذكّر تفصيل بصري واحد، فالفصل مُصمَّم بشكل خاطئ ويجب تعديله.
+## 06. Write the full truth first, then break it
 
----
+**Use when:** you are planning the structure of a new case, before any room is drawn or testimony written.
 
-## 06. التصميم العكسي للقضية من الحقيقة الكاملة نحو الشظايا (Reverse-Engineered Mystery Architecture)
+### 1. Human core
+Players smell an improvised case when the timing does not fit and motives evaporate at the first serious question. When the crime exists first as a finished event and is then broken on purpose into fragments, the world feels older than the player's arrival.
 
-### 1. الجوهر البشري
-الفرق بين لغز يحترم عقلك ومؤامرة رخيصة هو الإحساس بالصلابة تحت قدميك. اللاعب يشمّ فوراً رائحة القضية المرتجلة التي أضاف لها الكاتب أدلة «على الطاير»؛ التفاصيل تتناقض، التوقيت لا يركب، والدوافع تتبخر عند أول سؤال جدي. حين تُبنى الجريمة أولاً كواقعة تاريخية مكتملة بدقائقها وأماكن شخصياتها ثم تُكسر عمداً إلى شظايا متقاطعة، يشعر اللاعب أن العالم حقيقي وموجود قبله، وأنه يكتشف أثراً تاريخياً لا خدعة كاتب.
+### 2. In practice
+- Start with a `Master Truth Timeline` of 4 columns: `minute`, `character`, `place`, `action and the physical trace it left`. Design no puzzle until it holds without a gap.
+- Draw the deduction tree backward (`Dependency Graph`): final truth at the top, 2–3 independent pieces of evidence to prove each branch. Give every critical deduction at least two parallel routes (`Rule of Two`), so one missed clue cannot stall the case.
+- Break the truth by removing the surface and keeping the shadow. Delete "Ahmad killed Said." Leave the clock that stopped at 11:14, a cut on Ahmad's left hand, and an unpunched train ticket in the dead man's pocket.
+- Check every object in the room against the timeline. Delete any trace with no cause in it, or class it openly as justified everyday clutter, never as a `Lazy Red Herring`.
 
-### 2. التنفيذ العملي
-- اكتب أولاً **الخط الزمني للحقيقة الكاملة (`Master Truth Timeline`)** في جدول من 4 أعمدة: `الدقيقة`، `الشخصية`، `المكان`، `الفعل والأثر المادي الذي تركته`. ممنوع تصميم أي لغز قبل أن يصمد هذا الجدول بلا ثغرة واحدة.
-- ارسم **شجرة الاستنتاج العكسية (`Dependency Graph`)**: ضع الحقيقة النهائية في القمة، واسحب منها 2–3 أدلة مستقلة مطلوبة لإثبات كل فرع، وتأكد أن لكل استنتاج حرج **مسارَين متوازيَين على الأقل (قاعدة التكرار العادل / Rule of Two)** حتى لا تتعطل القضية لو أغفل اللاعب قرينة واحدة.
-- اكسر الحقيقة عمداً بـ «حذف السطح وإبقاء الظل»: احذف جملة «أحمد قتل سعيداً»، واترك بدلاً منها الساعة المتوقفة عند 11:14، جرحاً في يد أحمد اليسرى، وتذكرة قطار غير مثقوبة في جيب القتيل.
-- راجع كل عنصر في الغرفة مقابل الجدول الزمني: أي أثر مادي لا يوجد له سبب في `Master Truth Timeline` يُحذف أو يُصنّف صراحة كضوضاء حياتية مبررة لا كـ «تضليل كسول» (`Lazy Red Herring`).
+### 3. Dead vs alive
+- **Dead:** the designer writes a handsome scene, scatters four clues in it, and glues a puzzle on top. Later it turns out the culprit was on two floors in the same minute.
+- **Alive:** every minute of the last hour is accounted for. The servant came to put out the fire at 9:05 and smelled bitter almonds, before the scream at 9:12. That gap destroys the wife's alibi with no explanation.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يكتب المصمم مشهداً درامياً جميلاً ثم يزرع فيه أربعة أدلة متفرقة ويلصق عليها لغزاً: يظهر لاحقاً أن الجاني كان في طابقين في الدقيقة نفسها، أو أن مفتاح الخزنة وُجد في غرفة لم يدخلها أحد أصلاً.
-- **حيّ ✅ (ذائقة بشرية):** كل دقيقة في الساعة الأخيرة قبل القتل محسوبة بدقة: الخادم دخل لإطفاء المدفأة في 9:05 فشمّ رائحة اللوز المرّ قبل سماع الصرخة في 9:12؛ هذه الدقيقة الفارقة وحدها تنسف ذريعة الزوجة من دون كلمة شرح واحدة.
+### 4. In real games
+- *Return of the Obra Dinn* cuts a 60-person crew's story into frozen moments of death, and even minor background details (a shoe in a neighboring bunk, an accent in an earlier scene) agree with the whole truth. Emily Short describes in [her analysis of Return of the Obra Dinn](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) the solid mental picture you form of the ship, its people, their relationships, and their duties.
+- The *Golden Idol* developers say in [the Game Developer article](https://www.gamedeveloper.com/design/case-of-the-golden-idol) that they agreed early on the story's structure and ending without planning every scene, then balanced by testing: clues added when players got lost, hidden when everything was clear at first glance. In the third scene they removed a written will that made the puzzle trivial.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في Return of the Obra Dinn قُطّعت قصة طاقم من 60 شخصاً إلى لقطات موت متجمدة، حتى إن تفصيلاً ثانوياً في الخلفية (كحذاء شخص في سرير مجاور أو لهجته في مشهد سابق) يتطابق مع الحقيقة الكاملة. وتصف إيميلي شورت في [تحليلها لـ Return of the Obra Dinn](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) كيف تتكوّن لديك صورة ذهنية متينة للسفينة ومن عاشوا عليها وعلاقاتهم وواجباتهم.
-- وبالمثل، يكشف مطوّرو *Golden Idol* في [مقال Game Developer](https://www.gamedeveloper.com/design/case-of-the-golden-idol) أنهم اتفقوا مبكراً على هيكل القصة ونهايتها دون تخطيط كل مشهد سلفاً، ثم وازنوا بالاختبار: إن ضاع اللاعبون أضافوا أدلة، وإن فهموا كل شيء من النظرة الأولى أخفوها (في المشهد الثالث أزالوا الوصية المكتوبة لأنها جعلت اللغز تافهاً).
+### 5. In production
+- Give every case real files in the repository (`cases/case_03_truth.csv`, plus `case_03_graph.md` in Mermaid) before anyone opens the Godot scene editor.
+- In code and content review, check that every clue in `EvidenceDB` carries a `truth_event_id` pointing to a timeline row. Orphans raise an automatic warning.
 
-### 5. تطبيقها في الإنتاج
-- أنشئ لكل قضية ملفاً حقيقياً في مستودع المشروع (مثل `cases/case_03_truth.csv` و`case_03_graph.md` بـ Mermaid) يوثّق الجدول الزمني وشجرة التبعيات قبل فتح محرر المشاهد في Godot.
-- أضف فحصاً بسيطاً في مراجعة الكود والمحتوى: كل دليل في `EvidenceDB` يحمل معرّفاً `truth_event_id` يربطه بالسطر المحدد في الجدول الزمني؛ أي دليل يتيم بلا `truth_event_id` يُرفع عليه تحذير تلقائي.
+### 6. Limits
+The full truth is no excuse for a crowded museum. Scatter 40 fragments around every small event and the player drowns. *You* know 100% of the truth. Show the 25% that is most interesting and enough to rebuild the picture.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الحقيقة الكاملة ليست عذراً لتحويل المشهد إلى متحف أدلة جاف ومزدحم. إذا وزعت 40 شظية دقيقة على كل حدث صغير فقط لأنك كتبتها في جدولك، فسيدوخ اللاعب تحت ركام التفاصيل. اعرف *أنت* الحقيقة كاملة بنسبة 100%، لكن أظهر للاعب فقط الـ 25% الأشد إثارة وكفاية لإعادة بناء الصورة في ذهنه.
+### 7. Taste test
+> **Ask:** Can an outside reviewer follow a full truth timeline and evidence tree from clues to solution without one gap in time or logic?
+>
+> **Reject if:** the designer needs a spoken excuse ("imagine he slipped past quickly") for a timing contradiction, or the solution hangs on one easily missed clue with no alternative route.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد «جدول زمني للحقيقة الكاملة» وشجرة تبعية للأدلة يمكن لأي مراجع خارجي تتبّعها من القرائن إلى الحل من دون ثغرة زمنية أو منطقية واحدة؟
-> **شرط الرفض:** إذا احتاج المصمم إلى تبرير شفهي من نوع «تخيّل أنه تسلل سريعاً» لتفسير تناقض زمني، أو اعتمد حل القضية على دليل وحيد سهل الإغفال بلا مسار بديل، فالهندسة العكسية مكسورة وتُعاد صياغة القضية.
+## 07. Let players search the archive by curiosity
 
----
+**Use when:** you are designing a police archive, an old web browser, or a non-linear database of recordings.
 
-## 07. استثمار فضول البحث المتشعب عبر أرشيف وقواعد بيانات حرة (Freeform Database & Rabbit-Hole Inquiry)
+### 1. Human core
+Most people have lost a night to Wikipedia or old newspapers. You look up one accident, notice a footnote about an unknown company, type its name, and find a scandal buried for twenty years. The thrill is typing a word nobody asked for and getting a file back.
 
-### 1. الجوهر البشري
-كل إنسان عرف يوماً لذة «الغوص الليلي» في ويكيبيديا أو أرشيف صحف قديمة: تبدأ بالبحث عن اسم حادثة واحدة، فتقرأ هامشاً صغيراً عن شركة مجهولة، فتكتب اسم الشركة في شريط البحث لتكتشف فضيحة مدفونة منذ عشرين عاماً. هذه الرعشة التي تأتي حين تكتب *أنت* كلمة لم تطلب منك اللعبة كتابتها، فتستجيب الآلة بملف سري لم تكن تتوقعه، هي أنقى أشكال الفاعلية الفكرية في ألعاب التحقيق المكتبي.
+### 2. In practice
+- Give the player an open search bar that accepts any keyword, and cap what each query displays (for instance the first 5 results in chronological order). The cap forces sharper names and phrases.
+- Plant 2 to 3 `Curiosity Hooks` in every document or clip: an alias, a street address, a strange date, or a passing remark that leads to a search no task list mentions.
+- Forgive the way people type. Match common word stems and obvious synonyms (`pistol / weapon / bullet`). In Arabic, ignore vowel marks and fold interchangeable letter forms: `أ / إ / آ -> ا` (spellings of alef) and `ة / ه` (two near-identical word endings). One letter should never cost the player a result.
+- Add `History / Bookmarks` and mark read documents apart from new ones. A player lost in tabs, rereading files by accident, stops diving.
 
-### 2. التنفيذ العملي
-- ضع شريط بحث مفتوحاً يقبل كلمات مفتاحية حرة، مع حدّ ذكي للنتائج المعروضة لكل استعلام (مثلاً إظهار أول **5 نتائج فقط** مرتبة زمنياً) حتى تضطر عين اللاعب لتضييق البحث بأسماء وعبارات أدق بدلاً من قراءة الأرشيف كله دفعة واحدة.
-- ازرع داخل كل وثيقة أو مقطع فيديو **2 إلى 3 «خطافات فضول» (`Curiosity Hooks`)**: اسم مستعار، عنوان شارع، تاريخ غريب، أو جملة عابرة تقود فوراً لعملية بحث جديدة لم تُذكر في قائمة مهام.
-- دعم البحث بالمرونة البشرية: طابق جذور الكلمات الشائعة، تجاهل التشكيل والهمزات (`أ / إ / آ -> ا` و`ة / ه` في العربية)، وأدرج المرادفات البديهية (`مسدس / سلاح / طلقة`) حتى لا يُحبط اللاعب بسبب حرف واحد.
-- أضف سجل بحث وتنقل (`History / Bookmarks`) ومؤشراً يميّز الوثائق المقروءة عن الجديدة، لأن الغوص المتشعب يموت فوراً إذا شعر اللاعب أنه يضيع وسط التبويبات ويعيد قراءة نفس الملفات بلا قصد.
+### 3. Dead vs alive
+- **Dead:** a police database that is "open" in name only. It accepts the words highlighted in gold, and anything typed out of curiosity returns "No results found."
+- **Alive:** an obituary from 1998 mentions in passing that the dead man used to play at the Pine Club. The player types "Pine", unprompted, and gets a rare photo of a band that reveals who the illegitimate son is.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قاعدة بيانات شرطة «مفتوحة» شكلياً، لكن شريط البحث لا يقبل إلا الكلمات المظلّلة باللون الذهبي داخل النص، وأي كلمة يكتبها اللاعب من فضوله الخاص تُعيد رسالة ميتة «لا توجد نتائج».
-- **حيّ ✅ (ذائقة بشرية):** يقرأ اللاعب إعلان نعي قديماً في صحيفة 1998 يذكر عابراً أن الفقيد كان يعزف في «نادي الصنوبر»؛ يكتب اللاعب «الصنوبر» في محرك البحث بفضوله الخاص، فتظهر له صورة نادرة لفرقة موسيقية تكشف هوية الابن غير الشرعي.
+### 4. In real games
+- *Her Story* limits its 1994 police database to five clips per search. That cap turns every odd phrase the suspect says into a possible key to a non-linear story. [The Guardian's Her Story review](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) says you are the one who gathers the fragments and goes wherever your curiosity leads.
+- *The Roottrees are Dead* feeds its research rabbit hole with nostalgia for the nineties browser, newspaper archives, and magazines. Behind it, according to [the Evil Trout development blog](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/), are about 90 thousand words, the length of a novel.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تقييد نتائج البحث بخمسة مقاطع فقط في قاعدة بيانات الشرطة لعام 1994 قيد بسيط حوّل كل عبارة غريبة تنطق بها المشتبه بها إلى مفتاح سرّي يكتب به اللاعب طريقه الخاص عبر قصة غير خطية تماماً. وتقول [مراجعة The Guardian لـ Her Story](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) إنك أنت من يجمع الشظايا وتمضي في أي اتجاه يقودك إليه فضولك.
-- وتستثمر The Roottrees are Dead حنين متصفح الإنترنت التسعيني والأرشيف الصحفي والمجلات المصوّرة لإشعال «إدمان الأرنب البحثي»، وخلفه، بحسب [مدونة بناء The Roottrees are Dead (Evil Trout)](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/)، نحو 90 ألف كلمة من النصوص، أي بطول رواية.
+### 5. In production
+- Build the archive as an `Inverted Index` in JSON or SQLite with an `Arabic/Latin Normalizer` layer and an `aliases` list per record. Update it straight from test logs: every reasonable word that returned zero becomes an `alias` or is logged as a gap to fill.
+- Show a silent counter in the corner ("24% of records viewed", or a discreet progress bar) so the player knows how deep the well is.
 
-### 5. تطبيقها في الإنتاج
-- صمّم قاعدة الأرشيف كجدول بحث معكوس (`Inverted Index`) في JSON أو SQLite مع طبقة تطبيع نصي (`Arabic/Latin Normalizer`) وقائمة `aliases` لكل سجل تُحدَّث مباشرة من سجلات الاختبار: كل كلمة منطقية كتبها مختبر وأعادت صفراً، إما تُضاف كـ `alias` أو تُسجّل كفجوة يجب سدها.
-- اعرض عداداً صامتاً في الزاوية (مثل «تمت معاينة 24% من السجلات» أو شريط تقدم خفي في الأرشيف) ليعرف اللاعب حجم البئر الذي يغوص فيه من دون إفساد شعور الحرية.
+### 6. Limits
+An open archive fails in two ways: most intelligent queries return nothing and the player stops trusting the engine, or 500 filler articles bury the evidence. Keep it dense. Every document should hold a thread toward the truth or a mirror of a character.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الأرشيف الحرّ ينهار في حالتين: إما أن يكون «ساحة جرداء» تفشل فيها معظم استعلامات اللاعب الذكية فيفقد الثقة بالمحرك، أو أن يكون «مكبّ نصوص» فيه 500 مقال حشو يغرق فيه الدليل الحقيقي. اجعل قاعدة البيانات مركّزة وعالية الكثافة: كل وثيقة تقع في يد اللاعب يجب أن تحوي إما خيطاً لحقيقة أو مرآة لشخصية.
+### 7. Taste test
+> **Ask:** Do players type words from their own curiosity, never marked by a color or an arrow, and get real files for it?
+>
+> **Reject if:** searching means clicking words that were highlighted in advance, or the engine fails to understand the obvious phrasings your playtesters type.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يجد اللاعب نفسه يكتب في شريط البحث كلمات استنتجها من فضوله الشخصي ولم تُبرزها اللعبة بأي لون أو سهم، ويُكافأ على ذلك بملفات حقيقية؟
-> **شرط الرفض:** إذا تطلّب البحث النقر على كلمات «مضاءة» مسبقاً، أو فشل المحرك في فهم صيغ البحث البديهية التي يكتبها مختبرو اللعب، فالميكانيك خطّي مموّه ويُرفض.
+## 08. Make evidence a choice between contradictions
 
----
+**Use when:** reading reports and articles has become a sweep of the page and you want it to be a decision.
 
-## 08. العمل هو اختيار بين أدلة متناقضة لا تمشيط ميكانيكي للنصوص (Curated Contradiction Selection Over Text Hunting)
+### 1. Human core
+Text-heavy investigation games slide easily into collecting everything. The player vacuums each blue sentence into the file and reads nothing, because the system will make them take it all anyway. Play begins when two texts contradict each other and you can keep only one.
 
-### 1. الجوهر البشري
-في ألعاب التحقيق النصية والمكتبية، يقع المطورون بسهولة في فخ «تجميع الكل»: اللاعب يمرّر الفأرة على كل جملة زرقاء، يسحب كل شيء إلى الملف مثل مكنسة كهربائية، ولا يقرأ حرفاً واحداً لأنه يعلم أن النظام سيجبره على أخذ الجميع. اللعب الحقيقي يبدأ فقط حين لا تستطيع أخذ الاثنين معاً — حين يواجهك نصّان متناقضان أو روايتان متضاربتان وعليك أن *تختار* أيهما تصدّق وأيهما ترمي في سلة المهملات.
+### 2. In practice
+- Limit the clues that can be uploaded or used as proof to 2 to 4 clashing `Data Chunks` per document. Do not turn twenty lines into links that must all be collected.
+- Design `Conflicting Evidence Pairs`: two chunks on the same or neighboring pages that fill the *same* slot in the case file, one incriminating the suspect and one clearing them. Uploading either deletes the other or changes the course of the investigation at once.
+- Block the safe route of taking everything. If all the data can go into the file with no consequence, thinking becomes repeated clicking. Make *submitting* or *uploading* an act that cannot be undone.
+- Tie each chosen chunk to a tangible reaction, such as a search warrant issued on one incomplete fact before the player has read the context further down.
 
-### 2. التنفيذ العملي
-- قصر القرائن القابلة للرفع أو الإثبات في الوثيقة الواحدة على **2 إلى 4 «قطع بيانات متنافرة» (`Data Chunks`)** بدل تحويل عشرين سطراً إلى روابط يجب جمعها بالكامل.
-- صمّم **«أزواج التناقض» (`Conflicting Evidence Pairs`)**: قطعتان في نفس الصفحة أو في صفحتين متجاورتين تملآن الخانة *نفسها* في ملف القضية، لكن إحداهما تدين المشتبه به والأخرى تبرّئه — بحيث يحذف رفع إحداهما الأخرى أو يغيّر مسار التحقيق فوراً.
-- امنع «الجمع الآمن لكل شيء»: إذا كان بإمكان اللاعب سحب كل البيانات إلى ملف التحقيق من دون أي تبعات، فقد حوّلت الفكر إلى نقر متكرر. اجعل *الإرسال* أو *الرفع* فعلاً غير قابل للتراجع يلتزم به اللاعب.
-- اربط كل قطعة يختارها اللاعب برد فعل ملموس في النظام (مثلاً إصدار أمر تفتيش فوري بناءً على معلومة واحدة منقوصة قبل أن يكمل اللاعب قراءة السياق في الأسفل).
+### 3. Dead vs alive
+- **Dead:** a six-paragraph news article has nine sentences highlighted in yellow. The player clicks them in order without reading until the bar says "Evidence complete 9/9" and the next stage opens.
+- **Alive:** the transcript of one phone call holds two lines that cannot both stand. Near the top: "Thursday, the whole building goes up." At the bottom of the page: "If I'm still joking about bombs by Thursday, take the megaphone off me." Upload the first line in a hurry and the caller is arrested on the spot, and that story thread closes for good.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مقال صحفي من 6 فقرات يحتوي على 9 جمل مظللة بالأصفر؛ ينقر اللاعب عليها جميعاً بالترتيب في ثوانٍ دون قراءة حتى يمتلئ شريط «اكتملت الأدلة 9/9» وتفتح المرحلة التالية.
-- **حيّ ✅ (ذائقة بشرية):** محادثة هاتفية مسجّلة تحتوي على جملتين متعارضتين في ملف واحد: إحداهما تبدو اعترافاً صريحاً بالتخطيط للتفجير، والأخرى في نهاية الصفحة تلمّح أنها كانت تمزح أو تتحدث عن احتجاج سلمي. إذا رفعت الأولى متعجّلاً للنظام الأمني، يُعتقل الشخص فوراً ويُغلق الخط السردي للأبد.
+### 4. In real games
+- [Articy's showcase of Orwell: Keeping an Eye On You](https://www.articy.com/en/showcase/orwell-keeping-an-eye-on-you/) shows a core built on dragging selected chunks of data into suspects' files, with mutually exclusive `Conflicting Datachunks` that force the player to read the full context before an irreversible decision about what to report to the authorities.
+- In [the Lacuna devlog on Game Developer](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-), the team ruled out page-combing puzzles and sterile item combining. The investigation became a deliberate choice between conflicting accounts and theories, entered on the case sheet.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يبيّن [توثيق Articy لتصميم Orwell: Keeping an Eye On You](https://www.articy.com/en/showcase/orwell-keeping-an-eye-on-you/) كيف بُني جوهر اللعبة على سحب «قطع بيانات» مختارة بعناية إلى ملفات المشتبهين مع وجود «تناقضات حصرية» (`Conflicting Datachunks`) تجبر اللاعب على قراءة السياق بالكامل قبل اتخاذ قرار لا رجعة فيه بما يرفعه للسلطة.
-- وفي [سجل تطوير Lacuna على Game Developer](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-)، استبعد الفريق ألغاز التمشيط ودمج الأغراض العقيمة وحوّل التحقيق إلى انتقاء واعٍ بين روايات وفرضيات متضاربة تُثبَّت على ورقة القضية.
+### 5. In production
+- Give each document's data a `conflict_group_id` that links opposing chunks. When the player uploads one, ask for a quick physical confirmation (a safety cover over a button, a second stamp movement) that shows the other account will be excluded.
+- In scenes built on moral selection or contradiction, show no "3/10 clues found" counter. It pushes players to collect on autopilot instead of telling things apart.
 
-### 5. تطبيقها في الإنتاج
-- في هيكل البيانات لكل وثيقة، أنشئ حقلاً `conflict_group_id` لربط القطع المتعارضة؛ عند رفع قطعة تنتمي لمجموعة ما، أظهر نافذة تأكيد مادية سريعة (مثل غطاء زر أمان أو حركة ختم ثانية) توضح بصرياً أن هذا الاختيار سيستبعد الرواية المقابلة.
-- امنع في واجهة المستخدم وجود عدّاد من نوع «3/10 أدلة تم العثور عليها» في المشاهد القائمة على الانتقاء الأخلاقي أو التناقض، لأن العداد يدفع اللاعب نفسياً لجمع كل شيء آلياً بدل التمييز.
+### 6. Limits
+If two opposing chunks are equally vague, with no context that favors one or at least shows the moral price of each, the player is flipping a coin. The choice needs a logical or moral weight they can read.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت القطعتان المتعارضتان متشابهتين حدّ الغموض العشوائي دون وجود قرائن سياقية ترجّح كفة واحدة (أو تبيّن على الأقل الثمن الأخلاقي لكل خيار)، سيشعر اللاعب أنه يرمي عملة معدنية في الهواء لا أنه يمارس التحقيق. الاختيار الحقيقي يحتاج وزناً منطقياً أو أخلاقياً مقروءاً، لا غموضاً مجانياً.
+### 7. Taste test
+> **Ask:** Can the player collect every interactive element in the document at once, without stopping to weigh two opposing meanings?
+>
+> **Reject if:** the game automatically rewards collecting 100% of the highlighted sentences, with no choice that cancels another or makes the player pay for being hasty.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب «تمشيط» الوثيقة بجمع كل العناصر التفاعلية فيها دفعة واحدة دون أن يُجبر على التوقف والمفاضلة بين معنيين متعارضين؟
-> **شرط الرفض:** إذا كافأت اللعبة جمع 100% من الجمل المظلّلة تلقائياً من دون وجود أي خيار يُلغي خياراً آخر أو يورّط اللاعب في تسرّعه، فاللعب مجرد تمشيط ميكانيكي ميت.
+## 09. Let a wrong verdict carry the story forward
 
----
+**Use when:** you are designing the moment the player submits an accusation or closes a case, and what follows a mistake.
 
-## 09. الفشل المتقدم: تسليم الملف الخطأ يكمل القصة ولا يعيد المشهد (Failing Forward Without Retry Loops)
+### 1. Human core
+"Wrong answer, try again" ends the noir, which rests on mistakes nobody can erase. When the wrong name jails an innocent man and leaves the killer free in the next chapter, the player reads every sentence three times out of conscience.
 
-### 1. الجوهر البشري
-في اللحظة التي تكتب فيها لعبة التحقيق «إجابة خاطئة — أعد المحاولة»، يموت النوار في مهده. النوار الحقيقي قائم على ثقل الخطأ وعدم القدرة على محو الماضي؛ عندما تعلم في قرارة نفسك أن تسليم اسم خاطئ لن يعيدك ثلاثين ثانية للوراء، بل سيزجّ برجل بريء في السجن ويترك القاتل الحقيقي طليقاً في الفصل التالي، يتضاعف نبض قلبك وتقرأ كل جملة ثلاث مرات بدافع الضمير لا بدافع «إكمال المهمة».
+### 2. In practice
+- Remove the retry button at decisive submission points. Use a final signature (`Point-of-No-Return Submit`) that saves automatically and moves straight to the consequences.
+- Write at least three real outcomes per case: (1) a full solution that reveals the truth, (2) a partial one that catches the hand and misses the mastermind, (3) a false accusation that carries the game forward with visible consequences later (a missing character, an angry ally, a new crime by the free culprit).
+- Let important conversations happen once where that matters, or log them in a desk summary without an artificial replay. Give calm space to think *before* submitting, then close the door once the report is sent.
+- Tie failure to people, beyond any number at the end. A mistake in chapter one must return as a real scene in chapter two: a widow's bitter look, a colleague who no longer trusts your judgment.
 
-### 2. التنفيذ العملي
-- احذف زر «إعادة المحاولة» عند نقاط تسليم القضية الحاسمة؛ استبدله بآلية **«التوقيع النهائي» (`Point-of-No-Return Submit`)** التي تحفظ الحالة تلقائياً وتنتقل بالقصة فوراً إلى تداعيات القرار.
-- صمّم لكل قضية **ثلاث نتائج سردية حقيقية** على الأقل: (1) حل صحيح كامل يكشف الحقيقة، (2) حل جزئي يمسك بالمنفّذ ويترك الرأس المدبّر، (3) اتهام خاطئ يمضي باللعبة قدماً مع عواقب واضحة في الفصول التالية (شخصية غائبة، حليف غاضب، أو جريمة لاحقة يرتكبها الجاني الحرّ).
-- اجعل الحوارات المهمة تُعاش مرة واحدة عند الحاجة (أو تُسجّل في ملخص مكتبك دون إعادة مسرحية مصطنعة)، وامنح اللاعب مساحة للتفكير الهادئ *قبل* التسليم ثم أغلق الباب خلفه تماماً بمجرد إرسال التقرير.
-- اربط الفشل بالتأثير الاجتماعي لا بمجرد رقم في النهاية: إذا أخطأت في الفصل الأول، يجب أن يذكّرك به مشهد حقيقي في الفصل الثاني — كأرملة تنظر إليك بمرارة أو زميل يفقد ثقته في حكمك.
+### 3. Dead vs alive
+- **Dead:** the police chief laughs, "That doesn't add up, detective. Think again!" and the cursor returns to the same screen until elimination produces the right name.
+- **Alive:** the player hands in the file with doubts they never settled, and the court carries out the sentence. Years later, a small trace shows that the real culprit was never touched. Nobody comments.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يتهم اللاعب المشتبه الخطأ فيضحك رئيس الشرطة ويقول «هذا غير منطقي، فكّر مجدداً!» ويعود المؤشر إلى نفس الشاشة حتى يصيب اللاعب الاختيار الصحيح بالاستبعاد؛ لا يشعر اللاعب بأي خوف أو مسؤولية.
-- **حيّ ✅ (ذائقة بشرية):** يسلّم اللاعب ملف الاتهام وسط شكوك لم يحسمها؛ تُنفّذ المحكمة الحكم فعلاً. وبعد سنوات في الفصل التالي، يكشف أثر صغير أن الجاني الحقيقي لم يُمسّ بسوء، وتكمل اللعبة وسط صمت ثقيل وأسف حقيقي يلازم اللاعب حتى الشارة النهائية.
+### 4. In real games
+- The *Lacuna* team explains in [its Game Developer article on puzzles versus story](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) how they removed the "try again" screen entirely. You fill in the case sheet, hand it to the police, and events continue whether you were right or wrong, which kept the tension and prevented random guessing.
+- In [Game Developer's report on Pentiment](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment), Josh Sawyer says handing over the accused is not the end of the story: the person is gone, but family and acquaintances remain, upset. No fail ending sends you back. You accuse a villager on incomplete evidence, the villager is executed, and seven years later you return to see what your mistake did to the family.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يشرح فريق *Lacuna* في [مقال Game Developer حول صراع الألغاز والقصة](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) كيف أنهم قتلوا شاشة «حاول مجدداً» بالكامل؛ ففي كل قضية تملأ «ورقة القضية» وتسلمها للشرطة وتستمر الأحداث بمسارها الفعلي سواء أصبت أو أخطأت، وهو ما حفظ التوتر السردي ومنع التخمين العشوائي.
-- وفي [تقرير Game Developer عن Pentiment](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment)، يقول جوش سوير إن تسليم المتهم ليس نهاية القصة، فالشخصية ترحل وأهلها ومعارفها باقون ومنزعجون. وفي اللعبة لا «نهاية فشل» تعيدك: تتهم قروياً بأدلة غير مكتملة فيُعدم، وبعد سبع سنوات تعود للقرية لترى أثر خطئك في أهله.
+### 5. In production
+- Avoid a `Branching Explosion`. Use a `Diamond with Persistent Echoes`: the same main chapters, with state variables (`case1_verdict = "wrong_accused_marco"`) swapping dialogue, characters present, headlines, and the closing scene.
+- Use a `Single Ironman-style Autosave Slot` on the main path, with chapter replay after the game is finished, so `Load Save` does not tempt players to undo the result.
 
-### 5. تطبيقها في الإنتاج
-- لا تبالغ في تفرّع المحتوى حتى ينفجر نطاق الإنتاج (`Branching Explosion`): استخدم نموذج **«السلسلة الماسية ذات الأصداء» (`Diamond with Persistent Echoes`)**؛ القصة تمر بنفس الفصول الرئيسية، لكن متغيرات الحالة (`case1_verdict = "wrong_accused_marco"`) تبدّل الحوارات، الشخصيات الحاضرة، عناوين الصحف، والمشهد الختامي.
-- استخدم الحفظ التلقائي الأحادي (`Single Ironman-style Autosave Slot`) في المسار الأساسي مع إتاحة «إعادة فصل» بعد إنهاء اللعبة، حتى لا يغري زر `Load Save` اللاعب بكسر هيبة «الفشل المتقدم».
+### 6. Limits
+If an interface flaw or an unfairly vague question caused the mistake, an irreparable tragedy turns into anger at the developer. Warn clearly before the final signature ("Once stamped, the report cannot be changed"), and make sure the evidence was fair and sufficient for someone who worked at it.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-«الفشل المتقدم» سيف ذو حدّين: إذا شعر اللاعب أنه أخطأ بسبب عيب في الواجهة أو غموض غير عادل في السؤال ثم عاقبته اللعبة بمسار مأساوي لا يمكن إصلاحه، سيتحوّل الشعور بالتراجيديا إلى غضب عارم ضد المطور. امنح اللاعب تحذيراً واضحاً قبل التوقيع النهائي («بمجرد الختم لا يمكن تعديل التقرير»)، وتأكد أن لديه أدلة عادلة تكفي للصواب لو اجتهد.
+### 7. Taste test
+> **Ask:** If the player submits a wrong conclusion in a main case, does the game live with it and continue the story?
+>
+> **Reject if:** a "Try again" screen stops progress, or the hero rejects the player's decision until it is right.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا سلّم اللاعب استنتاجاً خاطئاً في قضية رئيسية، هل تعيش اللعبة وتكمل قصتها بتبعات ذلك الخطأ بدل إرجاعه لتصحيحه؟
-> **شرط الرفض:** إذا أوقفت اللعبة التقدم بشاشة «حاول مرة أخرى» أو أجبرت البطل على رفض قرار اللاعب حتى يختار الجواب الصحيح، فقد فقدت اللعبة ثقل النوار ويجب إعادة بناء التفرع.
+## 10. Cite the error now, print the consequence tomorrow
 
----
+**Use when:** you are linking the player's desk mistakes to delayed narrative and moral consequences.
 
-## 10. الإيصال الفوري للخطأ مع الأثر المتأخر في الصحيفة (Immediate Citation + Delayed Headline Consequence)
+### 1. Human core
+The player needs two feedback loops. A fast one, within about two seconds, says what went wrong before errors pile up unseen. A slow one, the next morning, shows what the decision cost a person. The printer teaches the rules, and one line in the paper works on the conscience.
 
-### 1. الجوهر البشري
-اللاعب يحتاج حلقتين زمنيتين مختلفتين ليشعر أن العالم حيّ ومراقِب: حلقة سريعة (خلال ثانيتين) تعلّمه أين أخطأ ميكانيكياً قبل أن تتراكم أخطاؤه في الظلام، وحلقة بطيئة (في صباح اليوم التالي) تصدمه بالثمن البشري لقراره. الأولى تصنع «لعبة حادّة ومنضبطة»، والثانية تصنع «ضميراً يؤنّبك». الفصل بين الصوت الميكانيكي البارد للطابعة لحظة الخطأ، والسطر الصحفي الكئيب في الصباح التالي، هو سرّ التوتر الأخلاقي الذي لا يُنسى.
+### 2. In practice
+- Fire a bureaucratic notice `1.5–3 seconds` after any breach of desk rules. A harsh dot-matrix printer sounds, and a slip feeds out slowly, lands on your papers, adds to the mess, and gives the reason in *one cold technical phrase* ("Forged seal", "Passport expired").
+- Escalate penalties within the day: two warnings without a fine, then deductions climbing `5 -> 10 -> 15`, so the first slip teaches the new rule without bankrupting anyone.
+- Keep the human echo for the start of the next day or the break between chapters: one sharp front-page line or a short telegram about someone you passed or refused ("Bomb in East Quarter. Attacker crossed border yesterday" or "Refused wife found frozen near border fence").
+- Sometimes make the loops collide. Passing someone with incomplete papers brings a fine today and saves a life you read about tomorrow.
 
-### 2. التنفيذ العملي
-- أطلِق **«الإشعار البيروقراطي الفوري»** خلال `1.5–3 ثوانٍ` من ارتكاب أي مخالفة للقواعد المكتبية: صوت طابعة نقطية حادّ ومزعج، ورقة إنذار تخرج ببطء وتستقر فوق أوراقك فتزيد الفوضى وتشرح *بجملة تقنية باردة واحدة* سبب المخالفة («ختم مزيّف»، «جواز منتهي الصلاحية»).
-- صعّد عقوبة الإشعارات تدريجياً داخل اليوم الواحد (مثلاً أول خطأين «تحذير بلا غرامة»، ثم خصم مالي تصاعدي `5 -> 10 -> 15`) حتى يتعلم اللاعب القاعدة الجديدة من أول زلّة من دون أن يموت اقتصادياً فوراً.
-- احجز **«الصدى البشري المتأخر»** لبداية اليوم التالي أو الفاصل بين الفصول: سطر واحد حادّ في الصفحة الأولى من الصحيفة أو برقية قصيرة تكشف ما حدث للإنسان الذي مرّرته أو رفضته («تفجير في المربع الشرقي نفّذه متسلل دخل البارحة» أو «العثور على الزوجة المرفوضة متجمدة قرب السياج»).
-- اجعل العلاقة بين القرارين مأزقاً حقيقياً أحياناً: تمرير شخص بأوراق ناقصة يجلب لك **إيصالاً فورياً بالغرامة اليوم** لكنه ينقذ حياةً تقرأ عنها **غداً** — وهنا ينفجر الصراع بين جيبك وضميرك.
+### 3. Dead vs alive
+- **Dead:** the player works a shift of 12 visitors in silence, then gets a screen that says "Accuracy: 66%." They do not know where they erred or what became of anyone.
+- **Alive:** two seconds after the traveler leaves the window, the printer growls out a pink slip: "VIOLATION: city name mismatch. 5 credits deducted." Next morning the paper opens on a photo of the man you took pity on, accused over a serious incident in the capital.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ينهي اللاعب وردية كاملة من 12 زائراً في صمت تام ثم يرى في النهاية شاشة إحصاء تقول «الدقة: 66%»، فلا يعرف أين أخطأ، ولا يرى أي أثر إنساني لمن تعامل معهم.
-- **حيّ ✅ (ذائقة بشرية):** يغادر المسافر الشباك، وبعد ثانيتين تزمجر الطابعة ببطاقة وردية «مخالفة: اسم المدينة غير مطابق — خصم 5 اعتمادات»؛ وفي صباح الغد تفتح الجريدة فتجد صورة الرجل نفسه الذي أشفقت عليه متهماً بحادثة خطيرة في العاصمة.
+### 4. In real games
+- In [page 5 of the Papers, Please devlog](https://dukope.com/devlogs/papers-please/tig-05/), Lucas Pope answers a view that instant citations make the supervisors all-knowing: without an immediate `Citation`, the game becomes broken and not fun. Players need to learn of a mistake in time to rethink how they check.
+- The newspaper that opens each day links silent desk work to changes in the state and its people. [Page 1 of the devlog](https://dukope.com/devlogs/papers-please/tig-01/) shows, early on, procedurally generated immigrants with their passports and a stamp dragged from the counter to the desk.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يردّ لوكاس بوب في [سجل تطوير Papers, Please — الصفحة 5](https://dukope.com/devlogs/papers-please/tig-05/) على من رأى أن الإيصال الفوري يجعل المشرفين كلّيي العلم: بلا إيصالات فورية (`Citation`) تصير اللعبة «مكسورة وغير ممتعة». فاللاعب يحتاج أن يعرف خطأه في وقته ليعيد تدقيق طريقته.
-- وتأتي «الصحيفة اليومية» في مطلع كل يوم مرآةً قصصية تربط أفعال المكتب البيروقراطية الصامتة بتحولات الدولة والناس في الخارج. أما [سجل التطوير — الصفحة 1](https://dukope.com/devlogs/papers-please/tig-01/) فيُظهر مبكراً مهاجرين مولَّدين إجرائياً بجوازاتهم، وختماً يُسحب من المنضدة إلى المكتب.
+### 5. In production
+- In Godot, build a `DelayedConsequenceQueue`, an array of dictionaries `{trigger_day, headline_text, subtext, photo_id}`. Fill it at the moment of a special decision and read it automatically in the next day's morning paper scene.
+- Give the printer an `AudioStreamPlayer` with a mechanical sound unlike any other in the game, so its first click makes the player tense.
 
-### 5. تطبيقها في الإنتاج
-- صمّم نظام أحداث مؤجلة (`DelayedConsequenceQueue`) في Godot عبارة عن مصفوفة قواميس `{trigger_day, headline_text, subtext, photo_id}` تُملأ لحظة اتخاذ اللاعب لقرار خاص، وتُقرأ تلقائياً في مشهد «الصحيفة الصباحية» لليوم التالي.
-- اربط الطابعة الفورية بـ `AudioStreamPlayer` ذي صوت ميكانيكي مميز لا يتشابه مع أي صوت آخر في اللعبة، حتى يصبح مجرد بدء صوت الطابعة باعثاً فورياً للأدرينالين والتوجس (استجابة شرطية).
+### 6. Limits
+If slips keep arriving for vague errors the eye never caught, or the morning paper becomes a 300-word wall of moralizing, the player ignores the paper and hits "Continue". Keep the slip to one dry line, and the paper to a single headline of 8–12 words at most.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت الإيصالات الفورية تتكرر على أخطاء غامضة لم تفهمها العين، أو إذا حوّلت الصحيفة الصباحية إلى جدار نصي من 300 كلمة يملؤه التنظير الأخلاقي المباشر، فسيتجاهل اللاعب الجريدة ويضغط «متابعة». اجعل الإشعار الفوري سطراً ميكانيكياً جافاً، واجعل الصحيفة عنواناً واحداً كالصفعة لا يتجاوز 8–12 كلمة.
+### 7. Taste test
+> **Ask:** Does the player know the cause of a mechanical mistake within 3 seconds, and feel the human result of the decision the next day?
+>
+> **Reject if:** mechanical mistakes surface only at the end of the level as cold percentages, or a human decision leaves no later echo once the character is off screen.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يعرف اللاعب فوراً (خلال 3 ثوانٍ) سبب خطئه الميكانيكي، ويشعر في اليوم التالي بصفعة إنسانية متأخرة من أثر قراره؟
-> **شرط الرفض:** إذا تأجّل اكتشاف الخطأ الميكانيكي حتى نهاية المرحلة بنسب مئوية باردة، أو اختفى أثر القرار الإنساني بعد مغادرة الشخصية للشاشة بلا أي صدى لاحق، فحلقة التغذية الراجعة ناقصة وتُرفض.
+## 11. Change one rule per day
 
+**Use when:** you are designing the difficulty curve across days or chapters and desk work is going stale.
 
-## 11. تصعيد شرط واحد جديد في كل يوم أو قضية (Single New Rule Escalation Per Case)
+### 1. Human core
+Repetitive desk games die around day three. If the player learns one check and repeats it twenty times with more paper, the game is an unpaid shift. Keep the structure familiar, then add one new rule per day that the story justifies and that changes how the same table looks.
 
-### 1. الجوهر البشري
-أخطر قاتل لألعاب المكتب والتحقيق المتكرر هو «انطفاء الدهشة» في اليوم الثالث: إذا تعلّم اللاعب قاعدة الفحص مرة واحدة ثم كررها عشرين مرة بلا تغيير سوى زيادة عدد الأوراق، فستتحول اللعبة إلى وردية عمل حقيقية غير مدفوعة الأجر. الدماغ البشري يعشق التمكّن التدريجي؛ أن تُبقي الهيكل الأساسي مألوفاً ومريحاً، ثم تحقن في كل يوم أو قضية «قاعدة واحدة جديدة» تبرّرها القصة وتغيّر طريقة نظرك لنفس الطاولة.
+### 2. In practice
+- Lock the core desk loop (`receive file -> inspect -> decide`) from the first day to the last. Change no more than one mechanical rule or one tool per new day or case.
+- Justify the rule in the story before it appears in the mechanics. A rumored attack explains the body scanner, a diplomatic crisis explains a ban on one country's citizens, a press leak explains fingerprint checks.
+- Make the first check safe. Build the day's first traveler or scene to show the new rule in plain view, so playing it is the explanation and no instruction screen is needed.
+- Now and then drop or swap an old rule ("Local citizens exempt today for the festival") to break muscle memory and keep the player off autopilot.
 
-### 2. التنفيذ العملي
-- ثبّت الحلقة الأساسية للمكتب (`استلام الملف -> فحص -> قرار`) من اليوم الأول حتى الأخير، ولا تغيّر أكثر من **قاعدة ميكانيكية واحدة أو أداة واحدة** في كل يوم أو قضية جديدة.
-- برّر القاعدة الجديدة قصصياً قبل أن تظهر ميكانيكياً: إشاعة عن هجوم إرهابي تبرّر إضافة «جهاز التفتيش»، أزمة دبلوماسية تبرّر «حظر مواطني دولة معينة»، أو تسريب صحفي يبرّر «التحقق من البصمات».
-- صمّم **«اختبار الفحص الأول الآمن»**: اجعل أول مسافر أو أول مشهد في اليوم الجديد مصمماً خصيصاً ليبرز القاعدة الجديدة بوضوح تام، فتتحول التجربة العملية نفسها إلى شرح صامت بدل شاشة تعليمات مملة.
-- تخلَّ أحياناً عن قاعدة قديمة أو بدّلها مؤقتاً («إعفاء المواطنين المحليين اليوم بسبب الاحتفال») لتكسر الذاكرة العضلية الآلية وتُبقي ذهن اللاعب متيقظاً لا نائماً على الطيّار الآلي.
+### 3. Dead vs alive
+- **Dead:** the first tutorial screen lists 12 inspection rules. The next ten days repeat the same routine while customers rise from 8 to 20.
+- **Alive:** day one checks expiry dates. Day two adds matching the city. Day three adds the entry ticket. On day four news of a bombing breaks into the office, and a telegram arrives: "Mandatory search of all Kolechian citizens." One political decision changes the whole table.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة فحص وثائق ترمي 12 قاعدة فحص دفعة واحدة في شاشة الـ Tutorial الأولى، ثم تكرّر الأيام العشرة التالية بالروتين نفسه مع زيادة عدد الزبائن من 8 إلى 20 فقط.
-- **حيّ ✅ (ذائقة بشرية):** اليوم الأول يفحص تاريخ الانتهاء فقط؛ اليوم الثاني يضيف مطابقة المدينة؛ اليوم الثالث يضيف تذكرة الدخول؛ اليوم الرابع يقتحم المكتب خبر تفجير فتصل برقية «تفتيش إلزامي لجميع مواطني كوليشيا»، فتتغير كيمياء الطاولة كلها بقرار واحد له طعم سياسي.
+### 4. In real games
+- Lucas Pope says on [page 4 of the Papers, Please devlog](https://dukope.com/devlogs/papers-please/tig-04/) that a new mechanic arrives nearly every day at the start and that travelers' errors tend to exploit it, and defends the instant citation on [page 5](https://dukope.com/devlogs/papers-please/tig-05/). Together with the newspaper events, the pace climbs over 31 days.
+- In [a LudoNarraCon 2025 talk with the two Golden Idol developers](https://www.youtube.com/watch?v=zF-rskt2h1M), they say their cases start out harder than they should, because a designer fears an easy puzzle, and are eased step by step until players flow. They add that surprise needs a familiar rhythm first and then one different idea that breaks it, like the prison case in *Rise of the Golden Idol*.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يذكر لوكاس بوب في [سجل تطوير Papers, Please — الصفحة 4](https://dukope.com/devlogs/papers-please/tig-04/) أن آلية جديدة تُطرح تقريباً كل يوم في البداية وأن أخطاء المسافرين تميل لاستغلالها، ويدافع في [الصفحة 5](https://dukope.com/devlogs/papers-please/tig-05/) عن الإيصال الفوري. ومع أحداث الجريدة يتصاعد الإيقاع عضوياً على مدى 31 يوماً.
-- وفي [حوار مطوّرَي Golden Idol ضمن LudoNarraCon 2025](https://www.youtube.com/watch?v=zF-rskt2h1M) يقولان إن القضايا تبدأ عندهما أصعب مما ينبغي لأن المصمم يخاف أن يكون اللغز سهلاً، ثم تُسهَّل بالتدريج حتى ينساب اللاعب، وإن المفاجأة تحتاج إيقاعاً مألوفاً يسبقها ثم فكرة واحدة مختلفة تكسره، مثل قضية السجن في *Rise of the Golden Idol*.
+### 5. In production
+- Keep one table in the design docs, `EscalationMatrix.md`, with four columns: `day/case`, `the single new rule`, `story reason in the newspaper`, `first case that tests the rule`.
+- In Godot, implement rules as `RuleResource` items switched on and off through an `active_rules_by_day` array. The rulebook (`RulebookUI`) and the validation logic (`InspectorValidator`) then read from one source, with no duplicate code and no contradictions.
 
-### 5. تطبيقها في الإنتاج
-- أنشئ جدولاً واحداً في مستند التصميم اسمه `EscalationMatrix.md` بأربعة أعمدة: `اليوم/القضية`، `القاعدة الجديدة الوحيدة`، `المبرر السردي في الصحيفة`، و`أول حالة تختبر القاعدة`.
-- في كود Godot، طبّق القواعد كـ `RuleResource` قابلة للتفعيل والتعطيل عبر مصفوفة `active_rules_by_day`، بحيث يقرأ دفتر القواعد (`RulebookUI`) ومنطق التحقق (`InspectorValidator`) من نفس المصدر بلا تكرار كود أو تناقض.
+### 6. Limits
+Rules that pile up without merging or pruning leave the player on day twenty checking 14 conditions per person. Replace old rules, automate some through a desk upgrade, or let new rules *take the place* of old ones.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أضفت قواعد تتراكم إلى ما لا نهاية من دون دمج أو تقليم، فسيصل اللاعب في اليوم العشرين إلى فحص 14 شرطاً ميكانيكياً لكل شخص واحد وتتحول اللعبة إلى عذاب إداري. استبدل القواعد القديمة، أو أتمِت بعضها بترقية مكتبية، أو اسمح للقواعد الجديدة أن *تحلّ محل* القديمة لا أن تتكدّس فوقها جميعاً.
+### 7. Taste test
+> **Ask:** At the start of each case or day, can the player say in one sentence what single thing changed today and why?
+>
+> **Reject if:** two consecutive days use exactly the same rules with only more cases, or three new rules land in one day.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب في بداية كل قضية أو يوم جديد أن يجيب في جملة واحدة: «ما الشيء الجديد الواحد الذي تغيّر اليوم ولماذا؟»
-> **شرط الرفض:** إذا تكرر يومان متتاليان بالقواعد نفسها تماماً مع مجرد زيادة عدد الحالات، أو فُرضت ثلاث قواعد جديدة دفعة واحدة في يوم واحد، فإيقاع التصعيد مكسور ويُعاد جدولته.
+## 12. Charge time for actions, never for reading
 
----
+**Use when:** you want time pressure in a text-heavy investigation without choking the reading.
 
-## 12. ساعة ضغط تُستنزف بالأفعال لا بوقت القراءة (Action-Bound Pressure Clock Over Reading Timers)
+### 1. Human core
+With a red timer running over a four-sentence statement, players stop deducing and click anything to silence the ticking. Noir tension comes from scarce moves: study a document for ten minutes for free, then watch every question, step, or room push the clock a quarter of an hour forward for good.
 
-### 1. الجوهر البشري
-العدّ التنازلي بالثواني الحقيقية فوق نص تحقيق طويل هو جريمة تصميمية ضد القراءة والتفكير. عندما يركض المؤقّت الأحمر وأنت تحاول فهم شهادة من أربع جمل، يتوقف دماغك عن الاستنتاج ويدخل في حالة ذعر سطحية فيضغط عشوائياً لمجرد إيقاف التكتكة. التوتر النوار الحقيقي لا يأتي من سباق القراءة السريعة، بل من **ندرة الحركات المتاحة**: يمكنك أن تتأمل الوثيقة عشر دقائق بصمت، لكن كل سؤال تطرحه، أو خطوة تتخذها، أو غرفة تدخلها، تحرّك عقرب الساعة ربع ساعة إلى الأمام بلا عودة.
+### 2. In practice
+- Move the clock or drain the pressure meter only on meaningful actions: a critical question (`-10 min`), travel to a new location (`-30 min`), opening a safe, presenting wrong evidence. Reading, thinking, and checking the notebook are 100% free.
+- Show the cost before the click, such as a small clock icon beside the option (`Search the room: 30 min`), so the player weighs time against gain and is never ambushed.
+- If a fierce confrontation needs a live timer, keep each line to `5–10 words` and stop the timer fully while text is being displayed or the evidence bag is open.
+- Let the approach of zero change the world and its sound (sunset dimming, a ship's horn, a guard's footsteps closing in) instead of a digital beep.
 
-### 2. التنفيذ العملي
-- اربط تقدم الساعة أو استنزاف عداد الضغط حصراً بـ **«الأفعال ذات المعنى»**: طرح سؤال حرج (`-10 دقائق`)، الانتقال لموقع جديد (`-30 دقيقة`)، فتح خزنة، أو تقديم دليل خاطئ — واجعل وقت القراءة والتفكير ومراجعة الدفتر **مجانيّاً بنسبة 100%**.
-- اعرض «تكلفة الفعل» بوضوح بصري قبل الضغط عليه (مثل رمز ساعة صغيرة بجانب الخيار: `تفتيش الغرفة — 30 د`) ليوازن اللاعب بين الوقت والمكسب بوعي استراتيجي لا بمفاجأة ظالمة.
-- إذا احتجت مؤقتاً لحظياً داخل مواجهة شرسة (مثل استجواب متوتر)، فلتكن الجملة الواحدة قصيرة جداً (`5–10 كلمات` فقط) مع إيقاف المؤقت تماماً أثناء عرض النص أو فتح حقيبة الأدلة.
-- اجعل اقتراب الساعة من الصفر يغيّر حالة العالم والأصوات (تعتيم ضوء الغروب، صافرة السفينة، خطوات حارس يقترب) بدل مجرد صفير رقمي مزعج.
+### 3. Dead vs alive
+- **Dead:** an interrogation shows a 70-word paragraph over a time bar that empties in 8 seconds. The player clicks something before finishing the second line, loses, and feels cheated.
+- **Alive:** the ship docks in 8 hours. You can read your notebook for a full hour with no pressure. The moment you choose "Go to the captain's cabin", the clock moves 15 minutes and you miss the witness who was in the restaurant just then.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** استجواب مشتبه به يضم فقرة من 70 كلمة مع شريط وقت ينهار خلال 8 ثوانٍ؛ يضغط اللاعب أي خيار قبل أن يكمل قراءة السطر الثاني فيخسر المواجهة ويشعر بالغبن.
-- **حيّ ✅ (ذائقة بشرية):** أمامك 8 ساعات حتى ترسو السفينة في الميناء، ويمكنك قراءة مفكرتك والتفكير بهدوء لساعة كاملة بلا ضغط؛ لكن لحظة أن تقرّر «الذهاب لغرفة القبطان» تتقدم الساعة 15 دقيقة وتفوتك فرصة التحدث مع الشاهد الذي كان في المطعم في ذلك الوقت بالذات.
+### 4. In real games
+- *Overboard!* covers eight tense hours before the ship reaches port. Time moves with your actions, not your reading, so you can enjoy sly dialogue and still feel every minute spent. Jon Ingold notes in [Game Developer's article on Overboard!](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) that the ink narrative language is what moves the characters around the map and alerts you when you learn something new.
+- In [an interview with the makers of Ace Attorney Investigations 2 about Logic Chess](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html), producer Eshiro says the series had not meant to impose any time limit, and that the one in the mental duel was added to give a feeling of pressure, not to restrict the player.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تدور Overboard! حول ثماني ساعات متوترة قبل وصول السفينة للميناء، والوقت فيها يتحرك **مع أفعالك وتحركاتك** لا مع قراءة النصوص، فيقرأ اللاعب حواراً ماكراً بلذة بينما يشعر بثقل كل دقيقة ينفقها. ويذكر جون إنغولد في [مقال Game Developer حول تصميم Overboard!](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) أن لغة السرد ink هي التي تحرّك الشخصيات على الخريطة وتنبّهك حين تعلم جديداً.
-- وفي [مقابلة صنّاع Ace Attorney Investigations 2 حول آلية Logic Chess](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) يقول المنتج إيشيرو إن السلسلة لم تكن تنوي فرض أي حدّ زمني، وإن إضافته داخل المواجهة الذهنية لم تكن لتقييد اللاعب بل لمنحه إحساساً بالضغط.
+### 5. In production
+- In Godot, build `CaseClock` as a counter of discrete units (`time_ticks: int`, one unit = 15 minutes), not a `Timer` driven by `_process(delta)`. Tie every dialogue or map action to `advance_clock(cost_ticks)`, which runs the `NPC_Schedule` and gradually updates the scene lighting.
+- Offer `Relaxed Clock` in accessibility settings only if one scene has a true real-time exception. With an action clock you should not need it.
 
-### 5. تطبيقها في الإنتاج
-- في Godot، صمّم `CaseClock` كعداد وحدات منفصلة (`time_ticks: int` حيث كل وحدة = 15 دقيقة) وليس `Timer` يعتمد على `_process(delta)`. اربط كل فعل في الحوار أو الخريطة بدالة `advance_clock(cost_ticks)` تُشغّل جدول حركة الشخصيات (`NPC_Schedule`) وتحدّث إضاءة المشهد تدريجياً.
-- وفّر في إعدادات الإتاحة خيار `Relaxed Clock` فقط إذا كان لديك استثناء زمني حقيقي في مشهد معيّن، لكن القاعدة الذهبية هي ألا تحتاج هذا الخيار أصلاً لأن ساعتك مرتبطة بالأفعال.
+### 6. Limits
+If actions are cheap and time is plentiful, the clock is decor. Time should cover only about `60%–70%` of the available actions in one run, so giving up some threads is part of the tension.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت تكلفة كل فعل صغيرة جداً والوقت الممنوح فائضاً بحيث يستطيع اللاعب فعل كل شيء في اللعبة بسهولة، تصبح الساعة ديكوراً ميتاً بلا ضغط. يجب أن يكفي الوقت لإنجاز نحو `60%–70%` فقط من الأفعال المتاحة في الدورة الواحدة، بحيث تصبح التضحية ببعض الخيوط جزءاً أصيلاً من الإثارة.
+### 7. Taste test
+> **Ask:** If the player leaves the screen open for two minutes to think, read, or write a note on paper, do they lose time or get punished?
+>
+> **Reject if:** a real-time counter keeps falling while the player reads a document or a dialogue paragraph longer than 15 words.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو ترك اللاعب شاشة التحقيق مفتوحة دقيقتين ليفكّر أو يقرأ بهدوء أو يدوّن ملاحظة على ورقة بجانبه، هل يخسر وقتاً أو يعاقبه النظام؟
-> **شرط الرفض:** إذا استمر عداد زمني حقيقي في التناقص أثناء قراءة اللاعب لوثيقة أو فقرة حوار تفوق 15 كلمة، فالضغط مُهندَس ضد الفهم ويجب تحويله لساعة أفعال.
+## 13. Make silence a move in interrogation
 
----
+**Use when:** you are designing psychological interrogations where silence and watching should be a weapon.
 
-## 13. السكوت والتأني كخيار تكتيكي فعّال داخل المواجهة (Strategic Silence & Waiting as an Active Move)
+### 1. Human core
+A frightening detective looks at you and says nothing for three heavy seconds, until you talk to fill the gap. Most detective games miss this and offer only ask, attack, accuse. When holding silence is a mechanic that wins real ground, the player discovers quiet power.
 
-### 1. الجوهر البشري
-في التحقيق الحقيقي، أسوأ محقق هو الذي لا يتوقف عن الكلام؛ والمحقق المرعب هو الذي ينظر في عينيك ويصمت ثلاث ثوانٍ ثقيلة حتى ينهار جدار أعصابك وتتكلم أنت لملء الفراغ. معظم ألعاب التحقيق تُغفل هذه القوة النفسية وتجعل كل حوار مجرد ضغط متواصل على «اسأل / هاجم / اتّهم». حين تجعل «السكوت» أو «الانتظار ومراقبة الخصم» حركة ميكانيكية فعّالة تكسبك تفوّقاً حقيقياً، يكتشف اللاعب لأول مرة لذة القوة الهادئة في النوار.
+### 2. In practice
+- Put an explicit button in the interrogation screen, equal to the others: `Wait / Hold Silence`. Ignoring a prompt or letting time run out does not count.
+- Give opponents mental states the player can read by eye. When the suspect is provoking, attacking, or sharply defending, direct pressure fails and costs the player. Silence makes them ramble and produce a `Slip of the Tongue` that opens a window to attack.
+- Answer the silence with a visible change within `1.5–2.5 seconds`. The camera creeps in (`Zoom +3%`), the music cuts to a ticking clock or ceiling fan, and the suspect's face goes from confident to restless, sweat wiped away, before the line that betrays them.
+- Do not let silence always work. Stay silent when the opponent is about to end the talk or leave the room, and they use it to escape. Timing silence against the strike is the game.
 
-### 2. التنفيذ العملي
-- أضف في شاشات الاستجواب زراً صريحاً ومكافئاً للأزرار الأخرى اسمه **«التزم الصمت / راقب» (`Wait / Hold Silence`)**، وليس مجرد تجاهل أو انتهاء وقت سلبي.
-- صمّم للخصوم حالات نفسية مقروءة بصرياً أثناء الاستجواب: عندما يكون المشتبه به في حالة «استفزاز وهجوم» أو «تبرير دفاعي حاد»، فإن الضغط عليه مباشرة يفشل ويعاقب اللاعب؛ أما اختيار **الصمت والمراقبة** فيدفعه للاسترسال العصبي وكشف زلة لسان جديدة (`Slip of the Tongue`) تفتح نافذة الهجوم.
-- اربط خيار الصمت بتغير محسوس في المشهد خلال `1.5–2.5 ثانية`: الكاميرا تقترب ببطء (`Zoom +3%`)، تنقطع الموسيقى تاركة تكتكة ساعة أو صوت مروحة سقف، وتتبدل تعابير وجه المشتبه من الثقة إلى التململ ومسح العرق قبل أن ينطق بجملة تفضحه.
-- امنع أن يكون الصمت «حلاً سحرياً دائماً»: إذا صمتَّ في اللحظة التي يوشك فيها الخصم على إغلاق الحديث أو مغادرة الغرفة، فسيستغل سكوتك ويفلت منك؛ التوقيت بين الصمت والضرب هو جوهر اللعب.
+### 3. Dead vs alive
+- **Dead:** four questions, all aggressive. The player clicks from top to bottom until each has a check mark, and the truth falls out.
+- **Alive:** the witness shouts in staged anger that you are harassing him. Argue now and he throws you out. You choose silence and stare. He falters, laughs nervously, and defends himself against nothing: "And even if I was on the third floor, the door was locked!" Nobody had mentioned the third floor.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قائمة استجواب تقليدية فيها أربعة أسئلة كلها هجومية؛ يضغط اللاعب عليها جميعاً بالترتيب من الأعلى للأسفل حتى تظهر علامة صح بجانب كل سؤال وتنكشف الحقيقة ميكانيكياً.
-- **حيّ ✅ (ذائقة بشرية):** يصرخ الشاهد بغضب مصطنع متهماً إياك بمضايقته؛ إذا جادلته الآن يطردك من المكتب. تختار «التزام الصمت» فتحدّق به بلا كلمة — يرتبك، يضحك بتوتر، ثم يضيف دفاعاً لم يطلبه أحد: «وحتى لو كنتُ في الطابق الثالث، فالباب كان مقفلاً!» — لقد اعترف للتو بأنه صعد للطابق الثالث.
+### 4. In real games
+- Logic Chess alternates between attacking and waiting to observe. When the opponent is tense or aggressive, the smart move is to wait silently for their guard to drop. Motohide Eshiro says in [the Logic Chess design interview for Ace Attorney Investigations 2](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) that the team feared the mechanic would turn into trying every option and worked to avoid that.
+- In *Firewatch* (observed in play), radio replies have a timer, and letting it run out without choosing counts as a reply. Delilah notices your silence and carries on the conversation from it.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في Logic Chess تقوم المواجهة النفسية على التناوب بين الهجوم و«الانتظار والمراقبة»؛ فحين يكون الخصم متوتراً أو عدوانياً، الانتظار الصامت هو الخطوة الذكية التي تنتظر لحظة ارتخاء دفاعاته بدل الاندفاع الأعمى. ويقول موتوهيدي إيشيرو في [مقابلة تصميم Logic Chess في Ace Attorney Investigations 2](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) إن الفريق خشي أن تنقلب الآلية إلى «جرّب كل الخيارات» وعمل على تفادي ذلك.
-- وفي *Firewatch* (ملاحظة من اللعب) لردود الراديو مؤقّت، وتركه ينتهي دون اختيار ردّ محسوب: تلاحظ ديلايلا سكوتك وتكمل المحادثة على أساسه. الصمت هنا فعل له نتيجة، وليس نسيان زر.
+### 5. In production
+- Give the suspect's state machine (`SuspectMentalState`) three clear states: `GUARDED` (attacks rebound, silence unsettles), `VULNERABLE` (attacks work now), and `CLOSING` (about to withdraw, silence wastes the chance).
+- Tie each state to its own `Idle Animation` and small tells (a sideways glance, a bitten lip, fingers tapping the table), so the player reads the state by eye instead of an icon saying "Stay silent now!"
 
-### 5. تطبيقها في الإنتاج
-- أضف في آلة حالة المشتبه (`SuspectMentalState`) ثلاث حالات واضحة: `GUARDED` (دفاعي — الهجوم ينعكس عليك، الصمت يجعله يرتبك)، `VULNERABLE` (مضطرب — الهجوم ينجح الآن)، `CLOSING` (على وشك الانسحاب — الصمت يضيّع الفرصة).
-- اربط كل حالة بـ `Idle Animation` محددة وتعابير دقيقة (نظرة جانبية، عضّ الشفة، طقطقة الأصابع على الطاولة) كي يقرأ اللاعب حالة الخصم بالعين لا عبر أيقونة مكتوب عليها «صامت الآن!».
+### 6. Limits
+Silence offered on every line, with no clear difference in the opponent's face, becomes a dull guess. Use it only at the peaks of an interrogation, and let body language show plainly why this moment calls for it.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تكرر استخدام الصمت في كل سطر حواري من دون تفاوت واضح في تعابير الخصم، يتحول إلى لعبة تخمين مملة («هل أضغط صمت أم سؤال الآن؟»). استخدمه في ذروات الاستجواب فقط، واجعل لغة جسد الخصم تقرأ بوضوح تام سبب اختيار الصمت في تلك اللحظة دون غيرها.
+### 7. Taste test
+> **Ask:** Do your decisive interrogations contain at least one moment where choosing not to speak is the only move that breaks the lie and draws out the confession?
+>
+> **Reject if:** silence is missing from the confrontation mechanics, or is a "no reply" that neither changes the opponent's behavior nor reveals anything new.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد في الاستجوابات الحاسمة موقف واحد على الأقل يكون فيه الامتناع الواعي عن الكلام هو الحركة الوحيدة التي تكسر الكذبة وتستدرج الاعتراف؟
-> **شرط الرفض:** إذا كان الصمت غائباً تماماً عن آليات المواجهة، أو كان مجرد «لا رد» لا يولّد تغيّراً في سلوك الخصم ولا يكشف معلومة جديدة، فالمواجهة أحادية البعد وتُعدّل.
+## 14. Cap the active evidence at what memory holds
 
----
+**Use when:** you are setting the size of the evidence bag or the desk files for one confrontation.
 
-## 14. تسقيف الأدلة النشطة بحد أقصى للذاكرة العاملة (Working-Memory Cap on Active Evidence)
+### 1. Human core
+Nobody can hold 30 similar clues in mind during one confrontation. Open a bag with 25 papers, a key, and an old letter from chapter one, get asked for the decisive proof against one sentence, and you freeze. With three to five sharp sheets that all look relevant, players can turn them over in their heads and reach the answer.
 
-### 1. الجوهر البشري
-الذاكرة العاملة للإنسان لا تحتمل استحضار 30 قرينة متشابهة في لحظة مواجهة واحدة. حين يفتح اللاعب حقيبة أدلة مزدحمة بـ 25 ورقة ومفتاحاً ورسالة قديمة من الفصل الأول ويُطلب منه تقديم الدليل القاطع ضد جملة معينة، لا يشعر بالذكاء بل بالشلل والغرق. العقل البشري يلمع حين تضع أمامه **ثلاث إلى خمس أوراق حادّة** كلها ذات صلة ظاهرية، فيقلّبها في ذهنه بسرعة ويصل للحظة الإدراك الخاطفة من دون أن يتيه في فهرس المستودع.
+### 2. In practice
+- Cap active evidence at 3 to 5 core pieces per confrontation or mini case early on, and never go beyond 7, even at the peak of the last case.
+- Prune automatically (`Auto-Archival`). Once a piece from an earlier chapter is spent, or has proved its sub-fact, move it to a `Resolved Archive` tab. It stays readable and no longer crowds the confrontation screen.
+- Merge related evidence into one `Evolving Evidence Card` instead of four separate cards. The autopsy report gains a line when the poison is identified, and the bag gains no icon.
+- Give each active piece an icon distinct in shape and color, and a description of `15–20 words` at most that states only the physical fact. One glance, one second, and the player remembers it.
 
-### 2. التنفيذ العملي
-- اضبط الحد الأقصى للأدلة النشطة داخل المواجهة أو القضية المصغّرة عند **3 إلى 5 قطع أساسية** في القضايا المبكرة، ولا تتجاوز **7 إلى 9 قطع** حتى في ذروة القضية الأخيرة.
-- طبّق **«التقليم التلقائي النظيف» (`Auto-Archival`)**: بمجرد انتهاء فائدة دليل من فصل سابق أو إثبات حقيقة فرعية به، انقله تلقائياً إلى تبويب «الأرشيف المغلق» (`Resolved Archive`) بحيث يبقى قابلاً للقراءة للذكرى لكنه لا يزاحم الأدلة النشطة في شاشة المواجهة.
-- ادمج الأدلة المترابطة في «ملف واحد متطور» (`Evolving Evidence Card`) بدلاً من إنشاء أربع بطاقات منفصلة: مثلاً بطاقة «تقرير التشريح» تُحدّث بسطر إضافي حين تكتشف نوع السمّ، فلا تتضاعف الأيقونات في الحقيبة.
-- امنح كل دليل نشط **صورة رمزية مميزة هندسياً ولونياً** وجملة وصف لا تتعدى `15–20 كلمة` تُلخّص الحقيقة المادية فقط، حتى يستعيده الذهن بنظرة واحدة خلال ثانية واحدة.
+### 3. Dead vs alive
+- **Dead:** a bloated bag of 28 items, including "Bus ticket (Chapter 1)", "Rusty key", and six letters with near-identical icons. Every search for a contradiction means scrolling through three pages.
+- **Alive:** during the testimony, the table shows only the 5 active pieces tied to it, each with its own shape and a quick description: scene photo, stopped watch, laundry receipt, doctor's report, neighbor's statement. Any of them could be the bullet.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حقيبة جرد متضخمة تحتوي على 28 غرضاً منها «تذكرة حافلة من الفصل الأول»، «مفتاح صدئ»، و«ست رسائل متشابهة الأيقونة»؛ يضطر اللاعب للتمرير بين ثلاث صفحات في كل مرة يبحث فيها عن دليل للتناقض.
-- **حيّ ✅ (ذائقة بشرية):** أثناء استجواب الشاهد، تضع اللعبة على الطاولة 5 أدلة نشطة فقط ترتبط بهذه الشهادة، لكل منها شكل فريد ووصف خاطف: صورة المسرح، ساعة متوقفة، إيصال المغسلة، تقرير الطبيب، وشهادة الجار — فيشعر اللاعب أن كل قطعة في يده طلقة حيّة.
+### 4. In real games
+- In [Nintendo Everything's interview with Shu Takumi on the beginnings of Ace Attorney](https://nintendoeverything.com/ace-attorney-creator-on-initial-prototype-and-nearly-suspending-development-maya-and-mias-origins-more/), its creator reveals that development was nearly suspended because testers of the first prototype got completely lost. The team fixed the flaws, which included setting a time for cross-examination and limiting the evidence to five pieces so players could keep the logic in their heads.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في [مقابلة شو تاكومي مع Nintendo Everything حول بدايات Ace Attorney](https://nintendoeverything.com/ace-attorney-creator-on-initial-prototype-and-nearly-suspending-development-maya-and-mias-origins-more/)، يكشف المبدع أن تطوير اللعبة كاد يُعلَّق لأن مختبري النموذج الأول ضاعوا تماماً، فأصلح الفريق العيوب ومنها تحديد وقت الاستجواب وحصر الأدلة في **خمس قطع** كي يمسك اللاعب بخيوط المنطق في رأسه.
+### 5. In production
+- In `EvidenceInventory.gd`, sort items by `status: ACTIVE | ARCHIVED | MERGED`. Add an editor check with a constant (`MAX_ACTIVE_EVIDENCE = 7`) that warns the case designer whenever active evidence in one scene passes the cap.
+- Before adding any piece, ask whether the information could be an update inside a document that already exists. In 70% of cases the answer is yes, and the table stays sharp.
 
-### 5. تطبيقها في الإنتاج
-- في `EvidenceInventory.gd`، قسّم العناصر عبر حالة `status: ACTIVE | ARCHIVED | MERGED`، واضبط ثابتاً للتدقيق في أدوات المحرر (`MAX_ACTIVE_EVIDENCE = 7`) يطلق تحذيراً لمصمم القضية كلما تجاوزت الأدلة النشطة في مشهد واحد هذا السقف.
-- قبل إضافة أي دليل جديد، اسأل نفسك: «هل يمكن دمج هذه المعلومة كتحديث داخل وثيقة موجودة أصلاً؟» في 70% من الحالات الجواب نعم، وهو ما يُبقي طاولة اللاعب حادّة كالشفرة.
+### 6. Limits
+Two active pieces in a decisive confrontation expose the answer (a blind guess has a 50% chance) and the presentation loses its weight. For standard confrontations, `4–6` active pieces is the best cap: few enough for working memory, enough that the right choice is a deduction.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا قلّلت الأدلة النشطة إلى قطعتين فقط في مواجهة حاسمة، فسيفضح القيد الإجابة فوراً (فرصة 50% بالتخمين الأعمى) وتفقد لحظة التقديم هيبتها. السقف الذهبي هو `4–6` قطع نشطة في المواجهات القياسية: قليلة بما يكفي لتسعها الذاكرة العاملة، وكثيرة بما يكفي لجعل الاختيار الصحيح استنتاجاً حقيقياً لا صدفة.
+### 7. Taste test
+> **Ask:** Can the player see all active evidence for the current confrontation at once (or with one scroll at most) and remember what each piece means without rereading long paragraphs?
+>
+> **Reject if:** more than 7 active pieces crowd one confrontation screen, or items from finished chapters still compete with the current case.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب رؤية كل أدلته النشطة للمواجهة الحالية دفعة واحدة (أو بنقرة تمرير واحدة كحد أقصى) وتذكّر ما يمثله كل دليل دون إعادة قراءة فقرات طويلة؟
-> **شرط الرفض:** إذا تكدّس أكثر من 10 أدلة نشطة غير مفلترة في شاشة مواجهة واحدة، أو بقيت أغراض فصول منتهية تزاحم أدلة القضية الراهنة، فالحقيبة تقتل الذاكرة العاملة وتُقلّم فوراً.
+## 15. Press the witness, then present the proof
 
----
+**Use when:** you are designing interrogation screens where the player breaks a lying witness's alibi.
 
-## 15. حلقة الضغط ثم المواجهة لكشف التصدع المنطقي (Press-and-Present Contradiction Loop)
+### 1. Human core
+A clever liar does not put the lie in the first line. The crack appears only when you push on an innocent sentence and force a detail the witness had not planned. Quiet digging (press), then the strike (present), turns static text into a duel.
 
-### 1. الجوهر البشري
-الشاهد الكاذب الذكي لا يترك كذبة فاضحة في السطر الأول؛ إنه يقدّم رواية ملساء تبدو متماسكة ظاهرياً، ولا ينكشف الشرخ إلا حين تُمسك بجملة بريئة وتضغط عليها بسؤال متطفّل فيضطر لإضافة تفصيل لم يحسب حسابه. هذه الثنائية الإيقاعية — **التنقيب الهادئ («اضغط»)** يليه **الانقضاض الصاعق («اعرض الدليل!»)** — تحوّل قراءة النص الجامد إلى مبارزة حركية لها نفس نشوة تسديد ضربة قاضية في ألعاب القتال.
+### 2. In practice
+- Build each testimony from 4 to 6 linked statements that the player can flip through freely. Do not always leave the contradiction in view on the first pass. Hide the fatal detail behind an ordinary statement that opens only through `Press`.
+- When the player presses the right statement, the witness adds a new statement to the same testimony, or rewords the old one with a flash and an instant text update. The player builds the gap they will strike on the next pass.
+- Make `Present` hit hard within `300–500ms`: the music cuts to silence, a flash or camera jolt, a slammed table or slapped sheet of paper, and the witness's pose flips from cold confidence to confusion.
+- Reward presses on harmless statements too, with human detail, a noir joke, or a faint hint toward the one that matters, so pressing never feels wasted.
 
-### 2. التنفيذ العملي
-- ابنِ كل شهادة استجواب من **4 إلى 6 جمل مترابطة** قابلة للتقليب للأمام والخلف بحرية؛ لا تضع التناقض مكشوفاً دائماً من الجولة الأولى، بل اخفِ التفصيل القاتل وراء جملة تبدو عادية لا ينكشف خلفها إلا عند استخدام زر **«اضغط / استفسر» (`Press`)**.
-- عندما يضغط اللاعب على الجملة الصحيحة، يضيف الشاهد **جملة جديدة داخل الشهادة نفسها** (أو يعدّل صياغة الجملة القديمة مع وميض بصري وتحديث فوري للنص)، وبذلك يبني اللاعب بيده الثغرة التي سيضربها في الدورة التالية.
-- اجعل لحظة **«عرض الدليل» (`Present`)** انفجاراً حسياً لا يُنسى خلال `300–500ms`: صمت مفاجئ يقطع الموسيقى، ومضة إضاءة أو صدمة كاميرا، صوت ضربة طاولة أو صفعة ورقية، وتغيّر فوري في وقفة الشاهد من الثقة الباردة إلى الارتباك.
-- كافئ الضغط على الجمل غير القاتلة أيضاً بمعلومات إنسانية أو نكات نوار أو تلميح خفي يشير نحو الجملة المهمة، كي لا يبدو «الضغط» مضيعة وقت عقيمة بل حواراً حياً.
+### 3. Dead vs alive
+- **Dead:** the witness gives one long speech, then an "Accuse of lying" button appears. The player picks evidence from a list without having questioned anything. It feels like a college exam.
+- **Alive:** Guard: "I heard the scream and ran straight to the door." You press: "What were you doing before that?" He stumbles, and a line joins the testimony: "Watching the news. Eight o'clock sharp!" You present the power company's report: the whole block had been dark since 7:30. He has nothing to say.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يقرأ الشاهد خطبة واحدة طويلة ثم يظهر زر «اتّهم الكذب» فيختار اللاعب دليلاً من القائمة دون أي استنطاق تفصيلي أو تعديل في أقوال الشاهد؛ تمر المواجهة ببرود شاشة اختبار جامعي.
-- **حيّ ✅ (ذائقة بشرية):** يقول الحارس «سمعتُ الصرخة فركضتُ فوراً نحو الباب». تضغط على الجملة فتسأله: «ماذا كنت تفعل قبلها؟» فيتعثّر ويضيف للشهادة: «كنتُ أشاهد النشرة الإخبارية في الساعة الثامنة تماماً!» — هنا بالضبط تضربه بتقرير انقطاع الكهرباء عن الحي منذ السابعة والنصف فينهار صامتاً.
+### 4. In real games
+- The pair of `Press` and `Present` is what turns a text detective story into a tense interactive game in *Ace Attorney*. In [Shu Takumi's conversation with Atsushi Inaba about designing it](https://gyakutensaibanlibrary.blogspot.com/2017/02/drunkard-takumi-shu-x-final-boss-inaba.html), a lawyer exposing contradictions is described as a nearly settled mechanic before any story existed.
+- Looping through a short, dense testimony makes players watch every word. According to [the Nintendo Everything interview](https://nintendoeverything.com/ace-attorney-creator-on-initial-prototype-and-nearly-suspending-development-maya-and-mias-origins-more/), after the first prototype the team added a defined cross-examination time with a cue telling the player when their deduction is due.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- ثنائية «الضغط (`Press`) وتقديم الدليل (`Present`)» هي ما يحوّل رواية بوليسية نصية إلى لعبة تفاعلية مشحونة بالأدرينالين، حيث يختبر اللاعب الجمل ويجبر الشاهد على التورط بلسانه قبل الضربة القاضية. ويذكر [حوار شو تاكومي مع أتسوشي إينابا حول تصميم Ace Attorney](https://gyakutensaibanlibrary.blogspot.com/2017/02/drunkard-takumi-shu-x-final-boss-inaba.html) أن محامياً يكشف التناقضات كان ميكانيكاً شبه محسوم قبل أن توجد أي قصة.
-- وإيقاع الاستجواب المتكرر عبر شهادة قصيرة مركّزة يجعل اللاعب يراقب كل كلمة كمن يفكّك قنبلة. وتذكر [مقابلة Nintendo Everything](https://nintendoeverything.com/ace-attorney-creator-on-initial-prototype-and-nearly-suspending-development-maya-and-mias-origins-more/) أن الفريق أضاف بعد النموذج الأول وقت استجواب محدداً مع تنبيه يُعلم اللاعب متى يحين استنتاجه.
+### 5. In production
+- Design a `TestimonyResource` with a `statements` array. Each statement holds `{id, text, press_dialogue, unlocks_statement_id, valid_evidence_ids: Array[String], contradiction_scene}`.
+- Do not accept the right evidence on one statement only when two neighbors carry the same contradiction. List its ID in `valid_evidence_ids` for every statement it contradicts, so nobody is punished for hitting the lie in statement 3 instead of 4.
 
-### 5. تطبيقها في الإنتاج
-- صمّم بنية بيانات `TestimonyResource` تحوي مصفوفة `statements`؛ كل جملة تحمل `{id, text, press_dialogue, unlocks_statement_id, valid_evidence_ids: Array[String], contradiction_scene}`.
-- تجنّب الخطأ الشائع المتمثل في قبول الدليل الصحيح على جملة واحدة فقط بينما جملتان متجاورتان تحملان نفس التناقض منطقياً؛ أدرج معرّف الدليل في `valid_evidence_ids` لكل جملة يتناقض معها فعلاً حتى لا يعاقَب اللاعب الذكي لأنه ضرب الكذبة في الجملة رقم 3 بدلاً من 4.
+### 6. Limits
+If every testimony makes the player press all six statements just to open a seventh, pressing is a click tax. Mix testimonies whose contradiction can be struck on the first pass with others that need one suspicious statement pressed first.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت كل شهادة تجبر اللاعب على ضغط جميع الجمل الست ميكانيكياً فقط لفتح الجملة السابعة (أسلوب «اضغط على كل شيء كالمكنسة»)، يموت التفكير ويتحول «الضغط» إلى ضريبة نقرات مملة. نوّع بين شهادات يُضرب تناقضها مباشرة من أول دورة، وأخرى تتطلب ضغط جملة واحدة مشبوهة لانتزاع التفصيل المخبّأ.
+### 7. Taste test
+> **Ask:** Does the player have to question the witness to extract a new gap, then strike it with physical evidence at the moment the opponent's confidence breaks?
+>
+> **Reject if:** the player can pass by clicking every question in order without finding one physical contradiction, or is punished for presenting the right evidence on a neighboring statement with the same meaning.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يجبر الاستجواب اللاعب على استنطاق الشاهد لاستخراج ثغرة جديدة ثم ضربها بدليل مادي في لحظة إيقاعية تنكسر فيها ثقة الخصم؟
-> **شرط الرفض:** إذا استطاع اللاعب اجتياز الاستجواب بمجرد النقر المتسلسل على كل الأسئلة من دون اكتشاف تناقض مادي واحد، أو عوقب على تقديم الدليل الصحيح في جملة متجاورة تحمل نفس المعنى، فالحلقة مكسورة وتُصلح.
+## 16. Let the player build the lie
 
----
+**Use when:** you are flipping the detective formula so the player commits the crime and hides the traces.
 
-## 16. الاستنتاج العكسي: هندسة الكذبة وحماية الذريعة كمجرم (Reverse-Mystery Alibi Engineering)
+### 1. Human core
+Wiping your own prints while police footsteps approach mixes guilt, nerve, and calculation. The player builds a story with no contradictions, and the system plays the detective who catches every slip they made in the next room.
 
-### 1. الجوهر البشري
-الجلوس على كرسي المحقق ممتع، لكن الجلوس على كرسي الجاني الذي يمسح بصماته بينما تقترب خطوات الشرطة من الباب يضرب وتراً عصبياً مختلفاً تماماً: مزيجاً ماكراً من الذنب والجرأة وحساب الاحتمالات. هنا ينقلب ميكانيك الاستنتاج 180 درجة؛ بدلاً من البحث عن التناقض، تصبح أنت المهندس الذي يبني «قصة متماسكة خالية من التناقضات»، ويصبح النظام الذكي هو المحقق الذي يصطاد كل هفوة نطقت بها في الغرفة المجاورة.
+### 2. In practice
+- Build an `NPC Knowledge Graph` that tracks three lists for every character: what they saw, what they heard from you, and what a third character passed on. The thrill is a witness confronting you at the end with a lie you forgot telling their friend two hours ago.
+- Give the player four jobs under time pressure: (1) hide or destroy the physical trace, (2) create an `Alibi Witness` who sees you elsewhere, (3) silence or win over whoever glimpsed something, (4) plant evidence or a motive on a convincing scapegoat.
+- Keep a run short (`20–35 minutes`) and quick to replay (`Time-Loop Replayability`). The player remembers schedules and secrets, so replays become planning for a perfect heist.
+- Do not reveal at once that a lie was caught. Let the witness smile and nod, then set the bomb off at the final table, where testimonies cross in front of everyone.
 
-### 2. التنفيذ العملي
-- ابنِ في المحرك **«دفتر معرفة الآخرين» (`NPC Knowledge Graph`)** يتعقّب بدقة ثلاث قوائم لكل شخصية غير لاعبة: ما رأته بعينها، ما سمعته منك، وما نقلته لها شخصية ثالثة — لأن قلب الإثارة هو أن يواجهك شاهد في النهاية بكذبة نسيت أنك قلتها لصديقه قبل ساعتين.
-- صمّم **أربعة أركان لحماية الجريمة** يجب على اللاعب إدارتها تحت ضغط الوقت: (1) إخفاء الأثر المادي أو تدميره، (2) صنع شاهد ذريعة (`Alibi Witness`) يراك في مكان آخر، (3) إسكات أو استمالة من لمح شيئاً، (4) زرع دليل أو دافع يورّط كبش فداء مقنعاً.
-- اجعل الدورة الواحدة قصيرة ومضغوطة (`20–35 دقيقة`) وقابلة لإعادة اللعب السريع (`Time-Loop Replayability`) مع حفظ ما تعلّمته في ذهنك عن جداول الشخصيات وأسرارها، بحيث تتحول الإعادة إلى تخطيط جراحي مصقول كالسرقة المثالية.
-- لا تكشف للاعب فوراً أن كذبته فُضحت؛ دَع الشاهد يبتسم ويهز رأسه بصمت، ثم اجعل القنبلة تنفجر على طاولة التحقيق الختامية حين تتقاطع الشهادات أمام الجميع.
+### 3. Dead vs alive
+- **Dead:** a "be the killer" game offers `[Lie: 75% success]` on a random roll, and no witness remembers what you said five minutes ago.
+- **Alive:** at eight in the morning you push your husband off the deck. You tell the waiter you slept until ten, then slip and chat with another passenger about the weather at nine. At four, around the table, she smiles in front of the captain: "How odd. I thought you slept until ten." The alibi is gone.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة «كن أنت القاتل» تعطي اللاعب شريط حوار عادياً فيه خيار `[كذب — نجاح 75%]` يعتمد على رمية نرد عشوائية، وتنتهي المهمة دون أن يتذكر أي شاهد ما قلته قبل خمس دقائق.
-- **حيّ ✅ (ذائقة بشرية):** ترمي زوجك من ظهر السفينة في الثامنة صباحاً؛ تخبر النادل أنك كنتِ نائمة حتى العاشرة، ثم ترتكبين خطأً صغيراً فتعلقين أمام الراكبة الأخرى على الطقس في التاسعة. عند اجتماع المائدة في الرابعة عصراً، تبتسم الراكبة وتقول أمام القبطان: «غريب، ظننتكِ نائمة حتى العاشرة!» فتنهار ذريعتك في ثانية.
+### 4. In real games
+- Jon Ingold details in [Game Developer's article on how Overboard! is built](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) an engine that tracks every statement and physical trace the heroine leaves over eight hours. The final scene becomes a systemic trial that turns the player's own words and contradictions against them, unless they built a solid alibi and planted another suspect.
+- In [Jon Ingold's GDC talk "The Burden of Proof"](https://www.youtube.com/watch?v=--3meejDM-U), Ingold explains that the game is built on replaying until you win. The final confrontation goes through the evidence piece by piece (the earring, for example), so the player knows what convicted them this time and starts the next run with different facts.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يفصّل جون إنغولد في [مقال Game Developer حول هندسة Overboard!](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) كيف بنوا محركاً يتتبع كل تصريح وأثر مادي تتركه البطلة في ثماني ساعات، ويحوّل المشهد الختامي إلى محكمة جهازية تستخدم كلمات اللاعب نفسه وتناقضاتها ضده ما لم يبْنِ ذريعة صلبة ويزرع تهمة بديلة.
-- ويشرح إنغولد في [محاضرة Jon Ingold «The Burden of Proof» في GDC](https://www.youtube.com/watch?v=--3meejDM-U) أن اللعبة مبنية على الإعادة حتى الفوز: المواجهة الختامية تستعرض الأدلة واحداً واحداً (القرط مثلاً)، فيعرف اللاعب ما الذي أدانه هذه المرة ويبدأ الجولة التالية بمعطيات مختلفة.
+### 5. In production
+- Store each lie as a record, `{claim_id, topic, claimed_value, told_to_npc}`, in an `AlibiLedger`. When the characters gather, compare every pair that shares a `topic`. Different values, or a clash with a `PhysicalFact` the player did not hide, trigger the accusation dialogue.
+- Add `Fast-Forward Seen Lines` to replays, plus a short objectives book of what earlier runs uncovered.
 
-### 5. تطبيقها في الإنتاج
-- خزّن كل كذبة يطلقها اللاعب كسجل منظم `{claim_id, topic, claimed_value, told_to_npc}` في `AlibiLedger`؛ وعندما تجتمع الشخصيات في مشهد المواجهة، يمرّ النظام على كل زوج من السجلات المشتركة في `topic` مع قيم مختلفة (أو متعارضة مع `PhysicalFact` لم يُخفِه اللاعب) ليُطلق حوار الاتهام تلقائياً.
-- أضف في شاشة الإعادة خيار «التخطي الذكي» (`Fast-Forward Seen Lines`) ودفتر أهداف مختصرة للأشياء التي كشفتها في الجولات السابقة حتى تظل الإعادة ممتعة وخالية من الملل.
+### 6. Limits
+If success needs one rigid 12-step sequence with no creative alternative, sly planning becomes trial and error. Design at least 3 to 4 ways to get away with it: frame a rival, stage an accident, bribe a witness, or quietly destroy the evidence.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تطلبت الخطة الناجحة تسلسلاً وحيداً جامداً من 12 خطوة بالملّي من دون أي بدائل إبداعية، فستتحول لعبة التخطيط الماكر إلى «لغز طريق واحد مميت» يضيع فيه اللاعب بالمحاولة والخطأ. صمّم 3 إلى 4 طرق مختلفة على الأقل للإفلات من العقاب (توريط غريم، افتعال حادث، رشوة شاهد، أو إتلاف الأدلة بصمت).
+### 7. Taste test
+> **Ask:** Can the system detect a contradiction between lies told to two different characters and use it to bring the player down?
+>
+> **Reject if:** random luck tests (`Speech Check %`) replace logical alibi tracking, or characters ignore what you lied to them about earlier.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع النظام اكتشاف تناقض بين كذبتين نطق بهما اللاعب أمام شخصيتين مختلفتين واستخدامه فعلياً لإسقاطه في المواجهة؟
-> **شرط الرفض:** إذا استبدلت اللعبة تتبع الذرائع المنطقي باختبارات حظ عشوائية (`Speech Check %`) أو تجاهلت الشخصيات ما كذبت به سابقاً، فالاستنتاج العكسي زائف ويُعاد بناؤه.
+## 17. Give every vital fact three routes
 
----
+**Use when:** you are designing a semi-open investigation or a simulated city that allows emergent solutions.
 
-## 17. تعدد المسارات الجهازية للوصول إلى الدليل في عالم محاكى (Systemic Multi-Path Evidence Acquisition)
+### 1. Human core
+In a linear case you wonder which button the designer wants pressed. In a systemic one (`Systemic Investigation`) you wonder how a real detective would find out who visited this apartment last night. When bribing the guard, sneaking into the camera room, searching the trash, and tracing a café receipt all work, the city becomes opponent and partner.
 
-### 1. الجوهر البشري
-في التحقيقات الخطية، تسأل نفسك: «ما هو الزر الذي يريد المصمم مني أن أضغطه الآن؟». أما في التحقيق الجهازي (`Systemic Investigation`)، فتسأل نفسك: «لو كنتُ محققاً حقيقياً في هذه المدينة الماطرة، كيف كنت سأعرف من زار هذه الشقة البارحة؟». عندما تستطيع الوصول للحقيقة عبر رشوة الحارس، أو التسلل لغرفة كاميرات المراقبة، أو تفتيش سلة القمامة، أو اقتفاء أثر فاتورة من المقهى المقابل، يختفي ظلّ المصمم بالكامل وتصبح المدينة نفسها خصمك وشريكك.
+### 2. In practice
+- Apply the `3-Vector Rule` to every vital fact. It must exist in the world through at least three layers: social (ask neighbors, bribe an employee), physical (fingerprint, receipt, key, address book), and digital or archival (camera, call log, employee database).
+- Separate the truth from the written dialogue. Every citizen has a living record (name, job, daily schedule, blood type, handwriting, phone number, fingerprints), and the crime leaves traces from that record, never from a script made for the case.
+- Make tools that cross over instead of keys for single locks. Fingerprint powder, shoe size matching, the paper phone book, and the `Lockpick` work on any object or door in the city, beyond "mission door 4".
+- Price each route differently. The legal way is slower and may close doors, breaking in is faster but brings alarms and pursuit, and bribery drains limited money. The player picks their own detective's style.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **«المسارات الثلاثة المستقلة» (`3-Vector Rule`)** لكل معلومة حيوية: يجب أن توجد المعلومة في العالم المادي عبر ثلاث طبقات على الأقل — **طبقة اجتماعية** (سؤال جيران أو رشوة موظف)، **طبقة مادية** (بصمة، إيصال، مفتاح، دفتر عناوين)، و**طبقة رقمية/أرشيفية** (كاميرا، سجل مكالمات، قاعدة بيانات موظفين).
-- افصل «وجود الحقيقة» عن «نص الحوار المكتوب»: كل مواطن يملك سجلاً حياً (الاسم، العمل، جدول اليوم، فصيلة الدم، خط اليد، رقم الهاتف، البصمات)؛ الجريمة تترك آثاراً فيزيائية من هذا السجل نفسه لا من سكريبت خاص بالقضية.
-- اصنع **أدوات تحقيق قابلة للتقاطع** لا مفاتيح لأقفال وحيدة: مسحوق البصمات، مطابقة مقاس الحذاء، دليل الهاتف الورقي، وأداة فتح الأقفال (`Lockpick`) تعمل على أي جسم أو باب في المدينة، لا على «باب المهمة رقم 4» فقط.
-- ضع ثمناً ومخاطرة مختلفة لكل مسار: الطريق القانوني أبطأ وقد يغلق أبواباً، الاقتحام أسرع لكنه يجرّ مطاردة وإنذاراً، والرشوة تستنزف مالك المحدود؛ فيختار اللاعب أسلوب محققه الشخصي لا أسلوب المصمم.
+### 3. Dead vs alive
+- **Dead:** the locked apartment opens only with a key from one bar after one linear conversation, though the window is open, there is a vent, and the detective carries a crowbar. Progress hangs on a single `QuestFlag`.
+- **Alive:** you need the name of the colleague who threatened the victim. Break into his office at night and read his mail, pay the restaurant worker 50 coins to describe the man she argued with, or lift a laundry receipt from the apartment trash and match its fingerprint to the company's staff records.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شقة جريمة فيها باب مقفول لا يُفتح إلا بمفتاح موجود في حانة محددة بعد حوار خطي واحد، رغم أن النافذة مفتوحة والمحقق يملك عتلة وفتحة تهوية — لأن المصمم ربط تقدم المهمة بـ `QuestFlag` واحد.
-- **حيّ ✅ (ذائقة بشرية):** تحتاج اسم زميل الضحية الذي هددها؛ يمكنك أن تقتحم مكتبه ليلاً لقراءة بريده، أو تطلب من عامل المطعم وصف الرجل الذي تشاجر معه مقابل 50 عملة، أو تلتقط إيصال الغسيل من سلة قمامة الشقة وتطابق بصمة الإصبع عليه مع سجل موظفي الشركة.
+### 4. In real games
+- In [the GamesIndustry.biz interview about Shadows of Doubt](https://www.gamesindustry.biz/making-a-true-detective-game-in-shadows-of-doubt), Cole Jefferies describes wanting the player to be the detective, instead of being told a detective's story. So the game got as many routes to the answer as possible, from tracing calls between citizens to checking surveillance cameras and asking neighbors, and the player chooses among them.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يستعرض كول جيفريز في [حواره مع GamesIndustry.biz حول Shadows of Doubt](https://www.gamesindustry.biz/making-a-true-detective-game-in-shadows-of-doubt) أنه أراد أن يكون اللاعب هو المحقق فعلاً لا أن تُروى له قصة محقق، فبنى أكبر عدد من الطرق إلى الجواب — من تتبّع المكالمات بين المواطنين إلى مراجعة كاميرات المراقبة وسؤال الجيران — وترك للاعب اختيار أيها يستعمل.
+### 5. In production
+- Model the citizen (`CitizenRecord`) as one `Resource` or SQLite table. The `CaseGenerator` must not invent evidence. It stamps traces from the culprit's own fields: fingerprint, shoe size, the invoice for a weapon bought in a real shop in the city, and the call record with the victim.
+- You do not need a city of a thousand. A small noir hotel with 15 characters, daily schedules, call logs, and real keys gives systemic depth at a scope an independent team can control.
 
-### 5. تطبيقها في الإنتاج
-- ابنِ نموذج بيانات «المواطن» (`CitizenRecord`) كـ `Resource` أو جدول SQLite موحد، واجعل مولّد القضية (`CaseGenerator`) لا يخترع أدلة من العدم، بل يطبع آثاراً حقيقية من حقول الجاني (بصمته، مقاس حذائه، فاتورة شرائه لسلاح من متجر حقيقي في المدينة، وسجل اتصاله بالضحية).
-- لا تحتاج مدينة من ألف شخص لتطبيق هذه الذائقة: حتى في فندق نوار صغير يضم **15 شخصية فقط** بجدول يومي وسجلات مكالمات ومفاتيح حقيقية، ستحصل على ثراء جهازي مذهل بنطاق إنتاجي يمكن لفريق مستقل السيطرة عليه بالكامل.
+### 6. Limits
+Total freedom breaks when the chain of evidence is cut or the player drowns in 50 random threads. Start every case from one clear, solid entry point (the crime scene, a specific phone call), then fan out.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الحرية الجهازية المطلقة تنقلب إلى فوضى مكسورة إذا انقطعت سلسلة الأدلة أو غرق اللاعب في 50 خيطاً عشوائياً بلا توجيه أولي. ابدأ كل قضية بنقطة دخول واحدة واضحة وصلبة (مسرح الجريمة أو اتصال هاتفي ملموس)، ثم افتح منها المروحة الجهازية للمسارات المتعددة.
+### 7. Taste test
+> **Ask:** Can two players reach the same suspect in two completely different ways, one social and legal, the other sneaking in the field?
+>
+> **Reject if:** the case stops dead at one lock or one linear conversation with no physical or archival alternative in the world.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعبان مختلفان الوصول إلى هوية المشتبه به نفسه بطريقتين مختلفتين تماماً (أحدهما اجتماعي قانوني والآخر متسلل ميداني)؟
-> **شرط الرفض:** إذا توقفت القضية بالكامل عند قفل واحد أو حوار خطي وحيد لا يوجد له بديل مادي أو أرشيفي في العالم، فالعالم المحاكى مجرد واجهة خطية مموّهة.
+## 18. Tell the player when they are close
 
----
+**Use when:** players get frustrated because they are a hair away from the right solution.
 
-## 18. التغذية الراجعة الجزئية بدلاً من الرفض الثنائي القاسي (Partial Correctness Feedback Over Binary Rejection)
+### 1. Human core
+A player spends twenty minutes on a theory with 8 blanks and gets 7 right. A cold "Wrong!" destroys their trust in all of it, and they wipe the board or quit. "You have two mistakes or fewer" does the reverse: they look closer.
 
-### 1. الجوهر البشري
-لا شيء يُطفئ حماس محقق ذكي أسرع من أن يبذل عشرين دقيقة في بناء نظرية معقّدة من 8 فراغات، ويكون مُحقاً في 7 منها ومخطئاً في تفصيل واحد صغير، فتصفعه الشاشة بكلمة باردة: «خطأ!». الرفض الثنائي الأعمى يدمّر ثقة اللاعب في كل الأجزاء الصحيحة التي بذل فيها عقله، فيمسح اللوحة كلها ويصاب بالإحباط أو يغلق اللعبة. التغذية الراجعة الجزئية («لديك خطأ أو خطآن فقط») تفعل العكس تماماً: إنها تشعل شرارة التركيز الجراحي وتقول لعقله: «أنت قريب جداً — دقّق الآن!».
+### 2. In practice
+- Replace right/wrong with a ladder of 4 feedback levels when a deduction board is checked:
+  1. **Far (more than 2 mistakes):** "The theory is incomplete or contains several contradictions." Do not say where.
+  2. **Very close (`1–2` mistakes):** "You are very close. There are one or two mistakes on this board." Add a light, warm chime.
+  3. **One specific mistake (optional, after two close attempts):** a gentle hint at the area ("Check the method") without revealing the word.
+  4. **100% complete:** the board locks with the permanent stamp and a quiet sound of celebration.
+- Never reveal *which* blank is wrong at level two. That reopens random guessing on a single slot.
+- If a case has several independent boards (identities, map, events), give partial feedback for each one separately, so small wins keep the player moving.
 
-### 2. التنفيذ العملي
-- استبدل النتيجتين الخامتين (`صح / خطأ`) بسُلّم ذكي من **4 مستويات تغذية راجعة** عند فحص لوحة الاستنتاج:
-  1. **بعيد (أكثر من 2 أخطاء):** «الفرضية غير مكتملة أو تحوي عدة تناقضات» (بلا تحديد مكان الخطأ).
-  2. **قريب جداً (`1–2` أخطاء فقط):** «أنت قريب جداً — هناك خطأ أو خطآن فقط في هذه اللوحة» (مصحوباً بصوت رنين دافئ خفيف يرفع المعنويات).
-  3. **خطأ واحد محدد (اختياري بعد محاولتين قريبتين):** تلميح لطيف للقطاع الذي فيه الخلل («تحقّق من الوسيلة» دون كشف الكلمة).
-  4. **مكتمل 100%:** إغلاق اللوحة بالختم الثابت والاحتفال الصوتي الهادئ.
-- لا تكشف *أي* خانة هي الخطأ في المستوى الثاني فوراً، لأن ذلك يعيد فتح باب التخمين العشوائي لخانة واحدة! القول «خطأَين أو أقل» يُبقي التفكير حياً بينما يحمي اللاعب من هدم نظريته الصحيحة.
-- إذا احتوت القضية على عدة لوحات مستقلة (الهويات، الخريطة، الأحداث)، افصل التحقق الجزئي لكل لوحة على حدة حتى يحصد اللاعب انتصارات صغيرة متتابعة تغذّي زخمه.
+### 3. Dead vs alive
+- **Dead:** a board of 10 blanks. The player gets 9 right and one weapon wrong, clicks "Check", and the screen shakes red: "Incorrect answer." They start doubting the killer, the victim, and the motive, and clear everything.
+- **Alive:** the board glows calm amber: "Two mistakes or fewer." The player rereads only the method, sees they mixed up the two medicine bottles, corrects it, and the case closes.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لوحة من 10 فراغات؛ أصاب اللاعب 9 منها وأخطأ في اسم سلاح واحد، فيضغط «تحقّق» فتهتز الشاشة بالأحمر مع عبارة «إجابة خاطئة»؛ يشك اللاعب في القاتل والضحية والدافع ويمسح كل شيء من البداية.
-- **حيّ ✅ (ذائقة بشرية):** يضغط اللاعب «تحقّق» فتومض اللوحة بلون عنبري هادئ وتقول: «أنت على بُعد خطأين أو أقل من الحقيقة»؛ يبتسم اللاعب، يراجع فقرة الوسيلة وحدها، يكتشف أنه خلط بين زجاجتي الدواء، فيصححها وتنغلق القضية بنشوة كاملة.
+### 4. In real games
+- *The Case of the Golden Idol* tells players when they have `Two or fewer mistakes`, which lowers frustration without spoiling the deduction. On its testing method, the developer says in [Game Developer's report](https://www.gamedeveloper.com/business/-the-case-of-the-golden-idol-i-used-frequent-testing-to-improve-its-mystery-solving) that they relied on test interviews and on watching what players do and say.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تخبر *The Case of the Golden Idol* اللاعب بأن لديه «خطأَين أو أقل» (`Two or fewer mistakes`)، فتخفّض الإحباط دون التضحية بنقاء الاستنتاج. وعن منهج اختبارها يروي مطوّرها في [تقرير Game Developer](https://www.gamedeveloper.com/business/-the-case-of-the-golden-idol-i-used-frequent-testing-to-improve-its-mystery-solving) أنهم اعتمدوا على مقابلات الاختبار ومراقبة ما يفعله اللاعبون ويقولونه.
+### 5. In production
+- In `validate_panel(panel_id)`, compute `mismatch_count` (blanks that match none of their `accepted_variants`). Return `enum FeedbackTier { FAR, CLOSE_TWO_OR_FEWER, HINT_AREA, SOLVED }`, with `HINT_AREA` only after two close attempts on the same board.
+- Add a short `Cooldown 2–3s`, or require at least one changed blank before checking again, so nobody uses the amber message to swap one word ten times in a row.
 
-### 5. تطبيقها في الإنتاج
-- في دالة التحقق (`validate_panel(panel_id)`), احسب `mismatch_count` (عدد الفراغات غير المطابقة لأي من `accepted_variants`). أرجع `enum FeedbackTier { FAR, CLOSE_TWO_OR_FEWER, SOLVED }`.
-- أضف فترة تهدئة بسيطة (`Cooldown 2–3s` أو اشتراط تغيير خانة واحدة على الأقل قبل إعادة التقييم) حتى لا يستغل أحد الرسالة العنبريّة في النقر المتتالي العشوائي لتبديل كلمة واحدة عشر مرات.
+### 6. Limits
+On a tiny board (two or three blanks), "two mistakes or fewer" always appears, means nothing, and encourages blind guessing. Limit it to boards with 5 blanks or more. For small ones (3–4 blanks), use "one mistake" only when really needed, or an exact match with no levels.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت اللوحة صغيرة جداً (فراغان أو ثلاثة فقط)، فإن عبارة «خطأَين أو أقل» ستظهر دائماً وتفقد معناها بل تشجّع التخمين الأعمى. قصُر رسالة «خطأَين أو أقل» على اللوحات التي تحوي **5 فراغات فأكثر**، أما اللوحات الصغيرة (3–4 فراغات) فإما «خطأ واحد» عند اللزوم القصوى أو مطابقة كاملة بلا تدرّج.
+### 7. Taste test
+> **Ask:** If a smart player gets 1 blank wrong out of 8, does the game protect their trust in the seven correct deductions and keep them from tearing those down?
+>
+> **Reject if:** a large board (`>= 5` blanks) answers with a blind "Wrong" that treats `7/8` the same as `0/8`.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أخطأ لاعب ذكي في خانة واحدة فقط من أصل 8 خانات في لوحة استنتاج، هل تحفظ اللعبة ثقته في استنتاجاته السبع الصحيحة وتمنعه من هدمها؟
-> **شرط الرفض:** إذا ردت لوحة استنتاج كبيرة (`>= 5` خانات) برفض ثنائي أعمى («خطأ») يساوي بين من أصاب `7/8` ومن أصاب `0/8`، فالتغذية الراجعة قاسية ويجب تدرّجها.
+## 19. Stop before deduction becomes bookkeeping
 
----
+**Use when:** a case or DLC is growing and its characters and papers are multiplying.
 
-## 19. ضبط «سقف التعقيد» قبل تحول الاستنتاج إلى عمل كتابي ممل (Respecting the Roof of Complexity)
+### 1. Human core
+Late in development, more characters start to look like more depth. There is a threshold, the `Roof of Complexity`. Below it the player feels like Sherlock Holmes. Just past it they feel like an accountant checking 40 similar invoices at two in the morning. Good deduction comes from deep relationships between a few elements.
 
-### 1. الجوهر البشري
-يقع مصممو الألغاز في فخ الغرور التقني خاصة في المراحل المتأخرة والـ DLC: يظنون أن «الأكبر والأكثر شخصيات = أذكى وأعمق». لكن في دماغ اللاعب البشري توجد عتبة حرجة تسمى **«سقف التعقيد» (`Roof of Complexity`)**؛ قبلها يشعر اللاعب أنه شيرلوك هولمز، وبعدها بسنتمتر واحد يشعر أنه محاسب يراجع 40 فاتورة متشابهة في الثانية فجراً. الاستنتاج العظيم يأتي من *عمق العلاقات* بين عناصر محدودة، لا من تكديس 30 اسماً وغرفة ووثيقة في شاشة واحدة.
+### 2. In practice
+- Set a hard cap per case: at most 8 to 12 active characters in one investigation scene, 4 to 6 simultaneous locations or rooms, and 25 active documents at once. Split anything larger into sub-chapters whose results lock in sequence (`Chunked Sub-Mysteries`).
+- Measure the `Thinking-to-Bookkeeping Ratio`. If a tester spends more than `30%` of the case switching windows, writing name lists on outside paper, or hunting for a document read ten minutes ago, you are through the roof.
+- For final cases, add layers of connection, not volume. The same six rooms and eight characters, plus one hidden relationship that flips the meaning of everything seen, beats three new rooms and ten new witnesses.
+- Once a case passes 6 characters, provide organizing tools in the game (face tags, pinned excerpts, a tidy visual tree). The interface absorbs the admin load.
 
-### 2. التنفيذ العملي
-- ضع **سقفاً رياضياً صلباً لكل قضية منفردة**: لا تتجاوز **8 إلى 12 شخصية نشطة** في مشهد تحقيق واحد، ولا تتجاوز **4 إلى 6 مواقع/غرف** متزامنة، ولا تضع أكثر من **25–35 مفردة/وثيقة** نشطة في الوقت ذاته — وما زاد على ذلك يُقسّم إلى «فصول فرعية» تُقفل نتائجها بالتتابع (`Chunked Sub-Mysteries`).
-- قس **«نسبة التفكير إلى الإدارة الورقية» (`Thinking-to-Bookkeeping Ratio`)**: إذا قضى المختبر أكثر من `30%` من وقت القضية في التنقل بين النوافذ، وكتابة قوائم أسماء طويلة في ورقة خارجية، أو البحث عن الوثيقة التي قرأها قبل عشر دقائق، فقد اخترقت سقف التعقيد!
-- عند تصميم القضايا الختامية، زد **«طبقية الترابط»** لا **«حجم الفوضى»**: نفس الغرف الست والشخصيات الثماني، لكن علاقة خفية واحدة تقلب تفسير كل ما رأيته — هذا أذكى بعشر مرات من إضافة ثلاث غرف جديدة وعشرة شهود جدد.
-- وفّر أدوات تنظيم ذكية داخل اللعبة (وسوم للوجوه، تثبيت مقتطفات، شجرة بصرية منظمة) كلما زادت القضية عن 6 شخصيات، لأن وظيفة الواجهة هي امتصاص العبء الإداري وإبقاء العقل صافياً للاستنتاج.
+### 3. Dead vs alive
+- **Dead:** the last case has 22 suspects with similar foreign names, 14 rooms, and 45 scattered letters. The player opens an outside Excel file to remember which one is Friedrich and which one is Franz.
+- **Alive:** the climax has 7 characters with distinct faces and roles in one dining hall, split into three short moments. Each moment locks its own board first, then the three combine into one final deduction.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** القضية الأخيرة في اللعبة تضم 22 مشتبهاً بأسماء أجنبية متقاربة، و14 غرفة، و45 رسالة متناثرة؛ يفتح اللاعب ملف Excel خارجياً فقط ليتذكر من هو «فريدريك» ومن هو «فرانز»، وتتحول المتعة إلى عمل كتابي منهك.
-- **حيّ ✅ (ذائقة بشرية):** قضية ذروة تضم 7 شخصيات مميزة الوجوه والأدوار داخل قاعة عشاء واحدة مقسّمة إلى ثلاث لحظات زمنية قصيرة؛ كل لحظة تُغلق لوحتها الفرعية أولاً ثم تتجمع الثلاث معاً في استنتاج نهائي مذهل بلا فوضى ورقية.
+### 4. In real games
+- [Thinky Games' feature with the Color Gray Games developers](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/) reports that the expansions *The Spider of Lanka* and *The Lemurian Vampire* tested how sturdy the game's foundations were. The two developers soon hit the `Roof of Complexity`, past which puzzles are neither fun nor practical, and in the sequel looked for ways to expand while keeping the series' identity.
+- In [The Roottrees are Dead reviews on VaporLens](https://vaporlens.app/app/2754380/the_roottrees_are_dead), players advise taking detailed notes and organizing information early so threads do not get lost in the huge tree. Others complain about the amount of reading and rechecking.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يروي [حوار Thinky Games مع مطوّري Color Gray Games](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/) أن توسعتي *The Spider of Lanka* و*The Lemurian Vampire* كانتا اختباراً لمتانة أسس اللعبة، فبلغ المطوران سريعاً **«سقف التعقيد» (`Roof of Complexity`)** الذي لا تعود الألغاز بعده ممتعة ولا عملية، فبحثا في الجزء الثاني عن طرق للتوسع مع الحفاظ على هوية السلسلة.
-- وفي [مراجعات The Roottrees are Dead على VaporLens](https://vaporlens.app/app/2754380/the_roottrees_are_dead)، ينصح اللاعبون بتدوين ملاحظات مفصّلة وتنظيم المعلومات مبكراً كيلا تضيع الخيوط في هذه الشجرة الضخمة، ويشكو آخرون من كثرة القراءة وإعادة المراجعة.
+### 5. In production
+- Put a mandatory `Complexity Budget` in every case review: `Characters <= 12`, `Active Docs <= 25`, `Max Cross-Room Jumps for One Clue <= 2`. A case over budget must be split into two consecutive boards (`Part A -> Lock -> Part B`).
+- Run playtests with a stopwatch. Log the time spent reopening documents just to recall a name. Past a third of the session, the problem is admin bloat and not clever difficulty.
 
-### 5. تطبيقها في الإنتاج
-- أضف في وثيقة مراجعة كل قضية عدّاداً إلزامياً (`Complexity Budget`): `Characters <= 12`, `Active Docs <= 25`, `Max Cross-Room Jumps for One Clue <= 2`. أي قضية تتجاوز الميزانية يجب تقسيمها إلى لوحتين متعاقبتين (`Part A -> Lock -> Part B`).
-- راقب جلسات اختبار اللعب بساعة إيقاف: سجل الوقت الذي يقضيه اللاعب في «إعادة فتح وثائق قرأها سابقاً لمجرد تذكر اسم»؛ إذا تجاوز ذلك ثلث الجلسة، فالمشكلة تضخم إداري لا صعوبة ذكية.
+### 6. Limits
+Too much fear of complexity gives thin games with 3 characters solved in two minutes. Aim for layered complexity: split the big monster into 3 clear mental fights that fit together.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الخوف المبالغ فيه من التعقيد قد ينتج ألعاباً هزيلة تضم 3 شخصيات فقط وتُحل في دقيقتين دون أي تحدٍّ يذكر. المطلوب ليس التبسيط السطحي، بل **التعقيد المنظّم طبقيّاً**: قسّم الوحش الكبير إلى 3 معارك ذهنية صافية تتكامل معاً بدل رميه كله في وجه اللاعب دفعة واحدة.
+### 7. Taste test
+> **Ask:** Can an attentive player solve the case with the game's tools and normal memory, without building an outside spreadsheet (`Excel`) to track 20 similar names?
+>
+> **Reject if:** admin and name hunting take more than `30%` of the solving time in field tests. Split the case or prune its variables.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب متفرّغ حلّ القضية باستخدام أدوات اللعبة وذاكرته الطبيعية دون أن يضطر لبناء جدول بيانات خارجي (`Excel`) لتتبع 20 اسماً متشابهاً؟
-> **شرط الرفض:** إذا تجاوز زمن «الإدارة الورقية والبحث عن الأسماء» `30%` من زمن حل القضية في الاختبار الميداني، فقد اخترقت القضية سقف التعقيد ويجب تقسيمها أو تقليم متغيراتها.
+## 20. Require two or three sources per deduction
 
----
+**Use when:** you are designing high-value deductions that combine sound, image, and document.
 
-## 20. تقاطع البيانات العرضي كشرط للاستنتاج لا الدليل اليتيم (Multi-Source Cross-Referencing Triangulation)
+### 1. Human core
+An ID card dropped beside the body gives a cheap answer nobody remembers. Three silent fragments mean nothing alone: an accent in an audio scene, a bunk number on the sleeping plan, a wrist tattoo in another death. When they cross on one name in the crew log, players remember it for years.
 
-### 1. الجوهر البشري
-الدليل اليتيم الذي يصرخ «أنا القاتل!» — كبطاقة هوية سقطت بجانب الجثة — يقدّم حلاً رخيصاً لا يترك أثراً في الذاكرة. أما حين يلتقط اللاعب **ثلاث شظايا صامتة من ثلاث قوائم مختلفة** لا تعني أيّ منها شيئاً بمفردها — لهجة شخص في مشهد صوتي، رقم سريره في خريطة النوم، والوشم على معصمه في لقطة موت أخرى — ثم تتقاطع الخطوط الثلاثة على اسم واحد وحيد في سجل الطاقم، فإن الدماغ يطلق شرارة «يوريكا!» حقيقية يتذكرها اللاعب لسنوات.
+### 2. In practice
+- Design every top-level deduction with a `Triangulation Matrix`:
+  - **Visual or spatial source:** a uniform, a work tool, a cabin number, a position on a map.
+  - **Audio or verbal source:** an accent, a nickname, a professional rank, a slip of the tongue.
+  - **Archival source:** a passenger log, a shift schedule, a cargo list, a group photo.
+- Test each source alone. The first should cut the suspects from, say, `30` to `8`, the second from `8` to `2`, and the third to exactly `1`. This `Progressive Narrowing` is the pleasure.
+- Protect the player from blind searching between notebooks with a `Quick Cross-Link`: open the map beside the name list, or jump to scenes where the same face appears. The player still does the matching.
+- Never let one corner rest on obscure outside knowledge. Any cultural or professional rule (an officer's badge, a chemical symbol) needs its reference inside the game's notebook or dialogue.
 
-### 2. التنفيذ العملي
-- صمّم كل استنتاج رفيع المستوى عبر **«مثلث التقاطع» (`Triangulation Matrix`)**:
-  - **مصدر بصري/مكاني:** زيّ، أداة عمل، رقم حجرة، أو موضع على خريطة.
-  - **مصدر سمعي/لغوي:** لهجة، لقب يُنادى به، رتبة مهنية، أو زلة لسان.
-  - **مصدر أرشيفي/وثائقي:** سجل ركاب، جدول مناوبات، قائمة شحن، أو صورة جماعية.
-- اختبر كل مصدر وحده: يجب أن يقلّص المصدر الأول دائرة المشتبهين مثلاً من `30` إلى `8`، ويقلّصها المصدر الثاني من `8` إلى `2`، ثم يحسمها المصدر الثالث إلى `1` وحيد لا غير. هذه «الغربلة التدريجية» (`Progressive Narrowing`) هي جوهر المتعة الاستقصائية.
-- احمِ اللاعب من «البحث الأعمى بين الدفاتر» بربط مرجعي أنيق (`Quick Cross-Link`): تتيح له فتح خريطة المكان بجانب سجل الأسماء أو القفز مباشرة للمشاهد التي ظهر فيها الوجه نفسه، مع إبقاء عملية المطابقة بيده وعينه.
-- تجنّب أن تكون إحدى زوايا المثلث «معرفة ثقافية خارجية غامضة» لا يفهمها إلا متخصص؛ أي قاعدة ثقافية أو مهنية (مثل شارة ضابط أو رمز كيميائي) يجب أن يوجد دليلها المرجعي داخل دفتر اللعبة أو حواراتها.
+### 3. Dead vs alive
+- **Dead:** beside the body lies the killer's passport: "Ivan Petrov, carpenter." Identity solved in one second from one source.
+- **Alive:** the death scene gives no name, but there is a distinctive shoe beside hammock 42. In an earlier scene the same man speaks Russian and holds a welding tool. The ship's log gives number 42 to two Russians, a cook and an engineer. Three fragments, one name.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تجد بجانب الجثة جواز سفر القاتل مكتوباً عليه «إيفان بتروف — نجار» فيفهم اللاعب الهوية في ثانية من دليل واحد يتيم بلا أي ربط بين مصادر اللعبة.
-- **حيّ ✅ (ذائقة بشرية):** في لقطة الوفاة لا يظهر اسم الرجل، لكنك ترى حذاءً مميزاً بجانب أرجوحة النوم رقم 42؛ وتلاحظ في مشهد سابق أنه يتحدث بالروسية ويمسك أداة لحام؛ تفتح سجل السفينة فترى أن رقم 42 يعود لروسيّين اثنين، أحدهما طباخ والآخر مهندس محركات — فتطابق الشظايا الثلاث وتصل للاسم بيقين رياضي ساحق.
+### 4. In real games
+- Most identities aboard the *Obra Dinn* are never stated outright. They come from crossing the crew log, the numbered hammock map, tattoos and clothes, and accents heard in the moments of death. Emily Short warns in [her article on Return of the Obra Dinn](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) that finding the last identities can become tiring and finicky.
+- [Predy Games' comparison of deduction games](https://www.predygames.com/en/media/articles/steam-deduction-games-comparison/) shows how scattered clues (an accent, a hat shape, a word in dialogue, an object near a bed) point to one person in *Obra Dinn*. Checking a passport against the city list and the diplomatic seal in *Papers, Please* works the same way.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- معظم هويات السفينة العبقرية لا تُقال صراحة أبداً، بل تنبع من تقاطع مدهش بين سجل الطاقم، خريطة الأراجيح المرقّمة، الوشوم والملابس، واللهجات المنطوقة في لحظات الموت. وتنبّه إيميلي شورت في [مقالها عن Return of the Obra Dinn](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) إلى أن إيجاد آخر الهويات قد يصير متعباً دقيق المطالب.
-- وفي [مقارنة Predy Games لألعاب الاستنتاج](https://www.predygames.com/en/media/articles/steam-deduction-games-comparison/)، يعرض التحليل كيف تشير أدلة متفرقة (لهجة، شكل قبعة، كلمة في حوار، غرض قرب سرير) إلى الشخص نفسه في *Obra Dinn*. ومطابقة المصادر المتعددة هذه (ومثلها تقاطع الجواز مع قائمة المدن والملصق الدبلوماسي في *Papers, Please*) هي الفارق الحقيقي بين لعبة استنتاج ولعبة قراءة قصصية.
+### 5. In production
+- Build an `Attribute Matrix` for every suspect (columns: job, origin/accent, room, scar/object, shift). Verify in code or a simple table that each character has a unique combination of 3 attributes, and that each attribute appears in a different source in the game.
+- Add clear `Bookmarks / Tabs` to the desk notebook for comparing two sources side by side.
 
-### 5. تطبيقها في الإنتاج
-- صمّم مصفوفة صفات (`Attribute Matrix`) لكل المشتبهين في القضية (`الأعمدة`: المهنة، الأصل/اللهجة، الغرفة، الندبة/الغرض، المناوبة). تحقق برمجياً أو بجدول بسيط أن لكل شخصية **توليفة فريدة من 3 صفات** لا تتطابق مع أي شخصية أخرى، وأن كل صفة تظهر في مصدر مختلف داخل اللعبة.
-- ابنِ نظام `Bookmarks / Tabs` واضحاً في دفتر المكتب ليتمكن اللاعب من مقارنة مصدرَين متجاورَين على الشاشة في آن واحد بلا ألم في المعصم.
+### 6. Limits
+Too many steps for one crossing (6 documents across 5 chapters to name a minor character) exhausts players. Save three-way crossings for deductions that matter, and start the case with two-way ones to build confidence.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في عدد الخطوات المطلوبة لتقاطع واحد (مثلاً 6 وثائق متفرقة في 5 فصول لإثبات اسم شخصية ثانوية تافهة)، فسيشعر اللاعب بالإرهاق لا بالنشوة. احجز مثلث التقاطع الثلاثي للاستنتاجات المهمة، واجعل الخطوات الأولى في القضية ثنائية التقاطع لتبني ثقة اللاعب وتُشعل شهيته.
+### 7. Taste test
+> **Ask:** Do the main deductions need two or three independent sources (visual, documentary, verbal) to narrow the field to one person?
+>
+> **Reject if:** one orphan clue reveals the culprit or settles the puzzle alone, with no need to check it against a second source.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تحتاج الاستنتاجات الرئيسية في القضية إلى تقاطع مصدرَين أو ثلاثة مصادر مستقلة (بصري + وثائقي + لغوي) لتضييق الاحتمالات حتى فرد واحد؟
-> **شرط الرفض:** إذا كشف دليل يتيم واحد هوية الجاني أو حسم اللغز وحده من دون حاجة للرجوع لأي مصدر ثانٍ ومطابقته معه، فاللغز سطحي ويُعاد توزيع قرائنه.
+## 21. Let the desk get crowded
 
+**Use when:** you are laying out the desk, its tools, and its rulebooks, and want the space itself to carry difficulty.
 
-## 21. احتكاك الفوضى المكتبية كأداة لرفع التوتر الميكانيكي (Desk Clutter Friction as Difficulty Pacing)
+### 1. Human core
+Action games show rising danger with more enemies. A desk game shows it with less room on the table. On day one there is a passport and a small notebook. By day twenty, permits, vaccine certificates, citations, and wanted posters fill the same table, and finding a spot for the stamp makes your shoulders tense.
 
-### 1. الجوهر البشري
-في ألعاب الأكشن، يُقاس تصاعد الخطر بعدد الأعداء في الغرفة؛ أما في ألعاب المكتب النوار، فيُقاس تصاعد الخطر **بضيق المساحة المتاحة فوق طاولتك**. عندما تبدأ اليوم الأول بجواز واحد ودفتر صغير على طاولة واسعة ومرتّبة، تتنفس بهدوء؛ وفي اليوم العشرين حين تتكدس فوق نفس الطاولة المحدودة جوازات وتصاريح عمل وشهادات تطعيم وبطاقات مخالفة ومذكرات سرية ومنشورات مطلوبة للعدالة، يتحول مجرد إيجاد مساحة لوضع الختم إلى توتر عضلي ونفسي ملموس يجعلك تشعر بوطأة البيروقراطية في أعصابك.
+### 2. In practice
+- Keep the table a fixed size that never expands (for example `60%` of screen width for the interactive surface). No endless scrollbars and no windows floating over the whole screen.
+- Give documents different real sizes and shapes: a heavy rulebook that takes a quarter of the table when open, a medium passport, a long folded permit, a tiny secret note that slides under everything. Each new document should cost space.
+- Use `Disruptive Clutter` at pressure peaks. A citation prints over the page you were reading, or a traveler drops a secret message among the papers and you have to tuck it into a corner before the inspector arrives.
+- In return, offer a limited, earned organizing tool (a clip or sorting edge, or a slightly wider desk bought at the expense of the family's food), so tidying becomes a personal skill.
 
-### 2. التنفيذ العملي
-- اجعل **مساحة الطاولة ثابتة وغير قابلة للتمدد** (مثلاً `60%` من عرض الشاشة للسطح التفاعلي)، ولا تمنح اللاعب أشرطة تمرير لا نهائية أو نوافذ تطفو فوق الشاشة كلها؛ الضيق المقصود هو محرّك التوتر.
-- صمّم الوثائق بأحجام وأشكال حقيقية متباينة (دفتر قواعد ثقيل يأخذ ربع الطاولة عند فتحه، جواز سفر متوسط، تصريح مطوي طويل، قصاصة ورقة سرية صغيرة تنزلق بسهولة تحت غيرها) فتفرض كل وثيقة جديدة **احتكاكاً مكانياً حقيقياً**.
-- استخدم **الفوضى الطارئة (`Disruptive Clutter`)** في ذروات الضغط: إيصال مخالفة يطبع فجأة فوق ورقة كنت تقرؤها، أو رسالة سرية من منظمة غامضة يرميها مسافر وسط الأوراق فتضطر لدسّها في زاوية خفية قبل وصول المفتش.
-- امنح اللاعب في المقابل أداة تنظيم محدودة ومكتسبة (مثل «مشبك/حافة ترتيب» أو خيار شراء ترقية مكتب أوسع بقليل على حساب طعام العائلة)، ليصير «ترتيب الطاولة» نفسه مهارة شخصية يطوّرها اللاعب بأسلوبه الخاص.
+### 3. Dead vs alive
+- **Dead:** a clean row of tabs along the top (`Passport | Permit | Vaccine | Rules`). Each document appears alone at the center on a click, then disappears.
+- **Alive:** on day fifteen you open the rulebook on the left and its page covers half the vaccine certificate. You drag the certificate up and it bumps into the wanted notice. You are still comparing dates by eye when the clock starts to sound loud.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نظام تبويبات رقمية نظيفة في الأعلى (`جواز | تصريح | لقاح | لائحة`)؛ كل مستند يظهر وحده في منتصف الشاشة بضغطة زر ثم يختفي، فيستوي اليوم الأول باليوم العشرين في الشعور الميكانيكي البارد.
-- **حيّ ✅ (ذائقة بشرية):** في اليوم الخامس عشر تفتح دفتر القواعد على اليسار، فتغطي صفحته نصف شهادة التطعيم؛ تسحب الشهادة نحو الأعلى فتصطدم بقصاصة المطلوبين للعدالة، وبينما تقارن التواريخ بعينك تسمع دقّات الساعة ويزداد عرق يدك وأنت تنظّم الأوراق بسرعة جراحية.
+### 4. In real games
+- In *Papers, Please*, papers piling up on a limited desk raise the difficulty over the weeks without adding health or enemies. Lucas Pope judges on [page 4 of the devlog](https://dukope.com/devlogs/papers-please/tig-04/) that a screen ratio which shrinks the space for shuffling documents is much worse for play.
+- A fixed corner for each paper becomes a personal ritual, pressure and skill at once. In [Game Informer's article ten years after Papers, Please](https://www.gameinformer.com/2024/01/02/papers-please-10-years-later), Pope describes the driving question: what does a border inspector with limited resources see, and how are they expected to act?
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في Papers, Please يرفع تراكم الأوراق على مكتب محدود (الجواز، التصاريح، القصاصات، دفتر القواعد) الصعوبة العضوية عبر الأسابيع دون إضافة «صحة» أو «أعداء». ويرى لوكاس بوب في [سجل تطوير Papers, Please — الصفحة 4](https://dukope.com/devlogs/papers-please/tig-04/) أن نسبة شاشة تقلّص مساحة تقليب المستندات أسوأ بكثير للعب.
-- وإدارة الفوضى البصرية فوق المكتب الصغير تحوّل ترتيب اللاعب لأوراقه في زوايا ثابتة إلى طقس شخصي يشعر معه بالضغط والبراعة معاً. وفي [مقالة Game Informer بعد عشر سنوات على Papers, Please](https://www.gameinformer.com/2024/01/02/papers-please-10-years-later) يصف بوب سؤاله المحرّك: ماذا يرى مفتش حدود محدود الموارد، وكيف يُنتظر منه أن يتصرف؟
+### 5. In production
+- In Godot, bound `DeskDocument` movement with the desk's `Rect2` and a `clamp_to_desk()` function, so no sheet is ever lost off screen. Always leave at least `24px` of any sheet's edge visible and draggable.
+- Save where the player put the permanent tools (rulebook, wanted sheet) between visitors. Rebuilding the same layout twenty times is an annoyance, not tension.
 
-### 5. تطبيقها في الإنتاج
-- في Godot، قيّد حركة `DeskDocument` بحدود `Rect2` لسطح المكتب مع دالة `clamp_to_desk()` تمنع ضياع أي ورقة خارج الشاشة نهائياً (اترك دوماً هامشاً مرئياً لا يقل عن `24px` قابل للسحب من حافة أي ورقة).
-- احفظ الموضع الذي رتّب فيه اللاعب أدواته الثابتة (دفتر القواعد، ورقة المطلوبين) بين كل زائر وآخر، لأن إجباره على إعادة ترتيب الأداة نفسها عشرين مرة من الصفر إزعاج تقني لا توتر فني.
+### 6. Limits
+Intended tension sits close to bad interface. An important document stuck behind a big book, or text overlapping until it is unreadable on small screens, is a UX bug. One click must raise a document to the top at once, and type must stay readable when zoomed.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الفرق بين «التوتر المقصود» و«الواجهة السيئة» خيط رفيع: إذا علق مستند مهم تماماً خلف دفتر كبير ولم يستطع اللاعب التقاطه بالماوس، أو تداخلت النصوص بشكل يجعل القراءة مستحيلة على شاشات أصغر، فهذا عطل UX وليس ذائقة. اجعل النقرة الواحدة ترفع المستند فوراً للأعلى، وأبقِ حجم الخط مقروءاً دائماً عند التكبير.
+### 7. Taste test
+> **Ask:** As the days pass, does the player develop a personal layout for tools and papers on a tight table that gradually fills up?
+>
+> **Reject if:** all documents sit in separate digital tabs that never compete for space, or sheets get lost behind each other and the player cannot grab them.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يطوّر اللاعب مع تقدّم الأيام «نظام ترتيب شخصي» لأدواته وأوراقه فوق مساحة طاولة ضيقة تزداد ازدحاماً بالتدريج؟
-> **شرط الرفض:** إذا عُرضت كل الوثائق في قوائم تبويب رقمية منفصلة لا تتزاحم مكانياً أبداً، أو إذا ضاعت أوراق خلف بعضها وعجز اللاعب عن التقاطها، فالميكانيك ميت أو مكسور.
+## 22. Make failed checks worth playing
 
----
+**Use when:** you are writing the results of failed skill or dialogue checks and do not want players addicted to reloading.
 
-## 22. الإخفاق الوظيفي كمصدر متعة واكتشاف لا عقوبة إغلاق (Failing Upwards Into Richer Outcomes)
+### 1. Human core
+In most role-playing and detective games a failed check is a wall, so players press `F9` (`Save-Scumming`) until every roll succeeds. They will keep a failure that is as funny and revealing as success, especially if it opens a door the perfect hero would never see.
 
-### 1. الجوهر البشري
-في معظم ألعاب تقمّص الأدوار والتحقيق، فشل اختبار المهارة يعني جداراً مسدوداً وصوت خطأ محبطاً: «فشلتَ في الإقناع — انتهى الحوار». النتيجة الفورية؟ يتوقف اللاعب عن عيش الشخصية، ويضغط `F9` لتحميل الحفظ السريع (`Save-Scumming`) حتى تنجح كل اختبارات الحظ بنسبة 100% — وبذلك تتحول الشخصية إلى روبوت مثالي بلا عيوب ولا قصص مضحكة. السحر البشري الحقيقي يحدث حين يصبح **الإخفاق الوظيفي** ممتعاً ومضحكاً وكاشفاً بقدر النجاح، وأحياناً يفتح باباً سرياً ما كان للبطل «المثالي» أن يراه أبداً.
+### 2. In practice
+- Ban dead closing lines ("Check failed. The witness is not convinced."). Every failure must produce a new dramatic or comic result that changes the conversation or opens an unexpected side route.
+- Let success open the front door and failure break the back window. You fumble a dignified threat and drop your badge, and the guard tells you a secret out of pity. Or the police throw you out of the hotel, and the back alley holds a witness you would never have met at the main entrance.
+- Let failure leave a funny or human mark that characters bring up later ("You're the officer who ran out on his bill and hit the wheelchair!"). Shared embarrassment ties players to their character.
+- Separate visually the checks that can be retried after learning something new (`White Checks`) from single-attempt ones (`Red Checks`), whose failure is written to be an unforgettable scene.
 
-### 2. التنفيذ العملي
-- احظر جمل الإغلاق الميتة («فشل الفحص، لم يقتنع الشاهد»)؛ كل فشل في اختبار مهارة أو محاولة استدراج يجب أن يُنتج **نتيجة درامية أو كوميدية جديدة تماماً** تغيّر مجرى الحوار أو تفتح طريقاً جانبياً غير متوقع.
-- طبّق قاعدة **«النجاح يفتح الباب الأمامي، والفشل يكسر النافذة الخلفية»**: إذا فشلت في تهديد الحارس بوقار، ترتبك وتُوقع شارتك فتثير شفقته فيحكي لك سراً من باب التعاطف، أو تطردك الشرطة من الفندق فتضطر للتسلل عبر الزقاق الخلفي حيث تجد شاهداً لم يكن ليظهر لو دخلت من البوابة.
-- اجعل الفشل يترك **أثراً طريفاً أو إنسانياً في سمعة المحقق** تتذكّره الشخصيات لاحقاً («أنت الضابط الذي حاول الهرب من دفع الفاتورة فاصطدم بالكرسي المتحرك!»)، لأن هذا الإحراج الحميم هو ما يربط اللاعب بشخصيته عاطفياً.
-- ميّز بصرياً بين الاختبارات القابلة لإعادة المحاولة بعد اكتساب معلومة جديدة (`White Checks`) والاختبارات الحاسمة أحادية المحاولة (`Red Checks`) التي يُبنى فشلها خصيصاً ليكون مشهداً لا يُنسى.
+### 3. Dead vs alive
+- **Dead:** a persuasion check, `[62%]`. A red line says "Persuasion failed", the witness answers "I don't want to talk to you", and the option vanishes. The player reloads.
+- **Alive:** you try to show stern authority to the inn manager and fail. The detective falls apart and threatens to turn the gun on himself unless the manager talks. The manager and your partner are horrified. You get the information, and everyone has seen how fragile he is.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** اختبار إقناع `[62%]`؛ إذا فشل يظهر سطر أحمر «فشل الإقناع»، يرد الشاهد «لا أريد الحديث معك» ويختفي خيار الحوار؛ فيعيد اللاعب تحميل الحفظ السابق فوراً.
-- **حيّ ✅ (ذائقة بشرية):** تحاول إظهار سلطة صارمة أمام مدير النزل فتفشل رمية «السلطة»؛ بدل التوقف الميت، ينهار المحقق بانهيار عاطفي عبثي يهدّد فيه بإطلاق النار على نفسه إن لم يتكلم المدير — فيُصدم المدير وشريكك معاً، وتنتزع المعلومة بطريقة كارثية تفضح هشاشة المحقق وتصنع مشهداً يُروى للأصدقاء.
+### 4. In real games
+- *Disco Elysium* writes failure branches with the same care and mockery as successes. Justin Keenan explains in [Game Developer's article on the writing](https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-) that the dialogue's job is aesthetic and textural, not instrumental, and that it remembers and answers the player's most trivial decisions (micro-reactivity).
+- Some of its best-known scenes, such as the disastrous escape from the hotel bill or trying to get the tie off the fan, come from failed checks. The author of [a Fanfare article on Disco Elysium](https://fanfare.pub/disco-elysium-is-blowing-my-mind-301aec682891) rates its writing and acting above anything coming out of Netflix.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- فروع الفشل فيها مكتوبة بالعناية والسخرية نفسها التي لفروع النجاح. ويفصّل جاستن كينان في [مقال Game Developer حول كتابة Disco Elysium](https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-) أن وظيفة حوارها جمالية ونسيجية لا أداتية، وأنها تتذكر أتفه قرارات اللاعب وترد عليها (التفاعل المجهري).
-- ومن أشهر مشاهد اللعبة (كالهرب الكارثي من فاتورة الفندق أو محاولة خلع ربطة العنق من المروحة) ما يولد من **فشل اختبارات المهارة** لا من نجاحها. ويقول كاتب [مقال Fanfare عن Disco Elysium](https://fanfare.pub/disco-elysium-is-blowing-my-mind-301aec682891) إن كتابتها وأداءها أفضل من أي شيء يخرج من Netflix.
+### 5. In production
+- In your dialogue tool (Articy, or Dialogue Manager in Godot), give every skill check a required field, `fail_reward_hook`: what does the player gain in story, investigation, or psychology by failing? Approve no check with it empty.
+- Never punish failure by losing the only clue that completes the case (`Hard-Lock`). Give that clue another route, or let failure deliver the same truth at a different social or psychological price.
 
-### 5. تطبيقها في الإنتاج
-- أضف في نموذج كتابة كل اختبار مهارة داخل أداة الحوار (Articy أو Dialogue Manager في Godot) حقلاً إجبارياً اسمه `fail_reward_hook` يصف «ما الذي يكسبه اللاعب قصصياً أو استقصائياً أو نفسياً لو فشل؟» — لا يُعتمد أي اختبار يكون هذا الحقل فيه فارغاً.
-- لا تعاقب الفشل بخسارة الدليل الوحيد الذي يكمل القضية (`Hard-Lock`)؛ اربط الدليل الضروري بمسار بديل أو اجعل الفشل يقدّم نفس الحقيقة بثمن اجتماعي أو نفسي مختلف.
+### 6. Limits
+If failure is *always better* than success, or costs nothing in relationships or reputation, players stop caring about skills and planning. Keep a real sting: a partner's lost respect, an exposed secret, a longer and harder road to the information.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا جعلت الفشل *أفضل دائماً* من النجاح، أو لم يترتب عليه أي ثمن ملموس في العلاقات أو السمعة، فسيتوقف اللاعب عن الاهتمام ببناء مهاراته أو التخطيط لقراراته. اجعل الفشل ممتعاً ومثرياً سردياً، لكن احتفظ له بلسعة ثمن حقيقية (خسارة احترام شريك، انكشاف سرّك، أو طريق أصعب وأطول للوصول للمعلومة).
+### 7. Taste test
+> **Ask:** If the player fails a major check during an interrogation, do they laugh or gasp and play on out of curiosity, or reach for the reload?
+>
+> **Reject if:** a failed check leads to a silent wall ("Failed. Conversation over.") with no new scene, no alternative route, and no narrative echo.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو فشل اللاعب في اختبار مهارة رئيسي أثناء استجواب، هل سيضحك أو يندهش ويُكمل اللعب بدافع الفضول ليرى عواقب الفشل، أم سيمدّ يده تلقائياً لإعادة تحميل الحفظ؟
-> **شرط الرفض:** إذا أدّى فشل الاختبار إلى جدار صامت («فشل — انتهى الحوار») بلا مشهد جديد ولا مسار بديل ولا صدى سردي، فالتصميم عقابي ميت ويُعاد كتابته.
+## 23. Give each day too few time slots
 
----
+**Use when:** you are structuring an investigation day so that one run cannot exhaust every suspect.
 
-## 23. تقييد الوقت اليومي لإجبار اللاعب على التضحية بخيوط التحقيق (Scarce Time-Slot Investigation Trade-offs)
+### 1. Human core
+If the player can question every villager, search every cellar, and attend every feast before the verdict, the investigation is a checklist. A real detective runs out of time: while you follow the monk in the library, the evidence burns in the print shop. What you give up shows whom you suspect and whom you trust.
 
-### 1. الجوهر البشري
-اللعبة التي تتيح لك استجواب كل ساكن في القرية، وتفتيش كل قبو، وحضور كل مأدبة قبل إصدار الحكم، تُحيل التحقيق إلى «قائمة مهام مكتملة 100%» خالية من القلق. أما في الحياة الواقعية، فالمحقق لا يملك الوقت الكافي لكل شيء؛ بينما تتبع خيط الراهب في المكتبة، يضيع منك شاهد الحانة، ويُحرق الدليل في المطبعة. **الندرة الزمنية اليومية** تحوّل ترتيب أولوياتك إلى قرار استراتيجي مؤلم يكشف من تشكّ به حقاً ومن تثق به — وتجعل كل دورة لعب قصة شخصية فريدة.
+### 2. In practice
+- Divide each day into 3 to 5 clear slots (morning, noon, lunch, afternoon, evening), shown through sky light, shadows, and bells more than numbers.
+- Offer 3 tempting leads at the same time in every slot, and let the player follow only one (two at most) before it ends. They end up choosing about `40%–55%` of the day's possible leads.
+- Do not freeze ignored leads. If the player searches the monastery in the morning and skips the wounded nobleman, he may be dead or gone by afternoon. His testimony is lost for good, and the case continues with what was collected.
+- Give meals and rest a tactical, social role. Choosing one family for lunch closes the other tables and shows private tension no formal interrogation could extract.
 
-### 2. التنفيذ العملي
-- قسّم كل يوم تحقيق إلى **3 إلى 5 فترات زمنية واضحة** (الصباح، الظهيرة، وجبة الغداء، العصر، المساء) تظهر بصرياً كتغيّر حقيقي في إضاءة السماء والظلال ونغمات الأجراس، لا كمجرد أرقام جامدة.
-- صمّم لكل فترة **3 خيوط تحقيق متزامنة ومغرية**، لكن اللاعب لا يقدر إلا على متابعة **خيط واحد** (أو اثنين بحد أقصى) قبل انتهاء الفترة؛ بذلك يختار نحو `40%–55%` فقط من الخيوط الممكنة في اليوم الواحد.
-- اجعل الخيوط التي تتجاهلها **لا تتجمد بانتظارك**: إذا اخترت تفتيش الدير صباحاً وتجاهلت النبيل الجريح، فقد يموت أو يغادر المدينة بحلول العصر، فتفقد شهادته إلى الأبد وتضطر للبناء على ما جمعته بالفعل.
-- امنح «فترات الطعام أو الراحة» دوراً تكتيكياً واجتماعياً: اختيار العائلة التي تتناول معها الغداء في فترة الظهيرة يغلق عليك باقي الموائد لكنه يكشف لك توتراً منزلياً حميماً يستحيل انتزاعه في استجواب رسمي.
+### 3. Dead vs alive
+- **Dead:** a corner clock says "3 hours until the trial", but it only moves once you have questioned all eight suspects, collected all 15 pieces of evidence, and pressed "I'm ready for the trial".
+- **Alive:** four slots remain before the city judge arrives. You spend the morning digging up the old grave and leave the printer unwatched. At noon the print shop has burned down, and nobody knows what was in it. You enter court with half the truth.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ساعة في الزاوية مكتوب عليها «تبقت 3 ساعات قبل المحاكمة»، لكنها لا تتحرك أبداً إلا بعد أن تستجوب كل المشتبهين الثمانية وتجمع كل الأدلة الـ 15 وتضغط بنفسك زر «أنا جاهز للمحاكمة».
-- **حيّ ✅ (ذائقة بشرية):** لديك أربع فترات فقط قبل قدوم قاضي المدينة؛ تختار أن تقضي الصباح في حفر القبر القديم وتترك مراقبة الطبّاع، وعند الظهيرة تكتشف أن المطبعة أُحرقت ولا أحد يعرف ما كان فيها — فتدخل المحكمة بنصف الحقيقة فقط وبضمير مثقل بالشك.
+### 4. In real games
+- *Pentiment* divides the day into limited prayer and meal periods that cannot fit every suspect, so you sacrifice promising leads and accuse someone under a deliberate shortage of time. Josh Sawyer says in [Game Developer's article on Pentiment](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment) that a game concerned only with finding the single real answer is not to their liking.
+- In *Overboard!* the ship's clock moves with every action, so being in one place means missing another. In [the GDC talk "The Burden of Proof"](https://www.youtube.com/watch?v=--3meejDM-U), Jon Ingold describes two phases: one in which you make evidence and lie to people, then a confrontation that holds you to what you did and missed.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في Pentiment ينقسم اليوم إلى فترات صلاة ووجبات محدودة لا تتسع لاستنفاد كل المشتبهين، فتضحّي بخيوط واعدة وتتهم في ظل نقص متعمّد في الوقت. ويقول جوش سوير في [مقال Game Developer حول Pentiment](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment) إنه لا يحب لعبة كل همّها العثور على الإجابة «الحقيقية» الوحيدة.
-- وفي *Overboard!* تتحرك ساعة السفينة مع كل فعل، فحضورك في مكان يعني غيابك عن آخر. ويصف جون إنغولد في [محاضرة Jon Ingold «The Burden of Proof» في GDC](https://www.youtube.com/watch?v=--3meejDM-U) بنية من طورين: طور تصنع فيه الأدلة وتكذب على الناس، ثم مواجهة تحاسبك على ما فعلته وما فاتك.
+### 5. In production
+- Build the day's events in `DaySchedule.json`, where each investigation scene carries `{available_slots: [MORNING, NOON], duration_slots: 1, expires_after_slot: NOON}`.
+- Show a clear visual day clock (such as a sun disc in 4 quarters) and a short note when the player clicks a large lead: "This will take the whole noon period." The sacrifice must be informed.
 
-### 5. تطبيقها في الإنتاج
-- ابنِ جدول فعاليات اليوم (`DaySchedule.json`) حيث يحمل كل مشهد تحقيقي حقول `{available_slots: [MORNING, NOON], duration_slots: 1, expires_after_slot: NOON}`.
-- اعرض للاعب «ساعة يومية بصرية» واضحة (مثلاً قرص شمس مقسّم إلى 4 أرباع) ورسالة توضيح صغيرة عند النقر على خيط كبير: «هذا التحقيق سيستغرق فترة الظهيرة كاملة»، حتى يضحّي بوعيه التام لا عن طريق فخ مخفي.
+### 6. Limits
+Spend a player's slot on an empty lead and they feel betrayed and stop taking risks. Every lead that costs a slot must pay with something real: if not the killer, then a secret that changes how they see the village, or a new motive.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أهدرتَ فترة زمنية ثمينة للاعب على خيط «ميت وفارغ» لا يعطيه أي معلومة ولا يعمّق شخصية ولا يكشف دافعاً، فسيشعر بالخيانة ويفقد الرغبة في المجازفة. القاعدة الذهبية: **كل خيط ينفق عليه اللاعب فترة زمنية يجب أن يكافئه بشيء حقيقي** — حتى لو لم يكن القاتل، يجب أن يكشف سراً يغيّر فهمه للقرية أو يفتح دافعاً جديداً.
+### 7. Taste test
+> **Ask:** Does each investigation day force the player to knowingly give up at least one exciting lead because the slots run out, and does the case still complete without it?
+>
+> **Reject if:** in one run the player can question every character and search every room (`100%`) before the case closes.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يُجبر اللاعب في كل يوم تحقيق على التخلّي بوعي عن خيط واحد مثير على الأقل بسبب نفاد الفترات الزمنية، وتكمل القضية فعلاً من دونه؟
-> **شرط الرفض:** إذا استطاع اللاعب في دورة لعب واحدة استجواب كل الشخصيات وتفتيش كل الغرف بنسبة `100%` قبل إغلاق القضية، فالوقت المحدود وهمي ويجب تقليص الفترات المتاحة.
+## 24. Put moral choices in the tools
 
----
+**Use when:** you are turning moral decisions from text buttons into a silent mechanical act.
 
-## 24. طريقة أداء الوظيفة هي قرار اللاعب بلا قوائم اختيارات (Action-as-Choice Without Dialogue Menus)
+### 1. Human core
+Two shiny boxes, `[A: Show mercy (+10 Good)]` and `[B: Obey the system (+10 Law)]`, expose the game as artificial. In life people stamp an expired passport green, ignore the bribe at the edge of the desk, or pour a nervous customer the wrong drink on purpose. When doing the job is the choice, the player feels complicit.
 
-### 1. الجوهر البشري
-لا شيء يفضح «اللعبة المصطنعة» أسرع من توقف المشهد وظهور صندوقين لامعين مكتوب عليهما: `[أ — تصرّف برحمة (+10 خير)]` و`[ب — أطع النظام (+10 قانون)]`. الإنسان في الواقع لا يضغط زراً أخلاقياً؛ بل يمدّ يده المرتجفة بالختم الأخضر فوق جواز منتهي الصلاحية، أو يتغاضى عن رشوة موضوعة على طرف المكتب، أو يصبّ كوب شراب خاطئاً عمداً لعميل متوتر. عندما يصبح **تنفيذك الميكانيكي للوظيفة نفسه هو الاختيار الأخلاقي** من دون قائمة حوارية، تشعر بالتواطؤ الشخصي الحقيقي في عظامك.
+### 2. In practice
+- Remove explicit moral menus wherever the desk tools can express the decision:
+  - To help the fugitive, stamp the passport green by hand and take the citation.
+  - To expose the criminal or save the victim, press the actual arrest button, or pass the secret note through the slot yourself.
+  - To overlook evidence against your friend, leave it out of the case file, hide it in the drawer, or leave it unmarked.
+- Never label options with moral terms ("good / evil / corrupt") and never show a karma bar.
+- Always let the player break the mechanical rules: accept an incomplete paper, refuse an innocent person, take the bribe, sound the alarm at an unexpected moment. Never lock the green stamp in code for a forged passport.
+- Tie the reaction of the person at the window to the hand action itself: a silent grateful look, a scream as the red stamp lands.
 
-### 2. التنفيذ العملي
-- احذف قوائم الاختيارات الأخلاقية الصريحة كلما أمكن التعبير عن القرار بأدوات المكتب نفسها:
-  - تريد التواطؤ مع الهارب؟ اختم جوازه بالأخضر يدوياً وتحمّل إيصال المخالفة.
-  - تريد فضح المجرم أو إنقاذ ضحيته؟ اضغط زر الاعتقال الحقيقي أو مرّر له القصاصة السرية بيدك عبر الفتحة.
-  - تريد التغاضي عن دليل يدين صديقك؟ لا ترفعه في ملف الإثبات وأخفِه في الدرج أو اتركه غير محدد.
-- لا تُسمِّ الخيارات بصفات أخلاقية أبداً («خيّر / شرير / فاسد») ولا تعرض شريط «كارما»؛ دع التوتر يبقى صامتاً بينك وبين الأداة التي تمسكها بيدك.
-- صمّم لحظات «الانتهاك المتعمّد للقاعدة»: اجعل النظام يسمح للاعب *دائماً* بكسر القواعد الميكانيكية (قبول ورقة ناقصة، رفض شخص بريء، أخذ الرشوة، إطلاق صفارة الإنذار في لحظة غير متوقعة)، لأن الحرية الحقيقية لا توجد إذا أقفل البرنامج الختم الأخضر برمجياً أمام الجواز المزيّف!
-- اربط رد فعل الشخصية الواقفة أمامك برد فعل تلقائي على *الفعل اليدوي نفسه*: نظرة امتنان صامتة أو صرخة رعب لحظة سقوط الختم الأحمر على الجواز.
+### 3. Dead vs alive
+- **Dead:** a woman without a permit begs to follow her husband. The desk freezes and a window opens: "(1) Let her through and break the law. (2) Refuse her and do your duty." One option has a heart, the other a scale.
+- **Alive:** she begs, slides over an incomplete passport, and no menu appears. You pull down the green stamp, knowing the citation printer will growl in two seconds and take your son's medicine money.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تقف امرأة تتوسل العبور خلف زوجها بلا تصريح؛ يتوقف المكتب وتظهر نافذة اختيار حوارية: «(1) اسمح لها بالعبور وخالف القانون — (2) ارفضها والتزم بواجبك»، وبجانب كل خيار أيقونة قلب أو ميزان.
-- **حيّ ✅ (ذائقة بشرية):** تتوسل المرأة وتمدّ لك جوازاً ناقصاً وتصمت الشاشة تماماً بلا أي قائمة اختيار؛ تبقى وحدك أمام الختم الأحمر والختم الأخضر، فتسحب الأخضر بيدك وتضرب به الورقة وأنت تعلم أن طابعة المخالفات ستزمجر بعد ثانيتين وتخصم من مال دواء ابنك.
+### 4. In real games
+- [The Verge's interview with the VA-11 Hall-A developers](https://www.theverge.com/2016/7/12/12159480/va-11-hall-a-cyberpunk-bartender-simulator-sukeban-games-interview) explains the principle: fates and endings change with how you mix the drink instead of through branching dialogue menus. You can add alcohol for a sad customer, serve the exact order, or botch the recipe on purpose.
+- In [VaporLens' analysis of Papers, Please reviews](https://vaporlens.app/app/239030/papers_please), moral dilemmas lead the reasons players praise the game. No text button picks them. Your own hand stamps someone's fate.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تشرح [مقابلة The Verge مع مطوري VA-11 Hall-A](https://www.theverge.com/2016/7/12/12159480/va-11-hall-a-cyberpunk-bartender-simulator-sukeban-games-interview) الفلسفة الجوهرية لهذا المبدأ: بدل قوائم الحوار التشعبية، يتغيّر مصير الشخصيات ونهايات القصة بناءً على *كيف تخلط المشروب بيدك* — هل تزيد الكحول لزبون حزين، أم تعطيه طلبه بالضبط، أم تخطئ الوصفة عمداً؟
-- وفي [تحليل مراجعات Papers, Please على VaporLens](https://vaporlens.app/app/239030/papers_please)، تتصدر المعضلاتُ الأخلاقية أسبابَ مديح اللاعبين، وهي هنا لا تُختار من زر نصي: أنت *ختمت* بيدك على مصير إنسان.
+### 5. In production
+- Forbid conditions such as `if !passport.is_valid: approve_stamp.disabled = true`. Keep every desk tool `Always Actionable` and move all the logic into an `ActionObserver` that reads what the player did (stamped, arrested, took the money, hid the paper) and triggers the narrative and financial consequences.
+- Give interactive documents `Meaningful Drop Zones`: hand the paper back, trash it, burn it in the ashtray, or pass it to the secret agent. Four physical acts, four story paths, no choice line.
 
-### 5. تطبيقها في الإنتاج
-- امنع كتابة أي شرط برمجي من نوع `if !passport.is_valid: approve_stamp.disabled = true`؛ أبقِ كل أدوات المكتب نشطة دائماً (`Always Actionable`)، وانقل المنطق بالكامل إلى «مراقب العواقب» (`ActionObserver`) الذي يقرأ *ما فعلته بالفعل* (ختمت؟ اعتقلت؟ أخذت المال؟ أخفيت الورقة؟) ويطلق التبعات السردية والمالية بناءً عليه.
-- صمّم للوثائق التفاعلية «مناطق إسقاط ذات معنى» (`Meaningful Drop Zones`): تسليم الورقة للوافد، رميها في سلة المهملات، حرقها في المنفضة، أو تمريرها للعميل السري — أربعة أفعال جسدية تعادل أربعة مسارات قصصية بلا سطر اختيار واحد.
+### 6. Limits
+A player who never realizes a tool can break a rule (burning the document in the ashtray, say) misses all of it. Introduce what tools can do with a light `Hover Affordance`, or an early day-one situation that forces one unconventional use.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا لم يفهم اللاعب أصلاً أن الأداة الميكانيكية يمكن استخدامها لكسر القاعدة أو تغيير القصة (مثلاً لم يخطر بباله أنه يستطيع حرق الوثيقة في المنفضة)، فسيتصرف بآلية ويفوته السحر كله. عرّف إمكانات الأدوات الجسدية بـ «إشارة بصرية خفيفة عند التمرير» (`Hover Affordance`) أو بموقف تعليمي مبكّر في اليوم الأول يُجبرك على استخدام الأداة بطريقة غير تقليدية مرة واحدة.
+### 7. Taste test
+> **Ask:** Can the player settle the most important moral dilemmas with desk tools and hand actions, without a text choice window?
+>
+> **Reject if:** the system stops play for a button list like `[A: Merciful option / B: Strict option]`, or code prevents breaking the rules.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب حسم أهم المآزق الأخلاقية في اللعبة باستخدام أدوات المكتب واللعب اليدوي نفسه من دون فتح نافذة اختيارات نصية؟
-> **شرط الرفض:** إذا أوقف النظام التفاعل الميكانيكي وفتح قائمة أزرار من نوع `[أ — خيار رحيم / ب — خيار صارم]`، أو منع اللاعب برمجياً من تنفيذ فعل مخالف للقواعد، فالذائقة ميتة وتُعاد صياغتها.
+## 25. Cut straight from lead to lead
 
----
+**Use when:** you are judging the pace of movement between crime scenes, the desk, and suspects.
 
-## 25. حذف التنقل الفارغ والقطع المباشر بين بؤر التحقيق (Eliminating Dead-Walk Transitions Between Leads)
+### 1. Human core
+A 45-second walk through an empty corridor the player has seen six times kills a detective game's momentum. Someone in the middle of a deduction needs film noir cutting: evidence found in the morgue, cut, the suspect's front door. Dead steps cool the idea down.
 
-### 1. الجوهر البشري
-أسوأ قاتل لزخم لعبة تحقيق ذكية هو المشي المكرر لمدة 45 ثانية عبر ممر فارغ رأيته ست مرات من قبل، لا يحوي دليلاً جديداً ولا حواراً جديداً، فقط لأن المصمم بنى «مدينة مترابطة» ويريدك أن تعبر الشارع من المكتب إلى الميناء ذهاباً وإياباً. الدماغ في حالة الاستنتاج يعيش إيقاعاً سينمائياً حاداً كالمونتاج النوار: قطْع مباشر من اكتشاف الدليل في المشرحة إلى باب شقة المشتبه به، بلا شحم ولا خطوات ميتة تُبرّد حرارة الفكرة في رأسك.
+### 2. In practice
+- Run a `10-Second Dead-Walk Audit`. Any stretch of movement longer than 10 continuous seconds with no new visual trace, reactive dialogue, tactical decision, or changing environmental tension is removed or replaced with an instant cut.
+- Replace empty backtracking with a `Case-Board / Metro Fast-Cut` map. It opens in one click and takes the player to the next scene in `0.8–1.2 seconds` through an atmospheric transition (rain on a train window, a car door closing, footsteps in the dark).
+- Build crime scenes compact and dense. Skip the 20-room mansion with 14 rooms left empty for architectural realism. Build 5 rooms where every square meter holds evidence or a human trace.
+- Protect the pace on repeat visits. A first walk through the rainy district can set the mood, once. After that, open direct travel to the location.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **«الثواني العشر الذهبية» (`10-Second Dead-Walk Audit`)**: أي مقطع حركة أو تنقل يستغرق أكثر من 10 ثوانٍ متواصلة من دون أثر بصري جديد، أو حوار متفاعل، أو قرار تكتيكي، أو توتر بيئي متغير — يُحذف أو يُختصر بقطع مونتاجي فوري.
-- استبدل العودة الفارغة عبر الخرائط بـ **«خريطة قطع نوار سريعة» (`Case-Board / Metro Fast-Cut`)** تفتح بنقرة واحدة وتنقل اللاعب خلال `0.8–1.2 ثانية` بانتقال سمعي-بصري جوي (صوت مطر على زجاج قطار، غلق باب سيارة، أو دقّات خطوات في الظلام) مباشرة إلى بؤرة المشهد التالي.
-- صمّم كل مسرح جريمة بحجم **«مضغوط عالي الكثافة»**: لا تبنِ قصراً من 20 غرفة 14 منها فارغة للواقعية المعمارية؛ ابنِ 5 غرف فقط كل متر مربع فيها يتنفس دليلاً أو أثراً إنسانياً.
-- احمِ الإيقاع أثناء الجولات المتكررة: حتى لو كان للمشي الأول عبر الحي الماطر قيمة جوية لبناء المزاج (مرة واحدة فقط)، افتح التنقل المباشر فوراً في كل زيارة لاحقة لنفس الموقع.
+### 3. Dead vs alive
+- **Dead:** after finding a decisive contradiction in the lab, the player jogs through three empty streets, waits 12 seconds in a slow elevator, and crosses the hotel corridor to ask one question. Then they walk back.
+- **Alive:** the player gathers the last thread at the scene, opens the train map, and picks "Harbor Station". One second of black, brakes in the rain, and they are at the suspect's door with the question still burning.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بعد اكتشاف تناقض حاسم في المختبر، يضطر اللاعب للركض البطيء عبر ثلاث شاشات شوارع فارغة، والانتظار في مصعد بطيء لمدة 12 ثانية، ثم عبور ممر الفندق فقط ليطرح سؤالاً واحداً على الشاهد ثم يعود بنفس الطريق.
-- **حيّ ✅ (ذائقة بشرية):** بمجرد أن تجمع خيوطك في مسرح الجريمة وتفتح خريطة القطار، تختار «محطة الميناء»؛ تُظلم الشاشة لثانية واحدة على صوت فرامل القطار في المطر، وتجد نفسك فوراً وجهاً لوجه أمام باب المشتبه به وذهنك لا يزال مشتعلاً بالسؤال.
+### 4. In real games
+- The *Lacuna* team explains in [the devlog on Game Developer](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) that all its puzzles come straight from story and dialogue, with no minigames or item combining detached from the tale. Whatever is worth examining gets highlighted automatically, because the team does not see searching as a fun challenge. The highlight marks what can be examined and leaves its meaning to the player, so it does not break entry 02. The focus stays on narrative flow and investigative decisions.
+- *The Case of the Golden Idol* (observed in play) has no walking. You move between scene panels with a click, and everything on screen can be examined. *Papers, Please* locks you in one booth, so no second passes outside the decision.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يشرح فريق *Lacuna* في [مدونة التطوير على Game Developer](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) أن ألغازها كلها تنبع من القصة والحوار مباشرة، بلا ألعاب مصغّرة ولا دمج أغراض منفصل عن الحكاية، وأن ما يستحق الفحص يُبرَز تلقائياً لأنهم لا يرون التفتيش تحدياً ممتعاً، ليبقى التركيز على التدفق السردي والقرارات الاستقصائية.
-- وفي *The Case of the Golden Idol* (ملاحظة من اللعب) لا يوجد مشي أصلاً: تنتقل بين لوحات المشهد بنقرة، وكل ما على الشاشة قابل للفحص. و*Papers, Please* تحبسك في كشك واحد، فلا تمر ثانية خارج القرار.
+### 5. In production
+- At the `Blockout` stage, color each location map green (areas with evidence or witnesses) and gray (empty connecting corridors). If gray exceeds `25%` of the level's area or crossing time, cut it before the `Art Pass`.
+- In Godot, build a quick `SceneTransitionCut` that goes from the case notebook to any discovered location with a short, distinctive foley sound (`0.6s`), so slow walking physics never trap the player.
 
-### 5. تطبيقها في الإنتاج
-- في مرحلة تخطيط المراحل (`Blockout`), لوّن خريطة كل موقع بلونين: أخضر (مناطق تحوي أدلة أو شهوداً) ورمادي (ممرات ربط فارغة). إذا تجاوز الرمادي `25%` من مساحة المستوى أو زمن العبْور، اقطعه فوراً قبل الدخول في الرسم الفني (`Art Pass`).
-- أنشئ في Godot نظام `SceneTransitionCut` سريعاً يتيح التنقل من دفتر القضية إلى أي موقع مكتشف مع صوت فولي مميز قصير (`0.6s`) بدل إبقاء اللاعب محبوساً في فيزياء المشي البطيء.
+### 6. Limits
+Constant cutting with no breath can feel like a PowerPoint deck with no sense of place. Keep one short, deliberate pause (`5–8 seconds`) for major emotional moments only, such as walking in the rain after accusing an old friend while the inner monologue runs.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-القطع المباشر المستمر بلا أي لحظة تنفّس قصيرة قد يجعل اللعبة تشعر وكأنها قائمة شرائح PowerPoint جافة بلا «إحساس بالمكان». احتفظ بلحظة تنفّس قصيرة ومقصودة (`5–8 ثوانٍ`) في اللحظات العاطفية الكبرى فقط — كأن تمشي تحت المطر بعد اتهام صديقك القديم بينما يدور الحوار الداخلي — واحذف كل مشي آلي خالٍ من المعنى عدا ذلك.
+### 7. Taste test
+> **Ask:** In a recording of 15 continuous minutes from the middle of the game, does walking through empty, already explored space take more than `10%` of the time?
+>
+> **Reject if:** the player must repeatedly cross rooms or streets with nothing new in them just to reach a witness or an office.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو سجّلنا 15 دقيقة متواصلة من منتصف اللعبة، هل يتجاوز الوقت المهدور في المشي عبر مساحات فارغة سبق استكشافها `10%` من التسجيل؟
-> **شرط الرفض:** إذا اضطر اللاعب للعبور المتكرر عبر غرف أو شوارع خالية من أي جديد فقط للوصول لشاهد أو مكتب، فالمونتاج مهلَهل ويجب إدخال القطع المباشر فوراً.
+## 26. Offer hints in three steps
 
----
+**Use when:** you are building a help system that rescues stuck players without taking the deduction from them.
 
-## 26. نظام التلميح المتدرج الذي يوجّه العين دون حرق الإجابة (Tiered Nudge Hints That Preserve the Eureka Moment)
+### 1. Human core
+Even the sharpest player gets stuck, because of a small line in a corner or a company name read an hour ago. Leave them there and they open a `Walkthrough` that spoils the rest. Give them a button that shouts the solution and the puzzle is dead. Ask whether they read the margin under the 1984 photo, and they still solve it themselves.
 
-### 1. الجوهر البشري
-في كل لعبة استنتاج حقيقية، سيعلق حتى أذكى اللاعبين يوماً ما لأنه أغفل سطراً صغيراً في الزاوية أو نسي اسم شركة قرأه قبل ساعة. حين يعلق اللاعب أمامك خياران كارثيان تقع فيهما معظم الألعاب: إما تركه يغرق في اليأس حتى يذهب إلى دليل حلول على الإنترنت (`Walkthrough`) يحرق له بقية اللعبة، أو تقديم زر تلميح غبي يصرخ بالحل مباشرة فيقتله بالملل. العبقرية البشرية هي **التلميح المتدرج** الذي يهمس بأذنك برفق: «هل قرأتَ الهامش أسفل صورة عام 1984؟» — فيلمع الضوء في عينيك وتصرخ «آها!» وأنت لا تزال تشعر أنك أنت من حلّ اللغز.
+### 2. In practice
+- Give each puzzle or stuck slot 3 separate hint steps. The player opens each one with a new explicit request:
+  - **Step 1, `Where to Look`:** point only to the document, room, or person they overlooked ("Look again at the November newspaper ads" or "There is something you missed in the driver's pocket").
+  - **Step 2, `What to Compare`:** name the two facts to put side by side without saying the result ("Compare the travel date in the passport with the hotel name on the invoice").
+  - **Step 3, `Explicit Logic Bridge`:** explain the logic clearly, or come close to the solution, for someone still fully stuck who would otherwise quit.
+- Check eligibility before hinting. If the player has not collected the basic evidence yet, do not spoil the deduction. Say first: "You are still missing a document on the upper floor."
+- Add a gentle sound (a sealed envelope opening, a colleague's notebook page turning). Never punish hint use by withholding the good ending or showing a mocking screen.
 
-### 2. التنفيذ العملي
-- ابنِ لكل لغز أو خانة عالقة **سُلّماً من 3 درجات تلميح منفصلة** يضغط عليها اللاعب بإرادته خطوة خطوة، ولا تُفتح الدرجة التالية إلا بطلب صريح جديد:
-  - **الدرجة 1 — توجيه البوصلة (`Where to Look`):** تشير فقط إلى الوثيقة أو الغرفة أو الشخص الذي غفل عنه اللاعب («ابحث مجدداً في إعلانات صحيفة تشرين الثاني» أو «توجد معلومة لم تلتقطها في جيب السائق»).
-  - **الدرجة 2 — ربط الخيطَين (`What to Compare`):** تشير إلى المعلومتَين اللتَين يجب وضعهما بجانب بعضهما دون نطق النتيجة («قارن بين تاريخ السفر في الجواز واسم الفندق في الفاتورة»).
-  - **الدرجة 3 — كشف العلاقة أو صيغة قريبة من الحل (`Explicit Logic Bridge`):** تشرح المنطق بوضوح لمن ما زال عالقاً تماماً لتفادي ترك اللعبة للأبد.
-- صمّم **«فحص الأهلية قبل التلميح»**: إذا طلب اللاعب تلميحاً عن لغز لم يجمع أدلته الأولية بعد، لا تحرق له الاستنتاج؛ بل أخبره أولاً: «ما تزال تنقصك وثيقة لم تكتشفها بعد في الطابق العلوي».
-- أضف إيقاعاً نفسياً لطيفاً (مثلاً صوت فتح ظرف مختوم أو تقليب صفحة دفتر زميلك) مع عدم معاقبة اللاعب على استخدام التلميحات بحرمانه من النهاية الجيدة أو توبيخه بشاشة ساخرة؛ اللاعب الذي يطلب تلميحاً يريد أن يُكمل الاستمتاع لا أن يُعاقب.
+### 3. Dead vs alive
+- **Dead:** a single "Hint" button opens a window: "The killer is Dr. Salim. Put his name in the first blank and the scalpel in the second." The player closes it feeling empty.
+- **Alive:** the player cannot identify the cousin in the family tree. The first hint says: "This lady may have appeared in an old music magazine. Try her father's band." They stop there, search, find the article, and fill in the name.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** زر «تلميح» واحد يُظهر فوراً نافذة تقول: «القاتل هو الدكتور سليم، ضَع اسمه في الفراغ الأول وضع المشرط في الفراغ الثاني»؛ يغلق اللاعب النافذة بشعور فارغ لأن اللعبة أفسدت عليه اللغز كله.
-- **حيّ ✅ (ذائقة بشرية):** يعلق اللاعب في تحديد هوية ابنة العم في الشجرة العائلية؛ يضغط التلميح الأول فتهمس اللعبة: «ربما ظهرت هذه السيدة في مجلة موسيقية قديمة، حاول البحث عن اسم فرقة والدها». يتوقف اللاعب عند الدرجة الأولى، يبحث بنفسه، يجد المقال، ويحل اللغز بيده بنشوة كاملة.
+### 4. In real games
+- A [VaporLens summary of Steam reviews for The Roottrees are Dead](https://vaporlens.app/app/2754380/the_roottrees_are_dead) reports that many players value its graduated hint system (including the rubber duck hints) because it rescues them without destroying the moment of realization. Others complained about buried threads or hints that did not help.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يذكر [ملخص مراجعات Steam على VaporLens](https://vaporlens.app/app/2754380/the_roottrees_are_dead) أن لاعبين كثيرين يقدّرون نظام التلميحات المتدرج (ومنه تلميحات البطة المطاطية) لأنه ينقذ عند التعثر دون تدمير لحظة الإدراك الذاتي، وإن اشتكى آخرون من خيوط مدفونة أو تلميحات لا تنفع.
+### 5. In production
+- In each case's data table (`HintTable.json`), create a required record for every deduction, an ID plus four fields: `{clue_id, required_discovered_flags, hint_tier1_where, hint_tier2_compare, hint_tier3_bridge}`.
+- Write the hints *after* the first two rounds of playtesting, based literally on the points where real testers got stuck and not on your predictions.
 
-### 5. تطبيقها في الإنتاج
-- في جدول بيانات كل قضية (`HintTable.json`)، أنشئ لكل استنتاج سجلّاً إلزامياً بأربعة حقول: `{clue_id, required_discovered_flags, hint_tier1_where, hint_tier2_compare, hint_tier3_bridge}`.
-- اكتب التلميحات *بعد* أول جولتين من اختبار اللعب، مستنداً حرفياً إلى النقاط التي علِق فيها المختبرون الحقيقيون لا إلى توقعاتك النظرية.
+### 6. Limits
+An assistant that pops up after two minutes of silence ("You seem stuck! Want a hint?") ruins quiet thinking and makes the player feel stupid. Keep hints silent, in a corner of the notebook, on explicit request only. Never push them.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّل نظام التلميح إلى «مساعد مزعج يقفز وحده على الشاشة» بعد دقيقتين من الصمت («تبدو عالقاً! هل تريد تلميحاً؟»)، فسيدمّر لحظة التفكير الهادئ ويُشعر اللاعب بالغباء. اجعل التلميح **صامتاً ومتاحاً بالطلب الصريح فقط** في زاوية الدفتر، ولا تقترحه قسراً أبداً.
+### 7. Taste test
+> **Ask:** Can a stuck player use only step 1, then solve the puzzle on their own and keep the full pleasure of "Got it!"?
+>
+> **Reject if:** a single-step hint reveals the answer directly, or an automatic hint window interrupts the player's thinking without being asked.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب عالق استخدام «الدرجة الأولى» من التلميح فقط ثم حلّ اللغز بعقله الخاص مع الاحتفاظ الكامل بلذة «فهمت!»؟
-> **شرط الرفض:** إذا قدّمت اللعبة تلميحاً من درجة واحدة يكشف الإجابة مباشرة، أو قفزت نافذة تلميح تلقائية تقاطع تفكير اللاعب دون أن يطلبها، فالنظام فاشل ويُعاد بناؤه.
+## 27. End the game with its first tool
 
----
+**Use when:** you are designing the final case or the last scene of the game.
 
-## 27. إعادة توظيف الأدوات المألوفة في الذروة بدل إدخال ميكانيك جديد (Mastery Climax Using Existing Desk Tools)
+### 1. Human core
+You spend 8 hours mastering passport checks, and the last 10 minutes throw in a shooting fight, a `QTE`, or a hacking system you never practiced. A strong climax takes the simple tool learned in the first hour and flips its meaning.
 
-### 1. الجوهر البشري
-الخطأ الكلاسيكي الذي يُسقط نهايات الألعاب المستقلة والكبيرة معاً هو «ذروة الميكانيك الطارئ»: تقضي 8 ساعات تتقن فحص الجوازات أو الاستنتاج البارد، وفجأة في آخر 10 دقائق ترمي عليك اللعبة معركة تصويب عشوائية، أو لغز ضغط أزرار سريع (`QTE`)، أو نظام اختراق لم تتدرب عليه قط! الذروة العظيمة تفعل نقيض ذلك تماماً: إنها تأخذ **الأداة البسيطة نفسها التي أتقنتها بيدك منذ الساعة الأولى**، ثم تضعها في سياق درامي غير متوقع يقلب معناها ويجعلك تشعر أنك بلغتَ ذروة الإتقان.
+### 2. In practice
+- Allow no new tool, control, or combat system in the last `15%` of the game. The final chapter reuses and condenses what the player has mastered.
+- Build a `Tool Inversion`:
+  - In a passport game, the leader's own passport arrives, or your family's, or an agent asks you to use the same stamp and arrest button to settle the fate of the revolution.
+  - In a game about matching three fragments in a notebook, the last case reassembles the "missing chapter" that reinterprets every earlier case, in the same notebook, with no new screen.
+- Raise tension by overlapping familiar rules instead of inventing strange ones. Make three skills or tools from the early chapters work together.
+- Let the player perform the final act with the game's signature physical action (a last stamp, a last name in the notebook, the file closed), never in a passive cutscene that takes the mouse away.
 
-### 2. التنفيذ العملي
-- احظر إدخال أي أداة جديدة أو تحكم جديد أو نظام قتال طارئ في آخر `15%` من اللعبة؛ الفصل الأخير هو مسرح **إعادة توظيف وتكثيف** ما أتقنه اللاعب فعلياً.
-- اصنع **«الالتواء الميكانيكي للأداة المألوفة» (`Tool Inversion`)**:
-  - إن كانت لعبتك قائمة على فحص الجوازات وختمها، فلتكن الذروة وصول جواز القائد نفسه أو جواز عائلتك أو عميل يطلب منك استخدام نفس الختم ونفس زر الاعتقال لحسم مصير الثورة.
-  - إن كانت لعبتك قائمة على التوفيق بين ثلاث شظايا في الدفتر، فلتكن القضية الأخيرة هي إعادة تجميع «الفصل المفقود» الذي يعيد تفسير كل القضايا السابقة بنفس الدفتر وبلا شاشة جديدة.
-- كثّف التوتر عبر **تداخل القواعد المألوفة معاً** لا عبر اختراع قواعد غريبة: استدعِ في الذروة ثلاث مهارات أو أدوات تعلّمها اللاعب في الفصول المبكرة واجعلها تعمل معاً في سيمفونية واحدة.
-- اجعل الفعل الختامي في القصة يُنفّذ **بالميكانيك الجسدي الأيقوني للعبة** (ضربة ختم أخيرة، تدوين الاسم الأخير في الدفتر، أو إقفال الملف) لا بمشهد سينمائي سلبي يسرق الفأرة من يد اللاعب.
+### 3. Dead vs alive
+- **Dead:** in its last chapter a quiet desk game becomes a 3D street chase with crude shooting and a `QTE` to dodge the killer's knife. The player dies four times and the ending loses its weight.
+- **Alive:** on the last day at the border, rebels storm the wall and the regime's guards close in. No combat mechanic appears. With the same booth window, safe keys, and forged passports collected all month, you decide by hand whether to flee with your family, protect the crossing, or fall with the regime.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة تحقيق مكتبي هادئة تتحول في الفصل الأخير فجأة إلى مطاردة شوارع ثلاثية الأبعاد مع إطلاق نار بدائي وتوقيت `QTE` لتفادي سكين القاتل، فيموت اللاعب أربع مرات بغضب وتنهار هيبة النهاية.
-- **حيّ ✅ (ذائقة بشرية):** في اليوم الأخير من نوبة الحدود، يهجم المتمردون على الجدار ويقترب حرس النظام؛ لا تظهر أي آلية قتال جديدة — تستخدم نفس نافذة الكشك، ونفس مفاتيح الخزنة، ونفس الجوازات المزورة التي جمعتها طوال الشهر لتحسم بيدك وحدها هل تهرب مع عائلتك أم تحمي المعبر أم تسقط مع النظام.
+### 4. In real games
+- In *Papers, Please* (observed in play), the peak moments land because the fateful decision uses desk movements already in the player's fingers. Attention stays on what they are doing with their life.
+- From outside the genre, Kim Swift and Erik Wolpaw say in [the GDC 2008 Portal talk](https://www.youtube.com/watch?v=c2YRVWZupwo&t=1440) ([written coverage](https://www.gamedeveloper.com/pc/best-of-gdc-the-secrets-of-i-portal-i-s-huge-success)) that the *GLaDOS* fight failed as a complicated puzzle that ruined the pace. It worked once built on a situation testers had liked: time pressure, a strong visual effect, and an easy puzzle, with a tool already learned (the incinerator).
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Papers, Please* (ملاحظة من اللعب) تنفجر لحظات القمة عاطفياً لأن اللاعب ينفّذ القرار المصيري بنفس حركات المكتب اليومية التي صارت في ذاكرة أصابعه، فلا يعود ينشغل بـ «كيف أضغط الزر؟» بل بـ «ما الذي أفعله بحياتي الآن؟».
-- ومن خارج التصنيف، تحكي Kim Swift وErik Wolpaw في [محاضرة Portal في GDC 2008](https://www.youtube.com/watch?v=c2YRVWZupwo&t=1440) ([تغطية مكتوبة](https://www.gamedeveloper.com/pc/best-of-gdc-the-secrets-of-i-portal-i-s-huge-success)) أن معركة *GLaDOS* فشلت عندما كانت لغزاً معقداً وأفسدت الإيقاع، ونجحت لما بُنيت على موقف أحبه المختبرون: ضغط وقت وأثر بصري قوي ولغز سهل، بأداة تعلّمها اللاعب قبلها (المحرقة).
+### 5. In production
+- On the first planning page, fix one sentence under `Final_Mechanic_Pledge`: "The last action that ends the game will be performed with [tool from the first 10 minutes]." Check it before producing the final chapter.
+- In Godot, reuse the tool scenes (`DeskStamp`, `DeductionBook`, `InterrogationUI`) in the finale and change only their sound, visuals, and dramatic context. That saves weeks and keeps out new `Bugs` that spoil endings.
 
-### 5. تطبيقها في الإنتاج
-- اكتب في صفحة التخطيط الأولية للعبة جملة واحدة ثابتة تحت عنوان `Final_Mechanic_Pledge`: «الفعل الأخير الذي ينهي اللعبة سيُنفَّذ بـ [اسم الأداة من أول 10 دقائق]»، وتحقّق منها قبل إنتاج الفصل الأخير.
-- في Godot، أعد استخدام نفس مشاهد الأدوات (`DeskStamp`, `DeductionBook`, `InterrogationUI`) في الفصل الختامي مع تبديل سياقها الصوتي والبصري والدرامي فقط — هذا يوفّر أسابيع إنتاجية ويضمن خلوّ الذروة من العيوب البرمجية (`Bugs`) التي تُفسد نهايات الألعاب.
+### 6. Limits
+Reuse does not excuse a pale copy of case four. Raise the emotional stakes and flip how the familiar tool is used (from strangers to your own partner, for example), or the ending will feel flat.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إعادة توظيف الأدوات المألوفة لا تعني أن تكون الذروة «نسخة باهتة مكررة» من القضية الرابعة بلا تصعيد. إذا لم ترفع الرهان العاطفي وتقلب الطريقة التي تُستخدم بها الأداة المألوفة (مثلاً من فحص غرباء إلى فحص شريكك نفسه)، فستبدو النهاية مسطّحة وكسولة.
+### 7. Taste test
+> **Ask:** Does the player carry out the climax and the last fateful actions with tools mastered in the first hour, without a new `Tutorial` screen?
+>
+> **Reject if:** the last 15% of the game shows instructions for a new mechanic (shooting, sudden stealth, `QTE`) that interrupts the player's mastery of the investigation tools.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يُنفّذ اللاعب ذروة القصة والأفعال المصيرية الأخيرة باستخدام نفس الأدوات التي أتقنها في الساعة الأولى من دون الحاجة لقراءة شاشة تعليمات (`Tutorial`) جديدة في الفصل الأخير؟
-> **شرط الرفض:** إذا ظهرت في آخر 20% من اللعبة نافذة تعليمات لميكانيك جديد (تصويب، تسلل طارئ، `QTE`) يقطع إتقان اللاعب لأدوات التحقيق، فالذروة غريبة عن اللعبة وتُستبدل فوراً.
+## 28. Separate a hard puzzle from an unclear start
 
----
+**Use when:** you are reading tester feedback and need to tell a smart puzzle from a confusing design.
 
-## 28. التمييز الصارم في الاختبار بين عجز الفهم وغموض البداية (Playtesting for Start-Clarity vs. Puzzle Difficulty)
+### 1. Human core
+"The tester got stuck because the puzzle is smart" is how confusing cases get defended. In a fair hard deduction, players know the question and the evidence and work on the link. In an unclear start, they wonder what is being asked and what can be clicked. That is a design error.
 
-### 1. الجوهر البشري
-كثير من المصممين الموهوبين يدافعون عن ألغازهم المشوّشة بحجة مغرورة: «المختبر علق لأن اللغز ذكي وصعب!». هذه الكذبة هي التي تدفن ألعاب التحقيق العظيمة في مقبرة التقييمات المختلطة على Steam. هناك فرق شاسع بين **«صعوبة الاستنتاج العادلة»** (اللاعب يعرف تماماً ما السؤال وما الأدلة التي أمامه، ويعصر دماغه بلذة ليصل للرابط) وبين **«غموض البداية المميت»** (اللاعب يحدّق في الشاشة متسائلاً: «ما المطلوب مني أصلاً؟ هل هذا الزر تفاعلي؟ من أين أبدأ؟»). الأول هو جوهر الفن؛ الثاني هو خطأ تصميمي محض يجب استئصاله بلا رحمة.
+### 2. In practice
+- Split your `Playtest Log` into two opposite columns:
+  - **`Start-Clarity Friction`:** the player asks aloud "What do I do now?", "Did I miss something invisible?", or "Does this word mean this or that?" Fix 100% of these.
+  - **`Valid Deduction Friction`:** the player, deep in comparison, says "Wait... if the guard was here at seven, who closed the gate?" Do not touch these or make them easier.
+- Watch the first 90 seconds of every new case. The player should pick up, without confusion, (1) the mysterious event, (2) two clear first places to dig, (3) the question they are trying to answer.
+- Keep your mouth shut during tests. If you have to say "Oh, you can click the jacket pocket too", the interface failed. Log the failure and make the pocket readable in the next build.
+- Use testers from outside your close circle who never played earlier versions. Old testers know the designer's language and hide an unclear start.
 
-### 2. التنفيذ العملي
-- افصل في دفتر مراقبة اختبارات اللعب (`Playtest Log`) بين عمودين متناقضين تماماً:
-  - **عمود الاحتكاك القاتل (`Start-Clarity Friction`):** كل لحظة يتساءل فيها اللاعب بصوت عالٍ «ماذا أفعل الآن؟»، «هل نسيت شيئاً غير مرئي؟»، أو «هل هذه الكلمة تعني كذا أم كذا؟». هذا يُصلح بنسبة **100%**.
-  - **عمود التحدي الصحي (`Valid Deduction Friction`):** كل لحظة يقول فيها اللاعب «انتظر... لو كان الحارس هنا في السابعة، فمن أغلق البوابة؟» وهو منغمس في المقارنة. هذا **لا تلمسه ولا تُسهّله!**.
-- راقب **«أول 90 ثانية»** في كل قضية جديدة: يجب أن يلتقط اللاعب خلال دقيقة ونصف ثلاثة أشياء بلا حيرة — (1) ما الحدث الغامض الذي أمامه، (2) أول نقطتَي دخول واضحتَين للتنقيب، (3) ما السؤال الذي يسعى للإجابة عنه.
-- التزم بـ **«قاعدة الفم المغلق»** أثناء الاختبار: إذا اضطررت لفتح فمك وشرح «آه، بالمناسبة يمكنك النقر على جيب السترة أيضاً»، فقد فشلت الواجهة في إيصال نقطة البداية؛ لا تشرح، بل سجّل الفشل واجعل جيب السترة مقروءاً بصرياً في التحديث القادم.
-- استعن بمختبرين من خارج الدائرة المقربة لم يلعبوا نسخاً سابقة من لعبتك، لأن المختبر القديم يحفظ «لغة المصمم» ويخفي عنك عيوب غموض البداية.
+### 3. Dead vs alive
+- **Dead:** four testers in a row are stuck for 15 minutes because nobody realized that clicking the photo flips it. The designer decides the game is "for smart people" and ships it. Negative reviews arrive within two days.
+- **Alive:** three testers miss the hidden letter in the first two minutes and get lost before the puzzle starts. The envelope's edge gets a contrasting color, the board's title says what is wanted, and the deduction stays exactly as hard.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يعلق أربعة مختبرين متتاليين لمدة 15 دقيقة لأنهم لم يدركوا أن النقر على خلفية الصورة يقلبها، ولأن سؤال اللوحة غامض؛ فيفترض المصمم أن لعبته «نخبوية وعبقرية» ويصدرها كما هي، فتنهال المراجعات السلبية خلال يومين.
-- **حيّ ✅ (ذائقة بشرية):** يلاحظ المصمم أن ثلاثة مختبرين لم ينتبهوا للرسالة المخبأة في أول دقيقتين فتاهوا قبل أن يبدأ اللغز أصلاً؛ فيُبرز طرف الظرف بلون متباين ويعيد صياغة عنوان اللوحة ليوضح المطلوب، بينما يُبقي الاستنتاج المنطقي نفسه حادّاً وعالياً في الصعوبة — فتقفز متعة الاختبار فوراً.
+### 4. In real games
+- In [Game Developer's article of reflections on playtesting and Puzzledorf](https://www.gamedeveloper.com/game-platforms/reflections-on-playtesting-and-puzzledorf), the designer draws a firm line, when observing testers, between a puzzle that needs thought and one where the player cannot understand the rules or the starting point.
+- The *Golden Idol* developers say in [Game Developer's report on frequent testing](https://www.gamedeveloper.com/business/-the-case-of-the-golden-idol-i-used-frequent-testing-to-improve-its-mystery-solving) that they brought testers in as early as possible, with a regular group of four or five people per scenario, and did not call a scenario finished until its last tests ran smoothly.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في [مقال Game Developer حول تأملات اختبار الألغاز (Puzzledorf)](https://www.gamedeveloper.com/game-platforms/reflections-on-playtesting-and-puzzledorf)، يضع المصمم تمييزاً حاسماً في ملاحظة المختبرين بين «اللغز الذي يحتاج تفكيراً» و«اللغز الذي يعجز اللاعب فيه عن فهم القواعد أو نقطة الانطلاق».
-- ويؤكد مطوّرو *Golden Idol* في [تقرير Game Developer حول الاختبار المتكرر](https://www.gamedeveloper.com/business/-the-case-of-the-golden-idol-i-used-frequent-testing-to-improve-its-mystery-solving) أنهم أدخلوا المختبِرين في أبكر وقت ممكن، بمجموعة منتظمة من أربعة أو خمسة أشخاص لكل سيناريو، ولم يعدّوه منتهياً إلا حين تمرّ اختباراته الأخيرة بسلاسة.
+### 5. In production
+- After each session, use a short form with only 3 questions: (1) "When did you not know *what was wanted*?" (2) "When did you feel smartest?" (3) "Did you find anything interactive by accident?"
+- Record screen and microphone (`Think-Aloud Protocol`) in Godot or OBS, so you can tell a lost sigh from an absorbed hum.
 
-### 5. تطبيقها في الإنتاج
-- صمّم استمارة قصيرة بعد كل جلسة اختبار من 3 أسئلة فقط: (1) «في أي لحظة شعرتَ أنك لا تعرف *ما المطلوب* أصلاً؟»، (2) «ما أكثر لحظة شعرتَ فيها بالذكاء؟»، (3) «هل وجدتَ عنصراً تفاعلياً بالصدفة؟».
-- استخدم تسجيل الشاشة مع الميكروفون (`Think-Aloud Protocol`) في Godot أو OBS حتى تسمع الفرق بين *تنهيدة الإحباط التائه* و*همهمة التفكير المنغمس*.
+### 6. Limits
+Answering every complaint leads to `Over-Smoothing`. If one tester is stuck for two minutes on two clear facts, add no giant arrow and no revealing hint. Change the start and the interface when two testers or more are confused, and protect the fair struggle.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المبالغة في تلبية كل شكوى مختبر تقود إلى «تجريف الصعوبة» (`Over-Smoothing`): إذا علق مختبر واحد فقط لدقيقتين لأنه لم يربط بين حقيقتين واضحتين، فلا تهرع لوضع سهم عملاق أو جملة تلميح فاضحة! عدّل البداية والواجهة عند تكرار الارتباك لدى مختبرَين أو أكثر، واحمِ لحظة الكفاح الذهني العادل بكل شراسة.
+### 7. Taste test
+> **Ask:** Do 4 out of 5 new testers understand within the first 90 seconds *where to start* and *what they are trying to prove*, without one word from the developer?
+>
+> **Reject if:** more than one tester gets lost at the start because they missed an interactive element or did not understand the question.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يفهم 4 من كل 5 مختبرين جدد خلال أول 90 ثانية *أين يبدؤون* و*ما الذي يحاولون إثباته* من دون كلمة شرح واحدة من المطور؟
-> **شرط الرفض:** إذا تاه أكثر من مختبر واحد في البداية لأنه لم يميز عنصراً تفاعلياً أو لم يفهم صيغة السؤال، فالقضية مصابة بغموض بداية وتُعدّل قبل الإطلاق.
+## 29. Freeze the facts of a generated crime
 
----
+**Use when:** you are mixing procedural generation or live simulation into crimes and evidence.
 
-## 29. قاعدة اللغز المستقر: حقيقة مادية لا تتغير بالصدفة العشوائية (Immutable Physical Evidence Consistency)
+### 1. Human core
+Deduction rests on a contract: a type `B` fingerprint on the weapon and a size `44` shoe print in the mud mean the culprit has both. One print that changes after a save, or a body the simulation simply spawned, breaks trust in the whole game.
 
-### 1. الجوهر البشري
-الاستنتاج المنطقي مبني على عقد ثقة مقدّس بين اللاعب والعالم: «إذا وجدتُ بصمة من النوع `B` على مقبض السلاح ومقاس حذاء `44` في الطين، فإن الجاني الحقيقي يملك هذه البصمة وهذا المقاس فعلاً». في الألعاب التي تدمج التوليد الإجرائي أو المحاكاة الحية، خطيئة واحدة عشوائية — كبصمة تتبدل بعد حفظ اللعبة، أو جاني لم يزر مسرح الجريمة فعلاً لأن المحاكاة «ولّدت الجثة سحرياً» — تهدم الثقة في اللعبة كلها إلى الأبد؛ فاللاعب لا يغفر أبداً لعالم يكذب عليه مادياً.
+### 2. In practice
+- Make the crime happen inside the simulation, or generate it with a deterministic event simulator before the case starts. The culprit buys the weapon in a real shop (sales book), walks to the victim's home (street cameras), touches the handle (a fixed fingerprint), and leaves traces of their real blood type and handwriting.
+- Enforce an `Immutable Fact Contract`. Freeze a generated case's physical facts in a `Read-Only Case Ledger` that scene reloads, city routines, and character `Despawn` cannot affect.
+- Run an `Automated Solvability Solver` on every generated case before the player gets it. It verifies a connected, readable chain of physical evidence from the scene to the real culprit's name through at least two independent routes. On failure, regenerate silently in a fraction of a second.
+- Ban `Schrödinger's Killer`. Do not change the killer mid-game in response to player choices unless all earlier physical evidence honestly supports the new reading.
 
-### 2. التنفيذ العملي
-- اجعل **الجريمة تقع فعلياً داخل المحاكاة** (أو تتولّد عبر محاكي أحداث حتمي قبل بدء القضية): الجاني الحقيقي يشتري السلاح من متجر حقيقي (فيُسجّل اسمه أو وصفه في دفتر المبيعات)، يمشي إلى بيت الضحية (فيظهر في كاميرات الشارع)، يلمس المقبض (فتُطبع بصمته الثابتة)، ويترك أثراً من فصيلة دمه وخط يده الحقيقي.
-- فرض **«عقد ثبات البذرة والحقيقة» (`Immutable Fact Contract`)**: بمجرد توليد القضية، تُجمَّد جميع الحقائق المادية المرتبطة بها في سجل غير قابل للتعديل (`Read-Only Case Ledger`) لا يتأثر بإعادة تحميل المشهد أو تغيّر روتين المدينة أو اختفاء الشخصيات من الذاكرة (`Despawn`).
-- شغّل **«مدقّق قابلية الحل الآلي» (`Automated Solvability Solver`)** لحظة توليد أي قضية إجرائية: قبل أن يتسلمها اللاعب، يتحقق البرنامج آلياً بوجود سلسلة أدلة مادية متصلة ومقروءة تقود من مسرح الجريمة إلى اسم الجاني الحقيقي عبر مسارَين مستقلّين على الأقل؛ إن فشل الفحص، يُعاد توليد القضية بصمت في جزء من الثانية.
-- امنع «التحويل الدرامي الخائن» (`Schrödinger's Killer`): لا تغيّر هوية القاتل في منتصف اللعبة بناءً على اختيارات اللاعب إلا إذا كانت الأدلة السابقة كلها تحتمل التفسير الجديد *بصدق مادي كامل* — وإلا شعر اللاعب أن عقله كان يُستغفل طوال الساعات الماضية.
+### 3. Dead vs alive
+- **Dead:** the game spawns a body with a random fingerprint. After an hour of tracing, the print turns out to belong to no citizen, or the killer named in the code was asleep at home according to the cameras.
+- **Alive:** the lobby camera catches a tall person in a green coat at 2:15 a.m. The apartment has a 9mm casing and a thumbprint. The gun seller's book shows the victim's neighbor bought 9mm rounds two days ago, and the print on the neighbor's coffee cup matches.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة تحقيق إجرائية تولّد جثة في شقة وتضع بجانبها بصمة عشوائية وملاحظة؛ يتعب اللاعب ساعة كاملة في تتبع البصمة فيكتشف أنها لا تنتمي لأي مواطن في المدينة، أو أن القاتل المحدّد في الكود كان نائماً في بيته وقت الجريمة بحسب الكاميرات.
-- **حيّ ✅ (ذائقة بشرية):** تلتقط كاميرا الردهة شخصاً طويلاً يرتدي معطفاً أخضر في 2:15 فجراً، وتجد في الشقة غلاف رصاصة من عيار 9مم وبصمة إبهام؛ تفتّش دفتر بائع السلاح فتجد أن جار الضحية اشترى عيار 9مم قبل يومين، وعندما تقارن بصمته على كوب القهوة في مكتبه تتطابق بنسبة 100% — لأن المحاكاة نفّذت الجريمة فعلاً بقوانين مادية صلبة.
+### 4. In real games
+- Cole Jefferies recounts in [the GamesIndustry.biz interview about Shadows of Doubt](https://www.gamesindustry.biz/making-a-true-detective-game-in-shadows-of-doubt) the long work on constraints and safety nets for the procedural generation so that every case can be solved. The killer always leaves fingerprints and kills again if the player is slow, and an in-game newspaper lists everything found at the scene.
+- Mark Brown stresses in [the GMTK article on detective games](https://gmtk.substack.com/p/what-makes-a-great-detective-game) that knowing how the world is built and organized is a detective's tool, such as knowing that every home in *Shadows of Doubt* has a box with its resident's birth certificate. Consistent rules give players the nerve to deduce.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يروي كول جيفريز في [حواره مع GamesIndustry.biz عن Shadows of Doubt](https://www.gamesindustry.biz/making-a-true-detective-game-in-shadows-of-doubt) أنه أمضى وقتاً طويلاً في وضع ضوابط وشبكات أمان للتوليد الإجرائي حتى تكون كل قضية قابلة للحل: القاتل يترك بصماته دائماً في مسرح الجريمة، ويقتل من جديد إن تأخر اللاعب، وصحيفة داخل اللعبة تسرد كل ما وُجد في المسرح.
-- كما يؤكد مارك براون في [مقال GMTK عن ألعاب التحقيق](https://gmtk.substack.com/p/what-makes-a-great-detective-game) أن معرفة كيف بُني العالم ونُظِّم من أدوات المحقق، كأن يعرف أن في كل بيت في *Shadows of Doubt* صندوقاً فيه شهادة ميلاد ساكنه؛ فاتساق قوانين العالم هو ما يجرّئ عقل اللاعب على الاستنتاج العميق.
+### 5. In production
+- In any procedural or semi-open system (Godot/C#), write a unit test, `CaseIntegrityTest`, that generates 100 cases in a row and checks 4 constants: (1) the culprit exists and is alive in the city record, (2) every physical clue matches the culprit, (3) no clue points to a deleted object (`Null Ref`), (4) at least two independent routes reach the culprit.
+- Store a `CaseFactSnapshot` in the save file itself. Never recompute a physical trace at random on load.
 
-### 5. تطبيقها في الإنتاج
-- في أي نظام تحقيق إجرائي أو شبه مفتوح (Godot/C#)، اكتب اختبار وحدة آلياً (`CaseIntegrityTest`) يولّد **100 قضية متتالية** ويتأكد من 4 ثوابت: (1) الجاني موجود وحيّ في سجل المدينة، (2) كل دليل مادي في المسرح يطابق خصائص الجاني فعلياً، (3) لا يوجد دليل يشير إلى كائن محذوف (`Null Ref`)، (4) وجود مسارَين مستقلّين على الأقل للوصول لهوية الجاني.
-- احفظ بصمة القضية (`CaseFactSnapshot`) داخل ملف الحفظ نفسه، ولا تعِد حساب أي أثر مادي عشوائياً عند تحميل الحفظ.
+### 6. Limits
+Absolute realism can create unsolvable crimes: gloves, a street without cameras, a gun bought for cash a year ago. Solvability comes first. Make the generated culprit leave at least 3 clear physical traces within the world's rules.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الهوس بالواقعية المحاكاتية المطلقة قد يخلق «جرائم مثالية مستحيلة الحل» (مثلاً جاني ارتدى قفازات ومشى في شارع بلا كاميرات واشترى السلاح نقداً قبل عام فترك صفر أدلة!). الواقعية تخضع لقابلية الحل: قيّد الجاني الإجرائي بترك **3 آثار مادية واضحة على الأقل** ضمن قواعد العالم، لأن العدالة الاستقصائية تتقدم على المحاكاة العمياء.
+### 7. Taste test
+> **Ask:** Is every physical trace at the scene (fingerprint, time, invoice, camera) fixed, consistent with the culprit's record, and unchanged by a scene reload?
+>
+> **Reject if:** one physical clue contradicts the solution in the code, or the generation check fails to prove a verifiable route to the solution.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل كل أثر مادي في مسرح الجريمة (بصمة، توقيت، فاتورة، كاميرا) ثابت ولا يتناقض مع سجل الجاني أو يتغير بإعادة تحميل المشهد؟
-> **شرط الرفض:** إذا ظهر تناقض مادي واحد بين دليل ملموس والحل المعتمد في الكود، أو فشل فحص التوليد الآلي في إثبات وجود مسار حل قابل للتحقق، فالنظام يكسر عقد الثقة ويُوقف إصداره فوراً.
+## 30. Test the logic on strangers before the art
 
----
+**Use when:** you are checking that every chain of deduction is fair before you approve a case for good.
 
-## 30. الاختبار الميداني المبكر لكسر «انحياز المؤلف» في الربط المنطقي (Breaking Author Bias Through Blind Logic Playtests)
+### 1. Human core
+You have known the truth from the first minute, so you step over the logical gaps like someone at home stepping over a broken stair in the dark. What looks obvious may be an impossible leap for a first-time player. Early blind tests break this `Author Bias`.
 
-### 1. الجوهر البشري
-مصمم الألغاز هو أسوأ حكم في العالم على عدالة ألغازه. لأنه يعرف الحقيقة الكاملة منذ اللحظة الأولى، فإن عقله يقفز لا إرادياً فوق الفجوات المنطقية كما يقفز ساكن البيت في الظلام فوق الدرجة المكسورة التي يحفظ مكانها منذ عشر سنوات. ما يبدو لك «واضحاً وضوح الشمس» قد يكون في عين لاعب يراه للمرة الأولى قفزة غيبية مستحيلة! كسر **«انحياز المؤلف» (`Author Bias`)** عبر اختبارات عمياء مبكرة على ورق أو نماذج خام هو الفرق بين لغز عبقري ولغز «خمّن ما كان في رأس الكاتب».
+### 2. In practice
+- Run a `Paper/Text Blind Test` before drawing any art or building the 3D scene. Print the clue texts, the documents, and a crude sketch, and hand them to three people who have never heard of the case. If the logic collapses on paper, no noir art will save it.
+- After every successful solution, ask: "Tell me aloud *how* you got to this answer." This exposes `False Positives`: testers who got there by luck, linguistic elimination, or a wrong reading that happened to match the right name.
+- Test early and often in small groups (`3–5` new testers per version). The first 3 testers usually expose the worst logic gaps, before audio and art make changes expensive.
+- Write down the alternative readings smart testers offer. If two testers propose a coherent account that *fits all your evidence* and is not your solution, the fault is in your case. Plant a decisive clue that excludes it, or accept it if it is equivalent.
 
-### 2. التنفيذ العملي
-- اختبر **«هيكل المنطق الأعمى» (`Paper/Text Blind Test`)** قبل أن ترسم لوحة فنية واحدة أو تبني المشهد ثلاثي الأبعاد: اطبع نصوص القرائن والوثائق ورسماً تخطيطياً بدائياً، وسلّمها لثلاثة أشخاص لم يسمعوا عن القضية قط؛ إذا انهار المنطق على الورق فلن تنقذه أفضل رسوم نوار في العالم.
-- اطرح دائماً **السؤال الكاشف بعد كل حل ناجح**: «أخبرني بصوت عالٍ *كيف* وصلتَ إلى هذه الإجابة؟» — هذه التقنية وحدها تفضح **«الإيجابيات الكاذبة» (`False Positives`)** حين يحل المختبر اللغز بالصدفة أو بالاستبعاد اللغوي أو بتفسير خاطئ تصادف أنه يوافق الاسم الصحيح!
-- ركّز على **«الاختبار المبكر والمتكرر»** على شرائح صغيرة (`3–5` مختبرين جدد لكل نسخة): 3 مختبرين مبكراً يكشفون 80% من فجوات المنطق القاتلة قبل أن تتصلّب الملفات الصوتية والرسومات ويصبح التعديل مكلفاً.
-- دوّن **«التفسيرات المنطقية البديلة»** التي يطرحها المختبرون الأذكياء: إذا اقترح مختبران رواية منطقية متماسكة *تتطابق مع كل أدلتك* لكنها ليست حلك المقصود، فالخلل في قضيتك أنت لا في ذكائهما — إما أن تزرع قرينة حاسمة تستبعد روايتهما، أو تقبل التفسير المنطقي إن كان مرادفاً.
+### 3. Dead vs alive
+- **Dead:** a developer spends a year writing, drawing, and voicing 8 cases without showing a stranger. One test runs a week before launch. The tester "finished the case", and nobody asks how.
+- **Alive:** case three goes to 4 strangers as raw text and draft drawings. Two name the killer "because he's the only one with a creepy smile". The developer plants a real timing clue in the kitchen letter and tests on 3 new people until everyone gets there by evidence.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يكتب المطور 8 قضايا كاملة ويرسمها ويسجل صوتها على مدار سنة دون أن يختبرها مع أي غريب، ثم يُجري اختباراً واحداً قبل الإطلاق بأسبوع ويكتفي برؤية المختبر «أنهى القضية» من دون أن يسأله كيف وصل للحل — فتُطلق اللعبة بقفزات منطقية يلعنها اللاعبون في المراجعات.
-- **حيّ ✅ (ذائقة بشرية):** يختبر المطور القضية الثالثة بنص خام ورسوم مسودة على 4 غرباء؛ يكتشف أن اثنين منهما حلّا اسم القاتل «بالتخمين لأنه الوحيد الذي يبتسم بشكل مريب»، فيضحك المطور، ويزرع قرينة توقيت حقيقية في رسالة المطبخ ويعيد الاختبار على 3 جدد حتى يتأكد أن الجميع استنتج بالدليل لا بالانطباع.
+### 4. In real games
+- The developers of *The Case of the Golden Idol* describe in [Game Developer's report on frequent testing](https://www.gamedeveloper.com/business/-the-case-of-the-golden-idol-i-used-frequent-testing-to-improve-its-mystery-solving) how they tested each scenario early, from prototypes with temporary art or even Excel tables, to learn which parts needed simplifying and which needed hiding.
+- [Wayline's article on avoiding false positives in player testing](https://www.wayline.io/blog/comparing-player-testing-avoid-false-positives) explains why measuring whether the tester succeeded is not enough: success through guessing or misunderstanding hides serious design flaws that only show when you hear the player's full chain of thought.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يروي مطوّرو *The Case of the Golden Idol* في [تقرير Game Developer حول الاختبار المتكرر](https://www.gamedeveloper.com/business/-the-case-of-the-golden-idol-i-used-frequent-testing-to-improve-its-mystery-solving) كيف اختبروا كل سيناريو مبكراً، من نماذج برسوم مؤقتة أو حتى جداول Excel، ليعرفوا أي أجزائه يحتاج إلى تبسيط وأيها يحتاج إلى إخفاء، فصار الاختبار المتكرر جزءاً عضوياً من بناء كل قضية.
-- وتشرح [مقالة Wayline حول تفادي الإيجابيات الكاذبة في اختبار اللاعبين](https://www.wayline.io/blog/comparing-player-testing-avoid-false-positives) لماذا لا يكفي قياس «هل نجح المختبر؟»؛ لأن النجاح بالتخمين أو بسوء الفهم يُخفي عيوباً تصميمية خطيرة لا تنكشف إلا بسماع سلسلة تفكير اللاعب كاملة.
+### 5. In production
+- Add a mandatory `Pipeline Gate` before final art or voice acting, the `Blind Logic Sign-Off`. No background is drawn and no line recorded until 3 strangers in a row have solved the case and each has explained the correct chain of deduction in their own words.
+- Keep a `playtest_bias_log.md` per case: leaps where players stumbled, false positives found, and the change made to close each gap.
 
-### 5. تطبيقها في الإنتاج
-- أدرج بوابة إلزامية في خط الإنتاج (`Pipeline Gate`) قبل إرسال أي قضية للرسم النهائي أو التمثيل الصوتي: **«بوابة اختبار الورق الأعمى» (`Blind Logic Sign-Off`)** — لا تُرسم خلفية ولا تُسجَّل جملة صوتية لقضية قبل أن يحلّها **3 مختبرين غرباء متتاليين** ويشرح كل منهم سلسلة الاستنتاج الصحيحة بلسانه.
-- احتفظ بملف بسيط `playtest_bias_log.md` لكل قضية يسجّل: القفزات التي تعثّر فيها اللاعبون، الإيجابيات الكاذبة المكتشفة، والتعديل المحدد الذي أُجري لردم كل فجوة.
+### 6. Limits
+Friends who played the first draft carry prior knowledge, so retesting on them gives false safety. Every substantial revision needs people who have never seen the case.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أعدتَ اختبار القضية نفسها مع نفس الأصدقاء الذين لعبوا مسودتها الأولى، فسيتحولون بدورهم إلى ضحايا «انحياز المعرفة المسبقة» ويعطونك إحساساً كاذباً بالأمان. كل جولة تعديل جوهرية تحتاج **دماءً جديدة تماماً** لم ترَ القضية من قبل، وإلا فأنت تختبر ذاكرة أصدقائك لا عدالة لغزك.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل اجتازت القضية اختباراً أعمى أمام 3 غرباء على الأقل شرحوا سلسلة استنتاجهم الصحيحة بلسانهم من دون تخمين ولا مساعدة شفهية قبل بدء الإنتاج الفني النهائي؟
-> **شرط الرفض:** إذا اعتُمدت قضية بالاعتماد على ثقة الكاتب وحده، أو قُبل نجاح مختبر وصل للحل بالصدفة والتخمين (`False Positive`) دون فحص خطوات تفكيره، فالقضية محكومة بانحياز المؤلف وتُوقف قبل الإنتاج.
+### 7. Taste test
+> **Ask:** Before final art, has the case passed a blind test with at least 3 strangers who explained their correct deduction in their own words, with no guessing and no spoken help?
+>
+> **Reject if:** a case is approved on the writer's confidence alone, or a tester's lucky success (`False Positive`) is accepted without checking the steps of their thinking.

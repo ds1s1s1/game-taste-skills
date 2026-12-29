@@ -1,980 +1,1007 @@
-# ذائقة تصميم الشخصيات (Character Design, Silhouettes & Psychology) — أكشن روقلايت / استكشاف بقصة وشخصيات قوية
-
-> **كيف يستخدم الوكيل أو المخرج هذا الدليل؟**
-> ارجع إلى هذا الركن قبل رسم أول سلوّيت للبطل، أو كتابة سيرة زعيم، أو توزيع شخصيات المقرّ (*Hub NPCs*) في أي لعبة أكشن روقلايت أو ميترويدفينيا قصصية.
-> لا تتعامل مع الشخصية كـ "نموذج قتالي + ورقة Lore منفصلة"؛ ففي هذا التصنيف، كل خط هندسي في العباءة، وكل توقّف فريم قبل الضربة، وكل لزمة سلوكية في السكون هي **تعبير نفسي وميكانيكي واحد**؛ طبّق **اختبار الذائقة (Taste Gate)** على كل شخصية وارفض أي تصميم ينهار إلى دُمية استهلاكية.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-| :--- | :--- | :--- | :--- |
-| 01 | السلويت الأيقوني المقروء من الظل الأسود وحده | Instant-Read Iconic Silhouette Craft | عند رسم التصميم المبدئي للبطل أو الزعماء وفحص القراءة وسط الفوضى القتالية |
-| 02 | تجسيد الطبقة والعقيدة والماضي في زي الشخصية | Caste, Ideology & History Embedded in Costume Design | عند تصميم الأزياء والدروع والرموز الثقافية لفصائل العالم وطبقاته |
-| 03 | العيب النفسي الجوهري كمحرك لسلوك البطل | Protagonist Core Psychological Flaw Driving Action | عند صياغة دافع البطل وقوسه وأخطائه التي تدفع الحبكة والحوار |
-| 04 | إظهار الشخصية عبر لغة الجسد وحركات السكون والقتال | Personality Expressed Through Idle & Combat Animation | عند تحريك وقفات السكون وسحب السلاح والتدحرج قبل كتابة أي سطر حواري |
-| 05 | الخصم كمرآة نفسية مشوّهة للبطل | Antagonist as Hero's Dark Psychological Foil | عند هندسة الزعيم المحوري أو الغريم الذي يكشف الجانب المظلم من البطل |
-| 06 | البورتريهات الحية المتحوّلة مع كل نبضة انفعالية | Expressive Reactive Character Portrait Staging | عند إعداد نظام صور الحوار ثنائية الأبعاد وربطها بنبضات المشهد |
-| 07 | اللزمة الصغيرة والعادة اليومية التي تؤنسن الشخصية | Signature Quirk & Humanizing Micro-Habit | عند تحويل شخصيات المقر والرحلة من وظائف باردة إلى أرواح محبوبة |
-| 08 | الكاريزما المسرحية وهيبة دخول الزعيم قبل الضربة الأولى | Theatrical Boss Entrance & Combat Swagger | عند إخراج الثواني الخمس الأولى لدخول الزعيم وإعلان هويته في الساحة |
-| 09 | الانهيار النفسي والتحول الجسدي بين أطوار الزعيم | Phase-Shift Psychological Arc in Boss Choreography | عند تصميم الانتقال بين الطور الأول والأخير للزعيم ليروي انكساره |
-| 10 | الرفيق الدافئ كموازن عاطفي لقسوة البطل | Emotional Counterweight Companion Dynamic | عند تصميم شخصية دافئة تكشف إنسانية بطل قاسٍ أو مجروح |
-| 11 | خصوم مؤمنون بعدالة قضيتهم ضد الشر الكرتوني الفارغ | Ideologically Grounded Antagonists Over Cartoon Evil | عند كتابة دوافع الزعماء والفصائل المعادية لرفع وزن الصراع الأخلاقي |
-| 12 | تجسيد المرض والهشاشة داخل مقاتل فتّاك | Embodied Physical Vulnerability in a Lethal Hero | عند مزج الضعف الجسدي أو الإدمان بقوة البطل القتالية لخلق تعاطف حي |
-| 13 | سيكولوجية لغة الأشكال الهندسية في تصميم الشخصيات | Shape-Language Character Psychology | عند توزيع الدوائر والمثلثات والمستطيلات للتمييز الفوري بين الحلفاء والتهديدات |
-| 14 | الصراع الأبوي والسلطة المعقّدة بين الحب والقسوة | Complex Patriarchal & Mentor-Apprentice Conflict | عند بناء علاقة الزعيم الأعلى بالبطل كأب أو معلم يحمل جرحاً قديماً |
-| 15 | البطل الصامت صاحب الإرادة والهيبة غير الملتبسة | Silent Protagonist with Unmistakable Inner Agency | عند إخراج بطل لا يتكلم دون أن يبدو دُمية فارغة بلا قرار أو شعور |
-| 16 | أنسنة الباعة وشخصيات الخدمات خارج وظيفتهم الميكانيكية | Non-Functional Humanity in Vendor & Hub NPCs | عند تصميم الحداد والبائع وراسم الخرائط كي يتجاوزوا كونهم قائمة متجر |
-| 17 | الشخصية الهزلية المغرورة كصمّام تنفيس وعمق خفي | Boastful Comic Relief with Unexpected Heart | عند إدخال خفّة ظل داخل عالم مأساوي دون كسر جدّية النبرة |
-| 18 | البصمة الصوتية غير اللفظية والهمهمات العالقة بالذاكرة | Iconic Non-Verbal Vocalizations & Sound Signatures | عند تصميم أصوات الحوار المقتضبة والهمهمات وصيحات القتال المميزة |
-| 19 | تصميم الزعيم من مطالبه الدرامية قبل برمجة حركاته | Narrative-Demand-First Boss Design Pipeline | عند التخطيط المعماري والقتالي لأي زعيم قبل فتح محرر الأكواد |
-| 20 | شبكة العلاقات المثلّثة بين الشخصيات بمعزل عن البطل | Triangulated Cast Relationships Independent of Hero | عند جعل طاقم المقر والعالم يعيش تاريخاً خاصاً به لا يدور حول اللاعب وحده |
-| 21 | الغريم المعلّم الذي يختبر جدارتك بالقتال لا بالوعظ | Rival-Mentor Archetype Testing Worth Through Combat | عند تصميم غريم متكرر الظهور يرفع مهارتك ويبني احترامك بحدّ السيف |
-| 22 | الندوب والتآكل الجسدي كسجل بصري للرحلة | Visual Scarring, Decay & Transformation Over Time | عند عكس أثر الفصول والفساد والتعب على أجساد الشخصيات والزعماء |
-| 23 | توازن التمرد الساخر مع الدفء والوفاء الحقيقي | Charming Irreverence Grounded in Genuine Empathy | عند كتابة بطل ساخر ومتمرد دون أن يتحول إلى شخصية مستفزّة باردة |
-| 24 | منح الأعداء العاديين سلوكاً وحياة قبل لحظة الاشتباك | Expressive Ambient Behavior in Rank-and-File Enemies | عند برمجة حالة السكون والدورية للأعداء العاديين قبل رصدهم للبطل |
-| 25 | الوحش العملاق الملوّث الذي يجمع الرهبة والشفقة | Tragic Monstrous Dignity in Corrupted Giants | عند تصميم زعماء وحشيين يثيرون الرعب والانكسار العاطفي في آنٍ واحد |
-| 26 | كيمياء الثنائيات القتالية المتناغمة في معارك الزعماء | Synergistic Duo-Boss Character Chemistry | عند تصميم معركة ضد زعيمين تكشف علاقتهما وتناغمهما وسط الاشتباك |
-| 27 | تنوع الطاقم ودفء الروابط الإنسانية دون خطابة مفتعلة | Organic Cast Richness & Relational Warmth | عند بناء طاقم متعدد الأمزجة والعلاقات يتنفس بطبيعية داخل العالم |
-| 28 | التباين الحركي بين رشاقة البطل وضخامة الخصم المدرّع | Weight-Class Animation Contrast in Combat Encounters | عند ضبط إطارات التحريك وزمن التحضير بين خفة البطل وثقل العمالقة |
-| 29 | القوس النفسي المتدرّج والمكتسب عبر خطوات صغيرة | Earned Incremental Character Arc Across Runs & Chapters | عند توزيع تحول البطل النفسي على جولات وفصول طويلة بدل قفزة ختامية |
-| 30 | الرحيل الدائم للشخصيات لإكساب الصحبة وزناً عاطفياً | Impermanent Cast & Poignant Departures | عند تصميم ختام مسارات الشخصيات المحبوبة ورحيلها الأبدي في الفصول المتأخرة |
-
----
-
-## 01. السلويت الأيقوني المقروء من الظل الأسود وحده (Instant-Read Iconic Silhouette Craft)
-
-### 1. الجوهر البشري
-في معارك الأكشن روقلايت والميترويدفينيا السريعة، لا يملك الدماغ البشري وقتاً لتأمل زخارف الدرع؛ إنه يتعرف على البطل والزعيم خلال أجزاء من الثانية عبر **الشكل الخارجي الصافي**. حين يُبنى التصميم من كتلتين أو ثلاث كتل هندسية فريدة، تتحول الشخصية إلى أيقونة بصرية تُرسم من الذاكرة بضربتي قلم، وتظل مقروءة حتى وسط انفجارات الجزيئات ومقذوفات الشاشة. هذه البساطة الماكرة هي التي تفصل بين شخصية تعيش في وجدان اللاعبين لسنوات، وبين كائن مزدحم بالتفاصيل يُنسى بمجرد إغلاق اللعبة.
-
-### 2. التنفيذ العملي
-- **اختبار الملء الأسود (100% Black Fill Test):** حوّل الشخصية في مرحلة المسودة إلى ظل أسود مصمت فوق خلفية فاتحة؛ إن لم تميّز البطل أو الزعيم من أول 200ms دون ألوان أو ملامح وجه، أعد نحت الكتلة الكبرى فوراً.
-- **قاعدة التباين 60/30/10 في الكتل:** اجعل 60% من السلويت كتلة رئيسية صريحة (عباءة أو درع)، و30% امتداداً حركياً مائلاً (وشاح، ذيل، سلاح طويل)، و10% تفصيلاً أيقونياً قاطعاً (قرنان، خوذة مخروطية، إكليل نار).
-- **فصل الأسلحة والأطراف بمساحة سلبية (Negative Space):** تجنّب التصاق الذراع والسلاح بمركز الجذع أثناء وضعيات السكون والتحضير؛ اترك فراغاً هوائياً واضحاً يكشف زاوية الهجوم القادم قبل تحرّكه.
-- **منع تشابه النسب بين الطاقم:** صمّم لوحة اصطفاف (*Lineup Sheet*) تجمع البطل مع جميع الزعماء والشخصيات الرئيسية كظلال سوداء متجاورة لضمان اختلاف الطول والانحناءة ومركز الثقل لكل فرد.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطل فانتازيا مظلمة يرتدي درعاً رمادياً مليئاً بالمسامير والأحزمة والزخارف المولّدة عشوائياً مع سيف تقليدي، بحيث يذوب جسده في ظلّ مستطيل عامّ لا يختلف عن أي فارس خلفي أو عدو متوسط.
-- **حيّ ✅ (ذائقة بشرية):** مقاتل صغير بكتلتين قاطعتين فقط: رأس أبيض مقوّس بقرنين مكسورين متماثلين وعباءة ممزقة تشبه الجرس، بينما تقابله غريمته برأس هلالي حاد وعباءة قرمزية مثلثية وإبرة طويلة تشق الفراغ بزاوية قطرية.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** اعتمد *Team Cherry* على هندسة سلوّيت شديدة النقاء؛ قرنا الـ *Knight* المقرّنان وعباءته القصيرة تجعله مرئياً كشعلة بيضاء واضحة وسط أشد الغرف قتامة، بينما تبرز *Hornet* بقوس رأسها وعباءتها الحادة لتقود عين اللاعب نحو مسار اندفاعها قبل أن تضرب. ويقول أحد المطورين في تعليق منشور إن معيار الألوان كان غالباً ألا يصعب التمييز ([Breakdown: Hollow Knight's Art Style](https://80.lv/articles/breakdown-hollow-knights-art-style)).
-- **Hades:** لم تعتمد *Supergiant* على الألوان وحدها، بل منحت *Zagreus* إكليل الغار المشتعل والكتف المكشوف والمشية المائلة، ومنحت *Hades* لحية حادة كالرمح ومعطفاً ضخماً بياقة عريضة تبتلع المساحة، فتتعرّف على الشخصية من ظلها في لحظة. ويكمل الصوت ما يقوله الشكل؛ فملخص محاضرة الفريق يذكر العمل على إيجاد أصوات متفردة لها ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)).
-
-### 5. تطبيقها في الإنتاج
-في مرحلة الـ *Concept Art* وقبل تصدير أي أصل إلى **Godot** أو نحت شبكة (*Mesh*) في **Blender**، أضف طبقة فحص مخصّصة (*Silhouette Shader* أو *CanvasItem* بلون أسود مصمت) في مشهد الاختبار. قارن كل شخصية جديدة داخل شاشة اللعب الفعلية بدقّة الكاميرا النهائية (*Zoom* القتال لا تقريب المعرض)، وتأكد أن السلويت يظل متمايزاً أثناء الإطارات الرئيسية الأربع: السكون، التحضير (*Wind-up*)، الذروة (*Strike*)، والتعثر (*Stagger*). لا تضف أي زخرفة صغيرة إن كانت تكسّر نظافة الخط الخارجي عند تصغير الشخصية إلى 64–128 بكسل.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المبالغة في تعظيم الامتدادات البصرية (كعباءات عملاقة أو قرون طويلة جداً) تفسد قراءة صندوق الضرر (*Hurtbox*) وتجعل اللاعب يشعر بالظلم حين يصيبه هجوم لم يلمس جسده الفعلي. كما أن فرض سلويتات كاريكاتورية مفرطة على شخصيات خلفية ثانوية يسرق الانتباه البصري من التهديدات الحقيقية في الساحة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا طمسنا ألوان الشخصية وملامحها بالكامل بلون أسود مصمت ووضعناها بحجمها الفعلي في اللعب وسط 4 أعداء، هل يتعرّف عليها مختبر لم يرَ اللعبة إلا خمس دقائق خلال أقل من نصف ثانية؟
-> **شرط الرفض:** اختلاط كتلة البطل أو الزعيم بكتل الأعداء المحيطين، أو اختفاء هوية الشخصية بمجرد إطفاء الإضاءة والزخارف السطحية.
-
----
+# Action roguelite with story: characters
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Make every fighter readable as a black shape](#01-make-every-fighter-readable-as-a-black-shape) | You are sketching the first design of a hero or boss and checking that it reads in the middle of a fight. |
+| 02 | [Put class, belief, and history in the costume](#02-put-class-belief-and-history-in-the-costume) | You are designing clothes, armor, and cultural symbols for a world's factions and classes. |
+| 03 | [Let the hero's flaw cause the trouble](#03-let-the-heros-flaw-cause-the-trouble) | You are writing the hero's motive, their arc, and the mistakes that push the plot and dialogue. |
+| 04 | [Animate the personality before you write a line](#04-animate-the-personality-before-you-write-a-line) | You are animating idles, weapon draws, and rolls, before any dialogue exists. |
+| 05 | [Build the rival from the hero's own flaw](#05-build-the-rival-from-the-heros-own-flaw) | You are designing the pivotal boss or rival who exposes the hero's dark side. |
+| 06 | [Change the portrait on every emotional beat](#06-change-the-portrait-on-every-emotional-beat) | You are setting up 2D dialogue portraits and tying them to the beats of a scene. |
+| 07 | [Give each character one small daily habit](#07-give-each-character-one-small-daily-habit) | You are turning hub and road characters from functions into people the player likes. |
+| 08 | [Stage the boss's first five seconds](#08-stage-the-bosss-first-five-seconds) | You are directing a boss's entrance and showing who they are in the arena. |
+| 09 | [Make each boss phase a stage of collapse](#09-make-each-boss-phase-a-stage-of-collapse) | You are designing the shift between a boss's first and last phase so it tells how they break. |
+| 10 | [Give a harsh hero someone warm](#10-give-a-harsh-hero-someone-warm) | You are designing a warm character who brings out the humanity of a harsh or wounded hero. |
+| 11 | [Give the antagonist a case you could defend](#11-give-the-antagonist-a-case-you-could-defend) | You are writing motives for bosses and enemy factions and want the conflict to carry moral weight. |
+| 12 | [Let a deadly hero have a failing body](#12-let-a-deadly-hero-have-a-failing-body) | You are combining physical weakness or addiction with a hero's combat power. |
+| 13 | [Assign one base shape to each faction](#13-assign-one-base-shape-to-each-faction) | You are distributing circles, triangles, and rectangles so allies and threats can be told apart at once. |
+| 14 | [Make the final boss someone who raised you](#14-make-the-final-boss-someone-who-raised-you) | You are building a top boss who is the hero's parent or teacher and carries an old wound. |
+| 15 | [Make a silent hero react and decide](#15-make-a-silent-hero-react-and-decide) | You are directing a hero who does not speak and must not look like an empty puppet. |
+| 16 | [Give the blacksmith a life outside the shop](#16-give-the-blacksmith-a-life-outside-the-shop) | You are designing a blacksmith, vendor, or mapmaker who should be more than a shop menu. |
+| 17 | [Let the braggart slip once](#17-let-the-braggart-slip-once) | You are bringing humor into a tragic world without breaking its serious tone. |
+| 18 | [Give each character a sound people can imitate](#18-give-each-character-a-sound-people-can-imitate) | You are designing short dialogue sounds, hums, and recognizable combat cries. |
+| 19 | [Write the boss's demand before its moves](#19-write-the-bosss-demand-before-its-moves) | You are planning the arena and combat of any boss, before you open the code editor. |
+| 20 | [Connect the cast without the hero](#20-connect-the-cast-without-the-hero) | You are giving the hub and world cast a shared history that does not revolve around the player. |
+| 21 | [Bring one rival back to measure the player](#21-bring-one-rival-back-to-measure-the-player) | You are designing a recurring rival who raises the player's skill and earns respect through combat. |
+| 22 | [Mark bodies with what happened to them](#22-mark-bodies-with-what-happened-to-them) | You want chapters, corruption, and fatigue to show on the bodies of characters and bosses. |
+| 23 | [Decide whom your sarcastic hero never mocks](#23-decide-whom-your-sarcastic-hero-never-mocks) | You are writing a sarcastic, rebellious hero who must not turn cold and irritating. |
+| 24 | [Give enemies something to do before they notice you](#24-give-enemies-something-to-do-before-they-notice-you) | You are programming idle and patrol states for ordinary enemies who have not seen the hero. |
+| 25 | [Let the giant protect something](#25-let-the-giant-protect-something) | You are designing monstrous bosses who should cause fear and heartbreak together. |
+| 26 | [Design the bond before the duo boss](#26-design-the-bond-before-the-duo-boss) | You are designing a fight against two bosses that shows their relationship in the middle of combat. |
+| 27 | [Show friendship in small habits, never in slogans](#27-show-friendship-in-small-habits-never-in-slogans) | You are building a cast with varied temperaments and relationships that should feel natural. |
+| 28 | [Show weight in timing before size](#28-show-weight-in-timing-before-size) | You are setting animation frames and wind-up times for a light hero against heavy giants. |
+| 29 | [Change the hero one small step at a time](#29-change-the-hero-one-small-step-at-a-time) | You are spreading a hero's inner change over many runs and chapters, with no leap at the end. |
+| 30 | [Let some characters leave for good](#30-let-some-characters-leave-for-good) | You are designing the end of a loved character's path and their permanent departure late in the game. |
+
+## 01. Make every fighter readable as a black shape
+
+**Use when:** you are sketching the first design of a hero or boss and checking that it reads in the middle of a fight.
+
+### 1. Human core
+Nobody studies armor trim during a dash. The player recognizes hero and boss by outline, in a fraction of a second. A figure built from two or three unusual shapes stays readable behind particles and projectiles, and a fan can draw it from memory.
+
+### 2. In practice
+- **Black fill test (100%):** while the design is still a draft, fill the character with solid black on a light background. If you cannot tell who it is within 200ms, resculpt the largest mass.
+- **60/30/10 masses:** 60% of the silhouette is one plain main mass (cloak, armor), 30% is a slanted extension that moves (scarf, tail, long weapon), 10% is one sharp identifying detail (two horns, a conical helmet, a crown of fire).
+- **Negative space:** keep the arm and weapon off the torso in idle and wind-up poses. The gap shows the angle of the coming attack before it moves.
+- **Lineup sheet:** put the hero, every boss, and the main cast side by side as black shapes. Each one needs its own height, curve, and center of gravity.
+
+### 3. Dead vs alive
+- **Dead:** a dark fantasy hero in gray plate with spikes, belts, and engraving everywhere, holding a longsword. Filled with black, he is the same upright rectangle as every background knight.
+- **Alive:** a small fighter made of two shapes, a curved white head with a matching pair of broken horns and a torn cloak that hangs like a bell. His rival has a sharp crescent head, a triangular crimson cloak, and a long needle held on a diagonal.
+
+### 4. In real games
+- *Hollow Knight*: the Knight's horns and short cloak read as a white flame in the darkest rooms. Hornet's curved head and sharp cloak lead the eye along her dash. In a published comment, one of the developers says the standard for color was mostly that things not be hard to tell apart ([Breakdown: Hollow Knight's Art Style](https://80.lv/articles/breakdown-hollow-knights-art-style)).
+- *Hades*: Zagreus has a burning laurel, a bare shoulder, and a leaning walk. Hades has a beard like a spearhead and a huge wide-collared coat. The summary of the team's talk mentions finding distinct voices for the characters too ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)).
+
+### 5. In production
+At the concept stage, before exporting to Godot or sculpting a mesh in Blender, add a check layer to the test scene: a silhouette shader, or a `CanvasItem` in solid black. Compare each new character on the real game screen at combat zoom, never gallery zoom, in four key frames: idle, wind-up, strike, and stagger. Leave out any ornament that breaks the outline at 64–128 pixels.
+
+### 6. Limits
+Giant cloaks and very long horns mislead players about the hurtbox, so hits that never touched the body feel unfair. Exaggerated silhouettes on minor characters pull the eye away from real threats.
+
+### 7. Taste test
+> **Ask:** In solid black, at gameplay size and among 4 enemies, does a tester who has seen five minutes of the game recognize the character in under half a second?
+>
+> **Reject if:** the hero's or boss's mass blends into the enemies around it, or the character's identity disappears once lighting and surface ornament are switched off.
+
+## 02. Put class, belief, and history in the costume
+
+**Use when:** you are designing clothes, armor, and cultural symbols for a world's factions and classes.
+
+### 1. Human core
+Players believe in a civilization because of the patched cloth, the metal seal, and the tool hanging from a belt. A costume that shows someone's class, what they serve, and what happened to them tells a story before the first line of dialogue, and the world feels older than the hero.
+
+### 2. In practice
+- **Three artifacts per costume:** every main character carries three silent pieces of evidence. One shows belonging (a sect symbol, a class fabric), one the job (a tool or weapon), one a personal break (a patch, a cut chain, a cracked mask).
+- **Materials by class:** give each class its own materials. For example: gilded silk and clean power cables for the elite, rough linen and rusted metal for workers, stained gauze and carved wood for penitents.
+- **Belief shows in upkeep and symmetry:** characters who believe in order wear symmetrical, tight, clean clothes. Rebels and outcasts break the symmetry with sagging layers and improvised repairs.
+- **No random symbols:** ban any geometric sign, charm, or emblem that has no documented meaning in the world's own architecture.
+
+### 3. Dead vs alive
+- **Dead:** a council of seven rulers in the same glossy space robe, recolored red for fire, blue for ice, and green for poison. Nothing shows a trade, a creed, or the crime they share.
+- **Alive:** a fanatical medical scientist wears a white Taoist robe, spotless at the top, held shut with metal surgical clamps and lined with fluid tubes. The outcast hero's coat is missing a sleeve, and the bare arm is reinforced with worn paper seals.
+
+### 4. In real games
+- *Nine Sols*: the Sols mix traditional Taoist robes with cybernetic modifications, cables, and funerary symbols. At a glance you can tell the arrogant engineer from the deluded mystic and the old imperial general. The team says it wanted every element, from story to characters to art style, to reflect the balance of Taopunk ([Nine Sols: How We Brought a Taopunk World to Life](https://news.xbox.com/en-us/2024/09/27/nine-sols-how-we-brought-a-taopunk-world-to-life/)).
+- *Hades*: the Olympians do not share a white toga. Ares has bloody war paint and hard metal, Dionysus has grapes and a loose, cheerful stance, Nyx has a star-studded night cloak. Voice adds to costume: the summary of the team's talk mentions finding a distinct voice for each mythic character ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)).
+
+### 5. In production
+Write a one-page costume and faction bible per faction that links its environment materials to its clothing materials, so characters look like they grew out of their region's walls. In Blender or Aseprite, build costume pieces as separate layered props (helmet, scarf, charm, scar) that later phases can damage or change. Avoid details under 2px in pixel art, or details that vanish under Godot lighting.
+
+### 6. Limits
+Hang every symbol on one costume and you get a Christmas tree: the silhouette is gone and the animator pays for each dangling piece. Class coding that is too loud can also give away a twist early.
+
+### 7. Taste test
+> **Ask:** Shown a silent picture of the character, can a player from outside the team guess their status, job, or attitude to the world roughly right without reading a line?
+>
+> **Reject if:** the player calls it "cool armor" or "normal hero clothes" and cannot connect it to the game's society or history.
+
+## 03. Let the hero's flaw cause the trouble
 
-## 02. تجسيد الطبقة والعقيدة والماضي في زي الشخصية (Caste, Ideology & History Embedded in Costume Design)
-
-### 1. الجوهر البشري
-اللاعب في ألعاب الاستكشاف والميترويدفينيا لا يقرأ موسوعات تاريخية ليصدّق وجود حضارة؛ بل يلتقط الحقيقة من القماش المرقّع، والختم المعدني، والأداة المعلّقة على خصر الشخصية. حين يحمل الزي آثار الطبقة الاجتماعية، والعقيدة التي يخدمها حامله، والندوب الثقافية لماضيه، تنفتح نافذة سردية كاملة قبل أن يظهر سطر حوار واحد. هذا التكثيف البصري يجعل العالم يشعر بأنه أقدم من البطل ومليء بتراتبيات ومآسٍ حقيقية لا مجرّد أزياء *Cosplay* بلا جذور.
+**Use when:** you are writing the hero's motive, their arc, and the mistakes that push the plot and dialogue.
 
-### 2. التنفيذ العملي
-- **قاعدة العناصر الثلاثة في كل زي (3-Artifact Rule):** كل شخصية رئيسية يجب أن تحمل على جسدها 3 شواهد صامتة: شاهد **للانتماء** (رمز طائفة أو قماش طبقي)، وشاهد **للوظيفة** (أداة عمل أو سلاح)، وشاهد **للكسر الشخصي** (رقعة، سلسلة مقطوعة، قناع مشروخ).
-- **هرمية الخامات البصرية:** خصّص خامات متباينة لكل طبقة اجتماعية في العالم (مثلاً: حرير مذهّب وأسلاك طاقة نظيفة للنخبة، كتان خشن ومعدن صدئ للعمال، شاش ملطّخ وخشب محفور للتائبين).
-- **عكس الأيديولوجيا في الصيانة والتناظر:** الشخصيات المؤمنة بالنظام والكمال ترتدي أزياء متناظرة ومشدودة ونظيفة؛ أما المتمردون أو المنبوذون فتكسر أزياؤهم التناظر بطبقات متهدّلة وإصلاحات ارتجالية.
-- **تجنّب الرموز العشوائية:** امنع أي رمز هندسي أو تعويذة أو شعار على الملابس ما لم يكن مرتبطاً بمعنى موثّق في لغة العالم المعمارية نفسها.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مجلس حكّام من سبعة زعماء يرتدون كلهم نفس طراز الرداء الفضائي اللامع مع تغيير اللون فقط (أحمر للنار، أزرق للثلج، أخضر للسم) دون أي أثر لمهنتهم أو عقيدتهم أو جريمتهم التاريخية.
-- **حيّ ✅ (ذائقة بشرية):** عالم طبّي متعصب يرتدي عباءة طاوية بيضاء نظيفة من الأعلى لكنها مثبّتة بمشابك جراحية معدنية ومبطّنة بأنابيب نقل سوائل، بينما يرتدي بطل منبوذ معطفاً مقطوع الكُم يظهر ذراعاً معززة بأختام ورقية متآكلة.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Nine Sols:** صمّم فريق *Red Candle Games* كل زعيم من الـ *Sols* ليجسّد انحيازه العقائدي وطبقته داخل عالم الـ *Taopunk*؛ فمزيج الأرواب الطاوية التراثية مع التعديلات السيبرانية والكابلات والرموز الجنائزية يكشف من النظرة الأولى أيّهم مهندس تكنولوجي متغطرس، وأيّهم متصوّفة عالقة في الوهم، وأيّهم جنرال إمبراطوري قديم. ويقول الفريق إنه أراد لكل عنصر، من القصة إلى الشخصيات وأسلوب الرسم، أن يعكس توازن *Taopunk* ([Nine Sols: How We Brought a Taopunk World to Life](https://news.xbox.com/en-us/2024/09/27/nine-sols-how-we-brought-a-taopunk-world-to-life/)).
-- **Hades:** لم تُصوَّر آلهة الأولمب كشخصيات متشابهة بعباءات بيضاء؛ بل عكس زي كل إله مجاله ونرجسيته: *Ares* بطلاء حرب دموي ومعدن قاسٍ، *Dionysus* بعناقيد عنب ووقفة مسترخية مبهجة، و*Nyx* بعباءة ليلية مرصّعة بالنجوم تحمل جلال الأمومة البدائية للعالم السفلي. ومع الزي يأتي الصوت، إذ يذكر ملخص محاضرة الفريق العمل على إيجاد صوت متفرد لكل شخصية أسطورية ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)).
+### 1. Human core
+Players attach to a hero who has a recognizable human fault and pays for it. In a story-driven roguelite, where the hero keeps dying, coming home, and rubbing against the same people, that fault (childish stubbornness, cold revenge, fear of facing oneself) produces the bad decisions and the arguments. Winning then also means growing up a little.
 
-### 5. تطبيقها في الإنتاج
-أنشئ ملف مرجع واحد مصغّر (*Costume & Faction Bible* من صفحة واحدة لكل فصيل) يربط بين **لوحة خامات البيئة** و**خامات ملابس الشخصيات** التابعة لها حتى يشعر اللاعب أن الشخصية نبتت من جدران منطقتها. في **Blender** أو **Aseprite**، صمّم قطع الزي كوحدات ذات دلالة (*Layered Props*: خوذة، وشاح، تعويذة، ندبة) قابلة للتشويه أو التعديل في الأطوار اللاحقة، وتجنّب التفاصيل الميكروية التي تقل عن 2px في البكسلات أو تضيع تحت إضاءة **Godot**.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تكديس الرموز التاريخية والقطع المعلّقة على زي واحد يحوّل الشخصية إلى "شجرة عيد ميلاد" مشوّشة تدمّر نظافة السلويت وتُرهق الرسام في التحريك. كما أن المبالغة في التنميط الطبقي الصارخ قد تفضح الالتواء القصصي مبكراً وتُفقد الشخصية غموضها الإنساني.
+### 2. In practice
+- **Want / Wound / Flaw:** write one line for the hero. What do they say they want? What old wound broke them? Which faulty defense do they use that hurts them and the people they love?
+- **Show the flaw in action:** the hero never says "I'm stubborn and reckless." They refuse honest help, cut off a delicate conversation, or attack before listening.
+- **Put it in the player's hands:** tie the flaw to a mechanic or choice, such as an impatient interrupt in dialogue, ignoring the hub's advice, or an over-aggressive fighting style.
+- **Aim people at it:** at least two characters in the hub or on the road press on this exact flaw. One confronts it harshly, the other exposes its weakness through patience.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا عرضنا صورة الشخصية الصامتة على لاعب خارج الفريق، هل يستطيع تخمين مكانتها الاجتماعية أو مهنتها أو موقفها من العالم بشكل قريب من الحقيقة دون قراءة سطر واحد؟
-> **شرط الرفض:** وصف اللاعب للزي بأنه "درع كول" أو "ملابس بطل عادية" بلا أي قدرة على ربطه بمجتمع اللعبة أو تاريخها.
+### 3. Dead vs alive
+- **Dead:** a balanced warrior who answers every insult with calm wisdom and accepts every request. His one mistake happens because someone betrayed him.
+- **Alive:** a warrior scientist wakes from a long sleep. He uses innocent people and calls it scientific efficiency and deserved revenge. He wounds the person who cares about him most, and only then has to face the lie he has been telling himself.
 
----
+### 4. In real games
+- *Nine Sols*: Yi is one of the engineers who took part in the original sin. His coldness, obsession with revenge, and old arrogance make him a partner in the tragedy, and learning mercy costs him. The PCGamesN interviewer describes the game's plot as a tale of loss, regret, and atrocity ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
+- *Katana ZERO*: Zero's flaw is tense impatience, dependence on the drug Chronos, and flight from his bloody memory. You feel it in the ability to interrupt his therapist and break the rhythm of the session whenever the talk gets close to the truth ([Katana ZERO Developer Justin Stander Interview](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)).
 
-## 03. العيب النفسي الجوهري كمحرك لسلوك البطل (Protagonist Core Psychological Flaw Driving Action)
+### 5. In production
+Add a flaw rulebook to the narrative design document: 5 strict rules of speech and behavior, such as "never apologizes directly before chapter three" or "changes the subject with a joke when asked about his mother." Link the flaw to a character growth state variable in your Godot dialogue system, so reactions shift gradually with the story.
 
-### 1. الجوهر البشري
-اللاعب لا يتعلق بالبطل لأنه "المختار النبيل" الذي ينقذ المملكة؛ بل يتعلق به حين يرى فيه **خللاً إنسانياً صادماً يدفع ثمنه بنفسه**. في ألعاب الأكشن القصصية والروقلايت، حيث يتكرر الموت والعودة والاحتكاك بالآخرين، يصبح العيب النفسي (كالعناد الطفولي، أو برود الانتقام الأعمى، أو الرعب من مواجهة الذات) هو المحرك الحقيقي للقرارات الخاطئة والصدامات الحارة. حين تصنع أخطاء البطل جزءاً من مشكلته، يتحول الفوز بالمعركة من مجرّد اجتياز مرحلة إلى نضوج وجداني ملموس.
+### 6. Limits
+If the flaw turns into rudeness without cause, or selfishness that nobody in the world calls out, the player will hate the hero and stop wanting to be them over 20 hours of play. Give the flaw a root people can understand, and give the hero moments of honesty or weakness that keep us on their side.
 
-### 2. التنفيذ العملي
-- **معادلة الدافع + الجرح + العيب (Want / Wound / Flaw):** حدّد للبطل في سطر واحد: ماذا يريد علناً؟ ما الجرح القديم الذي كسره؟ وما الآلية الدفاعية المعيبة التي يضرّ بها نفسه ومن يحبهم؟
-- **إظهار العيب في الفعل لا الاعتراف:** امنع البطل من إلقاء خطاب يقول فيه "أنا عنيد ومتسرع"؛ بدلاً من ذلك، دعه يرفض مساعدة صادقة، أو يقطع حواراً حساساً بفظاظة، أو يهاجم قبل أن يستمع.
-- **ربط العيب بميكانيكية أو خيار تفاعلي:** اجعل العيب يلمس يد اللاعب مباشرة (كنظام المقاطعة العصبية في الحوار، أو إهمال نصائح المقر، أو الاندفاع المفرط في أسلوب القتال).
-- **تركيز الاحتكاك حوله:** اصنع شخصيتين على الأقل في المقر أو الرحلة تضغطان على هذا العيب تحديداً — واحدة تواجهه بقسوة وأخرى تكشف هشاشته بالصبر.
+### 7. Taste test
+> **Ask:** Is there at least one scene in the first two hours where the hero's flaw directly causes harm, loss, or tension that a mature person would have avoided?
+>
+> **Reject if:** every conflict comes from other people's evil while the hero is morally right in every scene.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** محارب مثالي متزن دائماً، يرد على كل إهانة بحكمة باردة، ويوافق على كل مهمة مساعدة بطيبة مملة، وعندما "يخطئ" يكون ذلك بسبب خيانة خارجية لا بسبب ضعف حقيقي فيه.
-- **حيّ ✅ (ذائقة بشرية):** عالم محارب مستيقظ من سبات طويل يبرّر قسوته وتعامله النفعي مع الأبرياء باسم "الكفاءة العلمية والانتقام المستحق"، فيجرح أقرب من يهتم به قبل أن يضطر إلى مواجهة كذبه على نفسه.
+## 04. Animate the personality before you write a line
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Nine Sols:** لم يقدّم فريق *Red Candle Games* البطل *Yi* كملاك ثائر ضد الطغاة، بل كأحد المهندسين الذين شاركوا في الخطيئة الأصلية ذاتها؛ بروده التحليلي وهوسه بالانتقام وعجرفته القديمة تجعله شريكاً في المأساة، وتجعله يدفع ثمناً عاطفياً حقيقياً ليتعلم الرحمة. ويصف كاتب مقابلة PCGamesN حبكة اللعبة بأنها حكاية فقد وندم وفظاعة ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
-- **Katana ZERO:** يتجلى العيب النفسي لـ *Zero* في نفاذ صبره المتوتر، واعتماده المدمر على عقار *Chronos*، وهروبه من ذاكرته الدموية؛ وهو ما ينعكس لحظياً في قدرته على مقاطعة معالجه النفسي بعصبية وكسر إيقاع الجلسة كلما اقترب الحديث من الحقيقة ([Katana ZERO Developer Justin Stander Interview](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)).
+**Use when:** you are animating idles, weapon draws, and rolls, before any dialogue exists.
 
-### 5. تطبيقها في الإنتاج
-اكتب **بطاقة العيب السلوكي** (*Flaw Rulebook*) في مستند التصميم السردي من 5 قواعد حوارية/سلوكية صارمة (مثل: "لا يعتذر أبداً مباشرة قبل الفصل الثالث"، "يغيّر الموضوع بالسخرية إذا سُئل عن أمه"). اربط هذا العيب بحالة متغيّرة (*Character Growth State*) داخل نظام الحوار في **Godot** حتى تتبدّل ردود أفعاله تدريجياً مع تقدم القصة بدلاً من أن يظل ثابتاً أو يتغيّر فجأة.
+### 1. Human core
+In a 2D or isometric action game the player spends 90% of the time looking at a small body that stands, runs, parries, and draws a weapon. Dialogue tells you who the character claims to be. Center of gravity, tilt of the shoulders, rhythm of the step, and handling of the weapon give away the rest.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحول العيب النفسي إلى وقاحة بلا سبب أو أنانية لا يعترف بها العالم، سيكره اللاعب البطل ويفقد الرغبة في تقمّصه خلال 20 ساعة لعب. يجب أن يكون للعيب جذر مفهوم إنسانياً، وأن يملك البطل لحظات صدق أو هشاشة تبرّر بقاءنا في صفّه.
+### 2. In practice
+- **Line of action per character:** give each fighter their own spine curve at rest. The arrogant rebel leans back, chin up, arms loose. The alert hunter drops low at a sharp forward angle. The solemn hermit stands like a stone pillar.
+- **Fidget idle after 4–6 seconds:** a short gesture when the player stops (blowing smoke, wiping the blade, cracking the neck, a worried look behind) shows the mood while the player rests.
+- **Follow-through with a voice:** a reckless fighter throws the whole body after the sword and slides to regain balance. A cold aristocrat ends the same strike upright, with a flick of the wrist.
+- **Cancel windows:** put the character in the anticipation and recovery frames, and leave an immediate cancel into dash or parry so the acting never blocks the controls.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل هناك مشهد واحد على الأقل في الساعتين الأوليين يتسبب فيه عيب البطل النفسي مباشرةً في أذى أو خسارة أو توتر كان يمكن تفاديه لو كان البطل شخصاً ناضجاً؟
-> **شرط الرفض:** كون كل صراعات البطل ناتجة عن "شر الآخرين" وحده، بينما يظل البطل على حق أخلاقي مطلق في كل مشهد.
+### 3. Dead vs alive
+- **Dead:** the hero stands symmetrical and upright, chest moving two pixels up and down on a loop. The sword swing is a generic arc from a free pack (Mixamo or a stock sprite set) that would fit a sarcastic thief or a grieving knight.
+- **Alive:** a cynic who shrugs at cheap loot and kicks wooden doors open. Leave the controller alone for five seconds and he sticks his sword in the ground and leans on it, bored.
 
----
+### 4. In real games
+- *Dead Cells*: the Beheaded's snap dash, burning head shake, and rude gestures at corpses and doors show a troublemaker without a voiced word. The game's artist explains that the 3D pipeline converted to pixel art lets him retime a motion many times within minutes ([Using a 3D Pipeline for 2D Animation in Dead Cells](https://www.gamedeveloper.com/production/art-design-deep-dive-using-a-3d-pipeline-for-2d-animation-in-i-dead-cells-i-)).
+- *Hollow Knight*: Hornet's ready stance, her needle tilted like a dueling weapon, and her light rebound in the air contrast with the Knight's even, silent steps. One of the developers mentions that most movements are hits with one anticipation frame and then follow-through ([Breakdown: Hollow Knight's Art Style](https://80.lv/articles/breakdown-hollow-knights-art-style)).
 
-## 04. إظهار الشخصية عبر لغة الجسد وحركات السكون والقتال (Personality Expressed Through Idle & Combat Animation)
+### 5. In production
+Before drawing 40 frames of running and fighting, make only 4 key poses in Aseprite or Blender: idle, wind-up peak, impact frame, landing. Ask the team what kind of person they show. In Godot, use `AnimationTree` with a light random timer to play a fidget idle that depends on context: low health, dangerous area, or safe hub.
 
-### 1. الجوهر البشري
-في ألعاب الأكشن ثنائية الأبعاد أو الأيزومترية، يقضي اللاعب 90% من وقته محدّقاً في جسم الشخصية الصغير وهو يقف، ويركض، ويصدّ، ويسحب سلاحه. الكلمات تخبرك مَن تدّعي الشخصية أنها عليه، لكن **مركز الثقل، وميلان الكتفين، وإيقاع الخطوة، وطريقة التعامل مع السلاح** تفضح حقيقتها النفسية فوراً. حين يبث التحريك غرور المحارب أو تعبه أو سخريته بلا حرف واحد، تصبح الشخصية حية في عروق التحكم قبل أن ينفتح أول صندوق حوار.
+### 6. Limits
+Wind-up or showing off after a strike that runs more than 80–120ms without a cancel becomes an animation lock, and action players will resent it. Keep the personality in key poses and cancelable recovery.
 
-### 2. التنفيذ العملي
-- **تصميم خط الفعل (Line of Action) لكل شخصية:** امنح كل مقاتل انحناءة عمود فقري مميزة في وضع السكون: المتمرد المتغطرس يميل للخلف بذقن مرفوع وذراعين متراخيتين، الصياد المتأهب ينخفض بزاوية أمامية حادة، والناسك المهيب يستقيم كعمود حجري.
-- **حركة سكون ثانوية (Fidget Idle) بعد 4–6 ثوانٍ:** برمج لفتة جسدية قصيرة تظهر عند التوقف (نفث دخان، مسح نصل، فرقعة رقبة، نظر سريع بقلق خلف الظهر) لتكشف المزاج الداخلي أثناء استراحة اللاعب.
-- **تمييز إطارات التتابع (Follow-Through) بنبرة الشخصية:** مقاتل متهور يندفع جسده كله خلف السيف ويزلق قدميه للتماسك؛ بينما مقاتل أرستقراطي بارد يُنهي الضربة بوقفة مستقيمة ونفضة معصم هادئة.
-- **مقاطعة التحريك بأناقة (Cancel Windows):** حافظ على شخصية الحركة داخل إطارات التحضير (*Anticipation*) والتعافي (*Recovery*)، مع ترك نافذة إلغاء فورية (*Cancel*) للاندفاع أو الصد حتى لا تخنق "تمثيلية التحريك" استجابة القتال.
+### 7. Taste test
+> **Ask:** With sound off and dialogue boxes hidden, can a new player name the character's mood (arrogant, wary, tired, fierce) after 15 seconds of watching the idle and the strikes?
+>
+> **Reject if:** the hero and the bosses stand and strike alike, as if they shared one generic skeleton with no behavior of their own.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطل يقف منتصباً كتمثال متماثل يتنفس بتحريك صدره بيكسلين للأعلى والأسفل بشكل آلي، ويضرب بسيفه بقوس دائري عامّ يشبه حزمة تحريك مجانية (*Mixamo/Generic Sprite Pack*) لا تميّز بين لصّ ساخر وفارس مكلوم.
-- **حيّ ✅ (ذائقة بشرية):** مقاتل متهكم يهزّ كتفيه بلا مبالاة عند التقاط غنيمة رخيصة، ويركل الأبواب الخشبية بقدمه بدل فتحها، ويغرز سيفه في الأرض متكئاً عليه بضجر إذا ترك اللاعب يد التحكم خمس ثوانٍ.
+## 05. Build the rival from the hero's own flaw
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dead Cells:** لغة جسد *The Beheaded* ساخرة ومفعمة بالطاقة؛ فاندفاعه الخاطف، وهزّة رأسه المشتعل، وإيماءاته الوقحة مع الجثث والأبواب تكشف شخصيته المشاكسة دون أن ينطق كلمة صوتية واحدة. ويشرح فنان اللعبة أن خط الإنتاج ثلاثي الأبعاد المحوّل إلى بيكسل آرت يسمح بإعادة ضبط توقيت الحركة مرات كثيرة في دقائق ([Using a 3D Pipeline for 2D Animation in Dead Cells](https://www.gamedeveloper.com/production/art-design-deep-dive-using-a-3d-pipeline-for-2d-animation-in-i-dead-cells-i-)).
-- **Hollow Knight:** رغم صغر السبرايت وقلة تفاصيله، فإن *Team Cherry* عبّرت عن شخصية *Hornet* عبر وقفتها القتالية المستعدة، وإمالة إبرتها كسلاح مبارزة أرستقراطي، وارتدادها الرشيق في الهواء، مقابل خطوات الـ *Knight* الصامتة المنتظمة التي تمنحه ثباتاً قدرياً غامضاً. ويذكر أحد المطورين أن معظم الحركات ضربات بإطار تحضير واحد ثم متابعة ([Breakdown: Hollow Knight's Art Style](https://80.lv/articles/breakdown-hollow-knights-art-style)).
+**Use when:** you are designing the pivotal boss or rival who exposes the hero's dark side.
 
-### 5. تطبيقها في الإنتاج
-قبل رسم 40 إطار ركض وقتال، ارسم أو حرّك **4 وضعيات مفتاحية (*Key Poses*) فقط** في **Aseprite** أو **Blender**: السكون، أقصى شدّ قبل الضربة (*Wind-up Peak*)، لحظة الاصطدام (*Impact Frame*)، وهبوط القفزة (*Landing*). اعرضها على الفريق واسأل: "ما صفة هذا الشخص النفسية من هذه الوضعيات الأربع؟". في **Godot**، استخدم `AnimationTree` مع مؤقت عشوائي خفيف لتشغيل حركة *Fidget Idle* متغيّرة حسب السياق (صحة منخفضة، منطقة خطرة، أو مقر آمن) دون إضافة عبء برمجي معقد.
+### 1. Human core
+The fight people remember is between two versions of the same wound. When the player realizes that the boss is what the hero would become by giving in to fear, pride, or blind duty, pressing attack gets uncomfortable.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إطالة حركات التحضير أو التباهي بعد الضربة أكثر من 80–120ms غير قابلة للإلغاء تحوّل "الأناقة التمثيلية" إلى *Animation Lock* خانق يغضب لاعبي الأكشن. الشخصية تظهر في **الوضعيات المفتاحية والـ Recovery القابل للإلغاء**، لا على حساب عدالة الاستجابة.
+### 2. In practice
+- **Derive the rival from the flaw:** take the hero's core flaw (entry 03) and push it to its extreme with no moral brakes.
+- **Mirror it on screen and in the hands:** give the rival a distorted or oversized version of the hero's tool or main color. The same weapon, cracked or polluted. The same parry or dash, fiercer. The player should feel the likeness in the hands first.
+- **Same goal, different price:** both want to protect the same thing (their people's survival, an end to suffering, an escape from pain). The rival will pay an inhuman price that the hero finally refuses.
+- **Three stations:** introduce the rival as a mysterious echo or a superior doctrine, reveal the personal link at the midpoint, and settle the two philosophies in the last fight.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا كتمنا الصوت وأخفينا كل صناديق الحوار، هل يستطيع لاعب جديد استنتاج مزاج الشخصية (مغرور، حذِر، متعب، شرس) خلال 15 ثانية من مراقبة سكونها وضرباتها فقط؟
-> **شرط الرفض:** تشابه وقفات السكون والضرب بين البطل والزعماء كأنهم يتشاركون نفس الهيكل العظمي الميكانيكي العامّ دون بصمة سلوكية.
+### 3. Dead vs alive
+- **Dead:** a giant dark king shows up in the last chapter: "I will swallow the light and rule this world forever!" His only tie to the hero is a health bar and laser attacks.
+- **Alive:** the rival has the same old fear of failure as the hero, and answered it by crushing every feeling to become a perfect vessel. Mid-fight you see where you end up if you succeed in burying your humanity.
 
----
+### 4. In real games
+- *Hollow Knight*: the Hollow Knight and the Knight come out of the same cruel experiment in the Abyss, meant to be empty vessels. The boss was chosen to carry the curse and cracked over a moment of attachment to his father. The essay *Walking Through Ruin* reads bosses like him as embodiments of failed attempts to contain the infection ([Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6)).
+- *Nine Sols*: the Sols, Eigong above all, each show an extreme face of the survival mania and scientific obsession that Yi shared before his awakening, so revenge becomes a reckoning with himself. Shihwei Yang says the game's characters hold widely different philosophies about struggle and fate ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
 
-## 05. الخصم كمرآة نفسية مشوّهة للبطل (Antagonist as Hero's Dark Psychological Foil)
+### 5. In production
+Add a required field to the boss design sheet: "mechanic shared with the hero." Copy one or two of the player's core moves (dash, parry, talisman), recolor them in the rival's style, and make them more extreme and riskier. In Godot, share part of the movement logic or the sound effects, with a pitch shift of -15% to -25%, for a cheap echo the player half notices.
 
-### 1. الجوهر البشري
-أعمق معركة في أي لعبة قصصية لا تدور بين "بطل طيّب ووحش غاضب"، بل بين **نسختين متصادمتين من نفس الجرح**. حين يكتشف اللاعب أن الغريم أو الزعيم المحوري يجسّد ما كان البطل سيصبح عليه لو استسلم لخوفه أو كبريائه أو واجبه الأعمى، ترتجف يده وهو يضغط زر الهجوم. هذا التناظر النفسي يحوّل الزعيم من عقبة مهارية في نهاية المرحلة إلى مرآة مؤلمة تُجبر البطل واللاعب على مساءلة أنفسهما.
+### 6. Limits
+If every boss is an evil version of the hero, the fights and silhouettes repeat. Keep the mirror for the pivotal boss or main rival, and let the others stand for different forces in the world.
 
-### 2. التنفيذ العملي
-- **استخراج الخصم من عيب البطل:** خذ العيب النفسي الجوهري للبطل (من الذائقة 03) وادفعه إلى أقصى تطرفه دون كوابح أخلاقية؛ هكذا يولد الخصم المرآة (*Dark Foil*) عضوياً لا قسراً.
-- **تناظر بصري وميكانيكي مقصود:** أعطِ الخصم نسخة مشوّهة أو متضخمة من أداة البطل أو لونه الأساسي (نفس السلاح لكنه مشروخ أو ملوّث، أو نفس تقنية الصدّ/الاندفاع بسرعة أشرس) ليشعر اللاعب بالتشابه عبر يديه قبل عقله.
-- **مشاركة الهدف واختلاف الثمن:** اجعل البطل والخصم يسعيان لحماية الشيء نفسه (نجاة الشعب، إنهاء العذاب، الهروب من الألم)، لكن الخصم مستعد لدفع ثمن لاإنساني يرفضه البطل في النهاية.
-- **تصعيد المواجهة على ثلاث محطات:** اعرض الخصم أولاً كصدى غامض أو عقيدة متفوقة، ثم اكشف الرابط الشخصي في المنتصف، ثم حسم الفلسفتين في القتال الأخير.
+### 7. Taste test
+> **Ask:** After beating the pivotal boss, can the player honestly finish this sentence: "If the hero had broken in a moment of weakness, they would have become exactly this, because..."?
+>
+> **Reject if:** you could swap the rival for any random monster and the meaning of the hero's journey would not change at all.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ملك ظلام عملاق يظهر في الفصل الأخير ليقول "سأبتلع النور وأحكم العالم إلى الأبد!" دون أي صلة نفسية أو تاريخية بحياة البطل، سوى أنه يمتلك شريط صحة ضخماً وهجمات ليزر.
-- **حيّ ✅ (ذائقة بشرية):** خصم يحمل نفس خوف البطل القديم من الفشل، لكنه قرّر سحق ذاته ومشاعره بالكامل ليصير "وعاءً مثالياً"؛ وعندما تواجهه تكتشف أنك تحارب مستقبلك المحتمل لو نجحت في قمع إنسانيتك.
+## 06. Change the portrait on every emotional beat
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** يمثل *The Hollow Knight* المرآة التراجيدية المباشرة للـ *Knight*؛ فكلاهما وُلد من نفس التجربة القاسية في الهاوية ليكون "وعاءً أجوف"، لكن الزعيم اختير ليحمل اللعنة وتصدّع بسبب لحظة ارتباط عاطفي بأبيه، مما يجعل القتال ضده مواجهة مع المأساة الدورية التي يعيشها البطل نفسه. ويقرأ مقال *Walking Through Ruin* زعماء مثله تجسيداً لإخفاق محاولات احتواء العدوى ([Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6)).
-- **Nine Sols:** يعمل زعماء الـ *Sols* — وعلى رأسهم *Eigong* — كمرآة مشوّهة لـ *Yi* نفسه؛ فكل واحد منهم يعكس وجهاً متطرفاً من جنون البقاء والهوس العلمي الذي شارك فيه *Yi* قبل استيقاظه، ما يحوّل رحلة الانتقام إلى محاسبة قاسية للذات. ويقول *Shihwei Yang* إن شخصيات اللعبة تتبنى فلسفات متباعدة جداً في الكفاح والقدر ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
+**Use when:** you are setting up 2D dialogue portraits and tying them to the beats of a scene.
 
-### 5. تطبيقها في الإنتاج
-أثناء تصميم ورقة الزعيم المحوري (*Boss Design Sheet*)، أضف خانة إجبارية بعنوان **"المشترك الميكانيكي مع البطل"**؛ استنسخ حركة أو اثنتين من شجرة حركات اللاعب الأساسية (مثل *Dash* أو *Parry* أو *Talisman*) وأعد تلوينها بلهجة الخصم وأضف لها تطرفاً بصرياً ومخاطرة أعلى. في **Godot**، يمكنك مشاركة جزء من منطق الحركة أو مؤثرات الصوت مع تحوير حدة النغمة (*Pitch Shift* بنسبة -15% إلى -25%) لزرع صدى لاشعوري مدهش بأقل جهد إنتاجي.
+### 1. Human core
+A 2D roguelite or metroidvania rarely has a close camera that catches an eyelid trembling. The portrait beside the text does the acting. When it goes from a confident smile to a guarded side glance to a broken laugh within one sentence, the player is watching an actor. When it never changes, they are looking at an ID photo.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تحويل كل زعيم في اللعبة إلى "نسخة شريرة من البطل" يفقد التقنية وقعها ويصنع تكراراً مملاً في المعارك والسلويت. احتفظ بعلاقة المرآة النفسية للزعيم المحوري أو الغريم الأهم فقط، ودع بقية الزعماء يمثلون قوى وأنماطاً متباينة في العالم.
+### 2. In practice
+- **Minimum expression set (5 states):** every main character gets at least 5 clearly different portraits: neutral/confident, angry, surprised/confused, warm/teasing, hurt/tired. Change the shoulders and hands, beyond the line of the mouth and brow.
+- **Micro-bounce:** when the expression changes or speech starts, nudge the portrait 6–10px up, or shake it lightly, over 90–120ms with an ease-out curve. Dim the listener by 25–35% so the eye goes to the speaker.
+- **Light and mood:** at turning points, tint the rim of the portrait with the room's light or the emotion: red for anger, pale for shock, a glow for spells.
+- **Match the sprite:** a crack, wound, or necklace on the portrait must be identical on the in-world sprite.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب بعد هزيمة الزعيم المحوري أن يُكمل هذه الجملة بصدق: "لو انكسر البطل في لحظة ضعف، لصار مثل هذا الخصم بالضبط لأن..."؟
-> **شرط الرفض:** إمكانية استبدال الخصم بأي وحش عشوائي آخر دون أن يتغيّر معنى رحلة البطل النفسية قيد أنملة.
+### 3. Dead vs alive
+- **Dead:** one square portrait with a mild smile for 12 lines, including the line where she breaks down crying and the one where she threatens to kill the hero.
+- **Alive:** a proud warrior starts his line with a hand on his chin, amused. The hero mentions a name from his past, and the line cuts to wide eyes and tight shoulders. The portrait jumps a moment before his voice changes.
 
----
+### 4. In real games
+- *Hades* and *Hades II*: Jen Zee and the Supergiant team use the upper body, the hands, and mythic symbols as well as the face, with lighting and emotion that read at once, so each return to the hub plays like a performance ([Hades II Art Direction: What Supergiant Changed](https://www.artstation.com/retrostyle-games1/blog/EKppq/hades-ii-art-direction-what-supergiant-changed)). Distinct voices for the cast go with the portraits, one of the topics of the team's talk ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)).
+- *Celeste*: small square pixel portraits change with each emotion. The game sends the current portrait to its audio engine, so the synthesized voice always matches the face on screen.
 
-## 06. البورتريهات الحية المتحوّلة مع كل نبضة انفعالية (Expressive Reactive Character Portrait Staging)
+### 5. In production
+Do not paint 10 full portraits per character. Draw one high-quality base body, 2 layers of hands and shoulders, and 5–6 swappable face layers. Then put short tags inside the dialogue lines, such as `[expr=smirk][shake=soft]`, and let the Godot dialogue player (`RichTextLabel` + `Tween`) swap the frame and play the beat, with no custom code per scene.
 
-### 1. الجوهر البشري
-في ألعاب الروقلايت والميترويدفينيا ثنائية الأبعاد، لا نملك غالباً كاميرا سينمائية قريبة تلتقط ارتجافة الجفن في محرك ثلاثي الأبعاد. هنا يصبح **البورتريه المرسوم بجانب الحوار** هو مسرح التمثيل الحقيقي؛ فحين يتبدّل البورتريه من ابتسامة واثقة إلى نظرة جانبية متحفّظة ثم إلى ضحكة مكسورة في منتصف الجملة نفسها، يشعر اللاعب أنه يجلس أمام ممثل حي يتنفس لا أمام بطاقة هوية جامدة ملصقة فوق صندوق نص.
+### 6. Limits
+Swapping the portrait on every sentence with no dramatic reason turns the scene into a twitching cartoon and makes it harder to read. Very large, bright portraits that cover more than 40% of the screen kill the atmosphere of the room you built behind them.
 
-### 2. التنفيذ العملي
-- **مصفوفة التعبير الدنيا (Minimum 4–6 States):** امنح كل شخصية رئيسية على الأقل 5 حالات بورتريه متمايزة بوضوح: *محايد واثق*، *غاضب/محتد*، *متفاجئ/مرتبك*، *دافئ/ساخر*، و*مجروح/متعب* — مع تعديل **وضعية الكتفين واليدين** لا مجرد تبديل خط الفم والحاجب.
-- **توقيت النبضة الحركية (Micro-Bounce Staging):** عند تبدّل التعبير أو بدء الكلام، طبّق إزاحة دقيقة وسريعة (6–10px صعوداً أو ارتجافة خفيفة خلال 90–120ms بمنحنى *Ease-Out*) مع خفض سطوع الشخصية المستمعة بنسبة 25–35% لتوجيه العين فوراً نحو المتكلم.
-- **تزامن الإضاءة والمزاج:** اعكس الإضاءة البيئية أو لون الانفعال الخفيف على حافة البورتريه (*Rim Tint*) في اللحظات المفصلية (حمرة غضب، شحوب صدمة، توهّج سحري).
-- **تطابق السبرايت والبورتريه:** تحقّق أن تفاصيل الكسر أو الجرح أو القلادة في البورتريه مطابقة تماماً للسبرايت داخل العالم حتى لا يشعر اللاعب بانفصال فني.
+### 7. Taste test
+> **Ask:** With the text removed, can you tell from the sequence of portraits alone the moment a tense conversation turned from friendly to hostile?
+>
+> **Reject if:** the same face and pose stay fixed through the scene while the character's state changes in the text, or only a small mouth changes on a frozen face.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** صورة واحدة متجمدة للشخصية تبتسم ببلادة طوال 12 سطراً حوارياً، حتى وهي تنهار باكياً أو تهدد البطل بالموت، بينما تُعرض في إطار مربع رخيص بلا تفاعل ولا إيقاع.
-- **حيّ ✅ (ذائقة بشرية):** محارب متكبر يبدأ الجملة ببورتريه يمسك فيه ذقنه بسخرية، ثم يقطع سطره إلى بورتريه بعينين متسعتين وكتفين مشدودين بمجرد أن يذكر البطل اسماً من ماضيه، مع قفزة بصرية خاطفة تسبق النبرة الصوتية.
+## 07. Give each character one small daily habit
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades / Hades II:** أرست *Jen Zee* وفريق *Supergiant* معياراً ذهبياً عبر بورتريهات عالية الكاريزما تتجاوز الوجه إلى وضعية الجسد العلوي واليدين والرموز الأسطورية، مع تطوّر بصري ووضوح فوري في الإضاءة والانفعال يجعل كل عودة للمقر مهرجاناً تمثيلياً حياً ([Hades II Art Direction: What Supergiant Changed](https://www.artstation.com/retrostyle-games1/blog/EKppq/hades-ii-art-direction-what-supergiant-changed)). ويقترن ذلك بأصوات متفردة للطاقم، وهي من موضوعات محاضرة الفريق ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)).
-- **Celeste:** رغم بساطة بيكسل البورتريهات المربّعة، حوّلت *Celeste* صور الحوار إلى شاشة نبض نفسي كاملة عبر تحريك إطارات الوجه (التنفس المتسارع، الرمش، تحوّل الشعر وتوتر النظرة في نوبات القلق) المتزامنة مع نغمات الصوت الحوارية.
+**Use when:** you are turning hub and road characters from functions into people the player likes.
 
-### 5. تطبيقها في الإنتاج
-لا تضخم الميزانية برسم 10 لوحات كاملة منفصلة لكل شخصية؛ في نظام الإنتاج المرن، ارسم **جسداً أساسياً عالي الجودة + طبقتي يدين/كتفين + 4–6 طبقات وجه قابلة للتركيب** (*Modular Portrait Layers*)، أو استخدم أوسمة نصية قصيرة داخل سطور الحوار (مثل `[expr=smirk][shake=soft]`) يقرؤها مشغّل الحوار في **Godot** (`RichTextLabel` + `Tween`) لتبديل الإطار والنبضة تلقائياً دون كتابة كود مخصص لكل مشهد.
+### 1. Human core
+We rarely love someone for a summary of their achievements. We love the off-key humming while they work, the tea they insist on boiling before they talk, the way they get flustered by a compliment. In a world of ruins and repeated death, a small habit like that gives the player something warm to recognize, sometimes through the wall before the character is in sight.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تبديل البورتريه مع كل جملة بلا مبرر درامي يحوّل المشهد إلى عرض كاريكاتوري متشنج يشتّت القراءة. كما أن البورتريهات الضخمة المفرطة في الإشراق التي تغطي أكثر من 40% من الشاشة تقتل الجو البيئي الغامر الذي تعبت في بنائه داخل الغرفة.
+### 2. In practice
+- **One sensory habit per key character:** a sound (humming), a motion (cleaning a weapon, making tea), or a phrase (a repeated apology). Never use the same type for two characters.
+- **It runs without the player:** the character does it before you interact and while you are busy elsewhere in the room, as well as when you press "Talk."
+- **It hints at what is underneath:** a compulsive cleaner hides guilt or a need for approval. A mapmaker hums to push back the loneliness of dark caves.
+- **Use its absence:** late in the story, or after a disaster, stop the habit without comment. No humming, or a cup of tea gone cold and untouched, hurts more than a page of sad lines.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أوقفنا النص الحواري وراقبنا تسلسل تبدّل البورتريهات بين شخصيتين خلال حوار متوتر، هل نفهم من الصور وحدها اللحظة التي انقلب فيها الحوار من مودة إلى صدام؟
-> **شرط الرفض:** بقاء نفس الوجه والوضعية ثابتين طوال المشهد رغم تغير الحالة النفسية في النص، أو تبديل فمٍ صغير فقط داخل وجه متجمّد.
+### 3. Dead vs alive
+- **Dead:** an NPC stands in the corner of the hub and says on every run, "Welcome back, hero! Here are the upgrades available today."
+- **Alive:** a mapmaker sits among scattered papers in one of the most dangerous caves, humming. The tune leaks into the next room and you follow it through the dark. When you speak to him, he looks over his glasses and apologizes for being busy drawing.
 
----
+### 4. In real games
+- *Hollow Knight*: Cornifer's humming and the map pages scattered in the corridors turn a map seller into one of the safest, warmest moments of exploration. You relax when you hear him, before you enter the room.
+- *Hades*: Dusa, the floating maid, is obsessed with cleaning and gets flustered when Zagreus compliments her. Cerberus can be petted when he is home. The summary of the team's talk mentions finding distinct voices for the characters ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)), and Kasavin says he gave each of them a clear personality and interests ([Hades Narrative Breakdown — ScreenHub](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/)).
 
-## 07. اللزمة الصغيرة والعادة اليومية التي تؤنسن الشخصية (Signature Quirk & Humanizing Micro-Habit)
+### 5. In production
+Give each NPC in Godot a simple node, `AmbientQuirkPlayer`, plus an `AudioStreamPlayer2D` with a tuned range. It loops a small activity, then switches to a notice state as the player approaches: the humming stops, the head lifts, the cup goes down. The cost is 4–6 frames and a 5-second audio file, very little for how much it adds to the player's attachment.
 
-### 1. الجوهر البشري
-البشر في الواقع لا يحبون الآخرين بسبب "ملخص سيرتهم البطولية"، بل بسبب **تفاصيلهم الصغيرة المألوفة**: دندنة مكسورة أثناء العمل، كوب شاي يصرّ على غليه قبل الكلام، أو ارتباك لطيف حين يُمدَح. في عوالم الأكشن القاسية المليئة بالموت والأنقاض، تتحول هذه اللزمة الدقيقة إلى مرساة دافئة تجعل اللاعب يبتسم تلقائياً بمجرد سماعها من خلف الجدار قبل أن يرى الشخصية نفسها.
+### 6. Limits
+A loud gag that repeats every 3 seconds with the same sound will make players mute the game or leave the room. Keep the habit quiet, with pauses and small sound variations. Do not let it become the character's only trait or flatten their serious moments.
 
-### 2. التنفيذ العملي
-- **تخصيص لزمة حسّية واحدة لكل شخصية محورية:** اربط كل شخصية بعادة حسّية ملموسة (صوتية كالدندنة، أو حركية كتنظيف سلاح أو تحضير شاي، أو لفظية كتعبير اعتذاري متكرر) ولا تكرر نفس نوع اللزمة بين شخصيتين.
-- **مبدأ الظهور غير المشروط:** دع الشخصية تمارس عادتها اليومية **قبل** أن يتفاعل معها اللاعب وأثناء انشغاله بالمكان، لا فقط عند الضغط على زر "تحدّث".
-- **الارتباط بنسيج الشخصية النفسي:** اجعل اللزمة مرآة مبطّنة لروح الشخصية (شخصية مهووسة بالتنظيف تخفي شعورها بالذنب أو حاجتها للقبول؛ رسّام خرائط يدندن ليبدّد وحشة الكهوف المظلمة).
-- **توظيف غياب اللزمة كصدمة درامية:** في الفصل المتأخر أو عند حدوث كارثة، أوقف العادة المألوفة فجأة (صمت الدندنة، أو كوب شاي بارد لم يُلمس) لتخلق وجعاً عاطفياً أبلغ من ألف سطر حزين.
+### 7. Taste test
+> **Ask:** Take away the character's function (shop, map, upgrade). Is there still one small behavior the player remembers and smiles about?
+>
+> **Reject if:** the player remembers the character only by job ("the potion seller," "the blacksmith"), with no habit or daily ritual that sets them apart.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية مقرّ تقف جامدة في زاوية الغرفة وتنتظر اقتراب اللاعب لتقول في كل جولة: "مرحباً أيها البطل، هذه قائمة الترقيات المتاحة لك اليوم"، بلا أي نشاط شخصي أو طقس خاص.
-- **حيّ ✅ (ذائقة بشرية):** مستكشف خرائط يجلس وسط أكوام أوراق مبعثرة في أخطر الكهوف ويدندن لحناً دافئاً يتسرب صوته للغرفة المجاورة؛ فتتبع صوته وسط الظلام كأنك تبحث عن صديق قديم، وحين تتكلم معه ينظر من فوق نظارته ويعتذر عن انشغاله بالرسم.
+## 08. Stage the boss's first five seconds
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** دندنة *Cornifer* المميزة وأوراق خرائطه المتناثرة في الممرات حولت مجرد "بائع خرائط" إلى أكثر لحظات الاستكشاف أماناً ودفئاً في الميترويدفينيا كلها؛ فأنت تشعر بالطمأنينة قبل أن تدخل غرفته بمجرد التقاط همهمته الهادئة.
-- **Hades:** منحت *Supergiant* كل شخصية في *House of Hades* لزمة إنسانية ساحرة: *Dusa* الخادمة العائمة المهووسة بالتنظيف والارتباك السريع حين يطري عليها *Zagreus*، و*Cerberus* الذي يقبل المداعبة بعد كل عودة من الموت، مما جعل المقر يشبه بيتاً حقيقياً يتوق اللاعب للعودة إليه. ويذكر ملخص محاضرة الفريق العمل على إيجاد أصوات متفردة للشخصيات ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth))، ويقول *Kasavin* إنه منح كلاً منها شخصية واهتمامات واضحة ([Hades Narrative Breakdown — ScreenHub](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/)).
+**Use when:** you are directing a boss's entrance and showing who they are in the arena.
 
-### 5. تطبيقها في الإنتاج
-أضف لكل شخصية *NPC* في **Godot** عقدة بسيطة (`AmbientQuirkPlayer` + `AudioStreamPlayer2D` بمدى صوتي مضبوط) تشغّل حلقة نشاط حيّ (*Micro-Activity Loop*) تتبدل فور اقتراب اللاعب إلى حالة انتباه (*Notice Transition*: إيقاف الدندنة، رفع الرأس، أو وضع الكوب). تكلفة هذه اللفتة لا تتجاوز 4–6 إطارات رسومية وملف صوتي مدته 5 ثوانٍ، لكنها تضاعف تعلّق اللاعب بالشخصية عشرات المرات.
+### 1. Human core
+A boss fight starts about five seconds before the first swing. The gate closes, and the opponent walks forward with pride, bows, or stares without a word. Those seconds make it a duel with someone, and that boss keeps the player's respect even after ten losses.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّلت اللزمة إلى "نكتة صاخبة" تتكرر كل 3 ثوانٍ بنفس الصوت المزعج، ستدفع اللاعب لكتم الصوت والهرب من الغرفة. اجعل اللزمة خافتة ومحببة، وأعطها فترات صمت وتنويعات صوتية دقيقة، ولا تفرضها كصفة واحدة تلغي عمق الشخصية في اللحظات الجادة.
+### 2. In practice
+- **3 to 5 seconds the first time, 0.8 seconds on retries:** stage the first meeting tightly. A short music drop (300–500ms), one physical gesture (a weapon salute, a fall from height, a mask coming off), then the name bar on a musical hit. After a death, shorten it automatically.
+- **Body before words:** the entrance announces the fighting style. An honorable warrior stands straight and invites you with a hand. A predator lands on all fours and stares. A showman waves to an audience that is not there.
+- **Bend the room to the scene:** widen the camera by 10–15% on entry, and seal the exit with something that belongs to the boss's power, such as spears, an energy curtain, or flames.
+- **Keep the presence between attacks:** add a half-second swagger recovery between strings, such as the sword returning to the shoulder or a slow, confident walk. It serves both the rhythm and the character.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أزَلنا الوظيفة الميكانيكية للشخصية (المتجر أو الخريطة أو الترقية)، هل يظل لها تفصيل سلوكي صغير واحد يتذكره اللاعب ويبتسم عند ذكره؟
-> **شرط الرفض:** تذكّر اللاعب للشخصية بصفتها الوظيفية فقط ("بائع الجرعات"، "حدّاد السيوف") دون أي لزمة أو طقس يومي يميّزها.
+### 3. Dead vs alive
+- **Dead:** the player enters a rectangular room with the boss idling in the middle. Crossing an invisible line pops a red health bar and the boss runs straight at them. The opposite failure is a long, unskippable cutscene before every retry.
+- **Alive:** three warrior women sit silent on high thrones. You challenge them. One rises, alone, and bows with her spear raised. On the second attempt they skip all of it and drop straight into the arena.
 
----
+### 4. In real games
+- *Blasphemous*: Esdras enters on the sacred bridge with a heavy stance, a hammer, and a burning religious speech, while lightning and wind close off the horizon. The Snouk article mentions that the game introduces him to you three times before the confrontation ([Boss Design ft. Blasphemous](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/)).
+- *Nine Sols*: Eigong's frozen calm and Ji's quiet arrogance come with a strict combat rhythm. The still moment before the sword is drawn has the tension of a samurai duel. One reviewer finds that these fights fit the game's systems and its story ([Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690)).
 
-## 08. الكاريزما المسرحية وهيبة دخول الزعيم قبل الضربة الأولى (Theatrical Boss Entrance & Combat Swagger)
+### 5. In production
+In the boss state machine in Godot, separate two states: `INTRO_FIRST_TIME` (3.5–5 seconds, with the title and the full staging) and `INTRO_REMATCH` (one quick gesture, 0.6–0.9 seconds, used once `has_seen_boss_intro = true`). If you lock player movement during the entrance, release it completely at least 400ms before the first telegraph frame.
 
-### 1. الجوهر البشري
-معركة الزعيم تبدأ في عقل اللاعب قبل أن تُسحب السيوف بخمس ثوانٍ. تلك الثواني المعلّقة — حين تنغلق البوابة، ويتقدّم الخصم بوقفة كبرياء، أو يحيّيك بانحناءة محارب، أو يرمقك بصمت قاتل — هي التي تزرع **الهيبة المسرحية** وتحوّل الاشتباك من "مباراة أرقام" إلى مبارزة مصيرية. الزعيم الذي يمتلك حضوراً (*Swagger*) يجعلك تحترمه حتى وأنت تخسر أمامه عشر مرات.
+### 6. Limits
+A long intro repeated after each death turns respect for the boss into hatred of the developer. A grand entrance for a weak side boss who dies in 15 seconds is a joke you did not intend.
 
-### 2. التنفيذ العملي
-- **قاعدة الدخول الخاطف (3 إلى 5 ثوانٍ في المرة الأولى، 0.8 ثانية في الإعادات):** امنح اللقاء الأول إخراجاً مسرحياً مكثّفاً: سكون موسيقي قصير (300–500ms)، إيماءة تعريفية جسدية واحدة (تحية سلاح، سقوط من علو، نزع قناع)، ثم ظهور شريط الاسم بانفجار موسيقي — واجعل الإعادات بعد الموت تختصره تلقائياً لئلا يبرد إيقاع القتال.
-- **لغة الجسد قبل الكلمات:** اجعل دخول الزعيم يعلن أسلوبه القتالي؛ المحارب الشريف يقف مستقيماً ويدعوك للقتال بإيماءة يد، الوحش المفترس يهبط على أربع محدّقاً بوحشية، والمختال المسرحي يلوّح لجمهور وهمي.
-- **مقاطعة الجغرافيا لصالح المسرح:** استخدم كاميرا تتسع بمقدار 10–15% عند الدخول، وأغلق المخرج بحدث بصري ينتمي لقوة الزعيم (رماح، ستائر طاقة، لهب) ليشعر اللاعب بالحصار النبيل.
-- **احتفاظ بالهيبة بين الهجمات:** امنح الزعيم "وقفة استعادة أنفاس" (*Swagger Recovery*) لمدّة نصف ثانية بين السلاسل الهجومية (كإرجاع السيف لكتفه أو مشية بطيئة واثقة) لتعميق الإيقاع والشخصية معاً.
+### 7. Taste test
+> **Ask:** Within the first five seconds, before taking a single hit, can the player describe in one sentence the boss's personality and attitude to the hero?
+>
+> **Reject if:** the fight starts abruptly as if the boss were a normal enemy scaled up, or the player must watch a 15-second entrance on every retry.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يدخل اللاعب غرفة مستطيلة فيجد زعيمًا يقف خاملاً في المنتصف، وفور عبور خط غير مرئي يظهر شريط صحة أحمر في الأعلى ويبدأ الزعيم الركض نحوك مباشرة بلا أي تحية أو حضور أو تحوّل صوتي؛ أو على النقيض، يفرض مشهداً سينمائياً طويلاً غير قابل للتخطي قبل كل إعادة محاولة.
-- **حيّ ✅ (ذائقة بشرية):** ثلاث محاربات يجلسن بصمت مهيب على عروش عالية؛ حين تتقدّم وتتحدّاهن تنهض إحداهن وحدها وتنحني باحترام قتالي رافعةً رمحها، وفي المرة الثانية يختصرن كل شيء وينزلن مباشرة لساحة القتال بحدة خاطفة.
+## 09. Make each boss phase a stage of collapse
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Blasphemous:** في تفكيك تصميم الزعماء مثل *Esdras*، يُبنى الدخول على توتر درامي ومعماري فوق الجسر المقدس: وقفته الثقيلة بمطرقته، خطابه الديني المتوقد، وإغلاق الأفق بالبرق والرياح تجعلك تستشعر وزنه العقائدي قبل أول ضربة. ويذكر مقال Snouk أن اللعبة تقدّمه لك ثلاث مرات قبل المواجهة ([Boss Design ft. Blasphemous](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/)).
-- **Nine Sols:** يجمع زعماء الـ *Sols* (مثل *Eigong* بهدوئها الصقيعي المُرعب، أو *Ji* بغروره الهادئ) بين حضور مسرحي طاوي متماسك وإيقاع قتالي صارم؛ لحظة السكون التي تسبق استلال السيف تخلق توتراً نفسياً شبيهاً بمبارزات الساموراي وتبني ثقة اللاعب بأن المعركة اختبار إتقان لا فوضى. ويرى صاحب المراجعة أن هذه المعارك تنسجم مع أنظمة اللعبة وقصتها ([Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690)).
+**Use when:** you are designing the shift between a boss's first and last phase so it tells how they break.
 
-### 5. تطبيقها في الإنتاج
-افصل في آلة حالات الزعيم (*Boss State Machine* في **Godot**) بين حالتين صريحتين: `INTRO_FIRST_TIME` (كاملة بمدة 3.5–5 ثوانٍ مع إظهار العنوان والتقديم المسرحي) و`INTRO_REMATCH` (إيماءة خاطفة 0.6–0.9 ثانية بعد أن يضغط المتغير `has_seen_boss_intro = true`). اربط قفل حركة اللاعب خلال الدخول بتحرّر كامل قبل أول إطار تلغراف بـ 400ms على الأقل حتى لا يشعر اللاعب بغدر أبداً.
+### 1. Human core
+In a weak game, phase 2 means 20% more speed and red attacks. A phase change can be the best story scene in the chapter instead: the boss starts composed and proud, then slips into panic, savagery, or self-harm, and the player causes each step.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المشهد التمهيدي الطويل المتكرر بعد كل موت هو أسرع طريقة لتحويل "هيبة الزعيم" إلى كراهية صافية نحو المطور. كما أن إعطاء دخول مسرحي ضخم لزعيم فرعي ضعيف يُهزم في 15 ثانية يصنع مفارقة هزلية تهدم جدّية اللعبة.
+### 2. In practice
+- **Write three phases as one acted scene:**
+  - Phase one (100%–60% HP), control and pride: disciplined, economical movement and a confident stance that looks down on the hero.
+  - Phase two (60%–25% HP), escalation, seriousness or anger: the mask breaks or the restraining armor comes off, attacks get wider, the music gets denser.
+  - Last phase (under 25% HP), cracking or despair: lost balance, suicidal or stumbling attacks that show pain, or a surrender that turns the music from driving to sad.
+- **Short, readable transition:** 1.5 to 2.5 seconds of visual and audio change, with clearly signaled temporary invulnerability or a harmless knockback, so the player can take it in.
+- **Change the idle and the recovery stance:** in phase two the boss breathes faster, holds one shoulder lower, or drips energy or blood.
+- **Change the music layer:** swap instruments with the phase, for example a tragic choir or a tense violin when the boss breaks.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب أن يصف في جملة واحدة "شخصية الزعيم وموقفه تجاه البطل" خلال الثواني الخمس الأولى من دخوله قبل أن يتلقى منه ضربة واحدة؟
-> **شرط الرفض:** بدء القتال فجأة كأن الزعيم عدو عادي مُكبّر الحجم، أو إجبار اللاعب على مشاهدة دخول مدته 15 ثانية في كل إعادة محاولة.
+### 3. Dead vs alive
+- **Dead:** at 50% health the boss flashes red for a second, then repeats the phase one attacks at double speed with more random projectiles. Stance and voice stay the same.
+- **Alive:** a corrupted knight opens with a stately one-handed duel. At half health the infection bursts from his chest. He groans and starts stabbing himself with his dagger, trying to end it, and the heroic music turns into a lament while you are still hitting him.
 
----
+### 4. In real games
+- *Hollow Knight*: the Hollow Knight begins with noble attacks, then the orange infection erupts. In the last two phases he stabs his own cracked chest with his corroded sword and slows down, until he can barely swing it. The player sees a prisoner begging for release. It is the peak of what the essay *Walking Through Ruin* calls a cyclical tragedy, caused by trying to contain corruption through sacrifice ([Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6)).
+- *Blasphemous*: Esdras changes his behavior and summons the spirit of his sister Perpetva, out of attachment and sacred duty. The Snouk article notes that the companion's entrance forces you to prioritize between two rhythms ([Boss Design ft. Blasphemous](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/)).
 
-## 09. الانهيار النفسي والتحول الجسدي بين أطوار الزعيم (Phase-Shift Psychological Arc in Boss Choreography)
+### 5. In production
+Do not pay for two full animation sets. Keep the base move set and build a phase overlay in Godot: drop the helmet on the ground as a `RigidBody2D`, swap the sprite layer for a cracked version, switch `AnimationTree` to `idle_desperate` and `stagger_heavy`, and emit `boss_phase_changed(phase)` for the sound and lighting systems.
 
-### 1. الجوهر البشري
-الانتقال إلى "الطور الثاني" (*Phase 2*) في الألعاب الضعيفة يعني ببساطة: زيادة السرعة 20% وتلوين الهجمات بالأحمر. لكن في الألعاب الخالدة، التحول بين الأطوار هو **قوس درامي مقاتَل** يروي انكسار الزعيم النفسي أمام عينيك؛ من غرور متماسك في البداية، إلى هلع يائس، أو تحرر وحشي، أو حتى إيذاء ذاتي مؤلم حين ينهار قناعه. هكذا تتحول المعركة نفسها إلى أعمق مشهد قصصي في الفصل كله.
+### 6. Limits
+Hitting a helpless boss for three minutes is padding. Hiding telegraphs under particle explosions in the "madness" phase breaks fairness, and the tragedy turns into frustration.
 
-### 2. التنفيذ العملي
-- **كتابة قوس ثلاثي الأطوار كمشهد تمثيلي:**
-  - *الطور الأول (100%–60% HP):* **السيطرة والكبرياء** — حركات منضبطة، اقتصاد في الحركة، لغة جسد واثقة تستهين بالبطل.
-  - *الطور الثاني (60%–25% HP):* **التصعيد والجدّية/الغضب** — كسر القناع أو خلع الدرع المقيد، دخول هجمات أوسع، إيقاع موسيقي أكثر كثافة.
-  - *الطور الأخير (تحت 25% HP):* **التصدّع أو اليأس** — اختلال التوازن، هجمات انتحارية أو متعثرة تكشف ألمه، أو استسلام درامي يغيّر إيقاع الموسيقى من حماسي إلى حزين.
-- **مقطع انتقال قصير ومقروء (Phase Transition Beat):** خصّص 1.5 إلى 2.5 ثانية للتحول البصري والصوتي مع حصانة مؤقتة واضحة (*Telegraphed Invulnerability* أو ارتداد دفعي غير مؤذٍ) ليلتقط اللاعب اللحظة الدرامية بوضوح.
-- **تعديل الـ Idle ووقفة التعافي بين الأطوار:** لا تغيّر الهجمات فقط؛ غيّر وقفة السكون في الطور الثاني ليصبح تنفّس الزعيم متسارعاً، أو كتفه مائلاً، أو جسده يقطر طاقة/دماً.
-- **عكس التحول في الموسيقى التفاعلية:** بدّل طبقة الآلات الموسيقية مع التحول (مثلاً: إضافة كورس مأساوي أو كمان متوتر عند انكسار الزعيم) لتثبيت الإحساس في العقل الباطن.
+### 7. Taste test
+> **Ask:** Compare video of the last 20 seconds of the fight with the first 20 seconds. Can you see a change in the boss's mind and body beyond more speed and more projectiles?
+>
+> **Reject if:** phase two is only a multiplier (`speed * 1.3`, `damage * 1.2`) with no change in stance, expression, or emotional meaning.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عند وصول صحة الزعيم إلى 50%، يومض جسده بالأحمر ثانية واحدة ثم يكرر نفس هجمات الطور الأول بالضبط ولكن بضعف السرعة ومع مقذوفات عشوائية أكثر، بينما تظل وقفته وصوته متطابقين تماماً.
-- **حيّ ✅ (ذائقة بشرية):** فارس ملوّث يبدأ المعركة بمبارزة مهيبة باليد الواحدة، ثم عند منتصف صحته ينفجر العدوى من صدره فيتأوه ويبدأ بطعن نفسه بخنجره اليائس محاولاً إنهاء عذابه، فتتحول الموسيقى البطولية إلى لحن رثاء يدمي قلبك وأنت تضربه.
+## 10. Give a harsh hero someone warm
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** في مواجهة *The Hollow Knight*، يُعد الطور الأخير أحد أعظم لحظات السرد الحركي في تاريخ الألعاب؛ فبعد هجمات نبيلة ثم انفجار العدوى البرتقالية، يبدأ الزعيم بطعن صدره المتصدّع بسيفه المتآكل وتتعثر خطواته بتثاقل مأساوي، كاشفاً للاعب أنه لم يعد وحشاً بل سجيناً يتوسل الخلاص. وهي ذروة ما يسميه مقال *Walking Through Ruin* مأساة دورية سببها محاولة حبس الفساد بالتضحية ([Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6)).
-- **Blasphemous:** في معركة *Esdras*، لا يقف التحول عند تصعيد الأرقام؛ إذ يتطور سلوك الزعيم واستدعاء روح أخته *Perpetva* ليعكس تعلّقه العاطفي والواجب المقدس الذي يدفعه للاستبسال، فيتحول القتال إلى صراع أخوي وعقائدي مشحون. وعملياً يلاحظ مقال Snouk أن دخول الرفيقة يجبرك على ترتيب أولوياتك بين إيقاعين ([Boss Design ft. Blasphemous](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/)).
+**Use when:** you are designing a warm character who brings out the humanity of a harsh or wounded hero.
 
-### 5. تطبيقها في الإنتاج
-بدلاً من بناء مجموعتي تحريك كاملتين مكلفَتين، صمّم في **Godot** نظام *Phase Overlay* ذكياً: احتفظ بهيكل حركات الزعيم الأساسي، وأضف **تعديلات بصرية موجهّة** في الطور الثاني (إسقاط خوذة كـ `RigidBody2D` على الأرض، تبديل طبقة السبرايت إلى نسخة مشروخة، تعديل `AnimationTree` ليستخدم `idle_desperate` و`stagger_heavy`، وإرسال إشارة `boss_phase_changed(phase)` لنظام الصوت والإضاءة). هكذا تصنع دراما جبارة بميزانية مستقلة معقولة.
+### 1. Human core
+A silent, blood-stained hero looks good in a trailer and gets tiring over 15 hours if nobody brings out the person underneath. Put a curious child, or an optimist who insists on cooking and drawing among the ruins, near them, and a shy kindness starts to show. Now the fighting has a reason beyond revenge.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التحول الدرامي الذي يجبر اللاعب على ضرب زعيم عاجز تماماً لثلاث دقائق مملة يفقد هيبته ويتحول إلى إطالة رتيبة. كما أن إخفاء تلغراف الهجمات تحت انفجارات الجزيئات أثناء "طور الجنون" يفسد عدالة القتال ويحول المأساة إلى إحباط تقني.
+### 2. In practice
+- **Contrast in shape and behavior:** draw the companion against the hero's lines. If the hero is sharp-angled, cold-colored, and short on words, the companion is round, warm-colored, curious, and playful around the hub.
+- **Gifts that change the hub:** let the player bring back small keepsakes found while exploring. The hub changes with them: drawings on the wall, handmade toys, growing plants.
+- **Quiet softness, no speeches:** the hero never declares love for the companion. They sit nearby in silence, fix a broken toy, or step in front without thinking when danger comes.
+- **A life of their own:** the companion has interests, dreams, and a simple way of helping: a drawing that explains something about the world, a warm meal, an innocent question that exposes the hero's moral contradiction. They are not bait for a kidnapping.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا قارنّا مقطع فيديو من آخر 20 ثانية في المعركة بمقطع من أول 20 ثانية فيها، هل نرى تحولاً نفسياً وجسدياً ملموساً في الزعيم يتجاوز مجرد "سرعة أكبر ومقذوفات أكثر"؟
-> **شرط الرفض:** كون الطور الثاني مجرد مضاعف رياضي (`speed * 1.3`, `damage * 1.2`) دون أي تغيّر في الوقفة أو التعبير أو المعنى العاطفي.
+### 3. Dead vs alive
+- **Dead:** a sidekick shouts hints every 10 seconds ("Look! A red button!"), then gets kidnapped in the second-to-last chapter so the hero can be angry.
+- **Alive:** a child in the hub collects the artifacts you bring from the ruins of a dead civilization and turns them into clumsy, loving artwork. With each return the scowling hero takes longer over his answers, and smiles when he thinks the child is not looking.
 
----
+### 4. In real games
+- *Nine Sols*: stern Yi and the human child Shuanshuan in the Four Seasons Pavilion are the heart of the game. Small gifts, cooking, play, and innocent questions gradually wear down Yi's cold revenge. Shihwei Yang says that characters opening up about their inner lives deepens the player's connection to the story ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
+- *Katana ZERO*: among bloody nightmares and Chronos addiction, the little girl next door is Zero's fragile human anchor. Simple dinners and her play bring out his buried gentleness, and raise the dread when danger nears her. Justin Stander says small choices, such as helping her find a lost toy, have effects that add up ([Katana ZERO Developer Justin Stander Interview](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)).
 
-## 10. الرفيق الدافئ كموازن عاطفي لقسوة البطل (Emotional Counterweight Companion Dynamic)
+### 5. In production
+In Godot, build a small array of 5 to 8 bond artifacts placed as side exploration rewards. Handing one over enables a new drawn `Node2D` in the hub's decor and opens a brief dialogue of 4–6 lines that changes `bond_level`. This costs very little next to long cutscenes.
 
-### 1. الجوهر البشري
-البطل القاسي، الصامت، أو الملطّخ بالدم سهل الإعجاب به في الإعلان، لكنه يرهق النفس خلال 15 ساعة من اللعب إذا لم يجد من يعكس إنسانيته المدفونة. حين تضع في مداره **رفيقاً دافئاً أو بريئاً** — طفلاً فضولياً، أو رفيقاً متفائلاً يصرّ على الطبخ والرسم وسط الخراب — ينفتح شقّ صغير في درع البطل الصلب، فيرى اللاعب طيبته الخجولة ويكتسب القتال سبباً حقيقياً يتجاوز الانتقام البارد.
+### 6. Limits
+Forced innocence or exaggerated baby talk makes players pull away and feel emotionally blackmailed. A companion who exists only to die or be kidnapped destroys the relationship's credibility. Their value is their living effect on the hero's conscience.
 
-### 2. التنفيذ العملي
-- **التضاد البصري والسلوكي الصارخ:** صمّم الرفيق بعكس خطوط البطل: إذا كان البطل حادّ الزوايا وبارد الألوان وقليل الكلام، فليكن الرفيق مستدير الكتل، دافئ الألوان، فضولياً، ويمتلك حركة مرحة حية في المقر.
-- **مكافأة الهدايا والتفاصيل التفاعلية:** امنح اللاعب فرصة جلب تذكارات أو قطع صغيرة يجدها أثناء الاستكشاف إلى هذا الرفيق، ليتحول المقر بصرياً (رسومات على الجدار، ألعاب مصنوعة يدوياً، نباتات تنمو) كشاهد حي على نمو العلاقة.
-- **لحظات لين صامتة لا خطب عاطفية:** لا تجعل البطل القاسي يلقي خطاباً مؤثراً عن حبّه للرفيق؛ يكفي أنه يجلس بجانبه بصمت، أو يصلح لعبته المكسورة، أو يضعه خلف ظهره تلقائياً حين يشتد الخطر.
-- **منح الرفيق استقلالية وفاعلية لا مجرد "طُعم للخطف":** أعطِ الرفيق اهتماماته وأحلامه الخاصة وطريقته البسيطة في مساعدة البطل (لوحة تفتح فهماً للعالم، وجبة تمنح دفئاً، سؤال بريء يفضح تناقض البطل الأخلاقي).
+### 7. Taste test
+> **Ask:** Does this companion show a side of the hero the battlefield alone never would, or could you delete them without affecting the hero?
+>
+> **Reject if:** the companion is only a tutorial fairy or a victim waiting to be kidnapped, with no real moment where the hero softens toward them.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية مرافقة مزعجة تصرخ بتلميحات اللعب فوق رأس البطل كل 10 ثوانٍ ("انظر! زر أحمر!") ثم تُخطف في الفصل قبل الأخير كذريعة مبتذلة لتفجير غضب البطل.
-- **حيّ ✅ (ذائقة بشرية):** طفل يعيش في المقر يجمع القطع الأثرية التي تحضرها من أنقاض حضارة منقرضة ويصنع بها أعمالاً فنية ساذجة مليئة بالحب، ومع كل عودة تلاحظ أن البطل المتجهم بدأ يتأنى في إجاباته ويبتسم له خلسة.
+## 11. Give the antagonist a case you could defend
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Nine Sols:** علاقة *Yi* الصارم القاتم بالطفل البشري *Shuanshuan* في الـ *Four Seasons Pavilion* هي القلب النابض للعبة؛ فمن خلال هدايا الآثار الصغيرة، وجلسات الطبخ واللعب، وأسئلة الطفل البريئة، يتآكل جدار الانتقام البارد داخل *Yi* تدريجياً ويكتشف اللاعب أن هذا القاتل المتعالي لا يزال قادراً على الحنان. ويقول *Shihwei Yang* إن انفتاح الشخصيات على حياتها الداخلية يعمّق ارتباط اللاعب بالقصة ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
-- **Katana ZERO:** وسط كوابيس الدم وإدمان *Chronos* والعنف الخاطف، تعمل علاقة *Zero* بالفتاة الصغيرة الجارة في المجمع السكني كمرساة إنسانية هشة؛ مشاهد العشاء البسيط ولعبها العفوي تكشف رقته المكبوتة وتضاعف رعب اللاعب حين يقترب الخطر من عالمها. ويقول *Justin Stander* إن خيارات صغيرة، كأن تساعد طفلة الجيران على إيجاد لعبتها الضائعة، تتراكم آثارها ([Katana ZERO Developer Justin Stander Interview](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)).
+**Use when:** you are writing motives for bosses and enemy factions and want the conflict to carry moral weight.
 
-### 5. تطبيقها في الإنتاج
-في **Godot**، ابنِ مصفوفة صغيرة من 5 إلى 8 "آثار علاقة" (*Bond Artifacts*) موزّعة كمكافآت استكشاف جانبية؛ تسليم كل أثر يفعل `Node2D` جديداً مرسوماً في ديكور المقر ويفتح حواراً مقتضباً من 4–6 أسطر يغيّر `bond_level`. هذه البنية تكلفتها الإنتاجية ضئيلة جداً مقارنةً بمشاهد سينمائية طويلة، لكنها تصنع تعلقاً عاطفياً دائماً يتعاظم مع كل عودة للمقر.
+### 1. Human core
+One room before the boss, the player finds a ration ledger in his handwriting. The numbers check out: if he had opened the gate, everyone would have died before winter. Roguelite players repeat a confrontation dozens of times. A villain who is simply evil runs dry on the second attempt. One with a case leaves a question: what would I have done?
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرط الكاتب في البراءة المفتعلة أو جعل الرفيق يتحدث بطفولية مصطنعة ومفرطة، ينفر اللاعب ويشعر بالابتزاز العاطفي الرخيص. كذلك فإن استخدام الرفيق فقط ليموت أو يُخطف كحيلة رخيصة يدمّر مصداقية العلاقة؛ القيمة الحقيقية تكمن في **أثره الحي على ضمير البطل**.
+### 2. In practice
+- **One line for the court:** write the antagonist's case in a single line they would say, without the words "power," "control," or "revenge." If a colleague who did not write it cannot defend it for a full minute, the motive is not ready.
+- **They paid first:** name something their belief cost them (a son, their sight, a name) before it cost anyone else. A believer who loses nothing reads as a hypocrite.
+- **Two witnesses for, one against:** place three pieces of environmental evidence in the five rooms before the arena. Two support their logic, one exposes what it costs people.
+- **Belief as a combat rule:** a quarantine guard does not chase you away from her gate. She is back at her post within two seconds, even when you are wide open.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يغيّر وجود هذا الرفيق نظرتنا للبطل ويكشف جانباً فيه لم نكن لنراه في ساحة القتال وحدها، أم أنه مجرد زينة لطيفة يمكن حذفها دون أن تتأثر روح البطل؟
-> **شرط الرفض:** كون الرفيق مجرد بوق إرشادات (*Tutorial Fairy*) أو ضحية منتظرة للخطف، دون أي لحظة تليين حقيقية في سلوك البطل نحوه.
+### 3. Dead vs alive
+The hero reaches the gate of the sealed sector.
+- **Dead:** the guard laughs. "At last! I will crush you and drown this world in darkness. The weak do not deserve to live!"
+- **Alive:** the guard has not raised her weapon yet. "Six hundred asleep behind me. Say I open it. Who closes it after you?" She waits two seconds for an answer, then lifts the spear.
 
----
+### 4. In real games
+- *Nine Sols*: the PCGamesN interview describes, among the game's characters, a collector who puts cultural relics above human lives. Creative director Shihwei Yang says there that the characters hold widely different philosophies about struggle and fate, and that he sees no single final answer to what makes the struggle worthwhile ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
+- *Hades*: Megaera guards the end of Tartarus because stopping escapees is her job, and later you meet her in the lounge at home. It is a work dispute without hatred, close to what the team's talk covers about distinct voices for mythic characters ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)).
 
-## 11. خصوم مؤمنون بعدالة قضيتهم ضد الشر الكرتوني الفارغ (Ideologically Grounded Antagonists Over Cartoon Evil)
+### 5. In production
+Make a custom resource in Godot called `AntagonistCase` with five `@export_multiline` fields: claim, price paid, evidence for, evidence against, combat rule. Tie each piece of evidence to an `Area2D` that raises a flag such as `saw_ration_ledger` on `body_entered`, and let the boss's opening line follow what the player saw: "You saw the numbers, didn't you?" It costs two extra lines per boss.
 
-### 1. الجوهر البشري
-تصل إلى مكتب الزعيم قبل ساحته بغرفة واحدة، فتجد كشف حصص الطعام مكتوباً بخط يده. تراجع الأرقام وتكتشف أن الحساب صحيح: لو فتح البوابة لمات الجميع قبل الشتاء. من هذه اللحظة صار كل اشتباك معه مزعجاً بطريقة مفيدة، لأنك ستضربه مئة مرة وأنت تعرف حجّته. لاعب الأكشن روقلايت يعيد المواجهة نفسها عشرات المرات، والشرير الذي يكره العالم «لأنه شرير» يستهلك معناه في المحاولة الثانية. أما صاحب القضية فيبقى معه سؤال مفتوح: ماذا كنت سأفعل مكانه؟
+### 6. Limits
+If the antagonist's argument beats the hero's and the game offers only an attack button, the player feels betrayed. Prepare an answer inside the world or an alternative ending. A sad childhood scene shown after a mass murderer dies reads as the writer apologizing.
 
-### 2. التنفيذ العملي
-- **جملة الدفاع أمام المحكمة:** اكتب قضية الخصم في سطر واحد يقوله هو، بلا كلمات «قوة» و«سيطرة» و«انتقام». أعطِ السطر لزميل لم يكتبه، فإن عجز عن الدفاع عنه دقيقة كاملة فالدافع لم ينضج.
-- **ثمن يدفعه هو أولاً:** حدّد شيئاً خسره بسبب عقيدته قبل أن يخسّر غيره (ابن، بصر، اسم). المؤمن الذي لا تكلّفه قضيته شيئاً يقرؤه اللاعب منافقاً.
-- **شاهدان له وشاهد عليه:** ابدأ بثلاثة أدلة بيئية في الغرف الخمس السابقة للساحة، اثنان يدعمان منطقه وواحد يفضح كلفته على الناس.
-- **عقيدة تتحول إلى قاعدة قتال:** حارسة الحجر الصحي لا تطاردك إذا ابتعدت عن البوابة، وترجع إلى مكانها خلال ثانيتين حتى لو كنت مكشوفاً. سلوكها يقول ما تحميه.
+### 7. Taste test
+> **Ask:** Can you pull from the scene one sentence in which the antagonist defends the decision, plus one visible piece of evidence that supports it, placed before the arena door?
+>
+> **Reject if:** the only written motive is power, destruction, or hatred of the hero, or their position is explained only after they are defeated.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** البطل يصل إلى بوابة القطاع المغلق، فتضحك الحارسة: «أخيراً! سأسحقك وأُغرق هذا العالم في الظلام، فالضعفاء لا يستحقون الحياة!»
-- **حيّ ✅ (ذائقة بشرية):** البوابة نفسها، والحارسة لم ترفع سلاحها بعد: «وراي ستمية نايم. أفتح لك، طيب… مين يقفلها بعدك؟» (*Six hundred asleep behind me. Say I open it. Who closes it after you?*). تنتظر ثانيتين كأنها تريد جواباً فعلاً، ثم ترفع الرمح.
+## 12. Let a deadly hero have a failing body
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Nine Sols:** تصف مقابلة PCGamesN بين شخصيات اللعبة جامعَ تحفٍ يقدّم الآثار الثقافية على أرواح البشر، ويقول المدير الإبداعي *Shihwei Yang* فيها إن الشخصيات تتبنى فلسفات متباعدة جداً في الكفاح والقدر، وإنه لا يرى جواباً واحداً نهائياً لما يجعل الكفاح مستحقاً ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
-- **Hades:** تقف *Megaera* عند آخر *Tartarus* لأن منع الهاربين عملها، ثم تقابلها في ركن الاستراحة بالبيت بعد أن قاتلتها. خصومة وظيفية بلا كراهية، وهذا قريب مما تتناوله محاضرة الفريق عن منح شخصيات الأسطورة أصواتاً متفردة ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)).
+**Use when:** you are combining physical weakness or addiction with a hero's combat power.
 
-### 5. تطبيقها في الإنتاج
-أنشئ في **Godot** مورداً مخصصاً (*Custom Resource*) باسم `AntagonistCase` بخمسة حقول `@export_multiline`: الادّعاء، الثمن المدفوع، شواهد له، شواهد عليه، قاعدة القتال. اربط كل شاهد في الغرف بعقدة `Area2D` ترفع راية مثل `saw_ration_ledger` عند `body_entered`، ثم اجعل السطر الافتتاحي للزعيم يختار صيغته حسب ما رآه اللاعب. من قرأ الكشف يسمع: «شفت الأرقام، صح؟». الكلفة سطران إضافيان لكل زعيم، والمردود أن الخصم يجادل لاعباً بعينه.
+### 1. Human core
+You clear a room of seven enemies without a scratch, and then your hero drops to one knee and coughs. Nobody touched them. You were steering a weapon, and now you are worried about a body. A question stays with the play: how long is left? In a game this fast, a forced pause is louder than an explosion.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تنهار الفكرة عندما تصير حجّة الخصم أقوى من حجّة البطل واللعبة لا تملك إلا زر الضرب؛ يقتنع اللاعب ثم يُجبر على القتل فيشعر أن القصة خانته. جهّز رداً داخل العالم أو نهاية بديلة. وانتبه من تلميع مرتكب مذبحة عبر مشهد طفولة حزينة يُعرض بعد موته، فالتبرير المتأخر يبدو اعتذاراً من الكاتب.
+### 2. In practice
+- **Symptoms outside combat:** tie episodes to the end of fights, rest areas, and quiet corridors. Start with one every 12–18 minutes, lasting 1.5 to 2.5 seconds, never with an enemy alive in the room.
+- **Three degrees:** mild (a hand on the chest while walking), medium (stopping, coughing), severe (falling to one knee, muffled hearing). Move between them with the chapters, never with the health bar.
+- **A trace stays behind:** a small stain on the floor or a handprint on the wall, found on returning to the room an hour later.
+- **Nobody explains it early:** another character first mentions the illness after the third episode at the earliest, in a practical line: "How many hours did you sleep?"
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمكن أن نستخرج من نصوص المشهد وبيئته جملة واحدة يدافع بها الخصم عن قراره، مع شاهد مرئي واحد على صحتها موضوع قبل باب الساحة؟
-> **شرط الرفض:** الدافع الوحيد المكتوب هو القوة أو الدمار أو كراهية البطل، أو أن تفسير موقفه لا يظهر إلا بعد هزيمته.
+### 3. Dead vs alive
+- **Dead:** after the fight a text box appears: "Ugh... the sickness is eating away at me, but I must go on!" A red `-10% HP` icon follows, and the hero runs off as usual.
+- **Alive:** after the same fight the music drops. The hero walks four steps, leans on a pillar, coughs twice, wipes their mouth with a glove, and sheathes the sword on the second try because the hand shook. No text. Control comes back before they are fully upright.
 
----
+### 4. In real games
+- *Hyper Light Drifter*: the Drifter coughs blood at intervals and collapses at key moments, and no word names what is wrong. Two published readings cover how the game tells its story through images alone ([The Visual Storytelling of Hyper Light Drifter](https://medium.com/@channelthecuz/the-visual-storytelling-of-hyper-light-drifter-c29570c4be4a), [A World Without Words](https://medium.com/@thepirakaslayer/hyper-light-drifter-and-a-world-without-words-1920ea8148d6)).
+- *Katana ZERO*: a Rock Paper Shotgun article says dialogue tags drive the hallucinations and screen distortion, throwing you suddenly into a bar scene in the middle of a conversation you have already seen. The disorder hits the interface itself, so the player shares it with Zero ([How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes)).
 
-## 12. تجسيد المرض والهشاشة داخل مقاتل فتّاك (Embodied Physical Vulnerability in a Lethal Hero)
+### 5. In production
+In Godot, add an `ailment` state to the `AnimationTree` and call it with `travel()` from a `Timer` that runs only when the `enemies` group has no living members. During the episode, enable an `AudioEffectLowPassFilter` on the music bus, `Tween` its `cutoff_hz` down to about 900, and restore it within a second. Let a dash press cancel the animation on any frame. Three short animations and one `Sprite2D` stain are enough.
 
-### 1. الجوهر البشري
-أنهيتَ غرفة فيها سبعة أعداء بلا خدش، ثم انحنى بطلك على ركبته وسعل. لم يلمسه أحد. هذا التفصيل يقلب علاقتك بالشخصية: كنت تقودها كسلاح، وصرت تقلق عليها كجسد. القوة المطلقة تمنح اللاعب متعة قصيرة، والقوة التي يحملها جسم يخونه تضيف سؤالاً لا يفارق اللعب: كم بقي له؟ وفي تصنيف سريع كهذا، اللحظة التي يتوقف فيها البطل مرغماً تُسمع أكثر من أي انفجار، لأن اللاعب اعتاد أن الجسد يطيعه في كل إطار.
+### 6. Limits
+An episode that interrupts a jump or parry reads as broken controls. The other danger is illness as decoration: a hero who coughs in cutscenes and never changes a decision because of it. Never show an addictive substance as great power with no visible price.
 
-### 2. التنفيذ العملي
-- **العَرَض خارج القتال:** اربط النوبة بنهاية الاشتباك وأماكن الراحة والممرات الهادئة. ابدأ بنوبة كل 12–18 دقيقة، مدتها بين 1.5 و2.5 ثانية، ولا تشغّلها وعدوّ واحد حي في الغرفة.
-- **ثلاث درجات للعَرَض:** خفيف (يد على الصدر أثناء المشي)، متوسط (توقف وسعال)، شديد (سقوط على ركبة وتشوّش سمعي). انقل اللاعب بينها مع الفصول لا مع شريط الصحة.
-- **أثر يبقى في المكان:** بقعة صغيرة على الأرض، أو كفّ مطبوع على جدار، يجدها اللاعب عندما يعود إلى الغرفة بعد ساعة.
-- **لا يشرحه أحد مبكراً:** أول ذكر صريح للمرض على لسان شخصية أخرى يأتي بعد النوبة الثالثة على الأقل، وبجملة عملية: «نمت كم ساعة؟».
+### 7. Taste test
+> **Ask:** In a twenty-minute recording with text hidden, does the symptom appear at least once, away from any hit and without blocking a player command?
+>
+> **Reject if:** the illness is known only from dialogue, works as a stat penalty with no animation, or takes control away in the middle of a fight.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بعد المعركة يظهر مربع نص: «آه… المرض ينهش جسدي، لكن عليّ أن أواصل!» ثم أيقونة `-10% HP` حمراء، ويركض البطل بنفس حركة الجري المعتادة.
-- **حيّ ✅ (ذائقة بشرية):** بعد المعركة نفسها تخفت الموسيقى، يمشي البطل أربع خطوات ثم يميل على عمود، سعلتان، يمسح فمه بظهر القفاز ويعيد غمد السيف في محاولة ثانية لأن يده رجفت في الأولى. لا نص، والتحكم يرجع قبل أن يكمل وقفته.
+## 13. Assign one base shape to each faction
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hyper Light Drifter:** يسعل *The Drifter* دماً على فترات ويسقط أرضاً في لحظات مفصلية، ولا توجد كلمة تسمّي ما به. وتتناول قراءتان منشورتان كيف تحكي اللعبة بالصورة وحدها ([The Visual Storytelling of Hyper Light Drifter](https://medium.com/@channelthecuz/the-visual-storytelling-of-hyper-light-drifter-c29570c4be4a)، [A World Without Words](https://medium.com/@thepirakaslayer/hyper-light-drifter-and-a-world-without-words-1920ea8148d6)).
-- **Katana ZERO:** يذكر مقال Rock Paper Shotgun أن وسوم نظام الحوار تتولى لحظات الهلوسة وتشوّش الشاشة، فترميك فجأة في مشهد حانة وسط حوار رأيته من قبل. الاضطراب هنا يصيب واجهة اللعبة نفسها، فيعيشه اللاعب مع *Zero* ([How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes)).
+**Use when:** you are distributing circles, triangles, and rectangles so allies and threats can be told apart at once.
 
-### 5. تطبيقها في الإنتاج
-في **Godot** أضف حالة `ailment` إلى `AnimationTree` واستدعها بـ `travel()` من عقدة `Timer` لا تعمل إلا حين تخلو مجموعة `enemies` من الأحياء. أثناء النوبة فعّل مرشّح `AudioEffectLowPassFilter` على ناقل الموسيقى، وانزل بقيمة `cutoff_hz` عبر `Tween` إلى حدود 900 ثم أعدها خلال ثانية. اسمح بإلغاء الحركة إذا ضغط اللاعب زر الاندفاع بعد نصف ثانية. احتجتَ ثلاث حركات قصيرة وبقعة `Sprite2D` واحدة، وهذا في متناول رسّام واحد.
+### 1. Human core
+Put three black shapes on a table: a circle, a triangle pointing down, a tall narrow rectangle. Ask anyone which one hurts, which one you hug, and which one gives orders. The answers mostly match. In play, a sharp angle is a warning and a curve is an invitation. Break the rule once, later, and the eye feels the betrayal first.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا قاطعت النوبة قفزة أو صدّاً فستُقرأ كخلل في التحكم، وسيكتب اللاعب عن «زر لا يستجيب» لا عن شخصية مريضة. الخطر الآخر أن يصير المرض زينة: بطل يسعل في المشاهد ثم لا يغيّر قراراً واحداً في القصة. وفي حالات الإدمان تجنّب تصوير المادة كمصدر قوة رائع بلا ثمن ظاهر.
+### 2. In practice
+- **Mother shape per faction:** one base shape covers about 70% of the character's mass, and a secondary shape stays under 30%. A friendly doctor with a secret has a round body and a small triangular collar.
+- **Sharpness ladder:** rank enemies 1 to 5 by danger, and let the number of angles under 60 degrees in the silhouette rise with rank. Rank one has two, rank five has seven.
+- **Vertical means authority:** start with a height-to-width ratio of 4:1 for rulers and 1:1 for warm allies, and compare them on one sheet.
+- **One declared break:** a single character in the whole game lies with their shape. Record it in the art document so another artist does not "fix" it.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** في تسجيل لعب مدته عشرون دقيقة والنصوص مخفية، هل يظهر العَرَض الجسدي مرة على الأقل بعيداً عن أي ضربة تلقاها البطل، ومن دون أن يعطّل أمراً أدخله اللاعب؟
-> **شرط الرفض:** المرض معروف من الحوار فقط، أو يعمل كعقوبة إحصائية بلا حركة، أو يسلب التحكم وسط اشتباك.
+### 3. Dead vs alive
+A market square with a vendor, a child, and a bandit.
+- **Dead:** all three have the same slim body, pointed shoulders, and flying leather straps. Only the vendor has a yellow exclamation mark.
+- **Alive:** the vendor is a nearly round heap of cloth with only a nose and two hands showing. The child is an egg rolling behind her. The bandit is a standing sickle: chin, elbow, and dagger are three points on one curve.
 
----
+### 4. In real games
+- *Ori and the Will of the Wisps*: Jeremy Gritton says the art team took the first game apart to understand its decisions, shape language among them, and that its style was strongly influenced by Studio Ghibli ([Blending Art and Music with Ori](https://www.cgmagonline.com/interviews/blending-art-and-music-with-ori-and-the-will-of-the-wisps/)). In the second game each spirit tree's form ties to the ability it grants.
+- *Hollow Knight*: the Grubs trapped in jars are soft balls without a corner, and you break the glass with no instruction. In a comment published with an 80.lv article, one developer describes the color standard simply: it looks good and is not hard to make out ([Breakdown: Hollow Knight's Art Style](https://80.lv/articles/breakdown-hollow-knights-art-style)).
 
-## 13. سيكولوجية لغة الأشكال الهندسية في تصميم الشخصيات (Shape-Language Character Psychology)
+### 5. In production
+In Blender, start each character with only three primitives (sphere, cone, stretched cube), and do not open sculpt mode until they are approved. View it in Solid mode, Flat lighting, one color, and capture the whole cast at 96 pixels. In Godot, build `shape_lineup.tscn`, which lines up every character as black `Sprite2D` nodes using `modulate`, and open it at every art review. New characters go in here before they get color.
 
-### 1. الجوهر البشري
-ضع ثلاث ورقات سوداء على الطاولة: دائرة، مثلث رأسه إلى أسفل، مستطيل طويل ضيق. اسأل أي شخص أيها يؤذي وأيها يُحضن وأيها يصدر الأوامر، وغالباً ستسمع الجواب نفسه بلا تردد. هذا الاتفاق المسبق رصيد مجاني يملكه مصمم الشخصيات قبل أول خط. في لعبة أكشن يدخل فيها اللاعب غرفة ويقرر في لحظة من يضرب ومن يكلّم، تصبح الزاوية الحادة تحذيراً والقوس دعوة. والمتعة الأكبر تأتي لاحقاً، عندما تكسر القاعدة مرة واحدة عن قصد فيشعر اللاعب بالخيانة في عينه قبل أن يفهمها.
+### 6. Limits
+If shape matches morality every time, players spot the traitor on the character select screen. Worse, shape can turn into a verdict on people's bodies, with fat always a joke and thin always evil. Apply the rule to costume and movement before body features.
 
-### 2. التنفيذ العملي
-- **شكل أم لكل فصيل:** اختر شكلاً أساسياً واحداً يغطي نحو 70% من كتلة الشخصية، وشكلاً ثانوياً لا يتجاوز 30%. طبيب ودود مشغول بسرّ: جسد دائري وياقة مثلثة صغيرة.
-- **سلّم الحدّة:** رتّب الأعداء من 1 إلى 5 حسب خطرهم، ثم اجعل عدد الزوايا الأقل من 60 درجة في السلويت يرتفع مع الرتبة. عدو الرتبة الأولى زاويتان، والخامسة سبع.
-- **العمودي للسلطة:** ابدأ بنسبة طول إلى عرض 4:1 لأصحاب الحكم، و1:1 للحلفاء الدافئين، وقارنهم على ورقة واحدة.
-- **كسر واحد معلن:** شخصية واحدة فقط في اللعبة كلها تكذب بشكلها. سجّل اسمها في وثيقة الفن كي لا يصحّحها رسّام آخر ظنّها خطأ.
+### 7. Taste test
+> **Ask:** Given three solid-filled characters 96 pixels tall, can a tester rank them from safest to most dangerous as the design document does?
+>
+> **Reject if:** two characters with opposite roles share the same mother shape with no written reason, or telling them apart depends only on color and icons.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ساحة السوق فيها بائعة وطفل وقاطع طريق، والثلاثة بنفس الجسم الرشيق والأكتاف المدببة وشرائط الجلد المتطايرة. الفرق الوحيد أيقونة تعجّب صفراء فوق رأس البائعة.
-- **حيّ ✅ (ذائقة بشرية):** الساحة نفسها: البائعة كومة أقمشة شبه كروية لا يظهر منها إلا أنف ويدان، والطفل بيضة تتدحرج خلفها، وقاطع الطريق منجل واقف، ظهره مقوّس إلى الخلف وذقنه وكوعه وخنجره ثلاث نقاط على قوس واحد. تعرف من تخاف منه والصورة بحجم الإبهام.
+## 14. Make the final boss someone who raised you
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Ori and the Will of the Wisps:** يذكر *Jeremy Gritton* أن الفريق الفني فكّك الجزء الأول ليفهم قراراته، ومنها لغة الأشكال، وأن أسلوب ذلك الجزء متأثر بقوة بأعمال *Studio Ghibli* ([Blending Art and Music with Ori](https://www.cgmagonline.com/interviews/blending-art-and-music-with-ori-and-the-will-of-the-wisps/)). ويظهر الاهتمام نفسه حتى في الأشجار: لكل شجرة أرواح في الجزء الثاني هيئة تخصّها ترتبط بالقدرة التي تمنحها، فتقرأ العين المكافأة قبل أن تلمسها.
-- **Hollow Knight:** اليرقات (*Grubs*) المحبوسة في الجرار كرات طرية لا زاوية فيها، فتكسر الزجاج لإنقاذها بلا تعليمات. وفي تعليق منشور ضمن مقال 80.lv يصف أحد المطورين معيار اختيار الألوان ببساطة: يبدو جيداً ولا يصعب تمييزه ([Breakdown: Hollow Knight's Art Style](https://80.lv/articles/breakdown-hollow-knights-art-style)).
+**Use when:** you are building a top boss who is the hero's parent or teacher and carries an old wound.
 
-### 5. تطبيقها في الإنتاج
-في **Blender** ابدأ كل شخصية بثلاث كتل أولية فقط (كرة، مخروط، مكعب ممدود) ولا تفتح وضع النحت قبل اعتمادها. اعرض المشهد بوضع *Solid* مع إضاءة *Flat* ولون واحد، ثم التقط الطاقم كله بحجم 96 بكسل. في **Godot** اصنع مشهداً باسم `shape_lineup.tscn` يرصّ كل الشخصيات كعقد `Sprite2D` سوداء عبر `modulate`، وافتحه في كل مراجعة فنية. أي شخصية جديدة تدخل المشهد أولاً، وبعدها تُلوَّن.
+### 1. Human core
+A parent or teacher remembers how you held a spoon at four. They know your old trick and the word that breaks you, so a fight with them is also an unfinished family argument. After beating a father, the player does not know whether to celebrate. Aim for that.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-عندما يطابق الشكل الأخلاق في كل مرة يصير السرد مفضوحاً: كل مدبب خائن وكل مستدير طيب، فيعرف اللاعب الخائن من شاشة الاختيار. والأسوأ أن يتحول الشكل إلى حكم على أجساد الناس، كأن تكون السمنة دائماً نكتة والنحافة دائماً شراً. استعمل القاعدة على الأزياء والحركة قبل ملامح الجسد.
+### 2. In practice
+- **One fear behind the cruelty:** write what the authority figure fears, for the hero or of the hero, and keep it unsaid until the last third. Every harsh line before that comes from this fear.
+- **Upbringing in the moves:** give the parent or teacher two moves from the hero's own set, about 15% slower and heavier in damage. The player learns where the dash came from.
+- **More scenes without weapons:** start with three ordinary home encounters per confrontation, at a desk, at a door, over a silent dinner.
+- **One small, late concession:** a single practical gesture after the midpoint (leaving a door unlocked, correcting your stance mid-fight) does more than an apology speech.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** في لقطة لثلاث شخصيات مصمتة بارتفاع 96 بكسل، هل يستطيع الفاحص ترتيبها من الأكثر أماناً إلى الأكثر خطراً ترتيباً يطابق وثيقة التصميم؟
-> **شرط الرفض:** تشترك شخصيتان متعارضتا الدور في الشكل الأم نفسه بلا سبب مكتوب، أو يعتمد التمييز على اللون والأيقونات وحدها.
+### 3. Dead vs alive
+- **Dead:** the teacher, before the duel: "You have disappointed me, my son. I was hard on you because I love you, and I must stop you because I'm afraid of losing you like I lost your mother!" The fight has nothing left to say.
+- **Alive:** the teacher looks at the hero's feet. "Still too wide on the left." He raises his sword, and his first strike goes for the left foot. When the hero finally blocks it, several attempts later: "Huh. There it is."
 
----
+### 4. In real games
+- *Hades*: the guard at the snowy exit of the underworld is the father himself. Die, and a minute later he is behind his desk, grumbling about your failure. Greg Kasavin says the idea started from an immortal character who remembers what happened after each death. With that memory the two resume their argument where it stopped ([Roguelikes and Narrative Design with Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)).
+- *Nine Sols*: the final fight is a student against his teacher, Eigong. The PCGamesN interviewer spent three hours learning the last boss and noticed that improving meant pressing fewer buttons, until getting better was economy of movement ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
 
-## 14. الصراع الأبوي والسلطة المعقّدة بين الحب والقسوة (Complex Patriarchal & Mentor-Apprentice Conflict)
+### 5. In production
+In Godot, copy two moves from the hero's `AnimationLibrary` to the parent's animation player, lower `speed_scale` to 0.85 while they play, and pitch the sound effect down. Save three counters: losses to him, the last hit of his that killed you, and home encounters. Condition a table of 15 home lines on them, so he is present in the house and the arena. Write the short lines first, the big scene last.
 
-### 1. الجوهر البشري
-أصعب خصم في حياة أي إنسان هو من يعرف كيف كان يمسك الملعقة وعمره أربع سنوات. الأب والمعلّم يملكان معلومات لا يملكها أي وحش: يعرفان حيلتك القديمة، والكلمة التي تكسرك، وما فعلته يوم خفت. لذلك تحمل المعركة ضدهما طبقتين في آن واحد، ضربة بالسيف وجدالاً عائلياً لم ينتهِ. اللاعب الذي يفوز على وحش يشعر بالراحة، واللاعب الذي يفوز على أبيه في القصة يقف لحظة ولا يعرف إن كان عليه أن يحتفل. هذا الارتباك هو البضاعة التي تبيعها هذه الذائقة.
+### 6. Limits
+Do not ask the player to forgive an abusive father because the music went soft. Forced reconciliation with no admission of harm hurts players who lived it. Leave the hero the right to stay angry, even in one line. Another failure: a twenty-year relationship in the documents that reaches the game as one flashback.
 
-### 2. التنفيذ العملي
-- **خوف واحد خلف القسوة:** اكتب لصاحب السلطة شيئاً يخشاه على البطل أو من البطل، ولا تجعله ينطق به قبل الثلث الأخير. كل سطر قاسٍ قبل ذلك مشتقّ من هذا الخوف.
-- **أثر تربية في الحركات:** أعطِ الأب أو المعلّم حركتين من مجموعة البطل نفسها، أبطأ بنحو 15% وأثقل ضرراً. يعرف اللاعب من أين تعلّم بطله الاندفاع.
-- **مشاهد بلا سلاح أكثر من المعارك:** ابدأ بثلاثة لقاءات منزلية عادية مقابل كل مواجهة: على مكتب، أمام باب، أثناء عشاء صامت.
-- **تنازل صغير متأخر:** لفتة عملية واحدة بعد النصف (يترك الباب غير مقفل، يصحّح وقفتك أثناء القتال) تعمل أكثر من خطاب اعتذار.
+### 7. Taste test
+> **Ask:** With "father," "son," and "teacher" deleted from every line, do the dialogue or moves still hold at least two clues that these people lived together for years?
+>
+> **Reject if:** the relationship is only stated and neither uses old knowledge of the other, or the authority figure explains all their love and fear before the fight.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** المعلّم قبل المبارزة: «لقد خيّبت ظني يا بني. كنت أقسو عليك لأنني أحبك، والآن يجب أن أوقفك لأنني أخاف أن أخسرك كما خسرت أمك!» كل المشاعر مشروحة في سطرين، فلم يبقَ للقتال ما يقوله.
-- **حيّ ✅ (ذائقة بشرية):** المعلّم نفسه، يلتفت إلى قدمَي البطل: «لسّا تفتح رجلك اليسار زيادة.» (*Still too wide on the left.*). يرفع سيفه، وأول ضربة منه تقصد القدم اليسرى تحديداً. وعندما يصدّها البطل بعد محاولات، يقول: «هاه. أخيراً.»
+## 15. Make a silent hero react and decide
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** المواجهة الأخيرة تجري فوق الثلج عند مخرج العالم السفلي، والحارس هو الأب بنفسه. فإذا متّ وجدتَه بعد دقيقة خلف مكتبه بين الأوراق، يعلّق على فشلك كأي والد متذمر. ويقول *Greg Kasavin* إن الفكرة بدأت من شخصية خالدة تتذكر ما جرى بعد كل موت، وعلى هذه الذاكرة يستأنف الاثنان جدالهما من حيث توقف ([Roguelikes and Narrative Design with Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)).
-- **Nine Sols:** المعركة الختامية تلميذ أمام معلّمته *Eigong*. كاتب مقابلة PCGamesN أمضى ثلاث ساعات في تعلّم الزعيم الأخير، ولاحظ أنه صار يضغط أزراراً أقل كلما أتقنه، حتى صار التحسّن يعني الاقتصاد في الحركة. الدرس الأخير يصل إلى يد اللاعب ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
+**Use when:** you are directing a hero who does not speak and must not look like an empty puppet.
 
-### 5. تطبيقها في الإنتاج
-في **Godot** انسخ حركتين من مكتبة البطل (`AnimationLibrary`) إلى مشغّل حركات الأب، وخفّض `speed_scale` إلى 0.85 أثناء تشغيلهما، وغيّر المؤثر الصوتي إلى طبقة أخفض. احفظ في ملف التقدم ثلاثة عدّادات بسيطة: مرات الخسارة أمامه، آخر ضربة قتلتك منه، عدد اللقاءات المنزلية. يكفي جدول من 15 سطراً منزلياً مشروطاً بهذه العدّادات ليبدو الأب حاضراً في البيت والساحة معاً. اكتب السطور القصيرة أولاً، وأجّل المشهد الكبير حتى تكتمل.
+### 1. Human core
+Silence is a decision the hero makes. Emptiness is a failure of the designer, and players tell them apart in the first scene. A character with arms hanging during a speech is a camera with legs. One who turns away at a certain name has a history. The player fills in the missing sentence, so the opinion becomes partly theirs.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تنقلب الذائقة ضدك حين تطلب من اللاعب مسامحة أب مؤذٍ لأن الموسيقى صارت ناعمة. كثير من اللاعبين يحملون تجارب حقيقية، والمصالحة المفروضة بلا اعتراف بالأذى تجرحهم. اترك للبطل حق البقاء غاضباً، ولو بسطر واحد. وهناك فشل إنتاجي شائع: علاقة عمرها عشرون سنة في الوثائق، ولا يظهر منها في اللعبة سوى مشهد استرجاع واحد.
+### 2. In practice
+- **Three physical replies:** acceptance, refusal, hesitation. Start at 0.4–0.8 seconds each and place them on dialogue moments as you would a written line. Refusal is half a step back. Hesitation is a hand that moves toward the hilt and drops.
+- **One act they choose:** in the first hour, include a ritual nobody asked for, such as burying an opponent's weapon or repairing a gravestone. The player reads the hero's principles from it.
+- **The world answers the silence:** one line in four addressed to the hero interprets the silence. The frightened speaker sees a threat, the lonely one sees someone listening.
+- **A look ahead of the player:** turn the head toward something important about 300ms before the camera gets there.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا حذفنا كلمات «أبي» و«ابني» و«معلّمي» من كل السطور، هل يبقى في الحوار أو الحركات دليلان على الأقل على أن هذين الشخصين عاشا معاً سنوات؟
-> **شرط الرفض:** العلاقة مذكورة كمعلومة ولا يستعمل أي منهما معرفته القديمة بالآخر، أو يشرح صاحب السلطة حبّه وخوفه كاملين قبل بدء القتال.
+### 3. Dead vs alive
+An old man tells the hero about his daughter's death.
+- **Dead:** the hero plays the default breathing loop, then three options appear: "...", "I understand.", "What's the job?"
+- **Alive:** at the words "my girl," the hero's breathing stops for a few frames. Then they sit down on the ground next to him. The old man: "Nothing to say? Good. Everyone's got something to say."
 
----
+### 4. In real games
+- *Hyper Light Drifter*: townspeople tell the hero their tragedies in picture panels without text while he stands and listens. One analysis covers how this turns the player into a sympathetic investigator ([Hyper Light Drifter and a World Without Words](https://medium.com/@thepirakaslayer/hyper-light-drifter-and-a-world-without-words-1920ea8148d6)).
+- *Hollow Knight*: the Knight can give a delicate flower to Elderbug in Dirtmouth with no quest asking for it, and the old bug is flustered by the kindness. The small body stays readable, in line with one developer's remark that the standard is mostly that a thing looks good and is not hard to make out ([Breakdown: Hollow Knight's Art Style](https://80.lv/articles/breakdown-hollow-knights-art-style)).
+- *Blasphemous*: after beating the first boss, the Penitent One fills his helmet with blood and puts it on. Nobody explains why, and you still know he chose his punishment.
 
-## 15. البطل الصامت صاحب الإرادة والهيبة غير الملتبسة (Silent Protagonist with Unmistakable Inner Agency)
+### 5. In production
+In Godot, define a dialogue tag such as `{hero:refuse}`. The dialogue player emits `hero_react(kind)`, and the hero calls `travel()` in the `AnimationTree`. For head turns, put a `Marker2D` in each important room and swap the head frame when the hero enters the `Area2D` around it. Three animations and six points of interest cover the first chapter. Test with the sound off.
 
-### 1. الجوهر البشري
-قاعدة صريحة: الصمت قرار يتخذه البطل، والفراغ تقصير من المصمم. اللاعب يفرّق بينهما من أول مشهد. شخصية واقفة بذراعين متدليتين بينما يخطب أحدهم أمامها تبدو كاميرا بساقين. وشخصية لا تتكلم لكنها أدارت وجهها عند ذكر اسم معيّن أخبرتك أن لها تاريخاً ورأياً. ولأن اللاعب هو من يملأ الجملة الناقصة، يصير الرأي رأيه أيضاً، فيدافع عن شخصية لم تقل له كلمة. الصمت المملوء يجعله شريكاً في الكتابة.
+### 6. Limits
+Silence fails when others must guess aloud what only the hero knows: "You mean the key is in the tower?" Strong reactions can also overrule the player. Keep decisive reactions for the hero's past, and leave present decisions to the player.
 
-### 2. التنفيذ العملي
-- **ثلاثة ردود جسدية جاهزة:** قبول، رفض، تردد. ابدأ بمدة 0.4–0.8 ثانية لكل منها، وركّبها على لحظات الحوار كما تركّب سطراً مكتوباً. الرفض: نصف خطوة إلى الخلف. التردد: يد تقترب من المقبض ثم تنزل.
-- **فعل واحد يختاره هو:** ضع في الساعة الأولى طقساً لم يطلبه أحد من البطل، كأن يدفن سلاح خصم أو يصلح شاهدة قبر. من هذا الفعل يستنتج اللاعب مبادئه.
-- **العالم يردّ على صمته:** سطر من كل أربعة موجّه إلى البطل يفسّر سكوته تفسيراً مختلفاً حسب المتكلم. الخائف يراه تهديداً، والوحيد يراه إنصاتاً.
-- **نظرة تسبق اللاعب:** اجعل الرأس يلتفت نحو شيء مهم قبل أن تصل الكاميرا إليه بنحو 300ms.
+### 7. Taste test
+> **Ask:** After ten silent minutes of play, can a tester write two sentences about the hero's values, each based on an action they saw?
+>
+> **Reject if:** the hero plays the same idle through three dialogue scenes with different emotions, or other characters explain the hero's feelings for them.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عجوز يحكي عن موت ابنته أمام بطل يشغّل حركة التنفس الافتراضية، ثم تظهر ثلاثة خيارات: «…»، «أفهم»، «ما المهمة؟».
-- **حيّ ✅ (ذائقة بشرية):** العجوز نفسه والقصة نفسها. عند كلمة «بنتي» يتوقف تنفّس البطل إطارات قليلة، ثم يجلس على الأرض بجانبه بدل الوقوف أمامه. يقول العجوز: «ما عندك كلام؟ أحسن. الكل عنده كلام.» (*Nothing to say? Good. Everyone's got something to say.*).
+## 16. Give the blacksmith a life outside the shop
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hyper Light Drifter:** يحكي أهل البلدة مآسيهم للبطل في لوحات مصورة بلا نص، وهو واقف يستمع، فتتقاسم أنت وهو جهد الفهم. ويتناول تحليل اللعبة كيف يحوّل هذا الغموض اللاعب إلى باحث متعاطف ([Hyper Light Drifter and a World Without Words](https://medium.com/@thepirakaslayer/hyper-light-drifter-and-a-world-without-words-1920ea8148d6)).
-- **Hollow Knight:** يستطيع *The Knight* أن يهدي زهرة هشّة لـ *Elderbug* في *Dirtmouth* بلا مهمة تطلبها، فيرتبك العجوز من اللطف. وجسده الصغير يبقى مقروءاً وسط الخلفية، اتساقاً مع ما يقوله أحد المطورين: المعيار غالباً أن يبدو الشيء جيداً ولا يصعب تمييزه ([Breakdown: Hollow Knight's Art Style](https://80.lv/articles/breakdown-hollow-knights-art-style)).
-- **Blasphemous:** بعد هزيمة أول زعيم يملأ *The Penitent One* خوذته بالدم ثم يلبسها. لا يشرح أحد السبب، وتعرف مع ذلك أن هذا رجل اختار عقوبته.
+**Use when:** you are designing a blacksmith, vendor, or mapmaker who should be more than a shop menu.
 
-### 5. تطبيقها في الإنتاج
-في **Godot** عرّف في ملف الحوار وسماً مثل `{hero:refuse}`، ودع مشغّل الحوار يرسل إشارة `hero_react(kind)` يلتقطها البطل ويستدعي `travel()` في `AnimationTree`. لالتفات الرأس استعمل عقدة `Marker2D` كنقطة اهتمام في كل غرفة مهمة، وبدّل إطار الرأس عندما يدخل البطل `Area2D` المحيطة بها. ثلاث حركات وست نقاط اهتمام تكفي أول فصل كاملاً، واختبرها والصوت مغلق.
+### 1. Human core
+The player may visit the blacksmith thirty times and see the final boss in two scenes. Yet the writing budget goes to the boss, and the blacksmith stays a price list with a mustache. Find him asleep on the anvil once, or arguing with himself over a knife nobody ordered, and the next visit is out of curiosity. The place now lives without you.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يفشل الصمت حين تحتاج الحبكة معلومة لا يملكها إلا البطل، فتضطر الشخصيات إلى تخمين أفكاره بصوت عالٍ: «هل تقصد أن المفتاح في البرج؟». كما أن الردود الجسدية القوية قد تصادر رأي اللاعب؛ إذا كان ناوياً القبول ورأى بطله يرفض، انقطع الاتصال. احجز الردود الحاسمة لماضي البطل، واترك القرارات الحالية بيد اللاعب.
+### 2. In practice
+- **A private worry that money cannot fix:** each service character has a wish or fear the player cannot buy off. A mapmaker fears areas other people mapped. A merchant collects keys without locks.
+- **Ratio of talk:** start with two lines in five that have nothing to do with buying or selling. If a line would work in any other vendor's mouth, delete it.
+- **Four stations, no more:** split the character's path into four states tied to world progress, and change something visible in each: the order of the table, a bandaged finger, a second chair.
+- **Service is always available:** the shop button works on the first press. The story waits for those who want it.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد مشاهدة عشر دقائق صامتة من اللعب، هل يستطيع الفاحص كتابة جملتين عن قيم البطل يستند كل منهما إلى فعل رآه لا إلى نص؟
-> **شرط الرفض:** يشغّل البطل حركة السكون نفسها خلال ثلاثة مشاهد حوار مختلفة الانفعال، أو تتولى الشخصيات الأخرى شرح مشاعره نيابة عنه.
+### 3. Dead vs alive
+- **Dead:** "Greetings, adventurer! My weapons are the finest in the kingdom. Care to buy?" Same line on visit one, on visit twenty, and after half the city has burned.
+- **Alive:** on the fourth visit the blacksmith holds out the sword and does not let go. "Hold on. There's a nick here... no. It's my eyes." On the sixth visit a lens tied with string lies on the table, unmentioned.
 
----
+### 4. In real games
+- *Hollow Knight*: the Nailsmith lives for one dream, forging a pure nail. When you bring what he needs and it comes true, he loses his reason to go on and puts his fate in your hands.
+- *Nine Sols*: Kuafu upgrades your bow, and he is Yi's old friend, with regrets of his own. The PCGamesN interview mentions that the true ending opens only after the allies' side stories are exhausted ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
+- *Hades*: Skelly, the training dummy, has an opinion on every hit and later gives you comically grand statues. The ScreenHub interview explains the team's care that characters notice small changes in your path ([Greg Kasavin Breaks Down Supergiant's Narrative Approach](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/)).
 
-## 16. أنسنة الباعة وشخصيات الخدمات خارج وظيفتهم الميكانيكية (Non-Functional Humanity in Vendor & Hub NPCs)
+### 5. In production
+In Godot, split the scene into two nodes: `ShopService` opens the menu, and `Person` holds a `beat` variable from 0 to 3. On entering the hub, `Person` reads the world flags, picks the station, and shows one hidden decor node (`visible = true`). Write six lines per station, 24 per character. Finish two hub characters before you start a third. Half a character is worse than an honest vendor.
 
-### 1. الجوهر البشري
-الحدّاد هو أكثر شخصية ستراها في اللعبة. قد تزوره ثلاثين مرة، بينما تقابل الزعيم الأخير في مشهدين. ومع هذا تذهب ميزانية الكتابة كلها إلى الزعيم، ويبقى الحدّاد قائمة أسعار لها شارب. اللاعب يلاحظ ذلك بسرعة: يفتح القائمة، يضغط، يخرج، ولا يتذكر اسمه. أما إذا وجده مرة نائماً فوق السندان، أو سمعه يتجادل مع نفسه حول سكين لم يطلبها أحد، فستصير الزيارة التالية فضولاً. الإنسان الذي يخدمك وله يوم سيئ لا علاقة لك به يثبت أن المكان يعيش في غيابك.
+### 6. Limits
+Nine dialogue windows before a healing potion, on the twentieth retry of a boss, are a punishment. The idea also fails when every vendor has a tragedy: five services with five dead relatives make the market a wake. Let one of them be happy, dull, and obsessed with cheese.
 
-### 2. التنفيذ العملي
-- **همّ خاص غير قابل للشراء:** لكل صاحب خدمة رغبة أو خوف لا يستطيع اللاعب حلّه بالعملة. راسمة خرائط تخاف من المناطق التي رسمها غيرها، تاجر يجمع مفاتيح بلا أقفال.
-- **نسبة الكلام:** ابدأ بجعل سطرين من كل خمسة خارج البيع والشراء تماماً. وإذا كان السطر يعمل في فم أي بائع آخر، احذفه.
-- **أربع محطات لا أكثر:** قسّم مسار الشخصية إلى أربع حالات مرتبطة بتقدم العالم، وغيّر في كل محطة شيئاً يُرى: ترتيب الطاولة، إصبع مربوط، كرسي ثانٍ ظهر فجأة.
-- **الخدمة متاحة دائماً:** زر المتجر يعمل من أول ضغطة، والقصة تنتظر من يريدها بعد الشراء أو قبله.
+### 7. Taste test
+> **Ask:** Remove the shop and leave the character. Do they still have three lines and one visible change worth a visit?
+>
+> **Reject if:** every line is about the goods or praise for the hero, or their look and corner never change across the game.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** «مرحباً أيها المغامر! أسلحتي هي الأفضل في المملكة. هل ترغب في الشراء؟» الجملة ذاتها في الزيارة الأولى والعشرين، وبعد احتراق نصف المدينة.
-- **حيّ ✅ (ذائقة بشرية):** الزيارة الرابعة، الحدّاد يمدّ لك السيف ولا يتركه: «لحظة. فيه نقرة هنا… لا، مو نقرة. عيوني.» (*Hold on. There's a nick here... no. It's my eyes.*). في الزيارة السادسة تجد عدسة مربوطة بخيط على الطاولة، ولا يعلّق عليها.
+## 17. Let the braggart slip once
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** يعيش *Nailsmith* على حلم واحد هو صنع مسمار نقي، وحين تأتيه بما يلزم ويتحقق الحلم يفقد سبب بقائه ويضع مصيره بين يديك. خدمة ترقية السلاح صارت أثقل قرار شخصي في مسارها.
-- **Nine Sols:** *Kuafu* يطوّر قوسك وهو صديق قديم لـ *Yi* له ندمه وحكايته. وتذكر مقابلة PCGamesN أن النهاية الحقيقية لا تُفتح إلا بعد استنفاد القصص الجانبية للحلفاء ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
-- **Hades:** دمية التدريب *Skelly* لها رأي في كل ضربة، ثم تكافئك لاحقاً بتماثيل مضحكة الفخامة. ويشرح حوار ScreenHub حرص الفريق على شخصيات تلاحظ التغيرات الصغيرة في مسارك ([Greg Kasavin Breaks Down Supergiant's Narrative Approach](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/)).
+**Use when:** you are bringing humor into a tragic world without breaking its serious tone.
 
-### 5. تطبيقها في الإنتاج
-في **Godot** افصل المشهد إلى عقدتين: `ShopService` تفتح القائمة، و`Person` تحمل متغيراً `beat` من 0 إلى 3. عند دخول المقرّ تقرأ `Person` رايات العالم وتقرر المحطة، ثم تُظهر عقدة ديكور واحدة مخفية مسبقاً (`visible = true`). اكتب لكل محطة ستة سطور فقط، فمجموع الشخصية 24 سطراً. ابدأ بشخصيتين من المقرّ، وأكملهما قبل أن تفتح ملف الثالثة، لأن نصف شخصية أسوأ من بائع صريح.
+### 1. Human core
+Every group of friends has someone who tells stories of heroics that never happened. One night we learn that they exaggerate because nobody ever asked how they were. In a dark world this character lets the player laugh without the game apologizing for its sadness. The boasting is a curtain. Pull it aside once, for two seconds, and the old jokes come back with a sting of guilt.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يصير الدفء عقوبة عندما يقف حوار من تسع نوافذ بين اللاعب وجرعة الشفاء قبل زعيم أعاده للمرة العشرين. ويفشل الأمر أيضاً حين تكون لكل بائع مأساة: خمسة أصحاب خدمة وخمسة قتلى في العائلة، فيتحول السوق إلى عزاء. دع واحداً منهم سعيداً ومملاً ومهووساً بأنواع الجبن.
+### 2. In practice
+- **A measurable gap:** write a specific claim and show its opposite within ten seconds. "I killed forty," says the man whose sword still has its price tag.
+- **The four-meeting rule:** the first three meetings are pure comedy. The fourth or fifth has one crack, no longer than a line, and then they go straight back to boasting.
+- **Direction of the joke:** the player laughs at the claim, never at the character's poverty, disability, or accent.
+- **A verbal habit nobody else has:** they speak of themselves in the third person, number their advice, or always get the hero's name wrong. The player should know their lines without a name tag.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو ألغينا المتجر من اللعبة وتركنا الشخصية في مكانها، هل يبقى لها ثلاثة أسطر وتغيّر مرئي واحد يستحقان أن يمرّ اللاعب عليها؟
-> **شرط الرفض:** كل سطورها تدور حول البضاعة أو مدح البطل، أو تبقى هيئتها وركنها بلا أي تبدّل من أول اللعبة إلى آخرها.
+### 3. Dead vs alive
+- **Dead:** right after a burial scene, the jester jumps in front of the hero: "Hahaha! I am the greatest warrior! Ow, I tripped!" He winks: "Well, that was awkward." Any character could deliver the joke.
+- **Alive:** after the same burial, the braggart stands at a distance and clears his throat. "Precept seventeen: skip funerals. Waste of time." On the next visit his most precious possession, the fake helmet, is on the grave. He swears it was stolen.
 
----
+### 4. In real games
+- *Hades*: Hypnos meets you at the door after every death, reads the cause from his list, and gives advice that helps nobody. The joke sits at the moment most likely to anger you. Greg Kasavin has said that taking the sting out of death and restarting was an early goal ([How Supergiant Weaves Narrative Rewards](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death)).
+- *Hollow Knight*: you first meet Zote in a monster's mouth, and if you save him he scolds you for stealing his fight. Later he recites his fifty-seven precepts one by one, to no practical use. Kasavin describes a fondness for silly additions like this, and thinks the unnecessary may be what makes a game special ([Roguelikes and Narrative Design with Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)).
 
-## 17. الشخصية الهزلية المغرورة كصمّام تنفيس وعمق خفي (Boastful Comic Relief with Unexpected Heart)
+### 5. In production
+Keep two separate groups in the dialogue file: `boast`, about twenty lines drawn without repeats, and `crack`, two lines only, conditioned on the number of meetings and on a sad event that has really happened. In Godot, `shuffle()` the array once, draw with `pop_back()` until it is empty, and save what remains. Comic timing needs a gap, so add a `{pause=0.6}` tag before the end of the sentence and stop the mouth animation during it.
 
-### 1. الجوهر البشري
-في كل مجموعة أصدقاء شخص يحكي بطولات لم تحدث، والجميع يعرف، ولا أحد يوقفه. نضحك منه، ثم نكتشف في ليلة ما أنه يبالغ لأن أحداً لم يسأله يوماً عن حاله. هذه الشخصية ثمينة في عالم قاتم لأنها تعطي اللاعب إذناً بالضحك دون أن تعتذر اللعبة عن حزنها. المغرور يصرف التوتر الذي جمعته ثلاث محاولات فاشلة، وغروره يعمل كستارة. يكفي أن تنزاح مرة واحدة، لثانيتين، ليعيد اللاعب قراءة كل نكاته القديمة ويشعر بوخزة ذنب خفيفة.
+### 6. Limits
+Never send this character into a scene at its peak to lighten it. The game then seems embarrassed by its grief. Never let the crack grow into a three-paragraph confession. The charm is in how fast the curtain closes. A joke that worked once is noise on the fifteenth run.
 
-### 2. التنفيذ العملي
-- **فجوة قابلة للقياس:** اكتب ادّعاءً محدداً واعرض نقيضه أمام العين خلال عشر ثوانٍ. «قتلتُ أربعين» والسيف ما زال بملصق السعر.
-- **قاعدة المرات الأربع:** أول ثلاثة لقاءات ضحك صافٍ، وفي الرابع أو الخامس شقّ واحد قصير لا يتجاوز سطراً، ثم يعود إلى تبجّحه فوراً كأن شيئاً لم يكن.
-- **اتجاه السخرية:** يضحك اللاعب من ادّعائه، ولا يضحك من فقره أو إعاقته أو لهجته.
-- **نبرة لا يلمسها غيره:** لازمة لغوية خاصة به وحده (يتكلم عن نفسه بصيغة الغائب، يرقّم نصائحه، يخطئ دائماً في اسم البطل) كي تُعرف سطوره بلا اسم المتحدث.
+### 7. Taste test
+> **Ask:** Is there one visible act that contradicts the boasting, shows they care about someone, and is never admitted aloud?
+>
+> **Reject if:** the jokes could move to another character unchanged, or the character appears less than ten seconds after a scene of loss.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يقفز المهرّج أمام البطل بعد مشهد دفن: «هاهاها! أنا أعظم محارب! آآخ تعثرت!» ثم يغمز للاعب ويقول: «هذا محرج، صح؟». النكتة بلا صاحب، ويمكن أن يقولها أي أحد.
-- **حيّ ✅ (ذائقة بشرية):** بعد الدفن نفسه يقف المغرور بعيداً ويتنحنح: «النصيحة سبعة عشر: لا تحضر الجنائز. تضيّع الوقت.» (*Precept seventeen: skip funerals. Waste of time.*). في الزيارة التالية تجد على القبر أغلى ما يملكه، خوذته المزيفة، وهو يقسم أنها سُرقت.
+## 18. Give each character a sound people can imitate
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** يستقبلك *Hypnos* عند باب البيت بعد كل موت، يقرأ سبب وفاتك من قائمته وينصحك نصيحة لا تنفع أحداً. النكتة موضوعة في أكثر لحظة مرشحة للغضب، وقد صرّح *Greg Kasavin* بأن نزع الألم من الموت وإعادة البدء كان هدفاً معلناً مبكراً ([How Supergiant Weaves Narrative Rewards](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death)).
-- **Hollow Knight:** تلتقي *Zote* أول مرة وهو في فم وحش، فإن أنقذته وبّخك لأنك سرقت منه القتال. ثم يلقي عليك وصاياه السبع والخمسين واحدة واحدة إن صبرت، وهي محتوى بلا أي فائدة عملية. يسمّي *Kasavin* هذا النوع من الإضافات بمحبة «الأشياء الغبية»، ويرى أن غير الضروري قد يكون ما يجعل اللعبة مميزة ([Roguelikes and Narrative Design with Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)).
+**Use when:** you are designing short dialogue sounds, hums, and recognizable combat cries.
 
-### 5. تطبيقها في الإنتاج
-ابنِ في ملف الحوار مجموعتين منفصلتين: `boast` فيها نحو عشرين سطراً تُسحب بلا تكرار، و`crack` فيها سطران فقط مشروطان بعدد اللقاءات وبحدث حزين وقع فعلاً. في **Godot** اخلط المصفوفة مرة واحدة بـ `shuffle()` ثم اسحب بـ `pop_back()` حتى تنفد، واحفظ المتبقي مع التقدم. التوقيت الكوميدي يحتاج فراغاً: أضف وسم `{pause=0.6}` قبل نهاية الجملة، وأوقف حركة الفم فيه.
+### 1. Human core
+Ask about the plot of a game someone played five years ago and they stumble. Imitate a character's cry and they finish it, laughing. Sounds with no dictionary meaning need no translation. In action games they also warn: you hear the rival's cry before you see her, and your finger moves. A half-second hum carries identity, age, and mood, for less than the cost of one recorded page.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تموت الشخصية إذا دخلت مشهداً في ذروته لتخفّفه، فيشعر اللاعب أن اللعبة خجلت من حزنها. وتموت كذلك إذا طال الشقّ العاطفي وصار اعترافاً من ثلاث فقرات، لأن سحر المغرور في سرعة إغلاقه للستارة. وراقب التكرار: النكتة التي أضحكت مرة تصير ضجيجاً في الجولة الخامسة عشرة.
+### 2. In practice
+- **Five states per main character:** greeting, surprise, pain, laugh, farewell. Record three versions of each, 0.3–1.2 seconds long. Fifteen clips are enough for a whole game.
+- **Material before pitch:** separate characters by source, such as a dry throat, a nose, a whistle, a string instrument, or pebbles in a bowl. Pitch alone gives you one character in several sizes.
+- **A cry tied to an attack:** every dangerous attack has a fixed sound about 400ms before it, used nowhere else. The sound is a promise that is never broken.
+- **The imitation rule:** if a colleague cannot copy the sound with their mouth after hearing it twice, simplify it.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد في مسار الشخصية فعل واحد مرئي يناقض غرورها ويكشف اهتمامها بأحد، ولا تعترف به هي بلسانها؟
-> **شرط الرفض:** يمكن نقل نكاتها إلى شخصية أخرى دون تعديل، أو يقاطع ظهورها مشهد فقد لم تمضِ عليه عشر ثوانٍ.
+### 3. Dead vs alive
+- **Dead:** the boatman's dialogue plays a generic typing sound, "tk tk tk," shared by the merchant, the queen, and the child. When he attacks he makes a stock gasp the player has heard in three other games.
+- **Alive:** the boatman starts each sentence with a puff through the nose and a falling "hmm-hum," as if weighing the oar. When he is angry the puff stays and the "hum" disappears. After ten trips you know his mood before you read the line.
 
----
+### 4. In real games
+- *Hades*: the merchant Charon never says an intelligible word, only long moans written as stretched letters, and you can still tell when he is pleased. The team's GDC talk description explicitly mentions finding distinct voices for the characters, then recording and processing them ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)). Another article presents it as a talk combining storytelling with audio engineering ([Dive Into the Dialogue of Hades](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021)).
+- *Hollow Knight*: Hornet's "Shaw!" comes with her attacks and has become a joke players repeat outside the game. One meaningless syllable kept her name alive.
+- *Celeste*: characters speak in synthesized, instrument-like babble, each with its own tone color, so you hear Madeline's fluster before you read the sentence.
 
-## 18. البصمة الصوتية غير اللفظية والهمهمات العالقة بالذاكرة (Iconic Non-Verbal Vocalizations & Sound Signatures)
+### 5. In production
+In Godot, put the versions of each state in an `AudioStreamRandomizer` and set `random_pitch` to a small value near 1.05, so the sound varies without losing its identity. Play it from an `AudioStreamPlayer2D` on the character. Trigger the attack cry from a Call Method Track inside the wind-up animation, so they stay in sync. A phone in a closet and any free editor are enough for recording.
 
-### 1. الجوهر البشري
-اسأل من لعب قبل خمس سنوات عن حبكة لعبة، وسيتلعثم. قلّد أمامه صيحة شخصية منها، وسيكملها ضاحكاً. الأصوات التي لا معنى لها في القاموس تدخل الذاكرة بلا مرور على الترجمة، فتعيش مع اللاعب العربي والياباني والبرازيلي بالطريقة نفسها. وهي في الأكشن أداة إنذار أيضاً: قبل أن ترى الغريمة تسمع صيحتها، فتتحرك إصبعك. همهمة من نصف ثانية تحمل هوية وعمراً ومزاجاً، وتكلفتها أقل من تسجيل صفحة حوار واحدة.
+### 6. Limits
+A catchy sound becomes torture when it repeats every two seconds in a long fight or plays on every letter of slow text. Leave at least four seconds between non-combat hums. Every warning cry needs a visual match, in the motion or a flash, for deaf and hard-of-hearing players.
 
-### 2. التنفيذ العملي
-- **خمس حالات لكل شخصية رئيسية:** تحية، استغراب، ألم، ضحكة، وداع. سجّل ثلاث نسخ لكل حالة بطول 0.3–1.2 ثانية. المجموع خمس عشرة لقطة، وهذا يكفي لعبة كاملة.
-- **خامة قبل طبقة الصوت:** ميّز الشخصيات بالمصدر: حلق جاف، أنف، صفير، آلة وترية، حصى في وعاء. رفع النغمة وحده ينتج شخصية واحدة بأحجام مختلفة.
-- **صيحة مربوطة بهجوم:** لكل هجوم خطر صوت ثابت يسبقه بنحو 400ms ولا يُستعمل في مكان آخر، فيصير الصوت وعداً لا ينكسر.
-- **قاعدة الترديد:** إذا لم يستطع زميل تقليد الصوت بفمه بعد سماعه مرتين، بسّطه.
+### 7. Taste test
+> **Ask:** Hearing four characters' greetings in random order with no picture, does a tester with half an hour of play match all four?
+>
+> **Reject if:** two main characters share the same sound file with only the pitch changed, or the player hears a dangerous attack's cry where no attack follows.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** صاحب القارب يفتح الحوار بصوت طباعة إلكتروني عام، «تك تك تك»، يشاركه فيه التاجر والملكة والطفل، وعند الهجوم يصدر شهيقاً من مكتبة أصوات جاهزة سمعه اللاعب في ثلاث ألعاب أخرى.
-- **حيّ ✅ (ذائقة بشرية):** صاحب القارب نفسه يبدأ كل جملة بنفخة من الأنف ثم «همم-هُم» نازلة، كأنه يزن المجداف. حين يغضب تبقى النفخة وتختفي «هُم». بعد عشر رحلات تعرف مزاجه قبل قراءة السطر.
+## 19. Write the boss's demand before its moves
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** البائع *Charon* لا ينطق كلمة مفهومة، وكل ما يصدر عنه أنين طويل يكتبه النص حروفاً ممدودة، ومع ذلك تميّز رضاه من سخطه. ووصف محاضرة الفريق في GDC يذكر صراحة العمل على إيجاد أصوات متفردة لشخصيات الأسطورة ثم تسجيلها ومعالجتها ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth))، ويقدّمها مقال آخر كحديث يجمع فن السرد بحرفة هندسة الصوت ([Dive Into the Dialogue of Hades](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021)).
-- **Hollow Knight:** صيحة *Hornet* الشهيرة «Shaw!» تخرج مع هجماتها، وصارت نكتة يرددها اللاعبون خارج اللعبة. مقطع واحد بلا معنى حفظ اسمها أكثر من سيرتها.
-- **Celeste:** تتكلم الشخصيات بثرثرة مركّبة تشبه الآلات الموسيقية، ولكل واحدة لون صوتي، فيسمع اللاعب ارتباك *Madeline* في النغمة قبل أن يقرأ الجملة.
+**Use when:** you are planning the arena and combat of any boss, before you open the code editor.
 
-### 5. تطبيقها في الإنتاج
-في **Godot** ضع نسخ كل حالة داخل `AudioStreamRandomizer` واضبط `random_pitch` على قيمة صغيرة قرب 1.05، حتى يتنوع الصوت ولا تضيع الهوية. شغّله من `AudioStreamPlayer2D` فوق الشخصية، واربط صيحة الهجوم بمسار نداء (*Call Method Track*) داخل حركة التحضير ليبقيا متزامنين إذا عدّلت التوقيت. التسجيل يمكن أن يتم بهاتف داخل خزانة ملابس، ثم قصّ وتنظيف في أي محرر مجاني.
+### 1. Human core
+Most bosses cut before release start with a document that says, "He has a cool attack." A cool attack fits anyone. Bosses people remember start from something the story needs: the player should feel ashamed, or grown up, or say goodbye to a place they loved. Then every later question (why a hammer, why a narrow arena) has an answer in line one.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الصوت الجذاب يتحول إلى تعذيب عندما يتكرر كل ثانيتين في معركة طويلة، أو يُشغَّل مع كل حرف من نص بطيء. ضع مهلة لا تقل عن أربع ثوانٍ بين الهمهمات غير القتالية. وتذكّر اللاعب الأصم وضعيف السمع: كل صيحة تحمل إنذاراً يلزمها مقابل مرئي في الحركة أو الوميض.
+### 2. In practice
+- **The demand line:** "After this fight the player must feel ..., because the story needs ...." Open no tool until two people on the team have agreed to it.
+- **Five stations in order:** demand, introduction (how the player has heard of the boss), traits (size, speed, range), fighting style, attacks. No skipping, and spend a day on each of the first four.
+- **One signature move:** derive a central attack from the demand, plus four supporting moves that set it up or punish players who ignore it.
+- **Justification card:** next to each attack, one sentence ties it to the demand. An attack whose card is empty for two days moves to another enemy.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا شغّلنا تحية أربع شخصيات بترتيب عشوائي وبلا صورة، هل ينسبها مختبر لعب نصف ساعة إلى أصحابها الأربعة؟
-> **شرط الرفض:** تتشارك شخصيتان رئيسيتان الملف الصوتي نفسه مع تغيير الطبقة فقط، أو يسمع اللاعب صيحة الهجوم الخطر في موضع لا يعقبه هجوم.
+### 3. Dead vs alive
+- **Dead:** "Boss 4: Librarian. Attacks: spin, fire wave, summon 3 minions, laser. Phase 2: faster." Replace the name with "Ice King" and the document still works.
+- **Alive:** the same librarian. Demand: the player feels guilty for wrecking what they came to save. The arena is breakable shelves, and the boss drops his attack to pick up a fallen book, your only opening. His signature: he drags the library ladder along its rail at you. Each broken shelf shortens the rail and speeds the ladder up.
 
----
+### 4. In real games
+- *Blasphemous*: the Snouk article takes Esdras apart starting with the demand question: why do we need him at all? The writer thinks he was probably brought in as a convincing narrative face and a bridge between early and late bosses, and picks out his charge attack as the signature the other moves serve. This is an outside analyst's reading, useful even if the studio worked another way ([Boss Design ft. Blasphemous](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/)).
+- *Ori and the Will of the Wisps*: composer Gareth Coker says the monster's theme follows you through the dark Mouldwood Depths to suggest something is stalking you, then returns in an epic version when you face the spider Mora. The fight pays that feeling off ([Inverse Interview](https://www.inverse.com/gaming/ori-will-of-the-wisps-interview)).
 
-## 19. تصميم الزعيم من مطالبه الدرامية قبل برمجة حركاته (Narrative-Demand-First Boss Design Pipeline)
+### 5. In production
+Create a `BossBrief` resource in Godot with a text field `demand` and an array of attacks, each with a `why` field. A small `@tool` script warns when `why` is empty. Build the first prototype from gray boxes and `ColorRect` damage areas, and test it with two players before you draw a frame. Ask one question, "How did you feel?", and compare the answer to `demand`.
 
-### 1. الجوهر البشري
-ملاحظة من ورشة: أكثر الزعماء الذين يُحذفون قبل الإصدار بدأت وثائقهم بجملة «عنده هجوم رائع». الهجوم الرائع يصلح لأي أحد، ولذلك لا يخصّ أحداً. الزعيم الذي يعيش في الذاكرة بدأ من حاجة في القصة: نريد أن يخجل اللاعب، أو أن يشعر أنه كبر، أو أن يودّع مكاناً أحبّه. حين تُكتب الحاجة أولاً تصبح كل الأسئلة التالية أسهل. لماذا مطرقة؟ لماذا ساحة ضيقة؟ لماذا يتوقف بعد الضربة الثالثة؟ الجواب موجود في السطر الأول من الوثيقة.
+### 6. Limits
+If the demand is "feels helpless" and you translate it literally into unblockable attacks, you get an unfair game with a literary excuse. Fairness comes first. Do not force this process on every mid-tier enemy. Some only need to be a fun obstacle.
 
-### 2. التنفيذ العملي
-- **سطر الطلب:** «بعد هذه المعركة يجب أن يشعر اللاعب بـ…، لأن القصة تحتاج…». لا تفتح أي أداة قبل أن يوافق عليه اثنان من الفريق.
-- **خمس محطات بالترتيب:** الطلب، ثم التقديم (كيف سمع عنه اللاعب)، ثم الصفات (حجم، سرعة، مدى)، ثم أسلوب القتال، ثم الهجمات. امنع القفز، وخصّص يوماً لكل محطة من الأربع الأولى.
-- **حركة توقيع واحدة:** اشتق هجوماً مركزياً من الطلب، واجعل بقية الهجمات تمهّد له أو تعاقب من يتجاهله. ابدأ بحركة توقيع وأربع حركات داعمة.
-- **بطاقة تبرير:** بجانب كل هجوم جملة تربطه بالطلب. الهجوم الذي بقيت بطاقته فارغة يومين يُنقل إلى عدو آخر.
+### 7. Taste test
+> **Ask:** Does the boss file contain one sentence of emotional demand, and do three attacks and the arena shape tie to it without strain?
+>
+> **Reject if:** you could swap the boss's name and story with another boss's and the attack list and arena would still make sense.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** «زعيم 4: أمين المكتبة. هجمات: دوران، موجة نار، استدعاء 3 أتباع، ليزر. الطور 2: أسرع.» لو استبدلت الاسم بـ «ملك الجليد» لبقيت الوثيقة صالحة.
-- **حيّ ✅ (ذائقة بشرية):** أمين المكتبة نفسه. الطلب: «يشعر اللاعب بالذنب لأنه يخرّب ما جاء ينقذه». النتيجة: الساحة رفوف قابلة للكسر، والزعيم يترك هجومه ليلتقط كتاباً سقط، وهذه فتحة ضربك الوحيدة. حركة التوقيع جرّ سلّم المكتبة على سكّته نحوك، وكلما كسرت رفّاً قصُر مسار السلّم وصار أسرع.
+## 20. Connect the cast without the hero
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Blasphemous:** يفكّك مقال Snouk شخصية *Esdras* بادئاً بسؤال الطلب: لماذا نحتاجه أصلاً؟ ويرجّح الكاتب أنه أُدخل ليكون وجهاً سردياً مقنعاً وتحدياً يصل بين الزعماء الأوائل والأخيرين. ثم يستخرج هجوم الاندفاع الخاص كحركة توقيع تخدمها بقية الحركات. هذه قراءة محلّل خارجي، والمنهج مفيد حتى لو سار الاستوديو بطريق آخر ([Boss Design ft. Blasphemous](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/)).
-- **Ori and the Will of the Wisps:** يروي المؤلف *Gareth Coker* أن لحن الوحش يلاحقك طوال أعماق *Mouldwood* المظلمة ليوحي بأن شيئاً يتعقبك، ثم يعود اللحن ذاته بصيغة ملحمية عندما تواجه العنكبوت *Mora*. الشعور المطلوب حُسم في المنطقة، والمعركة جاءت لتسدّده ([Inverse Interview](https://www.inverse.com/gaming/ori-will-of-the-wisps-interview)).
+**Use when:** you are giving the hub and world cast a shared history that does not revolve around the player.
 
-### 5. تطبيقها في الإنتاج
-أنشئ مورداً `BossBrief` في **Godot** يحوي حقل `demand` نصياً ومصفوفة هجمات، ولكل هجوم حقل `why`. أضف سكربت أداة صغيراً (`@tool`) يطبع تحذيراً عندما يكون `why` فارغاً. ابنِ النموذج الأول بمكعبات رمادية وعقد `ColorRect` لمناطق الضرر، واختبر الشعور مع لاعبَين قبل رسم أي إطار. اسألهما سؤالاً واحداً: «كيف شعرت؟»، وقارن الجواب بحقل `demand`.
+### 1. Human core
+You walk into the hub and the cook and the guard are laughing. They stop when you come closer. Arriving late is the cheapest way to convince a player that the world is larger than they are. Most casts are a wheel with the hero in the middle, and the illusion breaks when people who have shared a room for years do not know each other's names.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الوثيقة الجميلة قد تنتج معركة سيئة. إذا كان الطلب «يشعر بالعجز» وترجمته حرفياً إلى هجمات لا تُصدّ، فالنتيجة لعبة غير عادلة لها تبرير أدبي. الطلب يحدد الاتجاه، والعدالة شرط فوقه. ولا تفرض هذا المسار على كل عدو متوسط، فبعضهم مطلوب منه أن يكون عائقاً ممتعاً فحسب.
+### 2. In practice
+- **Draw threads before lines:** connect each character to at least two others besides the hero. For a cast of six, start with eight threads, half of them with friction (a debt, jealousy, a secret).
+- **Triangle, not a pair:** add a third party to each important relationship. Two people who fell out are a fact. With a mutual friend carrying messages between them, the story keeps going.
+- **Three angles on the event:** each party tells the old incident with something missing. Never collect the versions in one place.
+- **Meetings without the hero:** a short scene of 3 to 5 lines between two characters that continues whether the player stops or walks on.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يحتوي ملف الزعيم على جملة طلب شعورية واحدة، ويمكن ربط ثلاثة من هجماته وشكل ساحته بها دون تكلّف؟
-> **شرط الرفض:** يمكن تبديل اسم الزعيم وقصته بزعيم آخر في اللعبة مع بقاء قائمة الهجمات والساحة منطقية كما هي.
+### 3. Dead vs alive
+- **Dead:** the guard: "Khaled the cook and I were friends before the war, but he left me." The cook: "Sara the guard and I were friends before the war, but I left her." The two never look at each other.
+- **Alive:** the cook fills a plate. "Take her this. Say it's from the kitchen, not from me." The guard sniffs it. "Too much cumin. That's him." She eats all of it with her back to the kitchen.
 
----
+### 4. In real games
+- *Hades*: Achilles works in the House, Patroclus sits alone in Elysium, and each speaks of the other carefully. You carry messages in a love story that is not yours. The team's GDC talk centers on bringing this large cast to life with distinct voices ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)), and Kasavin tells ScreenHub that he focused the writing on the characters themselves ([Greg Kasavin Breaks Down Supergiant's Narrative Approach](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/)).
+- *Hollow Knight*: Iselda runs the map shop in Dirtmouth and talks like a wife tired of a husband who disappears into tunnels. The mapmaker you kept meeting in the depths turns out to be him.
 
-## 20. شبكة العلاقات المثلّثة بين الشخصيات بمعزل عن البطل (Triangulated Cast Relationships Independent of Hero)
+### 5. In production
+Start with a table whose rows and columns are the characters' names, one sentence per cell: what does this one think of that one? Empty cells show isolation at once. In Godot, write two-person scenes as a `HubScene` resource with the participants' names and an appearance condition. One coordinator picks a scene each time the hero returns and places the pair at nearby `Marker2D` nodes. Twelve short scenes are enough for a ten-hour game.
 
-### 1. الجوهر البشري
-تدخل المقرّ فتجد الطبّاخ والحارسة يضحكان، ثم يسكتان عندما تقترب. لم تفُتك مهمة ولا معلومة، وفاتك شيء بينهما. هذا الشعور الخفيف بأنك وصلت متأخراً هو أرخص وسيلة لإقناع اللاعب بأن العالم أكبر منه. معظم الألعاب ترسم الطاقم كعجلة: البطل في المركز، وكل شخصية خيط يصل إليه وحده. ينكشف الوهم حين يلاحظ اللاعب أن هؤلاء يعيشون في غرفة واحدة منذ سنوات ولا يعرف أحدهم اسم الآخر.
+### 6. Limits
+Feuds between people the player has not met turn the network into a family tree to memorize. Do not mention an absent character before the player has seen their face or their trace. The second danger is a cast more fun than the main plot.
 
-### 2. التنفيذ العملي
-- **خريطة خيوط قبل السطور:** ارسم الشخصيات نقاطاً، ثم صِل كل واحدة باثنتين غير البطل على الأقل. لطاقم من ستة ابدأ بثمانية خيوط، ونصفها فيه احتكاك (دين، غيرة، سرّ).
-- **مثلث لا زوج:** أضف طرفاً ثالثاً لكل علاقة مهمة. اثنان متخاصمان معلومة، واثنان متخاصمان وصديق مشترك يحمل الرسائل بينهما قصة مستمرة.
-- **ثلاث زوايا للحدث:** دع كل طرف يروي الواقعة القديمة برواية ناقصة، ولا تجمعها في مكان واحد أبداً.
-- **التقاء بلا بطل:** ضع مشهداً قصيراً من 3 إلى 5 أسطر يدور بين شخصيتين ويستمر سواء توقف اللاعب أم مشى.
+### 7. Taste test
+> **Ask:** Pick two secondary hub characters at random. Does a line or action in the files show what one thinks of the other without mentioning the hero?
+>
+> **Reject if:** every conversation in the hub is addressed to the hero, or the characters agree on one identical version of their shared past.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** الحارسة: «أنا وخالد الطبّاخ كنا صديقين قبل الحرب، لكنه تركني.» الطبّاخ: «أنا وسارة الحارسة كنا صديقين قبل الحرب، لكني تركتها.» روايتان متطابقتان موجّهتان إلى البطل، ولا يتبادل الاثنان نظرة طوال اللعبة.
-- **حيّ ✅ (ذائقة بشرية):** الطبّاخ يغرف صحناً ويقول لك: «ودّه لها. قول من المطبخ، لا تقول مني.» (*Take her this. Say it's from the kitchen, not from me.*). الحارسة تشمّ الصحن: «كمّون زيادة. هذا هو.» وتأكله كاملاً وظهرها للمطبخ.
+## 21. Bring one rival back to measure the player
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** قصة *Achilles* و*Patroclus* سابقة لك بزمن طويل. الأول يعمل في البيت، والثاني يجلس وحيداً في *Elysium*، وكل واحد منهما يتكلم عن الآخر بحذر. دورك ناقل كلام في حكاية حب لا تخصّك. وتركّز محاضرة الفريق في GDC على إحياء هذا الطاقم الكبير بأصوات متمايزة ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth))، ويقول *Kasavin* في حوار ScreenHub إنه ركّز الكتابة على الشخصيات نفسها ([Greg Kasavin Breaks Down Supergiant's Narrative Approach](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/)).
-- **Hollow Knight:** *Iselda* تدير دكان الخرائط في *Dirtmouth* وتتحدث بنبرة زوجة تعبت من زوج يختفي في الأنفاق. تكتشف أن راسم الخرائط الذي كنت تقابله في الأعماق هو زوجها، فيصير للرجل بيت وعتاب ينتظره.
+**Use when:** you are designing a recurring rival who raises the player's skill and earns respect through combat.
 
-### 5. تطبيقها في الإنتاج
-ابدأ بجدول بيانات صفوفه وأعمدته أسماء الشخصيات، وفي كل خانة جملة واحدة: ماذا يظن هذا بذاك؟ الخانات الفارغة تظهر لك العزلة فوراً. في **Godot** اكتب المشاهد الثنائية كمورد `HubScene` فيه اسما المشاركين وشرط الظهور، ومُنسّق واحد يختار مشهداً واحداً كلما عاد البطل إلى المقرّ، ويضع الشخصيتين عند عقد `Marker2D` متقاربة. اثنا عشر مشهداً قصيراً تكفي لعبة من عشر ساعات.
+### 1. Human core
+She beat you in twenty seconds the first time, then left without finishing you. Five hours later she returns with the same stance and the same cry, and you see a gap between two of her strikes. It was always there. Your eye changed. A recurring rival is a fixed ruler for growth, which no XP bar provides.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا غرق اللاعب في عداوات أسماء لم يقابل أصحابها بعد، ستبدو الشبكة شجرة عائلة للحفظ. قاعدة عملية: لا تذكر شخصية غائبة قبل أن يرى اللاعب وجهها أو أثرها. الخطر الثاني أن تصبح حكايات الطاقم أمتع من مسار البطل نفسه، فيمشي في الحبكة الرئيسية وهو ينتظر العودة إلى النميمة.
+### 2. In practice
+- **Three meetings:** start at 15%, 50%, and 85% of the game. The first is usually lost without penalty, the second is even, the third asks for everything you learned.
+- **A core that never changes:** keep three attacks with exactly the same timing in every meeting, and add two new ones each time. The constant part shows improvement.
+- **One lesson per duel:** choose the skill it tests (distance, then parrying, then patience), and open the big damage windows only to players who use it.
+- **Respect in behavior:** she stops turning her back on you, waits until you draw, leaves an entrance open. Seven words or fewer at the end of each meeting.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** اختر شخصيتين ثانويتين عشوائياً من المقرّ: هل يوجد في الملفات سطر أو تصرف يكشف رأي إحداهما في الأخرى ولا يذكر البطل؟
-> **شرط الرفض:** كل الحوارات في المقرّ موجّهة إلى البطل وحده، أو تتفق الشخصيات على رواية واحدة متطابقة لماضيها المشترك.
+### 3. Dead vs alive
+- **Dead:** after the second win the rival kneels. "You have proven yourself worthy! All this time I was teaching you courage and perseverance, and I'm proud of you." Then she hands over a key.
+- **Alive:** after the same win she touches a new tear in her cloak and looks at it. "That one never used to reach me." She leaps to the ledge, stands there half a second longer than last time, and leaves the door open behind her.
 
----
+### 4. In real games
+- *Hollow Knight*: Hornet stops you in Greenpath, after which you get the dash cloak, then tests you again at the kingdom's edge, faster and with more tricks. One analysis ties the pleasure of the game's combat to reading cues and positioning more than to complex inputs ([The Hypnotizing Simplicity of Hollow Knight's Combat](https://medium.com/@roryhoeschen/the-hypnotizing-simplicity-of-hollow-knights-combat-a60f820fd433)).
+- *Hades*: Greg Kasavin describes imagining a roguelike with a connected story where bosses remember each encounter, and who won this time and last time counts. In Tartarus, three sisters take turns waiting for you after repeated wins ([Roguelikes and Narrative Design with Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)).
 
-## 21. الغريم المعلّم الذي يختبر جدارتك بالقتال لا بالوعظ (Rival-Mentor Archetype Testing Worth Through Combat)
+### 5. In production
+Build the rival in Godot as a base scene, `rival_base.tscn`, with the three constant attacks, then derive two inherited scenes that add only what is new. Save `rival_wins`, `rival_losses`, and the last attack that hit you, and pick the opening line from them. Write a test that compares the three wind-up lengths across the scenes and fails on any difference, so a late balance change cannot break the core.
 
-### 1. الجوهر البشري
-هزمتك في اللقاء الأول خلال عشرين ثانية، ثم رحلت دون أن تُجهز عليك. بعد خمس ساعات تعود، بنفس الوقفة ونفس الصيحة، لكنك هذه المرة ترى فراغاً بين ضربتيها لم يكن موجوداً. هو كان موجوداً طبعاً، وعينك هي التي تغيّرت. الغريم المتكرر يمنح اللاعب مسطرة ثابتة يقيس عليها نموّه، وهذا إحساس لا يقدّمه شريط خبرة. والاحترام الذي ينشأ بهذه الطريقة صلب، لأن أحداً لم يمدحك؛ هي فقط بدأت تقاتلك بجدية أكبر.
+### 6. Limits
+Never let the player beat her fairly and then watch a cutscene where the hero kneels. Prepare one ending for a win and one for a loss, or have her withdraw at 30% health. Four appearances at most. A permanent rival becomes a receptionist.
 
-### 2. التنفيذ العملي
-- **ثلاثة لقاءات موزّعة:** ابدأ بها عند 15% و50% و85% من طول اللعبة. الأول يُخسر غالباً دون عقوبة، والثاني متكافئ، والثالث يطلب كل ما تعلّمته.
-- **نواة لا تتغير:** احتفظ بثلاث هجمات بتوقيت مطابق تماماً في كل اللقاءات، وأضف في كل مرة هجومين جديدين. الثابت هو ما يكشف للاعب أنه تحسّن.
-- **درس واحد لكل مبارزة:** حدّد المهارة التي تختبرها (المسافة، ثم الصدّ، ثم الصبر)، واجعل فتحات الضرر الكبيرة لا تظهر إلا لمن يستعملها.
-- **احترام يُرى في السلوك:** تتوقف عن إدارة ظهرها لك، تنتظر حتى تشهر سلاحك، تترك لك مدخلاً مفتوحاً. اكتفِ بسبع كلمات أو أقل في نهاية كل لقاء.
+### 7. Taste test
+> **Ask:** Do recordings of the first and last meeting share at least two attacks with the same timing, and show one visible change in how she treats the hero outside the strikes?
+>
+> **Reject if:** her respect arrives only through a speech of praise, or a cutscene cancels the result of a fight the player won.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بعد الفوز الثاني تجثو الغريمة: «لقد أثبتّ أنك جدير حقاً! علّمتك طوال هذا الوقت أهمية الشجاعة والمثابرة، وأنا فخورة بك.» ثم تعطيك مفتاحاً.
-- **حيّ ✅ (ذائقة بشرية):** بعد الفوز نفسه تلمس شقاً جديداً في عباءتها وتنظر إليه: «…هذي ما كانت توصلني.» (*That one never used to reach me.*). تقفز إلى الحافة، وتقف نصف ثانية أطول من اللقاء السابق، وتترك الباب خلفها مفتوحاً.
+## 22. Mark bodies with what happened to them
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** تعترضك *Hornet* في *Greenpath*، وبعدها تحصل على عباءة الاندفاع، ثم تختبرك ثانيةً على حافة المملكة بنسخة أسرع وأوسع حيلاً. اللغة القتالية واحدة في اللقاءين، والمطلوب منك قراءة أدق. ويربط تحليل قتال اللعبة متعته بقراءة إشارات الخصم والتموضع أكثر من تعقيد الأزرار ([The Hypnotizing Simplicity of Hollow Knight's Combat](https://medium.com/@roryhoeschen/the-hypnotizing-simplicity-of-hollow-knights-combat-a60f820fd433)).
-- **Hades:** يصف *Greg Kasavin* تصوّره لروقلايك متصل السرد يتذكر فيه الزعماء كل مواجهة، ويُحسب فيه من فاز هذه المرة ومن فاز قبلها. ترى الفكرة في حارسات *Tartarus*، إذ تتناوب الأخوات الثلاث على انتظارك بعد أن تتكرر انتصاراتك ([Roguelikes and Narrative Design with Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)).
+**Use when:** you want chapters, corruption, and fatigue to show on the bodies of characters and bosses.
 
-### 5. تطبيقها في الإنتاج
-ابنِ الغريمة في **Godot** كمشهد أساس `rival_base.tscn` فيه الهجمات الثلاث الثابتة، ثم اشتق منه مشهدين موروثين (*Inherited Scenes*) يضيفان الجديد فقط. احفظ `rival_wins` و`rival_losses` وآخر هجوم أصابك، واختر جملة الافتتاح منها. لمراقبة وعد «النواة الثابتة»، اكتب اختباراً يقارن أطوال حركات التحضير الثلاث بين المشاهد ويفشل عند أي فرق. بهذا لا يفسدها تعديل توازن متأخر.
+### 1. Human core
+Compare your hero at minute ten with your hero after twenty hours. If they match, the game says nothing happened, whatever the dialogue claims. People read bodies before words: a lowered shoulder, a scratch that healed wrong, a patch in another color. In a roguelite the body returns whole after each death, so a lasting mark is a strong statement.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-أشهر فشل هنا أن تهزم الغريمة بجدارة ثم يعرض المشهد التالي بطلك راكعاً وهي منتصرة. اللاعب لن يغفر سرقة فوزه. جهّز نهاية للفوز ونهاية للخسارة، أو أوقف القتال عند 30% من صحتها بانسحابها هي. ولا تجعلها تظهر أكثر من أربع مرات، لأن الغريم الدائم يتحول إلى موظف استقبال.
+### 2. In practice
+- **Five marks:** choose five major events, each with one permanent mark on body or costume. More dissolves into noise at gameplay size.
+- **Visible area:** place marks on the top quarter of the silhouette or on the weapon, with at least 25% brightness contrast to the surroundings.
+- **Others wear down too:** change at least three secondary characters over three stages. Players notice a body they see every two hours more than one that is always on screen.
+- **Movement changes with the shape:** an injured arm draws the sword more slowly in the idle only. Leave the combat frames alone.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند مقارنة تسجيل اللقاء الأول بالأخير، هل نجد هجومين على الأقل بالتوقيت نفسه، وتغيّراً مرئياً واحداً في طريقة معاملتها للبطل خارج الضربات؟
-> **شرط الرفض:** لا يصل احترامها إلا عبر خطاب مديح، أو يلغي مشهد سينمائي نتيجة قتال ربحه اللاعب.
+### 3. Dead vs alive
+- **Dead:** in chapter three the mine worker has the same sprite and says, "The corruption is changing me... I feel like I'm losing myself." Nothing on her body agrees.
+- **Alive:** on the first visit she sings and strikes the rock in a steady rhythm. On the second her fingers are wrapped and she misses one strike in five. On the third she is hitting the wrong wall, and two words are missing from the song.
 
----
+### 4. In real games
+- *Hollow Knight*: Myla sings at the entrance to the mines. As you progress her eyes and speech change, until you find her infected and raising her pickaxe at you. No scene announces her fall.
+- *Nine Sols*: Yi is betrayed and nearly killed, then wakes centuries later with a body that carries the price. The team tells Xbox Wire that its art drew on Japanese cyberpunk classics such as *Akira* and *Ghost in the Shell* ([How We Brought a Taopunk World to Life](https://news.xbox.com/en-us/2024/09/27/nine-sols-how-we-brought-a-taopunk-world-to-life/)).
+- *Blasphemous*: your death leaves guilt that cuts off part of the Fervour bar until you go back for it, so the scar shows on the interface. An Epic store article covers the cultural influences behind the second game ([Cultural Influences Behind Blasphemous 2](https://store.epicgames.com/news/how-language-barriers-and-cultural-influences-led-to-the-creation-of-blasphemous-2)).
 
-## 22. الندوب والتآكل الجسدي كسجل بصري للرحلة (Visual Scarring, Decay & Transformation Over Time)
+### 5. In production
+Make scars separate transparent layers: each is a `Sprite2D` child of the body that follows the current frame through the `frame_changed` signal of `AnimatedSprite2D`, switched on by a `scars` array in the save file. For 3D characters, paint a damage mask with Vertex Paint in Blender and drive one shader value with `set_shader_parameter`. Five marks then need no redraw of the animation set.
 
-### 1. الجوهر البشري
-قارن صورة بطلك في الدقيقة العاشرة بصورته بعد عشرين ساعة. إذا تطابقتا فاللعبة تقول إن شيئاً لم يحدث، مهما قال الحوار. الناس يقرؤون الأجساد قبل الكلام: الكتف المائل، الخدش الذي التأم خطأً، الثوب الذي رُقّع بقماش من لون آخر. وفي الأكشن روقلايت حيث يعود الجسد سليماً بعد كل موت، يصبح الأثر الذي لا يزول تصريحاً قوياً. يعرف اللاعب أين كسبه، وقد لا يعرف أحد غيره، فيحمله كما يحمل ندبة حقيقية في ركبته.
+### 6. Limits
+Some players hate losing a look they love, above all if they paid for an outfit and blood now covers it. Offer an option to hide marks outside cutscenes. Do not use disfigurement as an automatic sign of evil. Heavy damage also blurs friend and foe when both share the infection color.
 
-### 2. التنفيذ العملي
-- **سجل من خمس علامات:** اختر خمسة أحداث كبرى، ولكل حدث علامة دائمة واحدة على الجسد أو الزي. أكثر من ذلك يذوب في الضجيج عند حجم اللعب.
-- **العلامة في منطقة مرئية:** ضعها على الربع العلوي من السلويت أو على السلاح، وبتباين إضاءة لا يقل عن 25% عن محيطها.
-- **التآكل يصيب غيرك أيضاً:** غيّر ثلاث شخصيات ثانوية على الأقل على ثلاث مراحل. يلاحظ اللاعب جسداً يراه كل ساعتين أكثر من جسد أمام عينه طوال الوقت.
-- **الحركة تتغير مع الشكل:** ذراع مصابة تعني سحب سيف أبطأ في حركة السكون فقط. لا تمسّ إطارات القتال.
+### 7. Taste test
+> **Ask:** Given three undated shots of one character from the start, middle, and end, can a tester order them from the body alone?
+>
+> **Reject if:** the three shots match, or the marks appear in a cutscene and vanish when control returns.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عاملة المنجم في الفصل الثالث لها الرسم نفسه، وتقول: «الفساد يغيّرني… أشعر بأنني أفقد نفسي». لا شيء على جسدها يؤيد كلامها.
-- **حيّ ✅ (ذائقة بشرية):** العاملة نفسها: في الزيارة الأولى تغني وتضرب الصخر بإيقاع منتظم. في الثانية أصابعها ملفوفة وتفوتها ضربة من كل خمس. في الثالثة تضرب الجدار الخطأ، واللحن هو هو لكن كلمتين منه سقطتا.
+## 23. Decide whom your sarcastic hero never mocks
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** تقابل *Myla* وهي تغني عند مدخل المناجم، ومع تقدمك تتبدل عيناها وكلامها إلى أن تجدها مصابة بالعدوى وترفع معولها عليك. لا يوجد مشهد يعلن سقوطها، وزياراتك وحدها هي التي شهدت المراحل.
-- **Nine Sols:** يبدأ البطل *Yi* بخيانة تكاد تقتله ثم يستيقظ بعد قرون، وجسده يحمل ثمن ذلك. ويروي الفريق على Xbox Wire أنه استلهم رسمه من كلاسيكيات السايبربنك اليابانية مثل *Akira* و*Ghost in the Shell* ([How We Brought a Taopunk World to Life](https://news.xbox.com/en-us/2024/09/27/nine-sols-how-we-brought-a-taopunk-world-to-life/)).
-- **Blasphemous:** يترك موتك ذنباً يقتطع جزءاً من شريط *Fervour* إلى أن تعود وتسترده، فتظهر الندبة على الواجهة نفسها. ولمن يريد جذور هذا الخيال، يتناول مقال متجر Epic المؤثرات الثقافية وراء الجزء الثاني ([Cultural Influences Behind Blasphemous 2](https://store.epicgames.com/news/how-language-barriers-and-cultural-influences-led-to-the-creation-of-blasphemous-2)).
+**Use when:** you are writing a sarcastic, rebellious hero who must not turn cold and irritating.
 
-### 5. تطبيقها في الإنتاج
-اجعل الندوب طبقات شفافة منفصلة: كل علامة `Sprite2D` ابن لعقدة الجسم، يتبع الإطار الحالي عبر إشارة `frame_changed` من `AnimatedSprite2D`. تُفعَّل الطبقة من مصفوفة `scars` محفوظة في ملف التقدم. في الشخصيات ثلاثية الأبعاد ارسم قناع التلف بـ *Vertex Paint* في **Blender**، ثم حرّك قيمة واحدة في الـ Shader بـ `set_shader_parameter`. بهذا تضيف خمس علامات دون إعادة رسم مجموعة الحركات كلها.
+### 1. Human core
+Sarcasm is the weapon of people without power. A teenager who answers a tyrannical father with a joke makes us smile. The same joke aimed at a sick grandmother makes us recoil. Over thirty hours, a hero who mocks everything becomes tiring company. The player has to know exactly for whom this hero lowers their voice.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يكره بعض اللاعبين فقدان الشكل الذي أحبوه، خصوصاً إذا دفعوا ثمن زي ثم غطّته الدماء. اترك خياراً لإخفاء العلامات خارج المشاهد. وتجنّب استخدام التشوه كإشارة تلقائية إلى الشر؛ الندبة تاريخ، وصاحبها قد يكون ألطف من في المقرّ. كذلك يخلط التلف الزائد بين الأصدقاء والأعداء حين يشترك الطرفان في لون العدوى.
+### 2. In practice
+- **Direction map:** sort the cast into three boxes: mocked freely (people with authority), teased (friends), never mocked. The last box holds at least two people.
+- **A countable ratio:** start with one sincere line for every four sarcastic ones, and make it shorter than their average line.
+- **Loyalty before confession:** they do the kind thing first, then cover it with a joke. They paid a friend's debt and said they lost a bet.
+- **The joke sometimes costs:** once per chapter the sarcasm hits someone who does not deserve it, and they repair the damage with an act.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا رتّبنا ثلاث لقطات للشخصية نفسها من بداية اللعبة ومنتصفها ونهايتها بلا تواريخ، هل يستطيع الفاحص وضعها في ترتيبها الصحيح من الجسد وحده؟
-> **شرط الرفض:** تتطابق اللقطات الثلاث، أو تظهر العلامات في مشهد سينمائي ثم تختفي عند عودة التحكم.
+### 3. Dead vs alive
+- **Dead:** an old guard says he will never see his home again. The hero: "Wow, drama! Anyone bring popcorn?" The boss and the cat got the same line.
+- **Alive:** a minute ago he told the king of the dead, "Your chair's taller than your job." With the old guard he goes quiet, then asks, "Where was the house, exactly?" He listens to the whole description. On his way out he is himself again: "Street that narrow? You must have fought over parking." The old man laughs for the first time.
 
----
+### 4. In real games
+- *Hades*: Zagreus corrects and grumbles at the old narrator's grand account of his fate, then is polite and attentive with his teacher Achilles. The GDC talk summary describes how Greg Kasavin and Darren Korb worked together to find this cast's distinct voices ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)).
+- *Dead Cells*: the hero comments with dry sarcasm on corpses and letters in side rooms of a dead kingdom. The art team explains that the intent was to combine despair and the remains of fallen glory with a lighter tone, a colorful character, and touches of humor, in a game that does not take itself too seriously ([Giving Back Colors to Cryptic Worlds](https://www.gamedeveloper.com/production/art-design-deep-dive-giving-back-colors-to-cryptic-worlds-in-i-dead-cells-i-)).
 
-## 23. توازن التمرد الساخر مع الدفء والوفاء الحقيقي (Charming Irreverence Grounded in Genuine Empathy)
+### 5. In production
+Give each of the hero's lines two tags: `tone` (sarcastic, warm, neutral) and `target`. A short Python script counts the ratios per character and prints any sarcastic line aimed at the protected box. Record the warm lines in a separate voice session so the wink does not leak into them. In Godot, reveal the sincere line a little more slowly by slowing the change of `visible_ratio` in `RichTextLabel`.
 
-### 1. الجوهر البشري
-السخرية سلاح يحمله من لا يملك سلطة. حين يردّ المراهق على أبيه المتجبّر بنكتة نبتسم، وحين يردّ بها على جدّته المريضة ننفر منه. الشخصية هي ذاتها والنكتة هي ذاتها، والاتجاه هو الذي تغيّر. البطل الوقح في لعبة أكشن سيرافق اللاعب ثلاثين ساعة، ولو سخر من كل شيء لصار جلوسك معه مرهقاً، لأنك ستتوقع أن يسخر من اهتمامك باللعبة أيضاً. ما يحميه أن يعرف اللاعب بالضبط أمام من يخفض صوته.
+### 6. Limits
+In localization, English sarcasm translated literally into Arabic becomes a heavy insult or a joke nobody gets. Rewrite the joke from its situation. A joke during a dangerous wind-up steals attention from the hit. If the whole cast is equally sarcastic, your hero is lost among them.
 
-### 2. التنفيذ العملي
-- **خريطة الاتجاه:** قسّم الطاقم إلى ثلاث خانات: من يسخر منه بلا تحفظ (أصحاب السلطة)، من يمازحه (الأصدقاء)، من لا يسخر منه أبداً. الخانة الأخيرة فيها شخصان على الأقل.
-- **نسبة قابلة للعد:** ابدأ بسطر صادق واحد مقابل كل أربعة ساخرة، واجعل الصادق أقصر من متوسط سطوره.
-- **الوفاء يسبق الاعتراف:** يفعل الشيء الطيب أولاً ثم يغطيه بنكتة. دفع دين صديقه، ثم قال إنه خسر الرهان.
-- **النكتة تكلّفه أحياناً:** مرة كل فصل تصيب سخريته شخصاً لا يستحقها، ويضطر إلى إصلاح ما أفسده بفعل.
+### 7. Taste test
+> **Ask:** Can you name from the text two people the hero never mocks, and one act that helped someone without asking for thanks?
+>
+> **Reject if:** the hero uses the same sarcastic tone with the oppressor and the victim, or a joke lands within three lines of a painful moment and cancels it.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يخبره الحارس العجوز أنه لن يرى بيته ثانية، فيجيب البطل: «واو، دراما! حد جاب فشار؟». السطر نفسه قاله أمام الزعيم وأمام القطة.
-- **حيّ ✅ (ذائقة بشرية):** قبل دقيقة كان يقول لملك الموتى: «كرسيك أعلى من شغلك.» (*Your chair's taller than your job.*). والآن أمام الحارس العجوز يسكت، ثم: «وين كان البيت بالضبط؟» يسمع الوصف كاملاً. في خروجه يعود إلى عادته: «شارع بهالضيق؟ أكيد تهاوشتوا على المواقف.» فيضحك العجوز أول مرة.
+## 24. Give enemies something to do before they notice you
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** يردّ *Zagreus* على صوت الراوي العجوز الذي يصف مصيره بفخامة، ويصحّح له أو يتذمر منه، ثم تراه مع معلّمه *Achilles* مهذباً ومصغياً. نبرتان في الجولة ذاتها، والفرق بينهما يعرّفك بقيمه. ويصف ملخص محاضرة GDC كيف عمل *Greg Kasavin* و*Darren Korb* معاً لإيجاد الأصوات المتفردة لهذا الطاقم ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)).
-- **Dead Cells:** يعلّق البطل على ما يجده في الغرف الجانبية من جثث ورسائل بسخرية جافة وسط مملكة ميتة. ويشرح فريق الفن أن النية كانت جمع اليأس وبقايا المجد الساقط مع نبرة أخف وشخصية ملوّنة ولمسات من الفكاهة، أي لعبة لا تأخذ نفسها بجدية مفرطة ([Giving Back Colors to Cryptic Worlds](https://www.gamedeveloper.com/production/art-design-deep-dive-giving-back-colors-to-cryptic-worlds-in-i-dead-cells-i-)).
+**Use when:** you are programming idle and patrol states for ordinary enemies who have not seen the hero.
 
-### 5. تطبيقها في الإنتاج
-في ملف الحوار أضف لكل سطر من سطور البطل وسمين: `tone` (ساخر، دافئ، محايد) و`target`. ثم اكتب سكربت Python قصيراً يعدّ النسب لكل شخصية ويطبع أي سطر ساخر موجّه إلى الخانة المحمية. في التسجيل الصوتي خصّص جلسة منفصلة للسطور الدافئة، ولا تخلطها مع الساخرة، حتى لا تتسرب نبرة الغمز إليها. وفي **Godot** أطِل ظهور السطر الصادق قليلاً عبر إبطاء تغيّر `visible_ratio` في `RichTextLabel`.
+### 1. Human core
+You open the door quietly and see two guards sharing a piece of bread. You have two seconds before they notice. In that time the place gets a daily routine and the attack becomes a choice. An enemy in the middle of the room facing the door has been waiting since the game was installed.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-هناك فشل يحدث في التوطين: السخرية الإنجليزية المترجمة حرفياً تصير إهانة ثقيلة بالعربية، أو نكتة لا يفهمها أحد. أعد كتابة المزحة من موقفها. والفشل الثاني زمني، فالنكتة أثناء حركة تحضير خطيرة تسرق انتباه اللاعب من الضربة القادمة. وإذا صار كل أفراد الطاقم ساخرين بالدرجة نفسها فقد فقدت بطلك وسطهم.
+### 2. In practice
+- **One activity per type:** every ordinary enemy does something that fits its job: sweeps, counts, prays, scratches its armor, fears a mouse. Start with a 3–6 second loop with an irregular pause.
+- **Viewing window:** tune sight distance so the player sees the enemy at least 1.5 seconds before it sees them, on the first appearance of each type.
+- **Notice moment:** leave 350–500ms between noticing and attacking for a surprise that follows the activity. The sweeper drops the broom. The one praying closes the book first.
+- **Differences in the group:** in every room with four enemies, one behaves differently: asleep, late, or running away.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمكن أن نسمّي من النص شخصين لا يسخر منهما البطل أبداً، وفعلاً واحداً خدم به غيره دون أن يطلب شكراً؟
-> **شرط الرفض:** يستعمل البطل النبرة الساخرة نفسها أمام الظالم والضحية، أو تأتي النكتة خلال ثلاثة أسطر من لحظة ألم وتلغيها.
+### 3. Dead vs alive
+- **Dead:** three evenly spaced soldiers play the same breathing loop on the same frame. At 200 pixels red exclamation marks appear over all three, and they run together.
+- **Alive:** two of the soldiers lean over a game board drawn in charcoal, and the third watches, bored, hand on his cheek. He sees you first and slaps a friend's shoulder, too startled to speak. The friend is late because he is trying to hide the board with his foot. That is your first opening.
 
----
+### 4. In real games
+- *Katana ZERO*: enemies are busy with small side conversations that you can interrupt by killing them. Justin Stander tells Rock Paper Shotgun that these short scenes let him write more absurdly and in more detail, because anyone who does not want to hear them can rush in and fight ([How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes)).
+- *Hollow Knight*: in Crystal Peak, infected miners still strike the crystal with their pickaxes, as if the job outlived its owners. Their movement answers part of the question of what happened here, which one blog post says the game raises from its start ([Hollow Knight, Metroidvanias, and Storytelling (Mechanics of Magic)](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/)).
 
-## 24. منح الأعداء العاديين سلوكاً وحياة قبل لحظة الاشتباك (Expressive Ambient Behavior in Rank-and-File Enemies)
+### 5. In production
+In Godot, add a `ROUTINE` state before `ALERT` in the enemy state machine, reading its animation name from `@export var routine_anim`. Start at a random point with `seek(randf() * current_animation_length)` in `AnimationPlayer` so soldiers do not sync. For sight, use a forward `Area2D` with a `RayCast2D` to check for walls, and spread the alert through the group with a random delay of 0.1 to 0.4 seconds using `get_tree().create_timer()`. One extra animation per type is enough to start.
 
-### 1. الجوهر البشري
-تفتح الباب بهدوء فترى حارسين يتقاسمان قطعة خبز. لديك ثانيتان، والسيف في يدك، ولم يلاحظك أحد. في هاتين الثانيتين يحدث كل شيء: صار للمكان جدول يومي، وصار لدخولك وزن، وصار الهجوم اختياراً. أما العدو الذي يقف في منتصف الغرفة ووجهه للباب، فينتظرك منذ أن ثُبّتت اللعبة على الجهاز. الحياة السابقة للاشتباك قصيرة ورخيصة، ومع ذلك فهي التي تفصل مملكة لها سكان عن ميدان رماية.
+### 6. Limits
+On run forty, two guards who cannot be hit until they finish arguing are a slow door. Make the activity interruptible on any frame. Very lovable enemies in a game that offers only killing create guilt. If the story does not want that, choose neutral activities.
 
-### 2. التنفيذ العملي
-- **فعل واحد لكل نوع:** أعطِ كل عدو عادي نشاطاً يخص مهنته: يكنس، يعدّ، يصلّي، يحكّ درعه، يخاف من الفأر. ابدأ بحلقة من 3–6 ثوانٍ فيها وقفة غير منتظمة.
-- **نافذة مشاهدة:** اضبط مسافة الرؤية بحيث يرى اللاعب العدو قبل أن يراه العدو بـ 1.5 ثانية على الأقل في أول ظهور لكل نوع.
-- **لحظة الانتباه:** بين الملاحظة والهجوم اترك 350–500ms لحركة مفاجأة تتبع النشاط. الكنّاس يوقع مكنسته، والمصلّي يغلق كتابه أولاً.
-- **فروق داخل المجموعة:** في كل غرفة بأربعة أعداء اجعل واحداً يتصرف بشكل مختلف: نائم، متأخر، أو يهرب بدل أن يهاجم.
+### 7. Taste test
+> **Ask:** Freeze the frame before the enemies notice the hero. Can you describe what two of them are doing with a specific verb other than "stands" or "patrols"?
+>
+> **Reject if:** the enemies in a room move in sync frame for frame, or one goes from idle to attack with no surprise in between.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ثلاثة جنود بمسافات متساوية يشغّلون حركة التنفس نفسها وفي الإطار نفسه. عند 200 بكسل تظهر فوقهم علامات تعجب حمراء معاً، ويركضون معاً.
-- **حيّ ✅ (ذائقة بشرية):** الجنود الثلاثة أنفسهم: اثنان منحنيان على لوح لعب مرسوم بالفحم، والثالث يراقب بملل ويده على خدّه. يراك الثالث أولاً، فيضرب كتف زميله ولا يخرج صوته من المفاجأة. زميله يتأخر لأنه يحاول إخفاء اللوح برجله، وهذا التأخير فرصتك الأولى.
+## 25. Let the giant protect something
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Katana ZERO:** تجد أعداء منشغلين بأحاديث جانبية صغيرة، ويمكنك مقاطعتها بقتلهم. يقول *Justin Stander* لموقع Rock Paper Shotgun إن هذه المشاهد القصيرة أتاحت له كتابة أكثر عبثاً وتفصيلاً، لأن من لا يريد سماعها يندفع ويقاتل ([How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes)).
-- **Hollow Knight:** في *Crystal Peak* تجد عمّال المناجم المصابين ما زالوا يضربون البلور بمعاولهم، كأن الوظيفة عاشت أطول من أصحابها. تعرف من حركتهم ماذا كان هذا المكان قبل السقوط، وتجيب جزءاً من سؤال «ماذا حدث هنا؟» الذي تقول تدوينة Mechanics of Magic إن اللعبة تثيره من بدايتها ([Hollow Knight, Metroidvanias, and Storytelling](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/)).
+**Use when:** you are designing monstrous bosses who should cause fear and heartbreak together.
 
-### 5. تطبيقها في الإنتاج
-في **Godot** أضف إلى آلة حالات العدو حالة `ROUTINE` قبل `ALERT`، تقرأ اسم الحركة من متغير `@export var routine_anim`. ابدأ التشغيل من موضع عشوائي بـ `seek(randf() * current_animation_length)` في `AnimationPlayer` حتى لا يتزامن الجنود. للرؤية استعمل `Area2D` أمامية مع `RayCast2D` للتأكد من عدم وجود جدار، ووزّع التنبيه داخل المجموعة بتأخير عشوائي بين 0.1 و0.4 ثانية عبر `get_tree().create_timer()`. حركة إضافية واحدة لكل نوع تكفي كبداية.
+### 1. Human core
+You run from something the size of a building, then notice that it limps, or that it curls around an empty nest when it thinks you have left. The fear stays, and hating it stops being fun. Size helps, because pain in a body that nothing should be able to hurt is unsettling. Let it suffer without begging for tears.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الجولة الأربعون غير الأولى. إذا انتظر اللاعب السريع نهاية مشهد حارسين يتجادلان كي يصبحا قابلين للضرب، فقد وضعت أمامه باباً بطيئاً. اجعل النشاط قابلاً للقطع في أي إطار. وانتبه للنبرة: الأعداء اللطفاء جداً في لعبة لا تملك إلا القتل يولّدون ذنباً لم تخطط له القصة، فإن لم تكن تقصده فاختر أنشطة محايدة.
+### 2. In practice
+- **Who it was before:** keep one healthy part covering 10–15% of the body (an eye, a wing, a hand), drawn with soft lines unlike the rest. Its movement comes before the attack or works against it.
+- **A scene without combat:** at least one area before the fight, let the player watch it from a distance for 5–8 seconds doing something unrelated to them.
+- **Protective behavior:** mark a spot in the arena that it avoids harming. A sharp player will find it and feel bad using it.
+- **A quiet end:** after the last hit, leave 4–6 seconds with no victory music and no numbers, and hold the reward until the player moves.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند تجميد اللقطة قبل أن يلاحظ الأعداء البطل، هل يمكن وصف ما يفعله اثنان منهم بفعل محدد غير «يقف» و«يدور»؟
-> **شرط الرفض:** تتزامن حركات أعداء الغرفة إطاراً بإطار، أو ينتقل العدو من السكون إلى الهجوم بلا رد فعل مفاجأة بينهما.
+### 3. Dead vs alive
+- **Dead:** a tower-sized bird screams, red-eyed, trailing purple smoke. After its defeat a black-and-white flashback plays with a narrator: "Once, it was a lonely bird that no one loved."
+- **Alive:** while fleeing the same bird you pass a nest carefully stacked from bones, with a hollow in the middle that it outgrew years ago. Mid-fight a rock falls toward the nest. The bird stops chasing you and spreads a wing over it, exposing its neck for three full seconds.
 
----
+### 4. In real games
+- *Ori and the Will of the Wisps*: Jeremy Gritton points to the parallel between Shriek and Ku. Both are orphans damaged inside the egg, the first by the absence of light and the second because of it. Ku found a family, and Shriek was rejected even by her own kind. He says most players sympathize with her and may not notice the mirror ([Inverse Interview](https://www.inverse.com/gaming/ori-will-of-the-wisps-interview)).
+- *Blasphemous*: Exposito, a huge blindfolded infant carried by a straw figure of a woman, cries while able to kill you with one hand. The Snouk article asks boss designers how big the boss is next to the player, and what feeling you are preparing them for ([Boss Design ft. Blasphemous](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/)).
 
-## 25. الوحش العملاق الملوّث الذي يجمع الرهبة والشفقة (Tragic Monstrous Dignity in Corrupted Giants)
+### 5. In production
+In Godot, cut the giant into pieces on a `Skeleton2D`. Give the healthy part its own node, animation player, and rhythm. Make the protected spot an `Area2D` that the state machine checks before every ground attack. For scale, lower the `Camera2D` `zoom` by about 20% when it appears, and play low breathing on an `AudioStreamPlayer2D` with a large `max_distance`, so it is heard first.
 
-### 1. الجوهر البشري
-الخوف والشفقة يتزاحمان على المكان نفسه في الصدر، ولهذا يصعب نسيان المخلوق الذي يثيرهما معاً. تهرب من شيء بحجم بناية، ثم تلمح أنه يعرج، أو أنه يلتف حول عش فارغ حين يظن أنك ذهبت. لا يلغي ذلك خوفك، ويفسد عليك متعة الكراهية. الضخامة تساعد هنا، فالألم في جسد صغير متوقع، أما الألم في جسد كان يفترض ألا يؤذيه شيء فيربك اللاعب. وكرامة الوحش أن يتألم دون أن يستجدي منك دمعة.
+### 6. Limits
+Stopping the fight every minute for new proof of sadness is blackmail. Two scenes are enough. If hitting what it loves is the best repeatable strategy, players treat it as an exploit. Allow it once, then change its behavior. If the giant stands for a child or a victim, cut the excess blood from its fall.
 
-### 2. التنفيذ العملي
-- **من كان قبل التلوث:** احتفظ بجزء سليم واحد يشغل 10–15% من الجسد (عين، جناح، يد)، وارسمه بخطوط ناعمة تخالف البقية. حركة هذا الجزء تسبق الهجوم أو تعارضه.
-- **مشهد بلا قتال:** قبل المعركة بمنطقة على الأقل، دع اللاعب يراه من بعيد 5–8 ثوانٍ وهو يفعل شيئاً لا علاقة له بك.
-- **سلوك حماية:** حدّد في الساحة بقعة يتجنب إيذاءها. اللاعب الذكي سيكتشفها ويشعر بثقل استغلالها.
-- **نهاية هادئة:** بعد الضربة الأخيرة اترك 4–6 ثوانٍ بلا موسيقى انتصار ولا أرقام، وأخّر ظهور المكافأة إلى أن يتحرك اللاعب.
+### 7. Taste test
+> **Ask:** Before the monster dies, does it act once, in play, against its own combat interest to protect or remember something?
+>
+> **Reject if:** the player learns of its pain only from text or a flashback after its defeat, or the victory badge and loot fire in the second it falls.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** طائر بحجم برج يصرخ وعيناه حمراوان، ويخرج منه دخان بنفسجي. بعد هزيمته يظهر مشهد استرجاع بالأبيض والأسود مع صوت راوٍ: «كان في الماضي طائراً وحيداً لم يحبه أحد.»
-- **حيّ ✅ (ذائقة بشرية):** الطائر نفسه. أثناء الهروب منه ترى عشاً مرصوصاً بعناية من عظام، في وسطه مكان ضيق لا يتسع له منذ سنوات. في منتصف القتال تسقط صخرة نحو العش، فيترك مطاردتك ويضع جناحه فوقه، ويكشف لك رقبته ثلاث ثوانٍ كاملة.
+## 26. Design the bond before the duo boss
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Ori and the Will of the Wisps:** يلفت *Jeremy Gritton* إلى التشابه بين *Shriek* و*Ku*: كلتاهما يتيمة تضررت داخل بيضتها، الأولى بغياب النور والثانية بسببه. حصلت *Ku* على عائلة تقبلها، ورُفضت *Shriek* حتى من بني جنسها. ويقول إن أغلب اللاعبين يتعاطفون معها وقد لا ينتبهون للمرآة ([Inverse Interview](https://www.inverse.com/gaming/ori-will-of-the-wisps-interview)).
-- **Blasphemous:** الزعيم *Exposito* رضيع هائل معصوب العينين تحمله هيئة امرأة من قش، يبكي وهو قادر على قتلك بيد واحدة. الحجم يقول «اهرب» والبكاء يقول العكس. ومن أسئلة التقديم التي يطرحها مقال Snouk على مصمم الزعيم: كم حجمه مقارنة باللاعب، ولأي شعور تهيّئه؟ ([Boss Design ft. Blasphemous](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/)).
+**Use when:** you are designing a fight against two bosses that shows their relationship in the middle of combat.
 
-### 5. تطبيقها في الإنتاج
-قسّم العملاق في **Godot** إلى قطع على `Skeleton2D` بدل رسم كل إطار، وافصل الجزء السليم بعقدة ومشغّل حركة خاصين به حتى يتحرك بإيقاع آخر. اجعل البقعة المحمية `Area2D` تفحصها آلة الحالات قبل كل هجوم أرضي. لتوصيل الضخامة أبعد `Camera2D` بخفض `zoom` بنحو 20% عند ظهوره، وأضف صوت تنفّس منخفضاً في `AudioStreamPlayer2D` تكبر `max_distance` فيه حتى يُسمع قبل أن يُرى.
+### 1. Human core
+Two old friends carry a wardrobe down the stairs. Nobody counts to three. One leans and the other adjusts his grip. In a duo fight the player intrudes on a bond like that. Then one falls, and the survivor keeps leaving a gap on the left as if the partner were still there.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تتحول الشفقة إلى ابتزاز إذا توقف القتال كل دقيقة لعرض دليل جديد على حزنه. مشهدان يكفيان. ومن أخطاء التنفيذ أن تكون أفضل استراتيجية هي ضرب ما يحبه مراراً، فيحسبها اللاعب حيلة تقنية ويضيع المعنى؛ اسمح بها مرة واحدة ثم غيّر سلوكه. وإن كان العملاق يمثل طفلاً أو ضحية، فاحذف الدم الزائد من لحظة السقوط.
+### 2. In practice
+- **Relationship line:** one line before any attack: "He protects her because he owes her, and she hates being protected." Every shared move serves it.
+- **Attack token:** one attacks while the other prepares or repositions. Start with overlap for no more than 20% of the fight, and raise it to 35% in the last third.
+- **Separate look and rhythm:** a different color, element, and height for each. The Snouk breakdown notes that Esdras's companion uses fire effects, unlike his lightning, and that their separate behaviors make the player prioritize between two rhythms ([Boss Design ft. Blasphemous](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/)).
+- **Two orders of falling:** write a different reaction for each case. Movement and voice change, plus at least one attack.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل توجد لحظة داخل اللعب، قبل موت الوحش، يتخذ فيها قراراً ضد مصلحته القتالية لحماية شيء أو تذكّره؟
-> **شرط الرفض:** لا يعرف اللاعب ألم الوحش إلا من نص أو استرجاع بعد هزيمته، أو تنطلق شارة النصر والغنائم في ثانية سقوطه.
+### 3. Dead vs alive
+- **Dead:** red and blue twins repeat the same three attacks. Red dies, blue glows and shouts, "I will avenge you, brother!" and gets 50% faster.
+- **Alive:** the brother always throws his spear to where his sister is about to jump, and she catches it in the air. She falls first. He throws to the usual place, and the spear sticks in the wall. He looks at it for a full second, then goes on with his bare hands. "...She always caught it."
 
----
+### 4. In real games
+- *Hades*: Theseus gives speeches, boasts, and insults you from behind his shield, while Asterius says little and charges with his body. Long spear and close rush complete each other, like vanity and modesty. The GDC talk summary mentions finding a distinct voice for each character, and here two opposite ones are heard together ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)).
+- *Hollow Knight*: one of the Mantis Lords comes down to duel you first. After she falls, the other two come down together with disciplined, mirrored attacks. Then they bow to you.
 
-## 26. كيمياء الثنائيات القتالية المتناغمة في معارك الزعماء (Synergistic Duo-Boss Character Chemistry)
+### 5. In production
+In Godot, a parent node called `DuoDirector` owns the token and grants it with the signal `turn_granted(who)`. No boss decides to attack alone. Build the shared attack as one animation in the parent's `AnimationPlayer`, with tracks for both nodes, so spear and hand meet on the same frame every time. Design and test each boss solo at 60% of its final difficulty before combining them. Keep call-out lines to two or three words so they survive the noise.
 
-### 1. الجوهر البشري
-راقب صديقين قديمين يحملان خزانة على درج. لا يعدّان «واحد، اثنان، ثلاثة»؛ أحدهما يميل فيعدّل الآخر قبضته من تلقاء نفسه. هذا هو ما تبيعه معركة الثنائي. اللاعب يواجه علاقة عمرها أطول من وجوده، ويجد نفسه طرفاً ثالثاً دخيلاً عليها. ثم تأتي اللحظة المرّة، حين يسقط أحدهما ويقاتل الباقي وهو يترك فراغاً إلى يساره كأن رفيقه ما زال هناك. زعيمان بشريطي صحة ورسمين مختلفين لا يصنعان ثنائياً، والعلاقة تظهر في ما يفعله كل منهما من أجل الآخر.
+### 6. Limits
+The most repeated complaint about these fights is a hit from off screen while you dodge the other boss. Keep both in frame, or give the absent one a clear warning sound from its side. If one is much weaker, everyone kills it first. Give each kill order a different price.
 
-### 2. التنفيذ العملي
-- **جملة العلاقة:** سطر واحد يصفها قبل أي هجوم: «يحميها لأنه مدين لها، وهي تكره أن تُحمى». كل حركة مشتركة تخدم السطر.
-- **رمز الهجوم (*Attack Token*):** واحد يهاجم والثاني يجهّز أو يتموضع. ابدأ بتداخل لا يزيد على 20% من زمن المعركة، وارفعه إلى 35% في الثلث الأخير.
-- **فصل بصري وإيقاعي:** لون وعنصر وارتفاع مختلف لكل منهما. يلاحظ تفكيك Snouk أن رفيقة *Esdras* تستعمل مؤثرات نار تميّزها عن برقه، وأن سلوكيهما منفصلان فيُجبر اللاعب على ترتيب أولوياته بين إيقاعين ([Boss Design ft. Blasphemous](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/)).
-- **ترتيبان للسقوط:** اكتب ردّ فعل مختلفاً لكل حالة، أيهما مات أولاً. تغيّر الحركة والصوت، وهجوم واحد على الأقل.
+### 7. Taste test
+> **Ask:** In a silent recording, does one boss change position or attack at least twice because of the other and not the player?
+>
+> **Reject if:** each boss could run alone in a separate arena with nothing missing from its behavior, or the survivor reacts the same whichever one fell.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** توأمان أحمر وأزرق يكرران القائمة نفسها من ثلاث ضربات. يموت الأحمر فيتوهج الأزرق ويصيح: «سأنتقم لك يا أخي!» وتزيد سرعته 50%.
-- **حيّ ✅ (ذائقة بشرية):** الأخ يرمي رمحه دائماً إلى الجهة التي ستقفز إليها أخته، فتلتقطه في الهواء. تسقط هي أولاً. يرمي الرمح إلى المكان المعتاد، فينغرس في الجدار ولا يلتقطه أحد. يقف ثانية كاملة ينظر إليه، ثم يكمل بيديه: «…كانت تلقطه.» (*…She always caught it.*).
+## 27. Show friendship in small habits, never in slogans
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** يخطب *Theseus* ويتفاخر ويشتمك من خلف درعه، بينما يقتصد *Asterius* في الكلام ويهجم بجسده. الرمح البعيد والاندفاع القريب يكملان بعضهما، وكذلك الغرور والتواضع. ويذكر ملخص محاضرة GDC عن حوار اللعبة العمل على إيجاد صوت متفرد لكل شخصية، وهذه الساحة أوضح مكان لسماع صوتين متضادين معاً ([Breathing Life into Greek Myth](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth)).
-- **Hollow Knight:** تنزل واحدة من *Mantis Lords* لمبارزتك أولاً، وبعد سقوطها تنزل الاثنتان الباقيتان معاً بهجمات متقابلة منضبطة. ثم ينحنين لك، فتدرك أن ما رأيته كان شرف قبيلة واحدة موزعاً على أجساد.
+**Use when:** you are building a cast with varied temperaments and relationships that should feel natural.
 
-### 5. تطبيقها في الإنتاج
-ضع في **Godot** عقدة أم باسم `DuoDirector` تملك الرمز وتمنحه بإشارة `turn_granted(who)`، ولا يقرر أي زعيم الهجوم وحده. الهجوم المشترك يُبنى كحركة واحدة في `AnimationPlayer` تابع للأم وفيه مسارات للعقدتين، حتى يلتقي الرمح باليد في الإطار نفسه كل مرة. صمّم كل زعيم واختبره منفرداً عند 60% من صعوبته النهائية قبل الجمع. واكتب سطور المناداة قصيرة، كلمتين أو ثلاثاً، لأنها تُسمع وسط الضجيج.
+### 1. Human core
+Warmth between people shows in trivial things: who knows that someone does not eat onions, who leaves the chair near the fire for the woman with the bad knee. A cast of different ages and backgrounds only needs room to live these details. When someone announces that our differences are our strength, the player hears the writer. Players who see themselves in a character want them to make mistakes, joke, and get tired like the rest.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-أكثر شكوى متكررة من هذه المعارك هي الضربة القادمة من خارج الشاشة بينما تتفادى الآخر. أبقِ الاثنين داخل إطار الكاميرا، أو أعطِ الغائب صوت تحذير واضحاً من جهته. وإذا كان أحدهما أضعف بكثير، سيقتله الجميع أولاً ولن يرى أحد نصف ما كتبته. وازن بحيث يكون لكل ترتيب قتل ثمن مختلف.
+### 2. In practice
+- **Three layers per character:** what everyone sees, what friends know, what nobody knows. Identity and background live in all three, never only in the first.
+- **Contrast in rhythm:** spread speech habits across the cast: one answers in two words, one interrupts, one starts the sentence twice. Start with five characters, no two with a similar average line length.
+- **Care without comment:** in every chapter one act of help happens in the background, with no mention in dialogue and no notification.
+- **Small daily disagreement:** an argument over salt, music, or guard duty that ends with no lesson learned.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** في تسجيل للمعركة بلا صوت، هل نرى مرتين على الأقل أحد الزعيمين يغيّر موقعه أو هجومه بسبب الآخر لا بسبب اللاعب؟
-> **شرط الرفض:** يمكن تشغيل كل زعيم وحده في ساحة منفصلة دون أن ينقص من سلوكه شيء، أو لا يختلف ردّ الباقي باختلاف من سقط.
+### 3. Dead vs alive
+- **Dead:** around the fire each takes a turn. "We come from different places, but we are one family." "Yes, together we can overcome anything." Everyone smiles at the camera.
+- **Alive:** the same fire. "Who put cinnamon in the lentils?" Silence. "My mother makes it that way." "Your mother's wrong." He holds out his bowl again. "More." Behind them the captain pulls a blanket over the youngest, who is asleep. Nobody looks up.
 
----
+### 4. In real games
+- *Hades*: Thanatos appears in the middle of your run, turns the room into a race for kills, gives you a prize if you beat him, and disappears. His affection is help disguised as competition. Greg Kasavin's ScreenHub interview focuses on characters who notice and care about your small changes, as in real relationships ([Greg Kasavin Breaks Down Supergiant's Narrative Approach](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/)).
+- *Celeste*: on the camping night Theo and Madeline sit by the fire and talk about anxiety, family, and silly photos, with no conclusion. You choose what to ask, or go to sleep. The introduction to a GDC session says it covered weaving story into the world of the levels ([The Level Design of Celeste](https://www.gamedeveloper.com/design/video-the-level-design-of-i-celeste-i-)).
 
-## 27. تنوع الطاقم ودفء الروابط الإنسانية دون خطابة مفتعلة (Organic Cast Richness & Relational Warmth)
+### 5. In production
+Before writing any group scene, fill in a six-line card per character: what they eat, what annoys them, who they sit next to, a word they repeat, something they hid, something they do well. In Godot, build the fire scene with `Marker2D` seats and let a small table choose neighbors by relationship level, so distances shrink over time. Before recording, show the script to a reader from the character's background and act on serious objections.
 
-### 1. الجوهر البشري
-الدفء بين الناس يظهر في أشياء تافهة: من يعرف أن فلاناً لا يأكل البصل، ومن يترك الكرسي القريب من النار لصاحبة الركبة المؤلمة. حين تكتب لعبة طاقماً متنوع الأعمار والخلفيات والأمزجة، يكفيها أن تتركهم يعيشون هذه التفاصيل. أما حين يقف أحدهم ويعلن أن «اختلافنا قوتنا»، فيرتفع حاجز بين اللاعب والمشهد لأنه سمع الكاتب. الناس لا يشرحون سبب صداقتهم وهم داخلها. اللاعب الذي يرى نفسه في شخصية يريد أن يراها تخطئ وتمزح وتتعب مثل غيرها.
+### 6. Limits
+Fifteen characters with three lines each are poorer than five. The opposite failure is a writer so afraid of offending that the character who is different becomes wise, kind, and flawless, a statue nobody befriends. Give them jealousy, a lie, or bad cooking.
 
-### 2. التنفيذ العملي
-- **ثلاث طبقات لكل شخصية:** ما يراه الجميع، ما يعرفه الأصدقاء، ما لا يعرفه أحد. هوية الشخصية وخلفيتها تعيش في الطبقات كلها، ولا تكون الطبقة الأولى الوحيدة.
-- **تباين الإيقاع:** وزّع سرعات الكلام على الطاقم: من يجيب بكلمتين، من يقاطع، من يبدأ الجملة مرتين. ابدأ بخمس شخصيات لا يتشابه متوسط طول السطر عند أي اثنتين منها.
-- **فعل عناية بلا تعليق:** في كل فصل حركة مساعدة واحدة تحدث في الخلفية، ولا تُذكر في الحوار ولا يظهر لها إشعار.
-- **خلاف يومي صغير:** اختلاف حول الملح أو الموسيقى أو الدور في الحراسة، ينتهي دون درس مستفاد.
+### 7. Taste test
+> **Ask:** In a group scene without speaker names, can you tell three characters apart by how they talk, and find one act of care nobody comments on?
+>
+> **Reject if:** a character states the value of friendship or diversity outright, or all of one character's lines are reduced to their origin or identity.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حول النار يقول كل واحد جملته بالدور: «رغم اختلاف أصولنا، نحن عائلة واحدة.» «نعم، معاً نستطيع التغلب على كل شيء.» ثم يبتسم الجميع للكاميرا.
-- **حيّ ✅ (ذائقة بشرية):** النار نفسها. «مين حط القرفة في العدس؟» (*Who put cinnamon in the lentils?*). صمت. «أمي تسويه كذا.» «أمك غلطانة.» يمدّ صحنه للمرة الثانية: «زيدني.» في الخلفية ترفع القائدة بطانية على كتف أصغرهم وهو نائم، ولا يلتفت أحد.
+## 28. Show weight in timing before size
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** يظهر *Thanatos* فجأة وسط جولتك، ويحوّل الغرفة إلى سباق على عدد القتلى، ثم يعطيك جائزة إن غلبته ويختفي. مودّته تصل على شكل مساعدة متنكرة في منافسة. ويركز حوار *Greg Kasavin* مع ScreenHub على شخصيات تلاحظ تغيراتك الصغيرة وتهتم بها كما يحدث في العلاقات الحقيقية ([Greg Kasavin Breaks Down Supergiant's Narrative Approach](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/)).
-- **Celeste:** في ليلة التخييم يجلس *Theo* و*Madeline* قرب النار ويتحدثان عن القلق والعائلة والصور السخيفة بلا ترتيب ولا خاتمة، ويمكنك اختيار ما تسأل عنه أو النوم. ويذكر تقديم جلسة GDC عن اللعبة أنها تناولت غزل عناصر القصة داخل عالم المراحل نفسه ([The Level Design of Celeste](https://www.gamedeveloper.com/design/video-the-level-design-of-i-celeste-i-)).
+**Use when:** you are setting animation frames and wind-up times for a light hero against heavy giants.
 
-### 5. تطبيقها في الإنتاج
-قبل كتابة أي مشهد جماعي، املأ لكل شخصية بطاقة من ستة أسطر: ماذا تأكل، ممّ تتضايق، من تجلس بجانبه، كلمة تكررها، شيء أخفته، شيء تتقنه. في **Godot** اصنع مشهد النار بمقاعد `Marker2D`، ودع جدولاً صغيراً يحدد الجيران حسب مستوى العلاقة، فيرى اللاعب المسافات تتقلص مع الوقت. اعرض النص على قارئ من خلفية الشخصية قبل التسجيل، وعدّل ما يعترض عليه بجدية.
+### 1. Human core
+Triple an enemy's size and let it swing at the hero's speed, and you have a balloon. Keep the size and let it drag its weapon for half a second before lifting, and the player feels the ton in their own shoulder. The pleasure here is being the fly that everyone knows will be crushed, and is not.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-طاقم من خمس عشرة شخصية لكل منها ثلاثة أسطر أفقر من طاقم من خمس. الكثرة هنا تنتج ملصقاً ترويجياً. والفشل المقابل أن يخاف الكاتب من الإساءة فيجعل الشخصية المختلفة حكيمة ولطيفة وبلا عيب، فتصبح تمثالاً لا يصادقه أحد. أعطها غيرة أو كذبة أو طبخاً سيئاً، وحقاً في الخطأ مثل بقية الطاقم.
+### 2. In practice
+- **Three separate times:** at 60 frames per second, start the hero at 1–3 frames of wind-up, a 3-frame strike, and 8 of recovery. The giant gets 35–50 wind-up, 4–6 strike, 40–55 recovery. Both strikes are fast. The difference sits before and after.
+- **The heavy part arrives late:** hips move, the shoulder follows 4 frames later, the weapon 8 frames later. The hero moves all at once.
+- **Effect on the ground:** each giant step shakes the camera by two pixels and raises dust. The hero leaves a trace only when dashing.
+- **Unequal hit-stop:** your hit on armor is 40ms, its hit on you is 120ms.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** في مشهد جماعي بلا أسماء متحدثين، هل يمكن تمييز ثلاث شخصيات من طريقة الكلام، والعثور على فعل عناية واحد لم يعلّق عليه أحد؟
-> **شرط الرفض:** تعلن شخصية قيمة الصداقة أو التنوع بعبارة مباشرة، أو تختزل كل سطور إحدى الشخصيات في أصلها أو هويتها.
+### 3. Dead vs alive
+- **Dead:** a 400-pixel golem raises its fist and strikes within 12 frames, then snaps back to its stance. Its punch sends the hero a short way, as if a cat had pushed them.
+- **Alive:** the golem plants its foot first and the slab cracks. The torso turns, and the fist trails 40 frames behind, then lands within five. The hand sticks in the ground for two pulls while you run up the arm.
 
----
+### 4. In real games
+- *Hollow Knight*: False Knight is a huge suit of armor that slams its club. When it collapses it opens to show the small maggot that carried all that weight. By contrast, one developer says in a comment quoted by 80.lv that most movements are hits with one wind-up frame, then follow-through ([Breakdown: Hollow Knight's Art Style](https://80.lv/articles/breakdown-hollow-knights-art-style)).
+- *Dead Cells*: Thomas Vasseur explains that animations are built pose to pose with as few frames as possible. In-between frames are added before or after key poses, not between them, and effects carry the force. When a weapon needs to be slower, moving the keys on the timeline is enough ([Using a 3D Pipeline for 2D Animation](https://www.gamedeveloper.com/production/art-design-deep-dive-using-a-3d-pipeline-for-2d-animation-in-i-dead-cells-i-)).
 
-## 28. التباين الحركي بين رشاقة البطل وضخامة الخصم المدرّع (Weight-Class Animation Contrast in Combat Encounters)
+### 5. In production
+In Blender, animate the giant with constant-interpolation key poses first, set the timing in the Dope Sheet before any smoothing, then delay the weapon keys behind the torso keys. In Godot, apply hit-stop only to the two fighters: set `speed_scale` to zero in each one's animation player and restore it with a timer. Collect every enemy's wind-up time in one table, and check that the slowest light enemy is faster than the fastest heavy one.
 
-### 1. الجوهر البشري
-الوزن يُقرأ من الزمن قبل الحجم. ضاعف حجم عدو ثلاث مرات واتركه يلوّح بسرعة البطل، وستحصل على بالون. أبقِ حجمه كما هو ودعه يجرّ سلاحه نصف ثانية قبل أن يرفعه، وسيشعر اللاعب بالطنّ في كتفه. متعة هذا النوع من الاشتباك أن تكون الذبابة التي يعرف كل الناس أنها ستُسحق، ثم لا تُسحق. لو كان الطرفان بنفس الثقل لصار القتال حواراً بين نظيرين، أما الفارق الكبير فيحوّل كل تفادٍ ناجح إلى جرأة.
+### 6. Limits
+A giant with a long wind-up and one pattern is a punching bag after two minutes. Add a timing trick or a short-range attack that punishes hugging it. Do not cure boredom by speeding up the strike, which loses weight and fairness together. Long hit-stop on every hit against three giants feels like stutter.
 
-### 2. التنفيذ العملي
-- **ثلاثة أزمنة منفصلة:** ابدأ للبطل بتحضير 1–3 إطارات وضربة 3 وتعافٍ 8 عند 60 إطاراً في الثانية. للعملاق: 35–50 تحضير، 4–6 ضربة، 40–55 تعافٍ. الضربة سريعة عند الاثنين، والفارق في ما قبلها وما بعدها.
-- **الجزء الثقيل يصل متأخراً:** يتحرك الحوض، ثم الكتف بعد 4 إطارات، ثم السلاح بعد 8. البطل يتحرك كله دفعة واحدة.
-- **أثر على الأرض:** كل خطوة للعملاق تهز الكاميرا بكسلين وترفع غباراً، والبطل لا يترك أثراً إلا عند الاندفاع.
-- **توقف ضربة غير متماثل:** إصابتك للدرع 40ms، وإصابته لك 120ms.
+### 7. Taste test
+> **Ask:** Shown the hero and the giant as same-size shadows striking, can a tester tell the heavier one from the timing alone?
+>
+> **Reject if:** the giant's wind-up is less than twice that of the fastest normal enemy, or it returns to its stance with no visible recovery after its heaviest blow.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غولم بارتفاع 400 بكسل يرفع قبضته ويضرب خلال 12 إطاراً، ثم يعود فوراً إلى وقفته. تصله ضربتك فيومض بالأبيض، ويطير البطل من قبضته مسافة قصيرة كأن قطة دفعته.
-- **حيّ ✅ (ذائقة بشرية):** الغولم نفسه يغرس قدمه أولاً فتتشقق البلاطة، ثم يلتف جذعه وتتأخر القبضة خلفه 40 إطاراً. تهبط خلال خمسة. تعلق يده في الأرض، ويحتاج شدّتين ليخلعها، وفي هذا الوقت تركض أنت على ذراعه.
+## 29. Change the hero one small step at a time
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** *False Knight* درع ضخم يقفز ويهوي بهراوته، وحين ينهار ينفتح عن يرقة صغيرة كانت تحمل كل ذلك الوزن. في المقابل، يذكر أحد المطورين في تعليق نقله 80.lv أن معظم الحركات ضربات تبدأ بإطار تحضير واحد ثم متابعة ([Breakdown: Hollow Knight's Art Style](https://80.lv/articles/breakdown-hollow-knights-art-style)).
-- **Dead Cells:** يشرح *Thomas Vasseur* أن الحركات تُبنى من وضعية إلى وضعية بأقل عدد من الإطارات، وتُضاف الإطارات البينية قبل الوضعيات الرئيسية أو بعدها ولا توضع بينها، وتتولى المؤثرات نقل القوة. وعندما يحتاج سلاح إلى إبطاء، يكفي نقل المفاتيح على الخط الزمني ([Using a 3D Pipeline for 2D Animation](https://www.gamedeveloper.com/production/art-design-deep-dive-using-a-3d-pipeline-for-2d-animation-in-i-dead-cells-i-)).
+**Use when:** you are spreading a hero's inner change over many runs and chapters, with no leap at the end.
 
-### 5. تطبيقها في الإنتاج
-في **Blender** حرّك العملاق بوضعيات رئيسية ثابتة (*Constant Interpolation*) أولاً، واضبط الزمن في الـ *Dope Sheet* قبل أي تنعيم، ثم أخّر مفاتيح السلاح عن مفاتيح الجذع. في **Godot** طبّق توقف الضربة على الطرفين وحدهما بجعل `speed_scale` صفراً في مشغّل كل منهما، ثم أعده بمؤقت، فلا تتجمد بقية الساحة. اجمع أزمنة التحضير لكل الأعداء في جدول واحد، وتأكد أن أبطأ عدو خفيف أسرع من أسرع عدو ثقيل.
+### 1. Human core
+Quitting smoking does not happen on the day of the announcement. It happens the day your hand went to your pocket and came back, and nobody saw. Players believe a change when they witnessed those small moments. In a roguelite the player also repeats, fails, and learns, so a hero who moves half a step each time grows with them.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-عملاق بتحضير طويل ونمط واحد يتحول بعد دقيقتين إلى كيس تدريب. أضف خدعة توقيت أو هجوماً قصير المدى يعاقب الالتصاق. والعكس يحدث أيضاً: مصمم يخاف من الملل فيسرّع الضربة ويبقي الجسم الضخم، فيضيع الوزن والعدالة معاً. وإذا امتد توقف الضربة مع كل إصابة ضد ثلاثة عمالقة، شعر اللاعب أن اللعبة تتقطع.
+### 2. In practice
+- **A ladder of seven rungs:** write the start and end points in two sentences, then five rungs between them, each a visible behavior. "Throws the letter away." "Keeps it and does not open it." "Opens it and reads the first line."
+- **Two steps and a retreat:** put at least one setback after the fourth rung. Improvement in a straight line reads as a task list.
+- **A recurring anchor:** one question or place the hero returns to five times, with a different answer each time. The player measures the change from it.
+- **A cap per run:** one rung at most per run, even if the player does everything at once.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو عرضنا البطل والعملاق بالحجم نفسه كظلّين يضربان، هل يعرف الفاحص الأثقل منهما من التوقيت وحده؟
-> **شرط الرفض:** يقل تحضير العملاق عن ضعفي تحضير أسرع عدو عادي، أو يعود إلى وقفته بلا تعافٍ مرئي بعد أثقل ضرباته.
+### 3. Dead vs alive
+- **Dead:** all game long: "I'll kill them all." One minute before the end: "I see now that revenge brings no peace. I forgive you." Nothing connects the two lines.
+- **Alive:** a guard asks at every exit, "Coming back?" Run 3: he walks past. Run 9: "Maybe." Run 14, after a hard loss: silence again. Run 20: "Save me some dinner." Nobody mentions change.
 
----
+### 4. In real games
+- *Celeste*: Madeline runs from Badeline, then confronts her, then falls, then the two work together toward the summit and she gains an extra dash. The reconciliation reaches your hands as a movement ability.
+- *Hades*: Zagreus survives only minutes on the surface, so he gets to know his mother Persephone in installments over repeated escapes. Greg Kasavin starts from the idea that in the harshest roguelikes knowledge is what the player carries between attempts, and imagined a hero with the same ability ([Roguelikes and Narrative Design with Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)).
+- *Nine Sols*: Shihwei Yang says the characters share their inner lives openly, unlike silent or distant soulslike heroes, and that many arcs were written deliberately to make the player reflect ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
 
-## 29. القوس النفسي المتدرّج والمكتسب عبر خطوات صغيرة (Earned Incremental Character Arc Across Runs & Chapters)
+### 5. In production
+Save one variable, `arc_step`, from 0 to 6, and raise it from a single place in the code when a story event has happened and a new run has started. Tie four light layers to it in Godot: the anchor answer, the idle animation, the color of the `PointLight2D` in the hero's room, and one object on the table. Then print all the anchor answers and read them aloud in order. If you hear a jump, the missing rung is there.
 
-### 1. الجوهر البشري
-من ترك التدخين يعرف أن القرار الكبير لا يحدث في يوم الإعلان. يحدث يوم مددت يدك إلى الجيب ثم سحبتها، ولم يرك أحد. الشخصيات تتغير بالطريقة نفسها، واللاعب يصدّق التحوّل إذا كان شاهداً على هذه السحبات الصغيرة. وللروقلايت ميزة نادرة هنا: اللاعب نفسه يعيد ويفشل ويتعلم، فإذا كان البطل يتزحزح نصف خطوة مع كل عودة، تطابق نموّ الاثنين. وعندما يصل المشهد الختامي يشعر اللاعب أنه وصل إليه، ولم يُقدَّم له.
+### 6. Limits
+A skilled player may finish in six runs with the hero on rung two. Tie the ending to the rung as well, or let the last chapter's scenes make up two rungs. A player stuck on a boss for forty runs uses up the arc early and then hears generic lines. Add story gates that block arc progress without an achievement.
 
-### 2. التنفيذ العملي
-- **سلّم من سبع درجات:** اكتب نقطة البداية والنهاية بجملتين، ثم خمس درجات بينهما، كل واحدة سلوك يُرى. «يرمي الرسالة»، «يحتفظ بها ولا يفتحها»، «يفتحها ويقرأ السطر الأول».
-- **خطوتان وتراجع:** ضع انتكاسة واحدة على الأقل بعد الدرجة الرابعة. التحسّن في خط مستقيم يبدو جدول مهام.
-- **مرساة تتكرر:** سؤال واحد أو مكان واحد يعود إليه البطل خمس مرات، والجواب يتبدل في كل مرة. اللاعب يقيس التغير من هذه المرساة.
-- **سقف لكل جولة:** درجة واحدة كحد أقصى في الجولة، حتى لو أنجز اللاعب كل شيء دفعة واحدة.
+### 7. Taste test
+> **Ask:** Side by side, do the hero's answers to the recurring question show a gradual change of four rungs with at least one retreat?
+>
+> **Reject if:** the decisive change happens entirely in one scene, or the hero has to announce that they changed before we notice.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** طوال اللعبة: «سأقتلهم جميعاً.» وقبل النهاية بدقيقة: «أدركت الآن أن الانتقام لا يجلب السلام. أسامحك.» لم يحدث بين الجملتين ما يصل بينهما.
-- **حيّ ✅ (ذائقة بشرية):** حارس يسأله عند كل خروج: «راجع؟». الجولة 3: يمشي بلا جواب. الجولة 9: «يمكن.» الجولة 14، بعد خسارة قاسية، يرجع إلى الصمت. الجولة 20: «خلّ لي عشا.» (*Save me some dinner.*). لم يذكر أحد كلمة تغيّر، وكل من سمع الجواب الأخير فهم.
+## 30. Let some characters leave for good
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Celeste:** تهرب *Madeline* من *Badeline* في الفصول الأولى، ثم تواجهها، ثم تسقط، ثم تتعاونان نحو القمة وتكسب اندفاعة إضافية. التصالح النفسي يصل إلى يدك كقدرة حركية جديدة.
-- **Hades:** لا يعيش *Zagreus* على السطح إلا دقائق، فتأتي معرفته بأمه *Persephone* مقسّطة على محاولات هروب متكررة. كل لقاء يقول أقل مما تريد. وينطلق *Greg Kasavin* من أن المعرفة هي ما يحمله اللاعب بين المحاولات في أقسى ألعاب الروقلايك، فتخيّل بطلاً يملك القدرة نفسها ([Roguelikes and Narrative Design with Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)).
-- **Nine Sols:** يقول *Shihwei Yang* إن شخصيات اللعبة تشارك حياتها الداخلية علناً بخلاف أبطال السولزلايك الصامتين أو البعيدين عاطفياً، وإن كثيراً من أقواسها كُتب عمداً ليدفع اللاعب إلى التأمل ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
+**Use when:** you are designing the end of a loved character's path and their permanent departure late in the game.
 
-### 5. تطبيقها في الإنتاج
-احفظ متغيراً واحداً `arc_step` من 0 إلى 6 في ملف التقدم، وارفعه من مكان واحد في الكود بعد فحص شرطين: حدث قصصي وقع، وجولة جديدة بدأت. اربط به أربع طبقات خفيفة في **Godot**: جواب المرساة، حركة السكون، لون `PointLight2D` في غرفته، وغرض واحد على الطاولة. ثم اطبع كل أجوبة المرساة في صفحة واحدة واقرأها متتالية بصوت مسموع. إذا سمعت قفزة، فالدرجة الناقصة هناك.
+### 1. Human core
+The player walks into the hub, goes by habit to the usual corner, presses talk, and nothing happens. That press into empty air says more than a three-minute farewell scene, and every earlier meeting is worth more in hindsight. Death is not required. A friend who leaves because they finished what they came for can hurt more, since there is nobody to blame.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-اللاعب الماهر قد ينهي اللعبة في ست جولات، فيصل إلى الخاتمة والبطل ما زال في الدرجة الثانية. اربط الخاتمة بالدرجة أيضاً، أو اسمح بتعويض درجتين في مشاهد الفصل الأخير. والعكس: من يعلق عند زعيم أربعين جولة سيستهلك القوس كله مبكراً ثم يسمع سطوراً عامة. ضع بوابات قصصية تمنع التقدم بلا إنجاز.
+### 2. In practice
+- **A complete reason:** the character leaves when their own story ends. Write what they came looking for, and place the departure after they get it or give up on it.
+- **Three signs:** start them three visits before the departure: an open bag, a question about the road, a gift for no occasion.
+- **A limited quota:** start with two permanent departures in eight characters, one quiet and one painful. More trains players not to attach to anyone.
+- **The trace stays, the function moves:** if they provided a service, a person or object inherits it within one visit. The gap must not punish the player's build.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا وضعنا أجوبة البطل على السؤال المتكرر نفسه جنباً إلى جنب، هل يظهر تحوّل تدريجي من أربع درجات فيه تراجع واحد على الأقل؟
-> **شرط الرفض:** يقع التغير الحاسم كله في مشهد واحد، أو يحتاج البطل إلى إعلان أنه تغيّر حتى نلاحظ.
+### 3. Dead vs alive
+- **Dead:** the companion dies in the hero's arms with a speech about hope and swelling violins. "Companion has permanently left the party." Next chapter he is alive again because players liked him.
+- **Alive:** the night before, tying his boots, he says, "The sea's that way, right?" In the morning his cup, never once washed all game, is clean and upside down on the table. No pop-up, no special music. Two chapters later you find his boots on a beach, neatly side by side.
 
----
+### 4. In real games
+- *Hollow Knight*: you meet Quirrel across the kingdom as a curious traveler, then sit beside him at Blue Lake for a short, quiet talk. Go back later and you find only his nail stuck in the ground. One blog post notes that many of the game's details are missed by those who do not seek them ([Hollow Knight, Metroidvanias, and Storytelling (Mechanics of Magic)](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/)).
+- *Ori and the Will of the Wisps*: the opening gives you shared flight with Ku, then takes that company away. Jeremy Gritton says the team deliberately let you control Ku and Ori together, because control creates an attachment that a book or film does not. The player's fingers feel the loss too ([Blending Art and Music with Ori](https://www.cgmagonline.com/interviews/blending-art-and-music-with-ori-and-the-will-of-the-wisps/)).
 
-## 30. الرحيل الدائم للشخصيات لإكساب الصحبة وزناً عاطفياً (Impermanent Cast & Poignant Departures)
+### 5. In production
+In Godot, `queue_free()` on the character's node is only half the job. Put a trace scene such as `quiet_corner.tscn` in its place, holding their object, and keep the interaction `Area2D` working without text: the hero approaches, looks over, and no dialogue box appears. Save the departure immediately so reloading cannot undo it. Drop their layer from the hub music (one `AudioStreamPlayer` per layer).
 
-### 1. الجوهر البشري
-كرسي فارغ في المقرّ يقول أكثر من مشهد وداع من ثلاث دقائق. يدخل اللاعب، يمشي تلقائياً نحو الركن الذي اعتاده، يضغط زر الحديث، ولا يحدث شيء. تلك الضغطة في الهواء هي الذائقة كلها. نحن نهمل من نظن أنه باقٍ، ولذلك تجعل قابلية الرحيل كل لقاء سابق أثمن بأثر رجعي. ولا يشترط الموت؛ قد يرحل صديق لأنه أنهى ما جاء من أجله، وهذا الوداع أحياناً أصعب، لأنك لا تجد من تلومه.
+### 6. Limits
+Players are right to be angry when someone they invested rare resources in leaves without warning, or when nobody said a side quest was time-limited. Give the signs early and return what was invested. After a painful loss or psychological harm, keep the scene spare and leave quiet space before the next fight.
 
-### 2. التنفيذ العملي
-- **رحيل مكتمل السبب:** ترحل الشخصية حين تنتهي حكايتها هي. اكتب ما جاءت تبحث عنه، وضع رحيلها بعد حصولها عليه أو يأسها منه.
-- **تمهيد بثلاث إشارات:** قبل الرحيل بثلاث زيارات: حقيبة مفتوحة، سؤال عن الطريق، هدية بلا مناسبة. اللاعب المنتبه يعرف، والمشغول يندم.
-- **حصة محدودة:** ابدأ برحيل دائم لشخصيتين من كل ثمانٍ، واحدة هادئة وواحدة موجعة. ما زاد يدرّب اللاعب على ألا يتعلق بأحد.
-- **الأثر يبقى والوظيفة تنتقل:** إن كانت تقدّم خدمة، يرثها شخص أو غرض خلال زيارة واحدة. الفراغ عاطفي، ولا يعاقب بناء اللاعب.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** الرفيق يحتضر بين ذراعي البطل ويلقي خطاباً عن الأمل، وتعلو الكمنجات، ثم تظهر رسالة: «غادر الرفيق المجموعة نهائياً». في الفصل التالي يعود حياً لأن اللاعبين أحبوه.
-- **حيّ ✅ (ذائقة بشرية):** قبل ليلة قال وهو يربط حذاءه: «البحر من هنا، صح؟» (*The sea's that way, right?*). في الصباح كوبه مغسول ومقلوب على الطاولة، وهو الذي لم يغسل كوباً طوال اللعبة. لا نافذة ولا موسيقى خاصة. وبعد فصلين تجد حذاءه على شاطئ، مصفوفاً بعناية.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** تصادف *Quirrel* في أنحاء المملكة مسافراً فضولياً، ثم تجلس بجانبه أخيراً عند *Blue Lake* في حديث قصير هادئ. إذا رجعت لاحقاً وجدت مسماره مغروساً ولم تجده. المكان هو الذي يحمل الخبر. ومن لا يعود إلى البحيرة يفوته، وتلاحظ تدوينة Mechanics of Magic أن كثيراً من تفاصيل اللعبة يفوت من لا يقصده ([Hollow Knight, Metroidvanias, and Storytelling](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/)).
-- **Ori and the Will of the Wisps:** تمنحك البداية تحليقاً مشتركاً مع *Ku*، ثم تُنتزع منك هذه الصحبة. ويقول *Jeremy Gritton* إن الفريق تعمّد إتاحة التحكم بـ *Ku* مع *Ori* معاً، لأن التحكم يولّد ارتباطاً لا يحدث في كتاب أو فيلم. لذلك يشعر اللاعب بالفقد في أصابعه أيضاً ([Blending Art and Music with Ori](https://www.cgmagonline.com/interviews/blending-art-and-music-with-ori-and-the-will-of-the-wisps/)).
-
-### 5. تطبيقها في الإنتاج
-في **Godot** لا تحذف عقدة الشخصية بـ `queue_free()` فقط؛ بدّلها بمشهد أثر مثل `quiet_corner.tscn` يحمل غرضها، وأبقِ منطقة التفاعل `Area2D` تعمل بلا نص: يقترب البطل، يلتفت، ولا يظهر مربع حوار. احفظ الرحيل فوراً في ملف التقدم كي لا يُلغى بإعادة التحميل. واحذف طبقتها الصوتية من موسيقى المقرّ (`AudioStreamPlayer` مستقل لكل طبقة)، ليشعر اللاعب بنقص لا يستطيع تسميته.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يغضب اللاعب بحق عندما يرحل من استثمر فيه موارد نادرة دون إنذار، أو حين تفوته حكاية كاملة لأنه تأخر في مهمة جانبية لم يخبره أحد أنها محدودة بوقت. قدّم الإشارات مبكراً وأعد ما استثمره. وإذا كان الرحيل بسبب فقد مؤلم أو أذى نفسي، فاترك المشهد مقتصداً بلا تفاصيل، وامنح اللاعب بعده مساحة هادئة قبل أول معركة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد رحيل الشخصية، هل بقي في المقرّ أثر مادي يخصها، وهل سبقته إشارتان يمكن العثور عليهما عند إعادة اللعب؟
-> **شرط الرفض:** تعود الشخصية لاحقاً بلا ثمن، أو يختفي مكانها كأنها لم توجد، أو يحرم رحيلها اللاعب من خدمة أساسية بلا بديل.
+### 7. Taste test
+> **Ask:** Is there a physical trace of the departed character in the hub, and were there two earlier signs you can find on a replay?
+>
+> **Reject if:** the character comes back at no cost, their place vanishes as if they never existed, or an essential service leaves with them and has no replacement.

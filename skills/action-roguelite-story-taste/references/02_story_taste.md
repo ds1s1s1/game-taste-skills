@@ -1,972 +1,1002 @@
-# ذائقة القصة والسرد (Story, Worldbuilding & Emotional Arc) — أكشن روقلايت / استكشاف بقصة وشخصيات قوية
-
-> **ملاحظة تحريرية للوكيل:** لا تعامل هذه الوثيقة كمحاضرة نظرية في كتابة السيناريو، بل كميزان جراحي يربط كل قرار سردي بإحساس اليد في القتال، وبإيقاع الخريطة، وبعدد الثواني التي يقضيها اللاعب بين الموت والعودة. في ألعاب الأكشن روقلايت والميترويدفينيا، القصة ليست طبقة تُلصق فوق اللعب بعد انتهاء البرمجة؛ إذا كان بوسع اللاعب حذف النصوص ولعب المعارك دون أن يفقد نبض العالم، فالسرد ميت. راجع البند المناسب قبل كتابة أي مشهد أو تصميم أي زعيم أو ربط أي غرف في الخريطة، وامتحن عملك بشرط الرفض القاسي في نهاية كل ذائقة.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-| :--- | :--- | :--- | :--- |
-| 01 | الموت كمحرك متعمّد للسرد لا انقطاعٍ له | Death as Narrative Progress Engine | عند تصميم حلقة الفشل والعودة للمقر في الروقلايت |
-| 02 | التنقيب الجغرافي والطبقات التاريخية للخريطة | Vertical Historical Stratigraphy in Level Geography | عند تخطيط خريطة العالم وترتيب المناطق عمودياً أو جغرافياً |
-| 03 | التناغم العضوي بين القاعدة الميكانيكية وثيمة القصة | Ludonarrative Resonance of Core Mechanics | عند ربط الموارد القتالية وحركة البطل بالمأساة المركزية |
-| 04 | الدافع الشخصي الحميمي وسط عالم أسطوري شاسع | Intimate Personal Stakes Over Generic World-Saving | عند صياغة هدف البطل في الساعة الأولى من اللعبة |
-| 05 | السرد الصامت بالصور التوضيحية وأطلال الكارثة | Wordless Pictographic & Archaeological Storytelling | عند تقديم التاريخ والكارثة دون جدران نصية أو شروحات |
-| 06 | الوثيقة الغامضة التي تتكشّف شفرتها أثناء اللعب | Decipherable Diegetic Artifact & Manual Lore | عند تصميم الخريطة أو الكتيّب أو المخطوطات القابلة للاكتشاف |
-| 07 | عواقب العالم الحية دون خطابة أو مقياس أخلاقي فج | Non-Preachy Environmental Consequence | عند عكس أثر تقدم اللاعب وقراراته على العالم والقرية |
-| 08 | الغموض المحسوب وجبل الجليد الأسطوري | Deliberate Ambiguity & Iceberg Mythos | عند تقرير ما يُشرح للاعب وما يُترك للفراغ والتأويل |
-| 09 | تصدّع الإدراك والراوي غير الموثوق وسط الأكشن | Unreliable Perception & Fractured Chronology | عند بناء قصة نفسية تعتمد على الشك أو الذاكرة المشوّهة |
-| 10 | الزعماء كمآسٍ تاريخية لا عقبات عضلية معزولة | Bosses as Tragic Narrative Milestones | قبل كتابة حركات أي زعيم أو تقديمه للاعب |
-| 11 | توازي انكشاف الحقائق الكبرى مع إتقان اللاعب | Narrative Mastery Arc Synchronization | عند توزيع الأسرار الكبرى على مراحل نضوج المهارة |
-| 12 | فسيفساء الأوصاف الشذرية بدل موسوعات النصوص المملة | Fragmented Item-Lore Mosaic Over Codex Walls | عند كتابة أوصاف الأدوات والتعويذات والمقتنيات |
-| 13 | المشاهد الصامتة واللقطات المتجمدة في الزوايا المنسية | Environmental Vignettes & Hero Storytelling Props | عند تزيين الغرف الجانبية والمسارات الاختيارية بالبيئة |
-| 14 | المقر الآمن كبيت يتنفس ويتطور عبر الجولات | The Evolving Emotional Sanctuary Hub | عند تصميم القاعدة الآمنة وعلاقاتها بين الجولات |
-| 15 | الكشف المنعطف الذي يعيد تأويل الرحلة بأكملها | Perspective-Shifting Late-Game Narrative Reveal | عند تصميم المنعطف الدرامي في الثلث الأخير من اللعبة |
-| 16 | النهاية متعددة الطبقات وما بعد النصر الأول | Post-Victory True Ending & Cyclical Resolution | عند التخطيط لما يحدث بعد هزيمة الزعيم الأخير أول مرة |
-| 17 | المشاهد السردية الخاطفة المندمجة داخل التحكم الحي | Seamless In-Control Narrative Micro-Beats | عند إخراج لحظات درامية دون سحب التحكم أو شاشات سوداء |
-| 18 | الجذر الثقافي والفولكلور الأصيل ضد الفانتازيا المعلّبة | Culturally Rooted Mythopoeia Over Generic Fantasy | عند بناء هوية العالم والميثولوجيا ومصطلحاته |
-| 19 | مسارات الحج الموازية للشخصيات الجانبية في الخريطة | Parallel Side-Character Pilgrimages Across Biomes | عند توزيع الشخصيات الجانبية العابرة عبر مناطق الخريطة |
-| 20 | الاختيار الأخلاقي بالفعل الجسدي لا بقائمة خيارات باردة | Diegetic Moral Choice Through Physical Action | عند تصميم قرار مصيري داخل ساحة قتال أو غرفة استكشاف |
-| 21 | فراغ الصمت وتفريغ الصدمة بعد المعركة الدموية | Post-Boss Emotional Decompression Corridors | عند تصميم الممر واللحظات التي تلي هزيمة زعيم رئيسي |
-| 22 | تجسيد الصراع الداخلي كعمارة وتحدٍ مكاني مادي | Externalizing Internal Trauma as World Architecture | عند تحويل موضوع نفسي إلى عقبات وتضاريس ومواجهات |
-| 23 | مساءلة لذة العنف وتواطؤ اللاعب في ألعاب الأكشن | Deconstructing Action Violence & Player Complicity | عند كسر نشوة القتل السريع بوزن أخلاقي داخل اللعب |
-| 24 | الذاكرة المكانية للحظة الانهيار المفاجئ | Frozen-Catastrophe Environmental Staging | عند تصميم المختبرات والمعابد والمدن الساقطة فجأة |
-| 25 | صقل الإيقاع السردي وفق سلوك اللاعبين الحي | Player-Driven Narrative Pacing & Iterative Arcs | عند ضبط شروط انفتاح القصة أثناء التطوير واختبار اللاعبين |
-| 26 | اللحن المتكرر المتحوّل كوثيقة سردية عاطفية | Evolving Leitmotifs as Musical Storytelling | عند ربط الشخصيات والتحولات الدرامية بتيمات موسيقية |
-| 27 | انقلاب النبرة من الجمال الحالم إلى الحقيقة القاسية | Pastoral-to-Tragic Tonal Inversion | عند تصميم عالم يبدأ دافئاً ثم يكشف طبقته المظلمة |
-| 28 | إرث خطايا الأجيال السابقة بين السلف والخلف | Intergenerational Guilt & Inherited Legacy | عند بناء صراع بين البطل وتاريخ آبائه أو صانعي العالم |
-| 29 | الإشباع السردي المصغّر أثناء تأجيل اللغز الأكبر | Micro-Payoffs Sustaining a Macro-Mystery | عند الحفاظ على شغف اللاعب في لعبة استكشاف طويلة |
-| 30 | خاتمة مستحقة تحترم الندوب ولا تمحوها بسحر رخيص | Bittersweet Earned Closure That Honors Scars | عند كتابة الفصل الأخير والوداع العاطفي للعبة |
-
----
-
-## 01. الموت كمحرك متعمّد للسرد لا انقطاعٍ له (Death as Narrative Progress Engine)
-
-### 1. الجوهر البشري
-في ألعاب الأكشن التقليدية، يبدو الموت كصفعة إدارية تمحو عشر دقائق من حياتك وتعيدك إلى نقطة حفظ ميتة وكأن شيئاً لم يحدث. أما في الروقلايت القصصي الحقيقي، فالموت هو لحظة العودة إلى المطبخ الدافئ بعد معركة خاسرة لتسمع من يحبك يسخر من خطئك أو يكشف لك سراً لم يكن ليقوله وأنت منتصر. حين ينتظر اللاعب موته التالي بنصف شوق لمعرفة رد فعل المقر على الزعيم الذي قابله للتو، يتحول الإحباط القتالي إلى وقود سردي نقي.
-
-### 2. التنفيذ العملي
-- **قاعدة الجائزة السردية المضمونة (First-15-Runs Guarantee):** ضع في أول 15 موتة حدثاً جديداً واحداً على الأقل في المقر (مشهد، رسالة، سطر سياقي يذكر سبب الموت تحديداً، أو تحوّل بسيط في علاقة) بحيث لا يعود اللاعب خالي الوفاض أبداً.
-- **طابور الأولويات السياقي (Context Priority Queue):** صنّف ردود المقر إلى ثلاث رتب: (1) حدث موت خاص (قتلك زعيم لأول مرة أو سلاح جديد)، (2) تقدم في عقدة علاقة أساسية، (3) حوار جولات عام. لا تطلق الرتبة الثالثة إلا عند فراغ الأوليين.
-- **مسمار الواقعية الداخلية (Diegetic Resurrection):** اربط عودة الجسد بقانون فيزيائي أو أسطوري داخل العالم (نهر أرواح، استنساخ، طقس عقاب) تستغرق حركته 2.5 إلى 4 ثوانٍ بلا شاشة "Game Over" زرقاء تفصل الحلم.
-- **كشف المعلومة بالخسارة:** اجعل 20% من أسرار الخصوم لا تتكشف إلا بعد هزيمتك أمامهم؛ يعلّق حليف في القاعدة على نقطة ضعف ذلك الزعيم أو تاريخه.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تموت أمام زعيم المرحلة الثانية فتظهر شاشة رمادية مكتوب عليها "لقد هُزمت — اضغط للمحاولة مجدداً"، ثم تصحو في القاعدة وتكلم الحداد فيعيد الجملة الترحيبية نفسها للمرة الثامنة: "أهلاً أيها المحارب، استعد للمعركة!".
-- **حيّ ✅ (ذائقة بشرية):** ينسحب دمك إلى بركة العودة وتنهض مبللاً، فيبادرك حارس البوابة بضحكة خافتة: "ألم أقل لك إن فأس الجنرال يكسر الدروع في الضربة الثالثة؟ خذ هذا التذكار من درعه القديم، ربما ينفعك حين تعود إليه".
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** حولت *Supergiant Games* الموت من عقوبة إلى لحظة ترقّب درامي؛ خروج *Zagreus* من بركة الدم في بيت هاديس يضعك أمام *Hypnos* وهو يعلّق بالاسم على الوحش الذي قتلك، وتتطور علاقتك بـ *Megaera* عبر خساراتك وانتصاراتك معاً، ما ألغى الفجوة بين بنية الروقلايت والسرد. ويقول المخرج الإبداعي إن نزع الألم من الموت كان هدفاً صريحاً ([How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death))، ويروي أنه تخيّل لعبة يتذكر فيها الزعماء كل مواجهة ([Roguelikes and Narrative Design with Hades Creative Director Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)).
-- **Dead Cells:** رغم تركيزها الحاد على السرعة، تجعل سقوط رأس الـ *Homunculus* اللزج فوق جثة سجين جديدة في زنزانة البداية لحظة سردية متماسكة تثبت لعنة الجزيرة، وتُبقي العودة للقتال فورية بلا ثقل. ويذكر ملخص محاضرة الفريق أن زمن الانتقال من نهاية الجولة إلى بدايتها صُمّم قصيراً جداً تخفيفاً لخيبة الموت ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
-
-### 5. تطبيقها في الإنتاج
-أنشئ في Godot أو أي محرك مورداً خفيفاً (`RunMemory` Autoload) يسجّل 6 حقائق فقط من آخر جولة (`killer_id`, `biome_reached`, `boss_seen`, `weapon_used`, `new_relic`, `death_count`) ويُمرَّر إلى جدول حوارات المقر كشرط تصفية. لا تكتب 20 ألف سطر من اليوم الأول؛ ابدأ بمصفوفة ذكية من 60 سطراً سياقياً مربوطة بأهم 10 أسباب للموت، ووسّعها على ضوء أكثر النقاط التي يموت عندها المختبرون.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أصبحت مشاهد الموت والمشي الإجباري في المقر تستغرق أكثر من دقيقتين قبل السماح بالعودة للقتال، سيضغط اللاعب زر التخطي بعصبية ويكره القصة. لا تمنع اللاعب أبداً من الركض فوراً لباب الجولة التالية إذا أراد الانتقام السريع؛ اجعل مكافآت المقر السردية مغرية واختيارية الإيقاع.
+# Action roguelite with story: story
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Make every death move the story forward](#01-make-every-death-move-the-story-forward) | You are designing the loop of failing a run and returning to the hub. |
+| 02 | [Stack the map like layers of history](#02-stack-the-map-like-layers-of-history) | You are planning the world map and ordering its areas by depth or geography. |
+| 03 | [Put the hero's tragedy in the buttons](#03-put-the-heros-tragedy-in-the-buttons) | You are connecting combat resources and movement to the central tragedy. |
+| 04 | [Give the hero one person to fight for](#04-give-the-hero-one-person-to-fight-for) | You are writing the hero's goal for the first hour of the game. |
+| 05 | [Tell the catastrophe in pictures and ruins](#05-tell-the-catastrophe-in-pictures-and-ruins) | You are presenting history or a disaster without walls of text. |
+| 06 | [Hide known abilities in a manual players decipher](#06-hide-known-abilities-in-a-manual-players-decipher) | You are designing a map, manual, or manuscript the player discovers in the world. |
+| 07 | [Change a familiar room and skip the lecture](#07-change-a-familiar-room-and-skip-the-lecture) | You are showing how the player's progress and choices affect the world or the village. |
+| 08 | [Write all the lore, show a third](#08-write-all-the-lore-show-a-third) | You are deciding what to explain to the player and what to leave open. |
+| 09 | [Plant the cracks before the unreliable narrator's reveal](#09-plant-the-cracks-before-the-unreliable-narrators-reveal) | You are building a psychological story on doubt or distorted memory. |
+| 10 | [Write the boss's tragedy before the moves](#10-write-the-bosss-tragedy-before-the-moves) | You are about to write a boss's moves or introduce the boss to the player. |
+| 11 | [Release big secrets as skill grows](#11-release-big-secrets-as-skill-grows) | You are spreading the major secrets across the stages of player skill. |
+| 12 | [Cap item lore at 40 words](#12-cap-item-lore-at-40-words) | You are writing descriptions for items, charms, and collectibles. |
+| 13 | [Tell a whole story with three props](#13-tell-a-whole-story-with-three-props) | You are dressing side rooms and optional paths. |
+| 14 | [Let the hub change while players are away](#14-let-the-hub-change-while-players-are-away) | You are designing the safe hub and its relationships between runs. |
+| 15 | [Plant three clues before the big reveal](#15-plant-three-clues-before-the-big-reveal) | You are designing the dramatic turn in the final third of the game. |
+| 16 | [Make the first win open a deeper story](#16-make-the-first-win-open-a-deeper-story) | You are planning what happens after the final boss falls for the first time. |
+| 17 | [Stage drama without taking the controller away](#17-stage-drama-without-taking-the-controller-away) | You are directing dramatic moments and want no control loss or black screens. |
+| 18 | [Build the world from one real culture](#18-build-the-world-from-one-real-culture) | You are building the world's identity, mythology, and vocabulary. |
+| 19 | [Give side characters their own journey](#19-give-side-characters-their-own-journey) | You are placing wandering side characters across the areas of the map. |
+| 20 | [Make moral choices with the combat buttons](#20-make-moral-choices-with-the-combat-buttons) | You are designing a fateful decision inside a combat arena or exploration room. |
+| 21 | [Give the player quiet after the boss](#21-give-the-player-quiet-after-the-boss) | You are designing the corridor and the moments after a major boss falls. |
+| 22 | [Turn inner conflict into rooms and mechanics](#22-turn-inner-conflict-into-rooms-and-mechanics) | You are turning a psychological theme into obstacles, terrain, and confrontations. |
+| 23 | [Let silence question the player's violence](#23-let-silence-question-the-players-violence) | You are breaking the thrill of fast killing with moral weight inside play. |
+| 24 | [Point the wreckage toward the exit](#24-point-the-wreckage-toward-the-exit) | You are designing labs, temples, and cities that fell suddenly. |
+| 25 | [Tune story pacing to fast and slow players](#25-tune-story-pacing-to-fast-and-slow-players) | You are setting story unlock conditions during development and playtesting. |
+| 26 | [Bring back a melody with changed meaning](#26-bring-back-a-melody-with-changed-meaning) | You are linking characters and dramatic turns to musical themes. |
+| 27 | [Show paradise before you break it](#27-show-paradise-before-you-break-it) | You are designing a world that starts warm and later shows its dark layer. |
+| 28 | [Make the hero inherit the elders' crime](#28-make-the-hero-inherit-the-elders-crime) | You are building a conflict between the hero and the history of their parents or the world's makers. |
+| 29 | [Close a local story in every area](#29-close-a-local-story-in-every-area) | You are keeping players interested across a long exploration game. |
+| 30 | [Leave one scar in the ending](#30-leave-one-scar-in-the-ending) | You are writing the final chapter and the game's farewell. |
+
+## 01. Make every death move the story forward
+
+**Use when:** you are designing the loop of failing a run and returning to the hub.
+
+### 1. Human core
+In a story roguelite, death is the walk back into a warm kitchen after a lost fight, where someone mocks the mistake or tells you what they would never tell a winner. Once players half want the next death to hear the hub's verdict on the new boss, frustration works for the story.
+
+### 2. In practice
+- **First 15 deaths:** each unlocks at least one new thing in the hub: a scene, a letter, a line naming the exact cause of death, or a small relationship shift.
+- **Priority queue:** rank hub reactions. (1) Special death (first kill by this boss, new weapon). (2) Progress on a core relationship. (3) General run chatter, which plays only when 1 and 2 are empty.
+- **Resurrection inside the fiction:** a law of the world brings the body back (a river of souls, cloning, a punishment ritual) in 2.5 to 4 seconds, with no "Game Over" screen.
+- **Losing reveals:** 20% of enemy secrets come out only after a loss to that enemy, when an ally mentions the boss's weak point or history.
+
+### 3. Dead vs alive
+- **Dead:** the second boss kills you. A gray screen says "You were defeated. Press to try again." In the hub the blacksmith greets you for the eighth time: "Welcome, warrior. Ready for battle?"
+- **Alive:** you climb out of the return pool and the gatekeeper is already chuckling. "What did I say? The General's axe goes through armor on the third swing. Here, a piece off his old breastplate. Take it when you go back."
+
+### 4. In real games
+- *Hades*: Zagreus climbs out of the blood pool and Hypnos comments on the exact thing that killed him. His bond with Megaera grows through losses and wins. The creative director says taking the pain out of death was an explicit goal ([How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death)), and that he imagined a game whose bosses remember every encounter ([Roguelikes and Narrative Design with Hades Creative Director Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)).
+- *Dead Cells*: the Homunculus drops onto a fresh prisoner's corpse, which shows the island's curse without delaying the fight. A summary of the team's talk says the gap between runs was made very short to soften the disappointment of dying ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
+
+### 5. In production
+Record only 6 facts from the last run in a `RunMemory` Autoload (`killer_id`, `biome_reached`, `boss_seen`, `weapon_used`, `new_relic`, `death_count`) and use them to filter the hub dialogue table. Start with 60 contextual lines tied to the top 10 causes of death, then expand where testers die most.
+
+### 6. Limits
+Past two minutes of death scenes and forced hub walking, players mash skip and resent the story. Always let them run straight to the door for revenge. Hub scenes are optional, so make them tempting.
+
+### 7. Taste test
+> **Ask:** After the seventh death, does the player have one reason to smile, or to hurry over and talk to someone in the hub?
+>
+> **Reject if:** the hub responds the same way to two deaths in a row within the first ten runs, or nobody in the world notices that the player just died to a new boss.
+
+## 02. Stack the map like layers of history
+
+**Use when:** you are planning the world map and ordering its areas by depth or geography.
+
+### 1. Human core
+Metroidvania players read the ground the way an archaeologist reads soil. From an abandoned village down to a rain-soaked city, old tunnels, and a black pit full of bones, they feel they are traveling back toward the crime the kingdom was built on.
+
+### 2. In practice
+- **Time axis:** give each axis (depth, or distance toward the center) a clear era. Top: the collapsed present, ruins of ordinary people. Middle: the false golden age, palaces and laboratories. Bottom: the forbidden foundation of the civilization.
+- **One signature per era:** fix the material, light, and angle of the lines. Rotten wood and warm lamps above, metal and cold rain in the middle, primitive stone and organic darkness below. The player knows the era within two seconds, without an area name.
+- **Causal links:** let the upper layer leak into the lower one. A lake rains forever on the city below. Factory waste piles up in the drains of the poor.
+- **Delayed reveal:** show one unexplained trace of the lowest layer in the first (a broken statue, a carved symbol), then reveal its origin 6 to 10 hours later.
+
+### 3. Dead vs alive
+- **Dead:** green forest, then ice cave, then lava volcano, then dark castle. Nothing connects them.
+- **Alive:** you start in a run-down market against the outer wall, climb down rusted irrigation channels into the workers' quarter, and learn that the water turning the palace mills above you was filtered through the lungs of human machines in the deepest cellar.
+
+### 4. In real games
+- *Hollow Knight*: you descend from Dirtmouth to the Forgotten Crossroads, the City of Tears (rained on endlessly by Blue Lake directly above), the Ancient Basin, and the Abyss with its discarded vessels. The route tells its rise and fall, as [Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6) analyzes. [Hollow Knight, Metroidvanias, and Storytelling (Mechanics of Magic)](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) picks up the contrast between inscriptions that suggest prosperity and the dark tunnels beneath them.
+- *Hyper Light Drifter*: four directions each show a different side of the fallen civilization and the war of the titans, with huge remains in mountains and seas. [The Visual Storytelling of Hyper Light Drifter](https://medium.com/@channelthecuz/the-visual-storytelling-of-hyper-light-drifter-c29570c4be4a) explains that exploring is what lets you assemble the story piece by piece.
+
+### 5. In production
+Before building one room, draw a geological cross-section map on a single page. Who lived here? Where did their water and power come from? Where does the layer above dump its waste? Assign tilesets and parallax layers in Godot from that page, so age shows in changing carvings and eroded columns instead of signs.
+
+### 6. Limits
+Matching materials too closely leaves the player lost in a gray maze. Keep a sharp difference in color and architecture between layers, so one screenshot tells players where they are without the map.
+
+### 7. Taste test
+> **Ask:** Given one textless screenshot from the first layer and one from the deepest, can a new player guess which is older and what kind of society lived in each?
+>
+> **Reject if:** the areas read as separate biomes (fire, ice, poison) that could swap places without damaging the story or the logic of the world.
+
+## 03. Put the hero's tragedy in the buttons
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد سبب عاطفي واحد على الأقل يجعل اللاعب يبتسم أو يتلهف للحديث مع أحد في المقر بعد موته السابع؟
-> **شرط الرفض:** إذا تكررت نفس استجابة المقر لموتتين متتاليتين في أول عشر جولات، أو لم يلاحظ أي كائن في العالم أن اللاعب مات للتو أمام زعيم جديد.
+**Use when:** you are connecting combat resources and movement to the central tragedy.
 
----
+### 1. Human core
+Players press the attack button thousands of times and read each line of dialogue once. When a plain combat rule (collecting souls to heal, a cough that interrupts a dash, a parry that needs steady nerves) turns out to be the hero's own moral or physical trouble, they feel the story in their hands.
 
-## 02. التنقيب الجغرافي والطبقات التاريخية للخريطة (Vertical Historical Stratigraphy in Level Geography)
+### 2. In practice
+- **One central action:** turn the emotional theme ("healing requires hurting others," "revenge eats the avenger") into the behavior of a single combat resource, instead of leaving it in dialogue.
+- **A trade that means something:** give survival (heal, dash, spells) a price that reflects the hero's condition: risky attacks to generate the resource, standing exposed to focus, or a visible mark on the body.
+- **Change the mechanic with the character:** at the hero's psychological turn in the final third, alter how a core ability behaves or looks. A hero who makes peace with their shadow gains a second dash.
+- **Death speaks the world's language:** what the player leaves behind (a void ghost that attacks them, a stolen memory, an echo in time) belongs to the world's myth. No generic skull icon.
 
-### 1. الجوهر البشري
-اللاعب في الميترويدفينيا لا يقرأ كتب تاريخ، بل يقرأ الأرض تحت قدميه كما يقرأ عالم الآثار طبقات التربة. حين يهبط من قرية مهجورة فوق السطح إلى مدينة غارقة بالمطر ثم إلى أنفاق حجرية قديمة وأخيراً إلى هاوية سوداء مملوءة بالعظام، يشعر في بطنه أنه يسافر إلى الخلف عبر الزمن ويكشف الجريمة التأسيسية التي بُنيت فوقها المملكة. الجغرافيا هنا ليست مجرد "مناطق حيوية ملونة"، بل هي زمن متجمّد في الصخر.
+### 3. Dead vs alive
+- **Dead:** cutscenes call the hero a sick, worn-out old man who hates violence. In play he chains ten air jumps and cheerfully butchers 400 enemies on a standard blue "Mana" bar and red health potions.
+- **Alive:** the hero's weapon feeds on his memories, so every special strike dulls the keepsakes in the HUD. To heal he has to stand still for two seconds under threat and gather himself.
 
-### 2. التنفيذ العملي
-- **سلّم الزمن الجغرافي (Chronological Axis):** خصّص لكل محور مكاني (عمق رأسي أو امتداد نحو المركز) حقبة زمنية واضحة: الطبقة العليا = الحاضر المنهار (أطلال السكان العاديين)، الوسطى = العصر الذهبي الزائف (القصور والمختبرات)، السفلى = السر المدفون (الأساس المحرّم الذي قامت عليه الحضارة).
-- **بصمة معمارية لكل حقبة:** اربط كل طبقة بخامة وإضاءة وزاوية خطوط خاصة (خشب متعفن ومصابيح دافئة فوق، معدن ومطر بارد في الوسط، حجر بدائي وظلام عضوي في القاع) بحيث يعرف اللاعب حقبة المكان خلال ثانيتين دون اسم منطقة على الشاشة.
-- **وصلات سببية بين الطبقات:** اجعل الطبقة العليا تتسرب مادياً إلى السفلى (بحيرة فوقية تُمطر باستمرار فوق المدينة السفلى، نفايات مصنع تتراكم في مجاري الفقراء) ليشعر اللاعب أن العالم منظومة حية مترابطة لا غرفاً منفصلة.
-- **تأخير الكشف المعماري:** أظهر أثراً غامضاً من الطبقة السفلى داخل الطبقة الأولى (تمثال مكسور أو رمز محفور)، ثم اكشف أصله الصادم بعد 6 إلى 10 ساعات في القاع.
+### 4. In real games
+- *Hollow Knight*: healing and spells share one resource, Soul, gathered by striking enemies, and death creates a Shade from the void that attacks you. Both fit a kingdom that hollowed out its vessels. [Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6) reads the Shade's return as a direct confrontation with your earlier failure that mirrors the kingdom's cycle.
+- *Hyper Light Drifter*: in quiet moments the Drifter doubles over and coughs blood. With only 5 units of health, the body always seems to be running out of time, a match analyzed in [The Visual Storytelling of Hyper Light Drifter](https://medium.com/@channelthecuz/the-visual-storytelling-of-hyper-light-drifter-c29570c4be4a).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** خريطة تتكون من "غابة خضراء" يليها "كهف ثلجي" ثم "بركان حمم" ثم "قلعة ظلام" بلا أي علاقة تاريخية أو هيدرولوجية بينها؛ مجرد قائمة بيئات منسوخة من ألعاب التسعينيات لتنويع الألوان.
-- **حيّ ✅ (ذائقة بشرية):** تبدأ في سوق حدودي متهالك على أطراف السور، وتنزل عبر قنوات الري الصدئة إلى أحياء العمال، ثم تكتشف أن المياه التي كانت تشغّل طواحين القصر فوقك كانت تُصفّى عبر رئات آلات بشرية في القبو الأعمق.
+### 5. In production
+Add a table of just 3 rows to the one-page GDD: the action the hand repeats, and what it means for the hero. If a combat system in your Godot project (resource, parry, heal) fits no row, rename it and redo its feedback until it belongs to the story, or cut it now.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** تجسّد *Hallownest* أعظم تطبيق للتنقيب الطبقي؛ الهبوط من *Dirtmouth* إلى *Forgotten Crossroads* ثم *City of Tears* — التي ينهمر عليها المطر الأبدي من بحيرة *Blue Lake* فوقها مباشرة — وصولاً إلى *Ancient Basin* و*The Abyss* المليء بجماجم الأوعية المهملة يروي صعود المملكة وسقوطها عبر الجغرافيا، كما يحلل [Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/)، وتلتقط تدوينة [Hollow Knight, Metroidvanias, and Storytelling](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6) التناقض بين نقوش توحي بالازدهار وأنفاق معتمة تحتها.
-- **Hyper Light Drifter:** تقسّم خريطتها إلى أربع جهات جغرافية تمثل كل منها وجهاً مختلفاً من الحضارة المنهارة وحرب العمالقة، حيث تكشف المعالم الضخمة المغمورة في الجبال والبحار تسلسل الكارثة أثناء التجوال. ويوضح [The Visual Storytelling of Hyper Light Drifter](https://medium.com/@channelthecuz/the-visual-storytelling-of-hyper-light-drifter-c29570c4be4a) أن استكشاف العالم هو ما يتيح تجميع القصة قطعةً قطعة.
+### 6. Limits
+If a random cough during a boss attack kills players through no fault of theirs, they will hate the theme and call it cheating. Put expressive handicaps in safe moments, or make them readable and controllable as risk and reward.
 
-### 5. تطبيقها في الإنتاج
-قبل بناء غرفة واحدة في المحرك، ارسم "مقطعاً عرضياً جيولوجياً" (Cross-Section Map) على صفحة واحدة يوضح: من عاش هنا؟ ما مصدر الماء والطاقة؟ وأين تُرمى مخلفات الطبقة الأعلى؟ ثم وزّع الـ *Tilesets* وطبقات الـ *Parallax* في Godot وفق هذا المقطع بحيث تلتقط العين تدرج القدم التاريخي من تغيّر النقوش وتآكل الأعمدة، لا من لافتات الشرح.
+### 7. Taste test
+> **Ask:** With all text and dialogue off, can a player work out something real about the hero's struggle from the combat buttons and resources alone?
+>
+> **Reject if:** the combat and resource system could move as is into a cheerful sci-fi or fantasy game without changing one rule or one piece of feedback.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المبالغة في تشابه الخامات باسم "الواقعية الجغرافية" تدمّر الملاحة وتجعل اللاعب يضيع في متاهة رمادية متشابهة. حافظ على تباين لوني ومعماري حاد بين كل طبقة والأخرى بحيث يميز اللاعب موقعه في الخريطة من لقطة شاشة واحدة دون فتح قائمة الخريطة.
+## 04. Give the hero one person to fight for
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أخذنا لقطة شاشة من الطبقة الأولى ولقطة من الطبقة الأعمق بلا أي نص، هل يستطيع لاعب جديد أن يخمن أيهما أقدم تاريخياً وما نوع المجتمع الذي سكن كلاً منهما؟
-> **شرط الرفض:** إذا بدت المناطق كـ "مراحل حيوية منفصلة" (نار/جليد/سم) يمكن تبديل ترتيبها على الخريطة دون أن يختل معنى القصة أو منطق العالم.
+**Use when:** you are writing the hero's goal for the first hour of the game.
 
----
+### 1. Human core
+Nobody cries over the fate of the universe. They care about a son slipping past a stubborn father to see his mother's face for the first time, or a wounded avenger who learns that a child is waiting for him at base. The bigger the myth, the smaller and closer the reason to walk should be.
 
-## 03. التناغم العضوي بين القاعدة الميكانيكية وثيمة القصة (Ludonarrative Resonance of Core Mechanics)
+### 2. In practice
+- **One-sentence test:** in the first hour, state the motive as a specific human need ("I want to meet my mother," "I want to save my sister," "I want to reach the summit to prove I didn't break"). Never "collect 4 crystals to seal the evil."
+- **Delay the cosmic scale:** keep the world's big problem in the background for the first 30% of the game, then make it collide with the personal wound and raise its price.
+- **Anchor object:** tie the motive to a simple object that appears in the first 5 minutes (an old letter, a flower, a wooden toy, a broken comb) and returns at the low points.
+- **Small scene after a big one:** follow every epic battle with a domestic moment (tea, a letter, a tense talk with a relative).
 
-### 1. الجوهر البشري
-أعمق قصة في ألعاب الأكشن لا تُكتب في الحوارات بل تُحفر في الأزرار التي يضغطها إبهام اللاعب ألف مرة. حين يكتشف اللاعب أن الميكانيكية التي ظنّها مجرد قاعدة قتالية (جمع أرواح للشفاء، أو نوبة سعال تقطع اندفاعه، أو صدّ يتطلب ثبات الأعصاب) هي نفسها المأساة الأخلاقية والجسدية التي يعيشها البطل، يذوب الجدار بين اللعب والسرد ويحدث ذلك القشعريرة النادرة التي لا تستطيع السينما صناعتها.
+### 3. Dead vs alive
+- **Dead:** a booming voice: "For a thousand years there was balance, until the Void King broke the Four Seals. Only you, the Chosen One, can save Eldoria!"
+- **Alive:** the first run opens with the hero stealing the key to his father's locked room to read one letter hidden from him for twenty years. Outside, the gods are at war. He draws his sword only to get out and ask his mother one question.
 
-### 2. التنفيذ العملي
-- **قاعدة الفعل المركزي الواحد:** خذ الثيمة العاطفية للقصة (مثلاً: "الشفاء يتطلب جرح الآخرين" أو "الانتقام يأكل صاحبه") وترجمها مباشرة إلى علاقة مورد واحد في القتال بدل الاكتفاء بذكرها في الحوار.
-- **مقايضة مشحونة بالمعنى:** اربط ميكانيكية النجاة (الشفاء، الاندفاع، السحر) بثمن يعكس حالة البطل (مخاطرة هجومية لتوليد المورد، توقف مكشوف للتركيز، أو أثر جسدي مرئي على الشخصية).
-- **تطوّر الميكانيكية مع تحول الشخصية:** عندما يمر البطل بتحول نفسي جذري في الثلث الأخير، غيّر سلوك قدرة أساسية أو تأثيرها البصري (مثل تصالح البطل مع ظله ليكسب اندفاعاً ثانياً) لتشعر اليد بنضج القصة.
-- **توحيد لغة الموت مع العالم:** اجعل ما يتركه اللاعب عند موته (شبح فراغ يهاجمه، ذاكرة مسروقة، صدى زمني) كائناً ينتمي لأسطورة العالم لا أيقونة جمجمة عامة.
+### 4. In real games
+- *Hades*: Greg Kasavin deliberately avoided having Zagreus save the Greek world. The epic is a family fight: a young man trying to escape a strict father and find his mother, Persephone. Kasavin says the hero began as the idea of an immortal character who remembers what happened after dying ([Roguelikes and Narrative Design with Hades Creative Director Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)).
+- *Nine Sols*: inside ten rulers' conspiracy of extermination, Yi's story rests on his painful bond with his sister Heng and his growing attachment to the boy Shuanshuan. The writer of [Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview) describes loss and regret being explored through character drama as well as item descriptions.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطل يُوصف في المشاهد السينمائية بأنه "عجوز مريض ومنهك يكره العنف"، ثم داخل اللعب يقفز عشر قفزات هوائية بلا تعب ويذبح 400 عدو بفرح عبر شريط "Mana" أزرق تقليدي وشراب صحة أحمر لا علاقة له بحالته.
-- **حيّ ✅ (ذائقة بشرية):** بطل يحمل سلاحاً يتغذى على ذكرياته؛ كل ضربة خارقة تمحو جزءاً من لمعان التذكارات في واجهة الشاشة، والشفاء يجبره على الوقوف ساكناً ثانيتين تحت التهديد ليستجمع نفسه، فتشعر يده بثقل كل قرار بقاء.
+### 5. In production
+Above every main quest in the planning file, write two mandatory lines: what happens to the world, and what this means to the hero. Phrase goals on the start screen and quest list personally: "Look for your sister's trail in the east lab" instead of "Objective: destroy Generator #3." Cut historical prologues to under 45 seconds and open on a human scene.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** ربطت اللعبة شفاء البطل وهجماته السحرية بمورد واحد هو الـ *Soul* الذي لا يُجمع إلا بضرب الأعداء، كما جعلت موت البطل يولّد *Shade* من الفراغ يهاجمك لاستعادة وعيك المكسور؛ وهو ما يجسّد موضوع المملكة التي استنزفت الأرواح وفرّغت الأوعية من داخلها. ويقرأ [Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6) عودة الـ *Shade* مواجهةً مباشرة مع إخفاقك السابق تعكس دورة المملكة.
-- **Hyper Light Drifter:** يتوقف البطل عشوائياً في لحظات السكون ليسعل دماً وينحني من الألم، وتبقى نقاط صحته القليلة (5 وحدات فقط) شاهداً دائماً على جسد يحتضر يقاتل ضد ساعته البيولوجية، وهو التطابق الذي يحلله [The Visual Storytelling of Hyper Light Drifter](https://medium.com/@channelthecuz/the-visual-storytelling-of-hyper-light-drifter-c29570c4be4a).
+### 6. Limits
+Tearful monologues in every room cost the hero dignity and the action its pace. Show the wound through brief actions and held-back reactions.
 
-### 5. تطبيقها في الإنتاج
-أضف في ورقة التصميم الأولية (One-Page GDD) جدولاً من 3 صفوف فقط: "الفعل المتكرر في اليد" مقابل "ما يعنيه سردياً للبطل". إذا كان لديك نظام قتال في Godot (مورد، صدّ، أو شفاء) لا يرتبط بأي صف في الجدول، إمّا أن تعيد تسمية وتغليف إشاراته الحسية والبصرية ليتجذر في القصة، أو تحذفه فوراً لتقليل تضخم الأنظمة.
+### 7. Taste test
+> **Ask:** Delete "save the world," "the prophecy," and "the ancient evil" from the whole script. Does the hero still have an urgent personal reason to go through the next door?
+>
+> **Reject if:** the motive is only "you are the one chosen to save the kingdom," with no specific person the hero misses, fears losing, or wants to avenge.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفسدت الميكانيكية السردية عدالة القتال — كأن يسعل البطل المريض عشوائياً وسط هجمة زعيم فيقتلك بلا ذنب منك — سيكره اللاعب الثيمة ويعتبرها غشاً رخيصاً. اجعل الإعاقات التعبيرية تحدث في لحظات الأمان أو بصيغة قابلة للقراءة والتحكم (Risk-Reward) لا كعقوبة عشوائية.
+## 05. Tell the catastrophe in pictures and ruins
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب أخرس الشاشة (بلا نصوص ولا حوارات) أن يستنتج شيئاً حقيقياً عن طبيعة البطل وصراعه من طريقة عمل أزرار القتال والموارد وحدها؟
-> **شرط الرفض:** إذا كان يمكن نقل نظام القتال والموارد حرفياً إلى لعبة خيال علمي أو فانتازيا مرحة دون تغيير قاعدة واحدة أو أثر حسي واحد.
+**Use when:** you are presenting history or a disaster without walls of text.
 
----
+### 1. Human core
+Put a player in front of four silent pictures, or a giant machine half buried in a forest, and they start filling the gaps. A story they worked out stays longer than one read to them, because they helped write it.
 
-## 04. الدافع الشخصي الحميمي وسط عالم أسطوري شاسع (Intimate Personal Stakes Over Generic World-Saving)
+### 2. In practice
+- **Four-panel rule:** tell a side character's story in 3 to 4 panels. (1) Peace. (2) The threat or event. (3) The cost or loss. (4) The scar it left. Show each for 2 to 3 seconds with its own distinct tone.
+- **Monumental corpses:** plant one huge remnant of the disaster in each area's background (a charred giant, a split ship, a bridge that fell during the evacuation). Show it in the parallax from three angles.
+- **Body language instead of text bubbles:** replace written instructions with drawn gestures (a cough, a wary glance, a hand pointing at a symbol on the wall) and short sounds.
+- **Fixed visual vocabulary:** once a symbol stands for danger, disease, or the old power, keep its shape and color across the whole game (glowing purple for infection, for example).
 
-### 1. الجوهر البشري
-الدماغ البشري لا يبكي على "مصير الكون" ولا يهتز لعبارة "الظلام القديم يستيقظ لابتلاع الممالك السبع"؛ هذه مقاسات باردة لا يملك القلب يداً يمسك بها. لكنه يشتعل فوراً حين يرى ابناً متمرداً يحاول الفرار من أب عنيد ليرى وجه أمه لأول مرة، أو محارباً جريحاً يكتشف في قلب انتقامه أنه مسؤول عن طفل بريء ينتظره في المقر. كلما كبُر حجم الأسطورة حولك، وجب أن يصبح السبب الذي يحرّك قدمي البطل أصغر وأكثر حميمية ووجعاً.
+### 3. Dead vs alive
+- **Dead:** you find a giant's corpse in the forest and a 120-word window pops up: "These are the remains of the giant Orion-7, built in 2044, who rebelled against its makers in the Three Years' War..."
+- **Alive:** you walk under a stone giant's palm, its fingers still closed on the wreck of a glowing reactor. In a nearby hut an old survivor shows you four silent pictures: a sky splitting open, giants' shadows burning the village, a body, and a small seed in his own shaking hand.
 
-### 2. التنفيذ العملي
-- **اختبار الجملة الواحدة للدافع:** يجب أن يُصاغ دافع البطل في الساعة الأولى كعلاقة إنسانية محددة بين اسمين (أريد لقاء أمي، أريد إنقاذ أختي، أريد الوصول للقمة لأثبت لنفسي أنني لم أنكسر)، لا كوظيفة إدارية ("تجميع 4 بلورات لختم الشر").
-- **تأخير الأبعاد الكونية:** أبقِ القضية الكبرى للعالم في الخلفية طوال أول 30% من اللعبة؛ دع اللاعب يرتبط بالجرح الشخصي أولاً، ثم اجعل القضية الكونية تتصادم مع هذا الجرح وتضاعف ثمنه.
-- **تذكار مادي للدافع (Anchor Object):** اربط الدافع بغرض بسيط يظهر في أول 5 دقائق (رسالة قديمة، زهرة، لعبة خشبية، مشط مكسور) يعود للظهور في لحظات الانكسار ليُذكّر اللاعب لماذا يقاتل.
-- **مقياس المشهد الصغير:** خصّص بعد كل معركة ملحمية لحظة منزلية صغيرة (شرب شاي، قراءة رسالة، حديث متوتر مع فرد من العائلة) تعيد المقياس من "إلهي" إلى "إنساني".
+### 4. In real games
+- *Hyper Light Drifter* drops text dialogue and uses sequences of pictograms, plus the bodies of technological giants sunk into the landscape, to tell of a war of extermination and the hero's own suffering, as [Hyper Light Drifter and a World Without Words](https://medium.com/@thepirakaslayer/hyper-light-drifter-and-a-world-without-words-1920ea8148d6) and [The Visual Storytelling of Hyper Light Drifter](https://medium.com/@channelthecuz/the-visual-storytelling-of-hyper-light-drifter-c29570c4be4a) analyze.
+- *Hollow Knight* has terse text but delivers its worst historical shocks in silence. In the Abyss you walk over a sea of broken masks, climb the cliff, and witness a silent memory of the Pale King turning his back on you.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** افتتاحية بصوت جهوري: "منذ ألف عام ساد التوازن حتى كسر ملك الفراغ الأختام الأربعة، وأنت المختار الوحيد الذي يجب أن ينقذ عالم إلدوريا من الفناء!".
-- **حيّ ✅ (ذائقة بشرية):** تبدأ الجولة والبطل يسرق مفتاح غرفة أبيه المغلقة ليقرأ رسالة واحدة أخفاها عنه عشرين عاماً؛ العالم من حوله يغلي بحروب الآلهة، لكنه لا يرفع سيفه إلا ليخرج من هذا البيت ويسأل أمه سؤالاً واحداً.
+### 5. In production
+Add a mute and no-text pass to every key scene in Godot: hide the dialogue node and watch only the movement, backgrounds, and pictograms. Build the panels as a sprite sheet of 4 high-contrast frames, with at most 3 main colors per panel, so they read at any resolution and need no translation.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** اختار *Greg Kasavin* عن عمد ألا يجعل *Zagreus* ينقذ العالم الإغريقي من نهاية أسطورية، بل بنى الملحمة كلها حول خلاف عائلي مألوف وموجع: شاب يحاول الخروج من سلطة أبيه الصارم والبحث عن أمه *Persephone*، ما جعل الميثولوجيا الضخمة دافئة وقريبة من القلب. أما البطل نفسه فيقول *Kasavin* إن فكرته انطلقت من شخصية خالدة تتذكر ما جرى بعد موتها ([Roguelikes and Narrative Design with Hades Creative Director Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)).
-- **Nine Sols:** وسط مشروع فضائي ضخم ومؤامرة إبادة حضارية لعشرة حكّام، يرتكز قلب *Yi* على علاقته المؤلمة بأخته *Heng* وتعلّقه المتنامي بالفتى *Shuanshuan*، ويصف كاتب مقابلة [Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview) كيف تُستكشف ثيمات الفقد والندم هنا عبر دراما الشخصيات لا أوصاف الأغراض وحدها.
+### 6. Limits
+Silence becomes torture when it has to explain complex systems, advanced controls, or obscure quest conditions. Never hide the parry button or which door is open. Panels also fail when they are packed with detail that cannot be read in 3 seconds.
 
-### 5. تطبيقها في الإنتاج
-اكتب فوق كل مهمة رئيسية في ملف التخطيط سطرين إلزاميين: "ماذا يحدث للعالم؟" و"ماذا يعني هذا لقلب البطل؟". في شاشة البداية وقائمة المهام (إن وُجدت)، اعرض الهدف بصوت شخصي لا إداري ("ابحث عن أثر أختك في المختبر الشرقي" لا "الهدف: دمّر المولّد #3")، وقلّص مشاهد التمهيد التاريخي إلى أقل من 45 ثانية لصالح مشهد إنساني فوري.
+### 7. Taste test
+> **Ask:** Can someone who has never played watch the panels, or cross the ruined room, and name the emotion (fear, grief, betrayal, hope) within 5 seconds of finishing, with no explanation?
+>
+> **Reject if:** a text note had to be placed beside the scene, because the pictures and ruins alone look like vague decoration.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّل الدافع الشخصي إلى ميلودراما مفرطة ومناجاة ذاتية باكية في كل غرفة، يفقد البطل وقاره ويختنق إيقاع الأكشن. اجعل الجرح الشخصي ينكشف عبر الأفعال المقتضبة والانفعالات المكبوتة لا عبر خطب عن المشاعر.
+## 06. Hide known abilities in a manual players decipher
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو حذفت كلمات "إنقاذ العالم" و"النبوءة" و"الشر القديم" من النص كله، هل يبقى للبطل سبب شخصي حارق يجعله يدخل الباب التالي؟
-> **شرط الرفض:** إذا كان دافع البطل مجرد "أنت المختار لإنقاذ المملكة" بلا شخص واحد محدد يشتاق إليه أو يخشى فقدانه أو يثأر له.
+**Use when:** you are designing a map, manual, or manuscript the player discovers in the world.
 
----
+### 1. Human core
+You leaf through an old booklet in a foreign language, connect a pencil sketch with a statue you passed two hours ago, and realize you could have done this the whole time. Knowledge becomes the best upgrade in the game.
 
-## 05. السرد الصامت بالصور التوضيحية وأطلال الكارثة (Wordless Pictographic & Archaeological Storytelling)
+### 2. In practice
+- **Assemble it page by page:** scatter 20 to 40 pages through the world and start with only two puzzling ones. Each new page explains some of the past and exposes a hidden rule in the present: a shortcut, a ritual, a combination of abilities.
+- **Pictures first, cipher second:** 70% of each page is readable through drawings, maps, arrows, and scribbles. Lock 30% behind a cipher or invented language that leads to deeper secrets and a hidden ending.
+- **Notes from the previous owner:** add marginalia in a different pen (red circles, question marks, crossed-out lines) from someone who made this journey first, and got it wrong or survived.
+- **Doors locked by knowledge:** build 2 to 3 abilities or secrets that work in the code from the first minute, but that the player learns about only from a page found mid-game.
 
-### 1. الجوهر البشري
-حين تحرم اللاعب من القاموس والنصوص الشارحة وتتركه أمام أربع صور صامتة متتابعة أو جثة عملاق آلي مدفون نصفه في الغابة، يستيقظ فيه ذلك الفضول البدائي الذي يملأ الفراغ بخياله الخاص. القصة التي يستنتجها اللاعب بنفسه من صورة صامتة تترسّخ في وجدانه أعمق بعشرة أضعاف من فقرة تقرأها عليه شخصية ثرثارة، لأن عقله يصبح شريكاً في تأليفها لا مجرد مستمع سلبي.
+### 3. Dead vs alive
+- **Dead:** a gray "Codex" menu in one font with 50 text files in alphabetical order. The player opens it once to clear the red dot, because nothing in it changes how they play.
+- **Alive:** you pick up a torn page from an old pilgrim's guide: a sketch map, a coffee stain, a red circle around an ordinary waterfall you passed two hours ago. You go back, press the button drawn in the margin, and a wall splits open. It was never locked.
 
-### 2. التنفيذ العملي
-- **قاعدة المربعات الأربعة (4-Panel Pictogram Rule):** عند تقديم قصة شخصية جانبية بلا كلمات، اختصرها في 3 إلى 4 لوحات مصوّرة متعاقبة (1: الوضع السلمي، 2: التهديد أو الحدث، 3: الكلفة أو الفقد، 4: الندبة الحالية) مع زمن عرض 2 إلى 3 ثوانٍ لكل لوحة ونغمة صوتية مميزة.
-- **مقياس الجثث التذكارية (Monumental Silhouette Landmarks):** ازرع في خلفية كل منطقة معلماً هائلاً من بقايا الكارثة (عملاق متفحم، سفينة مشطورة، جسر انهار أثناء الهروب) يظهر في الـ *Parallax* من ثلاث زوايا مختلفة خلال الاستكشاف ليفرض وزنه التاريخي.
-- **إشارات الجسد بدل فقاعات النص:** استبدل التعليمات النصية بإيماءات مرسومة على الشخصية (سعال، التفاتة حذرة، إشارة باليد نحو رمز على الجدار) مع مؤثرات صوتية قصيرة توصل المعنى عاطفياً.
-- **ثبات الرموز البصرية (Iconic Lexicon):** إذا استخدمت رمزاً للخطر أو للمرض أو للقوة القديمة في اللوحات الصامتة، ثبّت شكله ولونه في كل أنحاء اللعبة (مثلاً بنفسجي متوهج للعدوى) ليبني اللاعب قاموساً بصرياً مستقراً.
+### 4. In real games
+- *Tunic* is built around an old instruction booklet written in the unknown Trunic language and covered in pencil notes. Its pages do not hand you stronger swords. They teach you to pray at shrines or walk golden paths that were open from the start.
+- *Hollow Knight* makes the map a living document. Cornifer draws it by hand, you complete it with a quill at each bench, and his wife Iselda sells you pins and markers. [Hollow Knight Interface Design Analysis](https://champicky.com/2022/03/23/hollow-knight-interface-design-analysis/) notes that even her shop window is decorated with Iselda's head. [Hollow Knight, Metroidvanias, and Storytelling (Mechanics of Magic)](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) says that having many paths to remember makes players more alert to danger.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تجد جثة عملاق في الغابة، فتنبثق نافذة نصية من 120 كلمة تشرح: "هذه بقايا العملاق أوريون-7 الذي بُني عام 2044 وتمرد على صانعيه في حرب السنوات الثلاث...".
-- **حيّ ✅ (ذائقة بشرية):** تمر تحت كف عملاق حجري هائل ما زالت أصابعه مطبقة على حطام مفاعل متوهج، ثم تجد في كوخ قريب ناجياً عجوزاً يعرض عليك أربع صور صامتة: سماء تنشق، ظلال العمالقة تحرق القرية، جسد ممدد، وبذرة صغيرة في يده المرتجفة.
+### 5. In production
+Skip the complex text engine. In Godot, make a page viewer (`TextureRect`, a page turn under 0.25 seconds, and `Zoom`) fed by an array of drawn images and an `unlocked_pages: Array[bool]` flag. Link secrets to pages through arrows and mini maps, which cuts translation work and keeps the document clear in any language.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hyper Light Drifter:** استغنت اللعبة بالكامل عن الحوار النصي، واستخدمت لوحات مصوّرة (*Pictograms*) متسلسلة وجثث عمالقة التكنولوجيا المغمورة في الطبيعة لسرد حرب إبادة وحشية ومعاناة البطل الشخصية، مما حول كل لاعب إلى مؤرخ متعاطف كما يحلل [Hyper Light Drifter and a World Without Words](https://medium.com/@thepirakaslayer/hyper-light-drifter-and-a-world-without-words-1920ea8148d6) و[The Visual Storytelling of Hyper Light Drifter](https://medium.com/@channelthecuz/the-visual-storytelling-of-hyper-light-drifter-c29570c4be4a).
-- **Hollow Knight:** رغم وجود نصوص مقتضبة، تروي أهم صدماتها التاريخية صمتاً بالكامل؛ كمشهد الهبوط إلى *The Abyss* حيث تمشي فوق بحر من الأقنعة المكسورة وتتسلق الجرف لتشهد ذكرى صامتة للملك الشاحب وهو يدير ظهره لك.
+### 6. Limits
+Hide the parry or the basic heal behind a cipher and players will quit within fifteen minutes, sure the game is broken. Save the cipher for advanced techniques, secrets, shortcuts, and the true ending.
 
-### 5. تطبيقها في الإنتاج
-أدرج خطوة "اختبار الكتم" (Mute & No-Text Pass) عند بناء كل مشهد محوري في Godot: أخفِ عقدة الحوار مؤقتاً وشاهد الحركة والخلفيات والـ *Pictograms*. صمّم اللوحات الصامتة كـ *Sprite Sheet* من 4 إطارات عالية التباين (بحد أقصى 3 ألوان رئيسية في اللوحة الواحدة) لتكون مقروءة على كل دقة شاشة دون الحاجة لترجمة أو توطين نصي أصلاً.
+### 7. Taste test
+> **Ask:** Does the player open this document hoping for a solution or secret that changes how they play right now?
+>
+> **Reject if:** it is a passive text archive that changes no decision about where to go or what to do once it is closed.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الصمت المطلق يصبح تعذيباً حين يُستخدم لتفسير أنظمة لعب معقدة أو مفاتيح تحكم متقدمة أو شروط فتح مهمة غامضة؛ الغموض للشعور والأسطورة، لا لإخفاء زر الصدّ أو وجهة الباب المفتوح. كما تفشل اللوحات الصامتة إذا حُشيت بتفاصيل دقيقة متزاحمة لا تُقرأ في 3 ثوانٍ.
+## 07. Change a familiar room and skip the lecture
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا شاهد شخص لم يلعب اللعبة مشهد اللوحات الصامتة أو عبر الغرفة الأثرية، هل يفهم العاطفة المركزية (خوف، حزن، خيانة، أمل) خلال 5 ثوانٍ دون شرح إضافي؟
-> **شرط الرفض:** إذا اضطر المطور لوضع "مذكرة نصية" بجوار المشهد البصري تشرح ما حدث فيه لأن الصور والأطلال وحدها تبدو مجرد زينة غامضة بلا دلالة.
+**Use when:** you are showing how the player's progress and choices affect the world or the village.
 
----
+### 1. Human core
+"Your reputation dropped by 10 toward the path of evil" ends any honest feeling, and so does a sermon. The real world hands out no virtue points. A bird stops singing. A lit window goes dark. Players who find a familiar corridor changed by what they did an hour ago feel responsible.
 
-## 06. الوثيقة الغامضة التي تتكشّف شفرتها أثناء اللعب (Decipherable Diegetic Artifact & Manual Lore)
+### 2. In practice
+- **Change a room the player knows:** pick 1 to 2 central areas they cross often early in the game, and alter their light, sound, obstacles, and residents after a major event.
+- **Let them hear it:** after the choice or disaster, replace the warm tune or a side character's humming with heavy silence, wind, or a broken note in the same spot.
+- **Persist small traces:** save decisions as permanent objects. A flower on a grave, the empty chair where a friend sat, a bridge closed by infection, a gift hanging on the hub wall.
+- **No morality bar:** never show good and evil meters, karma numbers, or moral advice on loading screens. Residents react from their own limited point of view, never as judges.
 
-### 1. الجوهر البشري
-قليل من لحظات الألعاب يضاهي تلك القشعريرة الطفولية حين تقلّب كتيّباً قديماً بلغة أجنبية، وفجأة تربط رسماً مرسوماً بقلم رصاص على الهامش بتمثال رأيته قبل ساعتين فتصرخ: "يا إلهي! كانت هذه القدرة في يدي طوال الوقت!". حين تحوّل الوثيقة أو الخريطة أو الكتيّب من مجرد قائمة تعليمات جافة إلى أثر مادي داخل العالم ينفتح بالتدريج، تتحول المعرفة نفسها إلى أعظم ترقية استكشافية في اللعبة.
+### 3. Dead vs alive
+- **Dead:** you break the old seal to advance. A red skull appears with "You have committed a dark act! This will affect the ending." Your companion cries: "Shame on you! Greed blinds the heart!"
+- **Alive:** you break the seal and return to the safe crossroads you know by heart. Glowing blisters block the passages. The simple enemies now blow themselves up. The mine worker who hummed to you every time you passed whispers scrambled words at the wall.
 
-### 2. التنفيذ العملي
-- **التدرّج الممزق (Incremental Page Assembly):** قسّم الوثيقة إلى 20 إلى 40 صفحة مبعثرة في العالم بحيث تبدأ بصفحتين غامضتين فقط، وكل صفحة جديدة لا تشرح الماضي فحسب بل تكشف قاعدة خفية في الحاضر (اختصار، طقس، أو تركيب قدرات).
-- **طبقتان من القراءة (Visual First, Cipher Second):** اجعل 70% من معلومات الصفحة مفهومة عبر الرسوم والخرائط والأسهم والشخبطات اليدوية، و30% محجوبة بشفرة أو لغة عالمية يكافأ من يفكّها بأسرار أعمق ونهاية خفية.
-- **ملاحظات المالك السابق (Marginalia):** أضف هوامش مرسومة بقلم مختلف (دوائر حمراء، علامات استفهام، خطوط مشطوبة) توحي بأن شخصاً سبقك في هذه الرحلة وأخطأ أو نجا قبلك.
-- **أبواب معرفة لا أبواب أقفال (Knowledge-Gating):** صمّم 2 إلى 3 قدرات أو أسرار متاحة تقنياً منذ الدقيقة الأولى في الكود، لكن اللاعب لن يعرف وجودها إلا حين يعثر على صفحتها في منتصف اللعبة.
+### 4. In real games
+- *Hollow Knight*: breaking a Dreamer's seal or defeating Broken Vessel turns the Forgotten Crossroads into the Infected Crossroads. The light changes, familiar routes are blocked, and gentle Myla is lost, all without a moral speech. [Hollow Knight, Metroidvanias, and Storytelling (Mechanics of Magic)](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) relays a reading in which the game leaves the player to decide whether to keep Hallownest's order or break it.
+- *Nine Sols*: the Four Seasons Pavilion fills with keepsakes and drawings as Yi looks after its residents and gives Shuanshuan his time, with no morality counter. The interviewer notes that the true ending opens only after these residents' side stories are complete ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قائمة "Codex" رمادية موحّدة الخط تعرض 50 ملفاً نصياً بترتيب أبجدي، يفتحها اللاعب مرة واحدة لإطفاء النقطة الحمراء المزعجة ثم لا يقرأ منها حرفاً لأنها لا تغيّر شيئاً في لعبه.
-- **حيّ ✅ (ذائقة بشرية):** تلتقط صفحة ممزقة من دليل حجّ قديم مرسوم عليها مخطط خريطة ببقعة قهوة ودائرة حمراء حول شلال عادي مررت به قبل ساعتين؛ تعود للشلال وتضغط الزر المرسوم في الهامش فينشق جدار سري لم يكن مقفلاً أبداً سوى بجهلك.
+### 5. In production
+Build a simple `WorldPhase` system in Godot with at most 3 states per area: `intact`, `strained`, `transformed`. Each state swaps one TileMap node, the lighting, the audio track (`AudioStreamPlayer`), and the enemy spawn array. Do not duplicate the whole map. Changing 15 to 20% of the decoration, lighting, and music in the central corridors is enough of a shock.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Tunic:** صنعت معجزة تصميمية كاملة حول كتيّب تعليمات قديم مكتوب بلغة *Trunic* المجهولة ومليء بملاحظات بالقلم الرصاص؛ فصفحاته لا تمنحك سيوفاً أقوى، بل تعلّمك أنك تستطيع الدعاء أمام المزارات أو السير عبر الممرات الذهبية التي كانت مفتوحة منذ بداية اللعبة، لتحوّل الاكتشاف المعرفي إلى السرد واللعب معاً.
-- **Hollow Knight:** حولت الخريطة نفسها إلى وثيقة حية يرسمها *Cornifer* بيده وتكملها أنت بالريشة عند كل مقعد راحة، مع تعليقات ودبابيس تشتريها من زوجته *Iselda*، ما حوّل عنصر الواجهة إلى أثر قصصي ملموس. ويلاحظ [Hollow Knight Interface Design Analysis](https://champicky.com/2022/03/23/hollow-knight-interface-design-analysis/) أن نافذة متجرها نفسها مزيّنة برأس *Iselda*، وتذكر تدوينة [Hollow Knight, Metroidvanias, and Storytelling](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) أن كثرة المسارات التي على اللاعب تذكّرها ترفع انتباهه للخطر.
+### 6. Limits
+Consequences that lock essential content or ruin progress, with no warning and no dramatic compensation, feel like betrayal. Keep alternative routes open, and make the link between the action and the change clear.
 
-### 5. تطبيقها في الإنتاج
-لا تبنِ محرك نصوص معقداً لكتيّب الوثيقة؛ أنشئ في Godot عقدة عرض صفحات (`TextureRect` مع انتقال قلب صفحة سريع أقل من 0.25 ثانية وإمكانية تكبير `Zoom`) تغذّيها مصفوفة صور مرسومة بعناية مع علم `unlocked_pages: Array[bool]`. اجعل ربط الأسرار بالصفحات يتم عبر طبقة تلميحات بصرية (أسهم وخرائط مصغّرة) لتقليل عبء الترجمة وضمان وضوح الوثيقة بأي لغة.
+### 7. Taste test
+> **Ask:** Within the first 30 seconds back in the area, does the player see and hear that the world changed, without any text saying what happened?
+>
+> **Reject if:** the game relies on karma points or preachy lines to say an act was bad or noble while the rooms and music stay exactly the same.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أخفيت الميكانيكيات الأساسية للقتال والنجاة (كالصدّ أو الشفاء الأساسي) خلف شفرة غامضة، سيتوقف اللاعب عن اللعب خلال ربع ساعة وهو يظن أن اللعبة مكسورة. احتفظ بالشفرة والغموض للتقنيات المتقدمة والأسرار والاختصارات والنهاية الحقيقية، لا لأساسيات البقاء.
+## 08. Write all the lore, show a third
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يفتح اللاعب هذه الوثيقة بدافع الفضول الحقيقي ليبحث فيها عن حلّ لغز أو سرّ يغيّر طريقة لعبه الآن؟
-> **شرط الرفض:** إذا كانت الوثيقة مجرد أرشيف نصي سلبي لا يغيّر أي قرار مكاني أو ميكانيكي يتخذه اللاعب فور إغلاقها.
+**Use when:** you are deciding what to explain to the player and what to leave open.
 
----
+### 1. Human core
+A myth explained in full reads like a wiki article, with nothing left to think about tomorrow. Show about 30% of a consistent truth, keep 70% under water, and players will argue about it for years. That works only if the author knows the whole truth and chooses what to hold back.
 
-## 07. عواقب العالم الحية دون خطابة أو مقياس أخلاقي فج (Non-Preachy Environmental Consequence)
+### 2. In practice
+- **Internal bible:** write 100% of the timeline, the logic of the supernatural, and the real motives in an internal production file. Let only 30 to 40% of it appear directly in the game.
+- **Leave two joints open:** pick two big questions at the heart of the myth (is the higher power merciful or cruel, who fired the first shot) and plant evidence that conflicts but supports both readings.
+- **Names people would say:** name places and institutions the way residents would ("the Silent Brotherhood," "City of Tears," "the Miracle"), with no technical names that explain their role in the plot.
+- **Clear present, unclear past:** the player's current goal and the emotion of the moment stay 100% clear. Aim the mystery at deep history and metaphysics (60% unclear).
 
-### 1. الجوهر البشري
-لا شيء يقتل الصدق العاطفي في لعبة استكشاف أسرع من ظهور رسالة تقول "لقد انخفضت سمعتك -10 نحو طريق الشر!" أو شخصية تقف لتلقي عليك خطبة أخلاقية عن خطورة أفعالك. العالم الحقيقي لا يمنحك نقاط فضيلة، بل يغيّر لون سمائه، ويصمت طائره المغرّد، وتغلق إحدى النوافذ التي كانت تضيء لك الطريق؛ وحين يعود اللاعب إلى ممر مألوف فيجده قد تغيّر بصمت بسبب ما فعله قبل ساعة، يشعر بثقل المسؤولية في عظامه دون كلمة وعظ واحدة.
+### 3. Dead vs alive
+- **Dead:** either an old sage answers every riddle in one long scene, or the script throws out lines like "The ash weeps behind the mirror of time" that the writer cannot explain either.
+- **Alive:** one witness praises the heavenly power that healed her village. Another curses it because it deformed his children. Both give concrete details that match the buildings around you. Judging the power is left to you.
 
-### 2. التنفيذ العملي
-- **قاعدة "غيّر الغرفة التي ألفها اللاعب":** اختر 1 إلى 2 منطقة مركزية يمر بها اللاعب بكثرة في أول اللعبة، وعدّل حالتها البيئية (إضاءة، صوتيات، عوائق، سلوك سكان) بعد حدث مفصلي كبير ليشهد أثره بوضوح.
-- **مؤشر العاقبة الصوتي (Acoustic Consequence):** استبدل الألحان الدافئة أو دندنة شخصية جانبية بصمت ثقيل، أو صوت ريح، أو نغمة مكسورة في المكان ذاته بعد القرار أو الكارثة.
-- **الأثر المادي الصغير (Micro-State Persistence):** احفظ أثر قرارات اللاعب كعناصر فيزيائية دائمة في العالم: زهرة وُضعت على قبر، كرسي فارغ كان يجلس عليه صديق، جسر أُغلق بالعدوى، أو هدية معلّقة في جدار المقر.
-- **حظر شريط الأخلاق:** امتنع تماماً عن عرض مؤشرات "خير/شر" أو أرقام كارما أو نصائح أخلاقية على شاشة التحميل؛ دع السكان يتفاعلون من منظورهم الذاتي المحدود لا كقضاة مطلقين.
+### 4. In real games
+- *Blasphemous*: The Game Kitchen said it prefers players to discover the world's stories and discuss them among themselves, and that its tales draw on the legends of Seville and on mystic writers ([Interview with The Game Kitchen — DarkRPGs](https://darkrpgs.home.blog/2019/09/20/interview-with-the-game-kitchen-the-spanish-team-behind-the-dark-metroidvania-blasphemous/)). The nature and motives of the Miracle stay open to interpretation. For the cultural influences behind the sequel, see [How Language Barriers and Cultural Influences Led to Blasphemous 2 — Epic Games](https://store.epicgames.com/news/how-language-barriers-and-cultural-influences-led-to-the-creation-of-blasphemous-2).
+- *Hollow Knight*: the origins of the Void and the Pale King's decisions stay in shadow, and debate went on for years after release. [Hollow Knight, Metroidvanias, and Storytelling (Mechanics of Magic)](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) observes that much of the detail is missed by anyone who does not dig, so most players rely on story obsessives to find it.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تختار كسر الختم القديم لتتقدم في القصة، فتظهر أيقونة جمجمة حمراء مع نص "لقد ارتكبت فعلاً مظلماً! ستتأثر النهاية"، ثم يصرخ مرافقك: "يا للعار، كيف فعلت هذا؟ الطمع يعمي القلوب!".
-- **حيّ ✅ (ذائقة بشرية):** تكسر الختم وتعود للمفترق الآمن الذي حفظته عن ظهر قلب، فتجد الممرات قد انسدت ببثور متوهجة، والأعداء البسطاء صاروا ينفجرون يأساً، وعاملة المنجم التي كانت تدندن لك بلطف كلما مررت صارت تهمس بكلمات مشوّشة وتحدّق في الجدار بلا غناء.
+### 5. In production
+Keep an internal file named `WORLD_TRUTH_PRIVATE.md` that players never see, holding the full timeline and the real causes. When you review dialogue or an item description, cut the last sentence if it explains the meaning, and keep only the sensory testimony or the concrete trace.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** عند كسر أحد أختام الـ *Dreamers* أو هزيمة *Broken Vessel* تتحول *Forgotten Crossroads* إلى *Infected Crossroads*؛ تتغير الإضاءة، تُسد الطرق المعتادة، وتنقلب *Myla* الوديعة بصمت مأساوي دون خطبة أخلاقية واحدة، ما يجسّد أثر تدخل اللاعب في دورة المملكة. وتنقل تدوينة [Hollow Knight, Metroidvanias, and Storytelling](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) قراءةً ترى أن اللعبة تترك للاعب أن يقرر الإبقاء على نظام *Hallownest* أو كسره.
-- **Nine Sols:** يمتلئ المقر (*Four Seasons Pavilion*) بالدفء والتذكارات والرسومات حين يعتني *Yi* بسكان القاعدة ويمنح *Shuanshuan* وقتاً، دون عدّاد أخلاق مبتذل. ويلاحظ كاتب المقابلة أن النهاية الحقيقية لا تُفتح إلا بعد إكمال قصص هؤلاء الجانبية ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
+### 6. Limits
+Mystery does not cover lazy writing. If the secrets contradict each other with no internal logic, or players cannot tell why they are fighting this boss, interest turns into boredom. Never make practical goals or the hero's core relationships vague.
 
-### 5. تطبيقها في الإنتاج
-نفّذ تحولات العالم في Godot عبر نظام `WorldPhase` بسيط (3 حالات كحد أقصى لكل منطقة: `intact`, `strained`, `transformed`) يبدّل عقدة واحدة للـ *TileMap* والإضاءة ومسار الصوت (`AudioStreamPlayer`) ومصفوفة التوليد للأعداء. لا تنسخ الخريطة كاملة؛ يكفي تعديل 15–20% من الديكورات والإضاءة والموسيقى في الممرات المركزية لتوليد صدمة نفسية هائلة بتكلفة إنتاج محدودة.
+### 7. Taste test
+> **Ask:** Can the writer answer every hidden question clearly inside the team, while the player leaves with two questions worth arguing about?
+>
+> **Reject if:** a closing monologue explains the whole myth and shuts every door, or the writer cannot explain their own symbols because they are random mysterious words.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت عواقب العالم تعاقب اللاعب بإغلاق محتوى أساسي أو إفساد التقدم دون أي إنذار مسبق أو تعويض درامي مفهوم، سيشعر بالخيانة لا بالمسؤولية. احرص على أن تبقى الممرات البديلة مفتوحة وأن يربط اللاعب بوضوح بين فعله وبين ما تغيّر حوله.
+## 09. Plant the cracks before the unreliable narrator's reveal
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يلاحظ اللاعب تغيّر العالم بعد قراره أو تقدمه بعينيه وأذنيه خلال أول 30 ثانية من عودته للمنطقة، دون أن يخبره أي نص بما حدث؟
-> **شرط الرفض:** إذا اعتمدت اللعبة على "نقاط كارما" أو جمل وعظية مباشرة لتخبر اللاعب أن ما فعله كان سيئاً أو نبيلاً، بينما تبقى الغرف والموسيقى كما هي تماماً.
+**Use when:** you are building a psychological story on doubt or distorted memory.
 
----
+### 1. Human core
+Fast action games train players to trust their eyes, because staying alive depends on reading the screen at once. If trauma, a time drug, or a broken memory breaks that trust (the neighbor who comforted you never existed, the killing you planned was a guided hallucination), their own combat skill starts to worry them.
 
-## 08. الغموض المحسوب وجبل الجليد الأسطوري (Deliberate Ambiguity & Iceberg Mythos)
+### 2. In practice
+- **Tie the crack to the retry:** make the quick restart part of the faulty perception (foresight, a time disorder, a videotape rewinding), so repeating a room wears at the hero's mind.
+- **Early micro-glitches:** plant 3 to 4 small contradictions before the big reveal: a smudged date on a newspaper, a number of glasses that changes between two shots, an enemy's line that matches an old dream. No loud UI element points at them.
+- **Let the UI betray them once:** at a pivotal moment a dialogue option trembles and changes, a timer runs backward, or the map hides the room they were just in.
+- **Fair on a second viewing:** every time break or hallucination needs a consistent explanation when the scene is replayed. "It was all a dream!" is a betrayal.
 
-### 1. الجوهر البشري
-الأسطورة التي تُشرح بنسبة 100% تموت في اللحظة التي يغلق فيها اللاعب اللعبة؛ تتحول من عالم سحري إلى مقالة ويكيبيديا باردة لا شيء فيها يستدعي التفكير غداً. العقل البشري مولع بملء المساحات المظلمة بين النجوم، وحين تمنحه 30% من الحقيقة الصلبة المتماسكة وتُخفي 70% تحت الماء بوعي كامل منك كمخرج، يظل العالم يتنفس في خيال اللاعبين لسنوات. الفرق بين الغموض البارع والغموض الفارغ هو أن المؤلف يعرف الحقيقة الكاملة تحت الجليد لكنه يختار بذكاء ألا يفضحها كلها.
+### 3. Dead vs alive
+- **Dead:** eight hours of ordinary action, then in the second-to-last scene the boss laughs: "You were insane all along! Everything you saw was an illusion!"
+- **Alive:** after every quick round of killing, the tape runs backward and you hear the same word from your psychiatrist. In one room the bodies lie in a different order. A guard waves off your question, because what you think happened today happened three days ago.
 
-### 2. التنفيذ العملي
-- **قاعدة وثيقة الحقيقة الداخلية (Internal Bible Rule):** اكتب لنفسك كفريق 100% من التسلسل التاريخي ومنطق السحر والدوافع الحقيقية في ملف إنتاج داخلي، ثم اسمح لـ 30%–40% فقط منها بالظهور المباشر في اللعبة.
-- **اترك مفصلين بلا إجابة حاسمة:** حدّد عمداً سؤالين كبيرين في قلب الأسطورة (مثل: هل القوة العليا رحيمة أم قاسية؟ من أطلق الطلقة الأولى؟) وازرع أدلة متناقضة لكنها منطقية لكلا التأويلين.
-- **التسمية الموحية لا التفسيرية:** سمِّ الأماكن والمؤسسات بأسماء يحكي بها أهل ذلك العالم أنفسهم ("الأخوية الصامتة"، "مدينة الدموع"، "المعجزة") لا بأسماء تقنية تشرح وظيفتها السردية.
-- **وضوح الحاضر وغموض الماضي:** حافظ على وضوح تام لهدف اللاعب الحالي وعاطفة اللحظة (100% وضوح)، ووجّه الغموض نحو التاريخ العميق والماورائيات (60% غموض) حتى لا يضيع اللاعب وسط ضباب مربك.
+### 4. In real games
+- *Katana ZERO*: Justin Stander made the drug Chronos the spine that joins instant retries, play, and Zero's collapsing sense of time. A death is a failed plan in his head, while therapy sessions, nightmares, and masked men wear down the player's certainty about who is victim and who is executioner, a subject for [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e). Stander says he wanted the drug to feel real within the world, so he showed its harms as well as its benefits ([Katana ZERO Developer Justin Stander Interview — Red Bull](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)).
+- *Hotline Miami* mixes sudden violence with surreal moments in the hero's apartment and meetings with masked figures. A later reveal of coma and breakdown reinterprets every mission the player obediently carried out.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** إمّا عالم يُشرح بالكامل في مشهد طويل أمام "حكيم العجوز" الذي يجيب عن كل لغز، وإمّا "غموض مزيّف" يرمي جملاً مبهمة من نوع "الرماد يبكي خلف مرآة الزمن" بينما الكاتب نفسه لا يعرف ماذا تعني.
-- **حيّ ✅ (ذائقة بشرية):** تصادف شاهداً يمدح القوة السماوية التي شفت قريته وآخر يلعنها لأنها مسخت أبناءه، وكلاهما يروي تفاصيل ملموسة متسقة مع العمارة حولك؛ فتدرك أن وراء الستار منظومة عميقة لها قوانينها، لكنك وحدك تقرر كيف تحكم عليها.
+### 5. In production
+In Godot, add a `PerceptionLayer` to dialogue and exploration scenes, with a light shader for color distortion or a VHS flicker of at most 0.15 seconds. Enable it only at emotional breaks, never during active combat. Write 3 early hints into the timeline sheet before starting the fifth scene.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Blasphemous:** قال فريق *The Game Kitchen* إنه يفضّل أن يكتشف اللاعبون قصص العالم ويتناقشوا فيها بأنفسهم، وإن حكاياته مستلهمة من أساطير إشبيلية وكتّاب التصوف ([Interview with The Game Kitchen — DarkRPGs](https://darkrpgs.home.blog/2019/09/20/interview-with-the-game-kitchen-the-spanish-team-behind-the-dark-metroidvania-blasphemous/))، فبقيت طبيعة "المعجزة" (*The Miracle*) ودوافعها في تأويلات اللاعبين. وعن المؤثرات الثقافية وراء الجزء الثاني انظر [How Language Barriers and Cultural Influences Led to Blasphemous 2 — Epic Games](https://store.epicgames.com/news/how-language-barriers-and-cultural-influences-led-to-the-creation-of-blasphemous-2).
-- **Hollow Knight:** رغم دقة *Team Cherry* في رسم مأساة *Hallownest* داخلياً، بقيت أصول *The Void* وتفاصيل قرارات *The Pale King* مغلّفة بالظل المقصود، ما ولّد نقاشات ومقالات تحليلية استمرت سنوات بعد الإطلاق. وتلاحظ تدوينة [Hollow Knight, Metroidvanias, and Storytelling](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) أن تفاصيل كثيرة تفوت من لا ينقّب، فيعتمد معظم اللاعبين على المهووسين بالقصة لاكتشافها.
+### 6. Limits
+Screen noise during fights that need millisecond precision feels like being robbed of a fair parry. Combat telegraphs always stay clear. Perception breaks before the fight, after it, or in the move between rooms.
 
-### 5. تطبيقها في الإنتاج
-أنشئ ملفاً داخلياً اسمه `WORLD_TRUTH_PRIVATE.md` لا يظهر للاعب أبداً، وضع فيه الجدول الزمني الكامل والروابط السببية الحقيقية. عند مراجعة أي حوار أو وصف أداة، طبّق "مقص الجليد": احذف الجملة الأخيرة التي تفسّر المعنى المباشر وأبقِ الشهادة الحسية أو الأثر الملموس فقط.
+### 7. Taste test
+> **Ask:** If players replay the first run knowing the truth, will they find at least 3 visual or dialogue clues that now mean something frightening?
+>
+> **Reject if:** the reveal is a surprise trick at the end with no trace in the earlier level design or play.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الغموض لا يغطي الكسل الكتابي؛ إذا لاحظ اللاعب أن الأسرار متناقضة بلا منطق داخلي، أو عجز عن فهم لماذا يقاتل هذا الزعيم أصلاً، سيتحول السحر إلى ضجر ولامبالاة. لا تستخدم الغموض أبداً في الأهداف العملية أو العلاقات العاطفية الأساسية للبطل.
+## 10. Write the boss's tragedy before the moves
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع الكاتب الإجابة بوضوح تام عن الأسئلة المخفية وراء الأسطورة داخل الفريق، بينما يخرج اللاعب من اللعبة ومعه سؤالان مثيران للنقاش حول تأويلها؟
-> **شرط الرفض:** إذا شُرحت الأسطورة بالكامل في مونولوج ختامي يغلق كل باب للخيال، أو إذا عجز الكاتب نفسه عن تفسير رموزه لأنها مجرد كلمات غامضة عشوائية.
+**Use when:** you are about to write a boss's moves or introduce the boss to the player.
 
----
+### 1. Human core
+A giant with a thick health bar is forgotten in ten minutes. A boss people remember has a cause, a scar, and a terrible mistake that explains why they stand in your way. When they falter in the last phase or mutter a lost name, the player wins and grieves a little.
 
-## 09. تصدّع الإدراك والراوي غير الموثوق وسط الأكشن (Unreliable Perception & Fractured Chronology)
+### 2. In practice
+- **Drama sheet before attack sheet:** answer three questions first. What is this boss protecting? What wound broke them? How does the body show it (a limp guarding a bad leg, a blind sentinel listening for your steps)?
+- **Foreshadow through the area:** for the 15 to 25 minutes before the meeting, tell the boss's life through statues, victims, or weapon marks on the walls.
+- **Phase change as drama:** phase two is never only "+30% speed and fire attacks." Tie it to a breakdown or a sacrifice: they tear off the mask, stab themselves to wake an old power, or call on a sister's ghost.
+- **An honest death:** give the fall 3 to 6 seconds and a gesture that fits who they were (a bow, a broken murmur, the weapon dropping before the body). Never one shared explosion.
 
-### 1. الجوهر البشري
-في ألعاب الأكشن الخاطفة، يثق اللاعب بعينيه ثقة عمياء لأن البقاء حياً يتطلب قراءة فورية لما يظهر على الشاشة. حين تستخدم الصدمة أو العقار الزمني أو الذاكرة المجزّأة لكسر هذه الثقة بهدوء — فتكتشف أن الجار الذي واساك لم يكن موجوداً، أو أن القتل الذي خططت له ببرود كان هلوسة موجهة — يتحول إتقانك القتالي نفسه إلى مصدر قلق وجودي يربكك بعمق لا تنساه.
+### 3. Dead vs alive
+- **Dead:** "THE IRON GUARDIAN" fills the screen and he shouts: "You shall not pass, intruder!" He fires three identical laser rings until his bar empties, then bursts into gold coins.
+- **Alive:** the corridor holds the bodies of students who died defending their blind teacher. He stands bent over, wiping a broken sword. In phase two he removes the blindfold. His steps slow, then come desperate swings. He wants you to let him rest.
 
-### 2. التنفيذ العملي
-- **ربط التصدّع بميكانيكية الإعادة (Diegetic Rewind/Failure):** برّر إعادة المحاولة السريعة كجزء من خلل الإدراك (رؤية مسبقة، اضطراب زمني، شريط فيديو يتراجع) بحيث يصبح تكرار الغرفة جزءاً من تآكل عقل البطل.
-- **الشقوق المجهرية المبكرة (Micro-Glitches):** ازرع 3 إلى 4 تناقضات بصرية صغيرة قبل الكشف الكبير (تاريخ ممسوح على جريدة، عدد كؤوس يتغيّر بين لقطتين، جملة ينطقها عدو وتطابق حلماً قديماً) دون لفت الانتباه إليها بعنصر واجهة صارخ.
-- **كسر الواجهة والقواعد (Diegetic UI Betrayal):** دع خلل الإدراك يمسّ أدوات اللاعب نفسها في لحظة محورية (خيار حوار يرتجف ويتبدّل، مؤقت ينعكس، أو خريطة تُخفي غرفة كنت فيها للتو) ليشعر اللاعب أن الشك دخل إلى يده.
-- **مفتاح إعادة القراءة العادل (Fair Play Rewatch):** تأكد أن كل تصدّع زمني أو هلوسة له تفسير متماسك منطقياً حين يعيد اللاعب المشهد الثاني؛ المفاجأة الرخيصة ("كان كل شيء حلماً!") خيانة، أما التصدّع المفسّر نفسياً فعبقرية.
+### 4. In real games
+- *Blasphemous*: [Boss Design ft. Blasphemous](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/) reads Esdras as designed to a need: a convincing story character and a challenge that links early bosses to late ones. Before the fight the player overhears him twice on the road, telling his dead sister Perpetva that someone is heading for the forbidden gate. When she joins near the end of the fight, the arena extends his grief and loyalty.
+- *Nine Sols*: each of the Sols carries an ideological position and a personal tragedy (Lady Ethereal, for one, trapped in a nightmare of her scientific guilt). For those you fight, it shows in costume, arena, and parry rhythm. The team says themes such as nature versus technology and life and death entered the story ([Nine Sols: How We Brought a Taopunk World to Life — Xbox Wire](https://news.xbox.com/en-us/2024/09/27/nine-sols-how-we-brought-a-taopunk-world-to-life/)).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة أكشن عادية تماماً طوال 8 ساعات، ثم في المشهد قبل الأخير يضحك الزعيم ويقول: "هاهاها، كنت مجنوناً طوال الوقت وكل ما رأيته كان وهماً!" دون أي إشارة مسبقة أو أثر في أسلوب اللعب.
-- **حيّ ✅ (ذائقة بشرية):** بعد كل جولة قتل سريعة، تلاحظ أن الشريط يعود للخلف وتسمع نفس الكلمة من طبيبك النفسي؛ وفي إحدى الغرف يتغير ترتيب الجثث أو يرفض الحارس سؤالك لأن الحدث الذي تظنه "اليوم" وقع قبل ثلاثة أيام، فتشك في ذاكرتك قبل أن ينطق النص بكلمة.
+### 5. In production
+Give every boss four story nodes in Godot:
+1. One recurring element in the area leading to them.
+2. A silent 2.5-second opening move that introduces the character before the combat timer starts (first meeting only).
+3. A phase transition that changes the background or music with the psychological turn.
+4. A dropped keepsake that adds one line about their past.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Katana ZERO:** حوّل *Justin Stander* أثر عقار *Chronos* إلى عمود فقري واحد يجمع الإعادة الفورية باللعب وانهيار إدراك *Zero* للزمن؛ فالموت ليس نهاية بل "خطة فاشلة" في ذهنه، بينما جلسات الطبيب والكوابيس والـ *Masked Men* تفكّك يقين اللاعب تدريجياً حول من الضحية ومن الجلاد، كما تتناول تحليلات [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e). ويقول *Stander* إنه أراد للعقار أن يبدو حقيقياً داخل العالم فأظهر أضراره لا منافعه وحدها ([Katana ZERO Developer Justin Stander Interview — Red Bull](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)).
-- **Hotline Miami:** يمتزج فيها عنف الغرف الخاطف بلحظات سريالية داخل شقة البطل ومقابلات المقنّعين التي تتكشّف لاحقاً كصدمة غيبوبة وانهيار سردي يعيد تأويل كل مهمة نفّذها اللاعب بطاعة عمياء.
+### 6. Limits
+Open every attempt with an unskippable 30-second scene and sympathy becomes hatred by the fifth try. Play it in full once. Retries start in under one second.
 
-### 5. تطبيقها في الإنتاج
-أضف في مشاهد الحوار والاستكشاف "طبقة هلوسة" منفصلة في شجرة العقد بـ Godot (`PerceptionLayer` مع شيدر خفيف لتشوّه لوني أو وميض شريط VHS لا يتجاوز 0.15 ثانية) تُفعَّل فقط في لحظات الصدع العاطفي لا أثناء القتال النشط. خطّط لـ 3 تلميحات مبكرة مكتوبة في ورقة الـ *Timeline* قبل البدء بالمشهد الخامس حتى يضمن اللاعب المتنبه مكافأة ذكائه.
+### 7. Taste test
+> **Ask:** A week after beating this boss, can the player say in one sentence why they were fighting, beyond the moves?
+>
+> **Reject if:** the boss could move to another area, or be swapped for a creature with the same attack patterns, without affecting the emotional story.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا طالت الهلوسات وتشويش الشاشة داخل لحظات القتال التي تتطلب دقة مللي-ثانية، سيشعر اللاعب أن الشاشة تعمي بصره وتسرق منه صدّاً عادلاً. افصل بين "وضوح التلغراف القتالي" (المقدّس دائماً) وبين "تصدّع الإدراك" الذي يضرب قبل القتال أو بعده أو في تحولات الغرف.
+## 11. Release big secrets as skill grows
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أعاد لاعب الجولة الأولى بعد أن عرف الحقيقة، هل سيجد 3 إشارات بصرية أو حوارية على الأقل كانت أمام عينيه طوال الوقت وتأخذ الآن معنى مختلفاً ومخيفاً؟
-> **شرط الرفض:** إذا كان كشف "الراوي غير الموثوق" مجرد خدعة مفاجئة في النهاية لا يدعمها أي أثر في تصميم المراحل أو اللعب السابق.
+**Use when:** you are spreading the major secrets across the stages of player skill.
 
----
+### 1. Human core
+A great secret handed over before the player has worked for it feels cheap, and so does getting better at combat while the story stands still. Early on the player fights like a confused stranger and sees the surface. As they learn to parry, position, and build synergies, the deeper layers should open with them.
 
-## 10. الزعماء كمآسٍ تاريخية لا عقبات عضلية معزولة (Bosses as Tragic Narrative Milestones)
+### 2. In practice
+- **Four-step ladder:** tie 4 skill milestones to 4 story layers. (1) Surviving the first boss: the immediate personal motive. (2) Mastering an advanced mechanic (the crimson parry, build synergy): the history of the warring factions. (3) Finishing the main path: half of the painful truth. (4) Mastering optional challenges or advanced runs: the whole truth and the true ending.
+- **Skill gates over grind gates:** open major secrets with a mastery room or a hidden boss, never by collecting 500 random coins.
+- **The world's respect shifts:** change how allies and bosses react to real skill (a no-damage boss, early arrival in a hard area, repeated wins).
+- **Look after weaker players:** the main story reaches a clear, satisfying climax at medium skill. High mastery opens what lies behind the curtain.
 
-### 1. الجوهر البشري
-في ألعاب الأكشن المقلّدة، الزعيم مجرد وحش عملاق وُضع في نهاية الممر لاختبار ردود فعلك بشريط صحة سميك، فتقتله وتنسى اسمه خلال عشر دقائق. أما الزعيم الخالد في هذا التصنيف فهو شخص يملك قضية وندبة وخطأً فادحاً يبرر وقوفه أمامك؛ فحين يرفع سلاحه تشعر برهبة تاريخه، وحين يسقط في الطور الأخير ويبطئ ضرباته أو يتمتم باسم من فقده، تغادر الساحة بقبضة مشدودة ومزيج موجع من النصر والرثاء.
+### 3. Dead vs alive
+- **Dead:** a long hub conversation gives you the full plot in the first 10 minutes. You then spend 15 hours beating the hardest bosses without learning one new truth.
+- **Alive:** in your first runs the guard captain mocks you and speaks only in official slogans. Once you chain parries and break his armor in phase two, he steps back, stunned, and for the first time names the traitor who forged your weapon.
 
-### 2. التنفيذ العملي
-- **ورقة القضية قبل ورقة الهجمات (Drama-First Boss Sheet):** قبل برمجة ضربة واحدة، أجب عن ثلاث جمل: ما الذي يحميه هذا الزعيم؟ ما الجرح الذي كسره؟ وكيف تعبّر حركته الجسدية في القتال عن هذا الجرح (أعرج يحمي ساقه، حارس أعمى يستمع لخطواتك، عالم يهرب داخل وهمه)؟
-- **التمهيد البيئي عبر المنطقة كلها (Biome Foreshadowing):** اجعل المنطقة التي تسبق الزعيم تروي سيرته قبل لقائه بـ 15–25 دقيقة عبر تماثيله أو ضحاياه أو أثر أسلحته على الجدران.
-- **التحوّل الدرامي بين الأطوار (Narrative Phase Shift):** لا تجعل الطور الثاني مجرد "+30% سرعة وهجمات نارية"؛ اربطه بانهيار نفسي أو تضحية ملموسة (ينزع قناعه، يطعن نفسه ليوقظ قوته القديمة، أو يطلب العون من طيف أخته).
-- **لحظة الموت الصادقة:** خصّص 3 إلى 6 ثوانٍ بعد الضربة الأخيرة لإيماءة سقوط تليق بهويته (انحناءة احترام، تمتمة مكسورة، أو سقوط سلاحه قبل جسده) بدل انفجار رقمي موحّد لكل الزعماء.
+### 4. In real games
+- *Hades* follows the player's skill curve from the first failed escape in Tartarus, through Elysium, to beating Hades ten times. Each step opens a deeper chapter of the family tragedy. The order still differs between players, because the structure is nonlinear, as [How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death) reports.
+- *Nine Sols* pairs the climb from the basic parry to the Unbounded Counter with peeling back the conspiracy of New Kunlun and the Tianhuo virus, so the last fight against Eigong peaks in both skill and story. [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690) notes that tying progress to story confrontation gives every major battle emotional weight.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تدخل غرفة مربعة فينبثق اسم "الحارس الحديدي" ويصرخ: "لن تمر أيها الدخيل!" ثم يطلق ثلاث دوائر ليزر متشابهة حتى يفرغ شريط صحته وينفجر إلى عملات ذهبية دون أن تعرف من هو أو لماذا يحرس الباب.
-- **حيّ ✅ (ذائقة بشرية):** تمر في الممر بجثث تلاميذ ماتوا وهم يدافعون عن أستاذهم الأعمى؛ وحين تدخل الساحة يقف الأستاذ منحنياً وهو يمسح سيفه المكسور، وفي الطور الثاني يخلع عصابته فتتباطأ خطواته في البداية قبل أن يقاتلك بضربات يائسة تفضح أنه يتمنى لو يرتاح أخيراً على يد ندّ شريف.
+### 5. In production
+In the balance sheet, put two columns side by side: the combat skill tested in this chapter, and the story truth released after passing it. In Godot, open secret story rooms and ending files with `mastery_milestones`, never with an hours-played counter. Test with players at two skill levels. Both should get a satisfying arc.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Blasphemous:** صُمم *Esdras* على حاجة صريحة كما يقرأها تحليل [Boss Design ft. Blasphemous](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/): شخصية سردية مقنعة وتحدٍّ يصل بين الزعماء الأوائل والأخيرين، تلقاها ثلاث مرات قبل القتال تعلّق على رحلتك. وحين تظهر روح أخته *Perpetva* تصير ساحة القتال امتداداً لحزنه وولائه.
-- **Nine Sols:** يمثل كل زعيم من الـ *Sols* (مثل *Lady Ethereal* المحبوسة داخل كابوس ذنبها العلمي، أو *Kuafu* و*Ji*) موقفاً أيديولوجياً ومأساة إنسانية متكاملة تنعكس في أزيائه وساحته وإيقاع الصدّ الخاص به. ويذكر الفريق أن ثيمات كالطبيعة مقابل التقنية ومعنى الحياة والموت شقّت طريقها إلى القصة ([Nine Sols: How We Brought a Taopunk World to Life — Xbox Wire](https://news.xbox.com/en-us/2024/09/27/nine-sols-how-we-brought-a-taopunk-world-to-life/)).
+### 6. Limits
+Lock 80% of the main story behind challenges only 5% of players clear, and your story audience will watch the ending on YouTube. High mastery should open the deepest layer, or offer assist options (Assist Mode) as *Celeste* and *Nine Sols* do.
 
-### 5. تطبيقها في الإنتاج
-أدرج لكل زعيم في مشروع Godot أربع عقد سردية خفيفة لا ترهق الإنتاج: (1) عنصر بيئي واحد متكرر في المنطقة المؤدية إليه، (2) حركة افتتاحية صامتة لمدة 2.5 ثانية تعرّف شخصيته قبل بدء المؤقت القتالي، (3) انتقال طور يغيّر الخلفية أو الموسيقى تزامناً مع تحوله النفسي، (4) غرض تذكاري يتركه بعد هزيمته يضيف سطراً واحداً عن ماضيه.
+### 7. Taste test
+> **Ask:** Does the hardest fight in the game pay with a truth or emotional shift equal to the effort?
+>
+> **Reject if:** beating the hardest boss or the deepest area gives only "+10% damage" or a dry achievement, with no story effect and nothing new revealed about the world.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا حوّلت بداية كل محاولة ضد الزعيم إلى مشهد حواري طويل غير قابل للتخطي يستغرق 30 ثانية، سيحوّل اللاعب تعاطفه مع مأساة الزعيم إلى كراهية صافية في المحاولة الخامسة. اعرض المقدمة الدرامية كاملة في اللقاء الأول فقط، واجعل الإعادة تبدأ فوراً خلال أقل من ثانية واحدة.
+## 12. Cap item lore at 40 words
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد أسبوع من هزيمة هذا الزعيم، هل يستطيع اللاعب أن يذكر في جملة واحدة "لماذا كان يقاتل؟" لا مجرد "ما هي حركاته؟"؟
-> **شرط الرفض:** إذا كان الزعيم قابلاً للنقل إلى منطقة أخرى أو استبداله بمخلوق آخر بنفس أنماط الضرب دون أن يتأثر السرد العاطفي للمرحلة.
+**Use when:** you are writing descriptions for items, charms, and collectibles.
 
+### 1. Human core
+Nobody opens the inventory in an action game to read four paragraphs on the northern kingdom's economy. They will read two sharp lines under a cracked ring that hint at an old betrayal. Three hours later a piece of armor gives the same name from the victim's side, and the player makes the connection alone.
 
----
+### 2. In practice
+- **Word ceiling:** 25 to 40 words of story per item, charm, or collectible, with 35 as the normal target. The first line gives the physical trace. The second hints at the person who left it.
+- **Cross-link rule:** no orphans. Tie every 3 to 4 items from distant places to one character or incident (the bride's ring in the east, the blacksmith's letter in the west, the killer's sword on the boss), so players assemble the tragedy.
+- **Separate numbers from poetry:** put the function in one plain line at the top ("+15% healing speed"), then a thin divider, then the story in italics or a warmer color.
+- **No encyclopedia voice:** ban "This item is historically known as..." Use a local voice: a line from a prayer, a sentence from a will, a note by a hunter who tried it on his own skin.
 
-## 11. توازي انكشاف الحقائق الكبرى مع إتقان اللاعب (Narrative Mastery Arc Synchronization)
+### 3. Dead vs alive
+- **Dead:** "Silver Moon Ring: an enchanted item made in the age of the ancient kings by the Mages' Guild to strengthen spirit energy in the great wars against darkness. It is said that the last king of the Third Dynasty wore it at the Battle of the Valley."
+- **Alive:** "Bent at the rim. Still warm, even in this frost. *'She said she'd be back before the third lantern went out. She left the ring on the table, so I wouldn't slow her down.'*"
 
-### 1. الجوهر البشري
-في ألعاب الأكشن الصعبة، لا شيء أكثر إهانة من أن تعطي اللاعب سراً كونياً عظيماً لم يدفع ثمنه بعرقه ومهارته، أو أن تحرمه من تطور القصة حين يتفوق على النظام القتالي. السحر الحقيقي يحدث حين يسير نضوج يد اللاعب ونضوج وعيه بالقصة على خط واحد متوازٍ: في الساعات الأولى يقاتل كغريب مرتبك فلا يرى إلا القشرة، ومع تعلّمه الصدّ والتموضع وبناء التآزر، تنفتح أمامه الطبقات العميقة والحقائق المحرّمة كجائزة طبيعية لسيادته على العالم.
+### 4. In real games
+- *Blasphemous* gives each Rosary Bead, saint's bone, and Mea Culpa Heart a Gothic fragment about one person's tragedy (a burned saint, a bereaved mother, a blind sculptor) that ties into the architecture around it. The developers say the game holds a lot of information about its characters and world, and that they prefer players to find and discuss it themselves ([Interview with The Game Kitchen — DarkRPGs](https://darkrpgs.home.blog/2019/09/20/interview-with-the-game-kitchen-the-spanish-team-behind-the-dark-metroidvania-blasphemous/)).
+- *Hollow Knight* writes its Charms and Hunter's Journal entries in two or three sentences. They carry the hunter's mocking respect for his prey, and threads that connect the Mantis Lords, the Pale King, and the Weavers. [Hollow Knight, Metroidvanias, and Storytelling (Mechanics of Magic)](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) says the world's complexity is hidden in objects and characters you may miss while busy fighting.
 
-### 2. التنفيذ العملي
-- **سلّم الكشف رباعي الدرجات (4-Tier Mastery Ladder):** اربط 4 محطات مهارية محددة بـ 4 طبقات سردية: (1) النجاة من أول زعيم = الدافع الشخصي المباشر، (2) إتقان ميكانيكية متقدمة كالصدّ القرمزي أو تآزر البناءات = تاريخ الفصائل المتصارعة، (3) إنهاء المسار الأساسي = نصف الحقيقة المؤلمة، (4) إتقان التحديات الاختيارية/الجولات المتقدمة = الحقيقة الكاملة والنهاية الأصيلة.
-- **مكافأة الجرأة لا الطحن (Skill Gates over Grind Gates):** افتح الأسرار الكبرى باجتياز غرفة إتقان أو هزيمة زعيم خفي لا بتكرار جمع 500 عملة عشوائية؛ يجب أن يشعر اللاعب أن ذكاءه القتالي هو المفتاح.
-- **تحوّل احترام العالم للبطل:** عدّل ردود فعل الحلفاء والزعماء بناءً على مستوى إتقان اللاعب الفعلي (تخطي زعيم بلا ضرر، وصول مبكر لمنطقة صعبة، أو تكرار الفوز) ليشعر بأن القصة ترصد نضجه الحقيقي.
-- **إتاحة خيط الأمل للاعب الأقل خبرة:** تأكد أن القصة الأساسية تصل إلى ذروة مرضية ومفهومة عند مستوى إتقان متوسط، بينما تفتح طبقة الإتقان العالي "ما وراء الستار" دون أن تترك اللاعب العادي بقصة مبتورة.
+### 5. In production
+In the data file (`items.json`, or an `ItemData` resource in Godot), add a mandatory `lore_blurb` field and have the build tool reject anything over 240 characters. Add an internal `lore_cluster_id` field that guarantees every fragment belongs to a cluster of at least 3 pieces.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تقرأ ملخص القصة الكامل في أول 10 دقائق عبر حوار مطوّل في المقر، ثم تقضي 15 ساعة ترفع مهارتك وتقاتل أصعب الزعماء دون أن تنكشف حقيقة جديدة واحدة تستحق هذا التعب.
-- **حيّ ✅ (ذائقة بشرية):** في أول جولاتك تتعثر أمام قائد الحرس فيسخر من سذاجتك ولا ينطق إلا بشعارات رسمية؛ وحين تتقن الصدّ المتتابع وتكسر درعه في الطور الثاني، يتراجع مذهولاً ويبوح للمرة الأولى باسم الخائن الذي صنع سلاحك.
+### 6. Limits
+If the whole main story sits in random item descriptions that players may never pick up or open, they will say the game has no story. Fragments cannot replace drama in the present.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** صُمم المسار السردي ليتطابق مع منحنى مهارة اللاعب من أول هروب فاشل في *Tartarus* حتى كسر جدار *Elysium* ثم هزيمة *Hades* عشر مرات؛ كل درجة إتقان جديدة تكشف فصلاً أعمق من مأساة العائلة وتُتَوَّج بمصالحة مستحقة. ومع ذلك لا يأتي الترتيب واحداً عند الجميع؛ فبنية اللعبة غير خطية كما ينقل تقرير [How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death).
-- **Nine Sols:** يترافق تدرّج اللاعب في إتقان الصدّ العادي ثم الـ *Unbounded Counter* وبناء الثقة أمام زعماء الـ *Sols* مع تفكيك طبقة تلو الأخرى من مؤامرة *New Kunlun* وفيروس *Tianhuo*، بحيث تبدو المواجهة الأخيرة ضد *Eigong* تتويجاً متزامناً لأقصى مهارة يد وأقصى انكشاف سردي. ويلاحظ [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690) أن ربط التقدّم بالمواجهة السردية يعطي كل معركة كبرى وزناً عاطفياً.
+### 7. Taste test
+> **Ask:** Can the player read any new item in under 6 seconds and come away with one human image?
+>
+> **Reject if:** the description window needs a vertical scrollbar for general history that could be deleted without losing any feeling.
 
-### 5. تطبيقها في الإنتاج
-ارسم في جدول توازن اللعبة عمودين متجاورين: "المهارة القتالية المختبرة في هذا الفصل" و"الحقيقة السردية المفرج عنها بعد اجتيازها". في Godot، اربط فتح الغرف السردية السرية وملفات النهاية بشارات إتقان واضحة (`mastery_milestones`) لا بعدّاد ساعات اللعب، واختبر اللعبة مع لاعبين بمستويي مهارة مختلفين للتأكد من أن كليهما يحصل على قوس عاطفي مُرضٍ.
+## 13. Tell a whole story with three props
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا حبست 80% من القصة الأساسية خلف تحديات فائقة القسوة لا يجتازها إلا 5% من اللاعبين، فستحرم جمهورك القصصي من قلب التجربة وتدفعهم لمشاهدة النهاية على يوتيوب بدل عيشها. اجعل الإتقان العالي يفتح الطبقة الأعمق والتأويل الأسمى، أو وفّر خيارات مساعدة رحيمة (Assist Mode) كما تفعل *Celeste* و*Nine Sols*.
+**Use when:** you are dressing side rooms and optional paths.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يكافئ أصعب تحدٍّ قتالي في اللعبة اللاعب بحقيقة سردية أو تحوّل عاطفي يوازي حجم العرق الذي بذله لتجاوزه؟
-> **شرط الرفض:** إذا كان الفوز على أصعب زعيم أو أعمق منطقة يمنح فقط "+10% ضرر" أو إنجازاً رقمياً جافاً دون أي أثر سردي أو انكشاف جديد في العالم.
+### 1. Human core
+A player who leaves the main path for a dark cave or an abandoned balcony is not always after gold. Sometimes the reward is a frozen moment: two skeletons embracing by a broken window, or a sword stuck in the sand where a friend was sitting an hour ago. It shows that people lived here without the hero.
 
----
+### 2. In practice
+- **2 to 3 hero vignettes per biome:** plan each one with its own lighting and composition, instead of repeating the same corpse in 40 rooms.
+- **Three props are enough:** (1) the body or human trace, (2) the object it was protecting or holding (a toy, a lamp, a broken shield), (3) evidence of what killed it (a spear, infection, a door barred from the outside).
+- **Negative space:** clear 30% of the area around the scene of enemies and visual noise. Aim a natural light beam or dim lantern at it, and give the player 3 seconds to look.
+- **Optional silent interaction:** allow one simple physical act (sitting on the bench beside it, lighting a candle, bowing) with no long text.
 
-## 12. فسيفساء الأوصاف الشذرية بدل موسوعات النصوص المملة (Fragmented Item-Lore Mosaic Over Codex Walls)
+### 3. Dead vs alive
+- **Dead:** a designer sprays `skeleton_01.png` into the corner of twenty rooms with a cheap chest beside it to fill space. No corpse differs from any other.
+- **Alive:** you climb to a side balcony with no enemies. A rusted soldier still sits with his back against a nursery door locked from the inside. Three arrows have pierced his armor, and a broken milk bottle lies by his helmet. There is no treasure in the room.
 
-### 1. الجوهر البشري
-اللاعب في لعبة أكشن لا يفتح شاشة الأدوات ليقرأ مقالاً أكاديمياً من أربع فقرات عن "اقتصاد مملكة الشمال في القرن الرابع". لكنه يعشق أن يلتقط خاتماً متصدعاً أو تعويذة دامية فيقرأ تحتها سطرين شعريين حادَّين يلمّحان إلى خيانة قديمة، ثم بعد ثلاث ساعات يجد درعاً آخر يذكر نفس الاسم من زاوية الضحية، فتنقدح الشرارة في ذهنه فجأة. الأوصاف الشذرية تحترم إيقاع يد اللاعب وتحوّل مخزنه إلى فسيفساء شعرية حية.
+### 4. In real games
+- *Hollow Knight*: Quirrel's nail stands alone on the shore of Blue Lake after he is gone, and the Stag Nest holds one broken egg that suggests his kind may survive. [Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6) describes how this storytelling through place makes the player an archaeologist in a dead kingdom.
+- *Hyper Light Drifter* fills side rooms with scenes frozen at the moment of the fall, such as remains in ruined homes. [Hyper Light Drifter and a World Without Words](https://medium.com/@thepirakaslayer/hyper-light-drifter-and-a-world-without-words-1920ea8148d6) says the world is full of stories and secrets for anyone who takes the less crowded path.
 
-### 2. التنفيذ العملي
-- **سقف الـ 35 كلمة (Strict Word Ceiling):** لا تتجاوز 25 إلى 40 كلمة لوصف القصة في أي أداة أو تعويذة أو مقتنى؛ السطر الأول يصف الأثر المادي الحسي، والسطر الثاني يلمّح إلى الإنسان الذي تركه خلفه.
-- **قاعدة الخيطين المتقاطعين (Cross-Link Rule):** لا تكتب وصفاً معزولاً يتيماً؛ اربط كل 3 إلى 4 أدوات متباعدة جغرافياً بشخصية واحدة أو حادثة واحدة (خاتم العروس في الشرق، رسالة الحداد في الغرب، وسيف القاتل عند الزعيم) ليكتشف اللاعب المأساة بالتركيب.
-- **فصل الأرقام عن الشعر بصرياً:** اعرض الوظيفة الميكانيكية بسطر واضح ومباشر في الأعلى ("+15% سرعة شفاء") ثم خط فاصل رقيق، وتحته السطر القصصي بخط مائل أو لون أدفأ كي لا يختلط اللعب بالأسطورة.
-- **حظر اللغة الموسوعية:** امنع صيغ "تُعرف هذه الأداة تاريخياً بأنها..." واستبدلها بصوت محلي ملموس: اقتباس من صلاة، سطر من وصية، أو ملاحظة صياد جرّبها على جلده.
+### 5. In production
+Skip the hundreds of new assets. In Blender or your sprite editor, build a set of hero shots (12 to 15 `HeroPropScene` scenes collected in Godot) that reuse parts of existing assets in deliberate human poses. Give each a local light (`PointLight2D`; in 3D, `OmniLight3D`) and a quiet ambient sound (`AudioStreamPlayer2D` with a small range that lowers background noise as the player approaches).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** "خاتم القمر الفضي: أداة سحرية صُنعت في عصر الملوك القدماء على يد نقابة السحرة لتعزيز طاقة الروح أثناء الحروب الكبرى ضد قوى الظلام، ويُقال إن آخر ملوك الأسرة الثالثة ارتداه في معركة الوادي." (مقال بارد، صفر عاطفة، صفر رابط حي).
-- **حيّ ✅ (ذائقة بشرية):** "خاتم مثنيّ الحافة؛ لا يزال دافئاً رغم الصقيع. *'قالت إنها ستعود قبل انطفاء الفانوس الثالث — لكنها تركت الخاتم فوق الطاولة كي لا أثقل على خطواتها.'*"
+### 6. Limits
+If every second room repeats the same tragic beat (embracing skeletons, a dead child), players go numb and it turns into misery porn. Vary the mood between grief, warmth, bitter humor, and wonder.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Blasphemous:** كل خرزة سبحة (*Rosary Bead*) وعظمة قديس وقلب سيف (*Mea Culpa Heart*) تحمل شذرة قوطية مقتضبة من بضع جمل لا تشرح التاريخ ككتاب مدرسي، بل تروي مأساة شخصية محددة (قديس محترق، أم مفجوعة، نحّات أعمى) تتشابك مع العمارة المحيطة. ويقول المطورون إن اللاعب يجد داخل اللعبة معلومات كثيرة عن كل الشخصيات والعالم، ويفضّلون أن يكتشفها ويناقشها بنفسه ([Interview with The Game Kitchen — DarkRPGs](https://darkrpgs.home.blog/2019/09/20/interview-with-the-game-kitchen-the-spanish-team-behind-the-dark-metroidvania-blasphemous/)).
-- **Hollow Knight:** تكتب تعويذات الـ *Charms* ومذكرات الـ *Hunter's Journal* بجملتين أو ثلاث فقط، تمنحك من جهة نبرة الصياد الساخرة والمحترمة لفريسته، ومن جهة أخرى خيوطاً دقيقة تربط مأساة *Mantis Lords* و*Pale King* و*Weavers* ببعضها. وتذكر تدوينة [Hollow Knight, Metroidvanias, and Storytelling](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) أن تعقيد هذا العالم مخبأ في أغراض وشخصيات قد لا تنتبه لها وأنت منشغل بالقتال.
+### 7. Taste test
+> **Ask:** Stop the game in this corner and take a silent screenshot. Does it tell a complete human story, with a beginning and an end, at one glance?
+>
+> **Reject if:** the objects are repeated ruin decoration that could be shuffled at random without changing any story meaning.
 
-### 5. تطبيقها في الإنتاج
-أضف في ملف البيانات (`items.json` أو مورد `ItemData` في Godot) حقلاً إلزامياً محدود الطول (`lore_blurb` مع تحقق آلي في أداة البناء يرفض أي وصف يتجاوز 240 حرفاً) وحقلاً داخلياً (`lore_cluster_id`) يضمن أن كل شذرة تنتمي إلى عنقود قصصي من 3 قطع على الأقل، فتتخلص تلقائياً من الحشو اليتيم وتبني فسيفساء مترابطة بجهد كتابي أقل.
+## 14. Let the hub change while players are away
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت القصة الأساسية كلها مخفية داخل أوصاف أدوات عشوائية قد لا يلتقطها اللاعب أو لا يفتح قائمتها أبداً، فسيشعر أن اللعبة بلا قصة. اجعل الفسيفساء الشذرية تُثري العالم وتكشف الزوايا الخفية وتضاعف لذة الفضوليين، لا أن تكون بديلاً كسولاً عن دراما الحاضر.
+**Use when:** you are designing the safe hub and its relationships between runs.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب قراءة وصف أي أداة جديدة في أقل من 6 ثوانٍ والخروج بصورة إنسانية واحدة عالقة في ذهنه؟
-> **شرط الرفض:** إذا تطلبت نافذة وصف الأداة شريط تمرير عمودي (*Scrollbar*) لقراءة تاريخ عام يمكن حذفه دون خسارة أي نبض عاطفي.
+### 1. Human core
+Constant fighting wears people down. They want to come back shaking from a brutal fight to a lit stove, a companion who greets them, and the small keepsake they hung after the last win. A hub that grows across runs protects players from burnout, and makes them afraid when something threatens it.
 
----
+### 2. In practice
+- **Visible progression:** build 5 to 8 clear physical changes that accumulate (a mended window, a musician playing again, a shelf filling with keepsakes, a plant thriving in the corner).
+- **Living schedules:** never leave characters on the same pixel for 30 hours. Move and regroup them between runs. Today two of them argue at the table, tomorrow they share tea near the balcony.
+- **Low-friction rituals:** add small interactions with no combat use (petting an animal, tea with an ally, giving a flower, hearing a song) that take 2 to 4 seconds.
+- **Fast arrival:** keep the 3 main services (upgrades, weapons, the run door) within 4 to 7 seconds of running from the wake-up point, with the social corners on the same route.
 
-## 13. المشاهد الصامتة واللقطات المتجمدة في الزوايا المنسية (Environmental Vignettes & Hero Storytelling Props)
+### 3. Dead vs alive
+- **Dead:** a cold stone square with three merchants standing like vending machines: "+5% health," weapons, hats. They never move or talk to each other, and not one stone changes from start to finish.
+- **Alive:** you start in a cracked, cold shelter with one silent old man. Each area you clear brings back someone you freed or a keepsake, and the place fills with music and funny arguments. On your next run, the trinket you gave the boy hangs over his bed.
 
-### 1. الجوهر البشري
-اللاعب الذي ينحرف عن المسار الذهبي الرئيسي ليستكشف كهفاً مظلماً أو شرفة مهجورة لا يبحث دائماً عن صندوق ذهب؛ أحياناً تكون أعظم مكافأة هي أن يتوقف فجأة أمام لقطة صامتة تجمّد فيها الزمن: هيكلان عظميان متعانقان أمام نافذة مكسورة، أو سيف مغروس في رمل شاطئ هادئ كان يجلس عنده صديقه قبل ساعة. هذه المشاهد الصغيرة تمنح العالم قلباً يتنفس بعيداً عن البطل وتعلّم اللاعب أن كل زاوية في الخريطة تستحق أن تُزار وتُحترم.
+### 4. In real games
+- *Hades*: in the House of Hades you pet Cerberus, restore the hall through the House Contractor, and follow the reunions of Orpheus and Eurydice or Achilles and Patroclus. Greg Kasavin says their games aim for the moment when someone notices a small change in you ([Hades: Greg Kasavin Breaks Down Supergiant's Unique Approach to Narrative](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/)) and for the feeling that the game is paying attention to you ([How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death)).
+- *Hollow Knight*: Dirtmouth begins as a ghost village with one bench beside Elderbug. It warms up as Sly, Iselda, and Bretta arrive, so climbing out of Hallownest feels like a relief.
 
-### 2. التنفيذ العملي
-- **قاعدة الزاوية الواحدة لكل منطقة (2–3 Hero Vignettes per Biome):** خطّط عمداً لمشهدين أو ثلاثة مشاهد صامتة متكاملة في كل منطقة (وليس تكراراً عشوائياً لنفس الجثة في 40 غرفة) بحيث يملك كل مشهد إضاءته الخاصة وتكوينه الفريد.
-- **مبدأ الثلاث قطع الكافية (Three-Prop Storytelling):** احكِ القصة القصيرة بثلاثة عناصر مادية فقط: (1) الجسد أو الأثر البشري، (2) الغرض الذي كان يحميه أو يتمسك به (لعبة، مصباح، درع مكسور)، (3) دليل الخطر الذي قتله (رمح، عدوى، باب موصد من الخارج).
-- **مساحة تنفّس بصرية (Negative Space Framing):** أفرغ 30% من المساحة المحيطة باللقطة الصامتة من الأعداء والضوضاء البصرية، وسلّط عليها شعاع نور طبيعي أو فانوساً خافتاً يجذب العين تلقائياً ويمنح اللاعب 3 ثوانٍ للتأمل.
-- **التفاعل الصامت الاختياري:** اسمح للاعب بفعل جسدي بسيط أمام المشهد (الجلوس على المقعد بجانبه، إشعال شمعة، أو الانحناء) دون نص طويل؛ الإيماءة الصامتة تضاعف الأثر العاطفي.
+### 5. In production
+Build the hub scene in Godot with 6 to 10 anchor points (`Marker2D/3D` for NPCs, `PropSlot` for keepsakes) read from a global `HubState` dictionary when the scene loads. Do not draw 10 versions of the hub. Toggle layers with `visible = HubState.unlocked_props.has(id)` and rotate each character between 2 to 3 prepared positions by run number.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مصمم يرشّ نفس الأصل الجاهز `skeleton_01.png` عشرين مرة في زاوية كل غرفة مع صندوق كنز رخيص بجانبه لإملاء الفراغ، بلا أي فرق بين جثة وأخرى أو قصة وراءها.
-- **حيّ ✅ (ذائقة بشرية):** تصعد شرفة فرعية خالية من الأعداء فتجد جندياً صدئاً ما زال جالساً مسنداً ظهره لباب حضانة مغلق من الداخل، درعه مثقوب بثلاثة سهام، وبجوار خوذته زجاجة حليب متكسرة — ولا يوجد في الغرفة أي كنز، فقط ثقل اللحظة الصامتة.
+### 6. Limits
+If the player runs 40 seconds between the merchant, the blacksmith, and the run gate, they will hate the place however pretty it is. Keep it compact, like a living room.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** تظل لقطة سيف *Quirrel* المغروس وحده على ضفة *Blue Lake* بعد رحيله، أو أعشاش محطة الـ *Stag* التي تضم بيضة واحدة مكسورة تبشر ببقاء أمل نوعه، من أعمق لحظات السرد الصامت التي تبقى في الذاكرة. وهو سرد بالمكان يصف [Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6) كيف يجعل اللاعب منقّباً أثرياً في مملكة ميتة.
-- **Hyper Light Drifter:** تملأ غرفها الجانبية بمشاهد متجمدة لحظة السقوط: أسر متعانقة تحوّلت إلى هياكل وسط بيوت محطمة، وناجون تجمّدوا أمام شاشات ميتة، ما يمنح الصمت التام وزناً تراجيدياً موجعاً. ويذكر [Hyper Light Drifter and a World Without Words](https://medium.com/@thepirakaslayer/hyper-light-drifter-and-a-world-without-words-1920ea8148d6) أن العالم مليء بقصص وأسرار مخبأة لمن يسلك الطريق الأقل ازدحاماً.
+### 7. Taste test
+> **Ask:** Is there one non-combat detail in the hub that players visit between runs only because they like seeing it or want to check on it?
+>
+> **Reject if:** a plain menu before each run could replace the hub without losing an emotional bond or any human development.
 
-### 5. تطبيقها في الإنتاج
-بدلاً من بناء مئات الأصول الجديدة، ابتكر في Blender أو محرر الـ *Sprites* "مجموعة لقطات بطولية" (12–15 `HeroPropScene` مجمّعة في Godot) تعيد تدوير أجزاء أصول موجودة بوضعيات إنسانية مقصودة مع إضاءة موضعية (`PointLight2D/3D`) وصوت محيطي هادئ (`AudioStreamPlayer2D` بنطاق صغير يخفض ضجيج الخلفية عند الاقتراب).
+## 15. Plant three clues before the big reveal
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تكرر نفس الإيقاع المأساوي ("هيكلان متعانقان" أو "طفل ميت") في كل غرفة ثانية، يتبلّد إحساس اللاعب وتتحول التراجيديا إلى ابتذال مفتعل (*Misery Porn*). نوّع المزاج بين الحزن والدفء والفكاهة المرة والدهشة حتى يحتفظ كل مشهد بصدمته الصادقة.
+**Use when:** you are designing the dramatic turn in the final third of the game.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أوقفت اللعبة في هذه الزاوية وأخذت لقطة شاشة صامتة، هل تروي الصورة حكاية بشرية مكتملة لها بداية ونهاية في نظرة واحدة؟
-> **شرط الرفض:** إذا كانت الأجسام الموزعة في الغرفة مجرد ديكور أطلال متكرر يمكن تبديل مكانه عشوائياً دون أن يتغيّر أي معنى قصصي.
+### 1. Human core
+The strongest shock an action game has is the quiet moment that changes what every earlier step meant. The noble mission was a trap. You are the leftover of a rejected experiment. Your hero took part in the crime they are avenging.
 
----
+### 2. In practice
+- **Rule of three:** no reveal without at least 3 silent clues in the first 50% of the game: an architectural detail, a double-meaning line from an early boss, and a physical trace in the opening room.
+- **Playable reveal:** deliver the turn through a playable section, a symbolic climb, or direct interaction with a memory of a place. No black screen with a full-page letter.
+- **Reframe, don't erase:** change the interpretation of what the player did (from rescue to prolonging a curse, from victim to accomplice) without canceling that it happened. "It was all a dream" is banned.
+- **Replay test:** the first line and the opening scene carry two meanings, innocent the first time and painful the second.
 
-## 14. المقر الآمن كبيت يتنفس ويتطور عبر الجولات (The Evolving Emotional Sanctuary Hub)
+### 3. Dead vs alive
+- **Dead:** after 12 hours, your kind ally turns on you right before the final boss: "Ha! I was using you all along to collect the jewels for myself!" No motive, no earlier clue.
+- **Alive:** at the bottom of the abyss you climb a wall of corpses, all copies of your hero. A silent memory shows that the noble guardian you came to kill is your brother. He was chosen before you and carried the pain alone. Your father did not trust you. Now you fight for mercy instead of revenge.
 
-### 1. الجوهر البشري
-في ألعاب الروقلايت والميترويدفينيا الطويلة، القتال المستمر يرهق الأعصاب؛ ولذلك يحتاج قلب اللاعب إلى "بيت" يعود إليه وهو يرتجف من معركة شرسة فيجد موقداً مشتعلاً، ورفيقاً يرحّب به، وتذكاراً صغيراً علّقه على الجدار بعد انتصاره الأخير. حين يتحول المقر من مجرد "قائمة ترقيات متنكرة في شكل غرفة" إلى مجتمع ينمو ويتصالح ويزدهر بمرور الجولات، ينشأ حنين دافئ يحمي اللاعب من الاحتراق النفسي ويضاعف خوفه حين يتهدد هذا البيت أي خطر لاحق.
+### 4. In real games
+- *Hollow Knight*: the Birthplace memory in the Abyss shows that the Hollow Knight was itself a victim of a harsh upbringing, flawed by one trace of fatherly feeling, and that you are one of thousands of rejected vessels. [Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6) reads the tragedy as the failure of a policy that contained the infection through sacrifice.
+- *Katana ZERO*: the truth about the New Mecca war, Zero's role as a NULL soldier, the child's identity, and the crimes Chronos erased take the calm hero apart and load every earlier killing room with guilt, as [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e) documents.
 
-### 2. التنفيذ العملي
-- **التحوّل المكاني المرئي (Visible Hub Progression):** صمّم 5 إلى 8 تغيرات مادية واضحة في المقر تتراكم عبر التقدم (إصلاح نافذة مكسورة، عودة موسيقي للعزف، امتلاء رف بالتذكارات التي جلبتها، ازدهار نبتة في الزاوية) ليشعر اللاعب أن جهده يبني حياة لا مجرد أرقام.
-- **حركة السكان المستقلة (Living Schedules):** لا تجعل الشخصيات تماثيل ملصقة في نفس البكسل طوال 30 ساعة؛ بدّل مواقعهم وتجمّعاتهم بين الجولات (اليوم يتشاجران عند الطاولة، غداً يتشاركان الشاي قرب الشرفة) ليحس اللاعب أنهم يعيشون في غيابه.
-- **طقوس حميمية صغيرة (Low-Friction Rituals):** أضف تفاعلاً صغيراً بلا فائدة قتالية مباشرة (التربيت على حيوان أليف، شرب كوب شاي مع حليف، إهداء زهرة، سماع أغنية) يستغرق 2 إلى 4 ثوانٍ ويبني رابطاً وجدانياً صادقاً.
-- **إيقاع الوصول السريع:** أبقِ المسافة بين نقطة الاستيقاظ وأهم 3 خدمات (ترقية، سلاح، باب الجولة) ضمن 4 إلى 7 ثوانٍ ركضاً، مع ترك الزوايا الاجتماعية دافئة وقريبة على المسار ذاته.
+### 5. In production
+Write the reveal as one sentence at the top of the story file before the first scene. Then go back to the starting room and the first and second bosses, and add a small detail to each that serves the double meaning. In the reveal scene in Godot, cut movement speed by 25%, drop the music to raw ambient sound, use contrasting light, and leave the player in control inside the memory for 60 to 90 seconds with no enemies.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ساحة حجرية باردة يقف فيها ثلاثة تجار كآلات بيع: واحد يفتح قائمة "+5% صحة"، والثاني قائمة الأسلحة، والثالث قائمة القبعات؛ لا يتحركون ولا يتحدثون لبعضهم ولا يتغير حجر واحد في المكان منذ الدقيقة الأولى حتى النهاية.
-- **حيّ ✅ (ذائقة بشرية):** تبدأ في مأوى متصدع بارد لا يسكنه إلا عجوز صامت؛ ومع كل منطقة تنقذ منها عالقاً أو تجلب تذكاراً، يمتلئ البيت بأصوات الموقد والموسيقى والجدال الطريف، وتجد التذكار الذي أهديته للفتى معلقاً بفخر فوق سريره في الجولة التالية.
+### 6. Limits
+A sudden twist every two hours teaches players to distrust every emotion and start mocking. One well-built turn is enough for a game.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** حوّلت *House of Hades* إلى المعيار الذهبي للمقر العاطفي؛ فالعودة إليه تمنحك متعة التربيت على *Cerberus*، وترميم القاعة عبر *House Contractor*، ومشاهدة لمّ شمل *Orpheus* و*Eurydice* أو *Achilles* و*Patroclus*، مما يجعل كل شخصية تلاحظ رحلتك. ويقول *Greg Kasavin* إن ألعابهم تسعى إلى لحظة أن يلاحظ أحدهم تغيّراً صغيراً فيك ([Hades: Greg Kasavin Breaks Down Supergiant's Unique Approach to Narrative](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/))، وأن تشعر بأن اللعبة منتبهة إليك ([How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death)).
-- **Hollow Knight:** يبدأ *Dirtmouth* كقرية أشباح كئيبة على مقعد واحد بجوار *Elderbug*، ثم يدفأ تدريجياً بعودة *Sly* و*Iselda* و*Bretta* وأصوات الفوانيس، ما يجعل العودة من أعماق *Hallownest* الموحشة تنهيدة راحة حقيقية.
+### 7. Taste test
+> **Ask:** Does the reveal make players stop pressing buttons for 5 seconds and question what they were fighting for in the earlier hours?
+>
+> **Reject if:** they can hear it and go on killing with the same feeling, as if it were a footnote that changes nothing about the hero or the enemy.
 
-### 5. تطبيقها في الإنتاج
-صمّم مشهد المقر في Godot باستخدام 6 إلى 10 نقاط تثبيت (`Marker2D/3D` للـ NPCs و`PropSlot` للتذكارات) تُقرأ من قاموس حالة عالمي (`HubState`) عند تحميل المشهد. بدل أن ترسم 10 نسخ للمقر، استخدم عقدة تفعيل طبقات (`visible = HubState.unlocked_props.has(id)`) وتدوير مواقع الشخصيات بين 2–3 مواضع جاهزة لكل شخصية حسب رقم الجولة.
+## 16. Make the first win open a deeper story
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تضخّم المقر جغرافياً حتى صار اللاعب يركض 40 ثانية بين التاجر والحداد وبوابة الجولة، فسيكره البيت مهما كان جميلاً. المقر الدافئ حميمي ومضغوط كغرفة جلوس لا كقصر مهجور يحتاج خريطة داخلية.
+**Use when:** you are planning what happens after the final boss falls for the first time.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد تفصيل واحد غير قتالي في المقر يزوره اللاعب بمحض إرادته فقط لأنه يحب رؤيته أو الاطمئنان عليه بين الجولات؟
-> **شرط الرفض:** إذا استبدلنا المقر بالكامل بشاشة قائمة (Menu) بسيطة قبل كل جولة ولم يفقد اللاعب أي رابط عاطفي أو تطور بشري حقيقي.
+### 1. Human core
+In a roguelite, the first victory is where the player begins to understand. Roll the credits and close the story after one lucky win, and every later run is number chasing. If that win opens a deeper problem and leads toward a real reconciliation, the time after it can be the best part of the game.
 
----
+### 2. In practice
+- **Three layers:** (1) First victory: an incomplete physical win that shows the real price, or the limits of the easy solution (60 to 70% of the satisfaction). (2) Deeper path: the root cause, and the open emotional knots resolved (90%). (3) Epilogue: a story reason for the world to stay playable.
+- **Less repetition on the way:** if the true ending needs more runs, each one adds a real change (optional challenge modifiers, escalating dialogue with the final boss, a new secret area).
+- **Reward understanding:** make the route to the true ending deducible from the world, documents, and characters. No random secret conditions that need a wiki.
+- **A lasting state after the credits:** respect the changed relationships (a new job for the hero, peace with the enemy), so endless runs still make sense.
 
-## 15. الكشف المنعطف الذي يعيد تأويل الرحلة بأكملها (Perspective-Shifting Late-Game Narrative Reveal)
+### 3. Dead vs alive
+- **Dead:** you beat the final boss on run eight and read "Congratulations, you have freed the kingdom!" Then the main menu reloads a save from before the last door.
+- **Alive:** you beat the final boss, get through the gate, and meet the person you were looking for. Minutes later the curse drags you back with a new secret. Your next runs are about reconciling with the guard at the gate.
 
-### 1. الجوهر البشري
-أقوى هزة نفسية يمكن أن تمنحها لعبة أكشن ليست موت شخصية محبوبة فحسب، بل تلك اللحظة الصامتة في الثلث الأخير التي تقلب معنى كل خطوة مشيتها منذ الدقيقة الأولى. فجأة تدرك أن المهمة النبيلة التي ظننتها خلاصاً كانت فخاً، أو أنك لست البطل المختار بل بقايا تجربة مرفوضة، أو أن بطلك شريك في الجريمة التي ينتقم منها. هذا النوع من الكشف يحوّل الساعات العشر السابقة كلها إلى ذكرى جديدة مرعبة ويمنح الثلث الأخير ثقلاً أخلاقياً لا يُضاهى.
+### 4. In real games
+- *Hades* keeps going after the first win. Zagreus's brief meeting with Persephone and his forced return to the Styx start ten runs of rising emotion, which end with her coming home and Zagreus officially assigned to test the Underworld's security. Greg Kasavin wanted systems that help struggling players reach the end of the story ([Roguelikes and Narrative Design with Hades Creative Director Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)), and characters who are aware of the game's own cycle ([Hades: Greg Kasavin Breaks Down Supergiant's Unique Approach to Narrative](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/)).
+- *Hollow Knight*: first defeating the Hollow Knight gives a circular tragedy in which you are sealed in your sibling's place. Curious players then seek the Void Heart and face the root of the infection, the Radiance.
 
-### 2. التنفيذ العملي
-- **قاعدة الزرع الثلاثي (Rule of Three Foreshadows):** لا يُسمح بأي كشف منعطف لم تُزرع له 3 أدلة صامتة على الأقل في أول 50% من اللعبة (تفصيل معماري، جملة مزدوجة المعنى من زعيم مبكر، وأثر مادي في الغرفة الافتتاحية) بحيث يصفع اللاعب جبينه قائلاً: "كان أمام عيني طوال الوقت!".
-- **كشف بالتجربة لا بالمحاضرة (Playable Reveal):** قدّم لحظة المنعطف عبر مقطع قابل للعب أو تسلق رمزي أو تفاعل مباشر مع ذكرى مكانية لا عبر شاشة سوداء تقرأ فيها رسالة من صفحة كاملة.
-- **تبديل المعنى لا مسح الواقع (Reframe, Don't Erase):** يجب أن يغيّر الكشف *تأويل* ما فعلته (من "إنقاذ" إلى "استمرار لعنة"، من "ضحية" إلى "متواطئ") دون أن يبطل حقيقة ما عشته ("كان كل ذلك حلماً" مرفوض تماماً).
-- **اختبار إعادة اللعب:** اجعل الجملة الأولى في اللعبة والمشهد الافتتاحي يملكان معنيين متكاملين: معنى بريء في اللعب الأول، ومعنى جارح ومخيف في اللعب الثاني.
+### 5. In production
+Set up the top-level story state machine early in Godot (`StoryArcState`: `ACT_ESCAPE` -> `ACT_FIRST_CLEAR` -> `ACT_TRUE_RESOLVE` -> `ACT_POSTGAME_LOOP`). Each transition changes only 3 concrete things: the final boss's dialogue, the state of the hub, and one new challenge element.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حليفك اللطيف طوال 12 ساعة ينقلب فجأة قبل الزعيم الأخير ويضحك ضحكة شريرة: "هاهاها، كنت أستغلك طوال الوقت لأجمع الجواهر لنفسي!" دون أي دافع بشري أو دليل سابق في العالم.
-- **حيّ ✅ (ذائقة بشرية):** تهبط إلى قاع الهاوية وتتسلق جداراً من جثث نسخ مطابقة لبطلك، فترى في ذكرى صامتة أن "الحارس النبيل" الذي تسعى لقتله هو شقيقك الذي اختير قبلك وتحمّل الألم وحده لأن أباهما لم يثق بك؛ فتتبدل نظرتك للمعركة النهائية من انتقام إلى رحمة موجعة.
+### 6. Limits
+If the first win feels empty or rudely cut off ("win 20 identical times to see any ending!"), players will feel you are extorting their time. It must give a full catharsis of its own, then open the deeper path as an invitation.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** لحظة ذكرى *Birthplace* في *The Abyss* تقلب الرحلة رأساً على عقب: تكتشف أن *The Hollow Knight* نفسه كان ضحية تربية قاسية شابها شعور أبوي واحد أفسد فراغه، وأنك واحد من آلاف الأوعية المرفوضة، مما يعيد تأويل كل تمثال وكل قتال سابق. ويقرأ [Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6) هذه المأساة إخفاقاً لسياسة احتواء العدوى بالتضحية.
-- **Katana ZERO:** كشف حقيقة حرب *New Mecca* ودور *Zero* كجندي *NULL* وهوية الطفلة والجرائم التي محاها *Chronos* يفكّك وهم البطل الهادئ ويجعل كل غرفة قتل سابقة ثقيلة بالذنب، كما يوثّق [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e).
+### 7. Taste test
+> **Ask:** Does the first win satisfy, and also plant a question or promise that makes the player want the next run right away?
+>
+> **Reject if:** the true ending takes 10 identical runs with no development in the boss's dialogue or the world, or the world ignores the first victory entirely.
 
-### 5. تطبيقها في الإنتاج
-اكتب جملة "الكشف المنعطف" في رأس ملف القصة قبل كتابة المشهد الأول، ثم ارجع لغرفة البداية وللزعيمين الأول والثاني وضع فيهما تفصيلاً صغيراً يخدم المعنى المزدوج. عند تنفيذ مشهد الكشف في Godot، اخفض سرعة الحركة بـ 25% مؤقتاً وقطّع الموسيقى إلى صوت بيئي خام مع إضاءة متباينة، واترك للاعب السيطرة على خطواته داخل الذكرى لمدة 60 إلى 90 ثانية دون أعداء.
+## 17. Stage drama without taking the controller away
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تكررت "الانقلابات المفاجئة" كل ساعتين لمجرد الصدمة، سيفقد اللاعب ثقته بأي عاطفة ويدخل حالة استهزاء بارد. تكفي اللعبة الواحدة بانعطافة كبرى صادقة ومبنية بإحكام تعيد ترتيب القلب كله.
+**Use when:** you are directing dramatic moments and want no control loss or black screens.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يدفع هذا الكشف اللاعب للتوقف 5 ثوانٍ عن الضغط على الأزرار وإعادة تقييم هدفه القتالي في الساعات السابقة؟
-> **شرط الرفض:** إذا استطاع اللاعب سماع الكشف ثم مواصلة القتل بنفس الشعور والانفعال وكأن المعلومة مجرد حاشية جانبية لا تغيّر نظرته للبطل أو الخصم.
+### 1. Human core
+A black screen followed by a three-minute cutscene cuts the link between the player's nerves and the hero's body. Drama in this genre works best with fingers still on the movement buttons, while the camera pulls back to show a huge shadow, or the player cuts the enemy off with a tense press.
 
----
+### 2. In practice
+- **Zero black fades:** use live camera moves (`Camera2D/3D` with a `Tween` of 0.8 to 1.8 seconds) to widen the frame or focus on the coming threat, with no cut and no loading screen.
+- **Walk-and-feel zones:** instead of freezing the hero, lower movement speed by 35 to 45% inside a short dramatic corridor (5 to 8 seconds) and switch to a careful or wounded walk. The player's hand keeps moving the character.
+- **Act inside the moment:** the player makes the last jump, interrupts the speaker on a tense timer, or lights the lamp that reveals the monster.
+- **Micro-beats:** split any long scene into beats of 3 to 8 seconds inside traversal, and return full agility right after each.
 
-## 16. النهاية متعددة الطبقات وما بعد النصر الأول (Post-Victory True Ending & Cyclical Resolution)
+### 3. Dead vs alive
+- **Dead:** near an old bridge your character stops. Letterbox bars appear for two minutes while hero and boss trade threats in stiff poses. When the fight starts, your hands have lost the rhythm.
+- **Alive:** as you jump across the collapsing bridge, the camera slides back 30% and shows a giant bird diving at you out of the dark sky. You never lose control. Your run becomes a breathless escape as the orchestra rises on the same beat.
 
-### 1. الجوهر البشري
-في ألعاب الروقلايت والاستكشاف الكبرى، لحظة هزيمة الزعيم الأخير للمرة الأولى ليست نهاية الجوع بل بداية الفهم الأعمق. حين تقطع اللعبة فجأة بشاشة أسماء العاملين (*Credits*) وتغلق القصة بعد أول فوز محظوظ، تشعر أن الجولات التالية أصبحت مجرد مطاردة أرقام بلا روح؛ أما حين يفتح الفوز الأول باباً درامياً أعمق يبرر استمرار الرحلة ويقودك نحو مصالحة حقيقية تليق بساعاتك، تتحول مرحلة ما بعد النهاية إلى أجمل فصول اللعبة وأكثرها صدقاً.
+### 4. In real games
+- *Ori and the Will of the Wisps*: Moon Studios folds camera direction, interactive music changes, and Shriek's appearances into the movement and escape sequences. Artist Jeremy Gritton says Gareth Coker's music is essential to the play itself and lifts both the environments and the cinematic moments ([Blending Art and Music with Ori and the Will of the Wisps](https://www.cgmagonline.com/interviews/blending-art-and-music-with-ori-and-the-will-of-the-wisps/)).
+- *Katana ZERO* puts action inside dialogue scenes with a timed interrupt system. The player keeps a tense finger on the button and chooses between patience and an outburst, as [How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes) explains.
 
-### 2. التنفيذ العملي
-- **بنية الطبقات الثلاث (3-Layer Resolution):** (1) النصر الأول = انتصار جسدي ناقص يكشف الثمن الحقيقي أو عجز الحل السهل (60–70% من الرضا)، (2) المسار الأعمق = كشف الجذر وحل العقد العاطفية المعلقة (90% من الرضا)، (3) الخاتمة/الـ *Epilogue* = تبرير سردي لبقاء العالم قابلاً للعب بعد الختام.
-- **تقليص التكرار الممل نحو النهاية الحقيقية:** إذا تطلبت النهاية الحقيقية جولات إضافية، أضف في كل جولة تالية تحوّلاً حقيقياً (معدّلات تحدٍ اختيارية، حوارات متصاعدة مع الزعيم الأخير، أو فتح منطقة سرية جديدة) حتى لا يشعر اللاعب بأنه يعيد نفس الشريط 10 مرات عبثاً.
-- **مكافأة الفهم لا الصدفة:** اربط الوصول للنهاية الحقيقية بخيط درامي ومكاني واضح يمكن استنتاجه من العالم والوثائق والشخصيات، لا بمجموعة شروط سرية عشوائية يستحيل كشفها بدون دليل ويكي خارجي.
-- **الحالة الدائمة بعد الـ Credits:** امنح اللاعب وضعاً ما بعد الختام يحترم تغيّر العلاقات في العالم (مثلاً وظيفة جديدة للبطل أو مصالحة مع الخصم) بحيث تظل الجولات اللانهائية منطقية داخل القصة.
+### 5. In production
+Create a `NarrativeZone` node in Godot (`Area2D/3D`) that drives only three properties through a smooth `Tween`: `camera_zoom_target`, `camera_offset_target`, and `music_layer_weight`. Add an optional `movement_mood = CAUTIOUS` that swaps the walk animation without locking directional input. This tool can stand in for 80% of expensive cutscenes.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تهزم الزعيم الأخير في الجولة الثامنة فتظهر رسالة نصية: "مبروك، لقد حررت المملكة!"، ثم تعود للشاشة الرئيسية ويعاد تحميل الحفظ قبل الباب الأخير وكأنك لم تفز قط، بلا أي اعتراف بنصرك.
-- **حيّ ✅ (ذائقة بشرية):** تهزم الزعيم الأخير لأول مرة فتتجاوز البوابة أخيراً وتلتقي بمن تبحث عنه، لكن لعنة العالم تسحبك للعودة بعد دقائق قليلة حاملاً سراً جديداً؛ فيتحول هدف جولاتك التالية من مجرد "الهروب" إلى "المصالحة" وتغيير الحرس نفسه.
+### 6. Limits
+Forced slow walks are among the things action players hate most, above all when they repeat on a retry. Keep the slowdown to 8 seconds at most, play it once, and always let players dash through it on a replay.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** لم تنهِ القصة عند أول فوز على *Hades*؛ بل جعلت لقاء *Zagreus* الخاطف بأمه *Persephone* وانسحابه الحتمي للـ *Styx* شرارة لعشر جولات متصاعدة العاطفة تنتهي بعودتها للبيت وتكليف *Zagreus* رسمياً باختبار أمن العالم السفلي، مما برر استمرار اللعب إلى ما لا نهاية. وكان *Greg Kasavin* قد أراد أنظمة تعين من تعثّر على بلوغ نهاية القصة ([Roguelikes and Narrative Design with Hades Creative Director Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin))، وأن تعي الشخصيات دورة اللعبة نفسها ([Hades: Greg Kasavin Breaks Down Supergiant's Unique Approach to Narrative](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/)).
-- **Hollow Knight:** تمنح هزيمة *The Hollow Knight* الأولى نهاية مأساوية دائرية تُحبس فيها مكان أخيك، مما يدفع اللاعب الفضولي لجمع *Void Heart* ومواجهة الجذر الحقيقي للعدوى (*The Radiance*) لانتزاع خلاص حقيقي للمملكة.
+### 7. Taste test
+> **Ask:** During the chapter's most important visual reveal, is the player still moving the hero or making an immediate decision, with the controller in hand?
+>
+> **Reject if:** a simple dramatic moment, such as an enemy's entrance or a passing conversation, needs a black screen and more than 20 seconds without control.
 
-### 5. تطبيقها في الإنتاج
-صمّم آلة حالات السرد العليا (`StoryArcState`: `ACT_ESCAPE` -> `ACT_FIRST_CLEAR` -> `ACT_TRUE_RESOLVE` -> `ACT_POSTGAME_LOOP`) مبكراً في Godot، وتأكد أن كل انتقال يغيّر 3 أشياء ملموسة فقط في الإنتاج: حوارات الزعيم الأخير، حالة المقر الآمن، وإدخال عنصر تحدٍّ جديد يحفظ طزاجة الجولات بعد الفوز الأول دون الحاجة لبناء لعبة ثانية كاملة.
+## 18. Build the world from one real culture
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا بدا الفوز الأول فارغاً تماماً أو مقطوعاً بوقاحة ("اشترِ التوسعة أو فز 20 مرة متطابقة لترى أي نهاية!") فسيشعر اللاعب أنك تبتز وقته وتماطل به. يجب أن يمنح الفوز الأول لحظة كاثارسيس ودفعة عاطفية مشبعة بحد ذاتها، ثم يفتح أفقاً أعمق بشغف لا بإكراه.
+**Use when:** you are building the world's identity, mythology, and vocabulary.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمنح الفوز الأول إشباعاً عاطفياً حقيقياً وفي الوقت نفسه يزرع سؤالاً أو وعداً يجعل اللاعب متحمساً لبدء الجولة التالية فوراً؟
-> **شرط الرفض:** إذا اضطر اللاعب لإعادة 10 جولات متطابقة تماماً دون أي تطور في حوار الزعيم أو العالم للوصول إلى النهاية الحقيقية، أو إذا تجاهل العالم نصرك الأول تماماً.
+### 1. Human core
+Hundreds of games recycle gray knights, elves with green arrows, and kingdoms called "Eldoria" that belong to no real soil. Take a world from a specific human culture (Seville's processions of penance, Taoist alchemy, Greek tragedy with its rites and river names) and it brings details no template generator would invent.
 
----
+### 2. In practice
+- **3 real-world pillars:** pick one culture or era and take 3 less-used elements from it: (1) an architectural material and its true colors, (2) a social or religious ritual that shapes how characters behave, (3) a figure of speech or folk symbol to build the power and healing system on.
+- **Fusion that does work:** if you merge two roots (Taoism and cyberpunk in Taopunk), show it in the world's daily function. Paper talismans run bioreactors. Traditional hats on ordinary robots do not count.
+- **Native vocabulary:** replace "Mana," "Healing Potion," and "Dark Guild" with words from your culture's logic ("Penance," "Qi Seal," "Bile," "Blood Covenant"), and keep each function instantly clear.
+- **Real instruments:** mix instruments and rhythms from that soil (flamenco guitar, erhu and bamboo flute, bouzouki, oud, desert percussion) into the combat sound design.
 
-## 17. المشاهد السردية الخاطفة المندمجة داخل التحكم الحي (Seamless In-Control Narrative Micro-Beats)
+### 3. Dead vs alive
+- **Dead:** a dark fantasy with a random Gothic castle, blue crystal spells, and a warrior collecting "dragon souls" to fight the "Dark Lord." Remove the logo and nobody can tell it from 50 other games on Steam.
+- **Alive:** a world of copper Sufism, drawn from old Andalusian astrolabes, processions of water carriers, and lodges built around fountains. Wounds are treated with incense and holy oil. The bosses are astronomer-engineers who turned themselves into giant water clocks to freeze the time of the plague.
 
-### 1. الجوهر البشري
-في ألعاب الأكشن المشدودة الأعصاب، سحب الكنترولر من يد اللاعب وإظلام الشاشة لتحميل مشهد سينمائي مدته ثلاث دقائق يقطع التيار الكهربائي بين أعصابه وبين جسد البطل. أرقى لحظات الدراما في هذا التصنيف تحدث وأصابع اللاعب ما زالت فوق أزرار الحركة: الكاميرا تبتعد ببطء لتكشف ظلاً هائلاً في الخلفية، الموسيقى تنتفخ، والبطل يبطئ مشيته تلقائياً، أو تقطع حوار الخصم بضغطة زر متوترة؛ فيعيش اللاعب المشهد من داخل جلده لا من مقعد متفرج.
+### 4. In real games
+- *Blasphemous*: The Game Kitchen turned away from stock European fantasy toward Andalusian heritage and Seville's religious art (Semana Santa, penitents' hoods, Spanish guitar) and built a Gothic and Baroque identity of its own, as [How Language Barriers and Cultural Influences Led to Blasphemous 2 — Epic Games](https://store.epicgames.com/news/how-language-barriers-and-cultural-influences-led-to-the-creation-of-blasphemous-2) documents.
+- *Nine Sols*: Red Candle Games created its Taopunk look by merging ancient Chinese mythology (Hou Yi and the ten suns) and Taoist symbols with cyberpunk and sci-fi, as the team explains in [Nine Sols: How We Brought a Taopunk World to Life — Xbox Wire](https://news.xbox.com/en-us/2024/09/27/nine-sols-how-we-brought-a-taopunk-world-to-life/).
 
-### 2. التنفيذ العملي
-- **قاعدة الـ 0 شاشات سوداء (Zero Black-Fade Cuts):** استخدم انتقالات كاميرا حية (`Camera2D/3D` بتنعيم `Tween` سلس من 0.8 إلى 1.8 ثانية) لتوسيع الكادر أو التركيز على التهديد القادم دون قطع للمشهد أو شاشة تحميل.
-- **مناطق الإيقاع الجسدي (Walk-and-Feel Triggers):** بدل تجميد البطل تماماً، خفّض سرعة حركته بنسبة 35%–45% داخل ممر درامي قصير (5–10 ثوانٍ) مع تبدل وضعية المشي إلى مشية حذرة أو جريحة، بينما تظل يده تحرّك الشخصية فعلياً.
-- **التفاعل داخل اللحظة السردية:** اجعل اللاعب ينفّذ الفعل الدرامي بيده (هو من يضغط زر القفزة الأخيرة، أو يقاطع المتحدث في مؤقت متوتر، أو يضيء المصباح الذي يكشف الوحش) بدل مشاهدته يحدث تلقائياً.
-- **اللحظات الخاطفة (3–8 Second Micro-Beats):** قسّم أي مشهد طويل إلى نبضات صغيرة مدمجة داخل التنقل؛ كل نبضة تستغرق 3 إلى 8 ثوانٍ ثم تعيد للبطل رشاقته الكاملة فوراً.
+### 5. In production
+Before the first Blender model or Godot tileset, prepare a cultural moodboard: 15 real historical or architectural photographs (no ArtStation fantasy paintings made for other games) and 3 recordings of traditional music. At least 70% of door shapes, carvings, weapons, and tools should take their proportions from real references.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تقترب من جسر قديم فتتوقف شخصيتك فجأة، تظهر شريطتان سوداوان (*Letterbox*) لمدة دقيقتين تشاهد فيهما البطل والزعيم يتبادلان التهديدات بوقفة جامدة، ثم تعود الشاشة وتبدأ المعركة وأنت قد نسيت إيقاع يدك.
-- **حيّ ✅ (ذائقة بشرية):** وأنت تقفز فوق الجسر المتداعي، تنزلق الكاميرا للخلف 30% فيتضح في السماء المعتمة طائر عملاق يغوص نحوك؛ لا ينقطع التحكم للحظة، بل يتحول ركضك نفسه إلى مطاردة هروب لاهثة مع تصاعد الأوركسترا في نفس النبضة.
+### 6. Limits
+Eastern or Andalusian ornament over an empty Hollywood plot is exoticism, and so is a flood of cultural terms with no visual context. Learn the human logic of the culture you draw on, and keep the emotions behind it readable to anyone in any country.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Ori and the Will of the Wisps:** دمجت *Moon Studios* التوجيه الكاميراوي وتبدل الموسيقى التفاعلية وظهور *Shriek* داخل سلاسة الحركة ومطاردات الهروب بحيث يتدفق الإحساس السردي والبهلواني في شريان واحد في تدفّق واحد. ويقول الفنان *Jeremy Gritton* إن موسيقى *Gareth Coker* أساسية للعب نفسه وترفع البيئات واللحظات السينمائية معاً ([Blending Art and Music with Ori and the Will of the Wisps](https://www.cgmagonline.com/interviews/blending-art-and-music-with-ori-and-the-will-of-the-wisps/)).
-- **Katana ZERO:** أدخلت الأكشن نفسه إلى قلب المشاهد الحوارية عبر نظام المقاطعة الزمنية (*Interrupt System*) الذي يبقي اللاعب متوتراً ويده على الزر يختار بين الصبر والانفجار اللحظي كما يوضح [How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes).
+### 7. Taste test
+> **Ask:** Shown 3 screenshots and 3 terms from the game without its name, would an experienced player recognize its cultural identity at once, without confusing it with generic fantasy?
+>
+> **Reject if:** the whole look fits general words like "dark medieval plus crystals," with no specific cultural or folk reference.
 
-### 5. تطبيقها في الإنتاج
-أنشئ في Godot عقدة `NarrativeZone` (`Area2D/3D`) تقود ثلاث خصائص فقط عبر `Tween` ناعم: `camera_zoom_target`، `camera_offset_target`، و`music_layer_weight`، مع خيار اختياري `movement_mood = CAUTIOUS` يبدّل أنيميشن المشي فقط دون قفل مدخلات الاتجاه. هذه الأداة البسيطة تُغنيك عن 80% من المشاهد السينمائية المكلفة وتبدو أصدق وأكثر سينمائية بضعفين.
+## 19. Give side characters their own journey
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في "مقاطع المشي البطيء الإجباري" (*Forced Walk-and-Talk*) وتكررت في المرات اللاحقة أو عند إعادة المحاولة، تصبح أكثر شيء يكرهه لاعبو الأكشن في العالم. اجعل إبطاء الحركة يستمر أقل من 8 ثوانٍ ولمرة واحدة فقط، واسمح دائماً بالاندفاع لتجاوزه في الإعادة.
+**Use when:** you are placing wandering side characters across the areas of the map.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** خلال أهم لحظة كشف بصري في الفصل، هل ما زالت يد اللاعب تحرك البطل أو تتخذ قراراً فورياً بدلاً من إسناد الكنترولر على الطاولة للانتظار؟
-> **شرط الرفض:** إذا تطلبت لحظة درامية بسيطة شاشة سوداء وسحب تحكم كامل لأكثر من 20 ثانية فقط لإظهار دخول عدو أو حديث عابر.
+### 1. Human core
+In a dead game, a friend waits at the same spot like a lamppost. In a living one, you meet a curious traveler in the first forest, find them four hours later catching their breath in the rain of the lower city, and see them once more before the great battle, grown or broken by a journey of their own.
 
----
+### 2. In practice
+- **Four-stop arc:** use only 2 to 4 travelers in the whole game. Give each four distant stops: (1) meeting them and hearing their dream, (2) an obstacle that shows how fragile they are, (3) a moment of cooperation or a dangerous crossing, (4) the end (arrival, surrender, or sacrifice).
+- **Sensory breadcrumb:** let the player notice the traveler 3 seconds before seeing them, through soft humming, map scraps on the ground, or a small campfire.
+- **Visible progress:** change one small detail at each stop (a more torn cloak, a heavier bag, a bandaged wound, a new tool), so the body proves the distance.
+- **Safe in any order:** in a nonlinear metroidvania, move the traveler on a flexible condition: either the player talked to them at the last stop, or the next area is open. The journey must never vanish over an unfair ordering mistake.
 
-## 18. الجذر الثقافي والفولكلور الأصيل ضد الفانتازيا المعلّبة (Culturally Rooted Mythopoeia Over Generic Fantasy)
+### 3. Dead vs alive
+- **Dead:** the "Wandering Sage" gives you "Collect 10 herbs for me" at the start and stands on the same tile for 20 hours. You bring the herbs. He says "Thank you" and never speaks again.
+- **Alive:** you hear an old mapmaker humming behind a rock wall. Later you find him in the bleak fortress, shivering, insisting on finishing his drawing of the bridge. At the summit he always talked about seeing, you find only his coat and the completed notebook.
 
-### 1. الجوهر البشري
-السوق متخم بمئات الألعاب التي تعيد طحن نفس الكوكتيل البلاستيكي: فرسان بدروع رمادية، جنيّات بسهام خضراء، وممالك اسمها "إلدوريا" أو "فالهالا" لا تنتمي لأي تراب حقيقي. في اللحظة التي تستمد فيها عالمك من ثقافة بشرية محددة بجذورها الحسية — مواكب التوبة في إشبيلية، الخيمياء الطاوية والعمارة الشرقية، أو التراجيديا الإغريقية بطقوسها وأسماء أنهارها — يكتسب العالم رائحة وطعماً وتفاصيل لا يستطيع أي مولّد قوالب عشوائي اختراعها. الأصالة المحلية الصادقة هي أقصر طريق للعالمية.
+### 4. In real games
+- *Hollow Knight*: Quirrel travels through the Black Egg Temple, Greenpath, the City of Tears, and the Teacher's Archives to his last quiet seat at Blue Lake. Cloth fights her own cowardice as far as the Queen's Gardens. Only players who follow the characters reach such stories, which [Hollow Knight, Metroidvanias, and Storytelling (Mechanics of Magic)](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) also observes.
+- *Blasphemous*: the bent pilgrim Redento, hands tied behind his back and feet joined by a rope, appears at five successive points across Cvstodia on the way to the holy shrine, and the player opens the blocked roads for him. Tales like this are the kind of detail the developers prefer players to discover themselves ([Interview with The Game Kitchen — DarkRPGs](https://darkrpgs.home.blog/2019/09/20/interview-with-the-game-kitchen-the-spanish-team-behind-the-dark-metroidvania-blasphemous/)).
 
-### 2. التنفيذ العملي
-- **قاعدة المرجع الملموس (3 Real-World Pillars):** اختر ثقافة أو حقبة محددة واستقِ منها 3 عناصر غير مستهلكة: (1) خامة معمارية وألوانها الحقيقية، (2) طقس اجتماعي أو ديني يشكّل سلوك الشخصيات، (3) استعارة لغوية أو رمز شعبي يُبنى عليه نظام القوة والشفاء.
-- **الصدام التوليدي (Unexpected Fusion):** إذا دمجت جذراً ثقافياً بآخر (مثل الطاوية + السايبربنك في *Taopunk*)، اجعل الدمج ينعكس في *وظيفة* العالم اليومية (أختام ورقية تشغّل مفاعلات حيوية، لا مجرد قبعات تقليدية فوق روبوتات عادية).
-- **أصالة المصطلحات والمفاهيم:** استبدل الكلمات الفانتازية المستهلكة ("Mana"، "Healing Potion"، "Dark Guild") بمفردات تنبع من منطق ثقافتك (مثل "توبة"، "ختم تشي"، "سائل مراري"، "عهد الدم") مع إبقاء وظيفتها واضحة فورياً للاعب.
-- **البحث البصري والموسيقي المباشر:** استخدم آلات موسيقية وإيقاعات حقيقية من تلك التربة الثقافية (غيتار فلامنكو، إرهو وفلوت خيزران، بزق، عود أو إيقاعات صحراوية) ممزوجة بتصميم الصوت القتالي لتخلق هوية سمعية لا تُنسى.
+### 5. In production
+Drive each traveler with one integer in the Godot save state (`pilgrim_stage: int = 0..4`). Put a light copy of their node in 4 specific scenes, active only when `pilgrim_stage` matches the scene's number. Add an `AudioStreamPlayer2D` cue with a 400-pixel range around each spot.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عالم "فانتازيا مظلمة" يجمع قلعة قوطية عشوائية مع سحر "الكرستال الأزرق" ومحارب يجمع "أرواح التنين" ضد "سيد الظلام"؛ لو أزلت الشعار لا يمكن لأحد تمييزه عن 50 لعبة أخرى على Steam.
-- **حيّ ✅ (ذائقة بشرية):** عالم "صوفية نحاسية" مستلهم من أسطرلابات الأندلس القديمة ومواكب السقاة والزوايا المائية، حيث تُعالج الجروح بالبخور والزيت المقدس، والزعماء مهندسون فلكيون حوّلوا أنفسهم إلى ساعات مائية عملاقة لتجميد زمن الطاعون.
+### 6. Limits
+Twelve travelers whose paths fail silently because you beat a boss before talking to them in a hidden corner will push players to a written guide. Three memorable ones with forgiving transitions are enough.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Blasphemous:** رفض فريق *The Game Kitchen* الفانتازيا الأوروبية المعلبة وغاص في قلب التراث الأندلسي وفنون إشبيلية الدينية (*Semana Santa*، أقنعة التائبين، وموسيقى الغيتار الإسباني)، فصنعوا هوية قوطية-باروكية مهيبة لا تشبه أي لعبة أخرى كما يوثق [How Language Barriers and Cultural Influences Led to Blasphemous 2 — Epic Games](https://store.epicgames.com/news/how-language-barriers-and-cultural-influences-led-to-the-creation-of-blasphemous-2).
-- **Nine Sols:** ابتكرت *Red Candle Games* جمالية *Taopunk* بدمج الميثولوجيا الصينية القديمة (أسطورة *Hou Yi* والشموس العشر) والرموز الطاوية مع السايبربنك والـ *Sci-Fi* في نسيج بصري وفلسفي متكامل كما يشرحون في [Nine Sols: How We Brought a Taopunk World to Life — Xbox Wire](https://news.xbox.com/en-us/2024/09/27/nine-sols-how-we-brought-a-taopunk-world-to-life/).
+### 7. Taste test
+> **Ask:** Does the player smile on hearing this character's sound, or seeing their campfire, in a bleak new area?
+>
+> **Reject if:** every side character stays in the hub or one room for the whole game, with no change in place or condition as the player travels.
 
-### 5. تطبيقها في الإنتاج
-أعدّ "لوحة جذور ثقافية" (*Cultural Moodboard*) من 15 صورة فوتوغرافية تاريخية/معمارية حقيقية (لا لوحات فانتازيا من *ArtStation* لألعاب أخرى!) و3 تسجيلات موسيقية تراثية قبل رسم أول نموذج في Blender أو أول *Tileset* في Godot. تأكد أن 70% على الأقل من أشكال الأبواب والنقوش والأسلحة والأدوات تستعير نسبها من مراجع حقيقية لا من تقليد ألعاب أخرى.
+## 20. Make moral choices with the combat buttons
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الاستعارة الثقافية السطحية (مجرد زخرفة شرقية أو أندلسية فوق قصة هوليوودية فارغة) أو إغراق اللاعب بمصطلحات ثقافية معقدة دون سياق بصري يشرحها يحوّل الأصالة إلى تغريب استعراضي (*Exoticism*). احترم الثقافة التي تستلهمها عبر فهم منطقها الإنساني العميق، واجعل المشاعر خلفها مفهومة لكل إنسان في أي بلد.
+**Use when:** you are designing a fateful decision inside a combat arena or exploration room.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا عرضنا 3 لقطات شاشة و3 مصطلحات من عالم اللعبة على لاعب خبير دون ذكر اسمها، هل سيتعرف على هويتها الثقافية الفريدة فوراً دون الخلط بينها وبين الفانتازيا العامة؟
-> **شرط الرفض:** إذا كان يمكن وصف جمالية العالم كله بكلمات عامة مثل "عصور وسطى مظلمة + بلورات سحرية" دون مرجع ثقافي أو فولكلوري حقيقي محدد.
+### 1. Human core
+Stop the fight, open a gray window with `[A] Kill him (cruel)` and `[B] Spare him (merciful)`, and the emotion cools in a second. Leave control in the player's hands, with the enemy kneeling and unarmed, and they have to press the usual attack button or sheathe the weapon and walk out. That finger hesitates.
 
----
+### 2. In practice
+- **Use the verbs you have:** press attack to kill, or walk through the door for mercy. Step closer and press hug/interact to reconcile. Carry a fragile object across the map without taking a hit to prove loyalty.
+- **Silent weight:** in calm physical decisions, show no countdown and no prompt. Silence and the enemy's weakened pose say the choice is open.
+- **Make finality clear:** use body and sound (a slowly raised sword and the scrape of metal, a door that closes behind you as you leave), so nobody decides by accident while mashing.
+- **Decide inside the rhythm:** in fast games like *Katana ZERO*, replace static menus with live interrupts or combat behavior (passing guards without killing them, though you could crush them) that the world reacts to at once.
 
-## 19. مسارات الحج الموازية للشخصيات الجانبية في الخريطة (Parallel Side-Character Pilgrimages Across Biomes)
+### 3. Dead vs alive
+- **Dead:** the old blacksmith asks to die by his last weapon. The camera stops: "Choose the blacksmith's fate: 1. Grant his wish (you receive a stronger sword) / 2. Let him live (+20 Honor)."
+- **Alive:** the blacksmith stands at the cliff's edge and lowers his head. Your attack button works as usual, with the blade he made for you. The door behind you is open if you would rather turn around and leave him to find another reason to live.
 
-### 1. الجوهر البشري
-في الألعاب الميتة، ينتظر التاجر أو الصديق في نفس النقطة كعمود إنارة إلى الأبد وكأن العالم كله يدور حول قدمي اللاعب وحده. أما في العالم الحي، فتصادف مسافراً فضولياً في الغابة الأولى، ثم تفاجأ به بعد أربع ساعات يلتقط أنفاسه تحت المطر في المدينة السفلى، ثم تجده عند أعتاب المعركة الكبرى وقد نضج أو انكسر من رحلته الخاصة. هذه التقاطعات المتكررة تشعرك بأنك لست وحيداً في الأنقاض، وأن للعالم مصائر حقيقية تمشي بالتوازي مع خطواتك.
+### 4. In real games
+- *Hollow Knight*: after the Pure Nail is forged, the Nailsmith's fate at the edge is decided with live controls. You swing your nail or walk away, and can later find him happy, making art with Sheo. Delivering the Delicate Flower means a hard trip without taking a single hit. This rests on mechanics carrying symbolic meaning, the idea [Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6) applies to the game.
+- *Katana ZERO* makes the timing of your action (a rude interruption or a long silence) the moral and psychological decision itself, as [How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes) explains.
 
-### 2. التنفيذ العملي
-- **خريطة المحطات الأربع (4-Stop Pilgrimage Arc):** ارسم لكل شخصية مسافرة (2 إلى 4 شخصيات فقط في اللعبة كلها للحفاظ على التركيز) أربع محطات متباعدة في العالم: (1) التعارف وإعلان حلمه، (2) عقبة في منتصف الطريق يلمس فيها اللاعب هشاشته، (3) لحظة تضافر أو تقاطع خطير، (4) خاتمة رحلته (وصول، استسلام، أو تضحية).
-- **بصمة حسية قبل اللقاء (Sensory Breadcrumb):** اجعل اللاعب يكتشف وجود المسافر قبل رؤيته بـ 3 ثوانٍ عبر دندنة خفيفة، أو أوراق خريطة مبعثرة على الأرض، أو نار مخيم صغيرة؛ هذا يولّد فرحة فورية قبل بدء الحوار.
-- **حالة مرئية لتقدّم رحلته:** عدّل تفصيلاً صغيراً في مظهر المسافر أو ما حوله في كل محطة (رداء ممزق أكثر، حقيبة أثقل، جرح مربوط بضمادة، أو أداة جديدة بجانبه) ليثبت جسده أنه قطع الطريق فعلاً.
-- **مسار لا يُكسر بالترتيب الحر:** في الميترويدفينيا غير الخطية، اجعل انتقال المسافر للمحطة التالية يعتمد على تقدم منطقي مرن (إما التحدث معه في المحطة السابقة أو فتح المنطقة التالية) كي لا "تختفي" رحلته بخطأ ترتيب غير عادل.
+### 5. In production
+Add a `VULNERABLE_WAIT` state to the character's state machine in Godot. It receives `on_player_strike()` for the first choice and the `exit_door_crossed` signal for the second. Start it after a `0.8s` safety delay from the end of the last combat attack, so a leftover mashed press cannot kill the character.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية "الحكيم المسافر" يقف في بداية اللعبة ليعطيك مهمة "اجمع لي 10 أعشاب"، وتظل قدماه ملتصقتين في نفس المربع لمدة 20 ساعة حتى تعود له بالأعشاب فيقول "شكراً" ويصمت إلى الأبد.
-- **حيّ ✅ (ذائقة بشرية):** تقابل رسّام خرائط عجوزاً يدندن خلف جدار صخري، ثم تلتقيه في القلعة الموحشة وهو يرتجف برداً لكنه يصرّ على إنهاء رسم الجسر، وأخيراً تجد معطفه فقط ومفكرته الكاملة عند القمة التي طالما حلم برؤيتها.
+### 6. Limits
+The worst failure is a player who kills a beloved character with one leftover attack, or never learned that walking away was possible. Before the decision goes live, keep the safety delay and give a clear physical signal: the enemy drops the weapon, the camera pulls back, the combat music fades.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** تظل رحلة *Quirrel* عبر *Black Egg Temple* و*Greenpath* و*City of Tears* و*Teacher's Archives* وصولاً إلى جلسته الهادئة الأخيرة عند *Blue Lake*، ورحلة *Cloth* للتغلب على جبنها حتى *Queen's Gardens*، مثالاً خالداً على مسارات الحج الموازية التي تجعل *Hallownest* عالماً ينبض بالحياة. ومثل هذه الحكايات لا يبلغها إلا من يتتبع الشخصيات، وهو ما تلاحظه تدوينة [Hollow Knight, Metroidvanias, and Storytelling](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/).
-- **Blasphemous:** يظهر الحاج المنحني *Redento* في خمس نقاط متتابعة عبر *Cvstodia* وهو يجرّ قدماً مثقلة بالقيود نحو حلمه بالوصول إلى المزار المقدس، فيفتح اللاعب له الطرق المسدودة ويتابع تقدمه الصامت المؤثر. ومثل هذه الحكايات من التفاصيل التي يفضّل المطورون أن يكتشفها اللاعب بنفسه ([Interview with The Game Kitchen — DarkRPGs](https://darkrpgs.home.blog/2019/09/20/interview-with-the-game-kitchen-the-spanish-team-behind-the-dark-metroidvania-blasphemous/)).
+### 7. Taste test
+> **Ask:** Did the player's finger hesitate over the button for two seconds because of the weight of the act inside the world?
+>
+> **Reject if:** a standard choice box explains the numeric reward for each option, or labels the buttons "(path of good)" and "(path of evil)."
 
-### 5. تطبيقها في الإنتاج
-أدرِ كل شخصية مسافرة عبر متغير صحيح بسيط (`pilgrim_stage: int = 0..4`) داخل حالة الحفظ في Godot، وضع نسخة خفيفة من عقدتها في 4 مشاهد محددة لا تفعّل إلا حين يطابق `pilgrim_stage` رقم المشهد. أضف إشارة صوتية (`AudioStreamPlayer2D`) بمدى 400 بكسل قبل موقعها لتخلق إحساس الاكتشاف الدافئ دون الحاجة لذكاء اصطناعي يتجول فعلياً بين الغرف.
+## 21. Give the player quiet after the boss
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أضفت 12 شخصية مسافرة بمسارات غامضة تفشل بصمت إن هزمت زعيماً قبل أن تتحدث معها في زاوية مخفية، ستثير غضب اللاعبين وتجبرهم على اللعب بجانب دليل مكتوب. اكتفِ بـ 3 شخصيات محفورة في القلب واجعل انتقالاتها مرنة ورحيمة بالاستكشاف الحر.
+**Use when:** you are designing the corridor and the moments after a major boss falls.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يبتسم اللاعب تلقائياً عند سماع صوت أو رؤية نار مخيم هذه الشخصية الجانبية في منطقة جديدة موحشة؟
-> **شرط الرفض:** إذا بقيت كل الشخصيات الجانبية ثابتة في المقر أو في غرفة واحدة طوال اللعبة دون أن يتغير موقعها أو حالها عبر رحلة اللاعب.
+### 1. Human core
+Players cannot take in a tragedy while their pulse is still racing. If they finally beat a tragic boss on the tenth try and a loud "Victory!" screen drops with fanfare and a rain of yellow loot, the best thirty seconds of the chapter are gone. A quiet corridor lets them think about what they just did.
 
----
+### 2. In practice
+- **15 to 30 second decompression room:** after every major boss arena, add a room or corridor that takes 15 to 30 seconds to walk, with no enemy, trap, or noisy reward screen.
+- **Acoustic drop-off:** pull the violent rhythm layer within 1.5 seconds of the killing blow. Leave near silence (wind and footsteps), or one string instrument playing the boss's broken melody at half speed.
+- **Delayed loot:** never throw numbers and coins over a tragic boss's body in the same frame. Wait 3 to 4 seconds after the fall, or put the reward on a quiet altar at the end of the corridor.
+- **The hero's body:** add one small detail after the fight. The hero wipes the blade, bends over for two seconds to breathe, or coughs blood in silence.
 
-## 20. الاختيار الأخلاقي بالفعل الجسدي لا بقائمة خيارات باردة (Diegetic Moral Choice Through Physical Action)
+### 3. Dead vs alive
+- **Dead:** the boss, the hero's lost brother, falls. A split second later giant gold letters read "BOSS DEFEATED +5000 XP!" and the music celebrates like a soccer win.
+- **Alive:** the noise dies with the last hit. Only rain on the broken roof is left. You cross a long exit room and pass the nameplate of an old house the boss used to guard. Your reward waits at the silent elevator.
 
-### 1. الجوهر البشري
-حين توقف اللعبة القتال وتفتح نافذة رمادية عليها زران باردان — `[أ] اقتله (قاسٍ)` و`[ب] ارحمه (رحيم)` — فإنك تذكّر اللاعب فوراً بأنه يجلس أمام جدول بيانات في برنامج كمبيوتر، فتبرد العاطفة في ثانية. أما حين تترك التحكم بيده، والخصم راكع أمامه بلا سلاح ينتظر الضربة، وتجعله هو من يقرر بجسد بطله: هل يضغط زر الهجوم المعتاد أم يغمد سلاحه ويدير ظهره ويمشي خارج الغرفة؟ هنا يرتجف إصبعه فعلاً فوق الزر ويصبح القرار أخلاقياً وجسدياً لا يُنسى.
+### 4. In real games
+- *Ori and the Will of the Wisps* follows its fiercest fights and chases with stillness. The orchestra thins out to single strings, and the player can mourn Kwolok or take in Shriek's tragedy. Jeremy Gritton says the team re-edited cinematics whenever the composer asked, to serve the music ([Blending Art and Music with Ori and the Will of the Wisps](https://www.cgmagonline.com/interviews/blending-art-and-music-with-ori-and-the-will-of-the-wisps/)).
+- *Hyper Light Drifter* drops its music to a cold hum after an area boss. The Drifter walks in silence to activate the giant pillar, and a bloody coughing fit reminds you that winning did not stop his slow death. The author of [Hyper Light Drifter and a World Without Words](https://medium.com/@thepirakaslayer/hyper-light-drifter-and-a-world-without-words-1920ea8148d6) writes that they do not know what makes him sick but care about him anyway.
 
-### 2. التنفيذ العملي
-- **استخدام أزرار اللعب نفسها للقرار (Verb-Based Morality):** حوّل القرارات الكبرى إلى أفعال موجودة أصلاً في قاموس التحكم: اضغط "هجوم" للقتل أو تجاهله وامشِ عبر الباب للرحمة؛ اقترب واضغط "عناق/تفاعل" للمصالحة؛ أو احمل غرضاً هشاً بنفسك دون إصابة عبر الخريطة لتثبت إخلاصك.
-- **إزالة المؤقت المصطنع عند اللحظة الهادئة (Silent Weight):** في القرارات الجسدية الهادئة، لا تضع عدّاداً زمنياً صاخباً ولا رسالة إرشاد فوق الشاشة؛ دع الصمت ووقفة الخصم الضعيفة يخبرانه أن القرار بيده تماماً.
-- **وضوح قابلية العودة أو النهائية (Irreversible Clarity):** اجعل لغة الجسد والصوت توضح أن الفعل نهائي (رفع السيف ببطء مع صوت سحب المعدن، أو ابتعادك عن الباب حتى يُغلق خلفك) حتى لا ينفّذ اللاعب القرار بالخطأ أثناء الضغط السريع.
-- **قرارات داخل الإيقاع المتوتر:** في الألعاب الخاطفة كـ *Katana ZERO*، استبدل القوائم الثابتة بخيارات مقاطعة حية أو سلوك قتالي مباشر (تخطي الحراس دون قتلهم رغم قدرتك على سحقهم) ينعكس فوراً في رد فعل العالم.
+### 5. In production
+Behind every boss gate in Godot, put a mandatory standard room named `PostBossBreathRoom`, two to three screens wide. An audio trigger enables a `LowPassFilter`, then mutes the `CombatMusic` bus over 1.8 seconds and leaves only the `Ambience` bus. No long forced dialogue. Light alone leads the player to the shortcut home.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بعد هزيمة الحداد العجوز الذي يطلب الموت بسلاحه الأخير، تتوقف الكاميرا وتظهر نافذة ضخمة: "اختر مصير الحداد: 1- تنفيذ رغبته (ستحصل على سيف أقوى) / 2- تركه حياً (ستكسب +20 شرف)".
-- **حيّ ✅ (ذائقة بشرية):** يقف الحداد عند حافة الجرف ويخفض رأسه في صمت، تاركاً التحكم كاملاً بيدك: زر الضرب يعمل كالمعتاد إن أردت إنهاء حياته بسلاحك الذي صنعه لك، والباب خلفك مفتوح إن اخترت أن تستدير وتمضي وتتركه يكتشف معنى جديداً لحياته.
+### 6. Limits
+In a fast roguelite built on 40 runs, a slow 30-second corridor after every repeated boss is boring. Give the full version at the first defeat, or in metroidvanias with linear progress. Cut it to 4 seconds on repeats.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** قرار مصير *The Nailsmith* على حافة الهاوية بعد صقل الـ *Pure Nail* يُنفَّذ بالكامل بأزرار التحكم الحية (إما أن تلوّح بمسمارك فعلياً أو تمشي بعيداً لتجده لاحقاً سعيداً يمارس النحت مع *Sheo*)، كما أن إهداء الـ *Delicate Flower* لشخصيات العالم يتم عبر رحلة جسدية شاقة بلا تلقي ضربة واحدة، وهو ما يرسّخ الثقل السردي الملموس. ويقوم هذا على أن الميكانيكا تحمل دلالة رمزية، وهي الفكرة التي يطبقها على اللعبة [Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6).
-- **Katana ZERO:** يتخلّص نظامها الحواري والقتالي من القوائم الباردة عبر جعل *توقيت* فعلك (المقاطعة الفظة أو الصمت الطويل) هو القرار الأخلاقي والنفسي ذاته كما يشرح [How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes).
+### 7. Taste test
+> **Ask:** After an important dramatic boss, does the player get 15 seconds of silence and visual space before the next fight or menu?
+>
+> **Reject if:** celebration music and noisy loot icons land on a tragic boss's body at once, without a single second of silence.
 
-### 5. تطبيقها في الإنتاج
-عند تصميم أي مفصل أخلاقي في Godot، أضف حالة `VULNERABLE_WAIT` في آلة حالة الشخصية: تتلقى `on_player_strike()` لتسجيل الاختيار الأول، وتتلقى إشارة `exit_door_crossed` لتسجيل الاختيار الثاني، مع مهلة أمان `0.8s` بعد انتهاء آخر هجمة قتالية لمنع ضربة زر زائدة (*Button Mashing*) من قتل الشخصية عن غير قصد!
+## 22. Turn inner conflict into rooms and mechanics
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-أكبر كارثة في القرارات الجسدية هي أن يقتل اللاعب شخصية عزيزة بالخطأ لأنه كان يضغط زر الهجوم بسرعة في آخر ثانية من المعركة، أو لأنه لم يدرك أصلاً أن المشي بعيداً خيار متاح. حافظ على مهلة أمان واضحة وإيماءة جسدية جلية للخصم (إلقاء السلاح، تراجع الكاميرا، خفوت موسيقى القتال) قبل تفعيل القرار.
+**Use when:** you are turning a psychological theme into obstacles, terrain, and confrontations.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تردّد إصبع اللاعب فعلياً فوق زر التحكم لثانيتين قبل تنفيذ القرار لأنه شعر بوزنه داخل العالم لا داخل قائمة نصية؟
-> **شرط الرفض:** إذا ظهر صندوق خيارات تقليدي يشرح المكافآت الرقمية لكل خيار أو يصنّف الأزرار صراحة كـ "(طريق الخير)" و"(طريق الشر)".
+### 1. Human core
+The worst way to handle trauma, anxiety, or guilt in an action game is a hero who explains it in self-help sentences. A game can build the wound out of walls, wind, and creatures. Denial becomes a broken mirror that flips directions. Anxiety becomes a shadow that chases you across platforms.
 
+### 2. In practice
+- **Emotion -> architecture -> mechanic:** give every psychological knot one physical translation. Guilt: floor that collapses behind you and allows no return. Repression: walls that close in on the camera. Anxiety: a chaser that repeats your path with a 1.5-second delay.
+- **No beating yourself by brute force:** if the conflict is internal (fear, grief, the shadow self), build the climax on containment, harmony, or facing the truth: a peaceful parry, taking the shadow's hand, no longer running. Save health bars for external monsters.
+- **Map follows awareness:** move the area from tidy, calm illusion in the first 3 rooms, to spatial cracks and unstable physics in the middle, to bare clarity at the climax.
+- **Feel it in the controls:** tie a panic attack or memory to a brief, readable change (wind pushing back, heavy gravity, colors draining to gray) that breaks as soon as the player masters the rhythm or the obstacle.
 
----
+### 3. Dead vs alive
+- **Dead:** the hero has lost his brother. The game stops for a monologue: "I suffer from guilt and depression. I must overcome my past!" The platforms are ordinary stone.
+- **Alive:** you enter the memory palace of a guilty scientist. For three rooms it is bright, with warm music. Then the pink walls break and show cold surgical cables, and victims' faces chase you into the bare, dark room she was running from.
 
-## 21. فراغ الصمت وتفريغ الصدمة بعد المعركة الدموية (Post-Boss Emotional Decompression Corridors)
+### 4. In real games
+- *Celeste* turns the whole mountain into Madeline's struggle with anxiety and depression. The Mirror Temple gives form to isolation and hallucination, and Badeline's chase becomes a movement challenge that ends in merging and a double dash instead of a kill. The talk summary says it covers weaving story elements into the game world ([Video: The Level Design of Celeste — Game Developer (GDC)](https://www.gamedeveloper.com/design/video-the-level-design-of-i-celeste-i-)).
+- *Nine Sols* sets Lady Ethereal's chapter inside her Soulscape, which slides from an ideal dream city to a cracked nightmare of her denial of her colleagues' deaths. The writer of [Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview) mentions a shared virtual reality that hides an ominous secret.
 
-### 1. الجوهر البشري
-القلب البشري لا يستوعب معنى الفاجعة وهو يضخ الأدرينالين بسرعة 140 نبضة في الدقيقة. حين ينتصر اللاعب أخيراً على زعيم شرس ومأساوي بعد عشر محاولات، فتسقط عليه فوراً شاشة "نصر!" صاخبة وموسيقى احتفالية ومطر من الغنائم الصفراء، فإنك تسرق منه أثمن ثلاثين ثانية عاطفية في الفصل. تخصيص ممر هادئ أو صمت بارد بعد الضربة الأخيرة يسمح للأدرينالين بالهبوط، ولصوت خطوات البطل بالعودة، فتتسلل الحقيقة الإنسانية لما فعله للتو إلى صدره بعمق لا يُنسى.
+### 5. In production
+Reuse the normal area's assets in Godot with 3 cheap tools: (1) a dissolve shader on the backgrounds that uncovers a dark layer as the player advances along `X`, (2) a chaser that replays the player's `PositionHistory` with a 90-frame delay, (3) lighting and music that shift step by step with the chapter's rooms.
 
-### 2. التنفيذ العملي
-- **الممر العازل (15–30 Second Decompression Room):** ضع بعد ساحة كل زعيم رئيسي غرفة أو ممراً طوله 15 إلى 30 ثانية مشياً خالياً تماماً من أي عدو أو فخ أو شاشة مكافآت صاخبة؛ امنح اليد استراحة والقلب مساحة للتنفس.
-- **التفريغ الصوتي المتدرّج (Acoustic Drop-Off):** اسحب طبقة الإيقاع العنيف خلال 1.5 ثانية من الضربة القاضية، واترك إمّا صمتاً شبه تام لا يُسمع فيه سوى الريح وخطواتك، أو آلة وترية وحيدة تعزف لحن الزعيم المكسور بنصف سرعته.
-- **تأخير الغنائم عن لحظة الموت (Delayed Loot Rule):** لا ترمِ الأرقام والعملات فوق جثة الزعيم المأساوي في نفس الإطار؛ انتظر 3 إلى 4 ثوانٍ بعد إيماءة سقوطه أو ضع الجائزة في المذبح الهادئ بنهاية الممر العازل.
-- **بصمة البطل الجسدية:** أضف تفصيلاً صغيراً على البطل بعد المعركة الكبرى (يمسح نصله، ينحني ليلتقط أنفاسه ثانيتين، أو يسعل دماً في صمت) ليشارك اللاعب الشعور نفسه بالإرهاق والثمن المدفوع.
+### 6. Limits
+A blunt metaphor (a giant sign reading "Room of Guilt," a "Depression Monster") looks naive. Unclear jumps in the name of surreal madness are frustrating. Accurate hitboxes and readability come before any metaphor.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يسقط الزعيم الذي كان أخا البطل المفقود، وفي جزء من الثانية تنفجر الألعاب النارية على الشاشة بكتابة ذهبية عملاقة "BOSS DEFEATED +5000 XP!" وتبدأ موسيقى انتصار حماسية كأنك فزت في مباراة كرة قدم.
-- **حيّ ✅ (ذائقة بشرية):** ينطفئ الضجيج فجأة مع الضربة الأخيرة ولا يبقى سوى صوت المطر فوق السقف المكسور؛ تعبر غرفة الخروج الطويلة ببطء وتمر بجوار لافتة بيت قديم كان يحرسه الزعيم، ولا تظهر مكافأتك إلا عند المصعد الصامت بعد أن التقطت أنفاسك.
+### 7. Taste test
+> **Ask:** Does this chapter's spatial challenge make players feel the hero's state with their own hands (confinement, headwind, a reconciled shadow) without the text naming it?
+>
+> **Reject if:** the character explains the trauma in words while the rooms and obstacles stay ordinary platforming that would fit any other game.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Ori and the Will of the Wisps:** تبرع اللعبة في تحويل ذروة المعارك والمطاردات الخانقة إلى مساحات سكون جارحة تنحسر فيها الأوركسترا الصاخبة إلى وتريات مفردة وصمت دافئ يتيح للاعب الحداد على فقدان *Kwolok* أو استيعاب مأساة *Shriek*. ويذكر *Jeremy Gritton* أن الفريق كان يعدّل مونتاج المشاهد السينمائية متى طلب الملحن ذلك خدمةً للموسيقى ([Blending Art and Music with Ori and the Will of the Wisps](https://www.cgmagonline.com/interviews/blending-art-and-music-with-ori-and-the-will-of-the-wisps/)).
-- **Hyper Light Drifter:** بعد القتال المميت ضد كل زعيم منطقة، تهدأ الموسيقى إلى همهمة ريح باردة ويمشي البطل بصمت لتشغيل العمود العملاق وسط الجثث، ثم تجتاحه نوبة سعال دموي تذكّر اللاعب أن النصر لم يوقف موته البطيء. ويكتب صاحب [Hyper Light Drifter and a World Without Words](https://medium.com/@thepirakaslayer/hyper-light-drifter-and-a-world-without-words-1920ea8148d6) أنه لا يعرف سبب مرض البطل لكنه يهتم لأمره على أي حال.
+## 23. Let silence question the player's violence
 
-### 5. تطبيقها في الإنتاج
-أدرج في خريطة كل منطقة بـ Godot غرفة قياسية إلزامية خلف بوابة الزعيم تسمى `PostBossBreathRoom` بعرض شاشتين إلى ثلاث، مع مفتاح صوتي يفعّل فلتر `LowPassFilter` ثم يصمّت حافلة `CombatMusic` خلال 1.8 ثانية ويُبقي حافلة `Ambience` فقط. لا تضع فيها أي حوار إجباري طويل؛ اجعل الصمت والضوء وحدهما يقودان اللاعب نحو الاختصار العائد للمقر.
+**Use when:** you are breaking the thrill of fast killing with moral weight inside play.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-في ألعاب الروقلايت الخاطفة القائمة على تكرار 40 جولة، لا تفرض ممراً بطيئاً مدته 30 ثانية بعد كل زعيم في الجولات المتكررة وإلا أصيب اللاعب بالملل؛ امنح لحظة التفريغ الكاملة عند *الهزيمة الأولى* للزعيم أو في الميترويدفينيا ذات التقدم الخطي، واختصرها إلى 4 ثوانٍ رشيقة في الإعادات اللاحقة.
+### 1. Human core
+Action games make players feel like an agile, unbeatable god: electronic music, lightning strikes, rhythmic blood. Cut the music when the last guard drops and make them walk back over the bodies they enjoyed cutting down ten seconds ago, and they notice their own part in it.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد هزيمة زعيم درامي مهم، هل تمنح اللعبة قلب اللاعب 15 ثانية من الصمت والفضاء البصري لاستيعاب الثمن العاطفي قبل إلقائه في المعركة أو القائمة التالية؟
-> **شرط الرفض:** إذا تداخلت موسيقى الاحتفال وأيقونات الغنائم الصاخبة فوراً فوق جثة زعيم مأساوي دون ثانية صمت واحدة.
+### 2. In practice
+- **The quiet walk back:** after a frantic combat room, do not cut to the next level. Kill the music and have the player walk back through the same bloodstained room for 8 to 15 seconds.
+- **Cold replay:** end the room with a short replay without music or slow motion, the way a security camera or a bystander would see it.
+- **Humanize the enemy, before or after:** give ordinary guards a passing human moment (one complains to his mother on the phone, a soldier eats a sandwich, a frightened guard begs for his life), so the attack button becomes a decision.
+- **Subvert orders:** present mission orders in a cold bureaucratic tone ("Clear the third floor"), then reveal gradually that the player committed a crime only because a green arrow said so.
 
----
+### 3. Dead vs alive
+- **Dead:** the game forces you to kill 50 guards, with no alternative. At the end a character scolds you: "You're a monster for killing them all!"
+- **Alive:** you burst in to loud music and cut everyone down in 6 dazzling seconds. As the last one falls, the music dies and the scene replays in silence, in black and white. You walk back past a police officer's body. A family photo has slipped from his pocket. Nobody says a word about it.
 
-## 22. تجسيد الصراع الداخلي كعمارة وتحدٍ مكاني مادي (Externalizing Internal Trauma as World Architecture)
+### 4. In real games
+- *Katana ZERO* uses the cold VHS tape after each room, conversations with ordinary guards who have lives and fears, and Zero's deadly obedience to his psychiatrist's files to expose the player's complicity, as [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e) takes apart. In the [Katana ZERO Developer Justin Stander Interview — Red Bull](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview), Zero's targets come from a fake psychiatrist who also supplies his drug.
+- *Hotline Miami* cuts its loud electronic music when the last enemy falls and makes you walk in silence through the whole massacre to your car. The masked Richard asks: "Do you like hurting other people?"
 
-### 1. الجوهر البشري
-أسوأ طريقة لمعالجة الصدمة أو القلق أو الذنب في لعبة أكشن هي أن يجلس البطل ليشرح مشكلته النفسية بجمل من كتب التنمية البشرية. أما السحر الفريد للألعاب فهو قدرتها على تحويل الجرح النفسي إلى جدران وممرات ورياح ومخلوقات تتصارع معها بيديك: الإنكار يصبح مرآة متكسرة تقلب الاتجاهات، والقلق يصبح ظلاً يطاردك عبر المنصات، والتصالح يصبح قفزة ثنائية لا تنجح إلا حين تتوقف عن محاربة ذلك الظل وتضمّه إلى قفزتك.
+### 5. In production
+Do not lecture, and keep combat fun. Build the contrast in Godot with two cheap elements:
+1. In pivotal rooms, stop the combat synth the moment `enemies_remaining == 0` and replace it with a light `AmbientHum`. Keep blood and bodies permanent on the ground layer.
+2. In 20% of rooms, offer a silent alternative (stealth or mercy) for players who decide to disobey, so complicity is a real choice.
 
-### 2. التنفيذ العملي
-- **معادلة الترجمة المكانية (Emotion -> Architecture -> Mechanic):** لكل عقدة نفسية في القصة اختر ترجمة مادية محددة: الذنب = أرضية تنهار خلف خطواتك ولا تسمح بالعودة؛ الكبت = جدران متضائلة تضيق حول الكاميرا؛ القلق = مطارد يكرر مسارك نفسه بتأخير 1.5 ثانية.
-- **ممنوع الهزيمة بالقوة الغاشمة للذات:** إذا كان الصراع داخلياً (خوف، حزن، ظلّ الذات)، صمّم ذروته الميكانيكية حول *الاحتواء* أو *التناغم* أو *مواجهة الحقيقة* (الصدّ السلمي، الإمساك بيد الظل، التوقف عن الهرب) لا مجرد تدمير شريط صحته بالضرب كأي وحش خارجي.
-- **تطابق الخريطة مع مراحل الوعي:** اجعل جغرافيا المنطقة النفسية تنزلق تدريجياً من "الوهم المرتّب الهادئ" في أول 3 غرف إلى "التصدع المكاني والفيزياء المضطربة" في المنتصف، ثم "الوضوح العاري الصادق" عند الذروة.
-- **بصمة حسية على التحكم:** اربط نوبة القلق أو الذكرى بتعديل عابر ومقروء في البيئة (رياح تدفع للخلف، جاذبية ثقيلة، ألوان تنسحب للرمادي) ينكسر فور أن يتقن اللاعب تهدئة الإيقاع أو تجاوز العقبة.
+### 6. Limits
+Accusing players of cruelty when the only button you gave them was "kill" makes them reject the game. Let the question come from silence, a visible cost, and real chances to hesitate or refuse.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطل يعاني من صدمة فقدان أخيه، فتتوقف اللعبة لتعرض مونولوجاً يقول فيه: "أنا أعاني من الذنب والاكتئاب، يجب أن أتغلب على ماضيّ!"، بينما المراحل من حوله مجرد منصات حجرية عادية لا تعكس أي أثر نفسي.
-- **حيّ ✅ (ذائقة بشرية):** تدخل قصر ذكريات العالمة المذنبة فيبدو في أول ثلاث غرف مشرقاً وهادئاً بموسيقى دافئة؛ وكلما تقدمت نحو الحقيقة تتكسر الجدران الوردية لتكشف خلفها كابلات جراحة باردة ووجوه ضحايا يطاردونك حتى تقف أخيراً وسط الغرفة العارية المظلمة التي كانت تهرب منها.
+### 7. Taste test
+> **Ask:** Is there at least one moment after a fast combat win when the player stops and feels a chill at what they just did?
+>
+> **Reject if:** the game verbally scolds players for violence it forced on them, with no silent sensory shock and no real option to refuse.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Celeste:** حوّلت جبل *Celeste* بأكمله إلى عمارة مادية لصراع *Madeline* مع القلق والاكتئاب؛ فـ *Mirror Temple* يجسّد عزلة الذات والهلوسة، ومطاردة *Badeline* تترجم الصراع الداخلي إلى تحدٍّ حركي ينتهي بالاندماج واكتساب الاندفاع المزدوج لا بقتلها. ويذكر ملخص المحاضرة أنها تتناول غزل عناصر القصة داخل عالم اللعبة ([Video: The Level Design of Celeste — Game Developer (GDC)](https://www.gamedeveloper.com/design/video-the-level-design-of-i-celeste-i-)).
-- **Nine Sols:** يصمم فصل *Lady Ethereal* داخل عالمها العقلي (*Soulscape*) انزلاقاً معمارياً مذهلاً من مدينة مثالية حالمة إلى كابوس متصدّع يجسّد إنكارها المروع لموت زملائها، في مزج مؤثر بين النفسية واللعب. ويذكر كاتب [Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview) أن من خيوط اللعبة واقعاً افتراضياً مشتركاً يخفي سراً مشؤوماً.
+## 24. Point the wreckage toward the exit
 
-### 5. تطبيقها في الإنتاج
-لا تبنِ محركاً مختلفاً للمرحلة النفسية؛ استخدم في Godot نفس أصول المنطقة العادية مع 3 أدوات رخيصة وشديدة التأثير: (1) شيدر تفكك/تلاشي للخلفيات يكشف طبقة خلفية مظلمة كلما تقدم اللاعب عبر `X`، (2) عدو مطارد يعيد تشغيل `PositionHistory` الخاص باللاعب بتأخير 90 إطاراً، (3) تبديل إضاءة وموسيقى متدرج مرتبط بغرف الفصل.
+**Use when:** you are designing labs, temples, and cities that fell suddenly.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا جعلت الاستعارة النفسية واضحة ومباشرة بفظاظة (لافتة عملاقة مكتوب عليها "غرفة الذنب" أو "وحش الاكتئاب") أو أفسدت وضوح التضاريس والقفز باسم "الجنون السريالي"، فستبدو اللعبة ساذجة ومحبطة في آنٍ واحد. حافظ دائماً على دقة التصادم (*Hitboxes*) ووضوح القراءة فوق كل استعارة فنية.
+### 1. Human core
+Ruins that crumbled over centuries look poetic. Places frozen in the last sixty seconds before a disaster are disturbing. A scientist's coffee beside a red warning screen, or a station where dropped suitcases all point toward one closed door, lets the player replay the final seconds and hear screams nobody recorded.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يجبر التحدي المكاني في هذا الفصل اللاعب على *عيش* الشعور النفسي للبطل بيديه (انحصار، مقاومة ريح، مصالحة ظل) دون أن ينطق النص اسم هذا الشعور؟
-> **شرط الرفض:** إذا استطاعت الشخصية شرح صدمتها بالكلام بينما تصميم الغرف والعقبات يبقى عمارة منصات تقليدية صالحة لأي لعبة أخرى.
+### 2. In practice
+- **Directional freeze:** arrange the chaos on purpose. Most overturned chairs, dropped bags, and footprints point toward one exit, or away from the source of the disaster, so the player reads the direction of panic in two seconds.
+- **Last-60-seconds details:** put 3 interrupted everyday things in each fallen area: a dinner nobody touched, a transmitter repeating a cut-off distress call every 12 seconds, a factory machine still making its empty production movement.
+- **Living machines, missing people:** keep some systems pulsing (rotating emergency lights, empty conveyor belts, an elevator going up and down alone) with their owners completely absent.
+- **Three rooms toward the source:** first room, traces of flight and panic. Second, a failed containment and smashed barriers. Third, ground zero: the reactor, altar, or lab where it all blew up.
 
----
+### 3. Dead vs alive
+- **Dead:** a wrecked lab with broken crates and wall cracks spread evenly everywhere. It could be a warehouse abandoned a hundred years ago.
+- **Alive:** in the evacuation hall the quarantine gate is stuck halfway down, and two arms stretch out from under it. The screen above still blinks, its countdown stopped at `00:03`. A faint siren cuts out every few seconds on a dying battery.
 
-## 23. مساءلة لذة العنف وتواطؤ اللاعب في ألعاب الأكشن (Deconstructing Action Violence & Player Complicity)
+### 4. In real games
+- *Hyper Light Drifter* stages its labs and battlefields as frozen moments of the technological disaster, from bodies crushed under giants' feet to open experiment beds. The whole story is told visually, as [Hyper Light Drifter and a World Without Words](https://medium.com/@thepirakaslayer/hyper-light-drifter-and-a-world-without-words-1920ea8148d6) shows.
+- *Nine Sols*: the facilities of New Kunlun, from processing plants to the stopped Soulscape rooms, show an advanced industrial civilization frozen at the height of its scientific and moral crime. Red Candle Games describes the land as the last refuge of the Solarians, still for centuries, its truth hidden from most of its residents ([Nine Sols: An Interview with Red Candle Games — Into Indie Games](https://intoindiegames.com/features/nine-sols-an-interview-with-red-candle-games/)).
 
-### 1. الجوهر البشري
-ألعاب الأكشن تجعلك تشعر أنك إله رشيق لا يُقهر: موسيقى إلكترونية تشتعل، ضربات خاطفة، وتناثر دماء إيقاعي يغمر الدماغ بالدوبامين. لكن المخرج الكبير يجرؤ على إطفاء الموسيقى فجأة بعد أن تنظّف الغرفة من آخر حارس، فيجبرك على السير بهدوء فوق الجثث التي استمتعت بتمزيقها قبل عشر ثوانٍ، أو يعرض لك تسجيل كاميرا المراقبة البارد لما فعلته. تلك اللحظة تكشف تواطؤ يدك مع العنف وتحوّل الأكشن الخاطف إلى مرآة أخلاقية حادة تهز اللاعب من الداخل.
+### 5. In production
+Before placing any prop in a disaster room in Godot or Blender, draw one red arrow on the room map named `PanicVector`, from the source of danger to the exit. Make 80% of overturned objects, bodies, and scars follow it. Add one continuous moving element (`AnimatedSprite2D`, or a warning light with an irregular blink). It costs almost no performance.
 
-### 2. التنفيذ العملي
-- **طقس المشي العكسي في الصمت (The Quiet Walk Back):** بعد غرفة قتال محمومة وعالية الإيقاع، لا تنقل اللاعب بشاشة قطع إلى المرحلة التالية؛ أطفئ الموسيقى الحماسية فجأة واجعله يمشي عائداً عبر نفس الغرفة الملطخة فوق الجثث الهادئة لمدة 8 إلى 15 ثانية.
-- **نزع التجميل عن الإعادة (Cold Replay Mirror):** اعرض في نهاية الغرفة لقطة خاطفة عارية من موسيقى الحماس ومن إبطاء الزمن (كما تراها كاميرا مراقبة أو عين شاهد عادي) لتفضح وحشية ما كان يبدو "رائعاً" قبل لحظات.
-- **أنسنة الخصم قبل القتل أو بعده:** امنح حراساً عاديين لحظة إنسانية عابرة قبل دخولك العنيف (حارس يشكو لأمه في الهاتف، جندي يأكل شطيرته، أو حارس خائف يتوسل ألا تقتله) فتتحول كبسة زر الهجوم إلى قرار ثقيل لا آلي.
-- **كسر الطاعة العمياء (Subverting Orders):** اعرض أوامر المهمة بلهجة بيروقراطية باردة ("نظّف الطابق الثالث") ثم اكشف تدريجياً أن اللاعب نفّذ جريمة فقط لأن سهماً أخضر على الشاشة أمره بذلك.
+### 6. Limits
+Debris, bodies, and cables on the floor with the same brightness and contrast as enemies hide attacks and ruin combat readability. Keep frozen-disaster detail in a low-contrast background layer, or in safe exploration corridors away from the fighting floor.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تجبرك اللعبة خطياً على قتل 50 حارساً بلا أي خيار بديل، ثم في النهاية تقف شخصية لتوبّخك بوقاحة: "أنت وحش لأنك قتلتهم جميعاً!" فيشعر اللاعب بالسخط لأن اللعبة هي من أجبرته ولم تمنحه لحظة وعي حقيقية.
-- **حيّ ✅ (ذائقة بشرية):** تقتحم الغرفة على إيقاع موسيقى صاخبة وتقطع الجميع في 6 ثوانٍ مذهلة؛ وفور سقوط الأخير تنطفئ الموسيقى ويُعاد المشهد بصمت بارد عبر شاشة أبيض وأسود، ثم تمشي عائداً بجانب جثة شرطي سقطت من جيبه صورة عائلية، ولا توبّخك كلمة واحدة.
+### 7. Taste test
+> **Ask:** Within 10 seconds of entering, can a player point to where the danger came from and to the door the residents tried to reach?
+>
+> **Reject if:** the debris is scattered at random, with no causal direction and no trace of the moment everyday life stopped.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Katana ZERO:** توظّف شريط الـ *VHS* البارد بعد كل غرفة، ومقاطع الحوار مع الحراس العاديين الذين يملكون حياة وخوفاً، وطاعة *Zero* المميتة لملفات الطبيب النفسي لتعرية لغة العنف وتواطؤ اللاعب معها، كما يفكك مقال [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e). وفي حوار [Katana ZERO Developer Justin Stander Interview — Red Bull](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview) أن أهداف *Zero* تأتيه من طبيب نفسي زائف هو نفسه من يزوّده بالعقار.
-- **Hotline Miami:** تقطع الموسيقى الإلكترونية الصاخبة بمجرد سقوط آخر عدو وتجبرك على السير الصامت عبر المذبحة بأكملها نحو سيارتك، ثم تطرح عليك سؤالها الخالد عبر المقنّع *Richard*: *"Do you like hurting other people?"*.
+## 25. Tune story pacing to fast and slow players
 
-### 5. تطبيقها في الإنتاج
-لا تُحاضر ولا تمنع اللاعب من متعة القتال؛ اصنع التباين في Godot بعنصرين زهيدي الكلفة: (1) إيقاف فوري لمسار الـ *Combat Synth* مع استبداله بصوت طنين خفيف (`AmbientHum`) فور `enemies_remaining == 0` في الغرف المحورية، مع بقاء آثار الدماء والجثث دائمة على الطبقة الأرضية، (2) مسار بديل صامت (تسلل أو رحمة) في 20% من الغرف لمن يقرر كسر طاعته، بحيث يكون التواطؤ اختياراً حقيقياً لا فخاً مزيفاً.
+**Use when:** you are setting story unlock conditions during development and playtesting.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-مهاجمة اللاعب واتهامه بالقسوة بينما لم تمنحه اللعبة ميكانيكياً سوى زر "القتل" تخلق نفوراً لا تأملاً (فخ النفاق التصميمي). دع المساءلة تنبع من الصمت وتعرية التكلفة ومنح اللاعب ومضات حقيقية للتردد أو الامتناع، لا من وعظ متعالٍ.
+### 1. Human core
+In a roguelite, one player beats the first boss on the second try and another dies fifteen times at the same door. A rigid schedule written for one ideal player leaves the fast one short of dialogue and the slow one stuck in repeats.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل توجد لحظة واحدة على الأقل يتوقف فيها اللاعب بعد انتصار قتالي سريع ويشعر بوخزة برد في ظهره تجاه ما صنعته يداه للتو؟
-> **شرط الرفض:** إذا لجأت اللعبة إلى توبيخ اللاعب لفظياً على عنف أجبرته هي عليه دون أن تخلق صدمة حسية صامتة أو خيار امتناع حقيقي.
+### 2. In practice
+- **Test two extremes:** an expert who finishes in 8 runs must not miss any major thread. A slower player who needs 40 runs must not find the hub dried up at run 15.
+- **Conditional event buckets:** replace a strict sequence (`Scene1 -> Scene2 -> Scene3`) with flexible conditions (`if boss_1_met and run_count >= 3`) and priorities that push critical events to the top when a player jumps ahead.
+- **Pacing audit:** record only 3 indicators in playtests. When did the player hear the first repeated line? Which character did they ignore after run five? When did they wrongly think the story had stopped? Fix the gap at once.
+- **Use a demo or Early Access:** watch the order in which players really visit areas, and move hints and threads to the points where they spend the most time.
 
----
+### 3. Dead vs alive
+- **Dead:** the dialogue tree assumes east, then west, then north. A player who goes west first hears "Amazing! You beat the Guardian of the East?" without ever having been there.
+- **Alive:** you beat a boss earlier than most. The queue quietly reorders its scenes, and at the hub someone says: "Already? I had money on you dying at the bridge." The next emotional beat still lands on time.
 
-## 24. الذاكرة المكانية للحظة الانهيار المفاجئ (Frozen-Catastrophe Environmental Staging)
+### 4. In real games
+- *Hades*: Supergiant used Early Access and player response to tune the pacing of more than 22,000 lines of dialogue, so slow players do not run dry and fast ones do not lose the story. [How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death) says prewritten events are chosen to fit the player's circumstances. The summary of [Breathing Life into Greek Myth — GDC Vault](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth) says Early Access helped the narrative a lot, as does the news item [Dive Into the Dialogue of Hades at GDC 2021](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021).
+- *Hollow Knight*: its nonlinear map allows dozens of orders, yet the story holds together because major world changes hang on milestones (Dreamers, bosses) instead of a fixed room order.
 
-### 1. الجوهر البشري
-الأنقاض التي سقطت ببطء عبر قرون تبدو شاعرية ومألوفة، أما الأماكن التي تجمّدت فجأة في آخر ستين ثانية قبل الكارثة فتبث قشعريرة فورية في العمود الفقري. حين تدخل مختبراً لا تزال قهوة العالم ساخنة الرماد بجانب شاشة تحذير حمراء معلّقة، أو محطة قطار متروكة وحقائب الهاربين مبعثرة باتجاه واحد نحو باب مغلق، يستعيد دماغ اللاعب شريط الثواني الأخيرة للانهيار بنفسه ويسمع صراخاً لم يُسجّل في ملف صوتي واحد.
+### 5. In production
+Build a small story fact manager in Godot (`StoryBlackboard`) with a dictionary of flags and simple sorting fields (`priority: int`, `requires: Array`, `cooldown_runs: int`, `once: bool`). In development mode, print a `Log` line whenever the hub returns zero new events (a "Dry Hub Warning"). This alert exposes most pacing holes.
 
-### 2. التنفيذ العملي
-- **قاعدة اتجاه الهروب (Directional Freeze):** رتّب الفوضى بفيزياء مقصودة لا بعشوائية؛ الكراسي المقلوبة، الحقائب الساقطة، وآثار الأقدام يجب أن تشير جميعها نحو مخرج واحد (أو تبتعد عن مصدر الكارثة) ليقرأ اللاعب اتجاه الذعر في ثانيتين.
-- **مؤقت الدقيقة الأخيرة (Last-60-Seconds Details):** ازرع في كل منطقة منهارة 3 تفاصيل يومية مقطوعة في منتصفها: طاولة عشاء لم يُمسّ طعامها، جهاز إرسال يكرر نداء استغاثة مبتوراً كل 12 ثانية، أو آلة صناعية ما زالت تكرر حركة إنتاج فارغة بلا عمال.
-- **التباين بين الآلة الحيّة والبشر الغائبين:** أبقِ بعض الأنظمة الميكانيكية تعمل بنبض مكرر (أضواء طوارئ دوّارة، سيور نقل فارغة، مصعد يصعد ويهبط وحده) وسط غياب تام لأصحابها؛ حيوية الآلة تضاعف وحشة الموت البشري.
-- **قوس الكارثة عبر 3 غرف متتالية:** صمّم تسلسلاً مكانياً يقرّبك من البؤرة: الغرفة الأولى = آثار هروب وذعر، الثانية = محاولة احتواء فاشلة وحواجز محطمة، الثالثة = غرفة الصفر (المفاعل أو المذبح أو المختبر) حيث انفجر كل شيء.
+### 6. Limits
+If you add explanatory dialogue for each thing testers did not know, you lose the mystery, bloat the text, and lose your voice. Listen to player behavior about timing and dry spots. What the story says is your call.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مختبر مدمر مملوء بصناديق خشبية متكسرة وشقوق جدران موزعة بالتساوي في كل مكان، لا يوحي بأي حادثة محددة بل يشبه مستودعاً مهملاً منذ مئة عام بلا قصة.
-- **حيّ ✅ (ذائقة بشرية):** تدخل قاعة الإخلاء فتجد بوابة الحجر الصحي منغلقة بنصف ارتفاعها وتحتها ذراعان ممدودتان نحو الخارج، بينما شاشة فوق الباب ما زالت تومض بالعدّ التنازلي المتوقف عند `00:03` وصافرة إنذار باهتة تنقطع كل بضع ثوانٍ بسبب ضعف البطارية.
+### 7. Taste test
+> **Ask:** If one skilled tester plays at double speed and another at half speed, do both get a coherent build, with no timeline contradictions and no early dry spell?
+>
+> **Reject if:** any line assumes an event that has not happened in this save, or 3 runs in a row in the first half of the game pass with no story development in the hub.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hyper Light Drifter:** كل مختبر وساحة حرب في العالم مصممة كلقطة متجمدة للحظة الانفجار التكنولوجي؛ من الأجساد المسحوقة تحت أقدام العمالقة إلى أسرّة التجارب المفتوحة، تحكي البيئة الدقيقة الأخيرة قبل الانقراض بلا كلمة نصية. فالقصة كلها تُروى بصرياً كما يبيّن [Hyper Light Drifter and a World Without Words](https://medium.com/@thepirakaslayer/hyper-light-drifter-and-a-world-without-words-1920ea8148d6).
-- **Nine Sols:** منشآت *New Kunlun* — من مصانع المعالجة إلى غرف الـ *Soulscape* المتوقفة — تعرض حضارة صناعية فائقة التطور تجمّدت في ذروة خطيئتها العلمية والأخلاقية. ويصف فريق *Red Candle Games* هذه الأرض بأنها الملاذ الأخير للـ *Solarians*، ظلت ساكنة قروناً وحقيقتها مخفية عن أغلب سكانها ([Nine Sols: An Interview with Red Candle Games — Into Indie Games](https://intoindiegames.com/features/nine-sols-an-interview-with-red-candle-games/)).
+## 26. Bring back a melody with changed meaning
 
-### 5. تطبيقها في الإنتاج
-قبل وضع أي قطعة ديكور في غرفة كارثة بـ Godot أو Blender، ارسم على خريطة الغرفة سهماً أحمر واحداً يسمى `PanicVector` (من بؤرة الخطر نحو المخرج). ألزم نفسك بأن تتبع 80% من الأجسام المقلوبة والجثث والندوب هذا السهم، وأضف عنصراً حركياً واحداً مستمراً (`AnimatedSprite2D` أو ضوء إنذار يومض بإيقاع غير منتظم) يضخ حياة شبحية في المكان بتكلفة أداء شبه معدومة.
+**Use when:** you are linking characters and dramatic turns to musical themes.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-حشو الأرضية بحطام وجثث وأسلاك بنفس سطوع وتباين الأعداء يدمّر القراءة البصرية وسط القتال ويخفي ضربات الخصم. احصر تفاصيل الكارثة المتجمدة في الخلفية منخفضة التباين (*Background Layer*) أو في ممرات الاستكشاف الآمنة بعيداً عن أرضية الاشتباك المباشر.
+### 1. Human core
+Players forget a kingdom's name within two hours. They remember a six-note melody tied to the hero's childhood or the peace of the first village. When it returns ten hours later in the final boss fight, on one broken cello that slows as the enemy bleeds, they understand at once.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا دخل لاعب هذه الغرفة المدمّرة، هل يستطيع خلال 10 ثوانٍ أن يشير بإصبعه إلى المكان الذي جاء منه الخطر وإلى الباب الذي حاول السكان الهرب منه؟
-> **شرط الرفض:** إذا بدت الفوضى والحطام عشوائية متناثرة بلا اتجاه سببي ولا أثر للحظة توقف الحياة اليومية.
+### 2. In practice
+- **Compact map of 4 to 6 themes:** do not ask the composer for twenty forgettable tunes. Write 4 to 6 short, strong phrases (hero, hub or home, enemy or central wound, old threat) and repeat them in different arrangements.
+- **Emotional reharmonization:** take the warm hub theme (major key, soft woodwinds) and rearrange it at the tragic peak (minor key, slow solo strings, or broken piano), so the player feels the loss by the third note.
+- **Mid-fight pivot:** tie a tragic boss's last phase to an interactive stem swap. The driving drums drop out and the grief or memory theme comes in as the boss starts to break or sacrifices themselves.
+- **Memory bridge:** when the player enters a lost character's old room or picks up something of theirs, play a faint, filtered version of that character's theme for only 4 to 6 seconds.
 
----
+### 3. Dead vs alive
+- **Dead:** 15 separate tracks from an asset store: forest, cave, loud battle. They share no melody, so no moment connects to another.
+- **Alive:** the light tune you heard on a modest piano in the training yard with your teacher returns eight hours later, in your fight to the death with him. Angry brass breaks it and speeds it up. In the last 20% of his health it calms down to a lone piano.
 
-## 25. صقل الإيقاع السردي وفق سلوك اللاعبين الحي (Player-Driven Narrative Pacing & Iterative Arcs)
+### 4. In real games
+- *Ori and the Will of the Wisps*: composer Gareth Coker built a connected set of themes for Ori, Ku, and Shriek whose instruments and harmony develop with the drama and visuals. Artist Jeremy Gritton speaks to what Coker's music adds ([Blending Art and Music with Ori and the Will of the Wisps](https://www.cgmagonline.com/interviews/blending-art-and-music-with-ori-and-the-will-of-the-wisps/)).
+- *Hollow Knight*: "Sealed Vessel" turns in the middle of the Hollow Knight fight. The boss begins stabbing itself and the storming music breaks into a mourning cello that recalls the fallen kingdom's theme. [Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6) finds that the game's music draws the kingdom's inner conflict.
 
-### 1. الجوهر البشري
-في الرواية والفيلم يمشي الجمهور بالسرعة نفسها من الصفحة الأولى حتى الأخيرة، لكن في الروقلايت والميترويدفينيا قد يهزم لاعبٌ الزعيم الأول في محاولته الثانية ويموت لاعبٌ آخر خمس عشرة مرة عند الباب نفسه. إذا بنيت السرد على جدول جامد يفترض لاعباً مثالياً واحداً، فسيغرق اللاعب الماهر بنقص الحوارات ويجفّ اللاعب المبتدئ من التكرار الممل. الذائقة الحقيقية تعامل إيقاع القصة ككائن مرن يُصقل عبر مراقبة سلوك اللاعبين الفعلي ليبدو السرد "مصنوعاً خصيصاً لرحلتك وحدك".
+### 5. In production
+In Godot 4, use `AudioStreamSynchronized` (or `AudioStreamPlayer` layers synced to the same BPM) with only 3 layers per boss or major area: `base_motif`, `combat_percussion`, `tragic_solo`. Move between them with a 1.5-second `Tween` driven by the state of the fight. On a small independent budget, 5 well-placed themes do more than 30 separate tracks.
 
-### 2. التنفيذ العملي
-- **تصميم مرن لسرعتي لعب (Fast-Track & Slow-Track Testing):** اختبر القصة دائماً بمحاكاة مسارين متطرفين: لاعب خبير ينهي اللعبة في 8 جولات (يجب ألا يفوته أي خيط رئيسي مهم بسبب السرعة)، ولاعب متأنٍّ يحتاج 40 جولة (يجب ألا تجفّ حوارات المقر في الجولة 15).
-- **نظام الحقيبة الموزونة لا الخط الجامد (Conditional Event Buckets):** استبدل تسلسل المشاهد الصارم (`Scene1 -> Scene2 -> Scene3`) بشروط مرنة (`if boss_1_met and run_count >= 3`) مع نظام أولويات يرفع الأحداث الحرجة للأعلى فوراً إذا قفز اللاعب بسرعة مفاجئة.
-- **مقاييس الاختناق في اختبارات اللعب (Playtest Pacing Audits):** سجّل في اختبارات اللعب 3 مؤشرات بسيطة فقط: متى سمع اللاعب أول سطر مكرر؟ أي شخصية تجاهلها بعد الجولة الخامسة؟ ومتى ظنّ خطأً أن القصة توقفت عن التطور؟ ثم عالج الفجوة فوراً.
-- **استثمار الوصول المبكر أو الديمو في ضبط النبض:** استخدم النسخة التجريبية (*Demo / Early Access*) لمراقبة ترتيب المناطق الذي يختاره اللاعبون فعلياً، وأعد توزيع التلميحات والخيوط السردية حول النقاط التي يقضون فيها أطول وقت.
+### 6. Limits
+The main theme repeated note for note in every room becomes tiring noise within two hours, and players mute it. Bring a theme back only at real emotional turns, and leave space for ambient sound between them.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** كاتب يبني شجرة حوار خطية جامدة تفترض أن اللاعب سيزور المنطقة الشرقية ثم الغربية ثم الشمالية؛ وحين يدخل لاعبٌ الغربية أولاً يسمع الشخصية تقول: "يا للعجب، هل هزمت حارس الشرق؟" رغم أنه لم يطأ الشرق بعد!
-- **حيّ ✅ (ذائقة بشرية):** كلما اخترت طريقاً غير متوقع أو فزت على زعيم مبكراً أكثر من المعتاد، يعيد طابور السرد ترتيب المشاهد بهدوء ويفتح سطراً خاصاً يعلّق على جرأتك أو يكيّف الإيقاع بحيث تصلك النبضة العاطفية التالية في توقيتها الدقيق.
+### 7. Taste test
+> **Ask:** With eyes closed at the peak of the last chapter, would a player recognize the melody from the start of the journey and feel how its meaning has changed?
+>
+> **Reject if:** no recurring melody links the opening to the climax, and the boss music is generic orchestral noise that could swap between any two games.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** استغلت *Supergiant Games* فترة *Early Access* وتفاعل اللاعبين لصقل إيقاع أكثر من 22 ألف سطر حواري، حتى لا يجف المقر على اللاعب البطيء ولا تضيع القصة على السريع. ويذكر تقرير [How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death) أن الأحداث المكتوبة سلفاً تُختار بحسب ظرف اللاعب، ويذكر ملخص [Breathing Life into Greek Myth — GDC Vault](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth) أن *Early Access* أفادت السرد كثيراً، وهو ما يعلنه أيضاً خبر [Dive Into the Dialogue of Hades at GDC 2021](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021).
-- **Hollow Knight:** تتيح خريطتها غير الخطية عشرات الترتيبات المختلفة لاكتشاف المناطق والزعماء، ومع ذلك تحافظ على إيقاع سردي متماسك عبر ربط تحولات العالم الكبرى بالعلامات المحورية (*Dreamers / Boss Milestones*) لا بترتيب غرف جامد.
+## 27. Show paradise before you break it
 
-### 5. تطبيقها في الإنتاج
-ابنِ في Godot مديراً صغيراً للحقائق السردية (`StoryBlackboard`) يحوي معجم أعلام ومنطق فرز بسيط (`priority: int`, `requires: Array`, `cooldown_runs: int`, `once: bool`). أضف في وضع التطوير سطرَ سجل (`Log`) يطبع تلقائياً متى عاد المقر بـ "صفر أحداث جديدة" (*Dry Hub Warning*) أثناء اختبارات اللعب؛ هذا التنبيه الصغير وحده يكشف 90% من ثقوب الإيقاع قبل الإطلاق.
+**Use when:** you are designing a world that starts warm and later shows its dark layer.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا انزلقت وراء كل ملاحظة للاعبين أثناء التطوير وأضفت حوارات شرحية لكل تفصيل يجهلونه، ستفسد الغموض وتضخّم النص وتفقد صوتك كمخرج. استمع لسلوك اللاعبين في *توقيت الإيقاع ونقاط الجفاف*، واحتفظ لنفسك بالقرار الفني حول *ما تقوله القصة*.
+### 1. Human core
+A world that is gray, harsh, and depressed from the first second gives players nothing to fear losing. Open on a warm village or a forest lit like a childhood story, peel that surface back slowly, and the cruelty underneath hurts.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا لعب مختبرٌ ماهر اللعبة بضعف السرعة ولعب آخر بنصف السرعة، هل يخرج كلاهما بتصاعد عاطفي متماسك دون تناقض زمني أو جفاف حواري مبكر؟
-> **شرط الرفض:** إذا ظهرت جملة تفترض حدثاً لم يقع بعد في حفظ اللاعب، أو مرّت 3 جولات متتالية في أول نصف اللعبة بلا أي تطور سردي واحد في المقر.
+### 2. In practice
+- **20 to 40 minutes of honest warmth:** let the player live in the world's beauty (warm neighboring colors, gentle interactions, reassuring music) before the first harsh crack. Do not leak the turn in the first two minutes.
+- **Uncanny seams:** plant two small suspicious details in the beautiful opening, such as a locked metal door that does not belong in a farming village, an odd remark by the elder, or a faint machine under the ground. The turn then reads as a hidden truth instead of a random change of genre.
+- **A sharp visual switch:** when the mask tears, use a memorable move in space or light: falling from a sunny meadow into a cold, dark factory, or golden day turning into a harsh, ghostly night.
+- **Keep a thread of beauty:** let the first warmth return in rare moments, to show what the hero wants back.
 
----
+### 3. Dead vs alive
+- **Dead:** the game sells itself as "a bleak world without hope." It starts in a gray tunnel of skulls and ends in a black one.
+- **Alive:** you start in a flowering mountain village during its spring festival, where a small boy teaches you to cook. That night you fall through the temple floor and learn that the village is a simulation dome harvesting its people's minds to power the masters' city above.
 
-## 26. اللحن المتكرر المتحوّل كوثيقة سردية عاطفية (Evolving Leitmotifs as Musical Storytelling)
+### 4. In real games
+- *Nine Sols* starts in the dreamy, Taoist Peach Blossom Village, then violently tears the illusion to show an industrial facility for harvesting humans under New Kunlun's harsh sky. The developers say this world's true nature is hidden from most residents ([Nine Sols: An Interview with Red Candle Games — Into Indie Games](https://intoindiegames.com/features/nine-sols-an-interview-with-red-candle-games/)).
+- *Ori and the Will of the Wisps* opens on a warm family scene of Ku learning to fly in golden, Ghibli-like colors, then throws the player into the desolate Silent Woods. Jeremy Gritton describes the opening flight as moving from anticipation to wonder, excitement, overconfidence, and then danger ([Ori and the Will of the Wisps Interview — Inverse](https://www.inverse.com/gaming/ori-will-of-the-wisps-interview)).
 
-### 1. الجوهر البشري
-قد ينسى اللاعب اسم مملكة أو تاريخ معركة بعد ساعتين، لكن أذنه لا تنسى أبداً لحناً من ست نغمات ارتبط بطفولة البطل أو بسلام القرية الأولى. حين يعود ذلك اللحن نفسه بعد عشر ساعات داخل معركة الزعيم الأخير، لكنه يعزف الآن على تشيلو وحيد مكسور أو بإيقاع يائس يتباطأ مع نزيف الخصم، تخترق الحقيقة قلب اللاعب قبل أن يقرأ عقله كلمة واحدة. الموسيقى المتحوّلة هي أصدق راوٍ غير مرئي في اللعبة.
+### 5. In production
+Put two opposing palettes in the art guide: `PastoralPalette` (gold, warm green, soft light) and `TruthPalette` (steel blue, cold crimson, hard shadows). Tie the switch to a physical fall or a major gate opening in Godot. Bring the player back to the bright opening area in the final third, so they feel the difference in the same place.
 
-### 2. التنفيذ العملي
-- **خريطة الـ 4 إلى 6 تيمات جوهرية (Compact Leitmotif Map):** لا تشتّت المؤلف بعشرين لحناً منسياً؛ اصنع 4 إلى 6 جمل لحنية قصيرة وقوية فقط (البطل، المقر/الوطن، الخصم أو الجرح المركزي، التهديد القديم) وكرّرها بتوزيعات مختلفة عبر اللعبة كلها.
-- **التحويل الموسيقي الدرامي (Emotional Reharmonization):** خذ تيمة المقر الدافئة (سلم كبير / آلات خشبية هادئة) وأعد توزيعها في ذروة المأساة (سلم صغير / وتريات منفردة بطيئة أو بيانو متقطع) ليشعر اللاعب بالخسارة فور سماع النغمة الثالثة.
-- **التحوّل اللحظي وسط معركة الزعيم (Mid-Fight Musical Pivot):** اربط الطور الأخير لزعيم مأساوي بتبديل مسار موسيقي متزامن (*Interactive Stem Swap*) يسحب طبول الحماسة ويدخل لحن الحزن أو الذاكرة حين يبدأ الخصم بالانهيار أو التضحية.
-- **الجسر الصوتي للذكريات:** شغّل نسخة خافتة ومصفّاة من لحن شخصية راحلة (لمدة 4 إلى 6 ثوانٍ فقط) حين يدخل اللاعب غرفتها القديمة أو يلتقط غرضاً يخصّها، فتشتعل الذاكرة بلا فلاشباك مبتذل.
+### 6. Limits
+Marketing with cute, entirely misleading images and no honest sign of the harsh content or age rating reaches the wrong audience and earns angry reviews. The turn also fails as cheap bloody shock with no link to the theme.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شراء 15 مقطوعة موسيقية منفصلة من مكتبة جاهزة (*Asset Store*) لا علاقة نغمية بينها: موسيقى غابة عشوائية، ثم موسيقى كهف عشوائية، ثم موسيقى معركة صاخبة عامة؛ الأذن لا تربط أي لحظة بالأخرى.
-- **حيّ ✅ (ذائقة بشرية):** اللحن الخفيف الهادئ الذي كنت تسمعه على بيانو متواضع في ساحة التدريب مع معلمك يعود بعد ثماني ساعات وسط معركتك المميتة ضده، لكنه مكسور ومتسارع بآلات نحاسية غاضبة، ثم يهدأ في آخر 20% من صحته ليعود بيانو وحيداً حزيناً.
+### 7. Taste test
+> **Ask:** Is the emotional and visual contrast between the first 30 minutes and the later truth clear enough that the player misses the warmth?
+>
+> **Reject if:** the game keeps one flat, gray, gloomy tone from the first minute to the last, without a real moment of light or safety.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Ori and the Will of the Wisps:** بنى الملحن *Gareth Coker* شبكة مترابطة من التيمات اللحنية لشخصيات *Ori* و*Ku* و*Shriek* تتطور آلاتها وتناغمها بالتزامن الدقيق مع التحولات الدرامية والمشاهد البصرية. ويشهد الفنان *Jeremy Gritton* على قدر ما تضيفه موسيقى *Coker* إلى تلك اللحظات ([Blending Art and Music with Ori and the Will of the Wisps](https://www.cgmagonline.com/interviews/blending-art-and-music-with-ori-and-the-will-of-the-wisps/)).
-- **Hollow Knight:** يقلب لحن *Sealed Vessel* مشاعر اللاعب في منتصف المعركة ضد *The Hollow Knight*؛ فبينما تقاتل بإيقاع عاصف، يبدأ الزعيم بطعن نفسه فتنكسر الموسيقى فجأة إلى تشيلو باكي حزين يعيد تيمة المملكة المنهارة ويحوّل القتال إلى رثاء مؤلم. ويرى [Walking Through Ruin: Story, Space, and Cyclical Tragedy in Hollow Knight](https://medium.com/@anknguyen21/walking-through-ruin-story-space-and-cyclical-tragedy-in-hollow-knight-3bcaac4e53f6) أن موسيقى اللعبة ترسم صراع المملكة الداخلي.
+## 28. Make the hero inherit the elders' crime
 
-### 5. تطبيقها في الإنتاج
-في Godot 4، استخدم `AudioStreamSynchronized` (أو طبقات `AudioStreamPlayer` متزامنة بنفس الـ BPM) لتخزين 3 طبقات فقط لكل زعيم أو منطقة كبرى (`base_motif`, `combat_percussion`, `tragic_solo`) والتنقل بينها بـ `Tween` ناعم مدته 1.5 ثانية وفق حالة المعركة. حتى بميزانية مستقلة محدودة، تكفي 5 تيمات أساسية موزعة بذكاء لتفوق في أثرها 30 مقطوعة منفصلة.
+**Use when:** you are building a conflict between the hero and the history of their parents or the world's makers.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تكرر نفس اللحن الرئيسي بصيغته الحرفية في كل غرفة دون تلوين أو تطوير، يتحول خلال ساعتين إلى ضجيج متعب يدفع اللاعب لكتم الصوت. اجعل إعادة التيمة محدودة بالمفارق العاطفية الحقيقية، واترك مساحات للأصوات البيئية الطبيعية بينها.
+### 1. Human core
+The world you inherited was wrecked by the pride of parents and teachers you love, or owe your existence to. The hero is torn between loyalty to them and justice for an innocent new generation.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أغمض لاعب عينيه في ذروة الفصل الأخير وسمع الموسيقى وحدها، هل يتعرف على اللحن القادم من بداية رحلته ويشعر فوراً كيف تغيّر معناه؟
-> **شرط الرفض:** إذا لم يوجد أي رابط لحني متكرر بين موسيقى البداية والذروة، وكانت موسيقى الزعماء مجرد ضجيج أوركسترالي عام قابل للتبديل بين أي لعبتين.
+### 2. In practice
+- **Past mentor, future ward:** stand the hero between two people. An elder, parent, or teacher carries the tainted legacy and its old logic ("There was no other way"). A child or student will pay if the crime continues.
+- **Steelman the elder:** give the older generation a realistic motive (fear of extinction, protecting their people at any price), so rejecting their path is hard and brave.
+- **Implicate the hero:** the hero once took part in the crime or quietly benefited from it. Rebellion becomes personal atonement.
+- **A physical break:** end the cycle with a clear symbolic and mechanical act in the final chapter: destroying the machine that kept the elders on the throne, handing the key to a different generation, or giving up immortality to end the curse.
 
----
+### 3. Dead vs alive
+- **Dead:** an ancient evil king "wanted to rule the world because he hungered for power." A pure hero with no connection to him arrives, kills him, and takes the crown.
+- **Alive:** the teacher who saved your life as a child made the plague herself, while searching for a way to keep her people alive forever. She is sure she was right. Between you a child of the enslaved race calls your name. Beating her means burying part of yourself.
 
-## 27. انقلاب النبرة من الجمال الحالم إلى الحقيقة القاسية (Pastoral-to-Tragic Tonal Inversion)
+### 4. In real games
+- *Nine Sols* centers on the legacy of Eigong and the council of Sols, whose search for immortality released the Tianhuo virus. Yi, a former partner in their project, has to choose between loyalty to his race's past and protecting Shuanshuan and the Apemen. The writer of [Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview) describes a revenge plot that questions the value of survival and the virtue of letting go.
+- *Hades*: Zagreus deals with the silence, pride, and old wounds among the elder gods (Hades, Zeus, Demeter) by uncovering secrets and forcing the family to be honest. He does not overthrow them. There is room for this because the story continues between attempts, the connected narrative Kasavin wanted inside a roguelike ([Roguelikes and Narrative Design with Hades Creative Director Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)).
 
-### 1. الجوهر البشري
-الظلام المتواصل من الدقيقة الأولى حتى الدقيقة الأخيرة يُخدّر الأعصاب؛ إذا بدأ العالم رمادياً وقاسياً ومكتئباً منذ أول ثانية، فلن يكون لدى اللاعب شيء جميل يخشى خسارته. أما حين تفتح اللعبة على قرية ريفية دافئة، أو غابة مضيئة كحكاية طفولة، أو ألوان مبهجة تشعر اللاعب بالأمان والبهجة، ثم تقشّر ذلك السطح الحالم ببطء لتكشف تحته آلة قاسية أو حقيقة دامية، فإن الصدمة الوجدانية تتضاعف ثلاث مرات لأنك أريته الجنة أولاً قبل أن تكشف ثمنها.
+### 5. In production
+Link at least 3 generations of main characters in a one-page relationship chart (`Past Architect` -> `Present Protagonist` -> `Future Inheritor`). Make the hero's weapon or core ability a technical inheritance from the first generation (Talisman seals, a Void legacy). The player carries the trace of the crime until deciding how to use it at the end.
 
-### 2. التنفيذ العملي
-- **قاعدة الـ 20 إلى 40 دقيقة من الدفء الصادق:** امنح اللاعب مساحة افتتاحية حقيقية يعيش فيها جمال العالم وبراءته (ألوان دافئة متجاورة، تفاعلات لطيفة، موسيقى مطمئنة) قبل أن تضرب أول شق قاسٍ؛ لا تخرب الانقلاب بتسريبه في أول دقيقتين.
-- **الشقوق المجهرية داخل الجنة (Uncanny Seams):** ازرع تفصيلين صغيرين مثيرين للريبة داخل البداية الجميلة (باب معدني مغلق لا ينتمي للقرية الريفية، جملة عابرة غريبة من شيخ القرية، أو صوت آلة خافت تحت الأرض) ليبدو الانقلاب لاحقاً كشفاً لحقيقة كانت مخفية لا تغييراً عشوائياً في النوع.
-- **التحول البصري الحاد في لحظة الانكشاف:** استخدم انتقالاً مكانياً أو ضوئياً لا يُنسى عند تمزّق القناع (السقوط من مرج مشمس إلى مصنع بارد مظلم، أو تحول النهار الذهبي إلى ليل أشباح قاسٍ) لتثبت الصدمة في شبكية العين.
-- **الاحتفاظ بخيط الجمال كذاكرة:** لا تمحُ الدفء تماماً بعد الانقلاب؛ اجعل بقايا الجمال الأول تعود في لحظات نادرة كمرآة تقيس بها قسوة الحاضر وتذكيراً بما تقاتل لاستعادته.
+### 6. Limits
+If every talk with the elders becomes a long ideological lecture on past politics, the story goes cold. Show the conflict in small family situations: a broken promise, a name nobody says, a refused gift.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ترويج للعبة يصفها بأنها "عالم قاتم كئيب بلا أمل"، فتبدأ في نفق رمادي بين جماجم وتنتهي في نفق أسود بين جماجم؛ لا تباين، لا دفء، ولا صدمة عاطفية.
-- **حيّ ✅ (ذائقة بشرية):** تبدأ في قرية جبلية مزهرة يحتفل أهلها بمهرجان الربيع ويعلّمك صبي صغير كيف تطهو الطعام، ثم في ليلة المهرجان تسقط عبر أرضية المعبد لتكتشف أن القرية كلها قبة محاكاة صناعية تحصد عقول أهلها لتشغيل مدينة السادة فوقهم.
+### 7. Taste test
+> **Ask:** Can the player understand why the elders committed their terrible crime, out of fear or sick love, and still feel that the legacy has to be broken?
+>
+> **Reject if:** the people behind the tragedy are flat villains without human logic, or the hero pays no personal cost for breaking their legacy.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Nine Sols:** تبدأ في *Peach Blossom Village* الريفية الحالمة بطابعها الطاوي الهادئ، ثم تمزّق ذلك الوهم بعنف صادم لتكشف أنها منشأة حصد بشري صناعية تحت سماء *New Kunlun* القاسية، وهو تضاد متعمّد بين الدفء والرعب. ويقول المطورون إن الطبيعة الحقيقية لهذا العالم مخفية عن أغلب سكانه ([Nine Sols: An Interview with Red Candle Games — Into Indie Games](https://intoindiegames.com/features/nine-sols-an-interview-with-red-candle-games/)).
-- **Ori and the Will of the Wisps:** تفتتح بأدفأ مشهد عائلي ساحر بتعلم *Ku* الطيران وسط ألوان *Ghibli* الذهبية، قبل أن ترمي اللاعب في وحشة *Silent Woods* وعواصفها وفقدانها الجارح لتضاعف حدة الفجيعة. ويصف *Jeremy Gritton* مشهد الطيران في المقدمة بأنه ينتقل من الترقّب إلى الدهشة فالحماسة فالثقة الزائدة ثم الخطر ([Ori and the Will of the Wisps Interview — Inverse](https://www.inverse.com/gaming/ori-will-of-the-wisps-interview)).
+## 29. Close a local story in every area
 
-### 5. تطبيقها في الإنتاج
-صمّم لوحتي ألوان متقابلتين في دليل الفن (`PastoralPalette`: ذهبي/أخضر دافئ/إضاءة ناعمة مقابل `TruthPalette`: أزرق فولاذي/قرمزي بارد/ظلال قاسية) واربط انتقالهما بلحظة سقوط جسدي أو فتح بوابة كبرى في Godot. تأكد أن أصول الفصل الافتتاحي المشرق تُعاد زيارتها لاحقاً في الثلث الأخير بعد الانقلاب ليختبر اللاعب فرق النبرة في المكان نفسه.
+**Use when:** you are keeping players interested across a long exploration game.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا سوّقت لعبتك بصور لطيفة وخادعة بالكامل دون أي إشارة صادقة لطبيعتها القاسية أو تصنيفها العمري، فستصدم الجمهور الخطأ وتجني مراجعات سلبية غاضبة. كما يفشل الانقلاب إذا كان مجرد صدمة دموية رخيصة (*Edgy Shock Value*) بلا علاقة بموضوع القصة.
+### 1. Human core
+In a game of 20 to 40 hours, a writer who saves every answer for hour twenty-nine loses the player by hour ten. Keep the big mystery simmering, and regularly give them a local story that starts, tightens, and closes with honest emotion.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد تباين عاطفي وبصري واضح بين أول 30 دقيقة من اللعبة وبين الحقيقة القاسية التي تنكشف لاحقاً يجعل اللاعب يشتاق للدفء الذي فقده؟
-> **شرط الرفض:** إذا حافظت اللعبة على نبرة كئيبة رمادية مسطّحة من الدقيقة الأولى إلى الأخيرة دون لحظة ضوء أو أمان حقيقية تصنع التباين.
+### 2. In practice
+- **90 to 150 minute cadence:** in every area, or every 3 to 5 roguelite runs, build one local story with a beginning, middle, and clear emotional close (freeing a trapped soul, learning a village's fate, ending a feud between two hub characters). It closes completely within its chapter.
+- **One answer for one question:** at the end of each area, answer its local mystery decisively, and at the same moment expose one small thread that deepens the big mystery.
+- **Vary the emotion:** alternate a small warm win (lovers reunited, a warrior tribe's respect), quiet sadness (a friend's farewell), and a frightening discovery (the truth about a lab).
+- **Leave an echo:** each payoff leaves a permanent trace in the hub or map: new music, a respectful greeting from that area's enemies once you have proven yourself, a keepsake at home.
 
----
+### 3. Dead vs alive
+- **Dead:** you finish areas one, two, and three. Each time a mysterious specter says: "The time for truth has not yet come... Collect the next seal and you will know everything!" After 10 hours the player stops reading.
+- **Alive:** in the second area you settle the tragedy of the tribe's leaders and earn a permanent bow from their warriors, who stop attacking when you pass their homes. The same win opens the sealed gate to a deeper question: where does the infection at the bottom come from?
 
-## 28. إرث خطايا الأجيال السابقة بين السلف والخلف (Intergenerational Guilt & Inherited Legacy)
+### 4. In real games
+- *Hollow Knight* holds back the full answer about the Radiance and the Void for twenty hours, and meanwhile closes local arcs: the Mantis Lords' bow and their tribe's respect, the Dung Defender's loyalty to departed friends, the fates of Myla and Cloth. Players assemble the full picture piece by piece, as [Hollow Knight, Metroidvanias, and Storytelling (Mechanics of Magic)](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) describes.
+- *Nine Sols* closes a self-contained human tragedy in each Sol's chapter (Goumang's famine trauma, Yanlao's nostalgia, Lady Ethereal's guilt) while adding a piece to the New Kunlun puzzle. That fits Shihwei Yang's statement that they built the narrative in layers: a clear basic story, and deeper secrets for those who explore ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
 
-### 1. الجوهر البشري
-قليل من الصراعات يضرب وتراً إنسانياً عميقاً مثل اللحظة التي تكتشف فيها أن العالم المكسور الذي ورثته لم يدمّره وحش غريب، بل دمّرته كبرياء آبائك ومعلميك وصانعي الحضارة الذين تحبهم أو تدين لهم بوجودك. في هذا الصراع لا يوجد "خير مطلق ضد شر مطلق"، بل يوجد ابن أو تلميذ ممزق بين الولاء لذكرى السلف وبين العدالة لجيل جديد بريء ينتظر ألا تكرر نفس الخطيئة. هذا التوتر يمنح الأكشن ثقلاً تراجيدياً يليق بالمسرح الإغريقي.
+### 5. In production
+Add two mandatory columns per area to the chapter beat sheet: `LocalQuestionResolved` (100% closed by the end of the area) and `MacroClueRevealed` (only one thread that pushes the main mystery). An area with only the second column filled is stalling. Rewrite it before building it in Godot.
 
-### 2. التنفيذ العملي
-- **التجسيد في علاقتين متقابلتين (Past Mentor vs. Future Ward):** ضع البطل وسط جسر حي بين شخصيتين: سلف/أب/معلم يمثل الإرث الملوّث والمنطق القديم ("لم يكن هناك خيار آخر")، وخلف/طفل/تلميذ بريء يمثل المستقبل الذي سيدفع ثمن استمرار تلك الخطيئة.
-- **منح السلف حجة مقنعة (Steelman the Elder):** لا تجعل الجيل القديم مجرد أشرار كاريكاتيريين مجانين؛ امنحهم دافعاً واقعياً مفهوماً (الخوف من الفناء، الرغبة في حماية شعبهم بأي ثمن) حتى يصبح رفض البطل لطريقهم قراراً صعباً وشجاعاً لا سهلاً ومجانياً.
-- **مواجهة تورط البطل نفسه:** ضاعف صدق الصراع بجعل البطل قد شارك سابقاً أو استفاد بصمت من خطيئة السلف، فيتحول التمرد من "لوم الآخرين" إلى "كفّارة شخصية".
-- **القطيعة المادية مع الإرث:** جسّد كسر الحلقة المفرغة بفعل رمزي وميكانيكي واضح في الفصل الأخير (تدمير الآلة التي حفظت عرش السلف، تسليم المفتاح لجيل مختلف، أو التضحية بامتياز الخلود لإنهاء اللعنة).
+### 6. Limits
+Local stories with no link to the world's heart (fetching eggs, killing beetles) are filler that distracts from the main mystery. Each small arc should show a different face of the same central wound.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ملك شرير قديم يُوصف بأنه "أراد السيطرة على العالم لأنه متعطش للقوة"، فيأتي البطل النقي البريء بلا أي صلة به ويقتله ويأخذ التاج لينتهي كل شيء بسهولة.
-- **حيّ ✅ (ذائقة بشرية):** معلمتك التي أنقذت حياتك في الطفولة هي نفسها من صنعت الطاعون أثناء بحثها اليائس عن خلود شعبها؛ تقف أمامك مقتنعة أنها على حق، وبينكما طفل من العرق المستعبَد يناديك باسمك، فتدرك أن هزيمتها تعني دفن جزء من نفسك لإنقاذ غده.
+### 7. Taste test
+> **Ask:** After the second area (around hour three or four), has the player lived through at least one local story that closed with real emotional satisfaction?
+>
+> **Reject if:** the game keeps postponing every answer with lines like "you will learn later" for more than 4 hours in a row, without one completed local arc.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Nine Sols:** يدور قلب القصة حول إرث *Eigong* ومجلس الـ *Sols* الذين أطلق غرورهم في طلب الخلود فيروس *Tianhuo*، واضعين *Yi* — الشريك السابق في مشروعهم — أمام اختبار أخلاقي قاسٍ بين ولائه لماضي جنسه وبين حماية *Shuanshuan* والـ *Apemen*. ويصف كاتب [Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview) حبكة الانتقام بأنها تسائل قيمة البقاء وفضيلة التخلّي.
-- **Hades:** يعالج *Zagreus* تركة الصمت والغرور والجراح المتراكمة بين آلهة الجيل الأول (*Hades* و*Zeus* و*Demeter*) ليس عبر الانقلاب عليهم ليصبح طاغية جديداً، بل عبر كشف الأسرار وفرض الصدق الأسري لكسر دورة القسوة. ويتسع لهذا كله لأن القصة تستمر بين المحاولات، وهو ما أراده *Kasavin* من سرد متصل داخل الروقلايك ([Roguelikes and Narrative Design with Hades Creative Director Greg Kasavin](https://www.gamedeveloper.com/design/roguelikes-and-narrative-design-with-i-hades-i-creative-director-greg-kasavin)).
+## 30. Leave one scar in the ending
 
-### 5. تطبيقها في الإنتاج
-عند كتابة ملفات الشخصيات الرئيسية، اربط بين 3 أجيال على الأقل في مخطط علاقات من صفحة واحدة (`Past Architect` -> `Present Protagonist` -> `Future Inheritor`). اجعل سلاح البطل أو قدرته الأساسية موروثاً تقنياً من الجيل الأول (مثل أختام الـ *Talisman* أو إرث الـ *Void*) بحيث يحمل اللاعب "أثر الخطيئة" في يده طوال اللعبة حتى يقرر كيف يوظّفه في النهاية.
+**Use when:** you are writing the final chapter and the game's farewell.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّل كل حوار مع جيل السلف إلى محاضرة أيديولوجية باردة طويلة تشرح الفلسفة السياسية للماضي، سيبرد الدم وتفقد القصة حرارتها الإنسانية. جسّد صراع الأجيال في مواقف عائلية وشخصية صغيرة (وعد مخلوف، اسم لم يُنطق، هدية مرفوضة) بدل خطابات فلسفية مجردة.
+### 1. Human core
+Two easy endings betray 30 hours of honest emotion in five minutes. One revives the dead and mends every break. The other kills everyone for nothing, to look mature. A bittersweet ending admits what is gone for good and gives warmth to what survived because of the player.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب أن يتفهم *لماذا* ارتكب جيل السلف خطيئته المروعة بدافع الخوف أو الحب المريض، ومع ذلك يشعر بحتمية كسر هذا الإرث؟
-> **شرط الرفض:** إذا كان صانعو المأساة مجرد أشرار مسطّحين بلا منطق بشري، أو لم يتحمّل البطل أي كلفة شخصية وهو يكسر إرثهم.
+### 2. In practice
+- **Keep one irreversible cost:** at least one real price is never undone (a character who will not return, a permanent change in the hero, a relationship that needs years to heal).
+- **Honesty over miracles:** keep the last character changes realistic. A harsh father softens an inch and gives his son an awkward acknowledgment. A hero makes peace with anxiety without claiming to be cured forever.
+- **Bookend echo:** bring back an image, melody, or small object from the first 5 minutes, now that the journey has changed its meaning.
+- **Room to say goodbye:** in the final minutes, give the player a quiet look back at faces and places they loved (a short farewell walk, a group photo, a calm musical bridge before the credits).
 
----
+### 3. Dead vs alive
+- **Dead:** a white light bursts out, every dead friend returns, the villain claps, and everyone dances. Or the planet explodes for no reason and a line reads "All your effort was for nothing."
+- **Alive:** the hero saves the land and their friends with a sacrifice that cannot be undone. Spring comes back slowly among the ruins. One lonely bird dies in the shadow of its stone parents.
 
-## 29. الإشباع السردي المصغّر أثناء تأجيل اللغز الأكبر (Micro-Payoffs Sustaining a Macro-Mystery)
+### 4. In real games
+- *Ori and the Will of the Wisps*: Ori gives up their body to become the new tree of light, which saves Niwen and Ku and starts a new cycle of life. The game does not erase the tragedy of Shriek, who refuses warmth and dies under her petrified parents' wings. Jeremy Gritton says controlling the hero creates an attachment a book or film cannot ([Blending Art and Music with Ori and the Will of the Wisps](https://www.cgmagonline.com/interviews/blending-art-and-music-with-ori-and-the-will-of-the-wisps/)).
+- *Hades*: the true ending does not wipe away the family's broken history. Persephone returns to the Underworld but still has to leave now and then for her family above. Hades stays dry by nature but gives Zagreus a quiet, honest acknowledgment. [Hades: Greg Kasavin Breaks Down Supergiant's Unique Approach to Narrative](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/) describes a story of family, independence, and freedom that develops with every death.
 
-### 1. الجوهر البشري
-في ألعاب الميترويدفينيا والروقلايت التي تمتد 20 إلى 40 ساعة، يرتكب كثير من الكتّاب خطأً قاتلاً: يحتفظون بكل الإجابات حتى الساعة التاسعة والعشرين، فيشعر اللاعب في الساعة العاشرة أنه يركض وراء جزرة وهمية ويفقد شغفه بالقصة تماماً. الفن الحقيقي هو أن تحفظ اللغز الكوني الكبير متأججاً على نار هادئة، بينما تهدي اللاعب كل ساعتين أو ثلاث "إشباعاً سردياً مصغراً" مكتمل القوس — حكاية محلية تبدأ وتتأزم وتُغلق بعاطفة صادقة — فتُشبع قلبه باستمرار وتبقيه جائعاً للحقيقة الكبرى.
+### 5. In production
+Design the ending from the start of production as a deliberate mirror of the opening. In Godot, reuse the first camera angle and melody in a calm, warm arrangement, and show both the scars and the gains. Allow 2 to 4 unhurried minutes from the last killing blow to the end screen, with some final steps in the player's hands.
 
-### 2. التنفيذ العملي
-- **إيقاع الـ 90–150 دقيقة (Micro-Arc Cadence):** صمّم في كل منطقة أو كل 3 إلى 5 جولات روقلايت حكاية محلية واحدة لها بداية ووسط وإغلاق عاطفي واضح (تحرير روح عالقة، كشف مصير قرية صغيرة، إنهاء عداوة شخصيتين في المقر) تُغلق تماماً داخل فصلها.
-- **قاعدة "إجابة واحدة مقابل سؤال واحد" (1-for-1 Mystery Economy):** في نهاية كل منطقة، أجب بوضوح وحسم عن لغز المنطقة المحلي، وفي اللحظة نفسها اكشف خيطاً صغيراً جديداً يعمّق اللغز الكوني الأكبر؛ بهذا يشعر اللاعب بالتقدم لا بالدوران في حلقة مفرغة.
-- **التنوع العاطفي للإشباعات المصغرة:** لا تجعل كل القصص المحلية نهايات مأساوية متطابقة؛ ناوب بين نصر دافئ صغير (عودة عاشقين، احترام قبيلة محاربين)، وحزن هادئ (وداع صديق)، وكشف مرعب (حقيقة مختبر) ليظل الإيقاع نابضاً.
-- **الصدى في المقر أو الخريطة:** اجعل كل إشباع مصغر يترك أثراً دائماً لطيفاً (موسيقى جديدة، تحية احترام من أعداء تلك المنطقة بعد إثبات جدارتك، أو تذكار في بيتك) يرسّخ شعور الإنجاز.
+### 6. Limits
+Five false endings in a row, or summary monologues explaining every character's fate in dry paragraphs, wear out the moment. Stop at the highest honest beat and let the credits and closing music carry the rest.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تنهي المنطقة الأولى والثانية والثالثة، وفي نهاية كل منها يظهر طيف غامض ويقول: "لم يحن وقت الحقيقة بعد... اجمع الختم التالي وستعرف كل شيء!"؛ بعد 10 ساعات يتوقف اللاعب عن القراءة تماماً.
-- **حيّ ✅ (ذائقة بشرية):** في المنطقة الثانية تحلّ مأساة قادة القبيلة وتحظى بانحناءة احترام دائمة من محاربيهم فيتوقفون عن مهاجمتك حين تمر ببيوتهم، وفي الوقت نفسه يفتح لك نصرُك البوابة المغلقة التي تقودك لسؤال أعمق حول مصدر العدوى في القاع.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** بينما تؤجّل الإجابة الكاملة عن *The Radiance* و*The Void* لعشرين ساعة، تمنحك في كل منطقة أقواساً محلية مشبعة ومكتملة: انحناءة الـ *Mantis Lords* واحترام قبيلتهم لك بعد النصر، وحكاية *Dung Defender* المخلص لأصدقائه الراحلين، ومصير *Myla* و*Cloth*. أما الصورة الكاملة فيجمعها اللاعب قطعةً قطعة، كما تصف تدوينة [Hollow Knight, Metroidvanias, and Storytelling](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/).
-- **Nine Sols:** يغلق فصل كل زعيم من الـ *Sols* مأساة إنسانية كاملة قائمة بذاتها (صدمة المجاعة لدى *Goumang*، وحنين *Yanlao*، وجحيم ذنب *Lady Ethereal*) تعطي اللاعب إشباعاً عاطفياً فورياً بينما تبني قطعة جديدة من لغز *New Kunlun* الأكبر. وهذا يتسق مع قول *Shihwei Yang* إنهم بنوا السرد على طبقات: قصة أساسية واضحة، وأسرار أعمق لمن يستكشف ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
-
-### 5. تطبيقها في الإنتاج
-ضع في جدول الفصول (*Chapter Beat Sheet*) عمودين إلزاميين لكل منطقة: `LocalQuestionResolved` (يجب أن يُغلق بنسبة 100% بنهاية المنطقة) و`MacroClueRevealed` (خيط واحد فقط يدفع اللغز الرئيسي). إذا وجدت منطقة تملك عموداً ثانياً فقط بلا إشباع محلي مكتمل، فهذه منطقة "مماطلة" يجب إعادة كتابتها قبل تنفيذها في Godot.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت القصص المحلية المصغرة منفصلة موضوعياً تماماً عن العالم (مجرد "مهام جانبية" لإحضار بيض أو قتل خنافس بلا رابط بقلب القصة)، فستبدو كحشو يشتّت الانتباه عن اللغز الرئيسي. اجعل كل قوس مصغر يعكس وجهاً مختلفاً من نفس الجرح المركزي للعالم.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد إنهاء المنطقة الثانية (حوالي الساعة الثالثة أو الرابعة من اللعب)، هل عاش اللاعب حكاية محلية واحدة على الأقل أُغلقت بإشباع عاطفي ملموس؟
-> **شرط الرفض:** إذا استمرت اللعبة في تأجيل كل الإجابات بعبارات غامضة من نوع "ستعرف لاحقاً" لأكثر من 4 ساعات متواصلة دون قوس محلي مكتمل واحد.
-
----
-
-## 30. خاتمة مستحقة تحترم الندوب ولا تمحوها بسحر رخيص (Bittersweet Earned Closure That Honors Scars)
-
-### 1. الجوهر البشري
-أسهل طريقتين لخيانة 30 ساعة من الصدق العاطفي في آخر خمس دقائق هما: "السحر الوردي الرخيص" الذي يُعيد الموتى فجأة ويصلح كل كسر بضغطة زر وكأن التضحيات لم تقع، أو "العدمية السوداء الجوفاء" التي تقتل الجميع عبثاً لمجرد أن تبدو "ناضجة وعميقة". الخاتمة العظيمة في هذا التصنيف هي خاتمة حلوة-مرة (*Bittersweet*) تحترم كل ندبة بقيت على جلد البطل والعالم: تعترف بما فُقد للأبد، وتمنح في الوقت نفسه دفئاً ومعنى حقيقياً لما نجا وتغيّر بفضل جهد اللاعب.
-
-### 2. التنفيذ العملي
-- **قاعدة بقاء الندبة (Keep One Irreversible Cost):** يجب أن يبقى ثمن حقيقي واحد على الأقل لم يُمحَ في النهاية (شخصية لن تعود، تحول دائم في البطل، أو علاقة تحتاج سنوات لتلتئم ولا تنقلب إلى عناق كرتوني فوري) ليشعر اللاعب أن كل ساعة قاتلها كانت تعني شيئاً حقيقياً.
-- **مكافأة الصدق العاطفي لا المعجزة السحرية:** اجعل التحول الأخير في الشخصيات واقعياً وموزوناً (أب قاسٍ يلين بوصة واحدة ويمنح ابنه اعترافاً خجولاً بدل أن يصبح ملاكاً فجأة؛ بطل يتصالح مع قلقه دون ادّعاء أنه "شُفي منه للأبد").
-- **عودة الدائرة إلى البداية بنضج جديد (Bookend Echo):** أعد في المشهد الختامي صورة أو لحناً أو غرضاً صغيراً من أول 5 دقائق في اللعبة، لكن بعد أن تبدل معناه بفعل الرحلة كلها؛ هذا الإغلاق الدائري يمنح القلب إحساساً عميقاً بالاكتمال.
-- **مساحة وداع قابلة للتنفس:** امنح اللاعب في الدقائق الأخيرة لحظة هدوء ومراجعة لوجوه وأماكن أحبها (جولة وداع قصيرة، صورة تذكارية، أو جسر موسيقي هادئ قبل أسماء العاملين) ليخرج من اللعبة وهو ممتن لا مقطوع النفس.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بعد قصة مؤلمة عن الفقد، ينفجر ضوء أبيض سحري في النهاية فيعود كل الأصدقاء الموتى أحياء ويصفق الزعيم الشرير فجأة ويحتفل الجميع برقصة جماعية — أو على العكس، ينفجر الكوكب بلا سبب ويظهر نص "كل جهدك كان بلا فائدة".
-- **حيّ ✅ (ذائقة بشرية):** ينقذ البطل الأرض وأصدقاءه بتضحية تترك أثراً دائماً لا يُمحى، ويعود الربيع ببطء وسط الأطلال بينما يظل طائر واحد وحيد الجناح يموت في حضن ظلّ والديه المتحجّرين؛ فتغلق اللعبة بدمعة دافئة تجمع الفرح بالامتنان والأسى الصادق.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Ori and the Will of the Wisps:** خاتمة تحترم الندوب بصدق نادر؛ يضحي *Ori* بجسده ليصبح شجرة النور الجديدة فينقذ *Niwen* و*Ku* وتبدأ دورة حياة جديدة، دون أن تمسح اللعبة مأساة *Shriek* التي ترفض الدفء وتموت تحت جناحي والديها المتحجّرين. ولهذا الثقل أساس يقوله *Jeremy Gritton*: التحكم بالبطل يولّد تعلّقاً لا يتيحه كتاب أو فيلم ([Blending Art and Music with Ori and the Will of the Wisps](https://www.cgmagonline.com/interviews/blending-art-and-music-with-ori-and-the-will-of-the-wisps/)).
-- **Hades:** لا تمحو نهايتها الحقيقية تاريخ العائلة المتصدّع بسحر رخيص؛ تعود *Persephone* إلى العالم السفلي لنصف العام فقط كما تقتضي الأسطورة، ويظل *Hades* جافاً بطبعه لكنه يمنح *Zagreus* اعترافاً صادقاً خافتاً يحترم مسار علاقتهما الطويل. ويصف تقرير [Hades: Greg Kasavin Breaks Down Supergiant's Unique Approach to Narrative](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/) سرداً عن العائلة والاستقلال والحرية يتطور مع كل موت.
-
-### 5. تطبيقها في الإنتاج
-صمّم مشهد الخاتمة منذ بداية الإنتاج كمرآة مقصودة لمشهد الافتتاح: أعد استخدام نفس زاوية الكاميرا واللحن الأول في Godot بتوزيع هادئ دافئ وتحديث بصري يعكس ندوب الرحلة وثمارها معاً. احرص على أن يستغرق التدرج من الضربة القاضية الأخيرة إلى شاشة النهاية وقتاً كافياً بلا تسرّع (2 إلى 4 دقائق متماسكة تتخللها خطوات أخيرة بيد اللاعب قبل الإسدال).
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا طالت الخاتمة بسلسلة من خمس نهايات زائفة ومونولوجات تلخيصية تشرح مصير كل شخصية بفقرات جافة، سيتبخر أثر اللحظة الذهبية قبل أن تصل شاشة النهاية. توقف عند أعلى نبضة صدق عاطفي واترك شاشة أسماء العاملين والموسيقى الخاتمة تحمل ما تبقى من الشعور.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** حين تنسدل شاشة أسماء العاملين، هل يشعر اللاعب بامتنان دافئ ممزوج بغصّة صادقة تحترم كل ما فُقد وما كُسب طوال الرحلة؟
-> **شرط الرفض:** إذا استُخدم حلّ سحري فجائي يمحو التضحيات ويعيد كل شيء كما كان بلا ندبة، أو إذا أنهت اللعبة رحلة 20 ساعة بعدمية فارغة تسخر من تعب اللاعب.
+### 7. Taste test
+> **Ask:** When the credits roll, does the player feel warm gratitude mixed with an honest lump in the throat for what was lost and what was won?
+>
+> **Reject if:** a sudden miracle erases the sacrifices and puts everything back without a scar, or the game ends a 20-hour journey with empty nihilism that mocks the player's effort.

@@ -1,1005 +1,1029 @@
-# ذائقة الألوان والواجهات وتصميم البيئات (Color, UI/UX & Environment Art) — رعب نفسي وبقاء سردي
-
-> **كيف يستخدم الوكيل هذا الملف؟** ابدأ من عمود «متى ترجع لها؟»، وافتح ذائقتين أو ثلاثاً تخص المشهد الذي بين يديك، ولا تطبّق الثلاثين على غرفة واحدة.
-> الأرقام ودرجات HEX هنا نقاط بداية للضبط على مشروعك، أما حدود السلامة فثابتة: نص القراءة 4.5:1 فأكثر، ولا أكثر من ثلاث ومضات في الثانية، وخيار تخفيف لكل وميض واهتزاز.
-> لا تعتمد مشهداً أو شاشة أو طبقة صوت قبل أن تجيب عن «اختبار الذائقة (Taste Gate)» من لقطة أو تسجيل فعلي، ولا يكفي الجواب من النية.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-| :-: | :--- | :--- | :--- |
-| 01 | [الألوان] لغة الألوان النفسية بين الملاذ الدافئ والكابوس البارد | Color Psychology: Warm Practical Safety vs. Cold Dread | عند رسم أول غرفة حفظ والممر المؤدي إليها، وتحديد درجتي الأمان والخطر للعبة كلها |
-| 02 | [الألوان] التباين القاسي للأحمر والأسود الصدمي | High-Contrast Crimson & Void Accents | عندما يظهر الأحمر في أكثر من مكان ولم يعد يعني خطراً، أو قبل اختيار لون شاشة التحذير |
-| 03 | [الألوان] التعتيق الترابي والصدأ كدليل على تحلّل الروح | Desaturated Earth, Rust & Mold Decay Palettes | عند تعتيق غرفة أو مبنى مهجور وتوزيع الصدأ والعفن والبقع |
-| 04 | [الألوان] تباين الباستيل الزائف ضد سواد الحقيقة | Saccharine Pastel Facade vs. Monochrome Trauma | عند بناء عالم حلم لطيف يخفي صدمة، وتحديد لحظة سقوط ألوانه |
-| 05 | [الألوان] الانضباط النيوني البارد في العوالم الموازية | Disciplined Surreal Neon in Liminal Nightmares | عند إضاءة عالم موازٍ أو شارع ليلي بلافتات، وحين تبدو اللقطة سايبربانك |
-| 06 | [الألوان] الحدّ الأقصى للون عبر قيود عتيقة مقصودة | Intentional Retro Palette Restrictions | عند اعتماد أسلوب 8-bit أو PS1 وكتابة ملف اللوحة والدقة الداخلية |
-| 07 | [الألوان] التمييز اللوني الصامت بين القابل للتفاعل والخلفية | Subtle Value & Hue Separation for Interactive Readability | عندما يمسح لاعبو الاختبار كل الأدراج بحثاً عما يُفتح، أو يُقترح دهان أصفر |
-| 08 | [الألوان] التحول اللوني التدريجي عبر تآكل العقل | Progressive Palette Desaturation & Corruption | عند كتابة جدول ألوان الفصول، أو حين يبدو الفصل الأول شاحباً مثل الأخير |
-| 09 | [الألوان] لون الضباب كجدار نفسي لا كعيب تقني | Fog Hue as Emotional Claustrophobia | عند اختيار لون الضباب ومدى الرؤية في منطقة خارجية أو ممر طويل |
-| 10 | [الألوان] ومضات التلوين القصيرة لتكسير الإحساس بالأمان | Micro-Chromatic Glitch & Subliminal Color Flashes | قبل إضافة أي ومضة أو تشويش شاشة، وعند إعداد خيار تخفيف الوميض |
-| 11 | [الواجهات] الواجهة المندمجة عضوياً في عالم اللعبة | Diegetic Analog & Tactical UI | عند تحويل عدّاد أو قائمة إلى جهاز يمسكه البطل (ساعة، راديو، شاشة قديمة) |
-| 12 | [الواجهات] قراءة الحالة الصحية دون شريط حياة كرتوني | Non-Intrusive Health & Vulnerability Telemetry | عند حذف شريط الحياة واستبداله بالمشية والنبض وأطراف الشاشة |
-| 13 | [الواجهات] شاشة الحقيبة كمساحة توتر بصري لا مخزن مريح | Claustrophobic Inventory Grid Visual Design | عند رسم شاشة الحقيبة وتحديد كثافة الشبكة ولون الاختيار |
-| 14 | [الواجهات] التوجيه البصري والضوئي بدلاً من علامات المهام | Zero-Waypoints Guidance Through Framing & Sightlines | عندما يضيع اللاعبون في مرحلة ويقترح أحد إضافة سهم أو علامة مسافة |
-| 15 | [الواجهات] الخريطة المرسومة باليد والتعليقات الحية | Annotated Physical Map as Narrative Companion | عند تصميم الخريطة وعلامات الأبواب المقفلة وتعليقات البطل عليها |
-| 16 | [الواجهات] التايبوغرافي والخطوط كامتداد لنبرة الرعب | Atmosphere-Driven Horror Typography | عند اختيار خطوط اللعبة العربية واللاتينية وتباين نص القراءة |
-| 17 | [الواجهات] الواجهة غير الموثوقة التي تهلوس مع البطل | Unreliable & Glitching UI Elements | عند كتابة خلل مقصود في القائمة أو زر أو شاشة حفظ |
-| 18 | [الواجهات] عرض الوثائق بأسلوب مزدوج بين الأصالة والمقروئية | Diegetic Document Inspection With Clean Readable Overlay | عند عرض رسالة أو وصفة أو صفحة مذكرات، خصوصاً بنص عربي RTL |
-| 19 | [الواجهات] تقليل العبء الإدراكي لقوائم الرعب تحت الذعر | Panic-Proof Ergonomics in Survival Menus | عندما يموت اللاعب داخل القائمة، أو قبل ربط أزرار الشفاء والسلاح |
-| 20 | [الواجهات] المساحة الذهنية التفاعلية كواجهة سردية | Spatialized Cognitive UI & Evidence Boards | عند بناء لوحة أدلة أو غرفة تفكير بدلاً من سجل مهام |
-| 21 | [البيئة والإضاءة] نحت الظلام بدلاً من ترك فراغ أسود ميت | Sculpted Darkness Over Unreadable Pitch Black | عند شكوى «اللعبة مظلمة»، أو قبل تسليم أي مشهد إضاءته منخفضة |
-| 22 | [البيئة والإضاءة] المقياس المعماري الساحق كرمز للعجز | Oppressive Architectural Scale & Powerlessness | عند تحديد أحجام الأثاث والأسقف وارتفاع الكاميرا في مرحلة الصناديق الرمادية |
-| 23 | [البيئة والإضاءة] الإضاءة المبرّرة كدليل سردي ومسرحي | Motivated Practicals & Theatrical Spotlights | عند وضع أي مصدر ضوء جديد، وحين تبدو الغرفة مضاءة بلا سبب |
-| 24 | [البيئة والإضاءة] مسرح الظلال الممتدة قبل ظهور الوحش | Elongated Shadow Play Telegraphing Unseen Threats | قبل أول ظهور لوحش أو شخص مهدد، وعند توقيت الإنذار المرئي |
-| 25 | [البيئة والإضاءة] السرد البيئي عبر آثار الحياة المنقطعة فجأة | Interrupted-Life Environmental Storytelling | عند تأثيث غرفة هجرها أصحابها فجأة وتريدها أن تحكي بلا ورقة |
-| 26 | [البيئة والإضاءة] التنافر المكاني والعمارة المستحيلة | Uncanny Liminal Spaces & Impossible Architecture | عند تصميم ممر أو مبنى يتغير طوله أو ترتيبه بين زيارتين |
-| 27 | [البيئة والإضاءة] الصمت الاستراتيجي بدلاً من ورق الجدران الصوتي | Strategic Silence Over Constant Sonic Wallpaper | عند توزيع الموسيقى على الخريطة، أو حين يسبق الصوت كل خطر |
-| 28 | [البيئة والإضاءة] توظيف المساحة خارج الكادر صوتياً | Weaponizing Off-Screen Acoustic Space | عند تصميم أصوات خلف الأبواب والجدران، ومطارد يُسمع قبل أن يُرى |
-| 29 | [البيئة والإضاءة] الترددات التحت-سمعية والتنافر النغمي المجهري | Sub-Bass Dread, Infrasound & Micro-Dissonance | عند صنع همهمة جهيرة أو طبقة متنافرة، وقبل الوثوق بملف «تردد الخوف» |
-| 30 | [البيئة والإضاءة] توحيد الأبعاد عبر تقنية التقييد البصري المتعمد | Cohesive Visual Fidelity Restraint | عند شراء أصل جاهز، أو خلط مصادر فنية مختلفة في مشهد واحد |
-
----
-
-## 01. [الألوان] لغة الألوان النفسية بين الملاذ الدافئ والكابوس البارد (Color Psychology: Warm Practical Safety vs. Cold Dread)
-
-### 1. الجوهر البشري
-راقب لاعباً يعبر ممراً أزرق طويلاً ثم يلمح تحت باب بعيد شريطاً عسلياً. يسرع قبل أن يعرف ما في الغرفة، لأن عينه ربطت هذا اللون بنار ومطبخ وشخص مستيقظ. الدفء هنا وعد، والرعب النفسي يعيش على الفرق بين الوعد وما خلف الباب. إذا صدقت الغرفة الدافئة ثلاث مرات صار اللاعب يخطط يومه حولها، وعندها فقط يصبح لخيانتها ثمن. أما البرد اللوني فوظيفته أن يجعل بقية المكان بلا صاحب: لا أحد يسكن غرفة لون جدرانها كلون ماء راكد.
-
-### 2. التنفيذ العملي
-- ثبّت زوجاً لونياً واحداً للعبة كلها. نقطة بداية: ضوء الملاذ `#E8A95B` وخشبه المضاء `#8A5A33`، مقابل جدار الخطر `#2B3A42` وظله العميق `#11181C`. العسلي على الجدار البارد يعطي تبايناً يقارب 5.7:1، فيُرى من آخر الممر بلا سهم.
-- اجعل الدافئ نادراً: ابدأ بأقل من 10% من مساحة اللقطة خارج الملاذ، ونحو 60% داخله. ارتفاع النسبة خارجه يمحو معنى العودة.
-- اترك 3–5 أمتار انتقال بين المنطقتين يختلط فيها الضوءان، حتى يشعر اللاعب بأنه يدخل الأمان بجسده ولا يعبر خطاً مرسوماً.
-- وفِ بالوعد مرتين أو ثلاثاً، ثم اكسره مرة واحدة في الفصل: المصباح نفسه، الدرجة نفسها، وكرسي تحرّك من مكانه.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مصحة مغمورة بفلتر أزرق موحّد على كل شيء، بما فيه غرفة الحفظ. يفتح اللاعب الباب فيجد زرقة أفتح قليلاً وأيقونة قرص، فلا يرتخي كتفه ولا يخاف حين يغادر.
-- **حيّ ✅ (ذائقة بشرية):** غرفة الحارس فيها مصباح مكتب واحد وكوب وبطانية صوف. الضوء يقف عند عتبة الباب تماماً، وخلفه بلاط مزرق. بعد ساعتين يعود اللاعب فيجد المصباح مضاءً كعادته، والكوب ساخناً، ولا أحد غيره في المبنى.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Alan Wake 2:** تقرأ [قراءة Designooor لإضاءة اللعبة](https://designooor.com/alan-wake-2/) بلدة برايت فولز بمصابيحها العسلية وواجهات محالّها الكهرمانية ضد عالم آخر بارد الانعكاس، وتصف الركن الدافئ بأنه صوت ناعم يعرض كذبة مريحة. وتلتقط [مراجعة PCWorld](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html) الفاصل نفسه من جهة الإيقاع: محادثات عادية في مطعم نهاري تقطع مقاطع الرعب التي نقضي أغلبها وحدنا.
-- **Little Nightmares (ملاحظة من اللعب، بلا مصدر):** معطف سيكس الأصفر وشعلة ولاعتها أدفأ ما في كثير من غرف السفينة، فيصير الدفء شيئاً تحمله معك وتخاف عليه.
-
-### 5. تطبيقها في الإنتاج
-في Godot 4 اجعل البرودة من `WorldEnvironment` عبر `ambient_light_color` بطاقة منخفضة، والدفء حصراً من `OmniLight3D` لها جسم مرئي (مصباح، موقد). احفظ الدرجتين في مورد واحد مشترك يقرأ منه كل مشهد، لأن خمس درجات عسلية متقاربة تأتي من خمسة أيام عمل تفسد اللغة. في 2D يؤدي `CanvasModulate` البارد مع `PointLight2D` الدافئ الغرض نفسه. أضف إلى قائمة الأصول عموداً اسمه «هل هو ملاذ؟» وامنع اللون العسلي عن كل صف جوابه لا.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تنهار اللغة إذا خان الملاذ مبكراً. لاعب هوجم في أول غرفة دافئة يعامل كل ضوء عسلي بعدها كفخ، فتفقد أداة الراحة وأداة الخيانة معاً. وتفشل أيضاً مع من لا يميز الدرجتين جيداً، فادعم الفرق بالسطوع والصوت: الملاذ أفتح، وفيه طقطقة موقد أو همهمة راديو.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** خذ لقطة من الممر ولقطة من الملاذ وحوّلهما إلى مربعين بلون متوسط واحد. هل يعرف شخص لم يلعب أي المربعين يختار للنوم؟
-> **شرط الرفض:** يُرفض المشهد إذا ظهر اللون العسلي على شيء لا يَعِد بالأمان ولا يخونه عمداً، مثل لافتة تزيين أو صندوق ذخيرة.
-
----
-
-## 02. [الألوان] التباين القاسي للأحمر والأسود الصدمي (High-Contrast Crimson & Void Accents)
-
-### 1. الجوهر البشري
-الأحمر المشبع يُصرف مثل الطلقة: له عدد، وكل استعمال ينقص رصيده. في عالم رمادي باهت يمر اللاعب بساعة كاملة لا يصرخ فيها شيء، ثم يفتح باباً على جدار أسود فيه بقعة واحدة حمراء، فيتوقف إصبعه عن الزر قبل أن يفهم ما يراه. هذه الوقفة هي كل المطلوب. لكن اللاعب الذي رأى الأحمر على البراميل واللافتات وعدّاد الذخيرة سيمر بجانب البقعة نفسها كما يمر بإشارة مرور.
-
-### 2. التنفيذ العملي
-- احجز درجة واحدة، ولتكن `#C4121E` (تشبّع 91%)، فوق سواد `#0B0B0D`، وامنعها عن أي أصل آخر. بقية الأحمر الموجود في العالم، كالطوب والنحاس، يُخفض تشبّعه تحت 35%.
-- ابدأ بميزانية من 5–8 ظهورات في الساعة، كلها مرتبطة بشيئين فقط: خطر جسدي مباشر، أو لحظة انكسار نفسي.
-- لا تكتب نصاً بهذه الدرجة على الأسود. التباين بينهما 3.2:1 فقط، أي تحت حد القراءة المريحة 4.5:1. للنص التحذيري استعمل `#FF6B6B` (نحو 7.1:1)، واترك القرمزي للأشكال الكبيرة.
-- كل معنى يحمله الأحمر يحتاج نسخة ثانية بالشكل أو الحركة، لأن بعض اللاعبين يرونه بنياً داكناً يذوب في السواد.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شاشة قائمة سوداء، عنوان أحمر يقطر، أزرار حمراء، إطار صحة أحمر، ودم على كل جدار في أول ممر. حين يصل الوحش لا يبقى لون يعلن وصوله.
-- **حيّ ✅ (ذائقة بشرية):** أربعون دقيقة من الخرسانة والأوراق الصفراء. في مكتب المدير خزنة، وفوقها ضوء بحجم حبة عدس أحمر `#C4121E`، مطفأ منذ بداية اللعبة. يعود اللاعب من القبو فيجده مضاءً.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **FAITH: The Unholy Trinity:** في [حوار Game Developer](https://www.gamedeveloper.com/design/faith-the-unholy-trinity) يقول أيردورف إنه يحاول الاكتفاء بلونين كحد أقصى لكل وحش، وإن الأحمر الداكن يعني غالباً مخلوقاً لحمياً، والرمادي الداكن عدواً أقرب إلى الشبح. صار اللون قاموساً يحفظه اللاعب دون شرح.
-- **Alan Wake 2:** يصف [تحليل Designooor](https://designooor.com/alan-wake-2/) كادراً يعيش على محايدات باردة ثم يضع شريحة تشبّع بدقة جراحية، ومثاله لافتة حمراء تلعق حافة ستارة النافذة.
-- **Signalis (ملاحظة من اللعب):** الأحمر حاضر في الشاشات والتحذيرات والمقاطع الخاطفة فوق عالم معدني خافت، فتشعر أن النظام الذي يحكم المكان هو من يصرخ.
-
-### 5. تطبيقها في الإنتاج
-اكتب سكربت فحص قصيراً يقرأ لقطات المراحل بـ `Image.get_pixel()` ويحسب نسبة البكسلات القريبة من درجة الحجز، ثم يطبع اسم أي مشهد تجاوز 1% بلا إذن. في الخامات اجعل القرمزي مادة واحدة مشتركة باسم `mat_reserved_red` حتى يسهل حصر استخدامها بالبحث في المشروع. إذا أردت أن يلمع في الظلام فارفع `emission_energy_multiplier` للمادة قليلاً بدل زيادة إضاءة الغرفة كلها.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الأحمر المشبع مع الوميض خطر حقيقي على أصحاب الصرع الحساس للضوء. أي نبضة حمراء تملأ جزءاً كبيراً من الشاشة يجب أن تبقى تحت ثلاث ومضات في الثانية، ومعها خيار إطفاء كامل. والفشل الثاني لغوي: إذا كان الأحمر يعني الخطر في الفصل الأول ثم صار لون باب المفتاح في الثالث، سيتردد اللاعب أمام باب عليه أن يفتحه.
+# Psychological horror: color, UI, and environments
+
+30 entries. Read the index, then only the entries you need. Entries 1 to 10 cover color, 11 to 20 UI, 21 to 30 environments and light.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Reserve warm light for safe rooms](#01-reserve-warm-light-for-safe-rooms) | You are lighting the first save room and its corridor, and fixing the safety and danger colors for the whole game. |
+| 02 | [Spend saturated red like ammunition](#02-spend-saturated-red-like-ammunition) | Red shows up in several places and no longer means danger, or you are picking a warning-screen color. |
+| 03 | [Give every stain a physical cause](#03-give-every-stain-a-physical-cause) | You are aging a room or an abandoned building and placing rust, mold, and stains. |
+| 04 | [Make the pastel world worth losing](#04-make-the-pastel-world-worth-losing) | You are building a sweet dream world that hides a trauma, and choosing the moment its colors drop. |
+| 05 | [Allow one dominant neon source per frame](#05-allow-one-dominant-neon-source-per-frame) | You are lighting a parallel world or a night street with signs, or a shot starts to look like cyberpunk. |
+| 06 | [Lock the retro palette to one file](#06-lock-the-retro-palette-to-one-file) | You are adopting an 8-bit or PS1 style and writing the palette file and internal resolution. |
+| 07 | [Mark usable objects with value, not paint](#07-mark-usable-objects-with-value-not-paint) | Testers sweep every drawer to find the one that opens, or someone suggests yellow paint. |
+| 08 | [Drain color too slowly to notice](#08-drain-color-too-slowly-to-notice) | You are writing the color table for the chapters, or chapter one looks as pale as the last. |
+| 09 | [Choose a fog color for each area](#09-choose-a-fog-color-for-each-area) | You are choosing fog color and view distance for an outdoor area or a long corridor. |
+| 10 | [Keep glitch flashes rare, short, and optional](#10-keep-glitch-flashes-rare-short-and-optional) | You are about to add any flash or screen glitch, or setting up the flash reduction option. |
+| 11 | [Make the player hold the gauge](#11-make-the-player-hold-the-gauge) | You are turning a counter or menu into a device the hero holds (watch, radio, old screen). |
+| 12 | [Show wounds through gait and heartbeat](#12-show-wounds-through-gait-and-heartbeat) | You are replacing the health bar with gait, pulse, and the screen edges. |
+| 13 | [Draw the inventory as a cramped space](#13-draw-the-inventory-as-a-cramped-space) | You are drawing the inventory screen and setting grid density and selection color. |
+| 14 | [Guide with light instead of waypoints](#14-guide-with-light-instead-of-waypoints) | Players get lost in a level and someone suggests an arrow or a distance marker. |
+| 15 | [Let the hero write on the map](#15-let-the-hero-write-on-the-map) | You are designing the map, its locked-door marks, and the hero's comments on it. |
+| 16 | [Choose fonts by who wrote the text](#16-choose-fonts-by-who-wrote-the-text) | You are choosing the game's Arabic and Latin fonts and the contrast of its reading text. |
+| 17 | [Let the menu lie, never the function](#17-let-the-menu-lie-never-the-function) | You are writing a deliberate glitch in a menu, a button, or a save screen. |
+| 18 | [Show the paper, then the clean text](#18-show-the-paper-then-the-clean-text) | You are displaying a letter, prescription, or diary page, especially with right-to-left Arabic text. |
+| 19 | [Design menus for shaking hands](#19-design-menus-for-shaking-hands) | Players die inside a menu, or you are about to bind the healing and weapon buttons. |
+| 20 | [Build the evidence board inside one mind](#20-build-the-evidence-board-inside-one-mind) | You are building an evidence board or thinking room in place of a quest log. |
+| 21 | [Keep a readable edge in every dark shot](#21-keep-a-readable-edge-in-every-dark-shot) | Players complain that the game is too dark, or you are about to hand over any low-light scene. |
+| 22 | [Size the building for someone else](#22-size-the-building-for-someone-else) | You are setting furniture size, ceiling height, and camera height in the gray-box stage. |
+| 23 | [Give every light a source and owner](#23-give-every-light-a-source-and-owner) | You are placing any new light, or a room looks lit for no reason. |
+| 24 | [Show the shadow before the body](#24-show-the-shadow-before-the-body) | You are preparing the first appearance of a monster or threatening person, and timing the visible warning. |
+| 25 | [Stop the room at one exact minute](#25-stop-the-room-at-one-exact-minute) | You are furnishing a suddenly abandoned room that should tell its story without a note. |
+| 26 | [Teach a space, then break one rule](#26-teach-a-space-then-break-one-rule) | You are designing a corridor or building whose length or layout changes between two visits. |
+| 27 | [Take sounds away before the important moment](#27-take-sounds-away-before-the-important-moment) | You are distributing music across the map, or a sound comes before every danger. |
+| 28 | [Put a real event behind the wall](#28-put-a-real-event-behind-the-wall) | You are designing sounds behind doors and walls, or a pursuer who is heard before being seen. |
+| 29 | [Build dread from bass players can hear](#29-build-dread-from-bass-players-can-hear) | You are making a bass hum or a dissonant layer, or about to trust a "fear frequency" file. |
+| 30 | [Hold every asset to one detail charter](#30-hold-every-asset-to-one-detail-charter) | You are buying a ready-made asset or mixing art sources in one scene. |
+
+## 01. Reserve warm light for safe rooms
+
+**Use when:** you are lighting the first save room and its corridor, and fixing the safety and danger colors for the whole game.
+
+### 1. Human core
+A player in a long blue corridor sees honey-colored light under a far door and speeds up, because that color means a stove and someone awake. Once the warm room has kept its promise three times, they plan around it, and only then does betrayal cost them something. Cold color makes the rest of the building belong to nobody.
+
+### 2. In practice
+- Fix one color pair for the whole game. Starting point: refuge light `#E8A95B` and its lit wood `#8A5A33`, against danger wall `#2B3A42` and deep shadow `#11181C`. Honey on the cold wall gives about 5.7:1, readable from the far end without an arrow.
+- Keep warm rare: start below 10% of the frame outside the refuge and around 60% inside it. More outside erases the meaning of coming back.
+- Leave 3–5 meters of transition where both lights mix, so the player walks into safety instead of crossing a drawn line.
+- Keep the promise two or three times, then break it once per chapter: same lamp, same color, and a chair that has moved.
+
+### 3. Dead vs alive
+- **Dead:** an asylum under one uniform blue filter, save room included. Behind the door is a slightly lighter blue and a floppy disk icon. The player never relaxes, and leaves without fear.
+- **Alive:** the guard's room has one desk lamp, a mug, and a wool blanket. The light stops exactly at the threshold, where bluish tile begins. Two hours later the lamp is on as usual, the mug is hot, and nobody else is in the building.
+
+### 4. In real games
+- *Alan Wake 2*: [Designooor's reading of the game's lighting](https://designooor.com/alan-wake-2/) sets the honey lamps and amber shopfronts of Bright Falls against another world of cold reflections, and describes the warm corner as a soft voice offering a comfortable lie. [PCWorld's review](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html) sees the same divide in the pacing: ordinary conversations in a daytime diner break up horror stretches spent mostly alone.
+- *Little Nightmares* (from play): Six's yellow coat and lighter flame are the warmest things in many of the ship's rooms, so warmth is something you carry and worry about.
+
+### 5. In production
+In Godot 4, take the cold from `WorldEnvironment` through a low-energy `ambient_light_color`, and take warmth only from an `OmniLight3D` with a visible body (lamp, stove). Store both colors in one resource every scene reads, because five near-identical honeys ruin it. In 2D, a cold `CanvasModulate` with a warm `PointLight2D` does the same job. Add an "Is it a refuge?" column to the asset list and ban honey from every row that answers no.
+
+### 6. Limits
+If the first warm room betrays the player, every honey light afterwards reads as a trap, and you lose both comfort and betrayal. For players who cannot tell the two colors apart, back the difference with brightness and sound: a lighter refuge with a crackling stove or a murmuring radio.
+
+### 7. Taste test
+> **Ask:** Reduce a corridor shot and a refuge shot to one average-color square each. Would someone who has never played know which one to sleep in?
+>
+> **Reject if:** honey appears on something that neither promises safety nor deliberately betrays it, such as a decorative sign or an ammo box.
+
+## 02. Spend saturated red like ammunition
+
+**Use when:** red shows up in several places and no longer means danger, or you are picking a warning-screen color.
+
+### 1. Human core
+After an hour in a dull gray world, a player opens a door on a black wall with one red spot, and their thumb stops before they understand why. That pause is the goal. If they have already seen red on barrels, signs, and the ammo counter, they walk past the same spot like a traffic light.
+
+### 2. In practice
+- Reserve one shade, say `#C4121E` (91% saturation), over black `#0B0B0D`, and ban it from every other asset. Pull other reds, such as brick and copper, below 35% saturation.
+- Start with 5–8 appearances per hour, tied only to direct physical danger or a moment of psychological collapse.
+- Do not set text in this shade on the black: 3.2:1 is below the 4.5:1 that comfortable reading needs. Use `#FF6B6B` (about 7.1:1) for warning text and leave crimson to large shapes.
+- Repeat every meaning red carries in shape or motion, because some players see it as a dark brown that sinks into the black.
+
+### 3. Dead vs alive
+- **Dead:** a black main menu with a dripping red title, red buttons, a red health frame, and blood all over the first corridor. When the monster arrives, no color is left to announce it.
+- **Alive:** forty minutes of concrete and yellowed paper. Above the safe in the manager's office is a lentil-sized light, `#C4121E`, off since the game began. The player comes back from the basement and it is on.
+
+### 4. In real games
+- *FAITH: The Unholy Trinity*: in [a Game Developer interview](https://www.gamedeveloper.com/design/faith-the-unholy-trinity), Airdorf describes trying to hold each monster to two colors at most, and says that dark red usually means a fleshy creature while dark gray means an enemy closer to a ghost. Color became a vocabulary nobody has to explain.
+- *Alan Wake 2*: [Designooor's analysis](https://designooor.com/alan-wake-2/) describes a frame that lives on cold neutrals and then places a sliver of saturation with surgical precision, such as a red sign licking the edge of a window curtain.
+- *Signalis* (from play): red sits in screens, warnings, and flash cuts over a muted metal world, as if the system itself were screaming.
+
+### 5. In production
+Write a short check script that reads level screenshots with `Image.get_pixel()`, computes the share of pixels near the reserved shade, and prints any scene above 1% without permission. Make crimson one shared material named `mat_reserved_red`, so a project search lists every use. To make it glow in the dark, raise its `emission_energy_multiplier` slightly instead of lighting the whole room.
+
+### 6. Limits
+Flashing saturated red is a real danger to people with photosensitive epilepsy. Keep any red pulse that fills a large part of the screen under three flashes per second, with an option to switch it off completely. Red must also keep one meaning: if it is danger in chapter one and the key door in chapter three, the player hesitates at a door they should open.
+
+### 7. Taste test
+> **Ask:** Collect every shot where the reserved crimson appears in an hour of play. Can you write a two-word dramatic reason under each one?
+>
+> **Reject if:** even one shot is there because "it looks better," or any small text is set in crimson on black.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** اجمع كل لقطة ظهر فيها القرمزي المحجوز خلال ساعة لعب. هل تستطيع كتابة سبب درامي من كلمتين تحت كل واحدة؟
-> **شرط الرفض:** وجود لقطة واحدة سببها «شكلها أحلى»، أو نص صغير مكتوب بالقرمزي فوق الأسود.
+## 03. Give every stain a physical cause
 
----
+**Use when:** you are aging a room or an abandoned building and placing rust, mold, and stains.
 
-## 03. [الألوان] التعتيق الترابي والصدأ كدليل على تحلّل الروح (Desaturated Earth, Rust & Mold Decay Palettes)
+### 1. Human core
+Rust runs down from the screw, follows the waterline, and collects where damp stood for years. Put it in the right place and players believe the building was cared for, then neglected, and ask who stopped and why. Age sprayed on evenly tells them that an artist owned a brush.
 
-### 1. الجوهر البشري
-الصدأ له اتجاه. ينزل من البرغي، ويتبع خط الماء، ويتجمع حيث وقف الرطب سنوات. حين يراه اللاعب في مكانه الصحيح يصدّق أن المبنى كان حياً ثم أُهمل، ويبدأ يسأل من توقف عن الاعتناء به ولماذا. الجدار المريض في الرعب النفسي اعتراف متأخر من شخص. لهذا يفشل القِدَم المرشوش بالتساوي: هو يخبرنا أن الفنان استعمل فرشاة، ولا يخبرنا أن أحداً كان يسكن هنا.
+### 2. In practice
+- Build the palette from five colors only: wet black `#17130F`, clay `#3B2F26`, rust `#7A4326`, mold `#5C6650`, dirty plaster `#A59A86`. Let rust alone go above 60% saturation, and keep it under 8% of the frame.
+- Place damage by material cause: a stain for each leak, a rust line under each piece of metal, mold in corners the sun does not reach. If you cannot name the source of a stain, delete it.
+- Thicken debris and dirt away from the light and thin it in lit patches, so the eye has somewhere to rest.
+- Leave one clean surface in every decayed room, such as a picture with wiped glass. It means somebody came by yesterday.
 
-### 2. التنفيذ العملي
-- ابنِ اللوحة من خمس درجات فقط: أسود رطب `#17130F`، طين `#3B2F26`، صدأ `#7A4326`، عفن `#5C6650`، جص متسخ `#A59A86`. اجعل الصدأ وحده فوق 60% تشبّعاً، ولا تتجاوز به 8% من اللقطة.
-- وزّع التلف بسبب مادي: بقعة لكل تسريب، وخط صدأ تحت كل معدن، وعفن في الزوايا التي لا تصلها الشمس. إذا لم تعرف مصدر البقعة فاحذفها.
-- كثّف الحطام والوسخ كلما ابتعدت عن الضوء، وخففه في البقع المضاءة حتى تبقى للعين مساحة راحة.
-- اترك سطحاً نظيفاً واحداً في كل غرفة متحللة، مثل صورة ممسوحة الزجاج. النظافة وسط العفن تعني أن أحداً مرّ أمس.
+### 3. Dead vs alive
+- **Dead:** one stock rust texture repeated at the same density on the wooden door, the tiles, and the plastic chair, with a brown filter on top.
+- **Alive:** an apartment bathroom where plaster has swollen above the tub only. A brown line runs down from the tap and bends around a clean rectangle, the size of a box that stood here until recently. The medicine shelf is white and dust-free.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** خامة صدأ جاهزة واحدة مكررة على الباب الخشبي والبلاط والكرسي البلاستيك بنفس الكثافة، فوقها فلتر بني. كل الغرف تبدو كأنها خرجت من العلبة نفسها.
-- **حيّ ✅ (ذائقة بشرية):** حمّام في شقة، والجص منتفخ فوق المغطس فقط. خط بني ينزل من الصنبور ويلتف حول فراغ نظيف مستطيل، بحجم صندوق كان هنا إلى وقت قريب. رف الأدوية أبيض بلا غبار.
+### 4. In real games
+- *Silent Hill 2*: [Spilled's article on Masahiro Ito](https://spilled.gg/how-masahiro-ito-created-silent-hill-2s-most-iconic-monsters/) documents the influence of Horst Janssen, known for exploring death and decay, and says the spatial works of Christo and Jeanne-Claude inspired the second game's Otherworld.
+- Michael Tran's abandoned corridor: in [an 80.lv breakdown](https://80.lv/articles/light-shadows-in-environments), feedback said the floor was too clean for the damage on the walls and ceiling, so debris was added in the dark areas and reduced in the lit ones.
+- *Darkwood* (from play): muted earth colors bring ground, trunk, and corpse close in value, so the player stares before every step.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Silent Hill 2:** يوثق [مقال Spilled عن ماساهيرو إيتو](https://spilled.gg/how-masahiro-ito-created-silent-hill-2s-most-iconic-monsters/) تأثره بهورست يانسن المعروف باستكشاف الموت والتحلل، ويذكر أن أعمال كريستو وجان كلود المكانية ألهمت العالم الآخر (Otherworld) في الجزء الثاني. التحلل هناك له مرجع فني، وليس مجرد خامة قذرة.
-- **ممر مهجور لمايكل تران:** في [شرح 80.lv](https://80.lv/articles/light-shadows-in-environments) جاءته ملاحظات بأن الأرضية أنظف من أن تناسب تلف الجدران والسقف، فزاد الحطام في الأماكن المظلمة وقلله في المضيئة. درس صغير في اتساق القِدَم.
-- **Darkwood (ملاحظة من اللعب):** الألوان الترابية الخافتة تجعل الأرض والجذع والجثة متقاربة القيمة، فيضطر اللاعب إلى التحديق قبل كل خطوة.
+### 5. In production
+In Blender, paint damage as a vertex color layer (Vertex Paint) over a few textures, and let the material blend clean and moldy by channel. In Godot 4, place stains with `Decal` nodes using `texture_albedo` and `modulate` (they need the Forward+ or Mobile renderer), and name each node after its source: `leak_pipe_2f`, `rust_hinge`. The name forces you to think of a cause. Before handing the room over, delete a fifth of the stains and compare shots. The cleaner one usually wins.
 
-### 5. تطبيقها في الإنتاج
-في Blender ارسم التلف كطبقة ألوان رؤوس (Vertex Paint) فوق خامات قليلة، ودع المادة تمزج بين النظيف والمتعفن حسب القناة. في Godot 4 ضع البقع بعقد `Decal` مع `texture_albedo` و`modulate` (تحتاج محرك Forward+ أو Mobile)، وسمّ كل عقدة بمصدرها: `leak_pipe_2f` أو `rust_hinge`. هذا الاسم يجبرك على التفكير في السبب. راجع الغرفة قبل التسليم بحذف خُمس البقع ومقارنة اللقطتين، فغالباً ستختار الأنظف.
+### 6. Limits
+A fully earthy palette kills readability. A brass key on a rusty table vanishes, and the player spends ten minutes sweeping walls with the cursor. Keep a clear brightness gap between important objects and the surface under them. If every room starts moldy, nobody notices the place getting worse, so begin with a building that is only tired and let it sicken.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-لوحة ترابية كاملة تقتل القراءة: مفتاح نحاسي على طاولة صدئة يختفي، ويقضي اللاعب عشر دقائق يمسح الجدران بالمؤشر. احفظ للأشياء المهمة فرق سطوع واضحاً عن السطح تحتها. وإذا كانت كل غرفة متعفنة من البداية فلن يلاحظ أحد أن المكان يسوء، لذلك ابدأ بمبنى متعب فقط، ودعه يمرض أمام اللاعب.
+### 7. Taste test
+> **Ask:** Pick three stains in the room at random. Can you point at the thing that caused each one?
+>
+> **Reject if:** two stains of identical shape share a frame, or there is rust on a material that does not rust.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** اختر ثلاث بقع عشوائية من الغرفة. هل يمكن تسمية الشيء الذي سبب كل واحدة منها بالإشارة إلى موضعه؟
-> **شرط الرفض:** بقعتان متطابقتان في الشكل داخل كادر واحد، أو صدأ على مادة لا تصدأ.
+## 04. Make the pastel world worth losing
 
----
+**Use when:** you are building a sweet dream world that hides a trauma, and choosing the moment its colors drop.
 
-## 04. [الألوان] تباين الباستيل الزائف ضد سواد الحقيقة (Saccharine Pastel Facade vs. Monochrome Trauma)
+### 1. Human core
+A child draws their house in candy colors and leaves one room blank. Ask about it, and they say the crayon ran out. Pastel in this genre is a mask worn by someone who does not want to remember. The player has to enjoy it, because the blow comes from losing a place they liked and agreed to believe in.
 
-### 1. الجوهر البشري
-طفل يرسم بيته بألوان الحلوى ويترك غرفة واحدة بلا تلوين. حين تسأله عنها يقول إن القلم خلص. الباستيل في هذا التصنيف قناع يرتديه شخص لا يريد أن يتذكر، وجماله هو الدليل الأول على أن شيئاً يُخفى. اللاعب يستمتع به فعلاً، وهذا ضروري، لأنه حين يسقط اللون يشعر أنه كان شريكاً في التصديق. الصفعة تأتي من خسارة مكان أحبه.
+### 2. In practice
+- Mask palette: violet `#CDB8F0`, blue `#A9D6F5`, pink `#F9D3E0`, cream `#FFF3C9`. All sit above 90% brightness and below 35% saturation. Use no real black, even in shadows.
+- Truth palette: white `#F5F5F5` and black `#0A0A0A` only, with no intermediate grays to soften the fall.
+- Plant one element from the truth palette in the pastel world every 20–30 minutes: a black lamp, a door with no color. No character comments on it the first few times.
+- Make the switch a hard cut. A slow fade gives players time to protect themselves.
 
-### 2. التنفيذ العملي
-- لوحة القناع: بنفسجي `#CDB8F0`، أزرق `#A9D6F5`، وردي `#F9D3E0`، وقشدي `#FFF3C9`. كلها فوق 90% سطوعاً وتحت 35% تشبّعاً، فلا يوجد فيها أسود حقيقي، والظلال نفسها ملونة.
-- لوحة الحقيقة: أبيض `#F5F5F5` وأسود `#0A0A0A` فقط، بلا رماديات انتقالية تلطّف السقوط.
-- ازرع في عالم الباستيل عنصراً واحداً من لوحة الحقيقة كل 20–30 دقيقة: مصباح أسود، باب بلا لون. لا تدع أي شخصية تعلّق عليه في المرات الأولى.
-- نفّذ الانتقال بقطع مباشر. التلاشي البطيء يعطي اللاعب وقتاً ليحمي نفسه.
+### 3. Dead vs alive
+- **Dead:** a pink garden full of creepy grins and black eyes from the first minute. The player never believes the cheer, so its opposite has no force.
+- **Alive:** a picnic on a checkered cloth, friends arguing over the last slice of cake. The tree's shadow is violet like every other shadow, except one friend's, which is pure black. Nobody mentions it, and the camera does not move in.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حديقة وردية مليئة بابتسامات مرعبة وعيون سوداء من الدقيقة الأولى. اللاعب يعرف النكتة قبل أن تُروى، فلا يصدّق البهجة ولا يخاف من ضدها.
-- **حيّ ✅ (ذائقة بشرية):** نزهة على مفرش مربعات، وأصدقاء يتجادلون على آخر قطعة كعك. ظل الشجرة بنفسجي مثل كل الظلال، إلا ظل صديقة واحدة فهو أسود صافٍ. لا أحد يذكره، واللعبة لا تقرّب الكاميرا.
+### 4. In real games
+- *OMORI*: [Intermittent Mechanism's analysis](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/) describes an opening in a nearly empty white space, then a door to a playroom in pastels dominated by purple and blue, while the hero stays monochrome. One person does not belong in the picture, and it is you.
+- *Crow Country*: Adam Vian says in [a Source Gaming interview](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/) that the theme park offered fairy-tale areas along with back rooms, staff corridors, and offices. The cheerful front and its grim back share one building, separated by a service door.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **OMORI:** يصف [تحليل Intermittent Mechanism](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/) البداية في فراغ أبيض شبه خالٍ، ثم باباً يقود إلى غرفة لعب بألوان باستيل يغلب عليها البنفسجي والأزرق، بينما يبقى البطل نفسه أحادي اللون. شخص واحد لا ينتمي إلى الصورة، وهو أنت.
-- **Crow Country:** يذكر آدم فيان في [حوار Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/) أن مدينة الملاهي أعطته مناطق مثل القصص الخرافية، ومعها الغرف الخلفية وممرات الموظفين والمكاتب. الواجهة المرحة وظهرها الكئيب موجودان في المبنى نفسه، ويفصلهما باب خدمة.
+### 5. In production
+Do not turn the world black and white by lowering `adjustment_saturation` in `Environment` alone, because light pastel becomes a washed-out gray with no harshness. Give the important scenes a second color version (Palette Swap) with a `ShaderMaterial` that reads pixel brightness and picks one of the two colors around a threshold you tune by hand. Start at 0.55. Check every character in both versions, since features drawn in one color over a close one disappear at the threshold.
 
-### 5. تطبيقها في الإنتاج
-لا تحوّل العالم إلى أبيض وأسود بخفض `adjustment_saturation` في `Environment` وحده، لأن الباستيل الفاتح يتحول إلى رمادي باهت بلا قسوة. اصنع للمشاهد المهمة نسخة ألوان ثانية (Palette Swap) بـ `ShaderMaterial` يقرأ سطوع البكسل ويختار أحد اللونين فقط حول عتبة تضبطها يدوياً، وابدأ بـ 0.55. راجع كل شخصية في النسختين، فالملامح المرسومة بلون فوق لون قريب منه تختفي كلها عند العتبة.
+### 6. Limits
+The biggest risk is a mask that runs too long. The same *OMORI* analysis criticizes the game's pacing and argues that one extended stretch in the dream world stopped the game dead because it put nothing at stake. If the pastel goes an hour without a new question about the truth, cut it. Watch the text too: white on `#FFF3C9` is close to unreadable, so use a dark ink such as `#2A2440` for dialogue.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-طول القناع هو الخطر الأكبر. التحليل نفسه لـ OMORI ينتقد إيقاعها، ويرى أن مقطعاً ممتداً داخل عالم الحلم أوقف اللعبة تماماً لأنه لا يضع شيئاً على المحك. فإذا امتد الباستيل ساعة بلا سؤال جديد عن الحقيقة فاقصصه. وانتبه أيضاً للنص: الأبيض فوق `#FFF3C9` شبه غير مقروء، فاستعمل للحوار حبراً داكناً مثل `#2A2440`.
+### 7. Taste test
+> **Ask:** Show five minutes of the pastel world, with one planted element in them, to someone who does not know the genre. Do they say they would like to stay, and then notice on their own one thing that does not fit?
+>
+> **Reject if:** they call the game scary before the fall, or finish the five minutes having noticed nothing off.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** اعرض خمس دقائق من عالم الباستيل على شخص لا يعرف التصنيف. هل قال إنه يود البقاء هنا، ثم لاحظ وحده شيئاً واحداً لا يناسب المكان؟
-> **شرط الرفض:** إذا وصف اللعبة بأنها مرعبة قبل السقوط، أو لم يلاحظ أي نشاز بعد عشر دقائق.
+## 05. Allow one dominant neon source per frame
 
----
+**Use when:** you are lighting a parallel world or a night street with signs, or a shot starts to look like cyberpunk.
 
-## 05. [الألوان] الانضباط النيوني البارد في العوالم الموازية (Disciplined Surreal Neon in Liminal Nightmares)
+### 1. Human core
+A neon sign on a crowded street is an advertisement. On an empty street the same sign feels like someone calling only you, in a city with no customers left, and the player wonders who it was lit for. Every extra sign weakens that question, until you have a pretty cyberpunk street with no fear in it.
 
-### 1. الجوهر البشري
-لافتة نيون في شارع مزدحم إعلان. اللافتة نفسها في شارع خالٍ تصير شخصاً يناديك وحدك. هذا هو استعمال النيون في كابوس اللاوعي: إشارة كهربائية ما زالت تعمل في مدينة لم يبقَ فيها زبون، فيسأل اللاعب نفسه لمن أُضيئت. كلما زاد عدد اللافتات خفت هذا السؤال، حتى نصل إلى شارع سايبربانك جميل لا يخاف فيه أحد.
+### 2. In practice
+- Allow one dominant neon source per frame, plus a second at a quarter of its intensity at most, over a cold neutral base: `#161B22` for darkness and `#2C3640` for walls.
+- Use two colors for the entire parallel world: cyan `#35C4D7` for the path that moves you forward, magenta `#C23A8A` for whatever takes you back. Never explain the rule. Let repetition teach it.
+- Let wet ground double the single source. A stretched reflection is calmer than a second sign, and cheaper.
+- For sign text the player must read, cyan on the dark base gives 8.3:1 and magenta only 3.5:1. Keep magenta for large letters.
 
-### 2. التنفيذ العملي
-- اسمح بمصدر نيون واحد مسيطر في كل كادر، وثانٍ بربع شدته كحد أقصى. الأساس محايد بارد: `#161B22` للعتمة و`#2C3640` للجدران.
-- لونان للعالم الموازي كله: سماوي `#35C4D7` للمسار الذي يتقدم بك، وأرجواني `#C23A8A` لما يعيدك إلى الوراء. لا تشرح القاعدة، ودع اللاعب يكتشفها بالتكرار.
-- دع الأرض المبللة تضاعف المصدر الواحد: انعكاس ممطوط أهدأ من لافتة ثانية، وأرخص.
-- إذا كان على اللافتة نص يُقرأ للتقدم، فالسماوي على العتمة يعطي 8.3:1، بينما الأرجواني 3.5:1 فقط. اجعل الأرجواني للحروف الكبيرة.
+### 3. Dead vs alive
+- **Dead:** an alley with nine pink, blue, and green signs, purple fog, and bloom that melts the edges. It makes a good phone wallpaper, and the player has no idea where to look.
+- **Alive:** an underground parking lot and a single cyan hotel sign with one letter missing. Its reflection in a puddle has every letter. The player walks closer and finds that the reflected name is a different one.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** زقاق فيه تسع لافتات وردية وزرقاء وخضراء، ضباب بنفسجي، وتوهج (Bloom) يذيب الحواف. لقطة صالحة لخلفية هاتف، ولا يعرف اللاعب أين ينظر.
-- **حيّ ✅ (ذائقة بشرية):** موقف سيارات تحت الأرض، ولافتة فندق سماوية واحدة ينقصها حرف. انعكاسها في بركة الماء كامل الحروف. يقترب اللاعب ليتأكد فيكتشف أن الاسم في الانعكاس مختلف.
+### 4. In real games
+- *Alan Wake 2*, the Dark Place: Sam Lake says in [a GamesBeat interview](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/) that the place steals from Alan's mind, and that the idea was a twisted, dirty New York in the manner of *Taxi Driver*. The neon there is one particular person's memory. [Designooor's analysis](https://designooor.com/alan-wake-2/) describes a sick magenta leaking over wet asphalt and a cold cyan swallowing brick, as part of what it calls disciplined neon.
+- A plainer environment: Michael Tran says in [an 80.lv article](https://80.lv/articles/light-shadows-in-environments) that shadows in the corridor added noise until shadow casting was off on some elements. Strong neon does the same with cages and pipes.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Alan Wake 2، المكان المظلم (Dark Place):** يقول سام ليك في [حوار GamesBeat](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/) إن المكان يسرق من عقل آلان، وإن الفكرة كانت نيويورك ملتوية قذرة على طريقة *Taxi Driver*. فالنيون هناك ذاكرة شخص محدد. ويصفه [تحليل Designooor](https://designooor.com/alan-wake-2/) بأنه أرجواني مريض يتسرب على إسفلت مبلل وسماوي بارد يبتلع الطوب، ضمن ما يسميه نيوناً منضبطاً.
-- **درس مجاور من بيئة أفقر:** يذكر مايكل تران في [مقاله على 80.lv](https://80.lv/articles/light-shadows-in-environments) أن الظلال في ممره كانت تزيد الضوضاء حتى أوقف إسقاط الظل عن بعض العناصر. النيون القوي يفعل الشيء نفسه مع الأقفاص والأنابيب إذا لم تراقبه.
+### 5. In production
+In Godot 4, build the sign from an emissive material (`emission_enabled`) for the visible shape, plus an `OmniLight3D` or `SpotLight3D` with a short range, starting at 4 meters, to light the wall. Emission alone does not light its surroundings in the default setup. Raise `glow_hdr_threshold` in `Environment` until the tubes glow and the walls do not. Turn off `shadow_enabled` on secondary signs and save the shadow for the dominant source. Review every frame with one question: which sign will I switch off?
 
-### 5. تطبيقها في الإنتاج
-في Godot 4 اصنع اللافتة من مادة انبعاثية (`emission_enabled`) للشكل المرئي، ومعها `OmniLight3D` أو `SpotLight3D` بمدى قصير يبدأ من 4 أمتار لينير الجدار فعلاً، لأن الانبعاث وحده لا يضيء ما حوله في الإعداد الافتراضي. ارفع `glow_hdr_threshold` في `Environment` حتى تتوهج الأنابيب دون الجدران. عطّل `shadow_enabled` في اللافتات الثانوية، ووفّر الظل للمصدر المسيطر. وراجع كل كادر بسؤال واحد: أي لافتة سأطفئ؟
+### 6. Limits
+Keep neon out of the game's real world. If a café in the normal town has a cyan sign, nobody will notice they crossed over. The common technical failure is fully saturated red and blue on OLED: on some panels small letters look fringed and tire the eye within seconds.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-النيون في العالم الواقعي للعبة نفسها يسرق غرابته من العالم الموازي. إذا كان في البلدة الطبيعية مقهى بلافتة سماوية فلن ينتبه أحد إلى أنه عبر. والفشل التقني الشائع هو تشبّع كامل في الأحمر والأزرق على شاشة OLED: تبدو حواف الحروف الصغيرة مشوشة على بعض اللوحات ويصبح النص متعباً بعد ثوانٍ.
+### 7. Taste test
+> **Ask:** Switch off the dominant source in the scene. Does the place almost disappear, and the way forward with it?
+>
+> **Reject if:** the shot stays colorful and understandable without it. The neon is spread around as decoration, and half the sources must go.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** أطفئ المصدر المسيطر في المشهد. هل اختفى المكان تقريباً وصار الطريق مجهولاً؟
-> **شرط الرفض:** إذا بقيت اللقطة ملونة ومفهومة بعد إطفائه، فالنيون موزع كزينة ويجب حذف نصف المصادر.
+## 06. Lock the retro palette to one file
 
----
+**Use when:** you are adopting an 8-bit or PS1 style and writing the palette file and internal resolution.
 
-## 06. [الألوان] الحدّ الأقصى للون عبر قيود عتيقة مقصودة (Intentional Retro Palette Restrictions)
+### 1. Human core
+Twelve gray pixels at the edge of the forest. A tree, maybe. Then they move. A player who sees a fully detailed monster starts measuring it at once. One who sees twelve pixels fills in the rest from memory, which knows better than you what scares them. The limit is a contract: you get less than you need, and what you get is exact.
 
-### 1. الجوهر البشري
-اثنا عشر بكسلاً رماديّاً عند طرف الغابة. هل هي شجرة؟ تحركت. اللاعب الذي يرى وحشاً كامل التفاصيل يبدأ فوراً في قياسه، أما من يرى اثني عشر بكسلاً فيكمل الباقي من ذاكرته هو، وذاكرته أعرف بما يخيفه. القيد اللوني عقد معلن: سأعطيك أقل مما تحتاج، وسأكون دقيقاً في هذا الأقل. ومن هنا يأتي الفرق بين لعبة عتيقة المظهر ولعبة ناقصة.
+### 2. In practice
+- Start with eight colors for the whole game. For a dark game: `#0B0B0D`, `#4A4A52`, `#D8D8C8`, `#2F5FBF`, `#5B0F14`, and three chosen to suit the location. Keep them in one file, and do not add a ninth before deleting one.
+- Cap colors per element: two for the monster, one for the hero, one for a tool. Review rejects anything above.
+- Fix an internal resolution, for example `320×180`, and scale it by a whole number (×4, ×6). Fractional scaling gives uneven pixels and exposes the trick.
+- Keep one color out of the first hour, then bring it in at a single moment. In a palette this tight, its first appearance is an event.
 
-### 2. التنفيذ العملي
-- ابدأ بثماني درجات للعبة كلها. مثال للعتمة: `#0B0B0D`، `#4A4A52`، `#D8D8C8`، `#2F5FBF`، `#5B0F14`، وثلاث تختارها حسب المكان. اكتبها في ملف واحد ولا تضف تاسعة قبل أن تحذف واحدة.
-- حدّد سقف الألوان لكل عنصر: لونان للوحش، لون للبطل، لون للأداة. ما زاد يُرفض في المراجعة.
-- اختر دقة داخلية ثابتة، مثلاً `320×180`، وكبّرها بمضاعف صحيح (×4، ×6). التكبير الكسري يعطي بكسلات بأحجام مختلفة ويكشف الحيلة.
-- دع لوناً واحداً يغيب عن أول ساعة، ثم أدخله في لحظة واحدة. في لوحة بهذا الضيق يكون الظهور الأول للون حدثاً كاملاً.
+### 3. Dead vs alive
+- **Dead:** a high-resolution image pushed through a "pixel" filter that leaves two hundred overlapping shades, with a smooth anti-aliased font on top. It looks neither old nor modern.
+- **Alive:** a house in a single blue, surrounded by black, its window four yellow pixels. The player walks around it, comes back, and counts three. No sound plays.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** صورة عالية الدقة مرّت على فلتر «بكسل» يخفض الحجم ويترك مئتي درجة لونية متداخلة، ثم خط عربي ناعم الحواف فوقها. لا هي قديمة ولا هي حديثة.
-- **حيّ ✅ (ذائقة بشرية):** بيت أزرق بلون واحد وسط سواد، ونافذته أربعة بكسلات صفراء. يدور اللاعب حوله ويعود، فيجد ثلاثة. لم تصدر اللعبة أي صوت.
+### 4. In real games
+- *FAITH: The Unholy Trinity*: the developer describes in [a Game Developer interview](https://www.gamedeveloper.com/design/faith-the-unholy-trinity) using the original Apple II, ZX Spectrum, and Commodore 64 palettes as a color guide and not avoiding bright colors, which clash with a disturbing story. The hero is blue, so the house is blue, correct or not.
+- *Crow Country*: Adam Vian argues in [an interview with Patch magazine](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country) that the PS1 era suited horror because its low image resolution asks you to fill the gaps with your imagination.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **FAITH: The Unholy Trinity:** يذكر المطوّر في [حوار Game Developer](https://www.gamedeveloper.com/design/faith-the-unholy-trinity) أنه استعان بلوحات Apple II وZX Spectrum وCommodore 64 الأصلية كدليل للألوان، ولم يهرب من الألوان الزاهية، فنشأت مفارقة بين زهوها وقصة مزعجة. البطل أزرق، فبيته أزرق، بلا قلق من «الصحة» اللونية.
-- **Crow Country:** يرى آدم فيان في [حوار مجلة Patch](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country) أن حقبة PS1 ناسبت الرعب لأن دقة صورتها المنخفضة تطلب منك ملء الفجوات بخيالك.
+### 5. In production
+In the Godot 4 project settings, set the base window size to the small resolution, Stretch Mode to `viewport` with integer scaling, and the default texture filter to Nearest. To hold everything to the palette, put a `ColorRect` in the last `CanvasLayer` with a material that reads the screen through `hint_screen_texture` and replaces each pixel with the nearest color from an 8×1 texture. Draw Arabic text on a separate full-resolution layer, or use a bitmap font designed for Arabic at 12 pixels or taller, because the three dots on some letters merge below that.
 
-### 5. تطبيقها في الإنتاج
-اضبط في إعدادات مشروع Godot 4 حجم النافذة الأساسي على الدقة الصغيرة، ووضع التمدد (Stretch Mode) على `viewport` مع مقياس صحيح (integer)، ومرشّح الخامات الافتراضي على Nearest. لتثبيت اللوحة على كل شيء ضع `ColorRect` في `CanvasLayer` أخيرة بمادة تقرأ الشاشة عبر `hint_screen_texture` وتستبدل كل بكسل بأقرب درجة من خامة 8×1. النص العربي حالة خاصة: ارسمه في طبقة منفصلة بدقة كاملة، أو استعمل خطاً نقطياً صُمم للعربية بارتفاع لا يقل عن 12 بكسلاً، لأن النقاط الثلاث تلتحم تحت ذلك.
+### 6. Limits
+Three potions in three close colors in an eight-color world means guessing, so tell them apart by shape or change the puzzle. The limit also fails when broken by accident: a soft shadow at 40% opacity creates shades that were never in the file, and the player stops trusting that what they see is intended.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يفشل القيد حين يطلب اللغز تمييزاً لا تستطيع اللوحة تقديمه: ثلاث جرعات بثلاثة ألوان متقاربة في عالم من ثماني درجات تعني تخميناً. إما أن تميزها بالشكل، أو تغيّر اللغز. ويفشل كذلك إذا كُسر بلا قصد: ظل ناعم بشفافية 40% يولّد درجات لم تكن في الملف، فيفقد اللاعب ثقته بأن ما يراه مقصود.
+### 7. Taste test
+> **Ask:** Run a unique-color counter on a raw screenshot. Is the result equal to or lower than the number of colors in the file?
+>
+> **Reject if:** any shade appears that is not in the palette file, or two pixels of different sizes share a frame.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** شغّل عدّاد الألوان الفريدة على لقطة خام من اللعبة. هل النتيجة مساوية لعدد درجات الملف أو أقل؟
-> **شرط الرفض:** ظهور درجات لم تُكتب في ملف اللوحة، أو وجود بكسلين بحجمين مختلفين في الكادر نفسه.
+## 07. Mark usable objects with value, not paint
 
----
+**Use when:** testers sweep every drawer to find the one that opens, or someone suggests yellow paint.
 
-## 07. [الألوان] التمييز اللوني الصامت بين القابل للتفاعل والخلفية (Subtle Value & Hue Separation for Interactive Readability)
+### 1. Human core
+A player who runs the cursor over every drawer has stopped being afraid and started cleaning. The eye can pick out the important object from a small brightness difference before the player is aware of it, so the discovery stays theirs. Yellow paint says a developer came through and did not trust them. In an asylum abandoned for twenty years, nobody was there to paint the ladder.
 
-### 1. الجوهر البشري
-قاعدة من طاولة المراجعة: إذا احتاج اللاعب إلى تمرير المؤشر على كل درج، فقد توقف عن الخوف وبدأ التنظيف. العين تستطيع أن تعرف الشيء المهم من فرق سطوع صغير قبل أن تعي أنها عرفته، فيبقى الاكتشاف ملكاً للاعب. والدهان الأصفر على الحافة يقول له العكس: شخص من فريق التطوير مرّ من هنا ولم يثق بك. في مصحة مهجورة منذ عشرين سنة، من الذي طلى السلم؟
+### 2. In practice
+- Make an interactive object at least 15–20 points brighter (V in HSV) than what is directly behind it, and more if progress depends on it. Example: a handle `#A8946F` on a door `#3A332B` gives 4.2:1, while the trim `#4A4035` on the same door gives 1.2:1.
+- Tilt the hue slightly warm for things you can take and slightly cool for decor. A 10–15 degree shift is enough, and nobody notices it as a rule.
+- Use what the place offers: shiny scratches around a lock that is opened often, dust wiped off a drawer, window light falling on the lever.
+- Offer a "Highlight interactables" setting with a clear outline of at least 3:1 contrast for players who need it.
 
-### 2. التنفيذ العملي
-- ارفع سطوع سطح العنصر التفاعلي 15–20 نقطة على الأقل (قيمة V في HSV) فوق ما خلفه مباشرة، وأكثر لما يتوقف عليه التقدم. مثال: مقبض `#A8946F` على باب `#3A332B` يعطي 4.2:1، بينما الزخرفة `#4A4035` على الباب نفسه 1.2:1.
-- أمِل الصبغة قليلاً نحو الدفء للأشياء التي تؤخذ، ونحو البرودة لما هو ديكور. فرق 10–15 درجة يكفي، ولا يلاحظه أحد كقاعدة.
-- استعمل ما في المكان: خدش لامع حول قفل يُفتح كثيراً، غبار ممسوح عن درج، ضوء نافذة يقع على الرافعة.
-- أعطِ خيار «إبراز التفاعل» في الإعدادات بحدّ خارجي (Outline) واضح لا يقل تباينه عن 3:1، ليختاره من يحتاجه.
+### 3. Dead vs alive
+- **Dead:** an office with twenty identical drawers, one of which opens. The proposed fix is a pulsing yellow glow and a big hand icon visible from three meters.
+- **Alive:** all twenty drawers are dusty. One has a slightly cleaner handle, and its top catches the lamp. The player opens it first try and feels clever, as they should.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة مكتب فيها عشرون درجاً متطابقاً، واحد منها يُفتح. الحل المقترح: توهج أصفر نابض وأيقونة يد كبيرة تظهر من ثلاثة أمتار.
-- **حيّ ✅ (ذائقة بشرية):** الأدراج العشرون مغبرة، ودرج واحد مقبضه أنظف بمقدار ضئيل وسطحه يلتقط ضوء المصباح. يفتحه اللاعب من أول محاولة ويظن أنه ذكي، وهذا الظن من حقه.
+### 4. In real games
+- *Little Nightmares VR*: the Iconik team explains in [an 80.lv interview](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design) that the third-person camera of the earlier games did a lot for readability and for pointing at what matters, and that losing it in VR changed how players understand the puzzles. If you change the camera, redo the readability work.
+- *SOMA*: Adrian Chmielarz complains in [an article on The Astronauts](https://www.theastronauts.com/2015/09/soma-and-the-lost-layer-of-narrative-design/) that some computers work while others that look the same do not, and that identical buttons, even blinking ones, do nothing. A quiet value difference solves this.
+- Michael Tran split the corridor walls into at least two colors or materials to steer the eye, as described on [80.lv](https://80.lv/articles/light-shadows-in-environments).
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Little Nightmares VR:** يشرح فريق Iconik في [حوار 80.lv](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design) أن كاميرا المنظور الثالث في الأجزاء السابقة كانت تساعد كثيراً على المقروئية وتشير إلى المهم، وحين غاب هذا السند في VR تغيّرت طريقة فهم اللاعب للألغاز. القراءة إذن عمل مقصود، ومن يغيّر الكاميرا يعيد حسابها.
-- **SOMA:** ينتقد أدريان خميلارز في [مقاله على The Astronauts](https://www.theastronauts.com/2015/09/soma-and-the-lost-layer-of-narrative-design/) أن بعض الحواسيب يعمل وبعضها المطابق شكلاً لا يعمل، وأن أزراراً متطابقة، بل وامضة، لا تفعل شيئاً. هذا بالضبط ما يعالجه الفرق الصامت.
-- **ممر بلا لاعب:** قسّم مايكل تران جدرانه إلى لونين أو خامتين على الأقل ليوجه حركة العين، كما يروي في [80.lv](https://80.lv/articles/light-shadows-in-environments).
+### 5. In production
+Put every interactive object in a group named `interactable`. Then write a tool script that captures the room, converts it to grayscale, computes the brightness gap between each object and its surroundings, and prints whatever falls below the threshold. Fix the gap with the texture first, then with a small light that has a plausible source. Giving every handle the same shiny material is yellow paint in another color.
 
-### 5. تطبيقها في الإنتاج
-ضع كل عنصر تفاعلي في مجموعة (Group) باسم `interactable`، ثم اكتب سكربت أدوات يلتقط صورة الغرفة ويحوّلها إلى رمادي ويحسب فرق السطوع بين كل عنصر ومحيطه، ويطبع ما هو تحت العتبة. إصلاح الفارق يكون بالخامة أولاً، ثم بضوء صغير له مصدر معقول. لا تلمّع كل مقابض اللعبة بنفس المادة اللامعة، فهذا دهان أصفر بلون آخر.
+### 6. Limits
+Too quiet turns into pixel hunting, especially on a handheld in a bright room, where a 15-point difference disappears completely. Test on a cheap screen at medium brightness. And if everything light is important, players stop looking at rooms and scan them for the light thing.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الصمت الزائد يتحول إلى صيد بكسلات، خصوصاً على شاشة محمولة في غرفة مضيئة، حيث يختفي فرق 15 نقطة كلياً. اختبر على شاشة رخيصة بسطوع متوسط. والعكس يحدث حين تكون القاعدة صارمة أكثر من اللازم: كل شيء فاتح مهم، فيتوقف اللاعب عن النظر إلى الغرف ويمسحها بحثاً عن الفاتح.
+### 7. Taste test
+> **Ask:** Show the room to a new person for two seconds. Is the right object among their first two picks?
+>
+> **Reject if:** two objects look identical, one responds and the other does not, and nothing visible separates them.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** اعرض لقطة الغرفة ثانيتين فقط على شخص جديد. هل أشار إلى العنصر الصحيح ضمن أول اختيارين؟
-> **شرط الرفض:** وجود عنصرين متطابقين شكلاً أحدهما يستجيب والآخر لا، من غير أي فرق مرئي بينهما.
+## 08. Drain color too slowly to notice
 
----
+**Use when:** you are writing the color table for the chapters, or chapter one looks as pale as the last.
 
-## 08. [الألوان] التحول اللوني التدريجي عبر تآكل العقل (Progressive Palette Desaturation & Corruption)
+### 1. Human core
+Five hours in, a player says, "This game has started to bother me and I don't know why." You show them a shot from the first hour, and they go quiet. Nobody told them the yellow had left. People adapt to a room that dims a little at a time, and end up sitting in the dark believing it is evening. The collapsing hero does not notice either, so the player shares the blindness.
 
-### 1. الجوهر البشري
-يقول اللاعب بعد خمس ساعات: «اللعبة صارت تضايقني وما أدري ليش». تفتح لقطة من الساعة الأولى وتضعها بجانب الحالية، فيصمت. لم يخبره أحد أن الأصفر غادر المكان. هذا التحول يعمل على الثقة البطيئة: نتأقلم مع الغرفة التي تظلم شيئاً فشيئاً حتى نجلس في العتمة ونحن نظنها مساءً. البطل الذي ينهار لا يلاحظ أيضاً، فيتقاسم اللاعب معه الغفلة نفسها.
+### 2. In practice
+- Give each chapter three values in a table: saturation, light temperature, contamination color. Suggested saturation over five chapters: 1.0, then 0.92, 0.82, 0.70, 0.55.
+- Keep the difference between two consecutive scenes under 5%, and hide bigger jumps behind a cut: a loading screen, sleep, a door.
+- Start contamination in the shadows alone, shifting from `#1A1C22` to `#1E2A1C`, and let the green climb into the midtones two chapters later.
+- Bring back a familiar place or ritual at three points from the same angle, so the player has a reference without being told to compare.
 
-### 2. التنفيذ العملي
-- ارسم جدولاً لكل فصل بثلاثة أرقام: التشبّع، حرارة الضوء، لون التلوث. بداية مقترحة للتشبّع على خمسة فصول: 1.0، ثم 0.92، 0.82، 0.70، 0.55.
-- أبقِ الفرق بين مشهدين متتاليين تحت 5%، وضع القفزات خلف قطع: شاشة تحميل، نوم، باب.
-- أضف التلوث في مكان واحد أولاً. ابدأ بالظلال وحدها، فتميل من `#1A1C22` إلى `#1E2A1C`، ثم يصعد الأخضر إلى الدرجات المتوسطة بعد فصلين.
-- أعد مكاناً أو طقساً مألوفاً في ثلاث محطات بالزاوية نفسها، حتى يملك اللاعب مرجعاً يقارن به دون أن تطلب منه ذلك.
+### 3. Dead vs alive
+- **Dead:** a sanity meter drops, the screen goes gray after two minutes, and a pill brings the color back. The player has learned that color is a resource to refill.
+- **Alive:** in chapter one the kitchen window lets sun onto a yellow tablecloth. In chapter three the cloth is the color of straw. In chapter five the sun is in the same place, the cloth is gray, and the hero says, "Nice day out."
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عدّاد «سلامة عقلية» ينخفض، فتصير الشاشة رمادية بعد دقيقتين وترجع ملونة بحبة دواء. اللاعب تعلّم أن اللون مورد يُعبأ.
-- **حيّ ✅ (ذائقة بشرية):** نافذة المطبخ في الفصل الأول تُدخل شمساً على مفرش أصفر. في الثالث المفرش بلون القش. في الخامس الشمس في موضعها نفسه، والمفرش رمادي، والبطل يقول: «الجو حلو اليوم».
+### 4. In real games
+- *Signalis*: [Hannan's Medium article](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) recounts a simple waltz in Ariane's room and its return in a secret ending, with the same room now full of rot and filth. The movement is the same and the place has sickened. The article also describes locations decaying further with each cycle.
+- *Alan Wake 2*: [Designooor's analysis](https://designooor.com/alan-wake-2/) notes that the meaning of warmth shifts as characters move, so a warmth you would swear belonged to a kitchen turns on you. There the meaning changes while the color stays, a quieter version of the same technique.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Signalis:** يروي [مقال Hannan على Medium](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) رقصة فالس بسيطة في غرفة أريان، ثم عودتها في نهاية سرية والغرفة نفسها امتلأت بالتحلل والقذارة. الحركة ذاتها، والمكان هو الذي مرض. ويصف المقال كيف يزداد انهيار الأماكن مع كل دورة.
-- **Alan Wake 2:** يلاحظ [تحليل Designooor](https://designooor.com/alan-wake-2/) أن معاني الحرارة تتبدل مع انتقال الشخصيات، فالدفء الذي كنت تقسم أنه يخص مطبخاً ينقلب عليك. هنا يتغير المعنى مع بقاء الدرجة، وهذه نسخة أهدأ من التقنية نفسها.
+### 5. In production
+Turn on `adjustment_enabled` in the `Environment` resource and move `adjustment_saturation` with `create_tween().tween_property(env, "adjustment_saturation", 0.92, 600.0)` during free play (ten minutes). For the contamination color, use `adjustment_color_correction` with one gradient texture per chapter. Save the chapter number in the game state and do not tie color to elapsed run time, or the look will differ after a reload. Capture an automated reference shot from the same point in every chapter and line them up in one file.
 
-### 5. تطبيقها في الإنتاج
-فعّل `adjustment_enabled` في مورد `Environment`، وحرّك `adjustment_saturation` بـ `create_tween().tween_property(env, "adjustment_saturation", 0.92, 600.0)` أثناء اللعب الحر، أي على عشر دقائق. للون التلوث استعمل `adjustment_color_correction` مع خامة تدرّج لكل فصل. احفظ رقم الفصل في حالة اللعبة، ولا تربط اللون بوقت التشغيل، وإلا اختلف المظهر عند إعادة التحميل. والتقط لقطة مرجعية آلية من النقطة نفسها كل فصل، وعلّقها في ملف واحد جنباً إلى جنب.
+### 6. Limits
+A puzzle that depends on color, such as wires or bottles, becomes unsolvable in the last chapter. Exempt those objects or replace their color with a symbol. A common mistake is starting chapter one pale "because it's a horror game," which leaves no warmth to take away.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كان في لعبتك لغز يعتمد على اللون، كأسلاك أو زجاجات، فسيصير في الفصل الأخير غير قابل للحل. اعزل هذه العناصر عن التصحيح أو استبدل لونها برمز. ومن الأخطاء الشائعة أن يبدأ الفصل الأول شاحباً «لأنها لعبة رعب»، فلا يبقى دفء يُسحب.
+### 7. Taste test
+> **Ask:** Put the first-chapter and last-chapter shots of the same corner side by side. Is the difference shocking, although no tester mentioned it while playing?
+>
+> **Reject if:** a player comments on the change as it happens, or the average saturation of chapter one is less than 1.5 times that of the last.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** ضع لقطتي الفصل الأول والأخير لنفس الركن جنباً إلى جنب. هل الفرق صادم، بينما لم يذكره أي لاعب اختبار أثناء اللعب؟
-> **شرط الرفض:** إذا علّق لاعب على لحظة التغيّر وقت حدوثها، أو كان متوسط تشبّع الفصل الأول أقل من مرة ونصف متوسط الأخير.
+## 09. Choose a fog color for each area
 
----
+**Use when:** you are choosing fog color and view distance for an outdoor area or a long corridor.
 
-## 09. [الألوان] لون الضباب كجدار نفسي لا كعيب تقني (Fog Hue as Emotional Claustrophobia)
+### 1. Human core
+Fog tells you the world goes on and stops you from seeing it. A real wall is a comfort, a known end. A street whose far side you cannot see is a cell you carry with you, and the color decides what kind: light gray is forgetting, stagnant green is unbreathable air, black is something moving toward you. Keep the default color and tune only the density, and you get a curtain over missing assets.
 
-### 1. الجوهر البشري
-الضباب يخبرك بأن العالم مستمر ويمنعك من رؤيته. الجدار الحقيقي يريح، لأنه نهاية معروفة. أما أن تقف في شارع عرضه عشرون متراً وترى منه ستة، فهذا سجن تحمله معك أينما مشيت. ولونه يحدد نوع السجن: الرمادي الفاتح نسيان وشوارع بلا سكان، والأخضر الراكد هواء لا يصلح للتنفس، والأسود شيء يتقدم نحوك. كثير من المشاريع تترك اللون الافتراضي وتضبط الكثافة فقط، فيبدو الضباب كستار يغطي نقص الموارد.
+### 2. In practice
+- Pick a color per area with a written meaning. Starting points: forgetting `#9BA1A0`, stagnation `#5E6A54`, threat `#0C0E10`.
+- Set two distances: where things begin to fade (about 4 meters) and where they vanish (12–18 meters in a street, 6–8 indoors). Put your doubtful shapes in the space between.
+- Show a threatening object as a silhouette, darker or lighter than the fog, for at least two seconds before its features clear.
+- Match horizon and sky to the fog color within 5%, or a line gives away the map's size.
 
-### 2. التنفيذ العملي
-- اختر لوناً لكل منطقة بمعنى مكتوب. بداية: نسيان `#9BA1A0`، ركود `#5E6A54`، تهديد `#0C0E10`.
-- اضبط مسافتين: أول ما يبهت (نحو 4 أمتار)، وأول ما يختفي (12–18 متراً للشارع، 6–8 للداخل). ما بينهما هو منطقة الشك التي تضع فيها الأجسام المشكوك فيها.
-- يجب أن يظهر الشيء المهدد ظلاً أغمق أو أفتح من الضباب لثانيتين على الأقل قبل أن تتضح ملامحه.
-- طابق لون الأفق والسماء مع لون الضباب بفارق لا يزيد على 5%، وإلا ظهر خط فاصل يكشف حجم الخريطة.
+### 3. Dead vs alive
+- **Dead:** thick, uniform white fog over a night forest, hiding that the trees end after fifty meters. Every direction looks alike, so the player opens the map every ten seconds.
+- **Alive:** a town street in fog the color of wet ash. At the edge of sight stands the outline of a phone booth. You walk up, and it is one. At the next edge is a shape of the same height. You take two steps closer. It takes two back.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ضباب أبيض كثيف موحّد فوق غابة ليلية، يخفي أن الأشجار انتهت بعد خمسين متراً. كل اتجاه يشبه الآخر، واللاعب يفتح الخريطة كل عشر ثوانٍ.
-- **حيّ ✅ (ذائقة بشرية):** شارع بلدة، ضباب بلون رماد مبلل. على حافة الرؤية هيكل كشك هاتف. تقترب فتجده كشكاً. وعلى الحافة التالية شكل بالطول نفسه، تقترب خطوتين فيبتعد خطوتين.
+### 4. In real games
+- *Silent Hill 2*: [this Medium article](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) reads the game's psychological structure starting from the long, gloomy walk through the woods, before any encounter. From play: the road begins in gray-white, and you cannot see the end of what you chose.
+- *Crow Country*: in [Patch](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country), its director describes an enemy that is an undefined, jittering mass of pixels coming out of fog caused by short draw distance. A technical limit became the timing of an entrance.
+- *Alan Wake 2*: [Designooor](https://designooor.com/alan-wake-2/) notes that its fog sits in pockets and corners instead of arriving as one blanket.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Silent Hill 2:** يقرأ [هذا المقال على Medium](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) البنية النفسية للعبة بدءاً من المشي الطويل الكئيب في الغابة، قبل أي مواجهة. ومن اللعب نفسه: تمشي في بداية الطريق وسط بياض رمادي لا ترى فيه نهاية ما اخترت.
-- **إرث PS1 في Crow Country:** يصف مخرجها في [Patch](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country) عدواً هو كتلة بكسلات مرتعشة غير محددة تخرج من ضباب سببه قِصر مسافة الرسم. القيد التقني هنا صار توقيت ظهور.
-- **Alan Wake 2:** يذكر [Designooor](https://designooor.com/alan-wake-2/) أن الضباب فيها لا يأتي بطانية واحدة، وإنما يجلس في جيوب وزوايا.
+### 5. In production
+For the general cover in Godot 4, turn on `fog_enabled` and set `fog_light_color` and `fog_density` in `Environment`. For pockets, use `volumetric_fog_enabled` with `FogVolume` nodes and a `FogMaterial` with its own `density` and `albedo`, placed in doorways and hollows. Volumetric fog needs the Forward+ renderer, so give weak devices a flat fallback: transparent planes with a slowly moving fog texture. In 2D, noise moving over a `CanvasLayer` at two different speeds is enough.
 
-### 5. تطبيقها في الإنتاج
-للغطاء العام في Godot 4 فعّل `fog_enabled` واضبط `fog_light_color` و`fog_density` في `Environment`. للجيوب استعمل `volumetric_fog_enabled` مع عقد `FogVolume` ومادة `FogMaterial` لها `density` و`albedo` خاصان، وضعها في مداخل الأبواب ومنخفضات الأرض. الضباب الحجمي يحتاج محرك Forward+، فجهّز بديلاً مسطحاً للأجهزة الضعيفة: لوحات شفافة بخامة ضباب تتحرك ببطء. وفي الألعاب ثنائية الأبعاد تكفي طبقة ضجيج (Noise) تتحرك فوق `CanvasLayer` بسرعتين مختلفتين.
+### 6. Limits
+Without a sound, a lamppost, or a continuous curb to follow, an open area becomes dull circling. Keep the distance between landmarks under twice the view range. Calibrate bright fog against the player's flashlight, because the white bounce blinds the whole screen and makes them switch off the one enjoyable tool.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الضباب يأكل التوجيه أولاً. إذا لم يكن هناك صوت أو عمود إنارة أو رصيف متصل يقود، فالمنطقة المفتوحة تصير دوراناً مملاً. اجعل بين كل معلمين مسافة تقل عن ضعف مدى الرؤية. ولا تضع ضباباً مضيئاً في وجه مصباح اللاعب دون معايرة: الارتداد الأبيض يعمي الشاشة كلها ويجبره على إطفاء الأداة الوحيدة الممتعة.
+### 7. Taste test
+> **Ask:** Change only the fog color in the same scene to another area's shade. Does the place take on a different meaning you can name in one word?
+>
+> **Reject if:** a line shows between fog and sky, or a full minute of walking passes with no silhouette crossing the edge of sight.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** غيّر لون الضباب وحده في المشهد نفسه إلى درجة منطقة أخرى. هل صار للمكان معنى مختلف يمكن وصفه بكلمة؟
-> **شرط الرفض:** ظهور خط بين الضباب والسماء، أو مرور دقيقة مشي كاملة لا يقطع فيها أي ظل حافة الرؤية.
+## 10. Keep glitch flashes rare, short, and optional
 
----
+**Use when:** you are about to add any flash or screen glitch, or setting up the flash reduction option.
 
-## 10. [الألوان] ومضات التلوين القصيرة لتكسير الإحساس بالأمان (Micro-Chromatic Glitch & Subliminal Color Flashes)
+### 1. Human core
+"Did you see that?" the player asks the friend beside them, and neither is sure. A good flash leaves that question and withdraws. It resembles a memory slipping out: a face in a mirror, a room in another color for under a tenth of a second, then everything as before. The player does see it, for too short a time to inspect it.
 
-### 1. الجوهر البشري
-«شفتها؟» يسأل اللاعب صديقه الجالس بجانبه، ولا أحد متأكد. الومضة الناجحة تترك هذا السؤال وتنسحب. هي أقرب إلى ذكرى تفلت من صاحبها: وجه في مرآة، غرفة بلون آخر لأقل من عُشر ثانية، ثم كل شيء كما كان. لا نَعِد هنا بسحر على اللاوعي، فالومضة تُرى فعلاً. قوتها في أنها أقصر من أن تُفحص، فيبقى اللاعب وحده مع ما ظن أنه رآه.
+### 2. In practice
+- Flash length is 50–100 milliseconds, or 3–6 frames at 60 fps. Shorter can get lost in frame drops, and longer becomes a shot.
+- Flashes come singly, at least 4 minutes apart. Suggested budget: 6 per chapter.
+- Never exceed three flashes in any one second, whatever the reason, and avoid full-screen saturated red. Start with `#8A2A33` over a quarter of the frame instead of `#B3001B` over all of it.
+- Tie each flash to a specific object in the room that belongs to the repressed memory. A player who goes back to the object finds a meaning.
+- Provide a "Reduce flashes" setting that replaces them with a faint 400-millisecond color fade, and offer it before the first launch.
 
-### 2. التنفيذ العملي
-- مدة الومضة 50–100 ملّي ثانية، أي 3–6 إطارات عند 60 إطاراً. أقل من ذلك قد يضيع في تذبذب الأداء، وأكثر يحوّلها إلى لقطة.
-- ومضة منفردة، وبينها وبين التالية 4 دقائق على الأقل. ميزانية مقترحة: 6 في الفصل.
-- لا تتجاوز ثلاث ومضات في أي ثانية مهما كان السبب، وتجنب الأحمر المشبع بملء الشاشة. ابدأ بدرجة `#8A2A33` فوق ربع الكادر بدل `#B3001B` فوق كله.
-- اربط كل واحدة بغرض محدد في الغرفة يخص الذكرى المكبوتة. من عاد إلى الغرض وجد معنى.
-- وفّر في الإعدادات «تخفيف الومضات» يستبدلها بتلاشٍ لوني خافت مدته 400 ملّي ثانية، واعرضه قبل أول تشغيل.
+### 3. Dead vs alive
+- **Dead:** a screaming face fills the screen with a loud sound every three minutes, under a stock RGB glitch. The player turns the volume down and waits for the timer.
+- **Alive:** the hero passes the closed door of a child's room. For five frames the door is open and the light inside is yellow, without a sound. The player goes back and finds it closed, the handle still shaking.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** وجه صارخ يملأ الشاشة مع صوت مرتفع كل ثلاث دقائق، فوقه تشويش RGB جاهز. اللاعب يخفض الصوت وينتظر المؤقت.
-- **حيّ ✅ (ذائقة بشرية):** يمر البطل بباب غرفة طفل مغلق. لخمسة إطارات يكون الباب مفتوحاً والضوء الداخلي أصفر، بلا صوت. يرجع اللاعب فيجده مغلقاً، ومقبضه ما زال يهتز.
+### 4. In real games
+- *Signalis*: [Hannan's article](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) describes the false ending, where multiple images flash over a gray version of Elster, and also criticizes how close it sits to a famous shot from the anime *Evangelion*. The technique is strong, and a literal borrowing pulls anyone who recognizes it out of the moment.
+- *Alan Wake 2*: director Kyle Rowley says in [a GameDaily interview](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/) that they tried to vary visual and audio scares and keep them to a minimum, because players become desensitized. [Designooor](https://designooor.com/alan-wake-2/) picks out the camera flash that goes off like an accusation and leaves a bruise in the afterimage.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Signalis:** يصف [مقال Hannan](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) مشهد النهاية الخادعة حيث تومض صور متعددة فوق نسخة رمادية من إلستر، وينتقد في الوقت نفسه قربه الشديد من لقطة شهيرة في أنمي Evangelion. التقنية قوية، والاقتباس الحرفي يخرج العارف من اللحظة.
-- **Alan Wake 2:** يقول المخرج كايل رولي في [حوار GameDaily](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/) إنهم حاولوا التنويع بين الفزع المرئي والمسموع وإبقاءه عند حده الأدنى، لأن اللاعبين يتبلدون. ويرصد [Designooor](https://designooor.com/alan-wake-2/) ومضة التصوير التي تنفجر كاتهام ثم تترك كدمة في الصورة اللاحقة على العين.
+### 5. In production
+Put a full-screen `ColorRect` in a high `CanvasLayer` with a shader material whose `strength` parameter starts at zero. Fire it with `Tween.tween_property(rect.material, "shader_parameter/strength", 1.0, 0.0)` and return it after 0.08 seconds. Route every flash through one function, `request_flash(id)`, that checks three things: the player's setting, the time of the last flash, and whether the object is in camera view. The reduce option then covers even a flash someone wrote into a side scene.
 
-### 5. تطبيقها في الإنتاج
-ضع `ColorRect` كاملاً في `CanvasLayer` عالية ومادته Shader بمعامل `strength` يبدأ من صفر، وشغّله بـ `Tween.tween_property(rect.material, "shader_parameter/strength", 1.0, 0.0)` ثم أعده بعد 0.08 ثانية. مرّر كل الومضات عبر دالة واحدة `request_flash(id)` تفحص ثلاثة أمور: خيار اللاعب، زمن آخر ومضة، وهل الغرض داخل الكاميرا. دالة واحدة تعني أن زر التخفيف يعمل فعلاً على كل شيء، ولا تفلت منه ومضة كتبها أحد في مشهد جانبي.
+### 6. Limits
+The trick breaks once the player can predict it. A flash at every door teaches them to close their eyes at doors. It also breaks in compressed video streams, where five saturated frames turn into ugly blocks, so test the scene on a medium-quality recording before approving it.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تنكسر الحيلة عندما يستطيع اللاعب توقعها. الومضة عند كل باب تجعله يغلق عينيه عند الأبواب. وتنكسر أيضاً في بث الفيديو المضغوط، حيث تتحول خمسة إطارات مشبعة إلى مربعات قبيحة، فجرّب المشهد على تسجيل بجودة متوسطة قبل اعتماده.
+### 7. Taste test
+> **Ask:** After a single flash, do two players disagree about what they saw and agree about where it was?
+>
+> **Reject if:** any flash bypasses the reduce option, a sequence exceeds three per second, or a loud sound is attached to one.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد ومضة واحدة، هل يختلف لاعبان في وصف ما رأياه، ويتفقان على مكانه؟
-> **شرط الرفض:** وجود أي ومضة لا تمر بخيار التخفيف، أو تسلسل يتجاوز ثلاثاً في الثانية، أو صوت مرتفع ملتصق بها.
+## 11. Make the player hold the gauge
 
----
+**Use when:** you are turning a counter or menu into a device the hero holds (watch, radio, old screen).
 
-## 11. [الواجهات] الواجهة المندمجة عضوياً في عالم اللعبة (Diegetic Analog & Tactical UI)
+### 1. Human core
+A soldier's pocket watch sometimes lies, stops if nobody winds it, and has to be taken out to be read. Information held in the hand costs two seconds of looking down while the corridor stays open ahead, and the fear lives in those two seconds. A floating menu gives the same information for free.
 
-### 1. الجوهر البشري
-الساعة في جيب جندي تكذب أحياناً، وتتوقف إذا نُسي ملؤها، ولا بد من إخراجها ليقرأها. شريط الوقت في زاوية الشاشة لا يفعل شيئاً من هذا. عندما تصبح المعلومة شيئاً تحمله اليد، يدفع اللاعب ثمن معرفتها: ثانيتان من النظر إلى الأسفل بينما الممر مفتوح أمامه. هاتان الثانيتان هما الرعب. والقائمة العائمة تهديه المعلومة مجاناً، وتذكّره بأن أحداً صمّم له الأمر ليكون مريحاً.
+### 2. In practice
+- Choose a year, a technology, and a country before drawing any icon. List five devices that existed in that year and divide the interface functions among them.
+- Give every device a measured cost. Start at 0.4 seconds to take out and 0.3 to put away, with walking slowed to half during both. Do not freeze the world.
+- Give each device one deliberate flaw: a hand that runs slow, a screen that needs a second to warm up, a radio that picks up a station that should not be running.
+- Phosphor green `#9FE8B0` on `#0C1410` gives about 13:1, and amber `#FFB454` about 10.6:1. Keep scan lines over text at 15% opacity or less.
 
-### 2. التنفيذ العملي
-- اختر سنة وتقنية وبلداً قبل رسم أي أيقونة. اكتب خمسة أجهزة وُجدت فعلاً في تلك السنة، ووزّع عليها وظائف الواجهة.
-- لكل جهاز كلفة استعمال محسوبة: ابدأ بـ 0.4 ثانية للإخراج و0.3 للإعادة، مع إبطاء المشي إلى النصف خلالها. لا تجمّد العالم.
-- عيب واحد مقصود في كل جهاز: عقرب يتأخر، شاشة تحتاج ثانية لتسخن، راديو يلتقط محطة لا يجب أن تعمل.
-- شاشة فوسفورية خضراء `#9FE8B0` على `#0C1410` تعطي نحو 13:1، والكهرمانية `#FFB454` نحو 10.6:1. ضع خطوط المسح بشفافية لا تتجاوز 15% فوق النص.
+### 3. Dead vs alive
+- **Dead:** an "old screen" frame drawn around a modern menu with rounded buttons and soft shadows, and the game pauses completely when it opens. The device is wallpaper.
+- **Alive:** the hero lifts a field radio to hear instructions. The flashlight in the other hand drops toward the floor, and all they can see is their boots and the doorsill. Halfway through the message, a shadow moves on the sill.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** إطار «شاشة قديمة» مرسوم حول قائمة حديثة بأزرار مستديرة وظلال ناعمة، واللعبة تتوقف كلياً حين تفتحها. الجهاز صورة خلفية فقط.
-- **حيّ ✅ (ذائقة بشرية):** يخرج البطل راديو ميدانياً ليسمع التعليمات. يده الثانية مشغولة، فالمصباح مُنزَل نحو الأرض، وكل ما يراه حذاؤه وعتبة الباب. في منتصف الرسالة يتحرك ظل على العتبة.
+### 4. In real games
+- *Amnesia: The Bunker*: creative lead Fredrik Olsson recounts in [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/) how the team found the dynamo flashlight, felt at once that it was the First World War, and built around it. One period tool combined light, effort, and noise in something you work by hand.
+- *FAITH: The Unholy Trinity*: Airdorf used abandoned speech software for the game's voices and explains in [Game Developer](https://www.gamedeveloper.com/design/faith-the-unholy-trinity) that it sounds just human enough to be disturbing.
+- *Signalis* (from play): tuning frequencies on the radio module solves puzzles and affects some enemies, so the menu is both a tool and an organ in the heroine's mechanical body.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Amnesia: The Bunker:** يروي القائد الإبداعي فريدريك أولسون في [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/) لحظة اكتشافهم مصباح الدينامو، فقالوا «هذا هو، إنها الحرب العالمية الأولى»، وبنوا حوله. أداة من زمنها جمعت الضوء والجهد والضجيج في شيء واحد تشغّله بيدك.
-- **FAITH: The Unholy Trinity:** استعمل أيردورف برامج نطق مهجورة لأصوات اللعبة، ويشرح في [Game Developer](https://www.gamedeveloper.com/design/faith-the-unholy-trinity) أن صوتها بشري بالقدر الذي يكفي ليكون مقلقاً. زمن الآلة صار جزءاً من الواجهة السمعية.
-- **Signalis (ملاحظة من اللعب):** ضبط الترددات على وحدة الراديو يحل ألغازاً ويؤثر في بعض الأعداء، فالقائمة هنا أداة وعضو في جسم البطلة الآلي.
+### 5. In production
+Build the screen content as a normal `Control` interface inside a `SubViewport`, then pass its `ViewportTexture` to the material on the 3D device. Update the `SubViewport` only when needed. In 2D, a `Sprite2D` for the hand with an attached `Label`, moved by a `Tween`, is enough. Prototype on paper first: cut the device out, hold it, and try to read three numbers from it while walking.
 
-### 5. تطبيقها في الإنتاج
-ارسم محتوى الشاشة كواجهة `Control` عادية داخل `SubViewport`، ثم مرر `ViewportTexture` الناتجة إلى مادة سطح الجهاز ثلاثي الأبعاد. حدّث `SubViewport` عند الحاجة فقط لتوفير الأداء. في 2D يكفي `Sprite2D` لليد مع `Label` ملتصقة بها ومتحركة بـ `Tween`. جرّب نموذجاً ورقياً أولاً: قص الجهاز من ورق وامسكه وحاول قراءة ثلاثة أرقام منه وأنت تمشي.
+### 6. Limits
+A physical device becomes a punishment if the player needs it forty times an hour. Ammo, and the map during a chase, need a shorter route. Someone on a distant or handheld screen will not read a watch hand thirty pixels long, so add a zoom option and a spoken or plain-text option that gives the same value.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الجهاز المادي يصبح عقاباً إذا احتاجه اللاعب أربعين مرة في الساعة. الذخيرة والخريطة في المطاردة تحتاجان طريقاً أقصر. ومن يلعب على شاشة بعيدة أو محمولة لن يقرأ عقرب ساعة طوله ثلاثون بكسلاً، فأضف خيار تكبير وخيار نطق أو نص مباشر يعرض القيمة نفسها.
+### 7. Taste test
+> **Ask:** Remove everything on screen that the hero cannot touch. Does the player still know how much fuel and time are left?
+>
+> **Reject if:** the device did not exist in the story's period, or a physical-looking interface stops the world whenever it opens.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** احذف كل ما في الشاشة ولا يستطيع البطل لمسه. هل ما زال اللاعب يعرف كم بقي من الوقود والوقت؟
-> **شرط الرفض:** جهاز لم يوجد في زمن القصة، أو واجهة مادية الشكل توقف العالم كلما فُتحت.
+## 12. Show wounds through gait and heartbeat
 
----
+**Use when:** you are replacing the health bar with gait, pulse, and the screen edges.
 
-## 12. [الواجهات] قراءة الحالة الصحية دون شريط حياة كرتوني (Non-Intrusive Health & Vulnerability Telemetry)
+### 1. Human core
+Ask an injured person how much health they have left and they will not say 37%. They will say their leg won't hold and they hear their heart in their ears. A number turns the wound into arithmetic. Reading their own walk and breath leaves the player unsure whether they can take one more hit, and that doubt should last the whole game.
 
-### 1. الجوهر البشري
-اسأل شخصاً مصاباً كم بقي من صحته، ولن يقول 37%. سيقول إن رجله لا تحمله، وإنه يسمع قلبه في أذنيه. الرقم يحوّل الجرح إلى حساب، فيقف اللاعب أمام الوحش ويجمع ويطرح. وحين يضطر إلى تقدير حالته من مشيته وتنفسه يدخل الشك: هل أتحمل ضربة أخرى؟ هذا السؤال بلا جواب مضمون هو ما نريد إبقاءه حياً طوال اللعبة.
+### 2. In practice
+- Use only four states: healthy, hurting, in danger, on the edge. More than that cannot be read without numbers.
+- Give each state two signals from two different senses. Suggestion for the third: a stumbling walk 15% slower and a heartbeat at 120 beats per minute, with loud sounds choked by a filter starting at 3500 Hz.
+- Darken no more than 20% of the screen area, at the edges, and never touch the middle third.
+- Make the state clear within two seconds of looking, even with the sound off. If the walk is not enough, add a hand on the hip.
 
-### 2. التنفيذ العملي
-- قسّم الحالة إلى أربع درجات فقط: سليم، متألم، خطر، على الحافة. أكثر من ذلك لا يُقرأ بلا أرقام.
-- لكل درجة إشارتان من حاستين مختلفتين. مقترح للدرجة الثالثة: مشية متعثرة أبطأ بـ 15%، ونبض عند 120 ضربة في الدقيقة، مع خنق الأصوات العالية بمرشح يبدأ من 3500 هرتز.
-- لا تعتم أكثر من 20% من مساحة الشاشة عند الأطراف، ولا تلمس الثلث الأوسط أبداً.
-- حالة البطل يجب أن تُفهم خلال ثانيتين من النظر، حتى والصوت مطفأ. إذا لم تكفِ المشية فأضف يداً على الخاصرة.
+### 3. Dead vs alive
+- **Dead:** a shiny red bar at the top left with a beating heart icon, and every hit fills the frame with stock blood splatter that hides the door the player is running for.
+- **Alive:** after the second hit, the hero leans on the wall whenever they stop, and leaves a palm print. The player comes back down the same corridor and sees five prints, each lower than the one before.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شريط أحمر لامع أعلى اليسار، وفوقه رسم قلب ينبض، ومع كل ضربة يمتلئ الكادر ببقع دم جاهزة تحجب الباب الذي يحاول اللاعب الهرب منه.
-- **حيّ ✅ (ذائقة بشرية):** بعد الضربة الثانية يستند البطل إلى الجدار كلما وقف. على الجدار أثر كف. يعود اللاعب من الممر نفسه فيرى خمس كفوف، كل واحدة أخفض من التي قبلها.
+### 4. In real games
+- *Amnesia: The Bunker*, the armed blind man: Olsson explains in [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/) that wearing the gas mask narrows vision and muffles hearing, so the man is harder to track, but it hides the phantoms the gas causes. The body's state arrives through sight and hearing alone.
+- *Alan Wake 2*: Kyle Rowley describes in [GameDaily](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/) wanting the player on the edge of death most of the time without dying, because replaying a scene makes the surprise predictable. That only works if players can tell they are on the edge.
+- *SOMA* (from play): you heal by putting your hand into a living growth on the wall. Injury shows in disturbed vision and heavy movement, with no number.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Amnesia: The Bunker، مشهد الأعمى المسلّح:** يشرح أولسون في [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/) أن ارتداء قناع الغاز يضيّق الرؤية ويكتم السمع فيصعب تتبع الرجل، لكنه يخفي الأطياف التي يسببها الغاز. حالة الجسم تُنقل عبر ما تراه وتسمعه، بلا مؤشر يشرحها.
-- **Alan Wake 2:** يقول كايل رولي في [GameDaily](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/) إنه يريد اللاعب على حافة الموت معظم الوقت دون أن يموت فعلاً، لأن إعادة المشهد تجعل المفاجئ متوقعاً. هذا الهدف يحتاج قراءة حالة دقيقة، حتى يعرف اللاعب أنه على الحافة.
-- **SOMA (ملاحظة من اللعب):** الشفاء بإدخال اليد في نموٍّ حيّ على الجدار، والإصابة تظهر في اضطراب الرؤية وثقل الحركة، ولا يوجد رقم.
+### 5. In production
+Write one variable, `wound_state`, from 0 to 3, and let every system listen for its change signal. The `AnimationTree` swaps the walk, the heartbeat player changes `pitch_scale`, and an `AudioEffectLowPassFilter` on the world bus lowers `cutoff_hz` with a 0.6-second `Tween`. Add controller vibration through `Input.start_joy_vibration()` on each beat, with an off switch. The wall print is one `Decal` placed on contact, capped at thirty per scene.
 
-### 5. تطبيقها في الإنتاج
-اكتب متغيراً واحداً `wound_state` من 0 إلى 3 ودع كل نظام يستمع لإشارة تغيّره: شجرة التحريك (`AnimationTree`) تبدل المشية، ومشغل النبض يغيّر `pitch_scale`، ومرشح `AudioEffectLowPassFilter` على ناقل العالم يخفض `cutoff_hz` بـ `Tween` مدته 0.6 ثانية. أضف اهتزاز ذراع التحكم عبر `Input.start_joy_vibration()` مع كل ضربة قلب، وزر إطفاء له. الأثر على الجدار `Decal` واحد يوضع عند لمس السطح، بحد أقصى ثلاثين أثراً في المشهد.
+### 6. Limits
+This fails in fast combat, where a player hit every four seconds needs an immediate answer. For players who cannot hear the pulse or tell the walks apart, offer a "Describe condition" option that shows a written word when the bag opens. Worst is a loud heartbeat that never stops: after ten minutes of it, the player takes the headphones off.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تفشل هذه القراءة حين يكون القتال سريعاً ومتكرراً، فاللاعب الذي يتلقى ضربة كل أربع ثوانٍ يحتاج جواباً فورياً. وتظلم من لا يسمع النبض أو لا يميز اختلاف المشية، لذلك وفّر خيار «وصف الحالة» بكلمة مكتوبة عند فتح الحقيبة. الأخطر نبض عالٍ لا يتوقف: بعد عشر دقائق في حالة حرجة يخلع اللاعب سماعته.
+### 7. Taste test
+> **Ask:** Show four silent three-second clips of the hero walking. Can a new person order them from healthy to worst without a mistake?
+>
+> **Reject if:** the injury effect hides a door, an enemy, or the player's footing in any shot.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** اعرض أربعة مقاطع صامتة من ثلاث ثوانٍ للبطل وهو يمشي. هل يرتبها شخص جديد من السليم إلى الأسوأ بلا خطأ؟
-> **شرط الرفض:** إذا حجب مؤشر الإصابة باباً أو عدواً أو موضع القدم في أي لقطة.
+## 13. Draw the inventory as a cramped space
 
----
+**Use when:** you are drawing the inventory screen and setting grid density and selection color.
 
-## 13. [الواجهات] شاشة الحقيبة كمساحة توتر بصري لا مخزن مريح (Claustrophobic Inventory Grid Visual Design)
+### 1. Human core
+A suitcase on a bed, and someone sitting on it to close the zipper. Anyone who has traveled knows the negotiation over what to leave behind. The inventory screen in survival horror is those few seconds, and the eye should feel the squeeze before it counts the slots. An elegant grid with wide gaps and floating icons says there is plenty of room.
 
-### 1. الجوهر البشري
-حقيبة سفر على سرير، وشخص يجلس فوقها ليغلق السحاب. كل من سافر يعرف هذا التفاوض: ماذا أترك؟ شاشة الحقيبة في رعب البقاء هي هذه الثواني، والعين يجب أن تشعر بالضيق قبل أن تقرأ عدد الخانات. القواعد قد تكون محكمة، لكن شبكة أنيقة بمسافات واسعة وأيقونات تطفو في هواء كثير تقول للاعب: لا مشكلة، يوجد متسع.
+### 2. In practice
+- Fill 70–80% of the screen with the grid, and let each item nearly touch its slot's edges (margin 4% at most). Air around the icon cancels the crowding.
+- Slot borders `#8E9299` on `#1A1B1E` give 5.5:1, so the bars stay visible. Do not use crimson `#C4121E` for the selection border (only 2.8:1). Try `#FF6B6B` at 6.2:1.
+- Give full slots more visual weight than empty ones: an inner shadow and a color one step darker. One glance should give the count.
+- When an item is refused for lack of space, shift the whole grid 2–3 pixels with a sound of straining cloth, and let the item hang for half a second before it falls.
 
-### 2. التنفيذ العملي
-- املأ 70–80% من الشاشة بالشبكة، واجعل الغرض يلامس حواف خانته بهامش لا يزيد على 4%. الهواء حول الأيقونة يلغي الإحساس بالزحام.
-- حدود الخانات `#8E9299` فوق `#1A1B1E` تعطي 5.5:1، فتبقى القضبان مرئية. لا تستعمل القرمزي `#C4121E` لحد الاختيار هنا، لأن تباينه 2.8:1 فقط. جرّب `#FF6B6B` بـ 6.2:1.
-- اعرض الخانات الممتلئة بوزن بصري أثقل من الفارغة: ظل داخلي، ولون أغمق بدرجة. النظرة الواحدة يجب أن تكفي للعد.
-- عند رفض غرض لضيق المكان، حرّك الشبكة كلها 2–3 بكسلات مع صوت قماش مشدود، واترك الغرض معلقاً لنصف ثانية قبل سقوطه.
+### 3. Dead vs alive
+- **Dead:** a frosted glass window with 24 rounded slots and a "Your bag is full!" dialog with a green OK button.
+- **Alive:** six slots fill the frame like morgue drawers. Five are taken, and the sixth holds a key whose lock the player has not found in an hour. Holding a box of ammo, they move the cursor between key and bandage several times before deciding.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نافذة زجاجية ضبابية فيها 24 خانة مستديرة الزوايا، ومعها رسالة «الحقيبة ممتلئة!» في مربع حوار وزر موافق أخضر.
-- **حيّ ✅ (ذائقة بشرية):** ست خانات تملأ الكادر كأبواب خزائن مشرحة. خمس مشغولة، والسادسة فيها مفتاح لم يعرف اللاعب قفله منذ ساعة. يمسك علبة ذخيرة في يده، والمؤشر يتنقل بين المفتاح والضماد مرات قبل أن يقرر.
+### 4. In real games
+- *Signalis*: [a Game Studies paper](https://gamestudies.org/2502/articles/kalmanlehto/) describes its play as tied to a hostile environment, scarce resources, and repeated tactical decisions. From play: only six slots, drawn as coldly as a military operating system, make every item a question about another item.
+- *Crow Country*: Adam Vian says in [Patch](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country) that the player should worry about running out of resources without actually running out and getting stuck. Worry is this screen's goal. Total depletion is a balance error.
+- *Little Nightmares*: the team considered an inventory and quickly dropped it, Dave Mervik says in [Game Developer](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-), because it complicated a tactile core built on grabbing things. Ask first whether your game needs this screen.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Signalis:** تصف [دراسة Game Studies](https://gamestudies.org/2502/articles/kalmanlehto/) أسلوب اللعب فيها بأنه مرتبط ببيئة عدائية وشح في الموارد، وبقرارات تكتيكية متكررة. ومن اللعب: ست خانات فقط، مرسومة ببرودة نظام تشغيل عسكري، تجعل كل غرض سؤالاً عن غرض آخر.
-- **Crow Country:** يقول آدم فيان في [Patch](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country) إن المطلوب أن يقلق اللاعب من نفاد موارده دون أن تنفد فعلاً، حتى لا يعلق. فالقلق هدف شاشتك، والعجز الكامل خطأ توازن.
-- **Little Nightmares:** فكّر الفريق في نظام حقيبة ثم أسقطه بسرعة، كما يذكر ديف ميرفيك في [Game Developer](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-)، لأنه يعقّد جوهراً لمسياً يقوم على الإمساك بالأشياء. السؤال الأول إذن: هل تحتاج لعبتك هذه الشاشة أصلاً؟
+### 5. In production
+Use a `GridContainer` inside a `PanelContainer`, reduce `h_separation` and `v_separation` to 2, and draw slots with a `StyleBoxFlat` whose corners are zero. Render icons from the game's own models with a single side light, so the weapon looks heavy. Keep colors and borders in one `Theme`. For the refusal shake, move the container's `position` with a `Tween` and return it, with an option to turn shaking off.
 
-### 5. تطبيقها في الإنتاج
-استعمل `GridContainer` داخل `PanelContainer`، وقلّل `h_separation` و`v_separation` إلى 2، وارسم الخانة بـ `StyleBoxFlat` زواياه صفر. اجعل الأيقونات صوراً ملتقطة من نماذج اللعبة نفسها بإضاءة جانبية واحدة، حتى يبدو السلاح ثقيلاً. اللون والحدود في `Theme` واحد. ولمّا يهتز الرفض، حرّك `position` للحاوية بـ `Tween` ثم أعدها، ووفّر إيقاف الاهتزاز.
+### 6. Limits
+Visual tightness plus many steps makes players hate the interface. If discarding an item takes four presses, they are tense about you instead of the place. It also fails when the storage box is always one room away: the screen is suffocating and the decision weighs nothing.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الضيق البصري مع خطوات كثيرة يصنع كرهاً للواجهة. إذا احتاج التخلص من غرض إلى أربع ضغطات فاللاعب يتوتر منك، ولا يتوتر من المكان. ويفشل كذلك حين يكون الصندوق الآمن على بعد غرفة واحدة دائماً: الشاشة خانقة والقرار بلا وزن.
+### 7. Taste test
+> **Ask:** Look at a screenshot for one second. Do you know how many slots are left, and does it feel as if nothing more will fit?
+>
+> **Reject if:** the empty space around icons is larger than the icons, or the selection border cannot be seen on a dim screen.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** انظر إلى لقطة الشاشة ثانية واحدة. هل عرفت كم خانة بقيت، وشعرت أن المكان لا يسع المزيد؟
-> **شرط الرفض:** مساحة فارغة حول الأيقونات أكبر من الأيقونات نفسها، أو حد اختيار لا يُرى على شاشة منخفضة السطوع.
+## 14. Guide with light instead of waypoints
 
----
+**Use when:** players get lost in a level and someone suggests an arrow or a distance marker.
 
-## 14. [الواجهات] التوجيه البصري والضوئي بدلاً من علامات المهام (Zero-Waypoints Guidance Through Framing & Sightlines)
+### 1. Human core
+Float an arrow over a door and the player watches it all the way and never sees the walls. Fear needs someone who is looking. Without the arrow, they read the place as a lost person would: where the light is, which door is open, where the air comes from. That reading lets doubt in, because a place that leads you may have a reason.
 
-### 1. الجوهر البشري
-ضع سهماً عائماً فوق باب، وسيمشي اللاعب إليه وعينه على السهم. اسأله بعدها ماذا كان على الجدران، ولن يعرف. الخوف يحتاج شخصاً ينظر. حين يختفي السهم يبدأ في قراءة المكان كما يقرؤه تائه حقيقي: أين الضوء، أي باب مفتوح، من أين يأتي الهواء. وكل قراءة من هذه تفتح ثغرة يدخل منها الشك، لأن المكان الذي يقودك قد يكون له غرض من قيادتك.
+### 2. In practice
+- At every entrance, check what the eye sees first. It must be the goal or the way to it. Test by blurring the shot heavily and finding the brightest spot.
+- Build each stop like a small stage: a quiet background, floor lines or pipes that point, and one light about twice as strong as its surroundings.
+- After the dramatic lighting, do a second, gentle pass whose only job is to connect the stops, with weak lights that show on the floor while their source goes unnoticed.
+- Place a confirmation every 20–30 seconds of walking: a generator getting louder, a sign, a door of a kind they have already passed. If a tester is lost for more than 90 seconds, change the place and do not add an arrow.
 
-### 2. التنفيذ العملي
-- اسأل عند كل مدخل: ما الشيء الأول الذي تراه العين؟ يجب أن يكون الهدف أو طريقه. جرّب ذلك بتغبيش اللقطة بقوة والنظر إلى أفتح بقعة.
-- ابنِ كل محطة كمسرح صغير: خلفية هادئة، خطوط أرضية أو أنابيب تشير، وضوء واحد أقوى مما حوله بمرتين تقريباً.
-- بعد الإضاءة الدرامية نفّذ جولة ثانية خفيفة هدفها ربط المحطات فقط، بأضواء ضعيفة يُرى أثرها على الأرض ولا يُنتبه إلى مصدرها.
-- ضع نقطة تأكيد كل 20–30 ثانية من المشي: صوت مولد يقرب، لافتة، باب من النوع الذي مررت به. وإذا تاه لاعب الاختبار أكثر من 90 ثانية فعدّل المكان، ولا تضف سهماً.
+### 3. Dead vs alive
+- **Dead:** a yellow circle over the door marked "34 m," visible through walls. The player runs in a straight line through three rooms that took a month to design.
+- **Alive:** a dark reception hall. The waiting chairs are all pushed in one direction, as if everyone had stood up at once. At that end hangs a green exit sign, half burned out. The player walks to it to find out what they saw.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** دائرة صفراء فوق الباب، مكتوب عليها «34م»، تظهر من خلف الجدران. اللاعب يركض في خط مستقيم عبر ثلاث غرف صُممت في شهر.
-- **حيّ ✅ (ذائقة بشرية):** قاعة استقبال معتمة. كراسي الانتظار كلها مدفوعة نحو اتجاه واحد، وكأن الجميع قام مرة واحدة. في آخر ذلك الاتجاه لوحة مخرج خضراء نصفها محترق. اللاعب يمشي إليها لأنه يريد أن يعرف ماذا رأوا.
+### 4. In real games
+- *SOMA*: Thomas Grip writes in [the game's design pillars](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/) that a game constantly flashing objectives and arrows keeps the player from engaging with the world on a deeper level, and that some effort in making progress forces them to map the place in their mind.
+- *Little Nightmares VR*: having lost control of the camera, the Iconik team designed points of interest as small stages, then added a second lighting pass that quietly connects them, as it explains on [80.lv](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design).
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **SOMA:** يكتب توماس غريب في [ركائز تصميم اللعبة](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/) أن لعبة تومض بالأهداف والأسهم باستمرار تمنع اللاعب من التعامل مع العالم على مستوى أعمق، وأن بعض الجهد في التقدم يجبره على رسم المكان في ذهنه.
-- **Little Nightmares VR:** فقد فريق Iconik السيطرة على الكاميرا، فصمم نقاط الاهتمام كمسارح صغيرة، ثم أضاف تمريرة إضاءة ثانية تربطها بهدوء، كما يشرح في [80.lv](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design).
+### 5. In production
+Log each tester's position every half second to a file and draw the paths over the level map. Dense knots show where people got lost. To review composition in the editor, place a fixed `Camera3D` at each entrance, named like `entry_view_01`, and capture a picture from it after every lighting change. Offer optional help inside the world: a button that makes the hero glance in the right direction.
 
-### 5. تطبيقها في الإنتاج
-سجّل مسار كل لاعب اختبار كنقاط موقع كل نصف ثانية في ملف، وارسمها فوق خريطة المرحلة. العقد الكثيفة تكشف مكان الضياع أسرع من أي استبيان. لمراجعة التركيب داخل المحرر أضف `Camera3D` ثابتة عند كل مدخل باسم `entry_view_01`، والتقط منها صورة بعد كل تعديل إضاءة. وفّر مساعدة اختيارية داخل العالم: ضغط زر يجعل البطل يلتفت برأسه لحظة نحو الاتجاه الصحيح.
+### 6. Limits
+On maps the player revisits, the light that led them the first time lies the second time if it has not changed. Update the scene after every objective: a lamp goes off, a curtain opens. With five equally strong light sources, the player chooses at random and thinks it was a decision.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-في الخرائط التي تعود إليها مرات، الضوء الذي قادك أول مرة يكذب عليك في الثانية إذا لم يتغير. حدّث المشهد بعد كل هدف: يُطفأ مصباح ويُفتح ستار. وتفشل الفكرة تماماً إذا كان هناك خمسة مصادر ضوء متساوية القوة، فاللاعب عندئذ أمام اختيار عشوائي ويظن أنه قرار.
+### 7. Taste test
+> **Ask:** Pause at the entrance of each main room and blur the image. Does the brightest spot or clearest line lead to the required route?
+>
+> **Reject if:** in any room on the main path, three of five players cannot pick the exit within a minute and a half without help.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** أوقف اللعبة عند مدخل كل غرفة رئيسية وغبّش الصورة. هل أفتح بقعة أو أوضح خط يؤدي إلى الطريق المطلوب؟
-> **شرط الرفض:** غرفة على المسار الأساسي لا يستطيع فيها ثلاثة من خمسة لاعبين اختيار المخرج خلال دقيقة ونصف بلا مساعدة.
+## 15. Let the hero write on the map
 
----
+**Use when:** you are designing the map, its locked-door marks, and the hero's comments on it.
 
-## 15. [الواجهات] الخريطة المرسومة باليد والتعليقات الحية (Annotated Physical Map as Narrative Companion)
+### 1. Human core
+"Locked from inside." Three hurried words beside a door on a paper map. Someone stood at that door and heard something behind it. Hours later the player opens the map and reads their own day: here I ran, here I forgot the bandage. In psychological horror, that hand can start writing things that did not happen.
 
-### 1. الجوهر البشري
-«مقفول من جوّا.» ثلاث كلمات بخط مستعجل بجانب باب على خريطة ورقية. الخريطة النظيفة تعرف كل شيء ولا تشعر بشيء، أما هذه فقد كتبها شخص وقف أمام الباب وسمع شيئاً خلفه. حين يفتحها اللاعب بعد ساعات يقرأ يومه هو: هنا هربت، وهنا نسيت الضماد. وفي الرعب النفسي تصير أخطر من ذلك، لأن اليد التي تكتب قد تبدأ في كتابة أشياء لم تحدث.
+### 2. In practice
+- Use only five fixed marks: a zigzag for a locked door, a circle for a puzzle, an arrow for a one-way passage, a question mark for a sound, a strike-through for what is finished.
+- Draw each mark in front of the player the first time, with 0.6 seconds of pen movement and a scratching sound, then keep it silent.
+- Add one written comment per area, four words at most, in the character's voice: "Smells like gas." "Don't come back here."
+- Change the handwriting with their state: slanted and controlled in chapter one, pressed and broken in the last. Alter three properties at most: slant, pressure, letter size.
+- Ink `#1B1A17` on dark paper `#A8946F` gives 5.9:1, enough for lettering of at least 24 pixels at 1080p.
 
-### 2. التنفيذ العملي
-- خمس علامات فقط، وثابتة: خط متعرج لباب مقفل، دائرة للغز، سهم لممر باتجاه واحد، علامة استفهام لصوت، وشطب لما انتهى.
-- تُرسم العلامة أمام اللاعب أول مرة: 0.6 ثانية حركة قلم مع صوت احتكاك، ثم تبقى صامتة.
-- أضف تعليقاً مكتوباً لكل منطقة بحد أقصى أربع كلمات، بصوت الشخصية. مثال: «ريحة غاز» (*Smells like gas*)، «لا ترجع هنا» (*Don't come back here*).
-- غيّر الخط مع الحالة: مائل ومنضبط في الفصل الأول، ضاغط ومتقطع في الأخير. عدّل ثلاث خصائص لا أكثر: الميل والضغط وحجم الحرف.
-- الحبر `#1B1A17` على ورق داكن `#A8946F` يعطي 5.9:1، وهو كافٍ بخط لا يقل عن 24 بكسلاً في دقة 1080p.
+### 3. Dead vs alive
+- **Dead:** a round minimap that turns with the player and shows enemies as red dots, under an old-paper texture.
+- **Alive:** a folded sheet with a coffee stain over half the second floor. The hero has written, "Stairs here, I think." In chapter four, beside a room the player has not entered yet, is "Opened it. Closed it." in the hero's handwriting.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** خريطة مصغرة دائرية تدور مع اللاعب، بنقاط حمراء للأعداء. وُضعت عليها خامة ورق قديم لتناسب الجو.
-- **حيّ ✅ (ذائقة بشرية):** ورقة مطوية فيها بقعة قهوة تغطي نصف الطابق الثاني. كتب البطل فوقها «الدرج هنا على ما أظن». في الفصل الرابع يجد اللاعب بجانب غرفة لم يدخلها بعد: «فتحتُه. أغلقتُه.» بخط البطل نفسه.
+### 4. In real games
+- *Crow Country*: Adam Vian says in [Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/) that the map separates puzzles you must solve from optional secrets, which respects the player's time without solving anything for them. Vian adds in [Patch](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country) that the puzzles exist to push the character back and forth between rooms, which makes a map that remembers necessary.
+- *Silent Hill 2* (from play): James marks the map in red pen at doors that will not open and at blocked roads. After a whole building of them, the town seems to refuse you one door at a time.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Crow Country:** يقول آدم فيان في [Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/) أن الخريطة تميّز بين الألغاز التي عليك حلها والأسرار الاختيارية. خدمة بسيطة تحترم وقت اللاعب، ولا تحل عنه شيئاً. ويضيف في [Patch](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country) أن الألغاز موجودة أصلاً لدفع الشخصية ذهاباً وإياباً بين الغرف، وهذا بالضبط ما يجعل خريطة تتذكر ضرورة.
-- **Silent Hill 2 (ملاحظة من اللعب):** يخط جيمس على الخريطة بقلم أحمر عند الأبواب التي لا تُفتح والطرق المسدودة. بعد مبنى كامل من الأبواب المشطوبة تشعر أن البلدة ترفضك باباً باباً.
+### 5. In production
+The map is a `TextureRect` holding the paper, with one node per mark on top, shown according to world state variables. Draw marks gradually by adding points to a `Line2D` in sequence, or by moving a mask over the image. Save an ID and a writing time for each mark, so you can later add one the player did not write. Use scanned real handwriting for the comments. Handwriting fonts repeat identical letters, and readers spot it at once (in Arabic, in alif and lam).
 
-### 5. تطبيقها في الإنتاج
-الخريطة `TextureRect` فيها الورقة، وفوقها عقدة لكل علامة تظهر حسب متغيرات حالة العالم. للرسم المتدرج استعمل `Line2D` وأضف نقاطه تباعاً، أو قناعاً يتحرك فوق الصورة. احفظ لكل علامة معرّفاً ووقت كتابتها، فتستطيع لاحقاً أن تضيف واحدة «لم يكتبها» اللاعب. اكتب التعليقات بخط يد حقيقي ممسوح ضوئياً، لأن الخطوط الحاسوبية التي تقلد اليد تكرر الحرف نفسه بشكل متطابق، والعين العربية تلتقط ذلك فوراً في الألف واللام.
+### 6. Limits
+Use the unreliable comment once or twice. If the map lies about navigation the player needs, they pay half an hour for a joke. Put the lies in psychological comments and keep door states always honest. Avoid piles of old marks: erase what is finished or fade it to 30% opacity.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التعليق غير الموثوق يستعمل مرة أو مرتين. إذا كذبت الخريطة في معلومة ملاحية يحتاجها التقدم فقد دفع اللاعب نصف ساعة ثمناً لنكتة. ضع الكذب في التعليقات النفسية، ودع حالة الأبواب صادقة دائماً. وتجنّب عشرات العلامات المتراكمة: امسح ما انتهى أو خففه إلى 30% شفافية.
+### 7. Taste test
+> **Ask:** Open a player's map after three hours. Can you tell from the marks alone where they went and where they were afraid?
+>
+> **Reject if:** two different players have identical maps after the same time, or any comment needs zooming to be read.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** افتح خريطة لاعب بعد ثلاث ساعات. هل تستطيع أن تحكي من علاماتها وحدها أين ذهب وأين خاف؟
-> **شرط الرفض:** إذا كانت خريطتا لاعبين مختلفين متطابقتين تماماً بعد نفس المدة، أو احتاج أي تعليق إلى تكبير الشاشة ليُقرأ.
+## 16. Choose fonts by who wrote the text
 
----
+**Use when:** you are choosing the game's Arabic and Latin fonts and the contrast of its reading text.
 
-## 16. [الواجهات] التايبوغرافي والخطوط كامتداد لنبرة الرعب (Atmosphere-Driven Horror Typography)
+### 1. Human core
+The most frightening paper in a government office is set in a very ordinary font. It says your request is denied and no appeal is possible. A font in psychological horror is the voice of whoever wrote the text: an institution that does not know your name, a machine, a person whose hand shakes. Letters dripping blood have no voice, because nobody in the story wrote them.
 
-### 1. الجوهر البشري
-أكثر ورقة مخيفة في مكتب حكومي مكتوبة بخط عادي جداً. لا شيء فيها يصرخ، والجملة تقول إن طلبك مرفوض وإن المراجعة غير ممكنة. الخط في الرعب النفسي هو صوت من كتب: مؤسسة لا تعرف اسمك، أو آلة، أو شخص يده ترتجف. والحروف التي تقطر دماً لا صوت لها، لأن أحداً في عالم القصة لم يكتبها. كل خط على الشاشة يجب أن يجيب عن سؤال واحد: من ضغط على هذا الحرف؟
+### 2. In practice
+- Three fonts at most: the institution's, the human's (hand or typewriter), and a neutral interface font. Beside each, write who in the story uses it.
+- Set reading text in `#E6E1D6` on `#121314`, at 14.3:1. Pure white on pure black makes a tiring halo in a dark room.
+- Arabic needs at least 26 pixels at 1080p and a line height of 1.5, because its dots and vowel marks take more room than Latin.
+- Never add letter spacing to Arabic. It breaks the joins between letters. For coldness, choose a geometric font such as IBM Plex Sans Arabic, or a monospaced one such as Kawkab Mono.
+- Distort titles only, one word at a time, for less than a second.
 
-### 2. التنفيذ العملي
-- ثلاثة خطوط كحد أقصى: خط المؤسسة، خط البشر (يد أو آلة كاتبة)، وخط الواجهة المحايد. اكتب بجانب كل واحد اسم كاتبه في القصة.
-- نص القراءة `#E6E1D6` على `#121314` بتباين 14.3:1. البياض الصافي على سواد صافٍ يصنع هالة متعبة في غرفة مظلمة.
-- الحد الأدنى للعربية 26 بكسلاً في دقة 1080p مع ارتفاع سطر 1.5، لأن النقاط والحركات تحتاج مساحة أكثر من اللاتيني.
-- لا تباعد بين حروف العربية (Letter Spacing)، فهو يكسر اتصال الكلمة. إذا أردت بروداً فاختر خطاً هندسياً مثل IBM Plex Sans Arabic، أو ثابت العرض مثل Kawkab Mono.
-- التشويه للعناوين وحدها، ولكلمة واحدة، ولأقل من ثانية.
+### 3. Dead vs alive
+- **Dead:** a title in an eroded "horror" font, with notes, menus, and subtitles set in it too. Small marks have vanished (in Arabic, the hamza), and the player guesses half the words in an important scene.
+- **Alive:** a white form in a cold geometric font: "Reason for absence: ______." Someone has filled it in with small handwriting: "I wasn't absent. I'm here." Below it, a red stamp: Accepted.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عنوان بخط «رعب» متآكل الحواف، والملاحظات والقوائم والترجمة كلها به. الهمزة ضاعت، واللاعب يخمّن نصف الكلمات في مشهد مهم.
-- **حيّ ✅ (ذائقة بشرية):** استمارة بيضاء بخط هندسي بارد: «سبب الغياب: ______». ملأها أحدهم بخط يد صغير: «ما غبت. أنا هنا.» (*I wasn't absent. I'm here.*) وتحتها ختم أحمر: مقبول.
+### 4. In real games
+- *Signalis*: [Hannan's article](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) points to the direct, almost clinical language of the forms and posters around the game, part of an authoritarianism planted in every detail of the world. Paper there is the face of the system.
+- *Alan Wake 2*: [GamesBeat](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/) describes a dirty New York whose walls carry detailed graffiti that sends messages to Wake. The lettering addresses one person, so the wall speaks.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Signalis:** يشير [مقال Hannan](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) إلى اللغة المباشرة، شبه السريرية، في الاستمارات والملصقات المنتشرة في اللعبة، ضمن سلطوية مغروسة في كل تفاصيل العالم. الورقة هناك هي وجه النظام.
-- **Alan Wake 2:** تصف [GamesBeat](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/) نيويورك قذرة تحمل جدرانها كتابات غرافيتي مفصّلة لإرسال رسائل إلى ويك. الخط يخاطب شخصاً بعينه، فيصير الجدار متكلماً.
+### 5. In production
+Define the three roles in a `Theme` as type variations of `Label`, and never set a font by hand in a scene. Add a complete Arabic font to the `fallbacks` list of every Latin font so empty boxes never appear. When revealing text letter by letter, set `visible_characters_behavior` to reveal after shaping. Otherwise Arabic letters change form on screen as each new one arrives. Before buying a font, test it with a line containing «ڤ لإ ئـ ـة ١٢٣» (a rare letter, a ligature with a mark, joined forms, and Arabic digits).
 
-### 5. تطبيقها في الإنتاج
-عرّف الأدوار الثلاثة في `Theme` بأنواع فرعية (Type Variations) لعقدة `Label`، ولا تضبط خطاً يدوياً في أي مشهد. أضف خطاً عربياً كاملاً في قائمة `fallbacks` لكل خط لاتيني حتى لا تظهر مربعات فارغة. وعند إظهار النص حرفاً حرفاً اضبط `visible_characters_behavior` على الإظهار بعد التشكيل، وإلا تبدلت أشكال الحروف العربية أمام اللاعب مع كل حرف جديد. اختبر كل خط بجملة فيها «ڤ لإ ئـ ـة ١٢٣» قبل شرائه.
+### 6. Limits
+Beautiful handwriting becomes an obstacle after the fifth line. If a document runs past forty words, show it in the reading font with the original behind it. A common trap is localizing a game with a typewriter font into Arabic with a default Naskh (book-style) font, which erases the institution's whole personality.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-خط اليد الجميل يصبح عائقاً بعد السطر الخامس. إذا زادت الوثيقة على أربعين كلمة فاعرضها بخط القراءة مع بقاء الأصل خلفها. ومن الفخاخ الشائعة ترجمة لعبة لاتينية بخط آلة كاتبة إلى عربية بخط نسخ افتراضي، فتضيع شخصية المؤسسة كلها في النسخة العربية.
+### 7. Taste test
+> **Ask:** Replace the content of three documents with random text. Can you still tell from the font alone which the institution wrote and which a person wrote?
+>
+> **Reject if:** reading text falls below 4.5:1, or a hamza or dot disappears on a 1080p screen at normal sitting distance.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** احذف محتوى ثلاث وثائق وضع مكانه نصاً عشوائياً. هل ما زلت تعرف من الخط وحده أيها كتبته المؤسسة وأيها كتبه إنسان؟
-> **شرط الرفض:** نص قراءة تباينه أقل من 4.5:1، أو همزة أو نقطة تختفي على شاشة 1080p من مسافة جلوس عادية.
+## 17. Let the menu lie, never the function
 
----
+**Use when:** you are writing a deliberate glitch in a menu, a button, or a save screen.
 
-## 17. [الواجهات] الواجهة غير الموثوقة التي تهلوس مع البطل (Unreliable & Glitching UI Elements)
+### 1. Human core
+The menu is where the player goes to breathe, because the monster cannot reach them there. Breaking that unwritten agreement once shakes them in a way no monster can. The same agreement protects their save, their settings, and their time, so breaking it carelessly costs real trust in the software, outside the story.
 
-### 1. الجوهر البشري
-القائمة هي المكان الذي يهرب إليه اللاعب. يضغط زر الإيقاف ليتنفس، فالوحش لا يصل إلى هناك. هذا الاتفاق قديم وغير مكتوب، وخرقه مرة واحدة يهز ما لا يهزه أي وحش: إذا كان زر «متابعة» قد تغيّر، فما الذي بقي في يدي؟ لكن الاتفاق نفسه يحمي حفظ اللاعب وإعداداته ووقته، ومن يعبث به بلا حساب يخسر ثقة حقيقية في البرنامج، خارج القصة.
+### 2. In practice
+- Two or three incidents in the whole game, each at a scripted moment of collapse in the story.
+- Change words before visuals. One altered word on a familiar button is stronger than a shattering screen. Example: "Quit" becomes "Still here?" the one time the menu opens, then changes back.
+- Keep a no-go zone for function: saving, settings, actually quitting, purchases, and accessibility options always work normally. If the quit button's label changes, what it does stays the same.
+- Do not imitate a real fault such as a blue screen or a "corrupted file" message. The player will close the game and file a report.
 
-### 2. التنفيذ العملي
-- حادثتان أو ثلاث في اللعبة كلها، وكل واحدة في لحظة انهيار مكتوبة في القصة.
-- غيّر الكلام قبل الشكل. كلمة واحدة تتبدل في زر معروف أقوى من شاشة تتكسر. مثال: «خروج» تصير «ما زلت هنا؟» (*Still here?*) لفتحة واحدة ثم ترجع.
-- منطقة محرّمة لا يمسها الخلل أبداً: الحفظ، الإعدادات، الخروج الفعلي، الشراء، وخيارات إتاحة الاستخدام. إذا تغيّر نص زر الخروج فوظيفته تبقى كما هي.
-- لا تقلّد عطلاً حقيقياً من نوع شاشة زرقاء أو «ملف تالف». سيغلق اللاعب اللعبة ويكتب بلاغاً.
+### 3. Dead vs alive
+- **Dead:** the menu trembles from the first screen, letters scramble at random, and "I see you" pops up every fifteen minutes. The player looks for the option to disable it.
+- **Alive:** an ordinary load menu with three slots for ten hours. After the sister's death a fourth appears, dated tomorrow, location "Home." It cannot be selected, the other three work as always, and it is gone the next time the menu opens.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** القائمة ترتجف منذ الشاشة الأولى، والحروف تتبدل عشوائياً، ورسالة «أنا أراك» تظهر كل ربع ساعة. اللاعب يظنها مؤثراً مزعجاً ويبحث عن خيار إيقافه.
-- **حيّ ✅ (ذائقة بشرية):** قائمة حفظ عادية بثلاث خانات طوال عشر ساعات. بعد موت الأخت تظهر خانة رابعة، تاريخها غداً، ومكانها «البيت». لا يمكن اختيارها، وتختفي عند الفتح التالي.
+### 4. In real games
+- *Signalis*: the author of [the article on Hannan's Game Corner](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) took the false ending for the real one until they looked closely at the main menu and saw that New Game had become Begin. One word, no noise, and real information: the game was not over.
+- *Alan Wake 2*: narrative designer Molly Maloney says in [GameDaily](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/) that players learn the mechanics and build an expectation, and that you can then work with that behavior and turn it around.
+- *FAITH*: its creator describes the effect of cutscenes impossible on old hardware as a cursed-media mood, wanted without sliding into breaking the fourth wall, according to [Game Developer](https://www.gamedeveloper.com/design/faith-the-unholy-trinity).
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Signalis:** ظن كاتب [مقال Hannan's Game Corner](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) أن النهاية الخادعة هي النهاية فعلاً، حتى دقّق في القائمة الرئيسية فوجد أن زر New Game صار Begin. كلمة واحدة أخبرته أن اللعبة لم تنته. هذا أنظف استعمال ممكن للخلل: لا ضجيج، ومعلومة حقيقية.
-- **Alan Wake 2:** تقول المصممة السردية مولي مالوني في [GameDaily](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/) إن اللاعب يتعلم الآليات ويبني توقعاً، ثم يمكن العمل مع هذا السلوك وقلبه.
-- **FAITH:** يصف مبتكرها أثر مقاطعه المستحيلة على عتاد قديم بأنه جو «وسيط ملعون»، ويذكر في [Game Developer](https://www.gamedeveloper.com/design/faith-the-unholy-trinity) أنه أراده دون الانزلاق إلى كسر الجدار الرابع.
+### 5. In production
+Create a resource named `ui_lies` that holds, for each incident, an ID, a story condition, the replacement text, and how many times it appears. The menu queries it on opening and shows the text, while the button's `pressed` signal stays connected to its original function. Store a "shown" flag in the save file so the incident does not repeat. Write a small automated test that opens the menu in every story state and confirms that saving and quitting work.
 
-### 5. تطبيقها في الإنتاج
-اصنع مورداً باسم `ui_lies` فيه لكل حادثة: معرّف، شرط القصة، النص البديل، وعدد مرات الظهور. القائمة تسأله عند الفتح وتعرض النص، والإشارة `pressed` للزر تبقى موصولة بوظيفتها الأصلية. احفظ علم «ظهرت» في ملف الحفظ حتى لا تتكرر. واكتب اختباراً آلياً صغيراً يفتح القائمة في كل حالة قصة ويتأكد أن الحفظ والخروج يعملان.
+### 6. Limits
+A player using a screen reader or a second language may take the lie literally, so put the correct text in the element's description. The most common failure is a deliberate glitch that coincides with a real one. Nobody reports the bug, because they think it is part of the story.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-اللاعب الذي يستعمل قارئ شاشة أو لغة ثانية قد يأخذ الكذبة حرفياً. وفّر لهم النص الصحيح في وصف العنصر. وأكثر فشل شائع هو أن يتزامن الخلل المقصود مع خلل حقيقي في نسختك: لن يبلغك أحد عن العطل لأنه ظنه جزءاً من القصة.
+### 7. Taste test
+> **Ask:** After seeing the incident, did the tester say something about the story or the hero, without asking whether the game was broken?
+>
+> **Reject if:** any incident delays saving or quitting or changes their result, or repeats with the same text twice.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد رؤية الحادثة، هل قال لاعب الاختبار شيئاً عن القصة أو البطل، ولم يسأل هل اللعبة معطلة؟
-> **شرط الرفض:** أي حادثة تؤخر الحفظ أو الخروج أو تغيّر نتيجتهما، أو تتكرر بالنص نفسه مرتين.
+## 18. Show the paper, then the clean text
 
----
+**Use when:** you are displaying a letter, prescription, or diary page, especially with right-to-left Arabic text.
 
-## 18. [الواجهات] عرض الوثائق بأسلوب مزدوج بين الأصالة والمقروئية (Diegetic Document Inspection With Clean Readable Overlay)
+### 1. Human core
+A letter turns up in a coat pocket. The player wants to see where it was folded and where it got wet, and also to read it before the thing walking upstairs arrives. Teams often sacrifice one. Use two layers: the paper says who wrote it and in what state, and the clean text says what they wrote.
 
-### 1. الجوهر البشري
-رسالة وُجدت في جيب معطف. اللاعب يريد أمرين معاً: أن يلمس الورقة ويرى أين طُويت وأين ابتلت، وأن يقرأها قبل أن يصل ما يمشي في الطابق العلوي. فريق التصميم يختار غالباً واحداً ويضحي بالآخر، فتخرج إما ورقة جميلة لا تُقرأ أو صندوق نص بلا رائحة. الحل طبقتان، ولكل طبقة وظيفة: الورقة تقول من كتب وفي أي حال، والنص النظيف يقول ماذا كتب.
+### 2. In practice
+- Order: the paper appears first for a full 0.8 seconds with no text over it. Then the "Read" button becomes available and opens the clean layer in 0.15 seconds.
+- Reading layer: text `#EDE6D8` on `#14130F` at 92% opacity, about 15:1. Or ink `#1B1A17` on light paper `#EFE7D6`, about 14:1.
+- For Arabic, one column 45–60 characters wide, aligned right and not justified, because justification opens gaps between words.
+- Leave something in the original that the clean layer does not carry, such as a crossed-out word or a torn page. Mark its place in the text as [line crossed out], so the player goes back to the paper.
+- Allow free zoom and rotation on the original, and adjustable font size on the layer.
 
-### 2. التنفيذ العملي
-- الترتيب: تظهر الورقة أولاً لـ 0.8 ثانية كاملة بلا نص فوقها، ثم يصبح زر «قراءة» متاحاً ويفتح الطبقة النظيفة في 0.15 ثانية.
-- طبقة القراءة: نص `#EDE6D8` على خلفية `#14130F` بعتامة 92%، تباين نحو 15:1. أو حبر `#1B1A17` على ورق فاتح `#EFE7D6` بنحو 14:1.
-- عمود واحد بعرض 45–60 حرفاً عربياً، محاذاة إلى اليمين، وبلا ضبط للسطر من الجهتين (Justify) لأنه يفتح ثغرات بين الكلمات.
-- اترك في الأصل شيئاً لا تنقله الطبقة النظيفة: كلمة مشطوبة، أو صفحة ممزقة. اكتب مكانها في النص [سطر مشطوب] حتى يعود اللاعب إلى الورقة.
-- تكبير حرّ وتدوير للأصل، وحجم خط قابل للتغيير للطبقة.
+### 3. Dead vs alive
+- **Dead:** a low-resolution image of paper with Arabic text running in the wrong direction, its letters disconnected, and no zoom. The player closes it and opens the game's wiki.
+- **Alive:** a stained prescription. The clean layer says: "One pill before bed. [number crossed out] Two pills." The player returns to the paper, turns it under the light, and sees that the crossing-out is in a different ink from the doctor's.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** صورة ورقة منخفضة الدقة عليها نص عربي معكوس الاتجاه وحروفه منفصلة، ولا يوجد تكبير. اللاعب يغلقها ويفتح ويكي اللعبة.
-- **حيّ ✅ (ذائقة بشرية):** وصفة طبية ملطخة. الطبقة النظيفة تقول: «حبة قبل النوم. [رقم مشطوب] حبتان.» يرجع اللاعب إلى الورقة ويقلبها تحت الضوء، فيرى أن الشطب بحبر مختلف عن حبر الطبيب.
+### 4. In real games
+- *SOMA*: Adrian Chmielarz admires the game, then writes on [The Astronauts](https://www.theastronauts.com/2015/09/soma-and-the-lost-layer-of-narrative-design/) that it is annoying to have no zoom button in a game where you find pictures, handwritten notes, and screens, analyze them, and sometimes use them.
+- *Alan Wake* series: Sam Lake mentions in [GamesBeat](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/) that the first game left the player pages about detective Alex Casey, and that they brought in James McCaffrey to read them aloud. A spoken reading is a third layer, and it helps anyone who struggles with text.
+- A warning from Steam reviews: [Steam Page Analyzer](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) recommends that the main plot be understandable without collectibles.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **SOMA:** يعجب أدريان خميلارز باللعبة كثيراً، ثم يكتب في [The Astronauts](https://www.theastronauts.com/2015/09/soma-and-the-lost-layer-of-narrative-design/) أن من المزعج ألا يوجد زر تكبير في لعبة تجد فيها صوراً وملاحظات بخط اليد وشاشات وتحللها وتستعملها أحياناً. ميزة صغيرة غائبة بقيت في ذاكرة ناقد محب.
-- **سلسلة Alan Wake:** يذكر سام ليك في [GamesBeat](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/) أن الجزء الأول ترك للاعب صفحات عن المحقق أليكس كيسي، وأنهم أحضروا جيمس مكافري ليقرأها بصوته. القراءة المسموعة طبقة ثالثة، وهي أيضاً إتاحة لمن يصعب عليه النص.
-- **تحذير من مراجعات Steam:** يوصي [تحليل Steam Page Analyzer](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) بأن تُفهم الحبكة الرئيسية بلا مقتنيات. اللاعب الذي لا يقرأ ورقة واحدة يجب أن يعرف ما حدث.
+### 5. In production
+The paper is a `TextureRect`, or a model in a `SubViewport` if it rotates. The layer is a `RichTextLabel` inside a `ScrollContainer`. Set `text_direction` to RTL explicitly for Arabic documents, and do not rely on automatic detection when the text starts with a number or an English word. Keep the text in one translation file, with nothing burned into the image except the signature. In 3D, add one side light on the paper so the folds show.
 
-### 5. تطبيقها في الإنتاج
-الورقة `TextureRect` أو نموذج في `SubViewport` للتدوير، والطبقة `RichTextLabel` داخل `ScrollContainer`. اضبط `text_direction` على RTL صراحة عندما تكون الوثيقة عربية، ولا تعتمد على الكشف التلقائي إذا بدأ النص برقم أو كلمة إنجليزية. النص في ملف ترجمة واحد، والصورة بلا نص محروق فيها إلا التوقيع. وفي 3D أضف ضوءاً جانبياً واحداً على الورقة لتظهر الطيات.
+### 6. Limits
+Past four documents in a room, all this beauty becomes library work. The treatment is also wasted when nothing about the paper's form matters: an ordinary letter with no fold or crossing-out needs only the text layer.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تجاوز عدد الوثائق أربعاً في الغرفة صار كل هذا الجمال عملاً مكتبياً. والتجميل يفشل كذلك إذا كانت الورقة بلا شيء يخص شكلها: رسالة عادية بلا طي ولا شطب تكفيها طبقة النص، ووفّر جهد الرسم لغيرها.
+### 7. Taste test
+> **Ask:** Is there at least one piece of information you learn from looking at the paper that the clean text does not say?
+>
+> **Reject if:** a document required for progress cannot be read in full within two clicks, or Arabic text shows disconnected letters or reversed direction.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل توجد معلومة واحدة على الأقل تعرفها من النظر إلى الورقة ولا يقولها النص النظيف؟
-> **شرط الرفض:** وثيقة مطلوبة للتقدم لا يمكن قراءتها كاملة خلال نقرتين، أو نص عربي بحروف منفصلة أو اتجاه مقلوب.
+## 19. Design menus for shaking hands
 
----
+**Use when:** players die inside a menu, or you are about to bind the healing and weapon buttons.
 
-## 19. [الواجهات] تقليل العبء الإدراكي لقوائم الرعب تحت الذعر (Panic-Proof Ergonomics in Survival Menus)
+### 1. Human core
+Try putting a key in a lock while someone runs up behind you. Fingers thicken, vision narrows, and you forget which pocket. Horror players reach your menu in that state. If they die because the monster was faster, they respect the game. If they die because the cursor jumped back to the first slot, they write a negative review.
 
-### 1. الجوهر البشري
-جرّب أن تُدخل مفتاحاً في قفل وشخص يركض خلفك. الأصابع تصير غليظة، والعين تضيق، وتنسى أي جيب. لاعب الرعب يصل إلى قائمتك في هذه الحالة بالضبط، فكل خطوة زائدة تُحسب عليك مرتين. يموت لأن الوحش أسرع منه فيحترم اللعبة، ويموت لأن المؤشر رجع إلى الخانة الأولى فيكتب مراجعة سلبية. التوتر من الوحش شيء، والتوتر من الواجهة شيء آخر، واللاعب يفرّق بينهما فوراً.
+### 2. In practice
+- Healing, weapon, and flashlight: two presses at most from play to action.
+- Always open the menu on the last item used, in the same position. No automatic sorting that moves items behind the player's back.
+- A selection frame of `#F2C14E`, 3 pixels thick, on `#17181A` gives 10.6:1. Enlarge the item by 5% as well, so the selection reads without color vision.
+- Use a different sound for each action: a short dry tick for moving, a lower note for confirm, a double sound for refusal. Within an hour the player learns to heal without looking.
+- Buffer an early press for 150 milliseconds instead of ignoring it.
 
-### 2. التنفيذ العملي
-- الشفاء والسلاح والمصباح: ضغطتان كحد أقصى من اللعب إلى التنفيذ.
-- القائمة تفتح دائماً على آخر عنصر استُعمل، وفي المكان نفسه. لا ترتيب تلقائي يغيّر مواقع الأغراض من خلف ظهر اللاعب.
-- إطار الاختيار `#F2C14E` بسماكة 3 بكسلات على `#17181A` يعطي 10.6:1، ومعه تكبير 5% للعنصر، فيُقرأ الاختيار حتى بلا تمييز لوني.
-- صوت مختلف لكل فعل: تنقل قصير جاف، تأكيد أخفض نغمة، ورفض مزدوج. خلال ساعة يتعلم اللاعب الشفاء دون النظر.
-- خزّن الضغطة المبكرة 150 ملّي ثانية بدل تجاهلها.
+### 3. Dead vs alive
+- **Dead:** a radial menu with eight similar segments, a submenu inside it, and "Are you sure you want to use the bandage?" with the monster two meters away.
+- **Alive:** one button plus up wraps the bandage. The action takes 1.8 seconds and cannot be rushed. The player decided in an instant and now watches their own hands work, helpless.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قائمة دائرية بثمانية أقسام متشابهة، داخلها قائمة فرعية، ورسالة تأكيد «هل أنت متأكد من استخدام الضماد؟» والوحش على بعد مترين.
-- **حيّ ✅ (ذائقة بشرية):** زر واحد مع اتجاه لأعلى يلف الضماد. الحركة تأخذ 1.8 ثانية ولا يمكن الإسراع فيها. اللاعب قرر في لحظة، وبقي عاجزاً يشاهد يديه تعملان.
+### 4. In real games
+- From Steam reviews: [Steam Page Analyzer](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) puts controls and unfair stealth, together with unclear objectives, in a category for great ideas with broken systems, and cites a complaint about the controls in *Observation*.
+- *Crow Country*: Adam Vian believes, in [Patch](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country), that slow tank movement and a fixed camera add tension. That friction sits in the character's body, unlike a menu that resists. The team also added an exploration mode without attacks for people who like the world and do not want combat, as noted in [Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/).
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **من مراجعات Steam:** يضع [تحليل Steam Page Analyzer](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) التحكم والتسلل غير العادل مع الأهداف الغامضة في صنف «فكرة رائعة وأنظمة مكسورة»، ويورد شكوى حرفية من التحكم في *Observation*. الفكرة باعت، ثم أفسدتها اليد.
-- **Crow Country:** يعتقد آدم فيان في [Patch](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country) أن حركة الدبابة البطيئة والكاميرا الثابتة تزيدان التوتر. هذا احتكاك في جسم الشخصية، وهو قرار تصميم مختلف عن قائمة تعاند. وأضاف فريقه وضع استكشاف بلا هجوم لمن يحب العالم ولا يريد القتال، كما في [Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/).
+### 5. In production
+Set the navigation path by hand with `focus_neighbor_top` and its siblings, and do not let Godot guess the nearest item in irregular grids. Save the last item and call `grab_focus()` on it when the menu opens. Make every action in the `InputMap` rebindable. Then run a panic test: put a player in front of a monster and measure on the recording the time from deciding to heal to the start of the action. Aim first for 1.2 seconds by the third time.
 
-### 5. تطبيقها في الإنتاج
-اضبط مسار التنقل يدوياً عبر `focus_neighbor_top` وأخواتها، ولا تترك Godot يخمّن الأقرب في الشبكات غير المنتظمة. احفظ آخر عنصر واستدعِ `grab_focus()` عليه عند الفتح. اجعل كل إجراء في `InputMap` قابلاً لإعادة الربط. ثم نفّذ اختبار الذعر: ضع لاعباً أمام وحش، وقِس بالتسجيل الزمن من قراره بالشفاء إلى بدء الحركة. ابدأ بهدف 1.2 ثانية للمرة الثالثة.
+### 6. Limits
+Instant healing with no animation removes the price and turns this into an action game. Put the cost in the world, such as the time and sound of wrapping, and keep the menu fast. Pausing time when the menu opens is a full design decision. If you choose it, do not compensate with harder navigation. If you do not, offer it as an option for anyone who needs longer to move or read.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-السلاسة المفرطة تمحو الثمن: شفاء فوري بلا حركة يعيدك إلى لعبة أكشن. ضع الكلفة في العالم، مثل زمن اللف وصوته، واترك القائمة سريعة. وانتبه إلى أن إيقاف الوقت عند الفتح قرار كامل، فإذا اخترته لا تعوّضه بتصعيب التنقل. وإن لم تختره فوفّره كخيار لمن يحتاج وقتاً أطول في الحركة أو القراءة.
+### 7. Taste test
+> **Ask:** Play back five deaths from testing. Can each be traced to a decision or a threat, with none caused by a wrong press in a menu?
+>
+> **Reject if:** even one death comes from a cursor that returned to the start, or a confirmation message appeared during a chase.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** شغّل تسجيلاً لخمس وفيات في الاختبار. هل يمكن إرجاع كل واحدة إلى قرار أو تهديد، وليس إلى ضغطة خاطئة في قائمة؟
-> **شرط الرفض:** موت واحد سببه مؤشر رجع إلى البداية، أو رسالة تأكيد ظهرت أثناء مطاردة.
+## 20. Build the evidence board inside one mind
 
----
+**Use when:** you are building an evidence board or thinking room in place of a quest log.
 
-## 20. [الواجهات] المساحة الذهنية التفاعلية كواجهة سردية (Spatialized Cognitive UI & Evidence Boards)
+### 1. Human core
+A detective stands before a wall of photos, takes one down, puts it beside another, and steps back. The whole moment is in that step. A quest log lists what to do. The wall shows how this one person thinks, where they get stuck, and what they avoid looking at. If the room is inside the hero's head, somebody still had to hang the photo that the player did not.
 
-### 1. الجوهر البشري
-محقق يقف أمام جدار من الصور، ثم ينزع واحدة ويضعها بجانب أخرى، ويتراجع خطوة. اللحظة كلها في تلك الخطوة. سجل المهام يعطيك قائمة بما تفعله، أما الجدار فيُظهر كيف يفكر هذا الشخص بالذات، وأين يتعثر، وما الذي يتجنب النظر إليه. وفي الرعب النفسي للغرفة وجه ثانٍ: إذا كانت داخل رأس البطل، فمن علّق الصورة التي لم أعلّقها؟
+### 2. In practice
+- Reach it with one button from anywhere in under half a second, and leave with the same button. Nobody visits a beautiful room that takes three seconds to load.
+- Keep 7–9 active items per case at most. Finished ones move to a side shelf at a smaller size.
+- Every correct placement changes something: a line from the hero, a door that opens, a new arrangement of evidence. A wrong one returns the photo with a comment that helps, such as "No. He didn't know her back then."
+- Change the room with its owner's state every chapter: a darker window, an extra chair. One change at a time.
+- Leave one question without evidence until the chapter ends. The empty slot stays in the player's head while they explore.
 
-### 2. التنفيذ العملي
-- وصول بزر واحد من أي مكان في أقل من نصف ثانية، والعودة بالزر نفسه. الغرفة الجميلة التي تحمّل ثلاث ثوانٍ لن تُزار.
-- حد أقصى 7–9 عناصر نشطة لكل قضية. ما انتهى يُنقل إلى رف جانبي بحجم أصغر.
-- كل وضع صحيح يغيّر شيئاً: جملة من البطل، باب يُفتح، أو ترتيب جديد للأدلة. الوضع الخاطئ يعيد الصورة مع تعليق يساعد، مثل «لا... هو ما كان يعرفها وقتها» (*No. He didn't know her back then.*).
-- غيّر الغرفة نفسها مع حالة صاحبها كل فصل: نافذة أغمق، كرسي زائد. تغيير واحد في كل مرة.
-- اترك سؤالاً واحداً بلا دليل حتى نهاية الفصل. الخانة الفارغة على الجدار تبقى في رأس اللاعب وهو يستكشف.
+### 3. Dead vs alive
+- **Dead:** a stock cork board with red string for decoration. You press "Connect," and the game arranges the evidence by itself and names the killer.
+- **Alive:** the player puts the father's photo under "Who was in the house?" The heroine's hand refuses it, and she says, "Not now." An hour later the photo is there on its own, held by two pins.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لوحة فلين جاهزة عليها خيوط حمراء للزينة. تضغط «ربط» فترتب اللعبة الأدلة وحدها وتخبرك بالمجرم.
-- **حيّ ✅ (ذائقة بشرية):** يضع اللاعب صورة الأب تحت سؤال «من كان في البيت؟» فترفضها يد البطلة وتقول: «مو الحين» (*Not now*). بعد ساعة، يجد الصورة هناك من نفسها، ومثبتة بدبوسين.
+### 4. In real games
+- *Alan Wake 2*, Saga's side: Sam Lake explains in [GamesBeat](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/) that detective work became play: you find evidence, place it on the board, build character profiles, and open what comes next. [PCWorld](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html) points out that this wooden wall exists only in her head.
+- *Alan Wake 2*, Alan's side: in the same interview, Alan picks an idea for a previously opened scene on the board, and reality changes around him. The first board interprets the world and the second writes it.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Alan Wake 2، جهة ساغا:** يشرح سام ليك في [GamesBeat](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/) أن العمل التحقيقي صار لعباً: تجد الأدلة، وتضعها على اللوح، وتبني ملفات الشخصيات، وتفتح ما بعدها. وتلفت [PCWorld](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html) إلى أن هذا الجدار الخشبي في الرأس فقط، فهي ترتب الأدلة ذهنياً.
-- **Alan Wake 2، جهة آلان:** في الحوار نفسه، يختار آلان فكرة لمشهد فُتح سابقاً على اللوح، فيتغير الواقع حوله. اللوح الأول يفسر العالم والثاني يكتبه، والفرق بينهما هو الفرق بين الشخصيتين.
+### 5. In production
+For a small team, one 2D room drawn once is enough. Evidence items are `Control` nodes using `_get_drag_data()`, `_can_drop_data()`, and `_drop_data()`, and strings are `Line2D` between two points. Add a complete alternative without dragging (pick the evidence, then the slot), because dragging with a controller is tiring. Keep cases in data files that hold the evidence, the question, and the reply to a mistake, so your writer can write comments without opening the editor.
 
-### 5. تطبيقها في الإنتاج
-لفريق صغير تكفي غرفة ثنائية الأبعاد مرسومة مرة واحدة. الأدلة عقد `Control` تستعمل `_get_drag_data()` و`_can_drop_data()` و`_drop_data()` للسحب والإفلات، والخيوط `Line2D` بين نقطتين. أضف بديلاً كاملاً بلا سحب: اختر الدليل ثم اختر الخانة، لأن السحب بذراع التحكم مرهق. ضع القضايا في ملفات بيانات فيها الدليل والسؤال والرد على الخطأ، فيكتب كاتبك التعليقات دون فتح المحرر.
+### 6. Limits
+If the game blocks progress until the player pins something they have known for half an hour, the room is a rubber stamp. Let the story advance with an incomplete board, and fill in the obvious automatically. The room also loses its standing as a refuge if the player is attacked there early, so hold that blow until after the game's midpoint.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أوقفت اللعبة تقدم اللاعب حتى يعلّق شيئاً يعرفه منذ نصف ساعة، صارت الغرفة ختماً على ورقة. اسمح للقصة بالتقدم دون اكتمال اللوح، وأكمل الواضح تلقائياً. وتخسر الغرفة مكانتها كملجأ إذا هوجم اللاعب فيها مبكراً، فأجّل تلك الضربة إلى ما بعد منتصف اللعبة.
+### 7. Taste test
+> **Ask:** If you gave the same board to another character in your game, would its arrangement and comments differ?
+>
+> **Reject if:** the room could be replaced by a text list without losing any information about its owner.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أعطيت اللوح نفسه لشخصية أخرى في لعبتك، هل سيختلف ترتيبه وتعليقاته؟
-> **شرط الرفض:** إذا كان ممكناً استبدال الغرفة بقائمة نصية دون أن تضيع أي معلومة عن صاحبها.
+## 21. Keep a readable edge in every dark shot
 
----
+**Use when:** players complain that the game is too dark, or you are about to hand over any low-light scene.
 
-## 21. [البيئة والإضاءة] نحت الظلام بدلاً من ترك فراغ أسود ميت (Sculpted Darkness Over Unreadable Pitch Black)
+### 1. Human core
+Faced with a black screen, the player raises the brightness in the settings, and from then on sees a different game from the one you made. Total black shows nothing to suspect. Fear sits one step above it: the shoulder of a chair, the edge of a half-open door, and between them a mass that does not match the room's furniture.
 
-### 1. الجوهر البشري
-أول ما يفعله اللاعب أمام شاشة سوداء هو فتح الإعدادات ورفع السطوع، ومنذ تلك اللحظة يشاهد لعبة غير التي صنعتها. السواد الكامل لا يخيف لأنه لا يعرض شيئاً نشك فيه. الخوف يسكن في الدرجة التي قبله: كتف كرسي، حافة باب نصف مفتوح، وكتلة بينهما لا تطابق أثاث الغرفة. نحن نعطي العين ما يكفي لتبدأ جملة، ونتركها تكملها.
+### 2. In practice
+- Divide a dark scene into four brightness levels on the 0–255 scale. Start with floor 8–12, dark shapes 18–35, readable area 80–130, and highlights at 200 and above.
+- Leave no more than 35% of the frame at the floor. The rest must carry an edge or a shape.
+- Give every door the player uses at least one visible edge, separated from the wall by 10 brightness steps or more.
+- Add a thin rim light to the edges of important objects instead of raising the general lighting.
+- Show a calibration screen at first launch with two symbols: one barely visible at value 20, and one that must vanish at 6.
 
-### 2. التنفيذ العملي
-- قسّم المشهد المظلم إلى أربعة مستويات سطوع على مقياس 0–255. ابدأ بـ: القاع 8–12، الأشكال الداكنة 18–35، المنطقة المقروءة 80–130، واللمعة 200 فما فوق.
-- لا تترك أكثر من 35% من الكادر عند القاع. الباقي يجب أن يحمل حافة أو شكلاً.
-- كل باب يستعمله اللاعب يحتاج حافة مرئية واحدة على الأقل، يفصلها عن الجدار 10 درجات سطوع أو أكثر.
-- أضف ضوءاً خلفياً رفيعاً (Rim Light) على حواف الأجسام المهمة بدل رفع الإضاءة العامة.
-- اعرض شاشة معايرة أول التشغيل برمزين: واحد بالكاد يُرى عند قيمة 20، وآخر يجب أن يختفي عند 6.
+### 3. Dead vs alive
+- **Dead:** a basement with zero ambient light. The flashlight circle is a burnt-out white disk, and outside it is flat `#000000`. The player bumps into walls and thinks the door is a bug.
+- **Alive:** the same basement, with a high vent letting in weak blue. The shelves' edges show, and what is on them does not. One shelf's edge is shorter than the others, as if something were standing in front of it.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قبو بإضاءة محيطة صفر. دائرة المصباح قرص أبيض محترق، وخارجها `#000000` مسطح. اللاعب يصطدم بالجدران ويظن أن الباب خلل.
-- **حيّ ✅ (ذائقة بشرية):** القبو نفسه، وفتحة تهوية عالية ترسل زرقة ضعيفة. تُرى حواف الرفوف كلها ولا يُرى ما عليها. رف واحد حافته أقصر من البقية، كأن شيئاً يقف أمامه.
+### 4. In real games
+- *Alan Wake 2*: [Designooor's analysis](https://designooor.com/alan-wake-2/) praises its confidence in holding the black level in place while the image breathes. Its blacks keep their shape, and the viewer follows without being coddled. It adds that the industry spent years confusing the absence of light with the presence of mood.
+- Michael Tran says on [80.lv](https://80.lv/articles/light-shadows-in-environments) that the first light bake of an abandoned corridor came out too dark. The fix was weak fill lights, raised gradually after each bake.
+- A counterexample: [Steam Page Analyzer](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) reports a final chase in *Scratch Creek* in the dark, with invisible walls and one correct path, where one player was stuck for about forty minutes.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Alan Wake 2:** يثني [تحليل Designooor](https://designooor.com/alan-wake-2/) على ثقتها في إبقاء مستوى السواد في مكانه مع صورة تتنفس، فالأسود فيها يحتفظ بالشكل، والمشاهد يعرف ما يحدث دون تدليل. ويذكر أن الصناعة خلطت سنوات بين غياب الضوء ووجود المزاج.
-- **ممر مايكل تران المهجور:** يحكي في [80.lv](https://80.lv/articles/light-shadows-in-environments) أن أول خَبز للإضاءة خرج مظلماً جداً، فأضاف أضواء مالئة بقيم ضعيفة وزادها تدريجياً بعد كل خَبز حتى وصل إلى ما يريد. الظلام المقروء نتيجة إضافات صغيرة.
-- **مثال عكسي:** ينقل [Steam Page Analyzer](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) عن *Scratch Creek* مطاردة أخيرة في الظلام بجدران غير مرئية ومسار صحيح واحد، ولاعباً علق فيها نحو أربعين دقيقة.
+### 5. In production
+Set `ambient_light_source` to a fixed color and `ambient_light_energy` to a small value, starting at 0.05, then build on top. Check with numbers: capture the screen with `get_viewport().get_texture().get_image()`, convert it with `convert(Image.FORMAT_L8)`, and compute the share of pixels below 12. Above 35%, stop the handover. In Blender, use the False Color view in color management to see the whole exposure spread at once.
 
-### 5. تطبيقها في الإنتاج
-اضبط `ambient_light_source` على لون ثابت، و`ambient_light_energy` على قيمة صغيرة تبدأ من 0.05، ثم ابنِ فوقها. افحص بالأرقام: التقط الشاشة بـ `get_viewport().get_texture().get_image()`، حوّلها بـ `convert(Image.FORMAT_L8)`، واحسب نسبة البكسلات التي تحت 12. لو تعدت 35% فأوقف التسليم. وفي Blender استعمل عرض الألوان الزائفة (False Color) في إدارة الألوان لترى توزيع التعريض دفعة واحدة.
+### 6. Limits
+Overdone, this turns night into a fully lit blue stage, a common overreaction to complaints about darkness. If the player can cross the room without the flashlight, the flashlight has lost its job. Test on a cheap LCD and on OLED, because value 10 is gray on the first and full black on the second.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-النحت الزائد يقلب الليل إلى مسرح أزرق مضاء بالكامل، وهو خطأ شائع عند من جُرح من شكوى «اللعبة مظلمة». إذا استطاع اللاعب عبور الغرفة دون إشعال مصباحه فقد خسر المصباح وظيفته. واختبر على لوحة LCD رخيصة وعلى OLED، فالقيمة 10 تكون رماداً على الأولى وسواداً تاماً على الثانية.
+### 7. Taste test
+> **Ask:** From a shot with the flashlight off, could you draw the room's outline and the exit with a pen on paper?
+>
+> **Reject if:** more than 35% of the pixels are below 12, or a necessary door shows no edge.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** من لقطة والمصباح مطفأ، هل يمكن رسم حدود الغرفة ومكان المخرج بقلم على الورق؟
-> **شرط الرفض:** أكثر من 35% من البكسلات تحت القيمة 12، أو باب ضروري لا تظهر له أي حافة.
+## 22. Size the building for someone else
 
----
+**Use when:** you are setting furniture size, ceiling height, and camera height in the gray-box stage.
 
-## 22. [البيئة والإضاءة] المقياس المعماري الساحق كرمز للعجز (Oppressive Architectural Scale & Powerlessness)
+### 1. Human core
+The door handle is above your head. Before any monster or music, your body has understood that this house was not made for you. Scale returns adults to an age when grown-ups decided when the door opened. It works the other way too: a ceiling that makes you stoop says its builder did not expect you to leave.
 
-### 1. الجوهر البشري
-مقبض الباب أعلى من رأسك. قبل أي وحش وأي موسيقى، جسمك فهم الرسالة: هذا البيت لم يُصنع لك. المقياس يعيد البالغ إلى سن كان فيها الكبار يقررون متى يُفتح الباب. ويعمل في الاتجاه المعاكس أيضاً، فالسقف الذي يجبرك على الانحناء يخبرك أن من بناه لم يتوقع أن تخرج. في الحالتين الجسد هو المتلقي، والكلمات تأتي متأخرة إن جاءت.
+### 2. In practice
+- Choose one multiplier for furniture and stick to it. For a small hero, start at 2.5 times normal size for chairs and tables, and 3 times for doors.
+- Vary the rhythm: a very high hall, a long narrow corridor, then a hall again. Constant hugeness becomes normal after ten minutes.
+- Place a human reference of known size every two rooms: a cup, a shoe, a light switch. Without it, the player cannot tell that things are big.
+- For squeezing: a 1.9-meter ceiling, 0.9 meters of width, and pipes at eye level. Measure with the collision capsule, not by eye.
+- Lean long walls 2–4 degrees inward at the top. Players feel it, and most cannot name the cause.
 
-### 2. التنفيذ العملي
-- اختر معاملاً واحداً للأثاث والتزم به. للبطل الصغير ابدأ بـ 2.5 ضعف الحجم الطبيعي للكراسي والطاولات، و3 أضعاف للأبواب.
-- بدّل الإيقاع: قاعة مرتفعة جداً، ثم ممر طويل ضيق، ثم قاعة. الضخامة المستمرة تصير المقياس العادي بعد عشر دقائق.
-- ضع مرجعاً بشرياً معروف الحجم كل غرفتين: كوب، حذاء، مفتاح إضاءة. بلا مرجع لا يعرف اللاعب أن الأشياء كبيرة.
-- للتضييق: سقف 1.9 متر وعرض 0.9 متر مع أنابيب عند مستوى العين. قِس بالكبسولة لا بالنظر.
-- أمِل الجدران الطويلة 2–4 درجات نحو الداخل في الأعلى. الإحساس يصل ولا يستطيع أغلب اللاعبين تسمية السبب.
+### 3. Dead vs alive
+- **Dead:** a huge cathedral with copied columns and a small hero in the middle. Nothing can be grabbed or climbed, so the size is scenery.
+- **Alive:** a perfectly ordinary kitchen, except that the table is above your head. You need the salt, so you pull out a drawer to use as a step, and find small fingerprints along its edge, many of them, all old.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** كاتدرائية هائلة بأعمدة منسوخة، والبطل صغير في منتصفها. لا شيء يُمسك أو يُتسلق، فالضخامة منظر سياحي.
-- **حيّ ✅ (ذائقة بشرية):** مطبخ عادي تماماً، إلا أن الطاولة فوق رأسك. تحتاج الملح، فتسحب درجاً ليصير سلّماً، وتكتشف أن آثار أصابع صغيرة على حافته، كثيرة، وقديمة.
+### 4. In real games
+- *Little Nightmares*: Dave Mervik says in [Game Developer](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-) that the world has to feel so other that you sense in your bones it was built for someone else and you do not belong. The exaggerated shapes reflect how children see the world, and they grow further in the retelling.
+- *Little Nightmares VR*: the Iconik team tested different player heights and object sizes in preproduction, alternated towering spaces with long corridors, and curved some walls slightly to strengthen the crushing feeling, according to [80.lv](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design).
+- *Little Nightmares II*: Andreas Johnsson, in [an Unreal Engine interview](https://www.unrealengine.com/developer-interviews/how-little-nightmares-ii-plumbs-the-depths-of-adolescent-angst), links the dollhouse perspective to the idea that you are a child and everything is literally bigger than you.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Little Nightmares:** يقول ديف ميرفيك في [Game Developer](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-) إن العالم يجب أن يبدو «آخر» إلى درجة أن تشعر في عظامك بأنه بُني لغيرك وأنك لا تنتمي إليه. المبالغة في الأشكال تعكس كيف يرى الأطفال العالم، وتكبر أكثر عند إعادة الحكاية.
-- **Little Nightmares VR:** جرّب فريق Iconik أطوال لاعب وأحجام أغراض مختلفة في مرحلة ما قبل الإنتاج، وناوب بين فضاءات شاهقة وممرات طويلة، وقوّس بعض الجدران قليلاً ليعزز إحساس السحق، كما في [80.lv](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design).
-- **Little Nightmares II:** يربط أندرياس يونسون في [حوار Unreal Engine](https://www.unrealengine.com/developer-interviews/how-little-nightmares-ii-plumbs-the-depths-of-adolescent-angst) منظور بيت الدمى بفكرة أنك طفل وكل شيء أكبر منك حرفياً، فالنسب نفسها تحمل الموضوع.
+### 5. In production
+Build the level gray first (blockout) and walk through it before making any texture. Change the multiplier in one place: a parent `Node3D` for the room's furniture sets `scale` while you experiment. Then apply the final scale in Blender so collision shapes stay sound. Set `Camera3D.fov` to 60–70 with a low camera near the hero's eye level, because a very wide angle shrinks the room you worked to enlarge.
 
-### 5. تطبيقها في الإنتاج
-ابنِ المرحلة رمادية أولاً (Blockout) بصناديق، وامشِ فيها قبل صنع أي خامة. غيّر المعامل من مكان واحد: عقدة أم `Node3D` لأثاث الغرفة تضبط `scale` في مرحلة التجربة، ثم طبّق المقياس النهائي داخل Blender حتى تبقى أشكال التصادم سليمة. اضبط `Camera3D.fov` على 60–70 مع كاميرا منخفضة قرب مستوى عين البطل، فالزاوية الواسعة جداً تصغّر الغرفة التي تعبت في تكبيرها.
+### 6. Limits
+A hall at three times the size takes three times as long to cross, and by the fifth crossing helplessness is boredom. Shorten repeated routes with holes and tunnels. And if a child hops over a giant chair in one move, the size is decor.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-العالم الكبير يطيل المشي. قاعة بثلاثة أضعاف حجمها تعني ثلاثة أضعاف زمن عبورها، وفي المرة الخامسة يصبح العجز مللاً. قصّر المسارات المتكررة بثقوب وأنفاق. وتفشل اللمسة كذلك إذا بقيت القفزة سهلة: طفل يقفز فوق كرسي ضخم في حركة واحدة قال للاعب إن الحجم ديكور.
+### 7. Taste test
+> **Ask:** Hide the hero from the shot. Can a new person still tell that this place was built for a body bigger or smaller than their own?
+>
+> **Reject if:** a huge room has no familiar object to measure against, or two different furniture multipliers share a room.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** أخفِ البطل من اللقطة. هل ما زال شخص جديد يعرف أن هذا المكان بُني لجسم أكبر أو أصغر من جسمه؟
-> **شرط الرفض:** غرفة ضخمة بلا غرض واحد مألوف يقيس عليه اللاعب، أو معاملان مختلفان للأثاث في الغرفة نفسها.
+## 23. Give every light a source and owner
 
----
+**Use when:** you are placing any new light, or a room looks lit for no reason.
 
-## 23. [البيئة والإضاءة] الإضاءة المبرّرة كدليل سردي ومسرحي (Motivated Practicals & Theatrical Spotlights)
+### 1. Human core
+A desk lamp burning in an abandoned building means a person, a timer, or a lie. A light without a source means nothing, and players feel it. A single spotlight works as it does in theater. It says whatever happens will happen here, then leaves the chair empty for longer than is comfortable.
 
-### 1. الجوهر البشري
-من أشعل هذا الضوء؟ سؤال بسيط يجعل أي غرفة قصة. مصباح مكتب مضاء في مبنى مهجور يعني شخصاً، أو عدّاداً ذاتياً، أو كذبة. ضوء بلا مصدر لا يعني أي شيء، واللاعب يشعر بغياب صاحبه حتى لو لم يصغه في كلمات. والبقعة المنفردة تفعل ما يفعله المسرح: تقول إن ما سيحدث سيحدث هنا، ثم تترك الكرسي فارغاً مدة أطول مما يريحك.
+### 2. In practice
+- Write a three-part card for every light: its source, its owner, how long it has been on. Delete any light without a card, or drop it below 10% of the main source's intensity.
+- One main source per room, and one secondary that differs from it in temperature. A third needs permission.
+- For a theatrical spot: a cone of 25–35 degrees, a soft edge, and the object in the third farthest from the player, so they have to enter the light.
+- For a swinging light: a cycle of 2.5 to 4 seconds with slight decay. Anything faster looks like a toy.
+- For fluorescent flicker, dim irregularly between 60% and 100%, and stay under three full blackouts per second.
 
-### 2. التنفيذ العملي
-- لكل ضوء في المشهد بطاقة من ثلاث كلمات: المصدر، صاحبه، منذ متى يعمل. ما لا بطاقة له يُحذف أو يُخفّض إلى أقل من 10% من شدة المصدر الرئيسي.
-- مصدر رئيسي واحد في الغرفة، وثانوي واحد يخالفه في الحرارة. الثالث يحتاج إذناً.
-- للبقعة المسرحية: زاوية مخروط 25–35 درجة، وحافة ناعمة، والغرض في ثلثها البعيد عن اللاعب حتى يضطر إلى دخول الضوء.
-- الضوء المتأرجح: دورة بين 2.5 و4 ثوانٍ، مع تناقص بسيط. إيقاع أسرع يبدو لعبة أطفال.
-- لتقطّع الفلورسنت استعمل خفوتاً بين 60% و100% بإيقاع غير منتظم، وابقَ تحت ثلاث انطفاءات كاملة في الثانية.
+### 3. Dead vs alive
+- **Dead:** ten lights spread evenly over the ceiling with no visible lamps. Every corner is clear, and there is no reason to look anywhere.
+- **Alive:** a TV with no signal lights an armchair. The white flickers on the cushion, which has a dent the size of a head. The rest of the room is shapes. The player goes to switch the set off, and will have to stand between the TV and the chair.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عشرة أضواء موزعة بالتساوي على السقف بلا مصابيح مرئية. كل ركن واضح، ولا يوجد سبب للنظر إلى أي مكان.
-- **حيّ ✅ (ذائقة بشرية):** تلفاز بلا إشارة يضيء كرسياً بذراعين. البياض يومض على الوسادة، وفيها انخفاض بحجم رأس. بقية الغرفة أشكال. اللاعب يقترب من الجهاز ليطفئه، وسيقف حتماً بين التلفاز والكرسي.
+### 4. In real games
+- *Alan Wake 2*: [Designooor](https://designooor.com/alan-wake-2/) finds a clear rule: every light on screen has a place in the story world, and whatever breaks the rule arrives as a visitor and does not read as a mistake.
+- *Little Nightmares VR*: placing lights behind the camera or off frame was a usual trick in the earlier games. In VR the team worked hard to hide sources while keeping the lighting logical, and kept its few live lights for things like matches and eye cones, according to [80.lv](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design).
+- *Darkwood* (from play): the hideout's generator and lamps mean every lit patch at night was paid for in fuel by day.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Alan Wake 2:** يرصد [Designooor](https://designooor.com/alan-wake-2/) قاعدة واضحة: لكل ضوء على الشاشة مكان في عالم القصة، وحين يكسر شيء هذه القاعدة يصل كزائر، وليس كخطأ. هكذا يعلن الخارق نفسه بصوت ضوئي يمكن تمييزه من أضواء البلدية.
-- **Little Nightmares VR:** في الأجزاء السابقة كان وضع الأضواء خلف الكاميرا أو خارج الكادر حيلة معتادة. في VR احتاج الفريق إلى جهد كبير لإخفاء المصادر مع بقاء الإضاءة منطقية، وأبقى الأضواء الحية القليلة لأشياء مثل أعواد الثقاب ومخاريط العيون، حسب [80.lv](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design).
-- **Darkwood (ملاحظة من اللعب):** المولد والمصابيح في المخبأ يعنيان أن كل بقعة مضاءة ليلاً دفعت ثمنها وقوداً نهاراً.
+### 5. In production
+Make the lamp a single scene that holds the model, the glowing material, the `SpotLight3D`, and the hum player, so no light can be placed without its body and sound. For swinging, move the parent node and let the light follow. A TV or fire pattern is a texture assigned to `light_projector`, which is cheaper than a simulation. For flicker, draw the curve in a `Curve` and read it over time, so the sound designer can edit it to match the bulb's buzz.
 
-### 5. تطبيقها في الإنتاج
-اجعل المصباح مشهداً واحداً (Scene) يجمع النموذج والمادة المضيئة و`SpotLight3D` ومشغل الهمهمة، فلا يمكن وضع ضوء بلا جسمه وصوته. للأرجحة حرّك العقدة الأم، ودع الضوء يتبعها. نمط التلفاز أو النار خامة تُعطى إلى `light_projector`، وهي أرخص من محاكاة. وللأضواء المتقطعة اكتب المنحنى في `Curve` واقرأه مع الزمن، حتى يعدّله مصمم الصوت ويطابقه مع أزيز اللمبة.
+### 6. Limits
+Sticking literally to the source can leave a character's face black during important dialogue. Allow a weak hidden fill light as long as its direction matches the visible source. And a whole building of flickering bulbs only means a bad electrician.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الالتزام الحرفي بالمصدر قد يترك وجه الشخصية أسود في لحظة حوار مهمة. اسمح بضوء مساعد خفي ضعيف ما دامت جهته تطابق المصدر المرئي. ويفسد الأثر إذا صار كل مصباح يومض: مبنى كامل من اللمبات المرتجفة يعني كهربائياً سيئاً فقط.
+### 7. Taste test
+> **Ask:** Point to the three brightest areas in the shot. Can you see the source, or place it with confidence?
+>
+> **Reject if:** the level designer cannot say who turned on a lit area, unless that is the supernatural event itself.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** أشر إلى أكثر ثلاث مناطق سطوعاً في اللقطة. هل يظهر جسم المصدر، أو يمكن استنتاج مكانه بثقة؟
-> **شرط الرفض:** منطقة مضاءة لا يستطيع مصمم المرحلة أن يقول من أشعلها، ما لم يكن ذلك هو الحدث الخارق نفسه.
+## 24. Show the shadow before the body
 
----
+**Use when:** you are preparing the first appearance of a monster or threatening person, and timing the visible warning.
 
-## 24. [البيئة والإضاءة] مسرح الظلال الممتدة قبل ظهور الوحش (Elongated Shadow Play Telegraphing Unseen Threats)
+### 1. Human core
+A mother stands in front of the bedside lamp and her shadow covers the ceiling. The child knows who it is and still pulls up the blanket. A monster that enters the frame whole gives the player information. Its shadow gives them three seconds of knowing something is coming, without knowing what it is or whether it has seen them.
 
-### 1. الجوهر البشري
-الظل يصل قبل صاحبه ويكذب في الحجم. أمّ تقف أمام مصباح السرير فيغطي ظلها السقف، والطفل يعرف أنها أمه، ومع ذلك يشد الغطاء. الوحش الذي يدخل الكادر كاملاً يعطي اللاعب معلومة، أما ظله على الجدار فيعطيه وقتاً، وهذا الوقت أقسى: ثلاث ثوانٍ يعرف فيها أن شيئاً قادم، ولا يعرف ما هو ولا هل رآه.
+### 2. In practice
+- Put the light behind the creature and low, 0.3–0.6 meters high, so the shadow swells as it nears the light and shrinks as it nears the wall.
+- Give the player 2.5–4 seconds between the shadow's first appearance and the body's entrance, and a passage or hiding place within half that time.
+- Make the shadow readable by one mark: a longer arm, a tilted head, a dragged tool. Three marks amount to none.
+- Of every five shadows, make two innocent (a coat on a hanger, a fan), so the player doubts their guess.
+- Turn off shadow casting on small objects in that room to keep the wall clean.
 
-### 2. التنفيذ العملي
-- ضع الضوء خلف الكائن ومنخفضاً، على ارتفاع 0.3–0.6 متر، حتى يتضخم الظل كلما اقترب من الضوء ويصغر حين يقترب من الجدار.
-- امنح اللاعب 2.5–4 ثوانٍ بين أول ظهور للظل ودخول الجسم، وممراً أو مخبأ يستطيع بلوغه في نصف هذه المدة.
-- اجعل الظل مقروءاً بعلامة واحدة: ذراع أطول، رأس مائل، أداة تُجر. ثلاث علامات تعني لا علامة.
-- لكل خمسة ظلال، ليكن اثنان بريئين: معطف على علّاقة، مروحة. اللاعب يحتاج سبباً ليشك في ظنه.
-- أوقف إسقاط الظل عن الأغراض الصغيرة في تلك الغرفة، ليبقى الجدار ورقة نظيفة.
+### 3. Dead vs alive
+- **Dead:** a monster's shadow painted on the wall, ignoring the light, and then the monster jumps out screaming from the opposite side.
+- **Alive:** a parked car's headlights shine through the open door and throw a woman's shadow on the wall, slowly combing her hair. You turn to the door, and nobody is there. When you turn back, the shadow has stopped combing and is facing you.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ظل وحش مرسوم كصورة ثابتة على جدار، لا يتحرك مع الضوء، ثم يقفز الوحش من الجهة المعاكسة مع صرخة.
-- **حيّ ✅ (ذائقة بشرية):** ضوء سيارة متوقفة يدخل من الباب المفتوح. على الجدار ظل امرأة تمشط شعرها ببطء. تلتفت إلى الباب، ولا أحد هناك. حين تعود إلى الجدار يكون الظل قد توقف عن التمشيط، ووجهه نحوك.
+### 4. In real games
+- *Alan Wake 2*: the editor at [GamesBeat](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/) noticed that some shadows in the dark New York attack you and some do not, and began to distrust every shadow. The ratio of innocent to deadly is the design work.
+- *Amnesia: The Bunker*: the flickering light around the monster does two jobs, Olsson explains in [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/). It warns of the approach while the generator is running, and it hides the monster so the player never gets a clear view.
+- *Little Nightmares*: one of its strongest moments is a pair of arms reaching into a gap between walls in search of Six, and not seeing their owner makes it more frightening, according to [Game Developer](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Alan Wake 2:** لاحظ محرر [GamesBeat](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/) أن بعض الظلال في نيويورك المظلمة يهاجمك وبعضها لا يفعل، فصار يرتاب في كل ظل يراه. النسبة بين البريء والقاتل هي التصميم كله.
-- **Amnesia: The Bunker:** الضوء المتقطع حول الوحش يخدم غرضين، كما يشرح أولسون في [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/): ينبّه اللاعب إلى اقترابه عندما يعمل المولد، ويخفيه فلا يحصل على رؤية واضحة له.
-- **Little Nightmares:** من أقوى لحظاتها ذراعان تمتدان إلى فراغ بين الجدران بحثاً عن سيكس، وعدم رؤية صاحبهما يزيدها رعباً، بحسب [Game Developer](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
+### 5. In production
+To separate shadow from body, set `cast_shadow` (in `GeometryInstance3D`) to Shadows Only on a copy of the model. Move it along a `PathFollow3D` between a `SpotLight3D` with `shadow_enabled` and the wall, and raise the shadow atlas resolution if edges look jagged. In 2D, `PointLight2D` with `LightOccluder2D` gives a long shadow cheaply. Make each shadow a separate scene with a name and duration, so they are easy to count.
 
-### 5. تطبيقها في الإنتاج
-تستطيع فصل الظل عن الجسم: نسخة من النموذج يكون `cast_shadow` فيها على وضع «ظل فقط» (Shadows Only) في `GeometryInstance3D`، فتسقط ظلاً ولا تُرى. حرّكها على مسار `PathFollow3D` بين `SpotLight3D` والجدار، مع `shadow_enabled`، ورفع دقة أطلس الظلال إذا ظهرت حواف مسننة. في 2D يعطي `PointLight2D` مع `LightOccluder2D` ظلاً طويلاً بتكلفة قليلة. كل ظل من هذا النوع مشهد مستقل باسمه ومدته، ليسهل عدّها وتوزيعها.
+### 6. Limits
+A shadow that always precedes the monster becomes a comfortable alarm bell. Break it once with a shadow and no monster, then once with a monster and no shadow, and repeat neither. Fix the player's entry angle first, or the shadow falls on a wall nobody saw.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الظل الذي يسبق الوحش دائماً يتحول إلى جرس إنذار عادل ومريح. اكسره مرة: ظل بلا وحش، ثم وحش بلا ظل، ولا تكرر أياً منهما. وإذا كان الظل على ظهر اللاعب أو خارج مجال رؤيته فقد أنفقت المشهد على جدار لم يره أحد، فثبّت زاوية الدخول أولاً.
+### 7. Taste test
+> **Ask:** In the test recording, did the player change speed or direction, or switch off the flashlight, before the body entered the frame?
+>
+> **Reject if:** the shadow's direction does not match the visible light source, or the warning is shorter than the time needed to reach the nearest hiding place.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** في تسجيل الاختبار، هل غيّر اللاعب سرعته أو اتجاهه أو أطفأ مصباحه قبل أن يدخل الجسم الكادر؟
-> **شرط الرفض:** ظل اتجاهه لا يطابق مصدر الضوء المرئي، أو زمن تحذير أقصر من الزمن اللازم للوصول إلى أقرب مخبأ.
+## 25. Stop the room at one exact minute
 
----
+**Use when:** you are furnishing a suddenly abandoned room that should tell its story without a note.
 
-## 25. [البيئة والإضاءة] السرد البيئي عبر آثار الحياة المنقطعة فجأة (Interrupted-Life Environmental Storytelling)
+### 1. Human core
+A cup of tea, half full, with a thin film on top. The chair is pushed back at the angle of someone who got up fast. The scene hurts because that person meant to come back. A corpse says somebody died. Homework stopped at question four says somebody was going to finish it after dinner.
 
-### 1. الجوهر البشري
-كوب شاي نصفه ممتلئ وعليه غشاء رقيق. الكرسي مدفوع إلى الخلف بزاوية من قام بسرعة. المشهد يؤلم لأن الشخص كان ينوي العودة. الجثة تخبرك بأن أحداً مات، أما الواجب المدرسي المتوقف عند السؤال الرابع فيخبرك بأن أحداً كان سيكمله بعد العشاء. مهمتك أن تعثر على الدقيقة التي توقف فيها كل شيء، ثم تترك كل غرض في مكانه عندها.
+### 2. In practice
+- Write a time and a cause for the room before placing anything: "7:20 p.m., a knock at the door." Everything must agree with that minute.
+- Use three layers of objects: daily habit (5–8 things), interruption (two or three things moved in a hurry), and one absence (the place of something taken).
+- Do not write a note that explains the scene. If the room needs one, the objects have failed.
+- Put the strongest detail where the player is forced to stand: beside the key, or behind the door they close.
+- Let one object contradict the clock, such as a candle still burning. That is the new problem they carry into the next room.
 
-### 2. التنفيذ العملي
-- اكتب للغرفة ساعة وسبباً قبل وضع أي غرض: «7:20 مساءً، طرق على الباب». كل شيء يجب أن يوافق هذه الدقيقة.
-- ثلاث طبقات من الأغراض: عادة يومية (5–8 أشياء)، قطع (شيئان أو ثلاثة تحركت بعجلة)، وغياب واحد (مكان شيء أُخذ).
-- لا تكتب ملاحظة تشرح المشهد. إذا احتاجت الغرفة ورقة لتُفهم فالأغراض لم تعمل.
-- ضع التفصيلة الأقوى حيث يقف اللاعب مضطراً: بجانب المفتاح أو خلف الباب الذي يغلقه.
-- غرض واحد يخالف الساعة: شمعة ما زالت مشتعلة. هذه هي المشكلة الجديدة التي يحملها معه إلى الغرفة التالية.
+### 3. Dead vs alive
+- **Dead:** a children's room with a headless doll, a rocking chair moving by itself, and "HELP ME" in blood on the wall. Every object is scary, and none belongs to a particular child.
+- **Alive:** two identical beds. The first is made, with folded pajamas on it. The second has no sheet, and under its foot is a school bag packed for tomorrow. Inside the door are two columns of pencil height marks, one ending a year before the other.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة أطفال فيها دمية مقطوعة الرأس، وأرجوحة تتحرك وحدها، و«ساعدوني» بالدم على الجدار. كل غرض يخيف، ولا غرض يخص طفلاً بعينه.
-- **حيّ ✅ (ذائقة بشرية):** سريران متشابهان. الأول مرتب وعليه بيجامة مطوية. الثاني بلا ملاءة، وتحت طرفه حقيبة مدرسة مجهزة ليوم غد. على الباب من الداخل علامات طول بالقلم، توقفت إحداها قبل الأخرى بسنة.
+### 4. In real games
+- *SOMA*: in [the pillars article](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/), Thomas Grip describes how one level began with scratches on the walls, until the team realized the character had a whiteboard marker and changed the drawings. Grip adds that an audio log's placement alone should tell you something of the story.
+- *Little Nightmares*: the team wanted you to feel you could reach into the rooms and touch things, and perhaps wonder whether you should, an idea that grew out of a dollhouse tech demo, according to [Game Developer](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-). From play: heaps of shoes deep in the ship show how many have passed through.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **SOMA:** في [مقال الركائز](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/) يصف توماس غريب كيف بدأوا في إحدى المراحل بخدوش على الجدران، ثم انتبهوا إلى أن الشخصية كان معها قلم سبورة، فغيّروا الرسوم. ويقول إن موضع التسجيل الصوتي وحده يجب أن يخبرك بشيء من القصة.
-- **Little Nightmares:** أراد الفريق أن تشعر كأنك تستطيع مد يدك إلى الغرف ولمس الأشياء، وأن تتساءل ربما هل ينبغي لك ذلك، وهي فكرة نشأت من عرض تقني لبيت دمى، كما في [Game Developer](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-). ومن اللعب نفسه، أكوام الأحذية في أعماق السفينة تحكي عدد من مرّوا دون أن يُنطق رقم.
+### 5. In production
+Make a sheet for each room: the time, who was here, what they were doing, what they took. See whether a colleague can rewrite it from the screenshot alone. In Blender, prepare everyday objects in two versions, used and abandoned: a clean cup and one with a lip mark. In the editor, group the interruption objects under a node named `interruption` and hide it to see the room before the event. If both rooms look alike, those objects are weak.
 
-### 5. تطبيقها في الإنتاج
-اعمل ورقة لكل غرفة: الساعة، من كان هنا، ماذا كان يفعل، ماذا أخذ. مرر الورقة على زميل وانظر هل يستطيع إعادة كتابتها من اللقطة فقط. في Blender جهّز الأغراض اليومية بنسختين، مستعملة ومتروكة: كوب نظيف وكوب بأثر شفاه. وفي المحرر اجمع أغراض القطع تحت عقدة `interruption`، وأخفها بضغطة لترى الغرفة قبل الحدث. إذا بدت الغرفتان متشابهتين فأغراض القطع ضعيفة.
+### 6. Limits
+The eye goes numb after five tragic rooms in a row. Put ordinary rooms with no story between them, so the player stops to look again. When a room deals with suicide or harm, show the absence and its effect on those left behind. Never show the means or arrange it as decor.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تتبلد العين بعد خمس غرف مأساوية متتالية. ضع بينها غرفاً عادية بلا قصة، حتى يعود اللاعب إلى التوقف. وحين تتناول الغرفة انتحاراً أو إيذاءً فأظهر الغياب وأثره على من بقي، ولا تعرض الوسيلة ولا ترتبها كديكور.
+### 7. Taste test
+> **Ask:** Can a player say what the person would have done a minute later if nothing had interrupted them?
+>
+> **Reject if:** understanding the room requires written text, or two objects belong to contradictory times by accident.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب أن يقول ماذا كان الشخص سيفعل بعد دقيقة لو لم ينقطع كل شيء؟
-> **شرط الرفض:** إذا احتاج فهم الغرفة إلى نص مكتوب، أو وُجد غرضان ينتميان إلى ساعتين متناقضتين بلا قصد.
+## 26. Teach a space, then break one rule
 
----
+**Use when:** you are designing a corridor or building whose length or layout changes between two visits.
 
-## 26. [البيئة والإضاءة] التنافر المكاني والعمارة المستحيلة (Uncanny Liminal Spaces & Impossible Architecture)
+### 1. Human core
+You count your steps down the hallway at home, half asleep, and reach the door after nine. Tonight it took fourteen. There is no monster and no sound, and you still will not sleep. Our bodies learn a place's lengths without consulting us, and impossible architecture works by striking that quiet memory. Open distortion, such as staircases hanging in the sky, dazzles players and reassures them that this is a dream.
 
-### 1. الجوهر البشري
-تعدّ خطواتك في ممر بيتك وأنت نصف نائم، فتصل إلى الباب بعد تسع خطوات. الليلة احتجت إلى أربع عشرة. لا يوجد وحش، ولا صوت، ومع ذلك لن تنام. المكان هو آخر شيء نشك فيه، لأن أجسامنا تحفظ أطواله دون أن تستشيرنا. العمارة المستحيلة تعمل حين تضرب هذا الحفظ الهادئ، فيقف اللاعب ويعود ليعدّ من جديد. والتشويه الصريح، كالسلالم المعلقة في السماء، يبهره بصرياً ويتركه مطمئناً إلى أنه في حلم.
+### 2. In practice
+- Teach the measurement first. Have the player cross the space at its correct length at least three times, then change it.
+- Start with one deviation, at 1.4–1.6 of the original length. Below 1.2 it goes unnoticed, and above double it becomes a spectacle.
+- Keep everything except the broken rule completely ordinary: same paint, same bulb, same footstep sound.
+- Move the player from one version to the other while their back is to the change, or behind a closing door.
+- The hero must not comment before the player does. Leave at least 10 seconds, then one small line such as "It was shorter."
 
-### 2. التنفيذ العملي
-- علّمه القياس أولاً: اجعله يعبر المكان ثلاث مرات على الأقل بطوله الصحيح، وبعدها غيّره.
-- ابدأ بانحراف واحد بنسبة 1.4–1.6 من الطول الأصلي. أقل من 1.2 لا يُلاحظ، وأكثر من ضعفين يصير مشهداً استعراضياً.
-- أبقِ كل ما عدا القاعدة المكسورة عادياً تماماً: نفس الدهان، نفس اللمبة، نفس صوت الخطوة.
-- انقل اللاعب من نسخة إلى أخرى وظهره للتغيير، أو خلف باب يُغلق.
-- لا يعلّق البطل قبل اللاعب. اترك 10 ثوانٍ على الأقل، ثم جملة واحدة صغيرة مثل: «كان أقصر» (*It was shorter.*).
+### 3. Dead vs alive
+- **Dead:** endless yellow corridors copied from the internet, repeating for twenty minutes with no difference between them. The strangeness was used up before the player arrived.
+- **Alive:** an apartment with three windows on the street. From outside, the player counted four. On the fourth visit the hallway closet is slightly deeper, with a curtain at the back and daylight behind it.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ممرات صفراء لا نهائية منسوخة من الإنترنت، تتكرر عشرين دقيقة بلا فرق بين واحد وآخر. الغرابة استُهلكت قبل أن يصل اللاعب.
-- **حيّ ✅ (ذائقة بشرية):** شقة بثلاث نوافذ على الشارع. من الخارج عدّها اللاعب: أربع. في زيارته الثالثة يجد خزانة الممر أعمق قليلاً، وفي آخرها ستارة، ووراءها ضوء نهار.
+### 4. In real games
+- *Signalis* and *Silent Hill 2*: [Hannan's article](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) describes the heroine jumping into hole after hole, like James Sunderland, and sees Silent Hill as closer to a closed box than a physical place, taking a shape that belongs to whoever opens it.
+- *SOMA*: Thomas Grip tells [Game Developer](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters) about a level inspired by a game that is nothing but walking down stairs, where anticipation kept building because nothing happened. In testing, players split almost evenly: the best part of the game, or the most hated.
+- *P.T.*: [the Wayline blog](https://www.wayline.io/blog/silence-is-scary-sound-design-horror-games) singles out its endlessly looping corridor, broken by moments of complete silence.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Signalis وSilent Hill 2:** يصف [مقال Hannan](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) البطلة وهي تقفز في حفرة بعد حفرة، مثل جيمس سندرلاند، ويرى أن سايلنت هيل أقرب إلى صندوق مغلق منه إلى مكان فيزيائي، يأخذ شكلاً يخص من يفتحه. الاستحالة هناك لها صاحب.
-- **SOMA:** يحكي توماس غريب في [Game Developer](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters) عن مرحلة ألهمتها لعبة كل ما فيها نزول درج، فالترقب ظل يتراكم لأنه لم يحدث شيء. وعند التجربة انقسم اللاعبون مناصفة تقريباً: الأفضل في اللعبة، أو الأكره.
-- **P.T.:** تتوقف [مدونة Wayline](https://www.wayline.io/blog/silence-is-scary-sound-design-horror-games) عند ممرها الذي يدور على نفسه بلا نهاية وتتخلله لحظات صمت تام.
+### 5. In production
+You do not need complex portals. Build two identical copies of the corridor and put an `Area3D` where the player can see neither end. Then move their position by the same offset, preserving speed and camera direction. Use a `VisibleOnScreenNotifier3D` to confirm that changing objects are out of frame before you swap them. Match the baked lighting between copies, because a small color difference exposes the move faster than a difference in geometry.
 
-### 5. تطبيقها في الإنتاج
-لا تحتاج إلى بوابات معقدة. ابنِ نسختين متطابقتين من الممر، وضع `Area3D` في منطقة لا يرى منها اللاعب أي طرف، ثم انقل موضعه بالإزاحة نفسها مع حفظ السرعة واتجاه الكاميرا. تأكد من أن الأجسام المتغيرة خارج الكادر بعقدة `VisibleOnScreenNotifier3D` قبل تبديلها. طابق الإضاءة المخبوزة بين النسختين، لأن فرقاً صغيراً في اللون يفضح النقل أسرع من فرق في الهندسة.
+### 6. Limits
+If the player has a navigation task, such as returning a key to a distant room, a place that changes becomes a punishment. Keep the impossible in sections that do not require remembering the route. An empty section is a real risk, as the *SOMA* test shows, so make your first version shorter than three minutes and measure.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كان اللاعب يحمل مهمة ملاحية، مثل إعادة مفتاح إلى غرفة بعيدة، فالمكان الذي يتغير يصير عقوبة. اعزل الاستحالة في مقاطع لا تتطلب حفظ الطريق. وخطر المقطع الخالي حقيقي كما رأيت في تجربة SOMA، فاجعل طوله الأول أقل من ثلاث دقائق وقِس.
+### 7. Taste test
+> **Ask:** Did the tester turn back at least once to check the place, without being told to?
+>
+> **Reject if:** the designer cannot write the broken rule in one sentence, or two rules break together in the same room.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل عاد لاعب الاختبار أدراجه مرة واحدة على الأقل ليتأكد من المكان، دون أن يُطلب منه ذلك؟
-> **شرط الرفض:** إذا لم يستطع المصمم أن يكتب القاعدة المكسورة في جملة واحدة، أو انكسرت قاعدتان معاً في الغرفة نفسها.
+## 27. Take sounds away before the important moment
 
----
+**Use when:** you are distributing music across the map, or a sound comes before every danger.
 
-## 27. [البيئة والإضاءة] الصمت الاستراتيجي بدلاً من ورق الجدران الصوتي (Strategic Silence Over Constant Sonic Wallpaper)
+### 1. Human core
+The kitchen fridge stops, and you realize it had been running. Silence in a horror game does the same: it reveals that something was keeping you from hearing the house. Constant threatening music is a blanket. After fifteen minutes nobody hears it, and when it rises it tells players when to be afraid. Take it away and they start listening to themselves: a footstep, the cloth of a jacket, then a third sound that is not theirs.
 
-### 1. الجوهر البشري
-الثلاجة في المطبخ تتوقف فجأة، فتنتبه أنها كانت تعمل. هذه أفضل صورة لما يفعله الصمت في لعبة رعب: يكشف أن شيئاً كان يحميك من سماع البيت. الموسيقى المهددة المستمرة تفعل العكس، فهي بطانية. بعد ربع ساعة لا يسمعها أحد، وحين ترتفع تقول للاعب بالضبط متى يخاف. اسحبها، وسيبدأ في الإصغاء إلى نفسه: خطوته، قماش سترته، ثم الصوت الثالث الذي لا يخصه.
+### 2. In practice
+- Designed silence carries a very faint room tone, around −50 dBFS. Digital zero sounds like broken headphones.
+- Start with music in no more than 20–25% of exploration time, always with a reason to enter and to leave.
+- Before the important moment, remove the place's layers one at a time over 6–10 seconds: wind, then pipes, then the bulb's buzz. Leave 3–5 seconds with nothing but the player.
+- Let half of these withdrawals end in nothing. If every silence leads to a scare, you have made new warning music.
+- Keep sudden peaks no more than about 10–12 dB above the usual play level.
 
-### 2. التنفيذ العملي
-- الصمت المصمم يحمل نغمة غرفة (Room Tone) خافتة جداً، نحو −50 dBFS. الصفر الرقمي يبدو عطلاً في السماعة.
-- ابدأ بموسيقى لا تتجاوز 20–25% من وقت الاستكشاف، ولها دائماً سبب دخول وسبب خروج.
-- قبل اللحظة المهمة أخرج طبقات المكان واحدة واحدة على 6–10 ثوانٍ: الريح، ثم الأنابيب، ثم أزيز اللمبة. اترك 3–5 ثوانٍ لا يبقى فيها إلا اللاعب.
-- دع نصف هذه الانسحابات ينتهي بلا شيء. إذا كان كل صمت مقدمة لفزعة فقد صنعت موسيقى تحذير جديدة.
-- اجعل ذروة أي صوت مفاجئ أعلى من مستوى اللعب المعتاد بنحو 10–12 dB كحد أقصى.
+### 3. Dead vs alive
+- **Dead:** a two-minute "Dark Ambient" track that loops from the title screen to the end, plus drums that rise whenever an enemy comes within ten meters.
+- **Alive:** a laundry room with three washers running. The first finishes its cycle, then the second. When the third stops, the player hears the tap dripping, and hears that someone in the next room was also waiting for it to stop.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مقطوعة «Dark Ambient» مدتها دقيقتان تدور منذ شاشة البداية حتى النهاية، ومعها قرع يعلو كلما اقترب عدو بعشرة أمتار.
-- **حيّ ✅ (ذائقة بشرية):** قاعة غسيل، وثلاث غسالات تدور. تنهي الأولى دورتها، ثم الثانية. حين تتوقف الثالثة يسمع اللاعب تنقيط الحنفية، ويسمع أن أحداً في الغرفة المجاورة كان ينتظر توقفها أيضاً.
+### 4. In real games
+- *Amnesia: The Dark Descent*: [the Wayline blog](https://www.wayline.io/blog/silence-is-scary-sound-design-horror-games) presents it as an example of sparse music and sounds from inside the world (creaking doors, dripping, rats) with measured silence. The same article warns about the other extreme: a completely silent environment feels sterile and may lower tension.
+- From Steam complaints: [Steam Page Analyzer](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) lists painfully loud sound as a complaint in its own right in one game, and advises comparing scare peaks with the normal play level on headphones.
+- *Darkwood* (from play): siege nights leave you with creaking wood and footsteps, so you turn the character's head toward every crack.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Amnesia: The Dark Descent:** تعرضها [مدونة Wayline](https://www.wayline.io/blog/silence-is-scary-sound-design-horror-games) مثالاً على موسيقى قليلة وأصوات من داخل العالم: صرير أبواب، تنقيط، جرذان، مع صمت محسوب. والمقال نفسه يحذر من الطرف الآخر، فالبيئة الصامتة كلياً تبدو معقمة وقد تخفض التوتر.
-- **من شكاوى Steam:** تشير [دراسة Steam Page Analyzer](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) إلى الصوت المرتفع إلى حد الألم كشكوى قائمة بذاتها في إحدى الألعاب، وتنصح بمقارنة ذروة أصوات الفزع بمستوى اللعب العادي عبر السماعات.
-- **Darkwood (ملاحظة من اللعب):** ليالي الحصار تترك لك أصوات الخشب والخطوات، فتدير رأس الشخصية نحو كل طقة.
+### 5. In production
+Split the Godot buses into `Music`, `RoomTone`, `Ambience`, `Player`, and `Threat`. Write a `drop_to_silence(seconds)` function that lowers `Ambience` gradually with `AudioServer.set_bus_volume_db()` inside `tween_method`, and raises `Player` by 2–3 dB at the same time. Put a peak limiter on the master bus. To review the map's sound, record ten minutes of play and open the file as a waveform. If it looks like one rectangle, there is no silence.
 
-### 5. تطبيقها في الإنتاج
-افصل النواقل (Buses) في Godot إلى: `Music`، `RoomTone`، `Ambience`، `Player`، `Threat`. اكتب دالة `drop_to_silence(seconds)` تخفض `Ambience` تدريجياً عبر `AudioServer.set_bus_volume_db()` داخل `tween_method`، وترفع `Player` بمقدار 2–3 dB في الوقت نفسه. ضع محدّد ذروة على الناقل الرئيسي. لمراجعة الخريطة صوتياً سجّل عشر دقائق لعب، وافتح الملف كموجة: إذا بدا مستطيلاً واحداً فلا يوجد صمت.
+### 6. Limits
+Silence exposes the quality of your recordings. One repeated footstep sounds like a machine once nothing covers it, so prepare five samples per surface before removing the music. TV speakers in a room full of people lose the room tone, so never hang necessary information on a faint sound alone.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الصمت يكشف جودة تسجيلاتك. خطوة واحدة مكررة بلا تنويع تُسمع كآلة عندما لا يغطيها شيء، فجهّز خمس عينات لكل سطح قبل حذف الموسيقى. وعلى سماعات تلفاز في غرفة فيها ناس تضيع نغمة الغرفة كلها، فلا تعلّق معلومة ضرورية على صوت خافت وحده.
+### 7. Taste test
+> **Ask:** Does every ten minutes of play contain a stretch of at least 20 seconds without music, where the hero's footsteps are clearly heard?
+>
+> **Reject if:** one track loops without a break across more than one area, or a sudden sound exceeds the usual level by more than 12 dB.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل توجد في كل عشر دقائق لعب فترة لا تقل عن 20 ثانية بلا موسيقى، تُسمع فيها خطوات البطل بوضوح؟
-> **شرط الرفض:** مقطوعة تدور بلا توقف في أكثر من منطقة، أو صوت مفاجئ يتجاوز المستوى المعتاد بأكثر من 12 dB.
+## 28. Put a real event behind the wall
 
----
+**Use when:** you are designing sounds behind doors and walls, or a pursuer who is heard before being seen.
 
-## 28. [البيئة والإضاءة] توظيف المساحة خارج الكادر صوتياً (Weaponizing Off-Screen Acoustic Space)
+### 1. Human core
+The neighbors are moving furniture at two in the morning. You can tell it is heavy and that it is being dragged in stages, and you cannot tell why. Within a minute your head has written the worst explanation. A muffled sound through a wall gives direction and weight and withholds the meaning. Any 3D model you build for that thing will be smaller than what the player imagined.
 
-### 1. الجوهر البشري
-الجيران يحركون أثاثاً في الثانية ليلاً. تعرف من الصوت أنه شيء ثقيل، وأنه يُسحب على مراحل، ولا تعرف لماذا. خلال دقيقة يكون رأسك قد كتب أسوأ تفسير ممكن. الصوت المكتوم من خلف جدار يعطي الاتجاه والوزن، ويحجب المعنى، فيشغّل خيال اللاعب على أصعب جزء. وأي نموذج ثلاثي الأبعاد تصنعه لذلك الشيء سيكون أصغر مما تخيّله.
+### 2. In practice
+- Treat the wall as a filter: 8–14 dB quieter, with frequencies above 700–1200 Hz cut. When the door opens, the full spectrum returns within 0.2 seconds.
+- Write the sound a three-stage story the player can follow: something is dragged, it stops, then it is heard closer. Without stages it becomes decor.
+- Give every off-screen sound a real place on the map. A player who goes there should find a trace: a line on the floor, an overturned chair.
+- Space sounds irregularly, 25 to 90 seconds apart, and never play the same sample twice in a row.
+- Caption nonverbal sounds with a direction: [heavy dragging, above you].
 
-### 2. التنفيذ العملي
-- عامل الجدار كمرشح: خفض 8–14 dB، وقطع للترددات فوق 700–1200 هرتز. عند فتح الباب يعود الطيف كاملاً خلال 0.2 ثانية.
-- اكتب للصوت قصة من ثلاث مراحل يستطيع اللاعب متابعتها: يُسحب شيء، يتوقف، ثم يُسمع أقرب. جملة صوتية بلا مراحل تصير ديكوراً.
-- لكل صوت خارج الكادر مكان حقيقي في الخريطة. إذا ذهب اللاعب إليه فليجد أثراً: خطاً على الأرض، كرسياً مقلوباً.
-- فاصل غير منتظم بين 25 و90 ثانية، مع منع العينة نفسها من التكرار مرتين متتاليتين.
-- أضف ترجمة للأصوات غير المنطوقة مع اتجاه: [سحب ثقيل، فوقك].
+### 3. Dead vs alive
+- **Dead:** a stock stereo file of whispers and distant screams that plays in every room. It comes from both sides at once, so no side is worth fearing.
+- **Alive:** at a locked door, the player hears a muffled voice counting: "Seven... eight..." They search for the key for ten minutes. When they return, the count has reached four hundred and twelve. They turn the key, and it goes quiet.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ملف ستيريو جاهز فيه همسات وصرخات بعيدة يعمل في كل غرفة. يصل الصوت من الجهتين معاً، فلا جهة تُخشى.
-- **حيّ ✅ (ذائقة بشرية):** يقف اللاعب عند باب مقفل ويسمع شخصاً يعدّ بصوت مكتوم: «سبعة... ثمانية...» (*Seven... eight...*). يبحث عن المفتاح عشر دقائق. عندما يعود يكون العدّ قد وصل إلى أربعمئة واثني عشر. يدير المفتاح، فيسكت.
+### 4. In real games
+- *SOMA*: Thomas Grip says in [Game Developer](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters) that the team relied heavily on getting play out of nothing: you hear the noise and stand in a room wondering where the monster might come from. Grip admits that some longtime players got bored of it.
+- *Alien: Isolation*: in [Wayline's reading](https://www.wayline.io/blog/silence-is-scary-sound-design-horror-games), the skill lies in the ambiguity between a bursting pipe and the creature coming closer.
+- *Little Nightmares VR*: the team developed nonlinear sound propagation that lets certain sounds through vents and small gaps, according to [80.lv](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design).
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **SOMA:** يقول توماس غريب في [Game Developer](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters) إن الفريق اعتمد كثيراً على استخراج اللعب من «لا شيء»: تسمع الضوضاء، وتقف في غرفة تتساءل من أين قد يأتي الوحش. ويقر بأن بعض اللاعبين القدامى ملّوا ذلك.
-- **Alien: Isolation:** في [قراءة Wayline](https://www.wayline.io/blog/silence-is-scary-sound-design-horror-games) تكمن البراعة في الالتباس: هل هو أنبوب ينفجر، أم الكائن يقترب؟
-- **Little Nightmares VR:** طوّر الفريق انتشاراً صوتياً غير خطي يسمح لأصوات معينة بالمرور عبر فتحات التهوية والثغرات الصغيرة، حسب [80.lv](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design).
+### 5. In production
+Start with an `AudioStreamPlayer3D` and set `unit_size` and `max_distance` for each sound by its weight. For muffling, cast a ray between listener and source five times a second. If it hits a wall, switch the `bus` property to a bus named `Occluded` with an `AudioEffectLowPassFilter`, and lower `volume_db` with a short `Tween`. Get variation from `AudioStreamRandomizer`. For room echo, use an `Area3D` with its reverb bus enabled. Test with eyes closed: can a colleague point to where the sound is?
 
-### 5. تطبيقها في الإنتاج
-ابدأ بعقدة `AudioStreamPlayer3D` واضبط `unit_size` و`max_distance` لكل صوت حسب وزنه. للكتم أطلق شعاعاً بين المستمع والمصدر خمس مرات في الثانية، وإذا اصطدم بجدار فحوّل خاصية `bus` إلى ناقل باسم `Occluded` عليه `AudioEffectLowPassFilter`، واخفض `volume_db` بـ `Tween` قصير. التنويع من `AudioStreamRandomizer`. ولصدى الغرف استعمل `Area3D` مع تفعيل ناقل الصدى الخاص بها. اختبر بعينين مغمضتين: هل يستطيع زميلك أن يشير بيده إلى مكان الصوت؟
+### 6. Limits
+Mystery and bad information are close neighbors. [The same analysis of Steam reviews](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) reports a complaint that sound in *Remothered* does not tell you whether the pursuer is beside you or upstairs. When a threat is active and can kill, its direction must be honest. Keep ambiguity for the kind of sound, and for times without real danger.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الفرق بين الغموض وسوء المعلومات دقيق. ينقل [تحليل مراجعات Steam](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) شكوى من *Remothered* بأن الصوت لا يخبرك هل المطارد بجانبك أم في الطابق الأعلى. حين يكون التهديد نشطاً ويمكن أن يقتلك، يجب أن يكون الاتجاه صادقاً. احتفظ بالالتباس لنوع الصوت، ولأوقات لا يوجد فيها خطر فعلي.
+### 7. Taste test
+> **Ask:** Can the tester describe what is behind the door in one sentence, and point to it, before seeing it?
+>
+> **Reject if:** a threatening sound has no position on the map, or players misjudge which floor an actual pursuer is on.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب الاختبار أن يصف ما وراء الباب بجملة، وأن يشير إلى جهته، قبل أن يراه؟
-> **شرط الرفض:** صوت مهدد لا يوجد له موضع في الخريطة، أو مطارد فعلي يخطئ اللاعبون في تحديد طابقه.
+## 29. Build dread from bass players can hear
 
----
+**Use when:** you are making a bass hum or a dissonant layer, or about to trust a "fear frequency" file.
 
-## 29. [البيئة والإضاءة] الترددات التحت-سمعية والتنافر النغمي المجهري (Sub-Bass Dread, Infrasound & Micro-Dissonance)
+### 1. Human core
+Horror articles repeat the idea that a wave below 20 Hz plants fear directly in the body. The evidence conflicts, listener expectation may explain part of the effect, and most players' headphones do not reproduce those frequencies. What works is simpler: a barely audible bass like a distant truck, and two close notes that never resolve.
 
-### 1. الجوهر البشري
-لنبدأ بتصفية الأسطورة. تنتشر في مقالات الرعب فكرة أن موجة تحت 20 هرتز تزرع الخوف في الجسد مباشرة. الأدلة على ذلك متضاربة، وتوقّع المستمع قد يفسر جزءاً من الأثر، وسماعات أغلب اللاعبين لا تعيد هذه الترددات أصلاً. ما يعمل فعلاً أبسط وأقرب: صوت جهير مسموع بالكاد يشبه محركاً أو شاحنة بعيدة، ونغمتان متلاصقتان لا تستقران. الأذن تنتظر أن ينحل هذا القلق الصغير، وأنت لا تحله.
+### 2. In practice
+- Put the weight between 40 and 90 Hz. Start with 55 Hz against 57 Hz, which beats twice a second like a ripple.
+- Add the layer's harmonics (110, 165, 220 Hz and up) with light saturation, 8–12 dB lower. Small speakers cannot play 55, but the ear tends to infer the fundamental from its harmonics.
+- For dissonance, play an adjacent semitone: 110 Hz with 116.5. Repeat it two octaves higher (440 with 466) at a lower level so the roughness reaches a phone speaker.
+- Bring the layer in over 20–40 seconds, then stop it suddenly. The cut is what gets heard.
+- Remove everything below 25–30 Hz with a high-pass filter. It eats headroom and reaches nobody.
 
-### 2. التنفيذ العملي
-- ضع الثقل بين 40 و90 هرتز. قاعدة بداية: نغمة 55 هرتز، ومعها 57 هرتز، فينتج خفقان بمعدل مرتين في الثانية تشعر به كتموج.
-- أضف توافقيات الطبقة (110 و165 و220 هرتز وما فوقها) بتشبيع خفيف، بمستوى أقل بـ 8–12 dB. السماعات الصغيرة لا تنقل 55، لكن الأذن تميل إلى استنتاج النغمة الأساسية من توافقياتها.
-- للتنافر اعزف نصف نغمة متلاصقاً: 110 هرتز مع 116.5، وكرره أوكتافين إلى أعلى (440 مع 466) بمستوى أخفض حتى تصل خشونته إلى سماعة الهاتف.
-- غيّر الطبقة ببطء، 20–40 ثانية للدخول، ثم أوقفها فجأة. الانقطاع هو ما يُسمع.
-- اقطع كل ما تحت 25–30 هرتز بمرشح تمرير عالٍ، فهو يأكل مجال الصوت ولا يصل إلى أحد.
+### 3. Dead vs alive
+- **Dead:** a file named "Infrasound 18Hz Fear Frequency" running for the whole game. Laptop speakers play silence, and a subwoofer rattles the neighbors' windows.
+- **Alive:** an archive room hums as if the building's air conditioning were ill. When the player pulls one particular file, one of the tones slides up about a quarter tone. They put the file back, not knowing what changed, and leave faster than they came in.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ملف «Infrasound 18Hz Fear Frequency» مشغّل طوال اللعبة. على سماعة الحاسب المحمول صمت، وعلى مضخم جهير يهتز زجاج الجيران.
-- **حيّ ✅ (ذائقة بشرية):** غرفة أرشيف فيها همهمة كأن مبنى التكييف مريض. عندما يسحب اللاعب ملفاً محدداً تنزلق إحدى النغمتين نصف درجة. لا يعرف ما تغيّر، ويضع الملف ويخرج أسرع مما دخل.
+### 4. In real games
+- *Amnesia: The Bunker*: Fredrik Olsson reveals in [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/) that a Shepard tone, an auditory illusion that seems to descend without end, runs in the background with the generator. Barely audible unless you know about it, it suggests the fuel is running out, and it vanishes when the generator dies.
+- Horror trailer design: Alessandro Romeo describes in [A Sound Effect](https://www.asoundeffect.com/horror-sound-design-techniques/) combining two adjacent semitones such as C and C# for beating and instability, and recommends layers an octave or two apart for weight. The article does not discuss infrasound: a professional gets the effect with audible tools.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Amnesia: The Bunker:** يكشف فريدريك أولسون في [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/) أن نغمة شيبارد (Shepard Tone)، وهي خداع سمعي يبدو نازلاً بلا توقف، تعمل في الخلفية مع المولد. لا تكاد تسمعها ما لم تعرف بها، وتعطي إحساساً بأن الوقود ينفد. وتختفي لحظة موت المولد.
-- **أدوات مصمم مقاطع رعب:** يشرح أليساندرو روميو في [A Sound Effect](https://www.asoundeffect.com/horror-sound-design-techniques/) جمع نصفي نغمة متجاورين مثل C وC#، فيتولد خفقان وعدم استقرار يناسب الأجواء. وينصح بطبقات تفصلها أوكتاف أو اثنان لإضافة الوزن. المقال لا يتحدث عن أصوات تحت السمع، وهذا بحد ذاته مفيد: محترف في المجال يصل إلى أثره بأدوات مسموعة.
+### 5. In production
+Generate the tones in any free audio program and export 30–60 second loops with a clean loop point. Play the two tones from separate players on a `Dread` bus, and move one player's `pitch_scale` between 1.0 and 1.03 with the event. Add an `AudioEffectHighPassFilter` with `cutoff_hz` at 30, then an `AudioEffectSpectrumAnalyzer` during development to confirm the energy is where you think it is. Do the final check on headphones, a TV, and a phone.
 
-### 5. تطبيقها في الإنتاج
-ولّد النغمات في أي برنامج صوت مجاني وصدّرها حلقات طولها 30–60 ثانية بنقطة وصل نظيفة. شغّل الطبقتين كمشغلين منفصلين على ناقل `Dread`، وحرّك `pitch_scale` لأحدهما بين 1.0 و1.03 مع الحدث. أضف `AudioEffectHighPassFilter` بـ `cutoff_hz` يساوي 30، ثم `AudioEffectSpectrumAnalyzer` أثناء التطوير لتتأكد أن الطاقة في المكان الذي تظنه. الفحص النهائي على ثلاثة أجهزة: سماعة رأس، تلفاز، وهاتف.
+### 6. Limits
+Continuous bass tires some players and makes them turn everything down, so cap it at three unbroken minutes and give it its own volume slider. It also swallows dialogue, especially deep male voices, so duck it 4–6 dB under speech. Never claim on your store page that the game's frequencies affect the brain.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الجهير المتواصل يتعب بعض اللاعبين ويدفعهم إلى خفض الصوت كله، فلا تتجاوز ثلاث دقائق متصلة، وضع له شريطاً مستقلاً في إعدادات الصوت. وهو يبتلع الحوار أيضاً، خصوصاً الأصوات الرجالية العميقة، فاخفضه 4–6 dB كلما تكلم أحد. ولا تكتب في صفحة متجرك أن لعبتك تستعمل ترددات تؤثر في الدماغ.
+### 7. Taste test
+> **Ask:** Play the clip on a phone speaker, then stop the layer suddenly. Does the listener notice that something is gone?
+>
+> **Reject if:** nothing audible remains of the layer on a small speaker, or you promise in writing a physical effect you have no evidence for.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** شغّل المقطع على سماعة هاتف ثم أوقف الطبقة فجأة. هل يلاحظ المستمع أن شيئاً غاب؟
-> **شرط الرفض:** طبقة لا يبقى منها شيء مسموع على سماعة صغيرة، أو وعد مكتوب بأثر جسدي لا تملك عليه دليلاً.
+## 30. Hold every asset to one detail charter
 
----
+**Use when:** you are buying a ready-made asset or mixing art sources in one scene.
 
-## 30. [البيئة والإضاءة] توحيد الأبعاد عبر تقنية التقييد البصري المتعمد (Cohesive Visual Fidelity Restraint)
+### 1. Human core
+One beautiful chair ruins the room. It was on sale in an asset store, its scratches are 4K photographs, and the furniture around it has three hundred polygons. The player's eye goes to it on every entrance. On learning it is only a chair, they notice that everything else is made up. A nightmare stays believable while it has one law of detail, however poor.
 
-### 1. الجوهر البشري
-كرسي واحد جميل يفسد الغرفة. اشتراه أحدهم من متجر الأصول لأنه كان بخصم، وفيه خدوش مصورة بدقة 4K، وحوله أثاث من ثلاثمئة مضلع. عين اللاعب تذهب إليه في كل دخول، ويسأل: هل هو مهم؟ وحين يعرف أنه مجرد كرسي ينتبه إلى أن كل شيء آخر مصنوع. الكابوس يصدَّق ما دام له قانون واحد للتفاصيل، مهما كان ذلك القانون فقيراً.
+### 2. In practice
+- Write a charter of five values before the first model: texture density (for example 64 pixels per meter), polygon cap for a small prop (300), animation frames per second (12), character texture size (128×128), and shading type.
+- Work on one reference object until it is good enough, then accept nothing below or above it.
+- Run every purchased asset through one fixed treatment: fewer polygons, a texture from your palette, unified shading. Whatever fails it stays out.
+- Allow one exception with higher detail, for a reason in the story. That is where you spend the shock.
+- Apply the charter to interface, effects, and sound. Smooth modern smoke over a polygonal world breaks it like the chair.
 
-### 2. التنفيذ العملي
-- اكتب ميثاقاً من خمسة أرقام قبل أول نموذج: كثافة الخامة (مثلاً 64 بكسلاً للمتر)، حد المضلعات للغرض الصغير (300)، عدد إطارات التحريك في الثانية (12)، حجم خامة الشخصية (128×128)، ونوع التظليل.
-- اصنع غرضاً مرجعياً واحداً حتى يصير «جيداً بما يكفي»، ثم اجعله حد القبول الأدنى والأعلى معاً.
-- مرّر كل أصل مشترى على معالجة ثابتة: خفض المضلعات، خامة من لوحتك، تظليل موحد. ما لا ينجو منها لا يدخل.
-- اسمح باستثناء واحد أعلى دقة من بقية العالم، وله سبب في القصة. هذا هو المكان الذي تصرف فيه الصدمة.
-- طبّق الميثاق على الواجهة والمؤثرات والصوت، فدخان ناعم حديث فوق عالم مضلع يكسره مثل الكرسي.
+### 3. Dead vs alive
+- **Dead:** a PS1-style street with a realistic car showing live reflections, a character with generated hair, and three different fonts. It looks as if four projects met by accident.
+- **Alive:** everything is rough and square for two hours, even the faces in the family pictures. Then the player opens a drawer on a real photograph of a woman who looks like nobody in the game.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شارع بأسلوب PS1، وفي وسطه سيارة واقعية بانعكاسات حية، وشخصية بشعر مولّد، وثلاثة خطوط مختلفة. يبدو كأن أربعة مشاريع التقت بالخطأ.
-- **حيّ ✅ (ذائقة بشرية):** كل شيء خشن ومربع لساعتين، حتى وجوه العائلة في الصور. ثم يفتح اللاعب درجاً فيه صورة فوتوغرافية حقيقية لامرأة لا يشبهها أحد في اللعبة.
+### 4. In real games
+- *FAITH: The Unholy Trinity*: Airdorf admits in [Game Developer](https://www.gamedeveloper.com/design/faith-the-unholy-trinity) that resisting overproduction took surprising effort, and that monsters were often redrawn to be less detailed and more mysterious. The rotoscoped scenes are a calculated exception, something that should not be possible.
+- *Crow Country*: Adam Vian drew on the blocky characters of *Final Fantasy VII* over more detailed backgrounds, and on interiors floating in a black void, according to [Patch](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country). The gap between the two levels stays constant, so it became a law.
+- Michael Tran took the first floor texture that was good enough as the minimum standard for the others, and used trim textures to help unify density and quality, according to [80.lv](https://80.lv/articles/light-shadows-in-environments).
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **FAITH: The Unholy Trinity:** يعترف أيردورف في [Game Developer](https://www.gamedeveloper.com/design/faith-the-unholy-trinity) بأن مقاومة الإفراط في الإنتاج كلفته جهداً مفاجئاً، وأنه كثيراً ما أعاد رسم وحش ليصير أقل تفصيلاً وأكثر غموضاً. ثم وضع المقاطع المرسومة فوق الحركة (Rotoscope) كاستثناء محسوب «لا ينبغي أن يكون ممكناً».
-- **Crow Country:** استلهم آدم فيان شخصيات *Final Fantasy VII* المكعبة فوق خلفيات أكثر تفصيلاً، ومساحات داخلية تطفو في فراغ أسود، كما يقول في [Patch](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country). الفرق بين المستويين ثابت في اللعبة كلها، فصار قانوناً.
-- **بيئة مايكل تران:** اعتبر أول أرضية وصلت إلى حالة جيدة بما يكفي معياراً أدنى لبقية الخامات، وساعدته خامات الشرائط (Trim) على توحيد الكثافة والجودة، كما في [80.lv](https://80.lv/articles/light-shadows-in-environments).
+### 5. In production
+Keep the charter in a file inside the project, and write a Blender script that prints each model's polygon count, texture density, and anything over the limit. In the engine, use the same `texture_filter` in all materials, and derive them from one parent material. Before each merge, open a scene called "The Shelf" with every asset lined up under the same light. The stranger shows in two seconds.
 
-### 5. تطبيقها في الإنتاج
-ضع الميثاق في ملف داخل المشروع، واكتب سكربت Blender يمر على كل نموذج ويطبع عدد مضلعاته وكثافة خامته وما تجاوز الحد. في المحرك وحّد `texture_filter` في كل المواد، وأنشئ مادة أم واحدة تتفرع منها البقية. اختبار بسيط قبل كل دمج: مشهد اسمه «الرف»، فيه كل أصول اللعبة مصفوفة تحت الضوء نفسه. الغريب يظهر في ثانيتين.
+### 6. Limits
+The charter does not cover reading. Subtitles, documents, and control icons stay sharp at full resolution even in a pixel world. Restraint can also become an excuse. A room left empty because time ran out fools nobody. Deliberate poverty needs more careful composition and lighting than richness.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الميثاق لا يشمل القراءة. نص الترجمة والوثائق وأيقونات التحكم تبقى واضحة بدقة كاملة حتى في عالم بكسلي، ومن يضحي بها باسم الوحدة يخسر اللاعب. وقد يصير التقييد ذريعة: إذا كانت الغرفة فارغة لأن الوقت انتهى فلن يخدع القانون أحداً، فالفقر المقصود يحتاج تكويناً وإضاءة أدق من الغنى.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** صف عشرين أصلاً عشوائياً من اللعبة في صورة واحدة. هل يستطيع زميل أن يخرج منها قطعة اشتُريت أو صُنعت بيد أخرى؟
-> **شرط الرفض:** أصل يخالف رقمين أو أكثر من الميثاق ولا يوجد له سبب مكتوب في القصة.
+### 7. Taste test
+> **Ask:** Line up twenty random assets in one picture. Can a colleague pick out a piece bought or made by another hand?
+>
+> **Reject if:** an asset breaks two or more charter values and has no written reason in the story.

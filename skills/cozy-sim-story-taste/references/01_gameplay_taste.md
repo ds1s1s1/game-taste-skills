@@ -1,994 +1,1036 @@
-# ذائقة اللعبة وطرق اللعب (Gameplay, Core Loop & Game Feel) — محاكاة وإدارة مع قصة وشخصيات قوية
-
-> **ملاحظة تحريرية للوكيل والمصمّم:** هذا المرجع ليس قائمة أمنيات نظرية، بل دليل حِرفة يومي لقياس ما إذا كانت أنظمة لعبتك الدافئة تنبض بحياة بشرية أم تنزلق نحو "قشرة جميلة بلا قلب". ارجع إلى الذائقة المطابقة قبل كتابة أي حلقة لعب أو جدول اقتصادي أو نظام تصنيع أو إيقاع يومي، ولا تُجِز ميزةً تفشل في **اختبار الذائقة (Taste Gate)** المذيّل في نهايتها. الألعاب الدافئة العظيمة لا تحذف الاحتكاك لتصير مائعة؛ بل تعايره بدقة ليحمي المشاعر الإنسانية ويُشعل شغف "يوم واحد إضافي".
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-| :--- | :--- | :--- | :--- |
-| 01 | ثنائية اليوم والليل بين التوتر والسكينة | Day/Night Tension-and-Release Duality | عند تقسيم اليوم بين مغامرة/جمع موارد وإدارة/بيع. |
-| 02 | الحرفة اللمسية بدل قوائم التصنيع الصامتة | Tactile Physical Crafting Over Menu Clicking | عند تصميم الطبخ، الخيمياء، القهوة، أو أي محطة تصنيع. |
-| 03 | اكتشاف السعر عبر لغة جسد الزبون | Diegetic Price Discovery via Customer Reactions | عند بناء نظام تسعير المتجر وردود أفعال المشترين. |
-| 04 | شبكة الأمان ضد دوامة الإفلاس والشلل | Anti-Death-Spiral Recovery Safety Net | عند تصميم عقوبة الفشل في الرحلات أو الخسارة المالية. |
-| 05 | المساحة كآلية تخطيط واستكشاف حرفي | Spatial-First Puzzle Alchemy & Layout | عند تحويل الوصفات أو الرفوف أو المزرعة للغز مكاني. |
-| 06 | تدرّج سلاسل التوريد الحرفية المتصاعدة | 3-to-5 Tier Artisan Value Chain | عند تصميم تحويل المواد الخام إلى سلع فاخرة على مراحل. |
-| 07 | الإدارة كفعل رعاية إنسانية لا تحصيل أرقام | Caregiving-Driven Management Economy | عند ربط البناء والاقتصاد بمشاعر وحاجات شخصيات محددة. |
-| 08 | إيقاع الحلقة الصغرى ذات الدقائق القليلة | 3-to-7 Minute Tactile Micro-Loop Cadence | عند ضبط طول دورة العمل اليومي أو جولة المتجر الواحدة. |
-| 09 | ساعة الدين والإيجار كحافز لطيف غير قاسٍ | Debt-Clock Gentle Urgency Structure | عند إضافة هدف مالي أسبوعي يمنح الربح وزناً درامياً. |
-| 10 | الأتمتة المكتسبة لتحرير وقت اللاعب للعلاقات | Earned Automation That Frees Social Time | عند تصميم المرشّات، الموظفين، والترقيات التي تزيل الروتين. |
-| 11 | حقيبة محدودة ورهان العودة الآمنة | Push-Your-Luck Inventory & Extraction Tension | عند بناء قيود الوزن، الأكسجين، أو مساحة الحقيبة بالاستكشاف. |
-| 12 | مكافأة الطريق الأقل ارتياداً في عالم صغير كثيف | Dense Micro-World Curiosity Rewards | عند تخطيط خريطة بلدة أو جزيرة صغيرة ومليئة بالأسرار. |
-| 13 | الخدمة كآلية قرار تغيّر مسار الضيف | Service-as-Agency Branching Mechanic | عند استبدال أزرار الحوار بقرار التحضير والخدمة الفعلية. |
-| 14 | تدفق الوقت بالقاعدة كضغط مسؤولية درامي | Living Base Time Pressure During Runs | عند ربط غياب اللاعب في المهام بحاجات البيت والأتباع. |
-| 15 | حلقة الاستنتاج المادي عبر المخطوطات والخريطة | Tactile Deductive Research Loop | عند دمج الدفء اليومي مع لغز بحثي هادئ وأدلة مادية. |
-| 16 | استراحات مصغّرة مضبوطة دون تشتيت الجوهر | Restrained Micro-Activity Pacing Breakers | عند إضافة أنشطة جانبية كالصيد والطبخ لكسر الرتابة. |
-| 17 | إدمان اليوم الإضافي عبر الوعود المتداخلة | Overlapping Promises 'Just One More Day' Hook | عند جدولة أوقات النضج والبناء وزيارات الشخصيات. |
-| 18 | مقايضات التجارة الأخلاقية خلف المنضدة | Ethical Commerce Trade-Offs | عند تصميم طلبات مشبوهة تضع الربح أمام الضمير والسمعة. |
-| 19 | تدوير الفصول كمنشّط استراتيجي واقتصادي | Seasonal Economy & Routine Reset | عند هيكلة الفصول والمواسم والطقس وتجدد السوق. |
-| 20 | المساومة كلعبة نفسية قصيرة ومهارية | Skill-Based Haggling Mini-Game Rhythm | عند تصميم جولات التفاوض السريع على السعر مع الزبائن. |
-| 21 | الإيقاع الحركي الجسدي للأدوات والقطف | Somatic Tool-Swing & Harvest Flow | عند ضبط إحساس الأدوات، الحصاد، التوقيت والصوت المتكرر. |
-| 22 | التدرج العمودي الحر بلا عقوبة موت | Fail-Free Vertical Curiosity Progression | عند تصميم الاستكشاف والتسلق بترقيات خفيفة بلا شاشة خسارة. |
-| 23 | هندسة قائمة الطعام اللحظية وفق صيد النهار | Supply-Driven Dynamic Menu Engineering | عند ربط مخزون النهار مباشرة بقائمة بيع وتقديم المساء. |
-| 24 | معايرة الاحتكاك الناعم لمنع الملل المائع | Cozy-Sharp Friction Calibration | عند موازنة قيود الطاقة والوقت والندرة دون قتل الطمأنينة. |
-| 25 | تنظيم مساحة العمل كذاكرة مكانية شخصية | Player-Curated Workspace Organization | عند منح اللاعب حرية ترتيب الرفوف والملصقات والمزرعة. |
-| 26 | ترقيات تفتح آليات جديدة لا أرقاماً صماء | Mechanic-Expanding Upgrade Milestones | عند تصميم شجرة التطوير ومكافآت توسعة المتجر أو القاعدة. |
-| 27 | دورة الملاحظة قبل التنفيذ في خدمة الزبون | Observation-Before-Execution Customer Loop | عند جعل الإصغاء وتفاصيل الزبون شرطاً للخدمة المتقنة. |
-| 28 | ترجمة الأرباح إلى إحياء ملموس للبلدة | Tangible World-Restoration Feedback | عند تحويل المال والموارد إلى ترميم مرئي يغيّر العالم. |
-| 29 | الجمع بين التجريب الحر وحفظ الوصفات السريعة | Freeform Experimentation to Saved Presets | عند موازنة متعة الابتكار اليدوي مع راحة التكرار لاحقاً. |
-| 30 | أفق ذروة محترمة بدل الحلب اللانهائي | Satisfying Narrative-Mechanical Climax Horizon | عند تصميم نهاية الرحلة وذروتها العاطفية وما بعد التتر. |
-
----
-
-## 01. ثنائية اليوم والليل بين التوتر والسكينة (Day/Night Tension-and-Release Duality)
-
-### 1. الجوهر البشري
-الدماغ البشري لا يستطيع البقاء مشدود الأعصاب ثلاث ساعات متواصلة، لكنه أيضاً يموت من الضجر إذا استمر في ترتيب الرفوف بلا أفق مخاطرة. سحر ثنائية اليوم والليل في هذا التصنيف هو **التنفس النفسي المنظّم**: نصفٌ يرفع نبضك بجرعة محسوبة من المخاطرة والاكتشاف والمطاردة، ونصفٌ يحتضنك بإضاءة دافئة ومكافأة فورية لما جمعته بيديك. كل نصف يصنع شوقك للنصف الآخر؛ فحين تتعب من عمق البحر أو وحوش الدهليز تشتاق لصوت الجرس ودفء المطبخ، وحين ينفد مخزونك تشتعل رغبتك بالعودة للمغامرة في الفجر.
-
-### 2. التنفيذ العملي
-- **التناسب الزمني:** اجعل نصف المخاطرة يستغرق **5 إلى 10 دقائق** ونصف الإدارة **3 إلى 6 دقائق** بحيث لا يتجاوز اليوم الكامل 15 دقيقة إلا باختيار اللاعب.
-- **عقد سببي صارم (Causal Coupling):** لا يجوز أن يكون النصفان لعبتين منفصلتين؛ **100%** من بضاعة الليل أو مكوناته يجب أن تُجمع من نهار الاستكشاف، و**80%** على الأقل من أرباح الليل يجب أن تترجم إلى عتاد يفتح عمقاً أو طابقاً جديداً في النهار التالي.
-- **عتبة انتقال حسية كاملة:** غيّر الإضاءة (من أزرق/بارد إلى عنبري/دافئ)، وإيقاع الموسيقى (من إيقاع استكشافي متوتر إلى لحن بيتي متمايل)، ومستوى الكاميرا عند الانتقال بين المرحلتين.
-- **مؤقت طبيعي غير مزعج:** اقسم النهار إلى فترتين واضحتين (صباح/ظهيرة) مع غسق بصري يدوم 30 ثانية قبل حلول الليل حتى يشعر اللاعب بالإيقاع دون ساعة رقمية قاسية تلاحقه.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة تضيف دهليزاً عشوائياً في النهار يعطي عملات ذهبية جاهزة، ثم متجراً في الليل يبيع سلعاً تشتريها من تاجر جملة، مع انتقال بارد عبر شاشة تحميل سوداء؛ فيكتشف اللاعب أنه يلعب لعبتين متوسطتين ملصقتين بالغراء.
-- **حيّ ✅ (ذائقة بشرية):** تغوص نهاراً فتخاطر بمطاردة قرش لأجل لحم نادر، وتعود غروب الشمس مبللاً لتقطع ذلك اللحم بيدك وتراه يتحول إلى أغلى طبق يطلب الزبائن منه المزيد وسط بخار الشاي، ثم تشتري بربحه أسطوانة أكسجين تصل بك إلى الأعماق المجهولة غداً.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dave the Diver:** قسمت MINTROCKET اليوم بصرامة نظيفة إلى غوصين نهاريين (صباحاً وعصراً) ثم نوبة مطعم السوشي ليلاً، حيث يحدد صيد النهار مباشرة قائمة المساء ويموّل ترقية البدلة والرمح لليوم التالي. ويقول مخرجها Jaeho Hwang في [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) إن فصل مرحلتي النهار والليل هو ما أتاح التركيز على كلٍّ منهما ومنح إحساس «تحضير العشاء للزبائن».
-- **Moonlighter:** يغوص التاجر ويل في الدهاليز ليلاً لانتزاع الآثار وسط خطر حقيقي، ثم يفتح متجره نهاراً في القرية ليبيع ما نجا به؛ مما يمنح كل قطعة غنيمة قيمة مزدوجة بين النجاة والتجارة ([Moonlighter Design Breakdown](https://medium.com/@ceeyusvareed123/moonlighter-game-design-breakdown-part-1-2ccc98412cf4)).
-- **Cult of the Lamb:** تتحرك القاعدة بإيقاع رعاية هادئ بين حملات قتال قصيرة ومكثفة، بحيث يعود اللاعب من دموية الغابة إلى طبخ الوجبات وترميم الأكواخ لأتباعه. ويقول Jay Armstrong، مخرج التصميم في Massive Monster، في [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) إن من أصعب التحديات أن يغذّي كل نصف من اللعبة الآخر.
-
-### 5. تطبيقها في الإنتاج
-صمّم `DayCycleManager` كآلة حالات صريحة (`MORNING_RUN -> DUSK_TRANSITION -> EVENING_SHOP -> NIGHT_SUMMARY`) متصلة بـ `InventoryResource` واحد مشترك يغذّي القائمتين دون تحويلات وسطية. اربط كل حالة بـ `Environment` ومجموعة إضاءة و`AudioBus` مخصص ليعبر التحول الحراري والصوتي عن تبدّل المزاج تلقائياً دون كتابة مشاهد سينمائية مكلفة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت إحدى المرحلتين أضعف بوضوح من الأخرى أو استغرقت ضعف المدة اللازمة بلا تنويع، يشعر اللاعب أنها "ضريبة إجبارية" يجب دفعها للعودة إلى النصف الممتع. ولا تفرض تقسيماً قسرياً في ألعاب الاسترخاء الحوارية الخالصة مثل *Coffee Talk* حيث يضر التوتر الحركي بهدوء الإصغاء.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يؤدي كل قرار تتخذه في نصف المغامرة إلى تغيير ملموس في تجربة الإدارة في النصف الآخر، والعكس بالعكس؟
-> **شرط الرفض:** إذا استطاع اللاعب تجاهل أحد النصفين أو استبداله بشراء موارد جاهزة دون أن ينهار إيقاع اللعب، فالثنائية ميتة ومصطنعة.
-
----
-
-## 02. الحرفة اللمسية بدل قوائم التصنيع الصامتة (Tactile Physical Crafting Over Menu Clicking)
-
-### 1. الجوهر البشري
-في ألعاب الإدارة الحقيقية، اللاعب لا يريد أن يشعر أنه محاسب يملأ جدول Excel؛ بل يريد أن يشعر بملمس العشب المسحوق، وثقل المغرفة، ونبض النار تحت المرجل. الحِرفة اللمسية تعيد للعمل اليدوي كرامته الحسية وتجعله طقساً مُشبعاً بذاته لا مجرد وسيلة مملة للحصول على ناتج رقمي. وحين تشارك يد اللاعب في الصنع بالماوس أو الذراع، تنشأ صلة ملكية عاطفية مع القطعة المصنوعة: هذه الجرعة أو الكوب ليست "عنصراً ID#42"، بل شيءٌ أتقنتُ طبخه بيدي.
-
-### 2. التنفيذ العملي
-- **قاعدة اللمسات الثلاث (3-Touch Craft Rule):** يجب أن يتطلب تصنيع العنصر **2 إلى 4 أفعال فيزيائية صغيرة متمايزة** (مثل: سحق المكون، صبّ السائل، تقليب بالملعقة، نفخ الكير) تستغرق مجتمعة **8 إلى 20 ثانية** فقط.
-- **مؤشرات جسدية بدلاً من أشرطة التحميل:** استبدل شريط التقدم الممل (Progress Bar) بتغير فيزيائي واضح: تغيّر لون الدخان، خشونة صوت الطحن، اهتزاز القدر، وتصاعد الفقاعات أو الرغوة.
-- **منحنى مهارة صغير غير عقابي:** امنح التوقيت المتقن أو الطحن الكامل مكافأة ملموسة (**+15% إلى +25%** جودة أو توفير مكون) بدلاً من إتلاف الطبخة تماماً عند خطأ طفيف، حتى تبقى الحرفة دافئة ومجزية.
-- **تعدد الطبقات الصوتية (Foley Layering):** اربط سرعة حركة المؤشر أو ضغط الزر مباشرة بحدة الصوت وتكراره (صوت الجرش يتسارع مع سرعة السحق).
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تضغط `E` أمام طاولة الكيمياء فتفتح نافذة رمادية فيها قائمة وصفات؛ تنقر على "جرعة شفاء" ثم زر "اصنع" فتنتظر شريطاً أخضر يمتلئ خلال 3 ثوانٍ ويصدر رنيناً آلياً واحداً لكل الوصفات.
-- **حيّ ✅ (ذائقة بشرية):** تسحب العشبة بيدك إلى الهاون وتسمع خشخشة سحقها وهي تتحول لمعجون أخضر، ثم تسقطها في المرجل وتقلّب بحركة دائرية فترى المسار يتحرك فوق المخطوطة، وتضغط الكير فترتفع الجمرة ويختم البخار الزجاجة.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Potion Craft:** ألغت قوائم "انقر للتصنيع" بالكامل وحوّلت الطاولة إلى أدوات فيزيائية تفاعلية (الهاون، المدقة، المغرفة، الكير، وإبريق الماء)، بحيث يحدد مدى طحنك للعشبة طول المسار الذي تقطعه الجرعة على الخريطة.
-- **Spiritfarer:** لم تجعل الحدادة والنجارة والنسيج مجرد مؤقتات؛ بل حوّلت النشر إلى تتبع خط القطع بالمنشار، والحدادة إلى طرقات إيقاعية على المعدن الساخن، والنسج إلى شدّ الخيط على النول، فتعيش ستيلا العمل بجسدها على السفينة. ويرى مخرجها في [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) أن خوض الأنظمة وتجربتها بنفسك هو ما تنفرد به الألعاب في تناول الفقد.
-
-### 5. تطبيقها في الإنتاج
-ابنِ محطات الحِرفة في Godot كمشاهد تفاعلية ثنائية الأبعاد أو بكاميرا قريبة (Close-up Camera Rig) تعتمد على `InputEventMouseMotion` أو `Axis` وحساب السرعة/المسافة المقطوعة (`drag_distance`) بدلاً من `Button.pressed`. استخدم `AudioStreamRandomizer` و`pitch_scale` مرتبطاً بسرعة يد اللاعب، واجعل نموذج الأداة في Blender يملك محاور دوران نظيفة (Pivot Points) للانحناء والاهتزاز والانضغاط.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أُجبر اللاعب على تكرار نفس الحركة اليدوية 40 مرة متتالية لسلعة أساسية متدنية القيمة في الساعة العشرين من اللعب، ينقلب السحر إلى ألم في المعصم وملل ثقيل. يجب إقران الحرفة اللمسية لاحقاً بآلية حفظ وصفات أو تصنيع بالجملة للقطع الروتينية (راجع الذائقة 29).
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أطفأت جميع الأرقام والنصوص فوق محطة التصنيع، هل لا يزال اللاعب يستمتع بفعل الصنع ويعرف متى اقترب من الإتقان عبر الصوت والحركة فقط؟
-> **شرط الرفض:** إذا كان يمكن استبدال شاشة التصنيع بأكملها بزر "اصنع الآن" دون أن يخسر اللاعب أي لذة حسية أو قرار مهاري، فالتصنيع ميت.
+# Cozy sim with story: gameplay
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Split the day into risk and rest](#01-split-the-day-into-risk-and-rest) | You are dividing the day between adventure or gathering and managing or selling. |
+| 02 | [Craft with the hands, not a menu](#02-craft-with-the-hands-not-a-menu) | You are designing cooking, alchemy, coffee, or any other crafting station. |
+| 03 | [Let customers' faces reveal the price](#03-let-customers-faces-reveal-the-price) | You are building shop pricing and buyer reactions. |
+| 04 | [Make every bad day recoverable](#04-make-every-bad-day-recoverable) | You are designing the penalty for a failed trip or a financial loss. |
+| 05 | [Turn recipes and layouts into spatial puzzles](#05-turn-recipes-and-layouts-into-spatial-puzzles) | You are turning recipes, shelves, or a farm into a spatial puzzle. |
+| 06 | [Build value chains of three to five tiers](#06-build-value-chains-of-three-to-five-tiers) | You are designing how raw materials become luxury goods in stages. |
+| 07 | [Make management an act of care](#07-make-management-an-act-of-care) | You are tying building and economy to the feelings and needs of specific characters. |
+| 08 | [Close one full loop in seven minutes](#08-close-one-full-loop-in-seven-minutes) | You are tuning the length of a daily work cycle or a single shop round. |
+| 09 | [Give profit a gentle deadline](#09-give-profit-a-gentle-deadline) | You are adding a weekly money goal that gives profit dramatic weight. |
+| 10 | [Let players earn their way out of chores](#10-let-players-earn-their-way-out-of-chores) | You are designing sprinklers, employees, and upgrades that remove routine. |
+| 11 | [Limit the bag and price the retreat](#11-limit-the-bag-and-price-the-retreat) | You are building limits on weight, oxygen, or bag space for exploration. |
+| 12 | [Pack a small map with rewarded detours](#12-pack-a-small-map-with-rewarded-detours) | You are laying out a small town or island full of secrets. |
+| 13 | [Let the drink be the dialogue choice](#13-let-the-drink-be-the-dialogue-choice) | You are replacing dialogue buttons with decisions about preparing and serving. |
+| 14 | [Keep the base alive while you're away](#14-keep-the-base-alive-while-youre-away) | You are connecting the player's absence on missions to the needs of home and followers. |
+| 15 | [Solve it with papers on the desk](#15-solve-it-with-papers-on-the-desk) | You are combining everyday warmth with a quiet research puzzle and physical evidence. |
+| 16 | [Keep side activities short and few](#16-keep-side-activities-short-and-few) | You are adding side activities such as fishing or cooking to break monotony. |
+| 17 | [End each day with a promise pending](#17-end-each-day-with-a-promise-pending) | You are scheduling crop growth, construction, and character visits. |
+| 18 | [Make refusing dirty money cost something](#18-make-refusing-dirty-money-cost-something) | You are designing shady requests that set profit against conscience and reputation. |
+| 19 | [Use seasons to reset the best strategy](#19-use-seasons-to-reset-the-best-strategy) | You are structuring seasons, weather, and market renewal. |
+| 20 | [Haggle in fifteen seconds, on skill](#20-haggle-in-fifteen-seconds-on-skill) | You are designing quick price negotiations with customers. |
+| 21 | [Tune one tool swing before adding crops](#21-tune-one-tool-swing-before-adding-crops) | You are tuning tool feel, harvesting, timing, and repeated sounds. |
+| 22 | [Turn every fall into a glide](#22-turn-every-fall-into-a-glide) | You are designing exploration and climbing with light upgrades and no fail screen. |
+| 23 | [Write tonight's menu from today's catch](#23-write-tonights-menu-from-todays-catch) | You are linking the day's stock directly to the evening's menu and sales. |
+| 24 | [Remove interface friction, keep decision friction](#24-remove-interface-friction-keep-decision-friction) | You are balancing energy, time, and scarcity without killing the calm. |
+| 25 | [Let players arrange and label their shelves](#25-let-players-arrange-and-label-their-shelves) | You are giving players freedom to arrange shelves, labels, or a farm. |
+| 26 | [Make upgrades start with a new verb](#26-make-upgrades-start-with-a-new-verb) | You are designing the upgrade tree and expansion rewards for a shop or base. |
+| 27 | [Make players listen before they pour](#27-make-players-listen-before-they-pour) | You are making listening and customer details a condition of good service. |
+| 28 | [Spend profits on rebuilding the town](#28-spend-profits-on-rebuilding-the-town) | You are turning money and resources into visible restoration that changes the world. |
+| 29 | [Discover by hand, then recall in one click](#29-discover-by-hand-then-recall-in-one-click) | You are balancing the fun of hand invention with convenient repetition later. |
+| 30 | [Promise an ending and deliver it](#30-promise-an-ending-and-deliver-it) | You are designing the end of the journey, its emotional peak, and what follows the credits. |
+
+## 01. Split the day into risk and rest
+
+**Use when:** you are dividing the day between adventure or gathering and managing or selling.
+
+### 1. Human core
+Nobody stays tense for three hours, and sorting shelves with no risk ahead gets dull. Splitting the day makes each half build an appetite for the other. Tired of deep water, the player wants the shop bell and the warm kitchen. Out of stock, they want to go back at dawn.
+
+### 2. In practice
+- **Timing:** give the risk half 5 to 10 minutes and the management half 3 to 6. A full day stays under 15 minutes unless the player chooses to stretch it.
+- **Causal coupling:** the halves cannot be two separate games. 100% of the night's goods or ingredients come from the day's exploration, and at least 80% of the night's profit turns into gear that opens a new depth or floor the next day.
+- **A threshold the senses notice:** at the switch, change the light (cold blue to warm amber), the music (tense exploration to a swaying domestic tune), and the camera level.
+- **A clock that does not nag:** split daytime into morning and noon, then show 30 seconds of visible dusk before night, so the player feels time without a digital countdown.
+
+### 3. Dead vs alive
+- **Dead:** the daytime dungeon pays ready-made gold. The night shop sells goods from a wholesaler. A black loading screen sits between them. The player notices two average games glued together.
+- **Alive:** you risk a shark chase for a rare cut of meat and come back at sunset, dripping. You slice it yourself, and it becomes the most expensive dish of the night, reordered through the tea steam. The profit buys an oxygen tank that reaches unknown water tomorrow.
+
+### 4. In real games
+- *Dave the Diver* splits the day into two dives (morning and afternoon) and a sushi shift at night. The catch sets the evening menu and pays for suit and harpoon upgrades. Director Jaeho Hwang says in [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) that separating day from night is what let them focus on each one and gave the feeling of preparing dinner for customers.
+- *Moonlighter* reverses the order. Will raids dungeons at night and sells what he got out with by day, so every piece of loot matters for both survival and trade ([Moonlighter Design Breakdown](https://medium.com/@ceeyusvareed123/moonlighter-game-design-breakdown-part-1-2ccc98412cf4)).
+- *Cult of the Lamb* sets calm base care between short, intense combat runs. Jay Armstrong, design director at Massive Monster, says in [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) that getting each half to feed the other was among the hardest challenges.
+
+### 5. In production
+Build `DayCycleManager` as an explicit state machine (`MORNING_RUN -> DUSK_TRANSITION -> EVENING_SHOP -> NIGHT_SUMMARY`) with one shared `InventoryResource` feeding both menus, no conversion step in between. Give each state its own `Environment`, light group, and `AudioBus`, so the mood changes without an expensive cutscene.
+
+### 6. Limits
+If one half is clearly weaker, or runs twice as long as it should with no variety, it becomes a tax paid to get back to the fun half. Do not force the split on pure conversation games such as *Coffee Talk*, where action tension spoils the quiet of listening.
+
+### 7. Taste test
+> **Ask:** Does every decision in the adventure half visibly change the management half, and the reverse?
+>
+> **Reject if:** the player can ignore one half, or replace it by buying ready-made resources, without the rhythm of play collapsing.
+
+## 02. Craft with the hands, not a menu
+
+**Use when:** you are designing cooking, alchemy, coffee, or any other crafting station.
+
+### 1. Human core
+Players come to a crafting station to feel crushed herbs, the weight of the ladle, and the fire under the cauldron. Filling in a spreadsheet gives them none of that. When their own hand on the mouse or stick does the work, they feel they own the result. The potion stops being item ID#42 and becomes something they learned to make well.
+
+### 2. In practice
+- **Three-touch rule:** crafting one item takes 2 to 4 small, distinct physical actions (crush, pour, stir with a spoon, pump the bellows) that total only 8 to 20 seconds.
+- **Physical signs replace the progress bar:** smoke changes color, grinding sounds less coarse, the pot shakes, bubbles or foam rise.
+- **A small skill curve that does not punish:** good timing or a complete grind earns +15% to +25% quality, or saves an ingredient. A slight mistake never ruins the whole batch.
+- **Foley layering:** tie cursor speed or button pressure directly to the pitch and repeat rate of the sound, so the crunch speeds up with the crushing.
+
+### 3. Dead vs alive
+- **Dead:** press `E` at the alchemy table and a gray window lists the recipes. Click "Healing Potion," click "Craft," and wait 3 seconds for a green bar to fill. Every recipe ends on the same chime.
+- **Alive:** you drag the herb into the mortar and hear it crackle down to a green paste. You drop it into the cauldron and stir in circles while the path moves across the parchment. You pump the bellows, the embers flare, and steam seals the bottle.
+
+### 4. In real games
+- *Potion Craft* drops the click-to-craft menu and turns the table into physical tools: mortar, pestle, ladle, bellows, water jug. How far you grind an herb sets how far the potion travels on the map.
+- *Spiritfarer* does more than put timers on its workshops. Sawing means following the cut line, smithing means striking hot metal in rhythm, and weaving means drawing thread on the loom, so Stella does the ship's work with her body. Its director argues in [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that engaging with systems and trying them yourself is what games alone bring to the subject of loss.
+
+### 5. In production
+- In Godot, build each station as an interactive 2D scene or with a close-up camera rig. Read `InputEventMouseMotion` or an `Axis` and compute speed and distance traveled (`drag_distance`) instead of using `Button.pressed`.
+- Use `AudioStreamRandomizer`, with `pitch_scale` tied to the speed of the player's hand.
+- In Blender, give each tool model clean pivot points so it can bend, shake, and compress.
+
+### 6. Limits
+Repeating the same motion 40 times in a row for a cheap staple in hour twenty means boredom and a sore wrist. Later in the game, pair hand crafting with saved recipes or batch production for routine goods (entry 29).
+
+### 7. Taste test
+> **Ask:** With every number and label above the station switched off, does the player still enjoy making the thing, and know from sound and motion alone when they are close to perfect?
+>
+> **Reject if:** the whole crafting screen could be replaced by a "Craft now" button and the player would lose no sensory pleasure and no skill decision.
 
----
+## 03. Let customers' faces reveal the price
 
-## 03. اكتشاف السعر عبر لغة جسد الزبون (Diegetic Price Discovery via Customer Reactions)
+**Use when:** you are building shop pricing and buyer reactions.
 
-### 1. الجوهر البشري
-البائع الحقيقي في سوق حي لا يقرأ "سعر السوق المثالي" من شاشة عائمة فوق رؤوس الناس؛ بل يراقب اتساع عين الزبون وهو يمسك السلعة، أو تقطيب حاجبه وتنهيدته عند رؤية الرقم. تحويل التسعير إلى قراءة إنسانية يخلق علاقة نفسية دافئة ومسلّية بينك وبين زبائنك، ويمنحك لذة الاستنتاج الشخصي حين تضبط السعر المثالي وتكتشف بنفسك قيمة كل سلعة نادرة جلبتها من رحلاتك.
+### 1. Human core
+A market seller has no ideal price floating over people's heads. They watch the buyer's eyes widen, or the frown and the sigh at the number. Pricing by reading people gives the player a warm, funny relationship with customers, and lets them work out for themselves what each rare find is worth.
 
-### 2. التنفيذ العملي
-- **سلّم ردود فعل من 4 مستويات واضحة:** اربط السعر المعروض بنسبة من القيمة السوقية الديناميكية:
-  - أقل من **80%**: فرح مبالغ فيه / عيون تلمع بالعملات (إشارة فورية أنك تخسر ربحاً).
-  - **85% إلى 105%**: ابتسامة راضية وشراء فوري (المنطقة الذهبية للسمعة والطلب).
-  - **106% إلى 125%**: تردد، تعرق، أو تذمر خفيف مع شراء متذبذب (ربح عالٍ يضعف الطلب لاحقاً).
-  - فوق **125%**: غضب أو تنهيدة إحباط وترك السلعة على الرف.
-- **ذاكرة مدمجة داخل العالم (Diegetic Ledger):** سجّل آخر ردّ فعل تلقائياً داخل دفتر التاجر بعد كل عملية فحص حتى لا يضطر اللاعب لحفظ 80 سعراً في رأسه، مع إبقاء الاكتشاف الأولي بيد اللاعب.
-- **ديناميكية العرض والطلب:** إذا أغرقت الرفوف بسلعة واحدة 3 أيام متتالية ينخفض سقف قبول الزبائن **10% إلى 20%** وتظهر إشارة مرئية (سهم طلب نازل أو فتور واضح)، فيتعلم التاجر تنويع معروضاته.
+### 2. In practice
+- **Four clear reactions,** set by the asking price as a share of the dynamic market value:
+  - Under **80%**: exaggerated joy, coins shining in the eyes. You are losing profit.
+  - **80% to 105%**: a satisfied smile and an instant purchase. This is the sweet spot for reputation and demand.
+  - **106% to 125%**: hesitation, sweat, or mild grumbling, and they buy only some of the time. High profit that weakens later demand.
+  - Over **125%**: anger or a frustrated sigh, and the item stays on the shelf.
+- **A ledger inside the world:** write the latest reaction into the merchant's notebook after every test, so nobody has to memorize 80 prices. The first discovery stays with the player.
+- **Supply and demand:** flood the shelves with one item for 3 days running and the price customers accept drops 10% to 20%, with a visible sign (a falling arrow, obvious indifference), so the merchant learns to vary the display.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** كل سلعة تعرض في نافذة الوصف "القيمة السوقية: 140 ذهباً"، والزبون يمشي كروبوت نحو الرف ويدفع الرقم الثابت دون أي تعبير وجه أو صوت أو احتمال رفض.
-- **حيّ ✅ (ذائقة بشرية):** تعرض قطعة أثرية مجهولة بـ 500 ذهب فينظر إليها الزبون بعيون متسعة ويخطفها بابتسامة ماكرة؛ تدرك فوراً أنك بعتها برخص التراب، فتضع القطعة التالية بـ 900 فترى تردداً خفيفاً، ثم تثبّتها عند 820 فتتحول الملامح لرضا صادق وتدوّنها في دفترك.
+### 3. Dead vs alive
+- **Dead:** every tooltip says "Market value: 140 gold." The customer walks to the shelf like a robot and pays the fixed number with no expression, no sound, and no chance of refusing.
+- **Alive:** you price an unknown relic at 500. The customer's eyes go wide and they snatch it with a sly grin, so you know you gave it away. The next one goes up at 900 and gets a slight hesitation. At 820 the face relaxes into real contentment, and you write that down.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Moonlighter:** بنى استوديو Digital Sun قلب نظام المتجر حول 4 تعابير وجهية فورية فوق رأس المشتري (سعادة فائقة للرخيص جداً، رضا للمثالي، انزعاج للمرتفع، غضب للمبالغ فيه) تُحفظ نتائجها تلقائياً في دفتر التاجر، مما حوّل التسعير إلى لغز اجتماعي حي ([Moonlighter Design Breakdown](https://medium.com/@ceeyusvareed123/moonlighter-game-design-breakdown-part-1-2ccc98412cf4))، وجسّر الهوة بين القتال والتجارة.
-- **Recettear:** تميزت بشخصيات زبائن لها طباع وميزانيات متباينة؛ فالفتاة الصغيرة تثور عند زيادة طفيفة، بينما يتقبل المغامر هامش ربح أعلى، وتكافئ اللعبة الدقة والرضا بقلوب ترفع ميزانية الزبون مستقبلاً.
+### 4. In real games
+- *Moonlighter*: Digital Sun built the shop around 4 instant expressions above the buyer's head (delight at very cheap, contentment at ideal, annoyance at high, anger at excessive). Results save automatically to the merchant's notebook. Pricing becomes a social puzzle that connects combat to trade ([Moonlighter Design Breakdown](https://medium.com/@ceeyusvareed123/moonlighter-game-design-breakdown-part-1-2ccc98412cf4)).
+- *Recettear* gives its customers different tempers and budgets. The little girl erupts at a small markup, while the adventurer accepts a higher margin. Accurate, satisfying prices earn hearts that raise the customer's future budget.
 
-### 5. تطبيقها في الإنتاج
-أضف إلى بيانات كل عنصر (`ItemData`) نطاقاً مخفياً `base_market_value` ومؤشر `demand_modifier`، ثم اربط `CustomerAgent` بجدول عتبات بسيط يطلق حركة وجه/أيقونة فوق الرأس (`ReactionBubble`) وصوتاً مميزاً (`hmm`, `gasp`, `chime`, `scoff`) ويكتب السجل في `PriceNotebookResource`. أبقِ عدد المستويات 4 فقط؛ أكثر من ذلك يربك قراءة العين.
+### 5. In production
+Add a hidden `base_market_value` and a `demand_modifier` to each `ItemData`. Connect `CustomerAgent` to a simple threshold table that fires a face or icon overhead (`ReactionBubble`), plays a distinct sound (`hmm`, `gasp`, `chime`, `scoff`), and writes to `PriceNotebookResource`. Keep it to 4 levels. More than that is hard to read at a glance.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تكررت عملية التخمين على مئات السلع المتشابهة بلا فروقات دلالية أو تغيّرت الأسعار بعشوائية مفرطة دون سبب واضح (مهرجان، ندرة، موسم)، يصبح الاكتشاف عملاً مملاً بالتجربة والخطأ. اجعل السعر المستقر يُحفظ تلقائياً واجعل تقلبات السوق مبررة بأحداث ملموسة في البلدة.
+### 6. Limits
+Guessing gets tedious across hundreds of near-identical goods, or when prices swing for no clear reason. Save a settled price automatically, and justify every market shift with something concrete in town: a festival, a shortage, a season.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يضطر اللاعب للنظر إلى وجوه الزبائن وحركاتهم ليعرف إن كان متجره ينجح، أم أن عينيه معلّقتان طوال الوقت بجداول الأرقام؟
-> **شرط الرفض:** إذا كان السعر الأمثل مكتوباً صراحةً في تلميح الأداة (Tooltip) من أول لحظة، أو إذا كانت ردود فعل الزبائن مجرد نصوص جافة متطابقة بلا لغة جسد وصوت، فالنظام ميت.
+### 7. Taste test
+> **Ask:** Does the player have to look at customers' faces and movements to know whether the shop is doing well, or do their eyes stay on number tables?
+>
+> **Reject if:** the best price is written in the tooltip from the start, or customer reactions are identical dry text with no body language or sound.
 
----
+## 04. Make every bad day recoverable
 
-## 04. شبكة الأمان ضد دوامة الإفلاس والشلل (Anti-Death-Spiral Recovery Safety Net)
+**Use when:** you are designing the penalty for a failed trip or a financial loss.
 
-### 1. الجوهر البشري
-في ألعاب السولز والبقاء القاسية، قد يغفر اللاعب خسارة ساعة كاملة لأن العقاب جزء من العقد النفسي. أما في ألعاب المحاكاة السردية الدافئة، فإن "يوم واحد سيء" يدمر رأس مالك أو يفرغ متجرك ويجعلك عاجزاً عن شراء البذور أو العتاد هو **خيانة قاتلة للمزاج**. اللاعب يحتاج أن يشعر بلسعة الخطأ لكي تبقى قراراته ذات معنى، لكنه يحتاج أيضاً في أعماقه إلى الثقة بأن اللعبة ستمد له يداً كريمة تنهضه من كبوته ليواصل القصة دون أن يضطر لحذف ملف حفظه.
+### 1. Human core
+In a Soulslike, losing an hour is part of the deal. In a warm story sim, one bad day that wipes out your capital and leaves you unable to buy seeds breaks the mood the game promised. The mistake should sting, and the player should still trust that they can carry on without deleting their save.
 
-### 2. التنفيذ العملي
-- **قاعدة الجيب المحمي (Protected Pocket Rule):** في رحلات الاستكشاف والمخاطرة، احمِ دائماً **15% إلى 25%** من الغنائم (مثل صف واحد محمي في الحقيبة أو عنصر واحد تختاره قبل الإنقاذ) حتى عند الإغماء أو نفاد الأكسجين، فتعود بشيء تبني عليه غداً بدلاً من صفر مطلق.
-- **مورد مجاني متجدد يومياً (Zero-Cost Floor):** وفّر مصدر دخل أو موارد أساسية مجانية تماماً يمكن التقاطها يومياً (التقاط ثمار برية، أسماك ضحلة رخيصة، أو طلبات مساعدة صغيرة من الجيران) تضمن دائماً رأس مال للعودة للسوق خلال يوم واحد.
-- **تكلفة التعافي المتدرجة (Scaled Recovery Fee):** اربط غرامة الإنقاذ بنسبة من السيولة الحالية (**5% إلى 10%** بحد أقصى ثابت متواضع، وصفر إذا كان الرصيد تحت حد أدنى) حتى لا يغرق اللاعب المفلس في ديون تعجيزية.
-- **إعادة التدوير العاطفي للفشل:** حوّل الفشل في سداد هدف كبير (كدين أسبوعي) إلى "تراجع تكتيكي يحتفظ بالخبرة والمستوى والعتاد" بدل مسح التقدم بالكامل.
+### 2. In practice
+- **Protected pocket:** on risky trips, always protect 15% to 25% of the loot (one safe row in the bag, or one item chosen before rescue), even after fainting or running out of oxygen. The player brings back something to build on tomorrow.
+- **Zero-cost floor:** offer a free source of income or basic resources every day (wild fruit, cheap shallow-water fish, small favors for neighbors) that always gets the player back to market within one day.
+- **Scaled recovery fee:** charge 5% to 10% of current cash for rescue, with a modest fixed cap, and zero below a minimum balance.
+- **Failure that keeps something:** missing a big goal, such as a weekly debt, becomes a retreat that keeps experience, level, and gear. Never wipe all progress.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يموت اللاعب داخل الدهليز فيخسر 100% من حقيبته، ويُخصم منه 50% من ذهبه رسوم مستشفى، ثم يستيقظ في الصباح بمتجر فارغ ولا يملك ثمن بذرة واحدة ولا دواءً للعودة، فيغلق اللعبة ويكتب مراجعة سلبية.
-- **حيّ ✅ (ذائقة بشرية):** ينفد أكسجينك في العمق فتسحبك طائرة الإنقاذ إلى القارب؛ تخسر بقية صيدك وتبقى لك سمكة واحدة تختارها بيدك، فتتحسر على الكنز الذي ضاع وتشعر بثقل المخاطرة، لكنك تفتح المطعم مساءً بتلك السمكة ومخزون الأمس وتعود أقوى في الصباح.
+### 3. Dead vs alive
+- **Dead:** the player dies in the dungeon, loses 100% of the bag, and pays 50% of their gold in hospital fees. They wake to an empty shop, unable to afford one seed or the medicine to go back in. They quit and write a negative review.
+- **Alive:** your oxygen runs out in the deep and a rescue line hauls you to the boat. The catch is gone except for one fish you pick yourself. You mourn the treasure you left down there, then open the restaurant that evening with that fish and yesterday's stock.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dave the Diver:** عند نفاد الأكسجين أو الهزيمة تحت الماء، ينقذك القارب وتخسر حمولة الغوصة ما عدا **عنصر واحد تختاره بنفسك** لتنقذه، مع بقاء مخزونك السابق في المطعم دون أي غرامة مالية قاتلة.
-- **Moonlighter:** يحمي الصف العلوي من حقيبة ويل **5 خانات دائمة** لا تضيع عند الموت في الدهليز، مما يدفع اللاعب لترتيب أهم غنائمه في الموضع الآمن ويحفظ له بضاعة يفتح بها المتجر في الصباح ([Moonlighter Design Breakdown](https://medium.com/@ceeyusvareed123/moonlighter-game-design-breakdown-part-1-2ccc98412cf4)).
-- **Recettear:** عند الفشل في سداد دفعة الدين الأسبوعي، تمنحك اللعبة خيار العودة لليوم الأول في "Loop" جديد وأنت **محتفظ بمستوى متجرك ومخزونك وخبرتك**، فتتحول الخسارة إلى درس مثمر لا إلى جدار إسمنتي.
+### 4. In real games
+- *Dave the Diver*: run out of oxygen or lose a fight underwater and the boat rescues you. You lose the dive's haul except **one item you choose**. Restaurant stock is untouched and there is no ruinous fine.
+- *Moonlighter*: the top row of Will's bag has **5 permanent slots** that survive death in the dungeon. Players move their best loot there and still have goods to sell in the morning ([Moonlighter Design Breakdown](https://medium.com/@ceeyusvareed123/moonlighter-game-design-breakdown-part-1-2ccc98412cf4)).
+- *Recettear*: miss a weekly debt payment and you can loop back to day one **with your shop level, stock, and experience**, so the loss teaches you something.
 
-### 5. تطبيقها في الإنتاج
-أضف اختبار حالة (Unit Test / Simulation Script) يضع اللاعب في أسوأ سيناريو ممكن (0 ذهب، 0 مخزون، 0 طاقة، يوم فشل متكرر 3 مرات) وتحقق برمجياً من أن اللاعب يستطيع في أقل من **5 دقائق** استعادة دورة الربح الأساسية. اجعل دالة `calculate_rescue_penalty(gold)` محصورة بـ `min(gold * 0.1, MAX_CAP)` مع استثناء تام عندما `gold < EMERGENCY_THRESHOLD`.
+### 5. In production
+- Write a unit test or simulation script that puts the player in the worst case (0 gold, 0 stock, 0 energy, 3 failed days in a row) and checks that the basic profit cycle can be restored in under 5 minutes.
+- Clamp `calculate_rescue_penalty(gold)` to `min(gold * 0.1, MAX_CAP)`, and charge nothing when `gold < EMERGENCY_THRESHOLD`.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا حذفت الخسارة تماماً وأعدت للاعب 100% من غنائمه بلا أي كلفة عند التهور، سيتحول الموت إلى "اختصار عودة مجاني للمتجر" (Death-Warp Exploit) ويموت التوتر تماماً. شبكة الأمان تحمي من الشلل الاقتصادي، لكنها تُبقي لسعة الخسارة محترمة ومقنعة.
+### 6. Limits
+If reckless players keep 100% of their loot at no cost, death becomes a free shortcut back to the shop (a death-warp exploit) and the tension is gone. Prevent paralysis, and keep the sting.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو مرّ اللاعب بيومين سيئين متتاليين وخسر رحلاته وأمواله، هل يملك مسار تعافٍ ممتعاً وملموساً في اليوم الثالث دون تحميل حفظ قديم؟
-> **شرط الرفض:** إذا أمكن وصول اللاعب إلى حالة شلل (Soft-Lock اقتصادي) أو إجباره على 30 دقيقة من الجمع الممل ليعود لنقطة الصفر، فشبكة الأمان غائبة أو مكسورة.
+### 7. Taste test
+> **Ask:** After two bad days in a row, with trips and money lost, does the player have an enjoyable, concrete way to recover on day three without loading an old save?
+>
+> **Reject if:** the player can reach an economic soft lock, or needs 30 minutes of dull gathering to get back to zero.
 
----
+## 05. Turn recipes and layouts into spatial puzzles
 
-## 05. المساحة كآلية تخطيط واستكشاف حرفي (Spatial-First Puzzle Alchemy & Layout)
+**Use when:** you are turning recipes, shelves, or a farm into a spatial puzzle.
 
-### 1. الجوهر البشري
-البشر مخلوقات بصرية ومكانية بالفطرة؛ نحن نتذكر "الطريق إلى اليمين خلف الجسر المحطّم" أسهل بعشر مرات من حفظ معادلة نصية "عشبة أ + جذر ب = جرعة ج". عندما تحوّل التصنيع أو ترتيب المتجر أو تخطيط المزرعة إلى **فضاء مكاني يتفاعل معه اللاعب بالعين والحركة**، يختفي جدار الملل الرقمي ويحلّ محله فضول المستكشف. فجأة تصبح الخريطة المظلمة للجرعات أو زوايا المتجر لغزاً حياً يداعب ذكاء اللاعب ويمنحه لذة "وجدتها!" دون سطر شرح واحد.
+### 1. Human core
+People remember "turn right past the broken bridge" far more easily than "herb A + root B = potion C." Put crafting, shop layout, or farm planning into a space the player reads by eye, and they start to explore it. A dark potion map or an awkward shop corner becomes a problem they solve themselves.
 
-### 2. التنفيذ العملي
-- **تحويل المتغيرات إلى هندسة مرئية:** اجعل كل مكون يملك **شكلاً أو متجهاً أو مساحة تأثير مرئية** (مسار منحنٍ على خريطة، شبكة تفاعل 3×3 بين المحاصيل، أو خطوط رؤية للرفوف أمام الزبائن) بدلاً من خصائص نصية مخفية.
-- **ضباب استكشاف حرفي (Craft Fog-of-War):** أخفِ الوصفات المتقدمة خلف مساحة غير مستكشفة لا تُفتح إلا بالمغامرة المكانية بمكوناتك وتجريب مزجها لتجاوز العقبات (كالعظام أو الدوامات أو التربة الصعبة).
-- **تفاعل الجوار (Adjacency Synergies):** امنح الترتيب المكاني أثراً حقيقياً بنسبة **+15% إلى +40%** (مثل وضع أزهار بجانب خلايا النحل، أو عرض سلاح بجوار درع مناسب في نافذة المتجر لجذب مغامرين أغنياء).
-- **تغذية بصرية فورية قبل التأكيد:** اعرض معاينة شبحية (Ghost Preview) للمسار أو نطاق التأثير قبل أن يلتزم اللاعب بالضغط النهائي حتى يخطط بوعي ومتعة.
+### 2. In practice
+- **Make variables visible:** give every ingredient a shape, a vector, or a visible area of effect (a curved path on a map, a 3×3 grid of crop interactions, sight lines from customers to shelves). Avoid hidden text properties.
+- **Craft fog of war:** hide advanced recipes behind unexplored space. It opens only when the player ventures in with their ingredients and tries mixes to get past obstacles such as bones, whirlpools, or hard soil.
+- **Adjacency synergies:** make placement worth +15% to +40%. Flowers go beside beehives. A weapon shown next to matching armor in the shop window draws rich adventurers.
+- **Feedback before commitment:** show a ghost preview of the path or area of effect before the final press, so players can plan.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نظام كيمياء يطلب منك جمع 3 أعشاب حمراء من قائمة نصية ثم تفتح لك الوصفة تلقائياً، ومزرعة كل مربعاتها متطابقة تماماً لا يفرق فيها أين تزرع أو كيف تنسق الحقل سوى في الشكل الخارجي.
-- **حيّ ✅ (ذائقة بشرية):** تضع فطراً متعرجاً في الهاون فترى مساره المنقط يلتف حول منطقة العظام المميتة على الخريطة، فتسحقه لنصف مداه فقط ليقف عند الدوامة تماماً، وتضيف قطرة ماء لتسحب القنينة نحو قلب رمز "جرعة النار" فتكتشف وصفة جديدة بعقلك ويديك.
+### 3. Dead vs alive
+- **Dead:** the alchemy system asks for 3 red herbs from a text list, then unlocks the recipe by itself. Every farm tile is identical, so where you plant changes only how the field looks.
+- **Alive:** you put a crooked mushroom in the mortar and its dotted path bends around the deadly bone field. You grind it to half its reach so it stops exactly at the whirlpool, then add a drop of water to pull the bottle onto the fire potion symbol. You found that recipe yourself.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Potion Craft:** أعادت اختراع الكيمياء عبر تحويلها إلى خريطة مخطوطة ثنائية الأبعاد؛ لكل عشبة متجه حركي مميز يتمدد بالطحن، بينما يعيد الماء القنينة نحو المركز وتدور الدوامات بموقعها، فتحولت كل جرعة إلى رحلة ملاحة مكانية ممتعة. ويلخّص تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) درس Potion Craft بأن تُعامَل الحِرفة مساحةً لا قائمة، فيشعر اللاعب بشيء مادي أثناءها.
-- **Stardew Valley:** تعتمد تصميم المزرعة على هندسة مكانية ذكية؛ فنطاق الفزاعات، وشبكة تغطية المرشّات (4 ثم 8 ثم 24 مربعاً)، وقرب الزهور من خلايا النحل، وممرات المشي اليومية تجعل شكل مزرعتك انعكاساً مباشراً لذكائك التخطيطي.
-- **Recettear:** توزيع البضائع قرب النافذة الزجاجية يجذب نوعاً محدداً من الزبائن من الشارع (بضائع رخيصة للعامة أو باهظة للأثرياء)، مما يجعل تخطيط أرضية المتجر قراراً تجارياً مكانياً لا مجرد ديكور.
+### 4. In real games
+- *Potion Craft* turns alchemy into a 2D parchment map. Each herb has its own movement vector that grinding extends, water pulls the bottle back toward the center, and whirlpools change its position. [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) sums up the lesson as treating craft as a space and not a menu, so the player feels something physical while doing it.
+- *Stardew Valley* farms are geometry: scarecrow range, sprinkler coverage (4, then 8, then 24 tiles), flowers near beehives, daily walking paths.
+- *Recettear*: goods near the shop window pull a certain kind of customer off the street (cheap goods for ordinary people, expensive ones for the rich), so the floor plan is a business decision.
 
-### 5. تطبيقها في الإنتاج
-مثّل المسارات المكانية في Godot عبر `Curve2D` و`Path2D` (لخرائط الخيمياء) أو `TileMapLayer` مع مصفوفة جوار بسيطة (`Vector2i` offsets) لحساب التآزر المكاني للمزرعة أو المتجر. صمّم طبقة معاينة شفافة (`OverlayCanvas`) ترسم نطاقات التأثير والمسار المتوقع في الوقت الحقيقي، فهذا وحده يختصر 90% من الشروحات النصية الثقيلة.
+### 5. In production
+In Godot, represent paths with `Curve2D` and `Path2D` for alchemy maps, or `TileMapLayer` with a simple array of neighbor offsets (`Vector2i`) for farm or shop synergies. Add a transparent preview layer (`OverlayCanvas`) that draws areas of effect and the expected path in real time. That layer alone replaces most of the tutorial text.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا صار اللغز المكاني صارماً ومعقداً كألعاب المصانع الهندسية القاسية (Factorio-level optimization) بحيث يفسد كل شيء بسبب انحراف بيكسل واحد، يتحول الدفء إلى قلق هندسي. حافظ على تسامح بصري كريم (Forgiving Snap Zones) يسمح بأكثر من حل ناجح ويشجع الإبداع الشخصي.
+### 6. Limits
+If the puzzle gets as strict as Factorio-level optimization, where being one pixel off spoils everything, warmth turns into engineering anxiety. Keep snap zones forgiving, and allow more than one working solution.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يغيّر "أين تضع الشيء أو كيف تتحرك به في المساحة" نتيجة اللعب فعلياً بطريقة تراها العين فوراً؟
-> **شرط الرفض:** إذا كانت المساحة مجرد خلفية تجميلية ويمكن تشغيل كامل النظام في جدول نصي دون فقدان أي قرار استراتيجي، فالمساحة ميتة.
+### 7. Taste test
+> **Ask:** Does where you put a thing, or how you move it through the space, change the outcome in a way the eye sees at once?
+>
+> **Reject if:** the space is a cosmetic backdrop and the whole system could run in a text table without losing a strategic decision.
 
----
+## 06. Build value chains of three to five tiers
 
-## 06. تدرّج سلاسل التوريد الحرفية المتصاعدة (3-to-5 Tier Artisan Value Chain)
+**Use when:** you are designing how raw materials become luxury goods in stages.
 
-### 1. الجوهر البشري
-بيع المادة الخام كما التقطتها من الأرض يمنحك ربحاً سريعاً في البداية، لكنه لا يمنحك كبرياء الحِرَفي. الإنسان يستمد شعوراً عميقاً بالتطور والبراعة حين يرى الحبة البسيطة التي كان يبيعها بـ 20 عملة في الأسبوع الأول تتحول في الشهر الثاني عبر يده وآلاته إلى منتج حرفي معتّق يساوي 400 عملة ويُهدى للشخصيات المميزة. هذا التصاعد التدريجي في القيمة يحمي الاقتصاد من الملل ويحول كل ترقية جديدة إلى باب يفتح طبقة أغنى من الإتقان.
+### 1. Human core
+Selling a raw crop is quick money, but there is no craft in it. The pride comes when the berry you sold for 20 coins in week one leaves your cellar in month two as an aged bottle worth 200.
 
-### 2. التنفيذ العملي
-- **هرم من 3 إلى 5 درجات فقط:**
-  1. **الطبقة 1 (خام سريع — 1× قيمة):** يُجمع أو يُحصد ويُباع فوراً للسيولة المبكرة (فاكهة، حليب، سمك شائع).
-  2. **الطبقة 2 (معالجة أولية — 2× إلى 2.5× قيمة):** عبر آلة متاحة في الساعات 3–8 (مربى، جبن، سوشي أساسي، جرعة عادية).
-  3. **الطبقة 3 (حِرفة مركّبة — 3.5× إلى 5× قيمة):** تدمج مكونين أو تتطلب وقتاً أطول وتخطيطاً (نبيذ، طبق فاخر من سمك نادر + صلصة، جرعة متعددة التأثيرات).
-  4. **الطبقة 4–5 (تعتيق أو إتقان نادر — 6× إلى 10× قيمة):** مخصصة لمراحل متقدمة (براميل تعتيق، ملح خيميائي، أطباق حفلات كبار الشخصيات).
-- **مفاضلة السيولة مقابل الصبر:** اجعل المعالجة تستغرق وقتاً حقيقياً (ساعات لعب أو 1–3 أيام داخل اللعبة) ليضطر اللاعب لاختيار ما يبيعه اليوم لسد حاجته وما يدخره للتخمير أو التعتيق.
-- **ارتباط قصصي بالطبقة العليا:** اجعل الهدايا المفضلة للشخصيات وطلبات المهام الخاصة تستهدف الطبقتين 2 و3 لا الخام العشوائي، فترى ثمرة حرفيتك في عيون الناس.
+### 2. In practice
+- **Use only 3 to 5 tiers:**
+  1. **Tier 1, raw (1× value):** gathered or harvested and sold at once for early cash (fruit, milk, common fish).
+  2. **Tier 2, first processing (2× to 2.5×):** made on a machine available in hours 3 to 8 (jam, cheese, basic sushi, ordinary potion).
+  3. **Tier 3, compound craft (3.5× to 5×):** combines two ingredients, or needs more time and planning (wine, rare fish with sauce, a multi-effect potion).
+  4. **Tiers 4 and 5, aging or rare mastery (6× to 10×):** kept for the late game (aging barrels, alchemical salt, dishes for VIP parties).
+- **Cash against patience:** processing takes real time (hours of play, or 1 to 3 in-game days), so the player chooses what to sell today and what to put away to age.
+- **Tie the story to crafted goods:** favorite gifts and special quest orders ask for tiers 2 and 3, never random raw goods.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** 12 مرحلة تصنيع متشعبة بلا مبرر (قطن ← خيط ← بكرة ← نسيج خام ← نسيج مصبوغ ← قماش مطوي ← معطف...) تجعل اللاعب يغرق في قوائم وسيطة مملة، أو على العكس طبقة واحدة فقط يظل فيها يبيع نفس الفجل من الساعة الأولى حتى الساعة الأربعين.
-- **حيّ ✅ (ذائقة بشرية):** في الربيع الأول تبيع التوت البري خاماً لتشتري بذوراً، وفي الصيف تصنع منه مربّى في جرار خشبية، وفي الخريف تخمّره في البراميل، وفي الشتاء تعتّق أفضل الدفعات في القبو فتصبح زجاجة واحدة تساوي محصول أسبوع كامل من بداياتك.
+### 3. Dead vs alive
+- **Dead:** 12 branching steps for no reason (cotton, thread, spool, raw cloth, dyed cloth, folded cloth, coat...) that bury the player in menus. Or a single tier, and the same radish still on sale in hour forty.
+- **Alive:** in the first spring you sell wild berries raw to buy seeds. In summer you make jam, in fall you ferment barrels, and in winter the best batch ages in the cellar. One bottle then sells for what a whole basket of berries earned in spring.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Stardew Valley:** تقدّم النموذج الذهبي لسلسلة القيمة من 4 طبقات: فاكهة خام ← مربى في Preserve Jar ← نبيذ في Keg ← نبيذ بنجمة إيريديوم داخل Cask في القبو؛ كل خطوة تضاعف الربح وتقايض الوقت بالمال وتكافئ التوسع التدريجي. وتلخّص [Game Developer — Road to the IGF: Stardew Valley](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) ما أضافه بارون إلى صيغة Harvest Moon بعالم جذّاب وأنظمة حِرفة جديدة.
-- **Potion Craft:** تتدرج من جرعة مفردة بالمكونات الخام ← جرعة من المستوى الثالث ← جرعة مركبة بعدة تأثيرات ← صناعة الأملاح السحرية وحجر الفلاسفة عبر آلة الخيمياء في القبو.
-- **Dave the Diver:** يتصاعد المطعم من سوشي السمكة الواحدة ← ترقية مستوى الطبق بمضاعفة السعر والطعم ← أطباق مركّبة تجمع أسماك الأعماق بمحاصيل المزرعة وتوابل الاستكشاف لحفلات الطعم الخاصة. ويقول مخرجها في [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) إن زيارات VIP لا تقطع الحلقة، بل تدفعك لطلب مكوّنات بعينها وتفتح خيارات جديدة.
+### 4. In real games
+- *Stardew Valley* has four levels of value for one fruit: raw, jam from a Preserves Jar, wine from a Keg, and iridium-star wine aged in a Cask in the cellar. Each step trades time for money. [Game Developer — Road to the IGF: Stardew Valley](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) sums up what Barone added to the Harvest Moon formula: an appealing world and new crafting systems.
+- *Potion Craft* climbs from a single potion of raw ingredients to a level-three potion, then a multi-effect potion, then salts and the Philosopher's Stone on the alchemy machine.
+- *Dave the Diver* goes from single-fish sushi, to upgraded dishes with multiplied price and taste, to dishes that join deep-sea fish with farm crops and spices for special parties. Its director says in [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) that VIP visits do not interrupt the loop. They push you toward specific ingredients and open new options.
 
-### 5. تطبيقها في الإنتاج
-صمّم جدولاً بيانياً واحداً (`economy_tiers.csv` أو موارد `RecipeResource`) يضبط لكل وصفة 3 أرقام فقط: `input_cost`, `processing_hours`, `profit_per_hour`. تحقق بالرياضيات أن **الربح الإجمالي يقفز** في الطبقات العليا بينما **الربح في الساعة يتطلب استثمار مساحة/آلات** حتى تبقى جميع الطبقات ذات دور في مراحل اللعب المختلفة.
+### 5. In production
+Keep one table (`economy_tiers.csv` or `RecipeResource` files) with only 3 numbers per recipe: `input_cost`, `processing_hours`, `profit_per_hour`. Check that total profit jumps in the upper tiers while profit per hour demands investment in space and machines, so every tier stays useful at some stage.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تطلبت السلسلة أكثر من 5 مراحل متسلسلة أو احتاجت سعة تخزين ضخمة لعشرات المواد الوسيطة غير القابلة للاستخدام بمفردها، يختنق اللاعب بإدارة المخازن ويفقد الإحساس بالدفء. كل منتج وسيط يجب أن يكون قابلاً للبيع أو الاستخدام أو الإهداء بذاته.
+### 6. Limits
+Past 5 sequential steps, or with dozens of intermediate materials that are useless alone, the player drowns in storage work. Every intermediate product must be sellable, usable, or giftable by itself.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يختلف شكل العمل الذي يقوم به اللاعب بموارده في الساعة الخامسة عشرة اختلافاً نوعياً ومجزياً عما كان يفعله في الساعة الثانية؟
-> **شرط الرفض:** إذا ظلت الماكينات المتقدمة مجرد "+10% سعر بيع" بدون طبقة تحويل حرفية ملموسة، أو إذا تطلبت السلسلة خطوات وسيطة عديمة القيمة الذاتية، فالسلسلة ميتة.
+### 7. Taste test
+> **Ask:** Is the player's work with resources in hour fifteen different in kind, and more rewarding, than in hour two?
+>
+> **Reject if:** advanced machines only add "+10% sell price" with no real crafting step, or the chain has steps with no value of their own.
 
----
+## 07. Make management an act of care
 
-## 07. الإدارة كفعل رعاية إنسانية لا تحصيل أرقام (Caregiving-Driven Management Economy)
+**Use when:** you are tying building and economy to the feelings and needs of specific characters.
 
-### 1. الجوهر البشري
-في معظم ألعاب الإدارة، تصبح شخصياتك مجرد "وحدات إنتاج" ترفع كفاءتها لتضخم رصيدك البنكي، وهذا بالضبط ما يقتل روح هذا التصنيف. الذائقة البشرية هنا تقلب المعادلة رأساً على عقب: **الاقتصاد والموارد خادمان للعناية بالناس، لا العكس.** حين تزرع حبة طماطم لأن الجدّ العجوز يحب حساءها، أو تبني غرفة مطلة على البحر لروح مرهقة تخشى الضيق، يتحول كل مسمار تطرقه وكل طبخة تضعها في الفرن إلى رسالة حب صامتة، ويصبح الربح وسيلة لكرامة من ترعاهم لا عدّاداً فارغاً في الزاوية.
+### 1. Human core
+In most management games, characters are production units you optimize to grow a bank balance. Here, money and resources serve the people. You plant tomatoes because the old grandfather loves tomato soup, and you build a sea-view room for a worn-out soul who fears tight spaces.
 
-### 2. التنفيذ العملي
-- **تفضيلات شخصية حقيقية (Individualized Desires):** امنح كل شخصية رئيسية **مصفوفة ذوق واضحة**: طبقاً مفضلاً واحداً (يمنح قفزة مزاجية وحواراً فريداً)، فئتين محبوبتين، ورفضاً صريحاً واحداً على الأقل (نباتي، يكره السمك، لا يكرر نفس الوجبة مرتين متتاليتين).
-- **أثر مرئي للرعاية على الجسد والسلوك:** لا تكتفِ برفع "+5 سعادة" في قائمة؛ اجعل الشخصية التي أُطعمت طعامها المفضل تغني، تمدحك بلكنتها الخاصة، تعزف آلتها، أو تساعدك بعفوية في روتين البيت.
-- **بناء موجّه بالهوية:** اربط المنشآت الجديدة بطلب شخصي محدد ("بناء مرسم لغوين"، "ترميم مكتبة القرية") مع حوار رد فعل مخصص عند اكتمال البناء وزيارة الشخصية للمكان لأول مرة.
-- **مكافأة غير مادية أولاً:** اجعل اللمسة الإنسانية (العناق، الجلوس معاً، تقديم الكوب الساخن) فعلاً ميكانيكياً مكرراً له زرّه الخاص وتأثيره الفوري على حالة الشخصية.
+### 2. In practice
+- **Individual desires:** give each main character a clear taste matrix: one favorite dish (a mood jump and unique dialogue), two liked categories, and at least one flat refusal (vegetarian, hates fish, will not eat the same meal twice in a row).
+- **Care that shows in body and behavior:** "+5 happiness" in a menu is not enough. A character fed their favorite food sings, compliments you in their own way of speaking, plays their instrument, or helps around the house unprompted.
+- **Building driven by identity:** tie new structures to a personal request ("build a studio for Gwen," "restore the village library"), with custom reaction dialogue when it is finished and the character first visits.
+- **Non-material reward first:** make the human gesture (a hug, sitting together, handing over a hot cup) a repeatable mechanic with its own button and an immediate effect on the character's state.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تبني "كوخ رقم 4" فيرتفع مؤشر الراحة الجماعية من 62% إلى 70% وتزيد سرعة عمل السكان 5%، وكل السكان يأكلون نفس الحساء الرمادي ويقولون جملة عامة: "المكان جميل اليوم!".
-- **حيّ ✅ (ذائقة بشرية):** تقطع نصف البحر لتجلب قهوة محمصة لأن روح صديقتك ترفض الأكل حين تحزن لكنها لا تقاوم فنجان قهوة سوداء؛ وعندما تناولها الكوب تتغير وقفتها المنحنية وتبتسم بامتنان وتفتح لك ذكرى جديدة من حياتها.
+### 3. Dead vs alive
+- **Dead:** you build Hut #4. Group comfort rises from 62% to 70% and residents work 5% faster. They all eat the same gray soup and say, "What a lovely place today!"
+- **Alive:** you cross half the sea for roasted coffee, because your friend's spirit stops eating when she is sad but cannot refuse a cup of black coffee. When you hand it over, her hunched posture changes. She smiles, thanks you, and tells you something new about her life.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Spiritfarer:** قلبت Thunder Lotus منطق ألعاب المحاكاة من "التراكم الأبدي" إلى "الاستثمار العاطفي والرعاية": لكل روح كوخها الخاص بتصميم يعكس شخصيتها، ونظام غذائي دقيق (أكل مفضل ومكروه وملل من التكرار)، وزر عناق مستقل يبني صلة عميقة تمهد للوداع عند بوابة Everdoor. ويقول مخرجها الإبداعي في [Origin Story](https://www.originstory.show/episodes/nick-guerin) إن العناق صُمّم لأن رفع معنويات أحدهم يحتاج إلى صلة جسدية، وفي [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إنه يعزّز طرق العناية بالآخرين.
-- **Cult of the Lamb:** حتى بلمستها الساخرة المظلمة، تربط نجاح المعسكر برعاية أتباعك فردياً؛ فإهمال إطعام تابع مريض أو ترك فضلاته يثير حزنه وتمرده، بينما تلبية طلباته الغريبة ومباركته يومياً تحول الطائفة إلى عائلة حية ومضحكة.
+### 4. In real games
+- *Spiritfarer*: Thunder Lotus moved the sim from endless accumulation to emotional investment. Each spirit has a cabin that reflects their personality, a precise diet (favorite food, disliked food, boredom with repeats), and a dedicated hug button, building a bond ahead of the farewell at the Everdoor. Its creative director says on [Origin Story](https://www.originstory.show/episodes/nick-guerin) that the hug exists because lifting someone's spirits takes physical connection, and in [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that it reinforces the ways of caring for others.
+- *Cult of the Lamb* ties the camp to individual care. Leave a sick follower unfed or their mess uncleaned and they turn sad and rebellious. Grant their odd requests and bless them daily, and the cult becomes a funny, living family.
 
-### 5. تطبيقها في الإنتاج
-أنشئ ملف `CharacterCareProfile` (كـ `Resource` في Godot) يضم `favorite_item`, `liked_tags`, `disliked_tags`, `last_fed_item`, `mood_state`, وحزم ردود فعل نصية/حركية قصيرة. لا تحتاج لآلاف السطور؛ 6 إلى 10 شخصيات بملفات رعاية صادقة ومميزة تهزم 50 ساكناً متشابهاً بالذكاء الاصطناعي.
+### 5. In production
+Create a `CharacterCareProfile` (a Godot `Resource`) with `favorite_item`, `liked_tags`, `disliked_tags`, `last_fed_item`, `mood_state`, and short packs of text and animation reactions. 6 to 10 characters with honest, distinct care profiles beat 50 lookalike AI-generated residents.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحولت الرعاية إلى "صيانة مزعجة لا تنتهي" (Tamagotchi Nagging) حيث يبكي 15 شخصاً كل دقيقتين مطالبين بالطعام والاهتمام، يختفي الحنان ويحل محله ضغط عصبي كأنك تدير حضانة فوضوية. اجعل إيقاع الحاجات هادئاً ومنخفض الضجيج، ولا تعاقب اللاعب بقسوة إذا انشغل بالاستكشاف يوماً.
+### 6. Limits
+If 15 people cry every two minutes for food and attention, tenderness turns into the stress of running a chaotic nursery (Tamagotchi nagging). Keep needs slow and quiet, and do not punish the player harshly for a day spent exploring.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب أن يذكر لك من ذاكرته طعامين مفضلين أو عادتين شخصيتين لاثنين من سكانه بعد 3 ساعات من اللعب؟
-> **شرط الرفض:** إذا كان جميع السكان يُعاملون كأرقام متطابقة في جدول سعادة جماعي ولا يوجد أي سبب لتذكر اسم أحدهم أو ذوقه، فالإدارة جافة وميتة.
+### 7. Taste test
+> **Ask:** After 3 hours of play, can the player name from memory two favorite foods or personal habits belonging to two residents?
+>
+> **Reject if:** all residents are identical numbers in a group happiness table, and nothing gives the player a reason to remember a name or a taste.
 
----
+## 08. Close one full loop in seven minutes
 
-## 08. إيقاع الحلقة الصغرى ذات الدقائق القليلة (3-to-7 Minute Tactile Micro-Loop Cadence)
+**Use when:** you are tuning the length of a daily work cycle or a single shop round.
 
-### 1. الجوهر البشري
-السبب الخفي وراء قول اللاعب "سألعب جولة واحدة قبل النوم" ثم اكتشافه أن الساعة صارت الثالثة فجراً هو **طول الحلقة الصغرى (Micro-Loop)**. عندما تكتمل دورة التخطيط فالتوريد فالإنتاج فالبيع خلال 3 إلى 7 دقائق، يبقى الهدف الصغير طوال الوقت في مرمى البصر، ويحصل الدماغ على مكافأة حسية واضحة قبل أن يبدأ الإجهاد الذهني. أما الحلقات التي تمتد لـ 25 دقيقة قبل أن ترى نتيجة عملك فتكسر الانسياب وتجعل الجلسة ثقيلة كالواجب المدرسي.
+### 1. Human core
+Players say "one more round before bed" and look up at 3 a.m. because the round is short. When planning, supply, production, and sale finish within 3 to 7 minutes, the reward arrives before fatigue does. A loop that runs 25 minutes before you see a result feels like homework.
 
-### 2. التنفيذ العملي
-- **بنية المراحل الأربع في 3–7 دقائق:**
-  1. **التخطيط والتلقي (30–60 ثانية):** قراءة طلبات اليوم، فحص المخزون، وتحديد الأولويات.
-  2. **التوريد أو الجمع (60–120 ثانية):** شراء مكونات ناقصة، حصاد الحديقة، أو جولة استخراج سريعة.
-  3. **الإنتاج اللمسي (60–120 ثانية):** تحضير الجرعات، طبخ الوجبات، أو تجهيز الرفوف.
-  4. **البيع والمكافأة الحسية (45–90 ثانية):** تسليم الطلب، سماع صوت العملات، رؤية رضا الزبون، وختم التقرير اليومي.
-- **مقياس المشي الميت (Dead-Walk Budget):** لا تسمح بأن يستهلك التنقل الفارغ بين محطة وأخرى أكثر من **15%** من زمن الحلقة الصغرى؛ قرّب المحطات المتصلة أو امنح اختصارات حركة سريعة.
-- **تراكم الإغلاق الجزئي:** حتى داخل اليوم الواحد، اجعل كل زبون يُخدم خلال 30–60 ثانية ليمنح "نغمة إغلاق" مصغّرة تغذي الإيقاع الأكبر.
+### 2. In practice
+- **Four phases in 3 to 7 minutes:**
+  1. **Plan and receive (30 to 60 seconds):** read orders, check stock, set priorities.
+  2. **Supply or gather (60 to 120 seconds):** buy missing ingredients, harvest the garden, or make a quick gathering run.
+  3. **Hands-on production (60 to 120 seconds):** prepare potions, cook meals, or stock shelves.
+  4. **Sale and reward (45 to 90 seconds):** hand over the order, hear the coins, see the customer pleased, stamp the daily report.
+- **Dead-walk budget:** empty travel takes at most 15% of the loop. Move linked stations closer or add fast travel.
+- **Stack small closures:** serve each customer in 30 to 60 seconds, so each one ends on its own small note of completion.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تستغرق 4 دقائق مشياً بطيئاً إلى السوق لتشتري بذوراً، ثم 5 دقائق لريّ حقل متباعد، ثم تنتظر 8 دقائق من المشي الفارغ حتى يفتح التاجر أبوابه عند السادسة مساءً، فتذوب الدقائق في تنقلات خالية من أي قرار ممتع.
-- **حيّ ✅ (ذائقة بشرية):** تستيقظ فتقطف 5 أعشاب من الحديقة بضغطات رشيقة (30 ثانية)، تقفز بضغطة زر إلى الطاولة، تسحق وتقلّب جرعتين لزبونين ينتظران أمام الجرس (دقيقتان)، تساوم وتقبض الذهب برنين دافئ وتشتري بذرة نادرة من التاجر الزائر (دقيقتان)، ثم تنام وقد شعرت بإنجاز كامل في 5 دقائق.
+### 3. Dead vs alive
+- **Dead:** 4 minutes of slow walking to market for seeds, 5 minutes watering a spread-out field, 8 more wandering until the merchant opens at 6 p.m. Not one interesting decision.
+- **Alive:** you pick 5 herbs from the garden in a few quick presses (30 seconds). One button takes you to the table, where you crush and stir two potions for the customers waiting at the bell (2 minutes). You haggle, the gold rings, and you buy a rare seed from a visiting trader (2 minutes). A whole day, done in about 5 minutes.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Potion Craft:** يتنقل اللاعب بضغطة مفتاح واحدة بين الحديقة والمختبر والمنضدة والقبو بلا أي وقت مشي ميت، فتكتمل دورة القطف فالتحضير فالبيع بانسياب تأملي متواصل. ويقترح تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) أن يستغرق المرور الكامل بحلقة الحِرفة من 3 إلى 7 دقائق.
-- **Recettear:** تقسم اليوم إلى أربع شرائح زمنية قصيرة (صباح، ظهر، مساء، ليل)، تستغرق شريحة فتح المتجر نحو 3 إلى 5 دقائق فقط، مما يسمح للاعب بضبط قراره في الشريحة التالية فوراً دون إرهاق إداري.
-- **Stardew Valley:** رغم أن اليوم الكامل يدوم نحو 14 دقيقة حقيقية، إلا أن روتين الصباح داخل المزرعة (فحص البريد، الحصاد، الري، إطعام الحيوانات) يكتمل في 3 إلى 5 دقائق، محرراً بقية اليوم للاستكشاف والقرية. ويقول إريك بارون في [Game Developer — Road to the IGF: Stardew Valley](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) إنه أراد استعادة الإحساس الخاص الذي منحته إياه Harvest Moon، ثم توسّع فيه بطريقته.
+### 4. In real games
+- *Potion Craft*: one key press moves you between garden, lab, counter, and basement with no dead walking. [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) suggests a full pass through the craft loop should take 3 to 7 minutes.
+- *Recettear* divides the day into four slices (morning, noon, evening, night). Opening the shop takes one, about 3 to 5 minutes, so the player can adjust in the next.
+- *Stardew Valley*: a full day lasts about 14 real minutes, but the morning farm routine (mail, harvest, watering, animals) takes 3 to 5, leaving the rest for exploring and the village. Eric Barone says in [Game Developer — Road to the IGF: Stardew Valley](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) that he wanted to recapture the particular feeling Harvest Moon gave him, then expanded on it in his own way.
 
-### 5. تطبيقها في الإنتاج
-أجرِ اختبار ساعة إيقاف (Stopwatch Playtest) على أول 3 أيام لعب: قِس الزمن الفعلي لكل مرحلة من المراحل الأربع، وعلّم باللون الأحمر كل ثانية لا يتخذ فيها اللاعب قراراً أو لا يتفاعل فيها لمسياً (تحميل، مشي طويل، انتقالات كاميرا بطيئة). في Godot، اربط الانتقال بين غرف المتجر أو المحطات بانتقال كاميرا رشيق مدته **0.25 إلى 0.35 ثانية** مع `Tween.EASE_OUT` بدل مشاهد تحميل منفصلة.
+### 5. In production
+- Run a stopwatch playtest on the first 3 days of play. Time each phase, and mark in red every second with no decision or hands-on action (loading, long walks, slow camera moves).
+- In Godot, move between rooms or stations with a 0.25 to 0.35 second camera transition using `Tween.EASE_OUT`, with no separate loading scene.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التسريع المفرط حتى تصبح الحلقة دقيقة واحدة ملاحقة بأصوات تنبيه متواصلة يحوّل اللعبة الدافئة إلى لعبة أركيد متوترة (مثل Overcooked في ذروة الفوضى). اترك 10–15 ثانية من الهدوء الطبيعي بين الذروات ليتنفس اللاعب ويقرأ الحوارات براحته.
+### 6. Limits
+Squeeze the loop to one minute of constant alerts and a cozy game becomes a tense arcade game, like *Overcooked* at its most chaotic. Leave 10 to 15 seconds of quiet between peaks so the player can breathe and read dialogue.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو راقبت لاعباً جديداً بساعة إيقاف، هل يكمل أول دورة كاملة (تخطيط ← عمل ← بيع ← مكافأة) في أقل من 7 دقائق ويبتسم ليبدأ التالية فوراً؟
-> **شرط الرفض:** إذا أمضى اللاعب أكثر من 25% من الدقيقة الواحدة في المشي الفارغ أو شاشات الانتقال، أو استغرقت أول مكافأة ملموسة أكثر من 10 دقائق، فالإيقاع مختنق وميت.
+### 7. Taste test
+> **Ask:** With a stopwatch running, does a new player finish the first full cycle (plan, work, sell, reward) in under 7 minutes and start the next one smiling?
+>
+> **Reject if:** more than 25% of any one minute goes to empty walking or transition screens, or the first tangible reward takes longer than 10 minutes.
 
----
+## 09. Give profit a gentle deadline
 
-## 09. ساعة الدين والإيجار كحافز لطيف غير قاسٍ (Debt-Clock Gentle Urgency Structure)
+**Use when:** you are adding a weekly money goal that gives profit dramatic weight.
 
-### 1. الجوهر البشري
-الحرية المطلقة بلا أفق زمني تبدو مغرية على الورق، لكنها بعد ساعتين تُفقد الربح معناه؛ لماذا أتقن التسعير أو أتعب في صنع سلعة أفضل إن لم يكن هناك فاتورة أو حلم مؤقت ينتظرني؟ ساعة الدين أو الإيجار تمنح عملك اليومي **نبضاً درامياً وصدقاً طبقياً ملموساً**؛ فحين تدفع إيجار الشقة أو قسط المتجر آخر الأسبوع وتبقى في جيبك بضع عملات تشتري بها زينة لغرفتك، تشعر بطعم الانتصار الواقعي الذي يجمع كل البشر العاملين.
+### 1. Human core
+Total freedom sounds appealing, but after two hours profit stops meaning anything, because no bill or dream is waiting. Rent gives daily work a pulse most working people know: you pay for the week, find a few coins left over, and buy something small for your room.
 
-### 2. التنفيذ العملي
-- **إيقاع استحقاق واضح ومتوقع:** ضع موعد سداد كل **5 إلى 7 أيام** داخل اللعبة، مع إظهار المبلغ المطلوب والوقت المتبقي في موضع هادئ (تقويم على الحائط أو فاتورة على المنضدة) دون عدّاد أحمر يومض بعنف.
-- **منحنى تصاعد عادل ومقروء:** اجعل الدفعة الأولى سهلة التحقيق بنسبة **70% من الدخل المتوسط** لتعليم الآلية ومنح الثقة، ثم ارفع الدفعات التالية بنسبة متدرجة (مثلاً: 1× ← 2.5× ← 5× ← 8×) تواكب فتح أدوات وبضائع أعلى قيمة.
-- **قوة اختيار الرفاهية مقابل الأمان:** اربط الإيجار بـ"خيارات استهلاك مغرية" (تزيين الشقة، شراء هدية لصديق، ترقية فورية للآلة) حتى يختبر اللاعب التوتر اللطيف بين "ادخار الإيجار" و"إسعاد نفسه ومن حوله".
-- **صمام أمان درامي لا عقابي:** عند التعثر في السداد، تجنب حذف ملف الحفظ؛ قدّم تمديداً مكلفاً اجتماعياً، أو فقدان رفاهية جانبية، أو إعادة الأسبوع مع الاحتفاظ بالخبرة والمخزون.
+### 2. In practice
+- **A clear, predictable due date:** set a payment every 5 to 7 in-game days. Show the amount and the time left somewhere quiet (a wall calendar, a bill on the counter), with no flashing red counter.
+- **A fair, readable climb:** set the first payment at 70% of average income, to teach the mechanic and build confidence. Raise later ones in steps (for example 1×, 2.5×, 5×, 8×) that keep pace with unlocking better tools and goods.
+- **Comfort against safety:** put the rent up against tempting purchases (decorating the apartment, a gift for a friend, an instant machine upgrade), for a mild pull between saving and making someone happy.
+- **A dramatic safety valve:** when a payment is missed, never delete the save. Offer an extension with a social cost, take away a side comfort, or replay the week with experience and stock kept.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** إما لعبة بلا أي التزامات مالية إطلاقاً فيتراكم لدى اللاعب 50,000 ذهب بلا هدف وتنطفئ الإثارة، أو لعبة تضع غرامة فوائد مركبة عشوائية تجعلك تخسر شقتك فجأة وتنتهي اللعبة بشاشة `GAME OVER` باردة.
-- **حيّ ✅ (ذائقة بشرية):** تعمل جيل في حانة متواضعة لتسد إيجار شقتها آخر الشهر؛ فإذا ركّزت في خدمة الزبائن وادخرت بحكمة دفعت الإيجار واشترت لمسة دافئة لغرفتها لتصل مرتاحة للعمل، وإن تشتتت وبذّرت مالها عادت للعمل منهكة فتنسى تفاصيل بعض الطلبات، مما يربط همّ المعيشة بحياة الشخصية نفسها.
+### 3. Dead vs alive
+- **Dead:** no financial obligations at all, so 50,000 gold piles up with nothing to spend it on. Or random compound interest that takes your apartment without warning and ends on a cold `GAME OVER`.
+- **Alive:** Jill works in a modest bar to cover her rent. Serve customers well and save sensibly, and she pays, buys something nice for her room, and arrives rested. Waste her money, and she comes in worn out and forgets details of orders. The cost of living reaches the character herself.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Recettear:** صنعت المعيار الكلاسيكي بساعة الدين الأسبوعي (دفعات متصاعدة كل 7 أيام تبدأ بـ 10,000 وتتصاعد بقوة) التي تعطي كل عملية مساومة ورحلة دهليز ثقلاً حقيقياً، ومع ذلك تحمي اللاعب بالعودة مع الحفاظ على مستواه ومخزونه عند الإخفاق. ويرى تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) أن عبقرية Recettear في أن الحِرفة والتجارة نصفا حلقة مال واحدة.
-- **VA-11 Hall-A:** تجعل دفع الإيجار وشراء الحاجيات الصغيرة في الشقة ركيزة إنسانية حقيقية تعكس همّ الطبقة العاملة، حيث يؤثر تشتت البطلة عند إهمال شراء الأشياء التي تحبها على تركيزها أثناء مزج المشروبات في الوردية التالية ([Class and Labour in VA-11 Hall-A](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee)).
+### 4. In real games
+- *Recettear* set the pattern with its weekly debt clock: payments every 7 days, starting at 10,000 and rising steeply. Every haggle and dungeon trip carries weight, yet a player who fails goes back with level and stock kept. [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) sees the strength of *Recettear* in making craft and trade two halves of one money loop.
+- *VA-11 Hall-A* uses rent and small purchases for the apartment to show working-class worry. Neglect to buy the things the heroine likes and she is distracted while mixing drinks on the next shift ([Class and Labour in VA-11 Hall-A](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee)).
 
-### 5. تطبيقها في الإنتاج
-أدرج مصفوفة `PaymentSchedule` مكونة من 4 إلى 6 محطات مرتبطة بفصول القصة، واحسب في جدول التوازن أن اللاعب "العادي غير المثالي" يستطيع تحقيق الهدف خلال **70% إلى 80%** من أيام المهلة، فيترك له هامش 20% للتجربة وشراء الكماليات والتنفس. اجعل تحصيل القسط حدثاً قصصياً بشخصية حية تزورك لا مجرد نافذة خصم صامتة.
+### 5. In production
+- Define a `PaymentSchedule` array of 4 to 6 stops tied to story chapters.
+- In the balance sheet, check that an ordinary, imperfect player reaches the goal in 70% to 80% of the days allowed. That leaves 20% to 30% for experiments, luxuries, and rest.
+- Make collection a story event with a living character who visits. A silent deduction window wastes it.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا استمر الدين للأبد كضريبة متصاعدة بلا نهاية، يتحول الحافز إلى استعباد مالي مرهق يفقد اللعبة سكينتها. يجب أن يُسدَّد الدين أو ينضج الوضع المالي عند ذروة القصة فيشعر اللاعب بلحظة التحرر المستحقة. كما أن ساعة الدين القاسية لا تناسب ألعاب الاستشفاء الخالصة مثل *A Short Hike*.
+### 6. Limits
+A debt that climbs forever becomes servitude and costs the game its calm. It must be paid off, or the finances must mature, at the story's climax, so the player gets an earned release. A harsh debt clock does not suit pure healing games such as *A Short Hike*.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمنح الموعد المالي اللاعب سبباً حقيقياً للتخطيط والاهتمام بجودة عمله، مع بقاء قدرته على الفوز والابتسام دون اللجوء لدليل إنترنت؟
-> **شرط الرفض:** إذا استطاع اللاعب جمع مبلغ القسط بالصدفة في أول يوم دون تفكير، أو إذا كان الفشل يعني مسح 4 ساعات من تعبه، فالساعة مكسورة.
+### 7. Taste test
+> **Ask:** Does the deadline give a real reason to plan and care about quality, while the player can still win and smile without an online guide?
+>
+> **Reject if:** the player can collect the payment by accident on day one, or failure erases 4 hours of work.
 
----
+## 10. Let players earn their way out of chores
 
-## 10. الأتمتة المكتسبة لتحرير وقت اللاعب للعلاقات (Earned Automation That Frees Social Time)
+**Use when:** you are designing sprinklers, employees, and upgrades that remove routine.
 
-### 1. الجوهر البشري
-العمل اليدوي في الأسبوع الأول متعة دافئة يعرّفك على أرضك ومتجرك، لكن تكرار نفس الفعل الميكانيكي 150 مرة في الأسبوع العاشر يتحول إلى استعباد رقمي يسرقك من القصة والشخصيات والاستكشاف. هنا تتجلى عبقرية **الأتمتة المكتسبة**: أن تشعر أولاً بثقل السقي باليد أو الجري بين الطاولات، ثم تكسب بجهدك مرشّات أو موظفين يحملون عنك العبء الرتيب. لا شيء يمنح إحساس النمو مثل صباح كنت تقضي فيه 60% من طاقتك في الريّ، ثم تستيقظ لتسمع صوت المرشّات تعمل وحدها وتنطلق حراً لمحادثة أهل البلدة.
+### 1. Human core
+Watering by hand in week one introduces you to your land. Doing it 150 times in week ten keeps you from the story and the people. Let the player feel that weight first, then earn the sprinklers or the staff. Growth is the morning you wake to sprinklers doing what used to eat 60% of your energy, and walk straight into town.
 
-### 2. التنفيذ العملي
-- **قاعدة "اشعر بالعبء أولاً" (Earn Before Automating):** لا تُعطِ الأتمتة في الدقيقة الأولى؛ دع اللاعب يؤدي المهمة يدوياً لمدة **2 إلى 4 ساعات لعب** (أو فصل أول كامل) ليفهم إيقاعها ويقدّر قيمة التحرر منها.
-- **تدرّج من 3 مستويات للأتمتة:**
-  - **المستوى 1 (تخفيف جزئي):** يقلص وقت الروتين بنسبة **30%–40%** (إبريق يروي 3 مربعات، أو نادِل واحد يساندك بالمشروبات).
-  - **المستوى 2 (أتمتة متوسطة):** يقلص الروتين بنسبة **70%** (مرشّات ذات جودة، طاهٍ ونادلان للمطعم).
-  - **المستوى 3 (تحرير شبه كامل):** يحرر **90%** من الروتين اليومي في المراحل المتأخرة، مع إبقاء القرارات الإبداعية والاجتماعية بيد اللاعب.
-- **الأتمتة تخلق وجوهاً لا آلات صامتة فقط:** حين توظّف عمالاً أو تستعين بكائنات مساعدة، امنحهم شخصيات وتكاليف وتدريباً بسيطاً يثري عالم اللعبة.
-- **تحويل الوقت المحرر فوراً:** تزامن فتح الأتمتة مع فتح مناطق استكشاف أعمق أو خطوط علاقات أغنى حتى يمتلئ الوقت المحرر بالمعنى لا بالفراغ.
+### 2. In practice
+- **Earn before automating:** the player does the task by hand for 2 to 4 hours of play (or a full first chapter), long enough to value being free of it.
+- **Three levels of automation:**
+  - **Level 1, partial relief:** cuts routine time by 30% to 40% (a can that waters 3 tiles, one waiter who helps with drinks).
+  - **Level 2, medium:** cuts it by 70% (quality sprinklers, a cook and two waiters).
+  - **Level 3, almost free:** removes 90% of daily routine late in the game, while creative and social decisions stay with the player.
+- **Automation with faces:** hired workers and helper creatures get personalities, costs, and simple training that add to the world.
+- **Fill the freed time at once:** unlock automation together with deeper areas or richer relationship lines.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تمنحك اللعبة 200 مربع زراعي لكن بلا مرشّات ولا مساعدين حتى الساعة الأربعين، أو العكس: تعطيك أتمتة كاملة منذ اليوم الأول فتتحول اللعبة إلى "لعبة نقر خاملة" (Idle Game) تتفرج فيها على الأرقام وهي تزيد بلا أي اتصال بعملك.
-- **حيّ ✅ (ذائقة بشرية):** في بدايات مطعمك تجري ملهوثاً بين صبّ الشاي الأخضر وتنظيف الأطباق وتقديم السوشي؛ وبعد أيام من التعب توظّف النادلة "إل نينيو" فتراها تطير بين الطاولات بمهارة فائقة، فتتنفس الصعداء وتتفرغ لتطوير قائمة الأطباق النادرة والاستمتاع بحوارات الطاقم.
+### 3. Dead vs alive
+- **Dead:** 200 farm tiles and no sprinklers or helpers until hour forty. Or full automation from day one, and you have an idle game where numbers rise with no link to your work.
+- **Alive:** at first you run breathless between pouring green tea, clearing plates, and serving sushi. After days of that you hire the waiter El Nino, who flies between tables. You exhale, and go develop rare dishes and listen to the staff talk.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Stardew Valley:** تبدأ بريّ كل نبتة يدوياً مستنزفاً طاقتك، ثم تصنع المرشّات العادية، ثم عالية الجودة، ثم مرشّات الإيريديوم وأكواخ الجونيمو، فيتحول صباحك من إرهاق جسدي إلى دقائق هادئة تفتح يومك للزواج والاستكشاف وخطوط القصة.
-- **Dave the Diver:** يتطور المطعم من إدارة فردية ضاغطة إلى نظام توظيف وتدريب طهاة ونُدُل بقدرات خاصة (كصبّ الشاي أو التنظيف السريع)، مما يخفف العبء الميكانيكي ليلاً مع تعمق الغوص وقصة شعب البحر نهاراً.
-- **Cult of the Lamb:** تفتح لك شجرة التطوير مباني للزراعة والتنظيف وجمع الإيمان يديرها الأتباع بأنفسهم، ليصبح غيابك في الحملات الطويلة ممكناً دون انهيار المعسكر. ويقول Jay Armstrong، مخرج التصميم في Massive Monster، في [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) إنهم حذفوا كثيراً من الأشغال المملة، كاقتلاع الأعشاب قبل البناء، لأن اللعبة أمتع حين تُبسَّط.
+### 4. In real games
+- *Stardew Valley* starts with watering each plant by hand and draining your energy. Then come basic, quality, and iridium sprinklers, and Junimo huts. The morning shrinks to a few quiet minutes, and the day opens up for marriage, exploring, and story.
+- *Dave the Diver* grows from a stressful solo restaurant into hiring and training staff with special abilities (pouring tea, fast cleaning). Nights get lighter while the diving and the Sea People story deepen by day.
+- *Cult of the Lamb* unlocks farming, cleaning, and faith-gathering buildings that followers run themselves, so long crusades no longer collapse the camp. Jay Armstrong, design director at Massive Monster, says in [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) that they cut many dull chores, such as pulling weeds before building, because the game is more fun when simplified.
 
-### 5. تطبيقها في الإنتاج
-افصل في الكود بين "الفعل الميكانيكي" (`water_tile()`, `serve_table()`) وبين "المنفّذ" (`Player` أو `HelperAI`) عبر واجهة مشتركة، حتى تستطيع ربط الموظف أو الآلة بنفس الدوال دون إعادة كتابة المنطق. وأظهر للعين عمل الأتمتة بجمال مرئي (رذاذ الماء المتلألئ صباحاً، وحركة النادل وهو يمسح الطاولة) لأن رؤية ثمرة تعبك تعمل أمامك نصف المتعة.
+### 5. In production
+- Separate the mechanical action (`water_tile()`, `serve_table()`) from whoever performs it (`Player` or `HelperAI`) behind a shared interface, so an employee or machine calls the same functions.
+- Make the automation visible: water spray glinting in the morning, a waiter wiping down a table.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-لا تؤتمت "قلب المتعة" أو "اللمسة الإنسانية" أبداً! لو أتمتّ تحضير المشروبات في *Coffee Talk* أو العناق والطبخ لأرواح *Spiritfarer* أو قراءة وجوه الزبائن، فقد أتمتّ اللعبة نفسها وأخرجت اللاعب من دوره. أتمتِ الإرهاق المتكرر فقط، وأبقِ القرار والحنان في يد الإنسان.
+### 6. Limits
+Never automate the core pleasure or the human touch. Automate drink mixing in *Coffee Talk*, hugs and cooking in *Spiritfarer*, or reading customers' faces, and you have automated the game itself. Automate repeated drudgery only, and leave decisions and tenderness to the player.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تنخفض نسبة الوقت الذي يقضيه اللاعب في المهام الروتينية المتكررة بين الساعة 2 والساعة 12 لصالح القصة والعلاقات والاستكشاف؟
-> **شرط الرفض:** إذا زاد توسع المتجر أو المزرعة بزيادة خطية في المهام المملة بلا أدوات تفويض مكتسبة، أو إذا قتلت الأتمتة التفاعل الإنساني الأساسي، فالنظام فاشل.
+### 7. Taste test
+> **Ask:** Between hour 2 and hour 12, does the share of time spent on repeated chores fall in favor of story, relationships, and exploration?
+>
+> **Reject if:** expanding the shop or farm adds dull tasks in a straight line with no earned way to delegate, or the automation removes the core human interaction.
 
+## 11. Limit the bag and price the retreat
 
----
+**Use when:** you are building limits on weight, oxygen, or bag space for exploration.
 
-## 11. حقيبة محدودة ورهان العودة الآمنة (Push-Your-Luck Inventory & Extraction Tension)
+### 1. Human core
+An unlimited bag turns exploring into sweeping the floor. When the bag is tight, or the catch slows your swimming while oxygen drops, every extra step is a negotiation between greed and fear for what you already hold. Getting home out of breath makes each item on the shelf feel won.
 
-### 1. الجوهر البشري
-الحقيبة اللامحدودة تسرق من المغامرة روحها وتحوّل الاستكشاف إلى "كنسٍ آلي للأرضية" بلا نبض ولا قرار. حين تضيق سعة الحقيبة، أو يتباطأ غوصك بثقل الصيد مع تناقص الأكسجين، تتحول كل خطوة إضافية داخل العمق إلى مفاوضة نفسية حارة بين جشعك الطبيعي وخوفك على غنائمك الثمينة. هذا التوتر الصامت يخلق لحظة بطولية إنسانية صرفة: أن تعود إلى متجرك سالماً بصدر يلهث، فتشعر أن كل قطعة على الرف انتُزعت بشجاعة محسوبة لا بالصدفة.
+### 2. In practice
+- **Capacity that bites on time:** size the starting bag to fill at 60% to 70% of a normal trip (15 to 20 slots, or a 25 to 30 kg cap), so the last third forces a swap or a retreat.
+- **Placement rules and curses:** give 20% to 30% of rare loot a spatial property. It destroys whatever sits above it on the way home, demands the right edge, or slows swimming by 35% when over capacity. Packing becomes a quick puzzle under pressure.
+- **A lifeline with a price:** keep an emergency gate or ascent pod always available at a clear cost (10% to 20% of the cargo's value, or a set currency). Failure means fainting and losing everything outside the protected first row (for example 5 slots, or one item).
+- **Value rises with depth:** loot in the last third is worth 2.5× to 4× the loot at the start, so "just one more room" is a real temptation.
 
-### 2. التنفيذ العملي
-- **حاجز السعة الخانق بذكاء:** صمّم الحقيبة الأولية بحيث تمتلئ خلال **60% إلى 70%** من مدة الرحلة الطبيعية (مثلاً 15–20 خانة أو سقف وزن 25–30 كجم)، فتضطر في الثلث الأخير لقرار الإبدال أو الانسحاب.
-- **قواعد تموضع ولعنات مكانية:** أضف لـ **20% إلى 30%** من الغنائم النادرة خصائص مكانية (تدمّر ما فوقها عند العودة، أو تتطلب الحافة اليمنى، أو تُبطئ السباحة بنسبة 35% فوق الحمولة)، فتتحول إدارة الحقيبة إلى لغز سريع تحت الضغط.
-- **طوق نجاة مكلف نسبياً:** وفّر بوابة انسحاب طارئة أو كبسولة صعود جاهزة دائماً بتكلفة واضحة (**10% إلى 20%** من قيمة الحمولة أو عملة محددة)، بينما يعني الفشل الإغماء وفقدان كل ما عدا الصف المحمي الأول (مثلاً 5 خانات أو قطعة واحدة).
-- **تصاعد القيمة مع العمق:** اجعل قيمة الغنائم في الثلث الأخير من الرحلة تساوي **2.5× إلى 4×** قيمة غنائم البداية، ليصبح إغراء "غرفة واحدة إضافية فقط" حقيقياً لا وهمياً.
+### 3. Dead vs alive
+- **Dead:** a 999-slot bag and free fast travel from anywhere. The player vacuums up every stone and flower without once asking what is worth carrying or when to leave.
+- **Alive:** a rare tuna fills your bag and slows you down. Oxygen is at 22%. Between you and the escape pod, a weapon crate glints beside an angry shark. You hover for two seconds: keep tonight's sure profit, or stake the whole dive on the crate.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تمنحك اللعبة حقيبة بـ 999 خانة وتنقل سريع مجاني من أي مكان، فيمشي اللاعب كمكنسة كهربائية يلتقط كل حجر وزهرة دون أن يفكر ثانيةً واحدة بما يستحق حمله أو متى ينسحب.
-- **حيّ ✅ (ذائقة بشرية):** حقيبتك ممتلئة بسمكة تونة نادرة تبطئ حركتك والأكسجين عند 22%، وبينك وبين كبسولة الإنقاذ صندوق أسلحة يلمع قرب قرش غاضب؛ تتجمد أصابعك ثانيتين: هل أكتفي بربح الليلة المضمون أم أخاطر بالغوصة كلها لأجل نادرة؟
+### 4. In real games
+- *Moonlighter* puts curses inside a 20-slot backpack (an item that destroys its neighbor, or one that must sit in the bottom row), with a safe top row of only 5. Arranging loot and choosing when to use the return pendant are the tense peak of every dungeon ([Moonlighter Design Breakdown](https://medium.com/@ceeyusvareed123/moonlighter-game-design-breakdown-part-1-2ccc98412cf4)).
+- *Dave the Diver* combines an oxygen gauge that is both health and air with a weight limit. Overloaded, Dave slows noticeably in front of predators. If the air runs out, you keep only one item from the dive.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Moonlighter:** يفرض نظام "اللعنات" داخل حقيبة الظهر المكونة من 20 خانة (مثل قطعة تدمّر ما بجوارها أو تلتصق بالصف السفلي) مع صف علوي آمن من 5 خانات فقط، مما يجعل ترتيب الغنائم وقرار تفعيل قلادة العودة ذروة التوتر في كل دهليز ([Moonlighter Design Breakdown](https://medium.com/@ceeyusvareed123/moonlighter-game-design-breakdown-part-1-2ccc98412cf4)).
-- **Dave the Diver:** يجمع بين عدّاد الأكسجين المزدوج (يعمل كصحة وهواء معاً) وحدّ الوزن في صندوق الصيد؛ فحين تتجاوز الحمولة يتباطأ ديف بشكل ملموس أمام المفترسات، وإذا نفد الهواء لا تحتفظ إلا بصنف واحد فقط من غوصتك.
+### 5. In production
+Build `ExtractionBag` as a 2D grid (`Array[ItemSlot]`) with `evaluate_encumbrance()` returning a stepped speed factor (`1.0 -> 0.72 -> 0.45`) plus sound and visual warnings: a muffled pulse, heavier breathing, a flashing bag icon. Never stop movement completely. Keep only two fields in `ItemData`, `weight_or_size` and `bag_rule_enum`, so the code stays small while the decisions keep changing.
 
-### 5. تطبيقها في الإنتاج
-ابنِ `ExtractionBag` كشبكة ثنائية الأبعاد (`Array[ItemSlot]`) مع دالة `evaluate_encumbrance()` تعيد معامل سرعة متدرجاً (`1.0 -> 0.72 -> 0.45`) وتحذيراً سمعياً وبصرياً (نبض مكتوم، تنفس أثقل، وميض أيقونة الحقيبة) بدلاً من إيقاف الحركة تماماً. احتفظ في ملف الموارد (`ItemData`) بحقلين فقط: `weight_or_size` و`bag_rule_enum`، لئلا تضخم التعقيد البرمجي بينما تمنح اللاعب قرارات درامية متجددة.
+### 6. Limits
+If a passing mistake costs 100% of loot and gear, warm tension becomes hardcore survival rage and the genre's comfort is gone. If early capacity is so tight that the player manages the bag every 20 seconds, it is an administrative nuisance.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في العقوبة فخسر اللاعب 100% من غنائمه وعتاده عند خطأ عابر، يتحول التوتر الدافئ إلى غضب ألعاب البقاء القاسية ويدمر طمأنينة التصنيف. وإذا اضطر اللاعب لإدارة الحقيبة كل 20 ثانية في بداية اللعبة بسبب سعة خانقة جداً، يصبح الأمر إزعاجاً إدارياً لا رهانا ممتعاً.
+### 7. Taste test
+> **Ask:** In the first three trips, did the player at least twice drop cheap loot to make room for something better, or turn back by choice out of fear for the bag?
+>
+> **Reject if:** the player always ends trips with spare space, or fights to the death with no thought for what they carry.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل اضطر اللاعب مرتين على الأقل خلال أول ثلاث رحلات إلى رمي غنيمة رخيصة لإفساح مكان لأخرى أثمن، أو التراجع طوعاً قبل فوات الأوان خوفاً على ما في حقيبته؟
-> **شرط الرفض:** إذا أنهى اللاعب رحلاته دائماً بمساحة فائضة أو بالقتال حتى الموت بلا أي حساب لما يحمله، فتوتر الاستخراج غائب وميت.
+## 12. Pack a small map with rewarded detours
 
----
+**Use when:** you are laying out a small town or island full of secrets.
 
-## 12. مكافأة الطريق الأقل ارتياداً في عالم صغير كثيف (Dense Micro-World Curiosity Rewards)
+### 1. Human core
+A 16 square kilometer map does not make a player feel free. Leaving the paved path, looking behind a tree, and finding something placed there for them does. A small dense world gets familiar the way childhood streets do, and a forgotten corner can still surprise.
 
-### 1. الجوهر البشري
-اللاعب لا يشعر بالحرية لأن الخريطة مساحتها 16 كيلومتراً مربعاً، بل لأنه حين ينحرف عن الممر المرصوف خلف شجرة يجد شيئاً وُضع هناك خصيصاً لفضوله البشري. في ألعاب المحاكاة الدافئة، العالم الصغير الكثيف يبني ألفةً حميمة تشبه حفظ أزقة قريتك في الطفولة، حيث تعرف كل صخرة ومنعطف ومع ذلك تفاجئك زاوية منسية بكنز أو حوار عابر. المكافأة الحقيقية ليست في قيمة الجائزة المادية دائماً، بل في تلك الهمسة الصامتة من المصمم: "كنتُ أعرف أنك ستنظر خلف هذا الشلال، أهلاً بك".
+### 2. In practice
+- **The 20-second rule:** nobody walks more than 15 to 25 seconds in any direction without meeting a visible point of interest, a character with a joke, a side path, or a small environmental puzzle.
+- **Landmarks replace arrows:** swap the crowded compass for things that pull the eye (what theme parks call weenies): a column of smoke, a colorful bird, a peak visible from every beach, a lantern glowing in a strange forest.
+- **Expect the detour and pay it:** behind every obvious side path, put one of three rewards: a rare resource or small upgrade, a funny human encounter that enriches the world, or a shortcut linking two areas.
+- **Build upward:** cut the map's horizontal footprint by 50% and spend the space on heights, caves, bridges, and hiding places under docks.
 
-### 2. التنفيذ العملي
-- **قاعدة الـ 20 ثانية الكثيفة:** يجب ألا يمشي اللاعب أكثر من **15 إلى 25 ثانية** في أي اتجاه دون أن تصادفه نقطة اهتمام مرئية، أو شخصية تروي نكتة، أو ممر جانبي، أو لغز بيئي صغير.
-- **مبدأ "المعلَم البصري بدل السهم" (Weenie Landmarks):** استبدل البوصلة المزدحمة بعلامات فطرية تجذب العين: عمود دخان متصاعد، طائر ملون، قمة جبل مرئية من كل الشاطئ، أو فانوس متوهج في غابة غامضة.
-- **توقّع الانحراف ومكافأته ثلاثياً:** خلف كل طريق فرعي واضح ضع إحدى ثلاث مكافآت متوازنة: **مورد نادر/ترقية صغيرة**، أو **لقاء إنساني طريف يثري العالم**، أو **اختصار مكاني يربط منطقتين** فتزداد سيطرة اللاعب على الخريطة.
-- **الطبقات العمودية والاختصارات:** صغّر البصمة الأفقية للخريطة بنسبة **50%** واستثمر المساحة في ارتفاعات وكهوف وجسور ومخابئ تحت الأرصفة، فتبدو الجزيرة الصغيرة أغنى من قارة فارغة.
+### 3. Dead vs alive
+- **Dead:** a giant generated town of repeated grass. The farm is two full minutes' run from the market. The player climbs an intriguing side hill, hits an invisible wall, and finds the same copied rock.
+- **Alive:** ten steps off the main trail, by a tall rock, a worried duck sells you a golden feather. You glide off the top to a far islet and find a buried chest, plus a paddle for a boat race no quest map mentioned.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** خريطة بلدة عملاقة مولّدة بمساحات عشب شاسعة مكررة، يركض فيها اللاعب دقيقتين كاملتين من مزرعته إلى السوق، وعندما يتسلق تلة جانبية مثيرة للفضول يصطدم بجدار غير مرئي ولا يجد شيئاً سوى نفس الصخرة المنسوخة.
-- **حيّ ✅ (ذائقة بشرية):** تبتعد عشر خطوات عن الدرب الرئيسي نحو صخرة عالية فتجد بطة قلقة باعت ريشة ذهبية، وتقذف نفسك بالطيران الشراعي من فوقها نحو جزيرة نائية فتكتشف صندوقاً مدفوناً ومجدافاً ينقلك لسباق قوارب لم تشر إليه أي خريطة مهمات.
+### 4. In real games
+- *A Short Hike*: Adam Robinson-Yu designed a very small island that rewards the less-traveled path. Off the main trail you find a golden feather, a painter on a cliff, a chest, or a side contest. In [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) he explains that he wanted getting lost to be part of play, with each untaken path promising something new. In [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) he describes a small open world that encourages the less-traveled route and rewards curiosity.
+- *Stardew Valley*: you can cross Pelican Town's valley in under two minutes, yet it reveals secrets over dozens of hours: the secret forest behind the big log, statues behind fences, and notes that send you back to familiar places.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **A Short Hike:** صمّم آدم روبنسون-يو جزيرة صغيرة جداً تكافئ الطريق الأقل ارتياداً؛ فأينما تسلك خارج الدرب الرئيسي تجد ريشة ذهبية، أو رساماً على جرف، أو صندوقاً، أو مسابقة جانبية. وفي [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) أنه أراد للتوهان أن يكون جزءاً من اللعب: كل درب لم تسلكه يعد بشيء جديد. ويقول آدم روبنسون-يو في [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) إنه صمّمها عالماً مفتوحاً صغيراً يشجّع على الطريق الأقل ارتياداً ويكافئ الفضول.
-- **Stardew Valley:** رغم صغر مساحة وادي Pelican Town الذي يُقطع سيراً في أقل من دقيقتين، يخفي كل ركن منه أسراراً طبقية تنكشف على مدى عشرات الساعات: الغابة السرية خلف الجذع الكبير، تماثيل مخفية خلف السياج، وملاحظات سرية تعيدك لاستكشاف الأماكن المألوفة بعيون جديدة.
+### 5. In production
+- Start in Godot or Blender with a compact greybox no wider than 90 to 180 seconds of walking from end to end.
+- Lay a curiosity heat map over it, so every corner off the main path has at least one interaction (`SecretNode` or `MicroEncounter`).
+- Test with a new player and no minimap. Every place they head for and find empty is design debt: fill it or shrink it.
 
-### 5. تطبيقها في الإنتاج
-ابدأ التخطيط في Godot أو Blender بكتل رمادية (Greybox) مدمجة بقطر لا يتجاوز **90 إلى 180 ثانية مشياً من طرف لآخر**، ثم اسقط فوقها "خريطة حرارة الفضول" بحيث تغطي كل زاوية خارجة عن المسار الرئيسي بعنصر تفاعل واحد على الأقل (`SecretNode` أو `MicroEncounter`). اختبر الخريطة مع مجرّب جديد بلا خريطة مصغّرة؛ كل مكان يتجه إليه تلقائياً ويجده فارغاً هو دين تصميمي يجب ملؤه أو تقليص مساحته.
+### 6. Limits
+Treasure every three steps, with no quiet air between, makes discovery stop feeling rare. Keep main roads clear for the player who wants to finish an errand without a forced maze.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا بالغت في حشر كنوز وأسرار كل ثلاث خطوات بلا فواصل هادئة من الهواء والمساحة الساكنة، تتحول الجزيرة إلى فوضى بصرية مرهقة كسوق مزدحم وتفقد سحر الاكتشاف النادر. واجعل الطرق الرئيسية واضحة دائماً للاعب الذي يريد إنجاز مهمته بسرعة دون أن يتوه في متاهة قسرية.
+### 7. Taste test
+> **Ask:** Left alone for 5 minutes with no map or arrows, will a new player hit at least 3 happy discoveries out of curiosity alone?
+>
+> **Reject if:** a side path that looks interesting takes more than 30 seconds to walk and ends at an invisible wall or in silence.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا تركت لاعباً جديداً يتجول بلا خريطة ولا أسهم إرشاد لمدة 5 دقائق، هل سيصادف 3 لحظات اكتشاف مبهجة على الأقل بمحض فضوله؟
-> **شرط الرفض:** إذا مشى اللاعب أكثر من 30 ثانية في ممر جانبي يبدو مثيراً للفضول ثم لم يجد في نهايته سوى جدار خفي أو فراغ صامت، فالعالم ميت وكسول.
+## 13. Let the drink be the dialogue choice
 
----
+**Use when:** you are replacing dialogue buttons with decisions about preparing and serving.
 
-## 13. الخدمة كآلية قرار تغيّر مسار الضيف (Service-as-Agency Branching Mechanic)
+### 1. Human core
+Three dialogue buttons (kind, sarcastic, harsh) remind the player they are reading a script. When the only answer to a customer's problem is the cup you pour, the strength of the potion, or the plant on the counter, play and story become the same act. You add alcohol to open up someone flustered, or serve warm tea in place of a stimulant, and their life goes differently.
 
-### 1. الجوهر البشري
-قوائم الحوار التقليدية ذات الأزرار الثلاثة ("موافقة لطيفة / رد ساخر / رفض قاسٍ") تذكّرك فوراً أنك تقرأ نصاً مبرمجاً وتكسر وهم التواجد في المكان. أما حين يصبح **فعل الخدمة نفسه** — نوع الكوب الذي تصبه، قوة الجرعة، أو النبتة التي تضعها على المنضدة — هو لغتك الوحيدة للرد على معضلة الزبون، فإن اللعب والسرد ينصهران في جسد واحد. أنت لا تضغط زر "واسِه"؛ بل تقرأ ارتباكه فتزيد كمية الكحول ليفتح قلبه، أو تعطيه شاياً دافئاً يهدّئه بدل منبّه يوتره، فيتغير مصيره بسبب حرفيتك وتعاطفك.
+### 2. In practice
+- **Two axes per service:** go beyond right and wrong. Every recipe needs at least two dimensions that change the path, such as the literal order against the hidden need (an extra shot for a shy customer, an antidote plant in place of the one requested).
+- **A delayed, concrete effect:** each service decision pays off twice. First, an immediate reaction (a change of tone, a secret they would not have told). Then a dramatic consequence 1 to 3 days later (they get the job, break up, survive, or come back changed).
+- **No morality bar:** never show "Good path chosen, +10!" Let neighbors' talk, the daily paper, or the customer's return carry the result.
+- **Branching at indie scale:** put real branches at 4 to 8 pivotal service decisions per character line. Give other days short reaction variants (3 to 6 lines).
 
-### 2. التنفيذ العملي
-- **محوران متمايزان لكل خدمة:** لا تجعل الخدمة مجرد "صحيح/خاطئ"؛ امنح كل وصفة بُعدين على الأقل يغيّران المسار: **مطابقة الطلب الحرفي مقابل قراءة الحاجة الخفية** (مثل إضافة جرعة زائدة لكسر خجل زبون، أو اختيار نبتة مضادة للتسمم بدل المطلوبة ظاهرياً).
-- **أثر متأخر وملموس:** يجب أن يثمر قرار الخدمة في **حدثين متتابعين**: ردّ فعل فوري في الجلسة الحالية (تغيّر نبرة الزبون أو اعترافه بسرّ لم يكن ليبوح به)، وعاقبة درامية بعد **1 إلى 3 أيام** (حصوله على الوظيفة، انفصاله، نجاته، أو عودته متغيراً).
-- **إخفاء شريط الأخلاق تماماً:** لا تُظهر أبداً إشعاراً مثل "لقد اخترت المسار الجيد +10!"؛ دع النتيجة تنطق من خلال حوارات الجيران أو الجريدة اليومية أو عودة الزبون لاحقاً.
-- **معدل تفريع محكوم بنطاق إندي:** ركّز التفريع الحقيقي على **4 إلى 8 قرارات خدمة مفصلية** لكل خط شخصية، وامنح بقية الأيام تنويعات ردّ فعل قصيرة (3–6 أسطر) حتى يبقى النص متماسكاً وقابلاً للإنتاج دون تضخم قاتل.
+### 3. Dead vs alive
+- **Dead:** a customer orders hot coffee. You make it in a system that affects nothing. Then a visual novel screen offers two buttons: `[Tell him to quit his job]` or `[Encourage him to be patient]`. Your profession is removable decor.
+- **Alive:** a nervous client wants something light so he stays sharp for a dangerous job. From what he lets slip, you realize he will crack if he keeps his secret. You quietly double the strength. His tongue loosens, and what he tells you rearranges the next night's alliances.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يطلب الزبون "قهوة ساخنة" فتُصنع القهوة بآلية منفصلة لا تؤثر في شيء، ثم تظهر شاشة حوارية بنمط رواية مرئية فيها زران: `[أخبره أن يترك عمله]` أو `[شجّعه على الصبر]`، فتشعر أن مهنتك داخل اللعبة مجرد ديكور قابل للحذف.
-- **حيّ ✅ (ذائقة بشرية):** يزورك عميل متوتر يطلب مشروباً خفيفاً ليظل يقظاً لمهمة خطيرة؛ لكن من تلميحه تفهم أنه على وشك الانهيار إن لم يبُح بسرّه، فتضاعف تركيز المشروب خلسة؛ فيرتخي لسانه ويكشف لك خيطاً يغيّر تحالفات الليلة التالية بالكامل.
+### 4. In real games
+- *VA-11 Hall-A* removes the usual dialogue tree. Mixing cocktails, and above all choosing the amount of Karmotrine or remembering an unspoken preference, is the only way to steer how far customers open up, which secrets they share, and which endings they reach ([Game Notes: VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b)).
+- *Strange Horticulture*: a visitor arrives with an unclear motive or a fateful request, and you answer by handing over a plant that calms, numbs, or poisons. Those choices branch the town's plot toward one of eight endings.
+- *Coffee Talk*: the exact drink for a character's mood (one that recalls home, or brings quiet sleep) opens their reconciliation and good ending.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **VA-11 Hall-A:** أزالت شجرة اختيارات الحوار التقليدية بالكامل وجعلت خلط الكوكتيلات — وتحديداً اختيار كمية مادة Karmotrine أو تذكر طلب الزبون الضمني — هو الوسيلة الوحيدة لتوجيه انفتاح الزبائن، ونوعية الأسرار التي يبوحون بها، والنهايات التي يبلغونها ([Game Notes: VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b)).
-- **Strange Horticulture:** عندما يقف زائر أمام المنضدة حاملاً نية غامضة أو طلباً مصيرياً، لا تختار جملة حوارية؛ بل تسلّمه نبتة من رفوفك: نبتة مهدّئة، أو مخدّرة، أو سامّة، فتتشعب مؤامرة البلدة وتقودك إلى إحدى النهايات الثماني الناتجة مباشرة عن قراراتك النباتية.
-- **Coffee Talk:** تحوّل كوب القهوة أو الشاي إلى بوصلة تعاطف؛ تقديم المشروب الدقيق الذي يعبّر عن مزاج الشخصية (مثل مشروب يذكّرها بوطنها أو يمنحها نوماً هادئاً) هو ما يفتح خط المصالحة ويجلب النهاية السعيدة لأزمتها.
+### 5. In production
+Write a `ServiceOutcomeEvaluator` that reads the crafted object (`item_id`, `potency`, `tags`) and passes it to `NarrativeFlags`, in place of `dialogue_choice_index`. In Ink, Yarn, or a custom Resource, have the branch node check a condition such as `served_item.has_tag("calming")` or `served_exact_match == false`. You need fewer choice screens, and crafting feeds the story directly.
 
-### 5. تطبيقها في الإنتاج
-صمّم `ServiceOutcomeEvaluator` يقرأ كائن الناتج المصنوع (`item_id`, `potency`, `tags`) ويمرره إلى جدول حالات السرد (`NarrativeFlags`) بدل تمرير `dialogue_choice_index`. في بنية الحوار (Ink أو Yarn أو Resource مخصص)، اجعل عقدة التفرع تفحص شرطاً مثل `served_item.has_tag("calming")` أو `served_exact_match == false`، مما يقلل شاشات الاختيار المعقدة ويجعل كل كود التصنيع متصلاً مباشرة بالقصة.
+### 6. Limits
+If hints read like a surreal riddle, the player loses a beloved character's path by accident and feels cheated. An attentive player should read the intent at least 80% of the time. A slight mistake should lead somewhere interesting, never to an ugly dead end.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت تلميحات الزبون غامضة جداً كأحجية سريالية غير منطقية، فسيخطئ اللاعب بالصدفة ويخسر مسار شخصية أحبها فيشعر بالغدر لا بالمسؤولية. يجب أن تكون إشارات النية قابلة للقراءة لمتأمل يقظ بنسبة وضوح لا تقل عن 80%، مع إبقاء أثر "الخطأ الطفيف" مثيراً للاهتمام لا طريقاً مسدوداً قبيحاً.
+### 7. Taste test
+> **Ask:** With every dialogue button deleted, can the player still knowingly change characters' fates through what they make and serve?
+>
+> **Reject if:** the quality or type of item served changes only the money or a passing thank-you line while the story runs on one rail.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا حذفت جميع أزرار اختيار الحوار النصية من لعبتك، هل لا يزال اللاعب قادراً على تغيير مصير الشخصيات بوعي عبر ما يصنعه ويقدمه لهم فقط؟
-> **شرط الرفض:** إذا كانت جودة أو نوع العنصر المقدَّم يغيّر فقط مكافأة المال أو جملة شكر عابرة بينما تسير القصة على سكة حديدية واحدة، فآلية الخدمة معزولة وميتة.
+## 14. Keep the base alive while you're away
 
----
+**Use when:** you are connecting the player's absence on missions to the needs of home and followers.
 
-## 14. تدفق الوقت بالقاعدة كضغط مسؤولية درامي (Living Base Time Pressure During Runs)
+### 1. Human core
+A camp that freezes like a wax museum when you leave for the forest feels like a menu. If time keeps passing there, you carry the worry of someone responsible for others: the followers will be hungry by sunset, the old man is near his end, do I clear the last room or go home? The base needs you, and coming back has drama in it.
 
-### 1. الجوهر البشري
-المعسكر الذي يتجمد زمنياً كتمثال شمع بمجرد خروجك إلى الغابة يبدو كشاشة قوائم وليس بيتاً حياً يسكنه كائنات تعتمد عليك. عندما يستمر الوقت في التدفق داخل قاعدتك أثناء غيابك في حملة أو رحلة صيد، يتولد في صدرك شعور الأب أو القائد المسؤول: "أتباعي سيجوعون قبل الغروب، وهذا الكهل اقترب أجله، هل أكمل الغرفة الأخيرة أم أعود لإطعامهم؟". هذا الشدّ العاطفي يجعل القاعدة كائناً يتنفس ويحتاجك فعلاً، ويجعل العودة إليها مليئة بالحماس والدراما لا مجرد استراحة باردة.
+### 2. In practice
+- **Merciful time dilation:** slow the drain on base needs during trips to 50% to 65% of the normal rate. That gives the player 6 to 12 minutes to explore without panic.
+- **A pulse at the edge of the screen:** show small, quiet icons in a corner for a base emergency (severe hunger, a sick follower, a dissenter, an elder's death), clearly colored and never covering the fight.
+- **A preparation buffer:** let a careful player buy time before leaving by cooking 5 extra meals, giving a sermon that raises faith, or performing a fasting ritual that freezes hunger for two days.
+- **Decline that can be rescued:** when the player is late, nobody dies all at once. Grumbling comes first, then sickness, then rebellion, over two to three days, which leaves time to come back and put the fire out.
 
-### 2. التنفيذ العملي
-- **نسبة تباطؤ زمني رحيمة (Time Dilation):** لا تجعل وقت القاعدة يجري بنفس سرعة الضغط القتالي؛ أبطئ استنزاف حاجات القاعدة أثناء الرحلات إلى **50%–65%** من معدله الطبيعي حتى تمنح اللاعب نافذة استكشاف مريحة تدوم **6 إلى 12 دقيقة** دون ذعر فوري.
-- **مؤشرات نبض حيّ طرفية (Peripheral Pulse):** أظهر أيقونات صغيرة هادئة في زاوية الشاشة عند حدوث طارئ في القاعدة (جوع شديد، مريض، متمرد، أو وفاة شيخ)، بلون واضح دون أن تحجب الرؤية القتالية.
-- **هامش تحضير مسبق (Preparation Buffer):** مكّن اللاعب الواعي من شراء وقت طويل في الخارج عبر أفعال استباقية قبل الرحيل: طبخ 5 وجبات إضافية، إلقاء عظة ترفع الإيمان، أو تفعيل طقس "الصيام" الذي يجمّد الجوع ليومين.
-- **تدهور قابل للإنقاذ لا انهيار فوري:** إذا تأخرت في العودة لا يموت الجميع دفعة واحدة؛ بل يبدأ التذمر ثم المرض ثم التمرد خلال **يومين إلى ثلاثة أيام**، ما يمنحك فرصة العودة وإطفاء الحريق بمشهد درامي لا يُنسى.
+### 3. Dead vs alive
+- **Dead:** you leave the village for three hours in a long dungeon and everyone is standing on the same spot with the same smile and the same hunger number. Or the opposite: hunger drops every 30 seconds and half the village dies while you fight the first boss.
+- **Alive:** you feed your followers, clean the camp, and set out. On the third floor a small icon blinks: one of them has started spreading doubt in the flock. You finish the boss fast and run home to restore order before the camp splits.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تترك قريتك ثلاث ساعات متواصلة في دهليز طويل فتعود لتجد الجميع واقفين في نفس البقعة بابتسامة متجمدة وعداد جوع ثابت، أو على النقيض: يتناقص جوعهم بجنون كل 30 ثانية فيموت نصف القرية وأنت تقاتل زعيم الطابق الأول.
-- **حيّ ✅ (ذائقة بشرية):** تطعم أتباعك وتنظف المعسكر ثم تنطلق في حملة صيد؛ وفي الطابق الثالث تومض أيقونة صغيرة تخبرك أن أحد أتباعك بدأ ينشر الشكوك بين القطيع؛ فتضغط على أعصابك لتنهي الزعيم بسرعة وتعود ركضاً لتعيد النظام قبل انشقاق المعسكر.
+### 4. In real games
+- *Cult of the Lamb*: Massive Monster built a base that keeps consuming food and faith and aging its followers during your crusades, so going one round deeper risks the cult's stability. Rituals that pause hunger or faith for a while reward players who plan. Jay Armstrong, design director at Massive Monster, says in [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) that when they tried making the dungeon side more complex, it came at the expense of building the cult, and the reverse was also true.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Cult of the Lamb:** صمّمت Massive Monster القاعدة لتعيش وتستهلك الطعام والإيمان وتشيخ أتباعها حتى أثناء حملاتك الصليبية في الغابات؛ هذا التزامن الحي خلق توتراً ساخراً ودرامياً يجعل كل قرار بالتعمق في جولة إضافية مخاطرةً حقيقية باستقرار الطائفة، مع توفير طقوس ذكية لإيقاف الجوع أو الإيمان مؤقتاً لمن يخطط جيداً. ويقول Jay Armstrong، مخرج التصميم في Massive Monster، في [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) إنهم حين جرّبوا زيادة تعقيد جانب الدهاليز كان ذلك يأتي على حساب بناء الطائفة، والعكس صحيح.
+### 5. In production
+- Run the base through `BaseSimulationTicker`, a headless data tick that fires only every 5 seconds during adventure scenes with `run_time_scale = 0.6`. It emits a `Signal` such as `base_alert(severity, icon_id)` to the HUD layer.
+- Offer a clear accessibility option that stops base time during trips, for players who want a fully relaxed pace. The default balance stays as it is.
 
-### 5. تطبيقها في الإنتاج
-شغّل محاكاة القاعدة عبر `BaseSimulationTicker` مجرد من الرسوم (Headless Data Tick) يعمل كل **5 ثوانٍ** فقط أثناء مشاهد المغامرة باستخدام `run_time_scale = 0.6`، ويطلق إشارات (`Signal`) مثل `base_alert(severity, icon_id)` إلى طبقة الـ HUD. ووفّر خياراً واضحاً في إعدادات إتاحة الوصول (Accessibility) لإيقاف وقت القاعدة أثناء الرحلات لمن يفضل وتيرة استرخاء كاملة دون كسر التوازن الافتراضي.
+### 6. Limits
+If worry becomes a constant interruption that makes players cancel trips before they enjoy them, they will resent their followers like an exhausted parent. Do not use this in quiet meditative games built on slowness and free wandering.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحول القلق على القاعدة إلى مقاطعة قهرية تجبرك على إلغاء رحلاتك قبل أن تستمتع بالاستكشاف، فسيتولد لدى اللاعب كرهٌ لأتباعه وشعور بالاختناق كالمربي المنهك. لا تستخدم هذه الآلية في ألعاب التأمل الهادئ التي تقوم فلسفتها على البطء والتجول الحر بلا التزامات زمنية.
+### 7. Taste test
+> **Ask:** Does preparing at the base change how long the player is safe outside, and on return does home feel like it lived without them?
+>
+> **Reject if:** the base can be left forever with no concrete change, or it collapses by itself despite good preparation.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يغيّر استعداد اللاعب في القاعدة قبل الخروج مدة الأمان التي يملكها في المغامرة، وهل يشعر عند العودة أن البيت عاش فعلاً أثناء غيابه؟
-> **شرط الرفض:** إذا كان يمكن ترك القاعدة للأبد بلا أي تغيّر ملموس، أو إذا كانت تنهار تلقائياً رغم تحضير اللاعب الجيد، فالنظام إما ميت أو جائر.
+## 15. Solve it with papers on the desk
 
----
+**Use when:** you are combining everyday warmth with a quiet research puzzle and physical evidence.
 
-## 15. حلقة الاستنتاج المادي عبر المخطوطات والخريطة (Tactile Deductive Research Loop)
+### 1. Human core
+There is a particular calm in sitting at a wooden desk in the rain, comparing a vague description in an old manuscript with a drawing of petals and a coded letter about a hill on the map. A physical deduction loop trusts the player to work things out without yellow markers. Every labeled item on the shelf is then something they identified themselves.
 
-### 1. الجوهر البشري
-ثمة نوع فريد من السكينة الذهنية لا تصنعه ألعاب الزراعة ولا القتال: لحظة الجلوس إلى طاولة خشبية دافئة تحت صوت المطر لتقارن بين وصف غامض في مخطوطة عتيقة، ورسمة بتلات دقيقة، ورسالة مشفرة تشير إلى تلة على الخريطة. حلقة الاستنتاج المادي تحترم ذكاء اللاعب ولا تعامله كمنفّذ لمؤشرات صفراء؛ بل تمنحه لذة "المحقق الهادئ" الذي يكتشف الحقيقة بيده وعينه وذاكرته، فيتحول كل طابق في الرف إلى دليل حيّ يفخر أنه فكّ شيفرته بنفسه.
+### 2. In practice
+- **Triangulate clues:** never identify an item by one trait. Tie each puzzle to 2 or 3 complementary properties (leaf shape, flower scent or color, where it grows or how it reacts to touch), so the answer comes from overlap and not from guessing.
+- **Separate tools, one desk:** make the encyclopedia, letters, map, and magnifying glass draggable objects the player can arrange side by side and compare by eye, as on a real desk.
+- **Grow the manuscript:** start with 6 to 10 pages, never 100, and add two with each day or exploration.
+- **Progress without spoilers:** use an energy or exploration counter that refills every few actions. The player opens a new map location by reading directions in text ("north of the lake, where the two rivers meet"), with no giant exclamation mark over the target.
 
-### 2. التنفيذ العملي
-- **التثليث المعرفي للأدلة (Three-Clue Triangulation):** لا تعتمد على صفة واحدة للتعرف على عنصر؛ اربط كل لغز بـ **2 إلى 3 خصائص حسية متكاملة** (شكل الورقة + رائحة/لون الزهرة + مكان نموها أو تفاعلها باللمس) بحيث يُحسم الاستنتاج بالتقاطع لا بالتخمين العشوائي.
-- **فصل الأدوات المادية على طاولة واحدة:** ضع الموسوعة، والرسائل، والخريطة، والعدسة المكبّرة كأغراض قابلة للسحب والتنقل والترتيب جنباً إلى جنب، ليقارن اللاعب بعينه بين صفحتين مفتوحتين كما يفعل على مكتب حقيقي.
-- **كشف متدرج للمخطوطة:** لا تلقِ على اللاعب موسوعة من 100 صفحة منذ الدقيقة الأولى؛ ابدأ بـ **6 إلى 10 صفحات** ثم أضف صفحتين جديدتين مع كل يوم أو استكشاف حتى ينمو وعيه المهني بنعومة دون إغراق نصي.
-- **مؤشر تقدم بلا حرق للحل:** استخدم عدّاد طاقة أو استكشاف يتجدد كل بضع حركات لفتح موقع جديد على الخريطة عبر قراءة إحداثيات نصية ("شمال البحيرة عند تقاطع النهرين") بدلاً من وضع علامة تعجب عملاقة فوق الهدف.
+### 3. Dead vs alive
+- **Dead:** a character asks for a crimson shade plant. In your inventory every plant is already labeled, and `(Crimson Shade Plant - Quest Item)` glows gold. You drag it over and the quest ends in two seconds.
+- **Alive:** a customer describes a plant that oozes warm sap and shrinks from light. You turn the pages of the herbal, take the magnifying glass to three unknown plants on the shelf, and touch the petals of one. It hums faintly. You write your own label, stick it on, and hand it over.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تطلب منك شخصية "نبتة الظل القرمزية"، فتفتح المخزون فتجد تحت كل نبتة بطاقة اسم مكتوبة مسبقاً `(Crimson Shade Plant - Quest Item)` محاطة بوميض ذهبي، فتسحبها وتنتهي المهمة في ثانيتين بلا أي قراءة أو تفكير.
-- **حيّ ✅ (ذائقة بشرية):** يصف لك الزبون نبتة "تفرز عصارة دافئة وتنفر من الضوء"، فتفتح كتاب الأعشاب وتقلّب صفحاته بيدك، ثم تمسك العدسة المكبرة وتفحص ثلاث نباتات مجهولة على الرف، وتتحسس بتلات إحداها فتسمع طنيناً خفيفاً، فتضع عليها ملصقك الخاص وتسلمها بابتسامة انتصار هادئة.
+### 4. In real games
+- *Strange Horticulture*: Bad Viking built the core loop on matching an illustrated herbal, daily letters, and a grid map of the Undermere region. You receive unidentified plants, work out what they are with observation and the magnifying glass, and write the labels yourself. The quiet detective satisfaction resembles *Papers, Please* in a warm, mysterious wrapper ([Finding the Right Plant in Strange Horticulture](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture) and [GameDiscoverCo — Inside Strange Horticulture's Design](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures)).
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Strange Horticulture:** بنت Bad Viking الحلقة الجوهرية كلها على التوفيق المادي بين كتاب الأعشاب المصوّر، والرسائل اليومية، والخريطة الشبكية لإقليم Undermere؛ حيث تحصل على نباتات مجهولة الهوية وتحددها بنفسك عبر الملاحظة والعدسة وتكتب بطاقاتها بيدك، ما يخلق إشباعاً تحقيقياً هادئاً يشبه *Papers, Please* بغطاء دافئ غامض ([Finding the Right Plant in Strange Horticulture](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture) و[GameDiscoverCo — Inside Strange Horticulture's Design](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures)).
+### 5. In production
+- Build `ArtifactDesk` in Godot from draggable windows (`Control`, with `z_index` updated on click).
+- In the `ClueEntry` database, separate what the eye and hand can observe (`visual_traits`, `touch_cue`) from the hidden name (`true_id`). The name is never revealed automatically. The player writes or confirms it with a `LabelTag`.
+- Add a gradual hint button that highlights one paragraph only, after more than 3 minutes stuck.
 
-### 5. تطبيقها في الإنتاج
-ابنِ نظام `ArtifactDesk` في Godot عبر نوافذ قابلة للسحب (`Control` مع ترتيب `z_index` ديناميكي عند النقر) وقاعدة بيانات `ClueEntry` تفصل بوضوح بين "الملاحظات الظاهرة للعين" (`visual_traits`, `touch_cue`) وبين "الاسم المخفي" (`true_id`) الذي لا يُكشف تلقائياً بل يدوّنه اللاعب أو يؤكده عبر بطاقة تسمية (`LabelTag`). وأضف زر "تلميح تدريجي" يبرز فقرة واحدة فقط عند التعثر لأكثر من 3 دقائق كي لا يتوقف التدفق.
+### 6. Limits
+If descriptions are too poetic, or two drawings look nearly alike, deduction collapses into frustrating trial and error. Do not run more than 3 to 4 deduction puzzles in a row in one session without a story beat or a gentle interaction (petting the cat), or reading fatigue sets in.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت أوصاف المخطوطة شعرية ومبهمة أكثر من اللازم أو تشابهت الرسوم بصرياً لدرجة الالتباس بين عنصرين، ينهار الاستنتاج ويصبح تخميناً محبطاً بالتجربة والخطأ. ولا تفرض أكثر من **3 إلى 4 ألغاز استنتاجية متتالية** في الجلسة الواحدة دون فواصل سردية أو تفاعل لطيف (كمداعبة القطة) حتى لا يصاب اللاعب بإرهاق قرائي.
+### 7. Taste test
+> **Ask:** Can a smart player reach the right answer on the first try from the manuscript and visual observation, without testing every item?
+>
+> **Reject if:** players try each item in order because the clues are vague, or the game reveals the correct name before the player has had a chance to think.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب ذكي الوصول إلى الإجابة الصحيحة من أول محاولة اعتماداً على الربط بين المخطوطة والملاحظة البصرية فقط دون تجربة كل العناصر عشوائياً؟
-> **شرط الرفض:** إذا لجأ اللاعبون إلى "تجربة كل قطعة بالترتيب" لأن القرائن غامضة، أو إذا كانت اللعبة تكشف الاسم الصحيح تلقائياً قبل أن يفكر اللاعب، فحلقة الاستنتاج ميتة.
+## 16. Keep side activities short and few
 
----
+**Use when:** you are adding side activities such as fishing or cooking to break monotony.
 
-## 16. استراحات مصغّرة مضبوطة دون تشتيت الجوهر (Restrained Micro-Activity Pacing Breakers)
+### 1. Human core
+A good meal needs a sip of water between bites. Catching a fish off a quiet dock, or two minutes in a boat, gives the player a rest from the main loop, shows a playful side of the world, and sends them back fresh. It works only with restraint. Side activities season the core and leave it the stage.
 
-### 1. الجوهر البشري
-حتى أشهى وجبة تصبح مملة إذا لم تتخللها رشفة ماء تغسل الحنك وتجدد شهيتك للقمة التالية. الاستراحات المصغّرة — صيد سمكة على رصيف هادئ، جولة كرة شاطئ سريعة، أو قيادة قارب لدقيقتين — تؤدي هذا الدور الحساس في الألعاب الدافئة: تمنح عقلك استراحة من الحلقة الرئيسية، وتكشف جانباً لعوباً من العالم، ثم تعيدك للهدف الأساسي بنفسٍ جديد. السر الذي يفصل الألعاب العبقرية عن المزدحمة هو **الانضباط**: أن تكون هذه الاستراحات بهارات لطيفة تحترم الجوهر لا مهرجاناً صاخباً يسرق منه المسرح.
+### 2. In practice
+- **The optional 90 seconds:** one round finishes in 45 to 120 seconds, and the player can quit at any moment with no penalty or lost progress.
+- **Thematic mirror:** every activity fits the world and feeds one of two streams: a relationship (a pleasant talk while fishing) or the core economy (a rare ingredient for the shop or restaurant).
+- **A strict cap:** no more than 3 to 5 polished activities in a 15 to 25 hour game. Each one beyond that eats into the polish budget and the visual identity.
+- **One control language:** use the main game's buttons (1 to 3 at most), so nobody reads three pages of instructions to catch a fish.
 
-### 2. التنفيذ العملي
-- **قاعدة الـ 90 ثانية الاختيارية:** يجب أن تكتمل الجولة الواحدة من أي نشاط جانبي خلال **45 إلى 120 ثانية**، مع إمكانية الانسحاب منها في أي لحظة دون عقوبة أو فقدان تقدم.
-- **قاعدة المرايا الموضوعية (Thematic Mirror):** كل نشاط جانبي يجب أن يخدم هوية العالم ويصب في أحد رافدَي اللعبة: إما **تعميق علاقة بشخصية** (حوار لطيف أثناء الصيد)، أو **إغناء الاقتصاد الأساسي** (مكون نادر للمتجر/المطعم).
-- **سقف العدد الصارم:** لا تتجاوز **3 إلى 5 أنشطة مصغّرة** مصقولة بعناية طوال لعبة مدتها 15–25 ساعة؛ كل نشاط فوق هذا الحدّ يهدد بتشتيت ميزانية الصقل والهوية البصرية.
-- **وحدة لغة التحكم:** أبقِ النشاط المصغّر على نفس أزرار اللعبة الأساسية (1–3 أزرار كحد أقصى) حتى لا يضطر اللاعب لقراءة نافذة تعليمات من ثلاث صفحات ليصيد سمكة.
+### 3. Dead vs alive
+- **Dead:** a shop sim suddenly adds a card game with 60 rules, a car race, and a rhythm game you must beat to open chapter three. Each is half polished, with its own interface. The player forgets what game this is.
+- **Alive:** on the way up the mountain you stop at a sunny beach where a kid is batting a ball around with a stick. You join for a one-minute round on a single button, win a silly hat and a laugh, and climb on in a lighter mood.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة إدارة متجر تضيف فجأة لعبة بطاقات كاملة بـ 60 قاعدة، وسباق سيارات، ولعبة إيقاع موسيقي إجبارية لفتح الفصل الثالث، وكل منها بنصف صقل وواجهة مختلفة، فينسى اللاعب ما هي لعبته أصلاً.
-- **حيّ ✅ (ذائقة بشرية):** أثناء صعودك الجبل تقف عند شاطئ مشمس وتصادف طفلاً يلعب كرة مضرب الشاطئ؛ تشاركه جولة سريعة مدتها دقيقة بضغط زر واحد فقط وتكسب قبعة طريفة وضحكة دافئة، ثم تعود لتسلق القمة بمزاج أخف وأكثر إشراقاً.
+### 4. In real games
+- *A Short Hike* has fishing, beach ball, boating, and treasure hunts, all optional, quick, and tied to funny encounters. In [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) its designer says he kept the core scope narrow, and that fishing, beach ball, and racing came later in an update for the Steam release. In [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) Adam Robinson-Yu says he scattered small games on the side paths (fishing, boats, a kind of volleyball) to break up the walking.
+- *Dave the Diver* drops in fish farming, seahorse races, and underwater photography now and then. Its director says in [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) that they tried to keep side activities from competing with the player's absorption in the loop, and wanted them to add to its enjoyment.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **A Short Hike:** أضافت نشاطات قصيرة وعضوية للغاية مثل الصيد، وكرة الشاطئ، وقيادة الزورق، ومطاردة الكنوز؛ جميعها اختيارية وسريعة ومربوطة بلقاءات ظريفة تمنح إيقاع التسلق محطات تنفّس طبيعية. وفي [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) أنه أبقى نطاق اللعبة الأساسي ضيّقاً، وأن ألعاباً مثل الصيد وكرة الشاطئ والسباق أُضيفت لاحقاً في تحديث إصدار Steam. ويقول آدم روبنسون-يو في [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) إنه نثر ألعاباً صغيرة على المسارات الجانبية (الصيد والقوارب ونوعاً من الكرة الطائرة) لتقطيع المشي.
-- **Dave the Diver:** تُدخل بين حين وآخر أنشطة جانبية طريفة كتربية الأسماك أو سباقات فرس البحر أو التقاط الصور البحرية؛ ويقول مخرجها في [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) إنهم حاولوا ألا تُزاحم الأنشطةُ الجانبية انغماسَ اللاعب في الحلقة، بل أن تزيد استمتاعه بها.
+### 5. In production
+- Before approving a new activity, make it pass a two-line justification card. What boredom in the rhythm does it break? How does it feed the main loop?
+- Build it as an isolated scene (`SubActivityScene`) that borrows the same `InputMap`. Building and polishing it takes no more than 5% of the time spent on the core loop.
 
-### 5. تطبيقها في الإنتاج
-قبل الموافقة على أي نشاط مصغّر جديد في خطة الإنتاج، مرّره عبر "بطاقة تبرير من سطرين": ما الملل الإيقاعي الذي يكسره؟ وكيف يعيد تغذية الحلقة الرئيسية؟ وبرمجه كمشهد معزول (`SubActivityScene`) يستعير نفس `InputMap` ولا يستغرق بناؤه وصقله أكثر من 5% من وقت تطوير الحلقة الأساسية.
+### 6. Limits
+The worst mistake is turning the optional break into a mandatory gate on the story, or cramming in twenty half-baked minigames to hide a weak loop. If you keep adding them because the core has become boring, fix the core.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الخطيئة الكبرى هي تحويل الاستراحة الاختيارية إلى "بوابة إجبارية" تمنع التقدم في القصة، أو حشر عشرين لعبة مصغّرة نصف مطبوخة تخفي ضعف الحلقة الرئيسية. إذا وجدت نفسك تضيف لعبة مصغّرة جديدة كل ساعة لأن الحلقة الأساسية صارت مملة، فأصلح الحلقة الأساسية بدل تغطيتها بالضجيج.
+### 7. Taste test
+> **Ask:** Can the player ignore this activity and finish the game happily, and if they try it, do they smile and go back to the main loop keener than before?
+>
+> **Reject if:** it needs more than 30 seconds of text explanation, must be repeated to unlock story, or pulls attention away from the core.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب تجاهل هذا النشاط المصغّر تماماً وإنهاء اللعبة بسعادة، أم إذا جرّبه يبتسم ويعود للحلقة الأساسية بشوق أكبر؟
-> **شرط الرفض:** إذا تطلّب النشاط الجانبي أكثر من 30 ثانية شرح نصي أو أجبر اللاعب على تكراره لفتح القصة أو سرق انتباهه عن جوهر اللعبة، فهو مشتِّت ومضر.
+## 17. End each day with a promise pending
 
----
+**Use when:** you are scheduling crop growth, construction, and character visits.
 
-## 17. إدمان اليوم الإضافي عبر الوعود المتداخلة (Overlapping Promises 'Just One More Day' Hook)
+### 1. Human core
+A player says "I'll sleep after the next morning" when something is always about to arrive. The crop ripens tomorrow. The carpenter finishes the shop extension the day after. A favorite guest's party is Thursday, and the festival is in three days. No day ends on an empty page, and none of it needs a predatory wait timer.
 
-### 1. الجوهر البشري
-كيف يسرق مصمم بارع ساعتين من ليل اللاعب وهو يبتسم ويردد: "سأنام بعد الصباح القادم فقط"؟ ليس عبر مؤقتات انتظار خبيثة، بل عبر **جدولة إنسانية للوعود المتداخلة**: المحصول ينضج غداً، والنجّار ينهي توسعة المتجر بعد غد، وحفلة ضيفك المفضل تبدأ مساء الخميس، والمهرجان بعد ثلاثة أيام. هكذا لا يُغلق أي يوم وصفحته بيضاء فارغة؛ بل يغلق دائماً وقطعة جميلة على وشك أن تزهر في الفجر التالي، فيستحيل نفسياً إغلاق اللعبة قبل تذوق ثمرة غد.
+### 2. In practice
+- **Staggered cadence:** spread growth, construction, and event cycles over mismatched lengths (1, 2, 3, 5, and 7 days), so promises never all finish together and leave the next day empty.
+- **Three layers of promise:** on any night the player can see 2 to 3 concrete promises close to delivery. One is short (ready tomorrow morning), one medium (two or three days), and one social or narrative (a visit, an upcoming occasion).
+- **A whisper at bedtime:** on the evening summary, give a warm hint of what waits tomorrow (a soft knock, a letter in the mailbox, "Rain tomorrow, good for rare fish"). Avoid a suffocating task list.
+- **Pay the first promise fast:** a new morning delivers something ripe within the first 60 to 90 seconds after waking (a shining harvest, a new letter, a building opened), before the day's work starts.
 
-### 2. التنفيذ العملي
-- **قاعدة التزامن غير المتطابق (Staggered Cadence):** وزّع دورات النضج والبناء والأحداث على أعداد أولية أو أزمنة متخالفة (**1 يوم، 2 يوم، 3 أيام، 5 أيام، 7 أيام**) حتى لا تنتهي كل الوعود في نفس اللحظة فتترك فراغاً بارداً في اليوم التالي.
-- **مصفوفة الوعود الثلاثية (Always-3-Active Rule):** تأكد أن اللاعب يرى دائماً في أي ليلة **2 إلى 3 وعود ملموسة** قريبة التحقق: وعد قصير الأمد (يجهز صباح الغد)، ووعد متوسط (خلال يومين أو ثلاثة)، ووعد مجتمعي/سردي (زيارة شخصية أو مناسبة قريبة).
-- **تذكير هامس عند النوم/الإغلاق:** أظهر في شاشة ملخص المساء إشارة بصرية دافئة لما ينتظرك غداً (صوت طرق خفيف، رسالة في صندوق البريد، أو إشعار "الطقس غداً ممطر — مثالي لصيد أسماك نادرة") دون قوائم مهام خانقة.
-- **الوفاء السريع بالوعد الأول:** يجب أن يُكافئ الصباح الجديد اللاعب بوعد ناضج خلال **أول 60 إلى 90 ثانية** من الاستيقاظ (حصاد لامع، رسالة جديدة، أو مبنى مفتتح)، مما يطلق دفقة الدوبامين قبل بدء عمل اليوم الجديد.
+### 3. Dead vs alive
+- **Dead:** every crop takes 4 days, every building appears at a button press, and every day copies the last. By day five the player has finished everything and quits, with no curiosity about day six.
+- **Alive:** you go to bed knowing the berries ripen in the morning and the blacksmith hands over the copper axe the day after. The forecast says rain, so the legendary fish that opens a new gate will be out. You press "Next day" right away.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** كل المحاصيل تنضج في 4 أيام وكل المباني تُبنى فورياً بضغطة زر وكل الأيام متشابهة كنسخ متطابقة؛ فينتهي اليوم الخامس وقد أنهى اللاعب كل شيء فيغلق اللعبة بلا أي فضول لما سيحدث صباح السادس.
-- **حيّ ✅ (ذائقة بشرية):** تخلد للنوم وأنت تعلم أن التوت سينضج غداً صباحاً، وأن الحدّاد سيسلمك الفأس النحاسية بعد غد، وأن التوقعات تشير لمطر غداً سيسمح لك بإيجاد السمكة الأسطورية وفتح بوابة جديدة؛ فتضغط "اليوم التالي" قبل أن يرفّ لك جفن.
+### 4. In real games
+- *Stardew Valley* interlocks dozens of mismatched timers: crops that take 4, 6, 9, or 12 days, tool upgrades that take two, a barn that takes three, birthdays, and seasonal festivals.
+- *Dave the Diver* overlaps special restaurant parties (a jellyfish or tuna night in 3 days) with visiting characters, gear upgrades, and farm projects, so most evenings end with a reason to dive. Its director says in [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) that VIP and party missions, with specific ingredients and limited time, were added to raise tension and encourage short-term goals.
+- *Spiritfarer* weaves sailing, house building, spirit requests, and orchard growth into a rhythm that holds the player on the ship morning after morning, until the farewells come.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Stardew Valley:** تعتمد العقلية الإدمانية لبارون على تشابك عشرات المؤقتات المتخالفة: محاصيل بمدد نضج 4 و6 و9 و12 يوماً، وتطوير الأدوات الذي يستغرق يومين، وبناء الحظيرة لثلاثة أيام، وأعياد الميلاد والمهرجانات الموسمية؛ فيصبح كل صباح حافلاً بوعود نضجت ووعود جديدة قيد التشكل.
-- **Dave the Diver:** تتداخل مواعيد الحفلات الخاصة في المطعم (مثل ليلة قنديل البحر أو التونة بعد 3 أيام) مع وصول شخصيات مميزة وترقية معدات الغوص ومشاريع المزرعة، بحيث لا يكاد ينتهي مساء دون دافع فوري للغوص صباح الغد. ويقول مخرجها في [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) إن مهمات كبار الزبائن والحفلات، بمكوّنات محددة ومهلة محدودة، جاءت لزيادة التوتر وتشجيع الأهداف القصيرة.
-- **Spiritfarer:** يبقي الإبحار بين الجزر ووقت بناء البيوت وطلبات الأرواح ونضج البستان إيقاعاً متشابكاً يربط اللاعب بالسفينة صباحاً بعد صباح حتى تحين لحظات الوداع.
+### 5. In production
+Build a simple `PromiseScheduler` that reads the calendar (`current_day`) and checks active promises (`crops_ready_tomorrow`, `upgrades_pending`, `upcoming_events`). In playtests, log how many promises come due the next day for each day of the first two weeks. Any day with a value of `0` is a gap in the rhythm. Cover it with a letter, a weather event, or a passing visitor.
 
-### 5. تطبيقها في الإنتاج
-ابنِ `PromiseScheduler` بسيطاً يقرأ تقويم اللعبة (`current_day`) ويتحقق من جدول الوعود النشطة (`crops_ready_tomorrow`, `upgrades_pending`, `upcoming_events`). خلال اختبارات اللعب، سجل عدد "الوعود التي تتحقق في اليوم التالي" لكل يوم في أول أسبوعين؛ أي يوم يخرج بقيمة `0` يمثل فجوة إيقاعية يجب تغطيتها برسالة بريد أو حدث طقس أو زائر عابر.
+### 6. Limits
+Pile up 9 simultaneous appointments with strict deadlines that end in loss, and anticipation becomes checklist burnout. Cap them, and make most promises patient, so they wait if the player is busy for a day.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الفرق بين الوعود المتداخلة الدافئة وبين "قلق قوائم المهام" (Checklist Burnout) هو السقف والمرونة: إذا تكدّس 9 مواعيد متزامنة بمهل صارمة تنتهي بالخسارة، ينقلب الشوق إلى توتر عمل خانق. اجعل أغلب الوعود صبورةً تنتظرك برحابة إذا انشغلت عنها يوماً.
+### 7. Taste test
+> **Ask:** At the end-of-day screen, can the player say out loud at least one specific thing they look forward to seeing when they wake up?
+>
+> **Reject if:** the player wakes up two mornings in a row with nothing ripe, nothing new, and no event to wait for.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** حين تظهر شاشة نهاية اليوم، هل يستطيع اللاعب أن يذكر بصوت عالٍ شيئاً محدداً واحداً على الأقل يتطلع لرؤيته فور استيقاظه غداً؟
-> **شرط الرفض:** إذا استيقظ اللاعب في صباحين متتاليين دون أن يجد أي ثمرة ناضجة أو تطور جديد أو حدث منتظر، فخطّاف "يوم واحد إضافي" ميت.
+## 18. Make refusing dirty money cost something
 
----
+**Use when:** you are designing shady requests that set profit against conscience and reputation.
 
-## 18. مقايضات التجارة الأخلاقية خلف المنضدة (Ethical Commerce Trade-Offs)
+### 1. Human core
+A merchant who only sells roses to nice people lives in a commercial. When a stranger leans over the counter and offers three times the price for a poison, the player's wallet argues with their conscience. Honesty and greed become real choices only when both cost something.
 
-### 1. الجوهر البشري
-التاجر الذي لا يبيع إلا وروداً لشخصيات طيبة يعيش في إعلان تجاري معقّم لا في قصة إنسانية ذات نبض. اللحظة التي يميل فيها زبون غامض فوق المنضدة هامساً بعرضٍ يدفع فيه ثلاثة أضعاف السعر مقابل سمٍّ أو جرعة مريبة، تُشعل في داخل اللاعب صراعاً حقيقياً بين محفظته وضميره. هذا الصراع الصغير يكسر الرتابة الأخلاقية للألعاب اللطيفة، ويجعل نزاهتك أو طمعك اختياراً حقيقياً ذا ثمن ملموس تدفعه من رزقك وسمعة متجرك.
+### 2. In practice
+- **A temptation that costs to refuse:** the shady customer pays 2× to 3.5× the average profit, or offers a hard-to-get ingredient.
+- **Reputation changes who walks in:** never leave it as a bare number. Selling to bad people raises quick profit and brings black market deals. It also loses the town's respectable customers, or raises tension in dialogue and has concrete story consequences.
+- **No cartoon villains:** put at least half of the thorny requests in a gray area. A poor mother asks for a sleeping potion to silence a cruel guard. A hurt lover asks for a potion of forgetting.
+- **A clear way to refuse:** provide a button or physical action for turning the request down or sending the customer away, without burning the relationship mechanically. A short spoken reaction leaves a trace in the town's story.
 
-### 2. التنفيذ العملي
-- **إغراء مالي حقيقي ذو ثمن:** يجب أن يدفع الزبون المشبوه **2× إلى 3.5×** متوسط الربح العادي أو يقدم مكوناً نادراً يصعب نيله، حتى يكون الرفض تضحيةً حقيقية لا كبسة زر مجانية سهلة.
-- **مقياس سمعة يغيّر بيئة المتجر لا رقماً جامداً:** اربط السمعة الأخلاقية بتركيبة الزبائن القادمين: البيع للأشرار يرفع الأرباح الفورية ويجلب صفقات السوق السوداء لكنه يُفقدك زبائن البلدة المحترمين أو يرفع التوتر في الحوارات ويجرّ عواقب سردية ملموسة.
-- **منطقة رمادية إنسانية (No Cartoon Villains):** اجعل نصف الطلبات الشائكة على الأقل في منطقة رمادية: أمٌّ فقيرة تطلب جرعة منوّمة لإسكات حارس ظالم، أو حبيب مجروح يطلب جرعة نسيان؛ عندها يتجاوز القرار ثنائية الخير والشر السطحية.
-- **حرية الرفض الواضحة دون حرق العلاقة الميكانيكية:** وفّر زر أو حركة مادية واضحة لطرد الزبون أو رفض الطلب مع ردّ فعل كلامي قصير يزرع أثراً لاحقاً في قصة البلدة.
+### 3. Dead vs alive
+- **Dead:** the Evil Wizard comes in with a cartoon laugh and asks for a Potion of Village Destruction. You already have 50,000 gold. You click "Refuse" without thinking, a bright `+15 Karma` bar appears, and nothing changes.
+- **Alive:** you owe this week's rent. A hired killer asks for poison and offers enough to clear the debt on the spot. Behind him a woodcutter waits for burn ointment with a few coins in his palm. Your hands stop over the mortar.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يدخل "الساحر الشرير" بضحكة كرتونية طالباً "جرعة تدمير القرية"، ومعك أصلاً 50,000 قطعة ذهبية، فتضغط زر "رفض" دون أي تفكير ويظهر شريط `+15 Karma` بألوان ساطعة دون أن يتغير شيء في العالم.
-- **حيّ ✅ (ذائقة بشرية):** أنت مدين بإيجار الأسبوع ومعرض للإفلاس، فيدخل قاتل مأجور يطلب جرعة سمّ مقابل مبلغ يغطي دينك فوراً، بينما ينتظر خلفه حطّاب يريد مرهم حروق بدراهم قليلة؛ فتتوقف يداك فوق الهاون أمام معضلة جوعك وكرامتك.
+### 4. In real games
+- *Potion Craft* lines up contradictory customers: a farmer who wants his crop to grow, then a thief who wants invisibility or a poison to rob his neighbor. You weigh quick money against the reputation that decides who visits later. [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) argues that crafting cut off from narrative turns into a spreadsheet.
+- *Strange Horticulture*: cult members, investigators, and frightened locals ask for plants that can protect, harm, or reveal secrets. Hand over the dangerous plant or swap in a safe one, and you shift the course of crime and survival across the town.
+- *Cult of the Lamb* keeps offering dark, funny trades between base efficiency and follower welfare (sacrifice one, or force hard labor, for resources and faith). Jay Armstrong, design director at Massive Monster, says in [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) that they placed temptations toward the dark path without forcing it, with a gentler alternative.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Potion Craft:** يضعك خلف المنضدة أمام طابور متناقض من الزبائن: مزارع يريد نمواً لمحصوله يتبعه لصٌّ يريد جرعة تخفٍّ أو سمّ لسرقة جاره، مما يجبرك على الموازنة بين المال السريع وبين سمعة متجرك التي تحدد نوع الزوار لاحقاً. ويؤكد تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) أن آلية الصنع المنفصلة عن السرد تغدو جدول بيانات.
-- **Strange Horticulture:** يزور متجرك أعضاء طائفة غامضة ومحققون وأهالي خائفون يطلبون نباتات قادرة على الحماية أو الإيذاء أو كشف الأسرار؛ تسليمك النبتة الخطيرة أو استبدالها ببديل آمن يحرف مسار الجرائم والنجاة في البلدة كلها.
-- **Cult of the Lamb:** تضعك باستمرار أمام مقايضات مظلمة وطريفة بين كفاءة القاعدة وسلامة أتباعك (التضحية بأحدهم أو فرض العمل الشاق مقابل الموارد والإيمان)، مما يمنح إدارتك توقيعاً أخلاقياً خاصاً. ويقول Jay Armstrong، مخرج التصميم في Massive Monster، في [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) إنهم وضعوا إغراءات نحو المسار المظلم دون إجبار، مع توفير بديل ألطف.
+### 5. In production
+- Add two fields to each `CustomerRequest`: `moral_tag` (`benign`, `gray`, `illicit`) and `payout_multiplier`. Connect them to a `shop_reputation` counter that shifts customer `spawn_weights` and changes two lines of neighbor dialogue or the morning headlines.
+- Store each important moral decision in a `Dictionary`, so a returning visitor in the last chapter can remind the player what they sold them one rainy night.
 
-### 5. تطبيقها في الإنتاج
-أضف لكل `CustomerRequest` حقلين بسيطين: `moral_tag` (`benign`, `gray`, `illicit`) و`payout_multiplier`، واربطه بعدّاد `shop_reputation` يؤثر في أوزان توليد الزبائن (`spawn_weights`) وفي سطرين من حوارات الجيران أو عناوين الصحيفة الصباحية. احفظ كل قرار أخلاقي مهم في `Dictionary` ليردّ إليك في الفصل الأخير عبر زائر عائد يذكّرك بما بعته له ذات ليلة ممطرة.
+### 6. Limits
+Heavy tragedy every day, or brutal punishment for one wrong gray decision, ruins the refuge the player came for. Space these trades out (once every 2 to 4 days) among warm everyday sales.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا حوّلت كل يوم في متجر دافئ إلى مأساة أخلاقية ثقيلة أو عاقبت اللاعب بقسوة قاتلة إن أخطأ في قرار رمادي، ستفسد ملاذ الأمان العاطفي الذي جاء اللاعب لأجله. وزّع المقايضات الأخلاقية كمحطات ملحية محسوبة (**مرة كل 2 إلى 4 أيام**) وسط معاملات يومية دافئة.
+### 7. Taste test
+> **Ask:** Does the player hesitate for a few seconds over a shady deal, because the gain is tempting and the consequence is visible in the world?
+>
+> **Reject if:** refusing bad deals costs nothing, or accepting them leaves no concrete mark on people or story.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يضطر اللاعب فعلاً للتفكير والتردد لبضع ثوانٍ عند مواجهة صفقة مشبوهة لأن مكسبها مغرٍ فعلاً وعاقبتها مرئية في العالم؟
-> **شرط الرفض:** إذا كان رفض الصفقات السيئة لا يكلف اللاعب شيئاً، أو إذا كان قبولها لا يترك أي أثر ملموس على الناس أو القصة، فالمقايضة ديكور فارغ.
+## 19. Use seasons to reset the best strategy
 
----
+**Use when:** you are structuring seasons, weather, and market renewal.
 
-## 19. تدوير الفصول كمنشّط استراتيجي واقتصادي (Seasonal Economy & Routine Reset)
+### 1. Human core
+Any sim longer than ten hours risks optimal rigidity. The player finds the most profitable item or the easiest routine and repeats it until they stop caring. A changing season breaks that. Just as spring becomes comfortable, the crops wither, customers want other things, and summer arrives with its own weather, festivals, and prices. Every few hours the player plans from scratch, with more wisdom and more capital.
 
-### 1. الجوهر البشري
-أخطر عدوٍّ لأي لعبة محاكاة تتجاوز عشر ساعات هو "التصلّب الأمثل": أن يكتشف اللاعب أربح سلعة أو أسهل روتين ويكرره كآلة حتى يموت شغفه. الفصول المتبدلة هي أعظم مضاد حيوي ابتكره التصميم البشري ضد الرتابة؛ فما إن تتقن إيقاع الربيع وتطمئن لمزرعتك أو سوقك، حتى تذبل المحاصيل أو تتغير أمزجة الزبائن ويهبّ صيف جديد بطقسه وألوانه ومهرجاناته واقتصاده. التبدّل الموسمي يمنح اللعبة نفساً شعرياً يشبه مرور العام الحقيقي، ويعيدك كل بضع ساعات إلى لذة التخطيط من جديد بحكمة أكبر ورأسمال أوفر.
+### 2. In practice
+- **Season length:** 14 to 28 days, which is 3 to 6 hours of play. That is long enough for an economic plan to pay off and short enough to beat boredom.
+- **Change four things at once,** never the grass color alone: available resources or crops (swap 70% or more of the list), customer preferences or prices (hot drinks and wool rise 25% to 40% in winter), weather events and music, and two festivals or community events that change characters' schedules.
+- **A warning and a window to prepare:** send a gentle reminder 3 to 5 days before the season ends, by mail or in the shopkeeper's small talk. The player plans the next season and never loses an investment without notice.
+- **A different winter:** let one season (winter, or storm season) change the dominant activity without stopping play. Shift toward mining, restoration, relationships, and crafts inside the shop.
 
-### 2. التنفيذ العملي
-- **مدة الفصل المثالية:** اضبط الفصل الواحد على **14 إلى 28 يوماً** (ما يعادل **3 إلى 6 ساعات لعب**)، ليكون طويلاً بما يكفي لتثمر خطتك الاقتصادية وقصيراً بما يكفي ليسبق تسرب الملل.
-- **تجديد رباعي الأبعاد مع كل فصل:** لا تكتفِ بتغيير لون العشب! يجب أن يغيّر الفصل الجديد أربعة عناصر معاً: **الموارد/المحاصيل المتاحة** (تبدّل 70%+ من القائمة)، **تفضيلات الزبائن أو الأسعار** (المشروبات الساخنة والملابس الصوفية ترتفع شتاءً بنسبة 25%–40%)، **أحداث الطقس والموسيقى**، و**مهرجانين أو حدثين مجتمعيين** يغيّران جداول الشخصيات.
-- **نافذة تحذير وتجهيز (Season Transition Prep):** أرسل تذكيراً لطيفاً قبل نهاية الفصل بـ **3 إلى 5 أيام** (في البريد أو عبر حديث البائع) حتى لا يفقد اللاعب استثماراته فجأة ويشعر بالخداع، بل يستمتع بإعداد خطة الفصل القادم.
-- **إيقاع شتاء مغاير:** اجعل أحد الفصول (كالشتاء أو موسم العواصف) يغيّر نوع النشاط المهيمن بدل إيقافه، كالتركيز على التعدين والترميم والعلاقات وصناعة الحِرف داخل المتجر.
+### 3. Dead vs alive
+- **Dead:** spring becomes summer and the trees go from light green to dark green. Same seeds, same customers, same prices, same routine from day one to day one hundred.
+- **Alive:** spring ends and the carrot fields wither in a golden sunrise. You wake to hot music, expensive berry seeds that mean replanning the sprinklers, and townspeople talking about the beach. Later, winter snow closes the fields and sends you into the caves and the village's broken buildings.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يتغير الفصل من الربيع إلى الصيف فيتبدل لون الشجر فقط من أخضر فاتح إلى أخضر داكن، بينما تبقى نفس البذور ونفس الزبائن ونفس الأسعار ونفس الروتين الحرفي من اليوم الأول حتى اليوم المئة.
-- **حيّ ✅ (ذائقة بشرية):** ينتهي الربيع وتذبل حقول الجزر مع إشراقة الصيف الذهبي، فتستيقظ على موسيقى حارة وبذور توت غالية تتطلب إعادة تخطيط المرشّات، وحوارات جديدة لأهل البلدة عن الشاطئ، ثم يباغتك الشتاء بثلج يغلق الزراعة الخارجية فيفتح لك شهية استكشاف الكهوف وترميم مباني القرية.
+### 4. In real games
+- *Stardew Valley* makes its four seasons (28 days each) the main strategic engine. Each one wipes the farm board and reshuffles crops, fish, weather, festivals, and residents' schedules, so the first morning of a season is a day of excitement and planning. Further reading: [Game Developer — Road to the IGF: Stardew Valley](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-).
+- *Spiritfarer* uses changing sea regions and shifting weather (fog, thunderstorms, starry skies) as recurring cycles that bring different resources and group activities aboard, and break up long sailing.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Stardew Valley:** حوّلت الفصول الأربعة (28 يوماً لكل فصل) إلى المحرك الاستراتيجي الأول للعبة؛ كل فصل يمسح اللوحة الزراعية ويعيد توزيع المحاصيل والأسماك والطقس والمهرجانات وجداول السكان، مما يجعل "صباح اليوم الأول من كل فصل" أكثر أيام اللعبة حماساً وتخطيطاً. للاستزادة: [Game Developer — Road to the IGF: Stardew Valley](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-).
-- **Spiritfarer:** توظّف التبدلات البيئية والمناطق البحرية والطقس المتقلب (الضباب، العواصف الرعدية، السماء النجمية) كدورات متجددة تولّد موارد موسمية وأنشطة جماعية مختلفة على متن السفينة وتكسر رتابة الإبحار الطويل.
+### 5. In production
+Make `SeasonProfile` a separate data `Resource` holding the palette (`ColorRamp` and lighting), the music track, the goods list (`available_items`), demand factors (`demand_multipliers`), and calendar events. Changing season is then one swapped data reference that updates economy, environment, and dialogue, with no `if/else` branches scattered through every file.
 
-### 5. تطبيقها في الإنتاج
-أدرِج `SeasonProfile` كمورد بيانات مستقل (`Resource`) يحتوي على: لوحة الألوان (`ColorRamp`/الإضاءة)، ومقطع الموسيقى، وقائمة السلع المتاحة (`available_items`)، ومعاملات الطلب (`demand_multipliers`)، وأحداث التقويم. بهذه البنية النظيفة، يصبح تبدّل الفصل مجرد تبديل مرجع بيانات واحد ينعكس تلقائياً على الاقتصاد والبيئة وحوارات الشخصيات دون تفريعات `if/else` مبعثرة في كل ملف.
+### 6. Limits
+If the game is short by nature (6 hours or less, as with *A Short Hike* or *Strange Horticulture*), a four-season calendar will feel cut off. Use weather changes and the hours of the day. Beware the empty winter too, which punishes the player with waiting and no real alternative activity.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت اللعبة قصيرة بطبيعتها (3 إلى 6 ساعات مثل *A Short Hike* أو *Strange Horticulture*) فلا تقحم فيها تقويم أربعة فصول مصطنعاً سيبدو مبتوراً؛ استعض عنه بتغيّر الطقس وتدرّج ساعات اليوم. واحذر أيضاً من "فصل شتاء فارغ" يعاقب اللاعب بالملل والانتظار دون بدائل نشاط حقيقية.
+### 7. Taste test
+> **Ask:** On day one of a new season, does the player have to change their economic plan or daily habits, and do it with pleasure and curiosity?
+>
+> **Reject if:** season two can be played with the same strategy, goods, and rhythm without one adjustment.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يضطر اللاعب في اليوم الأول من الفصل الجديد إلى تغيير خطته الاقتصادية أو يومياته المعتادة بمتعة وفضول لا بالاستمرار على نفس قوالب الفصل السابق؟
-> **شرط الرفض:** إذا استطاع اللاعب لعب الفصل الثاني بنفس الاستراتيجية والسلع والإيقاع دون تعديل واحد، فالفصول مجرد "فلتر لوني" ميت.
+## 20. Haggle in fifteen seconds, on skill
 
----
+**Use when:** you are designing quick price negotiations with customers.
 
-## 20. المساومة كلعبة نفسية قصيرة ومهارية (Skill-Based Haggling Mini-Game Rhythm)
+### 1. Human core
+A fixed price on a sticker suits a vending machine. In a small shop you face a person with a mood, a budget, and some pride. A short haggle turns payment into a social exchange: you read the buyer's patience, test your own greed, and pick the moment they smile to push. Selling a rare piece at 128% to someone who leaves happy feels like being good at the trade.
 
-### 1. الجوهر البشري
-البيع بسعر ثابت مكتوب على ملصق يليق بآلة بيع آلية، لا بمتجر حميمي تقف فيه وجهاً لوجه أمام إنسان له مزاج وميزانية وكبرياء. المساومة القصيرة تحول لحظة الدفع من "انقر للموافقة" إلى رقصة اجتماعية خاطفة تقرأ فيها صبر المشتري، وتختبر جشعك، وتغتنم لحظة ابتسامته لتنتزع ربحاً إضافياً بمهارتك. وحين تنجح في بيع جرعة أو قطعة نادرة بنسبة 128% والزبون يغادر راضياً، تشعر بنشوة التاجر المحنّك لا ببرودة المحاسب.
+### 2. In practice
+- **Under 15 seconds:** the whole haggle lasts 6 to 15 seconds, as a swinging timing gauge or 2 to 3 rounds of offer and counteroffer. Any longer and it chokes the queue.
+- **Fair risk:** the base price (100%) is always available. Haggling can raise it by +15% to +40% when done well. Too much greed, or a customer out of patience, drops it to -10% or loses the deal.
+- **Customers who bargain differently:** make 3 to 4 visible types: the patient noble with deep pockets, the sharp merchant with a quick temper, the kind old woman who refuses to be exploited but raises your reputation, and the adventurer in a hurry.
+- **Optional, always:** offer "Haggle" for more profit and "Sell now" for speed. Reward consecutive successes with satisfied customers with a combo bonus.
 
-### 2. التنفيذ العملي
-- **إيقاع خاطف لا يتجاوز 15 ثانية:** يجب أن تدوم جولة المساومة بأكملها **6 إلى 15 ثانية** فقط (سواء بمقياس توقيت متأرجح أو بـ **2 إلى 3 جولات عرض وردّ**) حتى تبقى حيوية ولا تتحول إلى اختناق يطيل طابور المتجر.
-- **المخاطرة العادلة (Risk-Reward Symmetry):** السعر الأساسي (100%) مضمون دائماً؛ أما المساومة فتتيح رفع السعر إلى **+15% حتى +40%** عند الإجادة، مقابل هبوطه إلى **-10% أو خسارة الصفقة** عند الجشع المفرط أو نفاد صبر الزبون.
-- **تمايز شخصيات الزبائن في التفاوض:** اصنع **3 إلى 4 أنماط نفسية مرئية** للمشترين: النبيل الصبور ذو الجيب الواسع، التاجر الحادّ سريع الانفعال، العجوز الطيبة التي ترفض الاستغلال لكنها ترفع سمعتك، والمغامر المستعجل؛ فتصبح قراءة الزبون مهارة إنسانية حقيقية.
-- **زر اختياري غير مفروض:** اجعل المساومة اختيارية (تنقر "مساومة" لمن يريد ربحاً أعلى، أو "بيع مباشر" لمن يريد السرعة)، ومكّن اللاعب من كسب مكافأة سلسلة (Combo) عند النجاح المتتالي مع زبائن راضين.
+### 3. Dead vs alive
+- **Dead:** a pure random roll (`RNG 50%`) behind one "Ask for more" button, so the player never learns why it worked or failed. Or 6 dull number screens for every customer buying a cheap apple.
+- **Alive:** an adventurer rushes to your counter for a healing potion and you choose a medium-risk haggle. The marker slides across a narrow gold arc while his face moves between doubt and awe. You hit the timing three times and earn +28%.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نظام تفاوض يعتمد على نسبة عشوائية بحتة (`RNG 50%`) خلف زر واحد اسمه "اطلب سعراً أعلى"؛ فإذا نجح أو فشل لا تعرف لماذا، أو يجبرك على 6 شاشات أرقام مملة مع كل زبون يشتري تفاحة رخيصة.
-- **حيّ ✅ (ذائقة بشرية):** يتقدم مغامر نحو منضدتك لجرعة شفاء حرجة فتختار خوض مساومة سريعة من مستوى "متوسط": ينزلق المؤشر فوق قوس ذهبي ضيق مع تغيّر ملامح وجهه بين التردد والانبهار، فتضرب التوقيت ثلاث مرات متقنة وتكسب +28% ربحاً مع صوت رنين عملات يثلج الصدر.
+### 4. In real games
+- *Potion Craft* makes haggling a fast, tactile timing game with five difficulty levels, from very easy to very hard. A harder one can move the price further, and failing it costs more. The player decides how much to gamble on each customer and presses at the golden moment to raise the price, with immediate visual and sound feedback. [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) reads haggling in *Recettear* as a small bet on risk in every transaction.
+- *Recettear: An Item Shop's Tale* set the classic pattern: read each customer's character and accepted margin, and sell close to the item's value to build a combo of consecutive deals that multiplies experience. It trains players to balance greed against satisfaction.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Potion Craft:** حوّلت المساومة إلى لعبة توقيت إيقاعية خاطفة وملموسة ذات ثلاث درجات مخاطرة (سهلة، متوسطة، صعبة)؛ يختار اللاعب بنفسه مدى مجازفته أمام كل زبون ويضغط في اللحظة الذهبية لرفع السعر مع ردود فعل بصرية وصوتية فورية تزيد متعة المنضدة. ويقرأ تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) مساومة Recettear رهاناً صغيراً على المخاطرة في كل تعامل.
-- **Recettear: An Item Shop's Tale:** أرست القاعدة الكلاسيكية للتفاوض القائم على قراءة شخصية كل زبون وهامش قبوله ومكافأة البيع بسعر قريب من قيمة السلعة لبناء سلسلة الصفقات المتتالية (Combo) التي تضاعف الخبرة وتدرّب اللاعب على توازن الجشع والرضا.
+### 5. In production
+Build a light `HaggleWidget` that appears over the counter without opening a separate window. It takes only two parameters from the customer profile (`patience_budget` and `price_ceiling_ratio`). Change the customer's portrait or sprite frame immediately with each offer or timing hit. Use a rising tone for success and a falling one for a warning.
 
-### 5. تطبيقها في الإنتاج
-صمّم مكوّن `HaggleWidget` خفيفاً يظهر فوق المنضدة دون فتح نافذة منفصلة، يأخذ معاملين فقط من ملف الزبون (`patience_budget` و`price_ceiling_ratio`)؛ وبدّل تعبير وجه الزبون (Portrait/Sprite Frame) فورياً مع كل عرض أو ضربة توقيت، مع إشارة صوتية صاعدة النغمة للنجاح وهابطة للإنذار.
+### 6. Limits
+If haggling is mandatory for every trivial item, or takes more than 20 seconds, tired players will wish for a silent shipping bin. Do not put greedy bargaining in pure hospitality games such as *Coffee Talk*, where arguing over price spoils the warmth of the conversation.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أصبحت المساومة إجبارية لكل سلعة زهيدة أو استغرقت أكثر من 20 ثانية، سيصاب اللاعب بالإرهاق ويتمنى لو يرمي البضاعة في صندوق شحن صامت. ولا تضف مساومة مالية جشعة في ألعاب الضيافة العلاجية الخالصة مثل *Coffee Talk* حيث يفسد التفاوض على السعر دفء الجلسة الإنسانية.
+### 7. Taste test
+> **Ask:** Does the player feel that winning or losing a higher price comes from their reading and timing and not from luck, and is haggling still light and fun after 50 sales?
+>
+> **Reject if:** players always avoid the haggle button because it is long or random, or winning is guaranteed with no tension.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يشعر اللاعب أن نجاحه أو فشله في انتزاع سعر أعلى يعود لقراءته وتوقيته لا لحظّ عشوائي، وهل لا تزال المساومة ممتعة وخفيفة بعد 50 عملية بيع؟
-> **شرط الرفض:** إذا كره اللاعب زر المساومة وصار يتجنبه دائماً لطوله أو عشوائيته، أو إذا كان الفوز فيه مضموناً بلا توتر، فالنظام مكسور.
+## 21. Tune one tool swing before adding crops
 
+**Use when:** you are tuning tool feel, harvesting, timing, and repeated sounds.
 
----
+### 1. Human core
+A player may spend 40 hours picking fruit, breaking rocks, and watering soil, so one swing is something they feel every minute. The axe's timing, the tiny stop on impact, the flying chips, and the rising pop-pop-pop of a harvest make routine restful, like popping bubble wrap. Without them, harvesting is mute clicking, and the player quits after twenty minutes without knowing why.
 
-## 21. الإيقاع الحركي الجسدي للأدوات والقطف (Somatic Tool-Swing & Harvest Flow)
+### 2. In practice
+- **Three-part swing (anticipation, impact, follow-through):** 0.08 seconds of windup, 0.04 seconds of hit-stop with a light camera shake (1 to 2 pixels), then 0.18 seconds of recoil and particles. The axe and shovel now have weight.
+- **Rising harvest pitch:** when several fruits are picked within a 0.6 second window, raise `pitch_scale` a small step each time (`+0.04` per fruit, up to `+0.35`), and fly each fruit in a magnetic arc to the bag.
+- **Hold to flow, with an input buffer:** let the player hold or sweep to pick a whole row without frantic clicking. Add a 120 millisecond input buffer so swings chain smoothly.
+- **Upgrades you can feel:** a better axe or watering can does more than raise damage. Add a hold charge with a glow and a deep, stretched sound, covering 3 to 9 tiles at once.
 
-### 1. الجوهر البشري
-في لعبة محاكاة يقضي فيها اللاعب 40 ساعة يقطف الثمار ويكسر الحجارة ويروي التربة، فإن "إحساس الضربة الواحدة" ليس تفصيلاً كمالياً بل هو الهواء الذي يتنفسه كل دقيقة. الإيقاع الجسدي المتقن — توقيت تأرجح الفأس، وتوقف الاصطدام المجهري، وتطاير فتات الخشب، وصوت القطف المطاطي "بوب-بوب-بوب" المتصاعد النغمة — يحوّل الروتين المتكرر إلى حالة تأمل عضلي مريحة تشبه فرقعة فقاعات التغليف. حين يغيب هذا النبض الحسي، يتحول الحصاد إلى نقر أخرس مرهق يجعل اللاعب يغلق اللعبة بعد عشرين دقيقة دون أن يعرف السبب.
+### 3. Dead vs alive
+- **Dead:** you press interact beside a tree. A silent bar fills over your head for two seconds, the tree vanishes, and "+3 Wood" appears in the corner. No body movement, no crack, no recoil.
+- **Alive:** the axe bites the trunk, the leaves shake, and two drop. On the fourth hit the wood splits with a deep crack and the tree topples sideways. It breaks into logs that bounce on the grass and get pulled into your bag: thock, pop, pop.
 
-### 2. التنفيذ العملي
-- **بنية الضربة الثلاثية (Anticipation -> Impact -> Follow-Through):** اضبط حركة الأداة على **0.08 ثانية تحضير** + **0.04 ثانية توقف اصطدام (Hit-Stop)** مع اهتزاز كاميرا خفيف (1–2 بكسل) + **0.18 ثانية ارتداد وتطاير جزيئات**؛ هكذا تشعر بثقل الفأس والمجرفة في يدك.
-- **سلم نغمي صاعد عند القطف المتتالي (Ascending Harvest Pitch):** عند حصاد عدة ثمار خلال نافذة **0.6 ثانية**، ارفع `pitch_scale` للصوت خطوة موسيقية صغيرة (`+0.04` لكل ثمرة حتى حد أقصى `+0.35`) مع قوس طيران مغناطيسي جذاب نحو حقيبة اللاعب.
-- **الضغط المستمر وبوفر الإدخال (Hold-to-Flow & Input Buffering):** اسمح بالضغط المستمر أو التمرير السلس لقطف صف كامل دون نقر مجنون لكل مربع، وأضف مخزن إدخال (Input Buffer) مدته **120 مللي ثانية** حتى تتتابع ضربات الأداة بانسيابية موسيقية بلا تقطع جامد.
-- **تعزيز الترقية حسياً لا رقمياً فقط:** حين يرقّي اللاعب فأسه أو إبريقه، لا ترفع الضرر فحسب؛ أضف شحنة ضغط مطوّل (Hold Charge) مع توهج وتمدد صوتي عميق يغطي 3 إلى 9 مربعات دفعة واحدة.
+### 4. In real games
+- *Stardew Valley*: harvesting 100 blueberries is restful because of its sound and motion. Short pops follow each other, fruit pulls toward the character, and trees fall with satisfying physics. [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) finds that Stardew makes craft a part of life.
+- *Spiritfarer* gives Stella's daily actions, from jumping and rope sliding to playing music for plants and sawing planks, fluid hand-made animation and a bodily rhythm. Moving and working on the ship is enjoyable in itself.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تقترب من شجرة وتضغط زر التفاعل فيشتغل شريط تحميل صامت فوق رأسك لثانيتين، ثم تختفي الشجرة فجأة وتظهر أيقونة "+3 خشب" في الزاوية بلا حركة جسدية ولا صوت تكسّر ولا ارتداد.
-- **حيّ ✅ (ذائقة بشرية):** تهوي الفأس على الجذع فتهتز الأوراق وتتساقط ورقتان، ومع الضربة الرابعة يتشقق الخشب بصوت عميق وتتهاوى الشجرة على الجانب فتتفتت إلى جذوع ترتد على العشب وتُشفط إلى حقيبتك بنغمات "ثوك-بوب-بوب" تبعث في أعصابك طمأنينة عجيبة.
+### 5. In production
+Build a shared `ToolFeelJuice` component in Godot that receives `hit_landed(material_type, world_pos)` and fires three things together: color-matched `CPUParticles2D/3D`, a quick squash and stretch (`Tween` on `scale`, `1.15 -> 1.0` over `0.12s`), and a sound from an `AudioStreamRandomizer` sorted by material (wood, stone, soil, leaves). Polish these first seconds before building 50 crop types.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Stardew Valley:** سرّ المتعة التأملية في حصاد 100 ثمرة توت أزرق يكمن في الإيقاع السمعي-الحركي: صوت "البوب" القصير المتلاحق عند القطف، وانجذاب الثمار بمغناطيسية مرنة للشخصية، وسقوط الأشجار بفيزيائية مُرضية تجعل العمل الزراعي طقساً ممتعاً لا عبئاً؛ ويرى تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) أن Stardew تجعل الحِرفة جزءاً من الحياة.
-- **Spiritfarer:** منحت كل حركة يومية لستيلا — من القفز والانزلاق على الحبال إلى العزف للنباتات ونشر الألواح — تحريكاً يدوياً فائق السلاسة وإيقاعاً جسدياً يعكس خفة الروح ودفء الرعاية، ما جعل التنقل والعمل اليومي فوق السفينة لذيذاً بذاته.
+### 6. Limits
+In a cozy game, hit-stop above 80 milliseconds or violent screen shake causes eye strain and nausea in long sessions. A tool animation longer than half a second with no recovery cancel makes control heavy and annoying.
 
-### 5. تطبيقها في الإنتاج
-أنشئ مكوّن `ToolFeelJuice` مشتركاً في Godot يتلقى إشارة `hit_landed(material_type, world_pos)` ليطلق دفعة واحدة: `CPUParticles2D/3D` متطابقة اللون، وتمدداً وانضغاطاً سريعاً (`Tween` على `scale` بمقدار `1.15 -> 1.0` خلال `0.12s`)، وصوتاً من `AudioStreamRandomizer` مصنّفاً حسب المادة (خشب، حجر، تربة، ورق). اصقل هذه الثواني الأولى قبل بناء 50 نوعاً من المحاصيل.
+### 7. Taste test
+> **Ask:** Does the player feel like breaking one more rock, or picking the whole row, only because the sound and motion are pleasant?
+>
+> **Reject if:** hand picking bores the player, or they need outside music to endure the basic tools.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المبالغة في توقف الاصطدام (أكثر من 80 مللي ثانية) أو اهتزاز الشاشة العنيف في لعبة دافئة يسبب إجهاداً بصرياً وغثياناً خلال الجلسات الطويلة. كما أن إطالة حركة الأداة لأكثر من نصف ثانية دون إمكانية إلغاء النهاية (Recovery Cancel) يجعل التحكم ثقيلاً ومزعجاً.
+## 22. Turn every fall into a glide
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يشعر اللاعب برغبة عفوية في تكسير صخرة إضافية أو قطف صف كامل من الثمار فقط لأن الصوت والحركة ممتعان في يده؟
-> **شرط الرفض:** إذا استبدل اللاعب القطف اليدوي بالضجر أو احتاج لصوت موسيقى خارجية ليتحمل رتابة استخدام أدواته الأساسية، فالإيقاع الجسدي ميت.
+**Use when:** you are designing exploration and climbing with light upgrades and no fail screen.
 
----
+### 1. Human core
+Many exploration games assume climbing is only exciting if a fall kills you. People also climb and glide for joy. When a slip becomes a soft glide toward a lake or grass, the player stops being defensive and tries bold jumps. Each small ability (another feather, a double jump, a glide) then opens more of a landscape they already know.
 
-## 22. التدرج العمودي الحر بلا عقوبة موت (Fail-Free Vertical Curiosity Progression)
+### 2. In practice
+- **Vertical gating:** tie access to higher layers to a simple, visible ability resource, such as 7 to 12 feathers or movement upgrades that gradually extend climbing and jumping. Avoid doors locked by a number.
+- **Joyful recovery:** falling costs no health and triggers no loading screen. It starts a glide or a springy landing that carries the player to a new side path or a treasure below the cliff.
+- **Instant recharge on contact:** refill the climb or glide gauge within 0.5 to 1.0 seconds of touching a rock ledge or an updraft, which encourages hopping from ledge to ledge.
+- **A visible summit:** keep the highest goal in view from the first moment and from every corner of the island, so players see themselves getting closer.
 
-### 1. الجوهر البشري
-كثير من ألعاب الاستكشاف تظن أن التسلق لا يصبح ممتعاً إلا إذا سقطت فمتّ وأُعدت لنقطة حفظ بعيدة؛ لكن الإنسان بطبعه يعشق الطفو والتحليق واكتشاف الأعالي بدافع البهجة لا بدافع الخوف. حين تزيل شاشة الموت وتجعل السقوط من جرف مجرد انزلاق لطيف بالأجنحة نحو بحيرة أو عشب ناعم، يتحرر اللاعب من القلق الدفاعي ويبدأ بتجربة قفزات جريئة وتسلّق زوايا لم يكن ليجرؤ عليها أبداً. ومع كل ترقية قدرة بسيطة (ريشة إضافية، قفزة مزدوجة، انزلاق هوائي)، تتفتح الجغرافيا المألوفة أمام عينيك كزهرة عمودية تزداد ارتفاعاً وخفة.
+### 3. Dead vs alive
+- **Dead:** a cozy exploration game has deadly bridges that kill you and take 15% of your money. An invisible wall blocks the next hill until you reach level seven and press "Unlock area."
+- **Alive:** you try the snowy slope with only 4 feathers and run out of stamina just below the edge. You spread your wings and drift over the forest, and on the way down you spot a chest in a treetop, hidden from the ground. Ten minutes later you come back with 7 feathers and reach the top.
 
-### 2. التنفيذ العملي
-- **سقف استيعاب عمودي تصاعدي (Vertical Gating Loop):** اربط الوصول إلى الطبقات العليا من العالم بمورد قدرة بسيط وواضح بصرياً (مثلاً جمع **7 إلى 12 ريشة أو ترقية حركة** تزيد قدرة التسلق والقفز تدريجياً) بدلاً من أبواب مقفلة بمفاتيح رقمية باردة.
-- **مبدأ "السقوط الآمن والممتع" (Joyful Recovery):** اجعل السقوط لا يخصم صحة ولا يعيدك لشاشة تحميل؛ بل يفعّل طيراناً شراعياً أو هبوطاً مرناً يحمل اللاعب نحو مسار جانبي جديد أو كنز أسفل الجرف، فيتحول الخطأ إلى اكتشاف.
-- **إعادة شحن فورية بالملامسة:** أعد ملء عدّاد التسلق/التحليق خلال **0.5 إلى 1.0 ثانية** بمجرد ملامسة أي حافة صخرية أو تيار هوائي صاعد (Updraft)، ما يشجع اللعب الحركي السلس عبر القفز من حافة لأخرى.
-- **قمة مرئية كوعد دائم:** اجعل الهدف الأعلى مرئياً من اللحظة الأولى في اللعبة ومن كل زاوية في الجزيرة، ليرى اللاعب بعينيه كيف يقترب منه كلما زادت قدراته الحركية.
+### 4. In real games
+- *A Short Hike* gives Claire golden feathers for extra jumps and longer climbs, with no death screen and no fall damage, so Hawk Peak is a light vertical playground ending at the snowy summit. In [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) the cliffs themselves are described as the gates: if you cannot climb one, you return with another feather or find another way.
+- *Spiritfarer* unlocks movement step by step (double jump, hat glide, air ropes, bouncing) with no death and no combat, so the ship becomes a vertical town that is a pleasure to cross. Its creative director says in [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that the idea came from the team's wish to treat death with warmth and gentleness.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة استكشاف دافئة تضع سقطات قاتلة من الجسور تقتلك وتخصم 15% من نقودك، وتمنعك من صعود التل المجاور بجدار غير مرئي حتى تصل للمستوى السابع وتضغط زر "فتح المنطقة".
-- **حيّ ✅ (ذائقة بشرية):** تحاول تسلق المنحدر الثلجي بـ 4 ريشات فقط فينفد جهدك قبل الحافة بقليل؛ لا تموت ولا تُعاقب، بل تفرد جناحيك وتنزلق فوق الغابة في هبوط شاعري تلمح خلاله لمعان صندوق مخبأ فوق شجرة لم تره من الأرض، فتعود بعد عشر دقائق بـ 7 ريشات وتبلغ القمة بانتصار خالص.
+### 5. In production
+- Give `CharacterBody` forgiving movement: 0.14 seconds of coyote time, high air control (`air_accel >= 0.75 * ground_accel`), and an automatic glide when jump is held in the air.
+- In Blender, shape terrain with clear ledges every 3 to 5 meters, at angles that lead the eye to higher areas without geometry tricks.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **A Short Hike:** استلهمت التسلق والتحليق المرن مع نظام "الريش الذهبي" الذي يمنح كلير قفزة إضافية وقدرة تسلق أطول دون أي شاشة موت أو ضرر سقوط؛ فتصبح كل جزيرة Hawk Peak ملعباً عمودياً خفيفاً يتوج بالوصول إلى القمة الثلجية. وفي [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) أن المنحدرات نفسها هي البوّابات: إن عجزت عن جرف عدت إليه بريشة إضافية أو وجدت طريقاً آخر.
-- **Spiritfarer:** تعتمد حركة المنصات فوق السفينة وفي الجزر على قدرات تفتحها تدريجياً (القفز المزدوج، الانزلاق بالقبعة، الحبال الهوائية، والقفز عبر الينابيع) دون موت أو عداء قتالي، فتتحول سفينتك نفسها إلى مدينة عمودية مبهجة للتنقل. ويقول مخرجها الإبداعي في [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن الفكرة وُلدت من رغبة الفريق في تناول الموت بدفء ولطف.
+### 6. Limits
+If the summit is reachable in minute two with no effort or upgrade, the journey loses growth and awe. Remove every obstacle and the world goes flat. The mountain should resist gently at first, then give way to earned abilities.
 
-### 5. تطبيقها في الإنتاج
-اضبط `CharacterBody` بحركات متساهلة جداً: وقت ذئب (Coyote Time) بمقدار **0.14 ثانية**، وتحكماً هوائياً عالياً (`air_accel >= 0.75 * ground_accel`)، والانزلاق التلقائي عند الضغط المستمر على زر القفز في الهواء. صمّم التضاريس في Blender بتدرّج حواف واضح (Ledges كل 3–5 أمتار) وبزوايا تسمح بالانزلاق البصري نحو المناطق الأعلى دون خدع هندسية.
+### 7. Taste test
+> **Ask:** Does the player enjoy three minutes of jumping, gliding, and climbing with no task, and does falling bring curiosity or a laugh?
+>
+> **Reject if:** a fall leads to a "Game over" screen or a long, dull repeat of the route, or invisible walls stop the urge to climb.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أصبحت القمة قابلة للوصول منذ الدقيقة الثانية بلا أي جهد أو ترقية، تفقد الرحلة إحساس النمو والهيبة؛ وإذا بالغت في إزالة كل عائق جغرافي يصبح العالم مسطحاً بلا تشويق. يجب أن يشعر اللاعب أن الجبل "يقاومه برفق" في البداية ثم يلين لقدراته المكتسبة.
+## 23. Write tonight's menu from today's catch
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستمتع اللاعب بمجرد القفز والانزلاق والتسلق في العالم لثلاث دقائق بلا مهمة محددة، وهل ينتج عن السقوط فضول أو ضحكة بدل إحباط؟
-> **شرط الرفض:** إذا تسبّب السقوط في شاشة "انتهت اللعبة" أو إعادة طريق طويل ممل، أو إذا أوقفت الجدران غير المرئية فضول الصعود، فالتدرج العمودي ميت.
+**Use when:** you are linking the day's stock directly to the evening's menu and sales.
 
----
+### 1. Human core
+A shop that sells the same canned shelves every day feels nothing like a restaurant whose menu is chalked up each evening from what you pulled out of the sea hours earlier. The minute before opening becomes a small tactical decision: which dishes, how many, what to cook now, and what to save. A rare fish stops being an inventory item and becomes tonight's star.
 
-## 23. هندسة قائمة الطعام اللحظية وفق صيد النهار (Supply-Driven Dynamic Menu Engineering)
+### 2. In practice
+- **A tight prep window (60 to 90 seconds):** before opening, give the player a calm moment to fill 3 to 5 daily menu slots from the day's stock. Show only three numbers per dish: price, taste rating, and portions available.
+- **Sell, invest, or save:** every rare ingredient has three competing uses. Sell it tonight for quick profit, spend 2 to 5 pieces to level up the recipe (raising its price for good), or keep it for a special event or guest in two days.
+- **Measured waste:** put 30 portions of an expensive dish on the menu, get 18 customers, and the unsold cooked portions are thrown out at the end of the night. Offer `Auto-Supply`, which uses one piece only when ordered, to players who want less risk.
+- **A nightly capacity:** tie the customer cap to the restaurant's rank (for example 12 at first, then 24, then 36), so the player learns to calculate the right quantity.
 
-### 1. الجوهر البشري
-ثمة فرق هائل بين متجر يبيع نفس الرفوف المعلبة كل يوم، ومطعم حيّ تُكتب قائمته بالطباشير كل مساء بناءً على ما انتزعته بيدك من البحر أو الغابة قبل ساعات. هندسة القائمة اللحظية تجعل دقيقة التحضير قبل فتح الباب — اختيار الأطباق، موازنة الكمية مقابل السعر، وتقرير ما ستطهوه اليوم وما ستدخره للغد أو لتطوير الوصفة — قراراً تكتيكياً صغيراً ينبض بالذكاء. كل سمكة نادرة تصطادها لم تعد مجرد عنصر في المخزن؛ بل صارت "نجم الليلة" الذي يرفع سمعة مطعمك ويُشعل أعين الزبائن.
+### 3. Dead vs alive
+- **Dead:** you catch 20 kinds of fish by day and sell them all at once into a shipping bin at one flat price. The restaurant serves the same default sushi plate every night, whatever you caught.
+- **Alive:** the afternoon dive lands a rare white shark, but party night is two days away. Tonight's menu gets the plentiful fish that cover the staff's wages. The shark goes into upgrading its recipe, ready for the food critic at double the price.
 
-### 2. التنفيذ العملي
-- **نافذة تحضير مسائية مكثفة (60–90 ثانية):** امنح اللاعب قبل فتح أبواب المطعم لحظة هادئة لملء **3 إلى 5 خانات قائمة يومية** بمخزون النهار، مع عرض صريح لثلاثة أرقام فقط لكل طبق: السعر، مؤشر الطعم/التقييم، وعدد الحصص المتاحة.
-- **مقايضة الكمية والندرة والتطوير:** اجعل لكل مكون نادر ثلاث استخدامات متنافسة: **بيعه الليلة كطبق سريع الربح**، أو **استثمار 2–5 قطع منه لرفع مستوى الوصفة** (ما يضاعف سعرها الدائم لاحقاً)، أو **ادخاره لحدث/ضيف خاص قادم** بعد يومين.
-- **آلية الهدر المدروس لمنع التخمة الآلية:** إذا وضعت 30 حصة من طبق غالٍ في القائمة ولم يحضر سوى 18 زبوناً، تُهدر الحصص المطبوخة غير المباعة في نهاية الليلة (ما عدا خيار الإمداد التلقائي الذكي `Auto-Supply` الذي يسحب قطعة واحدة عند الطلب فقط لمن يريد تقليل المخاطرة).
-- **مطابقة طاقة المطعم مع السقف اليومي:** اربط سقف عدد الزبائن الليلي بتصنيف المطعم (مثلاً 12 زبوناً في البداية، ثم 24، ثم 36) حتى يتعلم اللاعب حساب الكمية المثالية لليلته بدقة تاجر محترف.
+### 4. In real games
+- *Dave the Diver*: MINTROCKET ties the day's catch to the Bancho Sushi menu board every evening. The player decides which fish to list, how many portions to prepare without wasting rare ingredients, and when to sacrifice valuable meat to raise a recipe's level, improve the Cooksta rating, and draw richer customers. Director Jaeho Hwang mentions in [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) that the inspiration was a real sushi restaurant whose owner fishes in the morning and cooks at night.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تصطاد 20 نوعاً من الأسماك نهاراً، ثم تبيعها كلها دفعة واحدة في صندوق شحن بسعر رقمي موحّد، بينما يظل المطعم يبيع نفس "طبق السوشي الافتراضي" كل ليلة بلا أي رابط بين ما اصطدته وما يأكله الناس.
-- **حيّ ✅ (ذائقة بشرية):** تغوص عصراً فتظفر بقرش أبيض نادر لكنك تعلم أن "ليلة الحفل" بعد يومين، فتضع في قائمة الليلة أسماكاً وفيرة لتغطية رواتب الطاقم وتدّخر لحم القرش لتطوير وصفته وتقديمه بسعر مضاعف أمام الناقد الغذائي يوم الحفل.
+### 5. In production
+Build `EveningMenuPlanner` as a fast sorting layer with one-click sort by highest price, best taste, and most plentiful. Give each `RecipeResource` a `get_revenue_projection(expected_guests)` function that shows a visual coverage estimate (excellent, more than needed, below tonight's capacity), so nobody needs an outside calculator.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dave the Diver:** ربطت MINTROCKET صيد النهار مباشرة بلوح قائمة مطعم Bancho Sushi كل مساء؛ حيث يقرر اللاعب أي أسماك يضعها في القائمة، وكم حصة يحضّر دون إهدار المكونات النادرة، ومتى يضحي بلحم ثمين لتعزيز مستوى الوصفة ورفع تصنيف تقييم Cooksta وجذب زبائن أغنى. ويذكر مخرجها Jaeho Hwang في [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) أن الإلهام جاء من مطعم سوشي حقيقي يصطاد صاحبه السمك صباحاً ويطهوه ليلاً.
+### 6. Limits
+If waste is so harsh that a slight misjudgment in the first two days costs the whole rare catch, planning turns into fear and paralysis. With 150 recipes and no clear sorting, the enjoyable prep minute becomes endless scrolling.
 
-### 5. تطبيقها في الإنتاج
-صمّم شاشة `EveningMenuPlanner` كطبقة فرز سريعة تدعم الترتيب حسب "أعلى سعر" و"أعلى طعم" و"متوفر بكثرة" بنقرة واحدة، واربط كل `RecipeResource` بدالة `get_revenue_projection(expected_guests)` تُظهر تقديراً مرئياً لمستوى التغطية (ممتاز / زائد عن الحاجة / أقل من طاقة الليلة) حتى تصبح الهندسة الاقتصادية واضحة دون آلة حاسبة خارجية.
+### 7. Taste test
+> **Ask:** Does what the player gathered today change their evening menu and money tactics, and do they feel clever when the last portion sells as the door closes?
+>
+> **Reject if:** the player lists the same top-priced dish every night on autopilot, with no thought for stock, portions, or recipe upgrades.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في عقوبة الهدر بحيث يفقد اللاعب صيده النادر كله بسبب سوء تقدير طفيف في أول يومين، سيتحول التخطيط إلى خوف وشلل. وإذا بلغت الوصفات 150 وصفة بلا أدوات فرز واضحة، ستتحول دقيقة التحضير الممتعة إلى تمرير لا نهائي في جدول مزعج.
+## 24. Remove interface friction, keep decision friction
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يغيّر ما جمعه اللاعب في نهار اليوم اختياراته وتكتيكه المالي في قائمة المساء فعلياً، وهل يشعر بذكائه حين يبيع آخر حصة مع إغلاق الباب؟
-> **شرط الرفض:** إذا كان اللاعب يضع نفس الطبق الأعلى سعراً كل ليلة بشكل آلي دون تفكير في المخزون أو الحصص أو تطوير الوصفات، فهندسة القائمة ميتة.
+**Use when:** you are balancing energy, time, and scarcity without killing the calm.
 
----
+### 1. Human core
+Cozy does not mean without resistance. If no energy bar drops, no sun sets, and no ingredient waits for rain, decisions stop mattering and the game leaves no memory. A stove feels warm because it is a little cold outside. Soft friction is that cold.
 
-## 24. معايرة الاحتكاك الناعم لمنع الملل المائع (Cozy-Sharp Friction Calibration)
+### 2. In practice
+- **Two active constraints:** keep only two soft constraints interacting in the daily loop, such as time and energy, or money and ingredient scarcity. One is easy to work around and gets boring. Three harsh ones together feel like a survival game.
+- **Effort against comfort:** the player can finish 2 to 3 medium goals in a day, never all 10. The shortage creates an honest choice: the mine today, or the village and some fishing.
+- **Cut bad friction, keep meaningful friction:** remove interface friction completely (slow walking, long loading screens, boxes with no organization). Keep the economic and spatial friction that makes decisions (planning before planting, budgeting purchases, saving energy).
+- **Tools that dissolve it:** give every early constraint a clear path to being tamed within 5 to 10 hours, through cooked food, tool upgrades, and automation.
 
-### 1. الجوهر البشري
-أكبر كذبة دمّرت مئات الألعاب الدافئة في السنوات الأخيرة هي الخلط بين "الدفء" و"انعدام المقاومة". بلا قليل من الاحتكاك المحسوب — شريط طاقة ينخفض، ساعة شمس تميل للمغيب، أو مكون نادر لا يتوفر إلا تحت المطر — تتبخر قيمة قراراتك كلها، وتتحول اللعبة إلى رمل مائع لا يترك أثراً في ذاكرتك. الدفء الحقيقي هو **دفء الموقد أمام بردٍ لطيف في الخارج**؛ الاحتكاك الناعم هو ذلك البرد المحسوب الذي يمنح قراراتك وزناً وحضورك معنىً دون أن يكسر طمأنينتك.
+### 3. Dead vs alive
+- **Dead:** afraid of annoying anyone, the game removes energy, price changes, and every deadline, and makes all resources free and infinite. Players close it after 45 minutes because nothing matters.
+- **Alive:** you wake with enough energy either to expand the field or to go deep in the mine. You eat a soup you cooked to recover some of it, and plan the day closely. Because of that small limit, finishing both before nightfall feels earned.
 
-### 2. التنفيذ العملي
-- **قاعدة القيدين النشطين (Two-Constraint Sweet Spot):** أبقِ في الحلقة اليومية قيدين ناعمين متفاعلين فقط (مثل **الوقت + الطاقة**، أو **المال + ندرة المكون**)؛ قيد واحد سهل الالتفاف عليه يصنع مللاً، وثلاثة قيود قاسية معاً تصنع توتر ألعاب البقاء.
-- **مقياس الجهد مقابل الراحة:** يجب أن يستطيع اللاعب إنجاز **2 إلى 3 أهداف يومية متوسطة** في اليوم الواحد لا 10 أهداف كلها معاً؛ هذا النقص المحسوب يخلق متعة "الاختيار الصادق": هل أذهب للمنجم اليوم أم أزور القرية وأصطاد؟
-- **إزالة الاحتكاك الخبيث وإبقاء الاحتكاك المعنوي:** احذف تماماً احتكاك الواجهة (المشي البطيء المبالغ فيه، شاشات التحميل الطويلة، الصناديق المبعثرة بلا تنظيم)، واحتفظ بالاحتكاك الاقتصادي والمكاني الذي يصنع القرارات (التخطيط قبل الزراعة، حساب ميزانية الشراء، وتوفير الطاقة).
-- **أدوات تذويب تدريجية:** كل قيد ناعم يواجهه اللاعب في البداية يجب أن يملك مساراً واضحاً لترويضه خلال 5–10 ساعات عبر الأطعمة المطبوخة، وترقية الأدوات، والأتمتة، فيشعر اللاعب بطعم التفوق المكتسب.
+### 4. In real games
+- *Moonlighter* and *Recettear* both live on friction between risk and reward. Stock pressure and demand swings in the first, and weekly debt payments in the second, lift the shop above dull clicking. [Game Developer — The Moonlighter Story](https://www.gamedeveloper.com/design/launching-a-successful-indie-game-in-2018-the-i-moonlighter-i-story) describes the hero as a shop owner who kills monsters in dungeons at night to stock his store. [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) describes crafting as a risk and reward system at heart.
+- *Stardew Valley* imitators: player discussion about the flood of clones suggests they fail when they copy the pastel look without the depth of the systems and how the constraints connect ([Reddit Community Critique on Stardew Clones](https://www.reddit.com/r/gaming/comments/10w8ugk/unpopular_opinion_there_are_too_many_stardew/)).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة دافئة تلغي الطاقة، وتلغي تغيّر الأسعار، وتجعل كل الموارد لا نهائية ومجانية، وتزيل المهل الزمنية تماماً خوفاً من إزعاج اللاعب؛ فتنتهي بمنتج بلا طعم يُغلق بعد 45 دقيقة لأن لا شيء يهم.
-- **حيّ ✅ (ذائقة بشرية):** تصحو صباحاً ولديك طاقة تكفي إما لتوسيع الحقل أو للغوص في الطبقات العميقة من المنجم، فتأكل حساءً طبخته بنفسك لاستعادة جزء من طاقتك وتخطط ليومك بدقة؛ هذا القيد الصغير هو ما يجعل نجاحك في إنجاز المهمتين قبل حلول الليل لذيذاً ومستحقاً.
+### 5. In production
+- In `balance_config.json`, separate `ux_friction` (set it to zero: comfortable speed, automatic sorting, menus that open instantly) from `decision_friction` (daily energy, bag capacity, profit margin).
+- After an hour of play, ask new players one question: "What was the hardest fun decision you made today?" If the answer is that they never had to decide anything, raise decision friction by 20%.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Moonlighter & Recettear:** استمدّت كلتاهما حيويتهما من الاحتكاك المدروس بين المخاطرة والمكافأة: ضغط المخزون وتقلبات الطلب في *Moonlighter* ومواعيد سداد الدين الأسبوعي في *Recettear* هما ما يرفعان نبض المتجر فوق مستوى النقر الممل؛ وبطلها، كما يصفها [Game Developer — The Moonlighter Story](https://www.gamedeveloper.com/design/launching-a-successful-indie-game-in-2018-the-i-moonlighter-i-story)، صاحب متجر يقتل الوحوش في الدهاليز ليلاً ليجلب بضاعة متجره، ويصف تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) الحِرفة في صميمها نظام مخاطرة ومكافأة.
-- **Stardew Valley (ونقد المقلّدين):** تشير مناقشات اللاعبين حول وفرة النسخ المقلّدة لـ *Stardew Valley* إلى أن المقلّدات تفشل حين تنسخ الشكل الباستيلي دون عمق أنظمته وترابط قيودها ([Reddit Community Critique on Stardew Clones](https://www.reddit.com/r/gaming/comments/10w8ugk/unpopular_opinion_there_are_too_many_stardew/)).
+### 6. Limits
+Friction that leaks into bureaucracy is cheap annoyance: 4 trips back to storage because the bag holds only 4 slots, or hunger and thirst bars that kill you while you talk to a friend.
 
-### 5. تطبيقها في الإنتاج
-افصل في ملف موازنة اللعبة (`balance_config.json`) بين `ux_friction` (اضبطها على الصفر: سرعة حركة مريحة، فرز تلقائي، فتح فوري للقوائم) وبين `decision_friction` (الطاقة اليومية، سعة الحقيبة، هامش الربح)، واختبر مع لاعبين جدد سؤالاً واحداً بعد ساعة لعب: "ما أصعب قرار ممتع اتخذته اليوم؟" إذا كانت الإجابة "لم أضطر لاتخاذ أي قرار"، فارفع الاحتكاك المعنوي 20%.
+### 7. Taste test
+> **Ask:** Does the player have to put one priority over another every day (this today, that tomorrow) while staying calm and enjoying it?
+>
+> **Reject if:** the player can do everything every day with no trade-off or planning, or feels they are fighting a dull interface.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تسلل الاحتكاك إلى الأعمال البيروقراطية المزعجة (مثل إلزام اللاعب بالعودة 4 مرات للمخزن بسبب سعة 4 خانات فقط، أو فرض أشرطة جوع وعطش تقتله أثناء التحدث مع صديق)، فقد خلطت بين الاحتكاك الذكي والإزعاج الرخيص.
+## 25. Let players arrange and label their shelves
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يضطر اللاعب يومياً إلى تقديم أولوية على أخرى ("أفعل هذا اليوم وأؤجل ذاك لغد") مع بقاء قلبه مطمئناً ومستمتعاً؟
-> **شرط الرفض:** إذا استطاع اللاعب فعل كل شيء كل يوم بلا أي مفاضلة أو تخطيط، أو إذا شعر أنه يصارع واجهة مملة بدل قرارات ممتعة، فمعايرة الاحتكاك فاشلة.
+**Use when:** you are giving players freedom to arrange shelves, labels, or a farm.
 
----
+### 1. Human core
+Someone who arranges their own kitchen, hot spices on the right, calming herbs up top, the dangerous plant in the far corner, can find things without thinking. Give players the same freedom with plants, shelves, or a farm map, plus labels they write themselves, and tidying becomes a tool as well as self-expression. On a stormy night they spot the right jar at a glance, because the system is theirs.
 
-## 25. تنظيم مساحة العمل كذاكرة مكانية شخصية (Player-Curated Workspace Organization)
+### 2. In practice
+- **Free placement on a gentle grid:** let players put pots, bottles, or boxes anywhere on shelves or floor, with a soft snap that prevents ugly overlap without taking over the arrangement.
+- **Custom labels:** offer quick manual tagging (a label color, a small icon, a short name or note the player types), so each player can sort by color, effect, or rarity.
+- **A light mechanical effect:** good organization cuts search and execution time by 30% to 50% through spatial memory alone, or earns an efficiency bonus, such as keeping the most used ingredients near the cauldron to shorten hand travel.
+- **Help for messy players:** add an optional auto-arrange button (by name, color, or category). Manual arrangement stays the main interaction.
 
-### 1. الجوهر البشري
-عندما يرتّب الإنسان مكتبه الحقيقي أو رفوف مطبخه بنفسه — يضع التوابل الحارة على اليمين، والأعشاب المهدئة في الأعلى، والنبتة الخطرة في الزاوية البعيدة — فإنه يبني "خريطة ذاكرة جسدية" تجعل المكان بيته الخاص. منح اللاعب حرية ترتيب نباتاته أو رفوف متجره أو خريطة مزرعته وتسميتها بملصقاته الخاصة يحوّل التنظيم من مجرد زينة بصرية إلى أداة لعب حقيقية وتعبير حميم عن شخصيته. لا توجد متعة تشبه لحظة النظر إلى رفوفك المرتبة بدقة حسب نظامك أنت، فتجد المطلوب بلمحة عين وسط ليلة عاصفة.
+### 3. Dead vs alive
+- **Dead:** a fixed vertical list of 80 text rows you cannot reorder. Every new item makes the others jump, and half your time goes to scrolling a gray table.
+- **Alive:** your seventy plants stand on four wooden shelves in your own order: poisonous on top, blue ones near the lamp, unknown ones on the table. Each pot carries a colored tag you wrote. You reach the right plant in two seconds, like someone who has run the shop for ten years.
 
-### 2. التنفيذ العملي
-- **حرية التموضع اليدوي مع شبكة لطيفة:** اسمح للاعب بوضع الأصص أو الزجاجات أو الصناديق في أي بقعة على الرفوف أو الأرضية مع التئام لطيف (Soft Snap) يمنع التداخل القبيح دون مصادرة حرية التنسيق الشخصي.
-- **بطاقات وملصقات قابلة للتخصيص:** وفّر نظام وسم يدوي سريع (لون ملصق، رمز صغير، أو كتابة اسم/ملاحظة قصيرة من اللاعب نفسه) لكي يبتكر كل لاعب نظام تصنيف يناسب عقله (حسب اللون، حسب التأثير، أو حسب الندرة).
-- **أثر ميكانيكي خفيف للتنظيم دون تسلّط:** اجعل التنظيم الجيد يختصر وقت البحث والتنفيذ بمقدار **30% إلى 50%** طبيعياً بفضل الذاكرة المكانية، أو يمنح مكافأة كفاءة ذكية (كوضع المكونات الأكثر استخداماً قرب المرجل لتقليل حركة اليد).
-- **مساعد اختياري للفوضويين:** وفّر زر ترتيب تلقائي (حسب الاسم/اللون/الفئة) كخيار مساعد لمن لا يحب الترتيب اليدوي، مع بقاء التخصيص اليدوي هو السطح التفاعلي الأول.
+### 4. In real games
+- *Strange Horticulture*: Bad Viking made arranging shelves, sticking on colored labels, and writing notes on plants part of the play. Players index their own way (by alphabet, color, or danger) and grow attached to the desk. [PC Gamer — Strange Horticulture Dev Story](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/) describes a desk full of books, notes, and letters, and places it near the Papers, Please tradition. In [GameDiscoverCo — Inside Strange Horticulture's Design](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures) its publisher names books, plants, and old maps among its hooks.
+- *Potion Craft* and *Stardew Valley* let players shape their space (recipe book and bottles in one, colored chests and farm sections in the other) in ways that speed up the day and look personal. [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) sees the strength of *Stardew Valley* in making craft part of life and not a standalone mechanic.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قائمة مخزون عمودية ثابتة بـ 80 صفاً نصياً لا يمكنك إعادة ترتيبها، وكلما أضفت غرضاً جديداً تقفز العناصر وتختلط أماكنها، فتقضي نصف وقتك في التمرير والبحث في جدول رمادي بارد.
-- **حيّ ✅ (ذائقة بشرية):** تصطف نباتاتك السبعون فوق أربعة رفوف خشبية دافئة؛ ترتبها أنت بطريقتك — السامة على الرف الأعلى، والزرقاء قرب المصباح، والمجهولة على الطاولة — وتلصق على كل أصيص بطاقة ملونة كتبتها بيدك، فتصل للنبتة المطلوبة في ثانيتين كأنك صاحب المتجر منذ عشر سنوات.
+### 5. In production
+Store each placed item's position in `save_data` (`shelf_id`, `slot_x`, `custom_label`, `tag_color`), and never re-sort a container automatically when something is added or removed. This `Spatial Persistence` is what lets muscle memory form. Support smooth `Drag & Drop` with a clear ghost at the target spot.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Strange Horticulture:** جعلت Bad Viking ترتيب الرفوف الخشبية ولصق البطاقات اليدوية الملونة وتدوين الملاحظات على كل نبتة جزءاً أصيلاً من متعة اللعب؛ حيث ابتكر كل لاعب طريقته الخاصة في الفهرسة (أبجدياً، لونياً، أو حسب خطورة النبتة)، مما صنع ارتباطاً شخصياً مذهلاً بالمكتب. ويصف [PC Gamer — Strange Horticulture Dev Story](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/) مكتبها الممتلئ بالكتب والملاحظات والرسائل، ويضعها قريباً من تقليد Papers, Please، ويذكر ناشرها في [GameDiscoverCo — Inside Strange Horticulture's Design](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures) أن الكتب والنباتات والخرائط القديمة من خطّافاتها.
-- **Potion Craft & Stardew Valley:** يتيح كلاهما تحويل المساحة (ترتيب دفتر الوصفات والزجاجات، أو تخطيط الصناديق الملونة والأقسام الزراعية في المزرعة) إلى تعبير شخصي يسرّع الإيقاع اليومي ويجعل لكل لاعب توقيعه المكاني الفريد. ويرى تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) أن عبقرية Stardew Valley في جعل الحِرفة جزءاً من الحياة لا آلية قائمة بذاتها.
+### 6. Limits
+If space is so tight that each new item means moving 40 others, or manual sorting has no search lens or filters once stock passes 100 pieces, warmth turns into admin work. Leave at least 25% more space than the total items you expect.
 
-### 5. تطبيقها في الإنتاج
-احفظ في ملف الحفظ (`save_data`) إحداثيات كل عنصر موضوع (`shelf_id`, `slot_x`, `custom_label`, `tag_color`) ولا تعِد فرز الحاوية تلقائياً أبداً عند الإضافة أو الحذف! هذا الثبات المكاني (`Spatial Persistence`) هو الأساس التقني لبناء ذاكرة العضلات، مع دعم السحب والإفلات السلس (`Drag & Drop`) وإبراز ظلّ المكان المستهدف بوضوح.
+### 7. Taste test
+> **Ask:** Open two players' saves after 5 hours. Do their shelves or farms look clearly different, each reflecting how its owner thinks?
+>
+> **Reject if:** the workspace looks identical for everyone, or items move by themselves and break the player's memory.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت المساحة ضيقة جداً فتضطر لإعادة ترتيب 40 قطعة كلما حصلت على عنصر جديد، أو إذا فُرض التنظيم يدوياً بلا عدسة بحث ولا فلاتر مساعدة عند تضخم المخزون فوق 100 قطعة، يتحول الدفء إلى إرهاق إداري. امنح مساحة تنفّس إضافية لا تقل عن **25%** فوق إجمالي العناصر المتوقعة.
+## 26. Make upgrades start with a new verb
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو فتحت ملف حفظ لاعبين مختلفين بعد 5 ساعات لعب، هل ستبدو رفوفهما أو مزرعتهما مختلفتين بوضوح وتعكس كل واحدة طريقة تفكير صاحبها؟
-> **شرط الرفض:** إذا بدت مساحة العمل متطابقة تماماً لدى جميع اللاعبين أو كانت العناصر تتبدل أماكنها تلقائياً فتكسر ذاكرة اللاعب، فالمساحة ميتة.
+**Use when:** you are designing the upgrade tree and expansion rewards for a shop or base.
 
----
+### 1. Human core
+Raising axe speed from `1.0` to `1.05`, or prices by `+3%`, surprises nobody. What holds a player in hour fifteen is an upgrade that changes how they play: an anchor that opens a haunted stretch of sea, a kitchen that combines two ingredients, a ritual that rewrites loyalty in the camp. It hands them a small new game just as they get used to the old one.
 
-## 26. ترقيات تفتح آليات جديدة لا أرقاماً صماء (Mechanic-Expanding Upgrade Milestones)
+### 2. In practice
+- **70/30 verbs to numbers:** at least 70% of major upgrades unlock a new action, a new station, or a different behavior. Pure number increases (capacity, speed) are supporting bridges and never the headline reward.
+- **A surprise every 60 to 90 minutes:** schedule a new mechanic or behavior at that pace through the first 12 hours of play.
+- **A visible change in the world:** each major upgrade alters the shop, ship, or tool (a new room built, a steam engine turning, an electric harpoon that glows), so the investment shows outside the stats screen.
+- **Synergy with old systems:** a new upgrade revives an old resource or place. A mill turns cheap fish into premium fertilizer, or a lamp reveals hidden caves in the first area.
 
-### 1. الجوهر البشري
-رفع سرعة الفأس من `1.0` إلى `1.05` أو زيادة السعر بنسبة `+3%` لا يثير في قلب الإنسان أي دهشة؛ إنه مجرد تضخم رقمي يشبه جداول الألعاب الخاملة. ما يُبقي اللاعب مفتوناً في الساعة الخامسة عشرة هو الترقية التي تغيّر **كيف تلعب** لا مجرد **كم تربح**: مرساة تفتح منطقة بحرية مسكونة، أو مطبخ يتيح دمج مكونين لابتكار أطباق هجينة، أو طقس طائفي يغيّر قواعد الولاء داخل المعسكر. كل ترقية عظيمة هي بمثابة "لعبة صغيرة جديدة" تُسلم للاعب في التوقيت الذي بدأ يعتاد فيه اللعبة القديمة.
+### 3. Dead vs alive
+- **Dead:** a 25-node tree that repeats `Walk speed +5%`, `Sell price +4%`, `Bag capacity +1`. By hour ten the player is still in the first minute with bigger numbers.
+- **Alive:** you upgrade the restaurant and get a live fish farm, a new branch, and a chef who cooks extra dishes. At camp you unlock a wedding feast and a purification trial that upend what keeps followers happy. Each stage feels like a new chapter.
 
-### 2. التنفيذ العملي
-- **نسبة 70/30 بين الأفعال والأرقام:** يجب أن تفتح **70%** على الأقل من الترقيات الكبرى في شجرة التطوير فعلاً جديداً، أو محطة تفاعل جديدة، أو سلوكاً مغايراً، بينما تبقى الزيادات الرقمية البحتة (السعة/السرعة) مجرد جسور مساعدة لا جوائز رئيسية.
-- **إيقاع المفاجأة كل 60–90 دقيقة:** وزّع محطات الترقيات المفصلية بحيث يتلقى اللاعب آلية جديدة أو توسعة سلوكية مرة كل **ساعة إلى ساعة ونصف** خلال أول 12 ساعة لعب، فتتجدد الدهشة قبل أن يتسلل التعود.
-- **تبدّل مرئي ومكاني فوري:** كل ترقية رئيسية يجب أن تغيّر شكل المتجر أو السفينة أو الأداة بصرياً في العالم (غرفة جديدة تُبنى، آلة بخارية تدور، أو رمح كهربائي يلمع) حتى يرى اللاعب استثماره بعينيه لا في شاشة الإحصاءات فقط.
-- **تفاعل الترقية مع الأنظمة القديمة (Cross-System Synergy):** صمّم الترقية الجديدة بحيث تعيد إحياء مورد أو مكان قديم (مثلاً مطحنة جديدة تحوّل السمك الرخيص إلى سماد فاخر للمزرعة، أو كشاف ضوئي يكشف كهوفاً مخفية في المنطقة الأولى).
+### 4. In real games
+- *Cult of the Lamb*: doctrines and buildings bring funny, rule-changing rituals and mechanics (fasting, raising the dead, a fertilizer station, a prison for dissenters). Jay Armstrong, design director at Massive Monster, says in [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) that they listed what makes a cult, such as sermons and ritual sacrifices, and made sure to deliver on every item.
+- *Dave the Diver* unlocks a glove for picking up creatures, a net gun that takes fish alive at three-star quality, a suit for hot depths, and seaweed and fish farms that reshape day and night. Its director says in [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) that they expanded the loop with new activities to offset some unavoidable repetition.
+- *Spiritfarer*: ship upgrades that get past ice, rocks, and fog (the Icebreaker, Rock Destroyer, and Mist Cleaner) and new crafting stations open new sea regions, encounters, spirits, and rituals.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شجرة تطوير من 25 عقدة كلها نصوص متكررة: `سرعة المشي +5%`، `سعر البيع +4%`، `سعة الحقيبة +1`، حتى يشعر اللاعب في الساعة العاشرة أنه يلعب نفس الدقيقة الأولى بأرقام أكبر فحسب.
-- **حيّ ✅ (ذائقة بشرية):** ترقّي مطعمك فتُفتح مزرعة أسماك حيّة وفرع جديد وطاهٍ يطبخ أطباقاً إضافية، وتفتح في المعسكر طقس "وليمة الزفاف" و"محكمة التطهير" التي تقلب ديناميكيات رضا الأتباع؛ كل مرحلة تبدو كفصل جديد طازج في اللعبة.
+### 5. In production
+- Before scheduling an upgrade, run the verb test. Does its description start with a new action ("You can now...") or with an increase ("+10% to...")?
+- Build upgrades as isolated behavior modules (`CapabilityFlag` or `StationNode`) added to the scene on purchase, with a short visual celebration (3 seconds) that introduces the mechanic at once.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Cult of the Lamb:** تمنح شجرة العقائد والمباني في المعسكر طقوساً وآليات سلوكية طريفة ومغيّرة للعب (مثل طقس الصيام، إحياء الموتى، محطة التخصيب، وسجن المتمردين) بدل الاكتفاء بأرقام إيمان جافة. ويقول Jay Armstrong، مخرج التصميم في Massive Monster، في [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) إنهم كتبوا قائمة بما يصنع الطائفة، كالخطب والتضحيات الطقسية، وحرصوا على الوفاء بكل بند.
-- **Dave the Diver:** لا تقتصر ترقيات العتاد والمطعم على أرقام ضرر؛ بل تفتح القفاز لالتقاط الكائنات، وبندقية الشباك للقبض على الأسماك حية بجودة ثلاث نجوم، وبذلة الأعماق الحارة، ومزارع الطحالب والسمك التي تعيد تشكيل إيقاع النهار والليل. ويقول مخرجها في [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) إنهم وسّعوا الحلقة بأنشطة جديدة لتعويض قدر من التكرار لا مفرّ منه.
-- **Spiritfarer:** كل تطوير للسفينة (كاسحة الجليد، كاشف الصخور، ومصباح الضباب) ومحطات الحِرفة الجديدة يفتح أحياءً بحرية جديدة ولقاءات وأرواحاً وطقوساً إضافية فوق السفينة.
+### 6. Limits
+Five new mechanics in half an hour drown the player. Give each one 30 to 45 minutes to be enjoyed before unlocking the next.
 
-### 5. تطبيقها في الإنتاج
-قبل إدراج أي ترقية في جدول الإنتاج، اختبرها بـ "قاعدة الفعل" (Verb Test): هل تبدأ وصف الترقية بفعل جديد ("تتيح لك الآن...") أم بكلمة زيادة ("+10% لـ...")؟ ونفّذ الترقيات كوحدات سلوكية معزولة (`CapabilityFlag` أو `StationNode`) تُضاف للمشهد عند شرائها مع احتفال بصري قصير (3 ثوانٍ) يقدّم الآلية الجديدة للاعب فوراً.
+### 7. Taste test
+> **Ask:** Compare hour eight with hour one. Is the player taking new actions and decisions, or doing the same thing with multiplied numbers?
+>
+> **Reject if:** most upgrades are bare percentages that change neither the player's behavior nor the look of their place.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا ألقيت على اللاعب خمس آليات جديدة في نصف ساعة واحدة فسيغرق في التعقيد ويشعر بالإرهاق المعرفي؛ فالتدرّج وإتاحة **30–45 دقيقة** لتذوّق كل آلية جديدة قبل فتح التالية شرط أساسي لبقاء اللعبة دافئة وسهلة الهضم.
+## 27. Make players listen before they pour
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو قارنت أسلوب لعب اللاعب في الساعة الثامنة بأسلوب لعبه في الساعة الأولى، هل سيمارس أفعالاً وقرارات جديدة حقيقية أم يفعل نفس الشيء بأرقام مضاعفة؟
-> **شرط الرفض:** إذا كانت أغلب الترقيات مجرد نسب مئوية صماء لا تغيّر سلوك اللاعب أو شكل مكانه، فشجرة التطوير ميتة.
+**Use when:** you are making listening and customer details a condition of good service.
 
----
+### 1. Human core
+Hospitality games feel human when a customer mentions a tiring day, or hints at an old longing, and the player stops to listen before reaching for the tools. Listen, deduce, serve on purpose. The reward is a customer who looks up from the cup and asks how you knew.
 
-## 27. دورة الملاحظة قبل التنفيذ في خدمة الزبون (Observation-Before-Execution Customer Loop)
+### 2. In practice
+- **From explicit orders to hints:** the first 3 to 5 customers order plainly to teach the rules. Then raise implied requests gradually to 40% to 60% ("Something to get the rain out of my bones. No caffeine, I haven't slept in two days.").
+- **Cues in three channels:** a passing word in dialogue, a visual detail (a wet coat, tired eyes, a small wound), and a memory of an earlier visit ("My usual, from last week").
+- **A conversation log:** one button shows the customer's last 5 lines while the player stands at the prep station. Reward understanding, not word-for-word memory.
+- **Reward the exact reading:** meeting the implied need opens a rare personal line, changes the customer's expression, or multiplies closeness. A literal, surface answer still passes, but the warmer moment is missed.
 
-### 1. الجوهر البشري
-أعمق شعور بالانتماء في ألعاب الضيافة يولد حين ينطق الزبون جملة عابرة عن يومه المرهق — أو يلمّح بارتباك إلى حنين قديم أو ألم خفي — فتتوقف لحظة لتصغي حقاً قبل أن تمتد يدك للأدوات. هذه الدورة البسيطة (**إصغاء -> استنتاج -> خدمة مقصودة**) تحوّل اللاعب من نادلٍ آلي ينفّذ بطاقات طلب مرسومة فوق الرؤوس إلى مضيفٍ إنساني يقرأ ما بين السطور. وحين يرتشف الزبون الكوب وتتسع عيناه دهشةً قائلاً: "كيف عرفت أن هذا بالضبط ما أحتاجه الليلة؟"، تتفجّر شرارة سحر لا تقدر عليها أي مكافأة ذهبية.
+### 3. Dead vs alive
+- **Dead:** a huge icon bubble over the customer's head reads `[2x coffee + 1x milk]`. The player presses the same three buttons, hits "Skip dialogue," and earns 20 coins without reading a word.
+- **Alive:** a tired vampire sits down after a fight with his father. "The house used to smell of honey and cinnamon," he says. "Before I left." He names no drink. You make him tea with cinnamon, honey, and ginger. He goes quiet, his eyes fill, and he starts telling you what he has told no one else.
 
-### 2. التنفيذ العملي
-- **التدرج من الطلب الصريح إلى التلميح الإنساني:** في أول **3 إلى 5 زبائن**، قدم طلبات واضحة لتعليم القواعد؛ ثم ارفع نسبة "الطلبات الضمنية والتلميحية" تدريجياً إلى **40%–60%** (مثل: "أعطني شيئاً يدفئ العظام من المطر وبلا كافيين، لم أنم منذ يومين").
-- **ترابط الكلام والسلوك والهيئة (Multi-Cue Observation):** ازرع القرائن في ثلاث قنوات صغيرة: **كلمة عابرة في الحوار**، **تفصيل بصري في الزبون** (معطف مبلل، هالات تعب، جرح خفيف)، و**تذكّر جلسة سابقة** ("مشروبي المعتاد من الأسبوع الماضي").
-- **مرجع حواري سهل الاسترجاع (Conversation Log):** أتح بضغطة زر واحدة مراجعة آخر 5 أسطر قالها الزبون أثناء الوقوف أمام محطة التحضير حتى نكافئ الفهم والملاحظة لا اختبار الذاكرة الحرفية المزعج.
-- **مكافأة الفهم الدقيق:** اجعل تلبية "الحاجة الضمنية" تفتح سطر حوار شخصياً نادراً أو تغيّر تعبير الوجه وتضاعف تقارب العلاقة، بينما يمرّ التنفيذ الحرفي السطحي بشكل طبيعي لكنه يترك فرصة الدفء العميق تفوتك.
+### 4. In real games
+- *Coffee Talk*: in many key moments the character describes a mood, an illness, or a longing and never names the drink. The barista has to match words to ingredient properties (warmth, sweetness, coolness) to earn trust. The team says in [Game Developer — Cozy Therapeutic Coffee Talk](https://www.gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-) that they wanted players to enjoy the preparation itself, and not hand over the drink and move on.
+- *VA-11 Hall-A* asks for close attention to earlier conversations, some customers' usual drinks, and their changing state of mind. Misreading a hint changes the whole night ([Game Notes: VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b)).
+- *Potion Craft* customers tell their problems as funny little stories, such as wilting crops or a castle to sneak into, and you deduce the effect they need. [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) advises presenting craft from a character's point of view and inside a story.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يدخل الزبون وفوق رأسه فقاعة أيقونة ضخمة مرسوم فيها `[2× قهوة + 1× حليب]`؛ لا يقرأ اللاعب حرفاً واحداً مما يقوله الزبون، بل يضغط نفس الثلاث أزرار آلياً ثم يضغط "تخطي الحوار" ليربح 20 عملة.
-- **حيّ ✅ (ذائقة بشرية):** يجلس مصاص دماء مرهق بعد خلاف مع والده ويهمس بأنه يشتاق لطعم "الأيام الدافئة بالعسل والقرفة قبل أن يترك البيت" دون أن يذكر اسم المشروب؛ فتتأمل مكوناتك وتمزج له شاياً بالقرفة والعسل والزنجبيل، فيصمت لحظة ويدمع بهدوء ويبدأ ببوح لم يكن ليقوله لغيرك.
+### 5. In production
+Give `CustomerOrder` two descriptions: `surface_prompt` (what the customer says in natural language) and `accepted_tag_rules` (a set of accepted tags such as `warm + sweet + no_caffeine`). Do not match one strict `recipe_id`. A different recipe with the same traits then still counts. Keep a `History/Log` button always visible on the prep table.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Coffee Talk:** كثير من أهم لحظات اللعبة لا تذكر فيها الشخصية اسم المشروب المطلوب، بل تصف مزاجها أو مرضها أو حنينها، فيضطر الباريستا للإصغاء الحقيقي ومطابقة الكلمات مع خصائص المكونات (دفء، حلاوة، برودة) لكسب ثقتها. ويقول فريق Coffee Talk في [Game Developer — Cozy Therapeutic Coffee Talk](https://www.gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-) إنهم أرادوا للاعب أن يستمتع بعملية التحضير نفسها، لا أن يقدّم المشروب ويمضي.
-- **VA-11 Hall-A:** يتطلب خلط المشروبات انتباهاً دقيقاً لتفاصيل الحوارات السابقة و"المشروب المعتاد" لبعض الزبائن وحالتهم النفسية المتغيرة، لأن الخطأ في قراءة ما يلمّحون إليه يغيّر مسار الليلة بالكامل ([Game Notes: VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b)).
-- **Potion Craft:** يروي الزبائن مشكلاتهم بصيغ قصصية طريفة ("محاصيلي تذبل" أو "أريد أن أتسلل لقلعة") بدلاً من طلب اسم الجرعة مباشرة، فتستنتج التأثير المناسب من حديثهم. وينصح تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) بأن تُقدَّم الصنعة من منظور شخصية وداخل سياق قصة.
+### 6. Limits
+If hints are cultural riddles only the writer understands, or one honest mistake ends a character's path, players will open a wiki. Keep key words sensory and the logic ordinary.
 
-### 5. تطبيقها في الإنتاج
-أدرِج في بنية `CustomerOrder` نوعين للوصف: `surface_prompt` (ما يقوله الزبون بلغة طبيعية حيّة) و`accepted_tag_rules` (مجموعة وسوم مقبولة مثل `warm + sweet + no_caffeine`) بدلاً من مطابقة `recipe_id` واحد صارم؛ هكذا يُكافأ الإبداع والملاحظة الصادقة حتى لو حقّق اللاعب حاجة الزبون بوصفة مختلفة تحمل نفس الصفات. وأضف زر `History/Log` ظاهراً دائماً على طاولة التحضير.
+### 7. Taste test
+> **Ask:** Does a player who skips dialogue and reads only icons lose the pleasure of mastery and the deepest reactions?
+>
+> **Reject if:** the player can fulfill 100% of orders perfectly without reading one sentence customers say.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت التلميحات عبارة عن فوازير ثقافية غامضة لا يفهمها إلا الكاتب نفسه، أو إذا عوقب اللاعب بإنهاء المسار على خطأ واحد غير مقصود، فستتحول متعة الإصغاء إلى فتح مواقع الحلول الجاهزة (Wiki-Play). اجعل الكلمات المفتاحية واضحة حسياً وبمنطق بشري بديهي.
+## 28. Spend profits on rebuilding the town
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يفقد اللاعب متعة الإتقان وأعمق ردود الأفعال إذا ضغط "تخطي الحوار" ونظر للأيقونات فقط؟
-> **شرط الرفض:** إذا استطاع اللاعب تنفيذ 100% من طلبات الزبائن بنجاح تام دون قراءة جملة واحدة مما يقولونه، فدورة الملاحظة غائبة وميتة.
+**Use when:** you are turning money and resources into visible restoration that changes the world.
 
----
+### 1. Human core
+A growing gold number loses its shine after hour six. Players get attached to the mark they leave on the place they live in. When shop profit repairs a broken bridge, fills an abandoned square with lanterns and merchants, and turns a cracked house into a noisy community center, they feel they brought a community back.
 
-## 28. ترجمة الأرباح إلى إحياء ملموس للبلدة (Tangible World-Restoration Feedback)
+### 2. In practice
+- **Three or four visual states:** give every major landmark at least three clear stages (abandoned, under restoration, alive and lit), so the player sees the difference walking past each morning.
+- **People come with the repair:** every restored building brings a social change and a mechanical one. A new merchant opens, a shortcut or bus line returns, and 2 to 3 characters change their schedules to visit the place and talk about it.
+- **Small first, grand later:** deliver the first restoration within the first 60 to 90 minutes (a small bridge, the square's sign), then build toward a garden, a night market, and a community hall.
+- **A short group celebration:** give each restored landmark a 15 to 30 second scene that clears the rubble and lights the lamps. Grateful comments follow the next morning.
 
-### 1. الجوهر البشري
-الأرقام الذهبية المتضخمة في زاوية الشاشة تفقد بريقها بعد الساعة السادسة، لأن الإنسان لا يقع في حب رصيد بنكي رقمي؛ بل يقع في حب **الأثر الذي تركته يداه في المكان الذي يعيش فيه**. حين تتحول أرباح متجرك ومواردك إلى جسر مكسور يُرمَّم، وساحة قرية مهجورة تمتليء بالفوانيس والتجار الجدد، وبيت متصدع يصبح مركزاً مجتمعياً ينبض بالضحك، يشعر اللاعب أنه لم يجمع مالاً بل **أعاد الحياة لمجتمع كامل**. هذا التحول المرئي اليومي هو أقوى وقود عاطفي يدفعك للعب ثلاثين ساعة متواصلة بشعور فخر حقيقي.
+### 3. Dead vs alive
+- **Dead:** you earn 200,000 gold and spend it on upgrades inside a dry menu. The streets, buildings, and residents stay in the same abandoned state, with the same lines, from the first minute to the credits.
+- **Alive:** you start in the nearly empty village of Rynoka and put shop profits into bringing in the blacksmith and the potion maker and widening the square. Silent ruins become a market packed with buyers, lanterns, and banners, and you overhear villagers bragging about their town.
 
-### 2. التنفيذ العملي
-- **مراحل ترميم بصرية صريحة (3–4 Visual States):** صمّم كل معلم رئيسي في البلدة أو السفينة بثلاث مراحل مرئية واضحة على الأقل (**مهجور/متداعٍ -> قيد الترميم -> حيّ ومضيء ومأهول**)، ليشهد اللاعب الفارق الصارخ وهو يمرّ أمامه كل صباح.
-- **ربط الترميم بحضور بشري جديد:** كل مبنى أو مرفق يُصلحه اللاعب بماله أو بحزمه يجب أن يجلب **تغيراً اجتماعياً وميكانيكياً مزدوجاً**: تاجر جديد يفتح بابه، طريق مختصر أو حافلة تعود للعمل، وتغيّر في جداول 2–3 شخصيات يبدؤون بزيارة المكان المُرمَّم والحديث عنه.
-- **تصاعد المعالم من الصغير إلى المهيب:** ابدأ بأول ترميم ملموس في **أول 60 إلى 90 دقيقة** (إصلاح جسر صغير أو لافتة ساحة) ليتذوق اللاعب لذة الأثر مبكراً، ثم تدرّج نحو معالم كبرى (حديقة، سوق ليلي، دار مجتمع) على مدار الرحلة.
-- **احتفال جماعي قصير عند الإنجاز:** امنح كل معلم مُرمَّم مشهداً قصيراً (**15–30 ثانية**) يزيل الركام ويضيء المصابيح وتُسمع فيه تعليقات السكان الممتنّة في صباح اليوم التالي.
+### 4. In real games
+- *Moonlighter* feeds Will's profit into an investment board for Rynoka that opens craftspeople's shops and grows the local economy, tying your success to the town's.
+- *Stardew Valley*: completing the Community Center bundles restores the bus, bridge, greenhouse, and minecarts, and turns a building full of weeds into a place where characters gather. The farm economy gains a human purpose. In [Game Developer — Road to the IGF: Stardew Valley](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) Barone advises developers to be themselves and not chase trends, as long as it is sincere.
+- *Spiritfarer*: your resources turn an empty ship into a floating village of homes, orchards, and lit kitchens that reflect the taste of each spirit you hosted.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تجني 200,000 قطعة ذهبية وتشتري بها ترقيات داخل قائمة رقمية جافة بينما تظل شوارع البلدة ومبانيها وسكانها متجمدين بنفس الشكل المهجور وبنفس الجمل من الدقيقة الأولى حتى التتر.
-- **حيّ ✅ (ذائقة بشرية):** تبدأ في قرية Rynoka الشبه خالية فتستثمر أرباح متجرك في استدعاء الحدّاد وصانع الجرع وتوسيع الساحة، فتتغير القرية أمام عينيك من أطلال صامتة إلى سوق مزدحم بالمشترين والفوانيس والرايات المتمايلة وتسمع أهل القرية يتباهون بانتعاش بلدتهم.
+### 5. In production
+Keep `WorldRestorationState` as a dictionary (`restored_landmarks`) that stores each landmark's stage and is watched by `LandmarkNode`s in the town scenes. Each landmark holds a `RuinedVisuals` branch, a `RestoredVisuals` branch (with lighting, particles, and `NPCWaypoint` standing points), and one in between for the work in progress. Changing one value then updates the look, the lighting, residents' walking routes, and their morning dialogue at low cost.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Moonlighter:** يصبّ ربح متجر ويل مباشرة في لوحة استثمارات قرية Rynoka لإعادة افتتاح متاجر الحرفيين وتوسيع الاقتصاد المحلي، ما يخلق رابطاً عاطفياً ومادياً ملموساً بين نجاحك التجاري وازدهار بلدتك.
-- **Stardew Valley:** ترميم حزم "مركز المجتمع" (Community Center) يعيد الحافلة والجسر والدفيئة وعربات المنجم ويحوّل المبنى المهجور المليء بالأعشاب إلى قلب حيّ تتجمع فيه الشخصيات، وهو المحور الذي يمنح الاقتصاد الزراعي غايته الإنسانية الكبرى. وينصح بارون المطوّرين في [Game Developer — Road to the IGF: Stardew Valley](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) بأن يكونوا أنفسهم ولا يطاردوا الصيحات، على أن يكون ذلك صادقاً.
-- **Spiritfarer:** تتحول السفينة الفارغة تدريجياً عبر مواردك إلى قرية عائمة نابضة ببيوت الأرواح وبساتينها ومطابخها المضيئة التي تعكس ذوق كل روح استضفتها.
+### 6. Limits
+If restoration costs are absurd (15 hours of grinding for one bridge), excitement becomes frustration. If the town changes but nobody mentions it or alters their routine, nobody feels it.
 
-### 5. تطبيقها في الإنتاج
-أدرِج `WorldRestorationState` كقاموس أعلام (`restored_landmarks`) تراقبه عُقد `LandmarkNode` في مشاهد البلدة؛ كل معلم يحمل فرعين (`RuinedVisuals` و`RestoredVisuals` مع إضاءة وجسيمات ونقاط وقوف `NPCWaypoint`). بهذه الطريقة، يغيّر تبديل علم واحد شكل البيئة وإضاءتها ومسار مشي السكان وحواراتهم الصباحية بكلفة إنتاجية منخفضة وأثر عاطفي هائل.
+### 7. Taste test
+> **Ask:** Put a screenshot of the town center from hour one beside one from hour ten. Can anyone see at once that the player's work made this place recover?
+>
+> **Reject if:** the village stays visually and socially fixed while money piles up as an isolated number in the corner.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت تكلفة الترميم مضخّمة بشكل تعجيزي (Grind خبيث يتطلب 15 ساعة تكرار لجسر واحد)، يتحول الحماس إلى إحباط. كما أن تغيير شكل البلدة دون أن تتفاعل الشخصيات بالكلام أو بتعديل روتينها يجعل الترميم مجرد تغيير ديكور بارد لا يشعر به أحد.
+## 29. Discover by hand, then recall in one click
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو قارنت لقطة شاشة لمركز البلدة في الساعة الأولى بلقطة في الساعة العاشرة، هل سيرى أي مشاهد فوراً أن العالم تعافى وازدهر بفضل يدَي اللاعب؟
-> **شرط الرفض:** إذا بقيت القرية أو المكان ثابتاً بصرياً واجتماعياً بينما تتراكم الأموال كأرقام معزولة في الزاوية، فالتغذية الراجعة العالمية ميتة.
+**Use when:** you are balancing the fun of hand invention with convenient repetition later.
 
----
+### 1. Human core
+In the first hour, people love free discovery: what happens if this blue flower meets the fire mushroom, or honey goes into mint green tea? By the twentieth time, repeating the same manual steps kills that pleasure. So let players invent by hand first and write it down second. The recipe goes into their own book, under their own name and color, one click away.
 
-## 29. الجمع بين التجريب الحر وحفظ الوصفات السريعة (Freeform Experimentation to Saved Presets)
+### 2. In practice
+- **Honest discovery first:** start the recipe book nearly empty, with only 2 to 3 foundation recipes. A recipe joins the book only when the player invents or finds it by hand.
+- **One-click recall:** once a mix succeeds, let the player save it free or for a small cost. Recalling it takes one press while ingredients last, and cuts a craft from about 20 seconds to two.
+- **Personal touches:** let the player change the bottle shape, cup icon, name, and label color, so the page becomes their own craft manuscript.
+- **Room to optimize:** reward a return to manual work with a better version of a saved recipe (20% to 40% fewer ingredients, or higher quality), so experimenting still pays late in the game.
 
-### 1. الجوهر البشري
-في أول ساعة، يغرم الإنسان بمتعة الاكتشاف الحرّ: ماذا يحدث لو طحنتُ هذه الزهرة الزرقاء مع الفطر الناري؟ وماذا لو أضفت العسل إلى الشاي الأخضر مع النعناع؟ لكن بعد أن تبتكر خلطة بارعة بنفسك وتحتاج لصنعها للمرة العشرين، فإن إجبارك على إعادة نفس الـ 15 خطوة يدوياً يقتل متعة الاكتشاف ويحولها لعمل روتيني ممل. الجسر العبقري هنا هو **التجريب أولاً، ثم التدوين ثانياً**: تذوّق نشوة الاختراع بيدك في المرة الأولى، ثم احفظه في دفتر وصفاتك الخاص بتصميمك ولونك واسمك، لتستدعيه لاحقاً بنقرة واحدة كلما تكرر الطلب.
+### 3. Dead vs alive
+- **Dead:** all 60 recipes are unlocked from the start, and play becomes blind clicking. Or saving is refused completely, and you crush 6 herbs and stir for 40 seconds every time an ordinary customer wants a simple healing potion.
+- **Alive:** you spend two minutes on the alchemy map finding the shortest path to a flying potion, then write it into your book with an ornate blue bottle. In the following days you make it with one touch, and your hands are free to invent potions with three effects.
 
-### 2. التنفيذ العملي
-- **مرحلة "الاكتشاف الصادق" أولاً:** لا تملأ دفتر الوصفات مسبقاً من الدقيقة الأولى؛ اجعل الدفتر يبدأ شبه فارغ (**2–3 وصفات تأسيسية فقط**)، بحيث تُضاف كل وصفة جديدة إلى صفحاته فقط لحظة أن يبتكرها اللاعب أو يكتشفها بيديه فعلياً.
-- **تحويل الابتكار إلى اختصار فوري (1-Click Brew/Recall):** بعد نجاح اللاعب في صياغة خلطة جيدة يدوياً، أتح له حفظها في دفتر الوصفات بتكلفة بسيطة أو مجاناً؛ وعند استدعائها لاحقاً تُحضَّر بضغطة واحدة طالما توفرت مكوناتها، مختصرةً وقت التحضير من **30 ثانية إلى ثانيتين**.
-- **تخصيص شخصي للوصفة المحفوظة:** اسمح للاعب بتغيير شكل الزجاجة أو أيقونة الكوب أو اسم الخلطة ولون ملصقها في الدفتر، فتتحول صفحته إلى "مخطوطة أستاذ حِرفة" يعتزّ بها ويطوّرها باستمرار لتحسين كفاءة المكونات.
-- **مسار تحسين دائم (Recipe Optimization):** شجّع اللاعب على العودة للتجريب اليدوي لاحقاً عبر استبدال الوصفة المحفوظة بنسخة أكثر كفاءة (تستهلك مكونات أقل بنسبة **20%–40%** أو جودة أعلى)، فيظل التجريب اليدوي مجزياً حتى في الساعات المتأخرة.
+### 4. In real games
+- *Potion Craft* balances manual experiments on the alchemy map with a recipe book that stores your exact path and its ingredient cost. Repeat potions take one press, and there is a constant temptation to go back and use fewer herbs. [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) describes its recipe discovery as a hybrid: tracing ingredient paths on the liquid map is discovery and experiment together.
+- *Coffee Talk* lets you combine three ingredients freely to find secret, unlisted drinks. When a special drink succeeds, it is recorded automatically in the phone's recipe app for later nights ([Brewing a Meaningful Experience in Coffee Talk](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b)).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** إما لعبة تفتح لك كل الـ 60 وصفة جاهزة منذ البداية فتتحول إلى نقر ميكانيكي أعمى بلا فضول، أو لعبة ترفض حفظ الوصفات نهائياً فتجبرك على سحق 6 أعشاب وتقليب المرجل يدوياً لمدة 40 ثانية كلما طلب زبون عادي جرعة شفاء بسيطة.
-- **حيّ ✅ (ذائقة بشرية):** تمضي دقيقتين في التجريب الممتع على خريطة الكيمياء لتعثر على أقصر مسار لجرعة "الطيران" فتدوّنها فوراً في دفتر وصفاتك بزجاجة زرقاء مزخرفة؛ وفي الأيام التالية تصنعها بلمسة واحدة لتتفرغ لاختراع جرعات معقدة من ثلاث صفات بيديك.
+### 5. In production
+Record every successful craft in a `SavedRecipePreset` holding only `ingredients_list`, `steps_hash`, `output_item`, and `custom_icon`. For quick brewing, check that the ingredients are in `Inventory`, deduct them, and play a fast animation with a short sound (1 second). It keeps some physical feel without repeating the manual steps.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Potion Craft:** توازن ببراعة نادرة بين التجريب اليدوي الخالص على خريطة الخيمياء وبين "كتاب الوصفات" الذي يحفظ مسارك الدقيق مع تكلفة المكونات، فيتيح لك صناعة الجرعات المتكررة بضغطة واحدة لاحقاً، مع إغراء دائم بالعودة يدوياً لتحسين الوصفة وتقليل الأعشاب المستهلكة. ويصف تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) اكتشاف الوصفات في Potion Craft بأنه هجين: تتبّع مسار المكوّنات على خريطة السائل اكتشاف وتجريب معاً.
-- **Coffee Talk:** تدفعك أولاً لاستكشاف تراكيب المكونات الثلاثة بحرية تامة لاكتشاف مشروبات سرية غير مكتوبة، وبمجرد نجاحك في تحضير مشروب خاص يُسجّل تلقائياً في تطبيق وصفات الهاتف المدمج ليعود إليه الباريستا بسهولة في الليالي القادمة ([Brewing a Meaningful Experience in Coffee Talk](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b)).
+### 6. Limits
+Quick saving for everything from minute five, before the hands have had their fill of the craft, reduces the game to dead click menus. A book with very few pages, or prices that stop players saving common recipes, chokes the rhythm with repetition.
 
-### 5. تطبيقها في الإنتاج
-سجّل كل محاولة تصنيع ناجحة في كائن `SavedRecipePreset` يحتوي فقط على `ingredients_list` و`steps_hash` و`output_item` و`custom_icon`؛ وعند تفعيل "التحضير السريع" تحقّق من توفر المكونات في `Inventory` وخصمها مع حركة بصرية سريعة وصوت مختصر (1 ثانية) يحافظ على الإحساس الملموس دون إعادة الخطوات اليدوية كلها.
+### 7. Taste test
+> **Ask:** Did the player first feel the thrill of finding the mix by hand, then the comfort of recalling it with a quick press when the order came back?
+>
+> **Reject if:** the player can use ready-made lists from the start without experimenting, or must repeat the same manual steps 30 times for a routine item.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا منحت اللاعب حفظ الوصفات السريع منذ الدقيقة الخامسة لكل شيء قبل أن تتشبع يداه بإحساس الحِرفة اللمسية، فسيختصر اللعبة كلها إلى قوائم نقر ميتة. وإذا قيّدت صفحات الدفتر بعدد ضئيل جداً وبسعر باهظ يمنع حفظ الوصفات الشائعة، سيختنق الإيقاع بالتكرار الممل.
+## 30. Promise an ending and deliver it
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل اختبر اللاعب نشوة اكتشاف الخلطة وتجربتها بيديه أولاً، ثم شعر بالراحة والاحتراف حين استدعاها بضغطة سريعة عند تكرار الطلب في المرات اللاحقة؟
-> **شرط الرفض:** إذا استطاع اللاعب اللعب بالقوائم الجاهزة منذ البداية بلا تجريب، أو إذا أُجبر على تكرار نفس الخطوات اليدوية الرتيبة 30 مرة لسلعة مكررة، فالمعادلة مكسورة.
+**Use when:** you are designing the end of the journey, its emotional peak, and what follows the credits.
 
----
+### 1. Human core
+Players remember stories that know when to peak and close. A game stretched forever is left out of boredom. A clear horizon (the summit, the last spirit's farewell, the final debt payment) gives the journey a moment where skills and relationships meet.
 
-## 30. أفق ذروة محترمة بدل الحلب اللانهائي (Satisfying Narrative-Mechanical Climax Horizon)
+### 2. In practice
+- **State the horizon in hour one:** give a clear, human goal that is easy to picture (reach the mountaintop to get a signal, escort spirits to the gate, revive the village and pay the debt in 5 weeks).
+- **A double climax:** design the last hour so the peak of play (all your skills and tools, or your finest recipes) meets the peak of story (a revelation, the return of people you helped, or a quiet farewell that changes music and light).
+- **A ritual close:** never drop the credits right after the last number. Give 5 to 10 minutes of denouement: a quiet scene showing how the player's choices affected people, a farewell walk, or a closing melody that deepens the main theme.
+- **A respectful post-game:** after the credits, let the player return freely to collecting, farming, and side relationships. Never lock the real ending behind 100% completion.
 
-### 1. الجوهر البشري
-القصص التي تحفر نفسها في الروح البشرية هي القصص التي تعرف متى تبلغ ذروتها وتنحني باحترام؛ أما الألعاب التي تمدّ عمرها قسراً إلى الأبد فتتلاشى من قلبك لأنك تتركها أخيراً بدافع الملل لا بدافع الامتلاء. أفق الذروة المحترم يمنح رحلتك — سواء كانت صعود قمة جبل، أو وداع آخر روح، أو سداد آخر قسط من الدين وتتويج متجرك — لحظة اكتمال عاطفية وميكانيكية تتقاطع فيها كل مهاراتك وعلاقاتك. وحين تمرّ شارة النهاية ودمعة خفيفة أو ابتسامة امتنان على وجهك، يمكنك العودة للعالم المفتوح لاحقاً لا لأنك عالق فيه، بل لأنك تحب زيارته.
+### 3. Dead vs alive
+- **Dead:** the sim keeps asking "Collect 500 wood for the next expansion," forever, with no climax and no closing event. One day the player just stops, and remembers no single moment.
+- **Alive:** after hours of climbing and chance meetings you reach snow-covered Hawk Peak and have the phone call you have been quietly worrying about all day. You look down over the island while warm music plays, then head back lighter.
 
-### 2. التنفيذ العملي
-- **إعلان الأفق منذ الساعة الأولى (Clear Horizon Promise):** ضع أمام اللاعب منذ البداية غايةً واضحة وبشرية يسهل تخيّلها ("الوصول إلى قمة الجبل لالتقاط الإشارة"، "مرافقة الأرواح إلى البوابة"، "إحياء القرية وسداد الدين خلال 5 أسابيع") حتى يكتسب كل يوم معنىً وتوجهاً.
-- **ذروة مزدوجة (Mechanical + Emotional Convergence):** صمّم الساعة الأخيرة بحيث تجمع ذروة اللعب (استخدام كل مهاراتك وأدواتك أو أرقى وصفاتك) مع ذروة القصة (مكاشفة عاطفية، عودة الشخصيات التي ساعدتها، أو وداع هادئ يغيّر الموسيقى والإضاءة).
-- **إغلاق طقسي لا انقطاع مفاجئ:** لا ترمِ شارة النهاية فجأة بعد آخر رقم! امنح اللاعب **5 إلى 10 دقائق من الإغلاق التأملي (Denouement)** — مشهد هادئ يرى فيه أثر اختياراته على الناس، أو جولة وداع، أو لحن ختامي يستعيد التيمة الرئيسية بنغمة أعمق.
-- **عالم مفتوح اختياري بعد التتر (Respectful Post-Game):** بعد شارة النهاية، أتح للاعب العودة بحرية لإكمال التجميعات والزراعة والعلاقات الجانبية كـ "حياة هانئة بعد الانتصار"، دون حجب النهاية الحقيقية خلف 100% من الإنجازات المملة.
+### 4. In real games
+- *A Short Hike* sets a simple horizon from the first minute (reach the top to make a phone call) and builds the island toward a quiet climax that makes a 2 to 4 hour trip stay in memory. In [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) its designer says he made sure the word "short" stood out in the title, so players would not expect something bigger and leave disappointed.
+- *Spiritfarer* replaces endless accumulation with preparing spirits to leave through the Everdoor, until Stella reaches her own farewell. Players can still return to unfinished tasks. Its creative director says on [Origin Story](https://www.originstory.show/episodes/nick-guerin) that the game was designed to let players experience caring for the dying, and in [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that the Everdoor was meant to be a place of serenity and awe.
+- *Recettear: An Item Shop's Tale* sets rising debt payments over five weeks toward a final settlement, then opens an endless free mode for anyone who wants to keep the shop running.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة محاكاة تظل تطلب منك "اجمع 500 خشب للتوسعة التالية" إلى ما لا نهاية بلا ذروة درامية ولا حدث ختامي، حتى يتسرب الضجر تدريجياً فتغلقها يوماً ما دون أن تنوي العودة ولا تتذكر منها لحظة واحدة مؤثرة.
-- **حيّ ✅ (ذائقة بشرية):** بعد ساعات من التسلق واللقاءات العابرة، تبلغ قمة Hawk Peak المغطاة بالثلج فتلتقط هاتفك وتجري المكالمة التي كانت وراء قلقك الصامت طوال الرحلة، ثم تنظر إلى الجزيرة كلها من الأعلى وسط موسيقى دافئة وتنحدر عائداً بقلب خفيف وممتلئ.
+### 5. In production
+- Make `ClimaxController` a specific state triggered by the main condition (`main_arc_complete == true`), after a gentle prompt: "Ready to begin the final moment? You can come back later."
+- Save a `pre_climax_bookmark` automatically, or set `post_game_mode = true` after the credits, with warm celebratory dialogue.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **A Short Hike:** وضعت أفقاً بسيطاً وصادقاً منذ الدقيقة الأولى (الوصول إلى القمة لإجراء مكالمة هاتفية)، وبنت كل استكشاف الجزيرة نحو ذروة عاطفية هادئة ومفاجئة في بساطتها جعلت رحلة 2–4 ساعات تظل في الذاكرة. وفي [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) أنه حرص على إبراز كلمة «short» في العنوان كي لا ينتظر اللاعب شيئاً أكبر فيخرج خائباً.
-- **Spiritfarer:** قلبت منطق "التراكم الأبدي" في ألعاب الإدارة رأساً على عقب؛ فالغاية العليا هي تهيئة الأرواح للرحيل نحو بوابة Everdoor حتى تصل ستيلا نفسها في الختام إلى لحظة تسليم الراية والوداع المهيب، مع إبقاء إمكانية العودة لإكمال المهام المتبقية لمن يشاء. ويقول مخرجها الإبداعي في [Origin Story](https://www.originstory.show/episodes/nick-guerin) إن اللعبة صُممت ليختبر اللاعب العناية بمن يحتضرون، وفي [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن Everdoor أُريد لها أن تكون مكان سكينة ومهابة.
-- **Recettear: An Item Shop's Tale:** تحدد أفقاً واضحاً بسداد أقساط الدين المتصاعدة عبر خمسة أسابيع نحو تسوية نهائية مرضية، وبعد سداد الدين وبلوغ الختام تفتح طور اللعب الحر اللانهائي لمن يريد مواصلة إدارة المتجر بلا ضغط.
+### 6. Limits
+Forcing 100% of recipes and collections before the true ending kills the momentum with weeks of repetition. A save locked forever hurts too: players lose the farm or shop they grew attached to.
 
-### 5. تطبيقها في الإنتاج
-صمّم شجرة النهاية (`ClimaxController`) كحالة محددة تُفعَّل عند تحقيق شرط الأفق الرئيسي (`main_arc_complete == true`) مع رسالة لطيفة تسأل اللاعب: "هل أنت مستعد لبدء اللحظة الأخيرة؟ يمكنك العودة لاحقاً" حتى لا تفاجئه النهاية قبل أن يرتّب أموره. واحفظ تلقائياً نقطة `pre_climax_bookmark` أو فعّل علم `post_game_mode = true` بعد التتر مع حوارات احتفالية دافئة من الشخصيات.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أجبرت اللاعب على إكمال 100% من الوصفات والمجموعات الجانبية ليرى النهاية الحقيقية، فستقتل الزخم العاطفي بأسابيع من التكرار القسري. وعلى النقيض، إذا انتهت اللعبة وأُغلق ملف الحفظ للأبد دون خيار العودة لمزرعتك أو متجرك الذي بنيته بحب، سيحزن اللاعبون الذين تعلقوا بملاذهم اليومي.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تملك لعبتك لحظة ذروة عاطفية وميكانيكية مهيبة تجعل اللاعب يضع يديه جانباً عند التتر بشعور امتلاء وامتنان لا بتركٍ متدرّج بدافع الملل؟
-> **شرط الرفض:** إذا لم يكن في اللعبة أفق غاية واضح ولا لحظة إغلاق محترمة، أو إذا حُبست النهاية خلف حلبٍ متكرر لساعات فارغة، فالنهاية ميتة.
+### 7. Taste test
+> **Ask:** Does the game have an emotional and mechanical climax that makes the player put the controller down at the credits feeling full and grateful?
+>
+> **Reject if:** there is no clear horizon and no respectful moment of closure, or the ending is locked behind hours of empty grinding.

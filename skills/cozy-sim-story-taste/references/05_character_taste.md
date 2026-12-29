@@ -1,982 +1,1030 @@
-# ذائقة تصميم الشخصيات (Character Design, Silhouettes & Psychology) — محاكاة وإدارة مع قصة وشخصيات قوية
-
-> **ملاحظة تحريرية للوكيل والمطور:** هذا المرجع ليس قائمة صفات لتوليد شخصيات "لطيفة" بلا روح، بل ميزان حِرَفي يميّز بين السكان والزوار الذين يلتصقون بذاكرة اللاعب أربعين ساعةً وبين الدمى المبتسمة التي تدفعه لطلب الاسترداد. قبل رسم أي بورتريه أو كتابة ملف سلوك أو جدول يومي، اختر 3 إلى 5 ذائقات من الجدول أدناه كعقود تصميم ملزمة للشخصية، ثم مرّر النتيجة على **اختبار الذائقة (Taste Gate)** في نهاية كل بند. إذا فشلت الشخصية في اختبار واحد، أعد بناءها قبل أن تدخل المشهد.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-| :--- | :--- | :--- | :--- |
-| 01 | عيوب نفسية صادقة تكسر مثالية القرى المصطنعة | Real Psychological Flaws Over Utopian Villagers | عند كتابة ملفات السكان ومنع طاقم القرية من التحول لدمى ودودة مكررة. |
-| 02 | الترميز الحيواني المعبّر عن الطباع الخفية | Anthropomorphic Species-as-Personality Metaphor | عند اختيار أنواع كائنات غير بشرية لضيوف المتجر أو السفينة أو البلدة. |
-| 03 | البطل العادي القابل للألفة بدل البطل الخارق | Lovable Everyman Protagonist Proportions | عند تصميم نسب البطل القابل للعب وبناء تعاطف فوري معه. |
-| 04 | مفارقة اللطف الكرتوني والدور المظلم أو الماكر | Cute-Exterior vs. Sinister-Role Dissonance | عند المزج بين شكل بريء ودور طقوسي أو تجاري ماكر لصناعة أيقونة بصرية. |
-| 05 | توقيع العناق والتفاعل الجسدي الفريد لكل شخصية | Signature Physical-Affection Animation Identity | عند تصميم أفعال الرعاية والتحية والعناق كوسيلة كشف نفسي صامتة. |
-| 06 | الجداول اليومية المستقلة كبرهان على حياة السكان | Autonomous Daily & Weather-Driven Schedules | عند برمجة حركة السكان عبر ساعات اليوم والمواسم وتقلبات الطقس. |
-| 07 | قراءة الظل والشكل الهندسي للشخصية في لمحة | Instant-Read Iconic Character Silhouettes | عند اختبار قابلية تمييز الطاقم في اللقطات البعيدة والـ Sprites الصغيرة. |
-| 08 | الحركة الكوميدية المبالغ فيها لإظهار خفة الروح | Exaggerated Comedy-Beat Sprite Animation | عند كسر رتابة الإدارة بلقطات حركية طريفة ومبالغ فيها ترسّخ خفة الدم. |
-| 09 | التغيرات الدقيقة في تعابير البورتريه أثناء الحوار | Micro-Expressive Portrait Shifts During Dialogue | عند رسم حالات الوجوه وربطها بتقلبات المعنى الخفي أثناء الحديث. |
-| 10 | الرفيق الحيواني الصامت كمرساة حنان ثابتة | Tactile Companion Mascot Anchor | عند تصميم حيوان أليف أو مرافق صامت يوازن ثقل قصص الزوار. |
-| 11 | القشرة الصعبة التي تخفي هشاشة مؤثرة | Abrasive Shell Hiding Earned Vulnerability | عند بناء شخصية فظة أو متعجرفة يصبح كسب ثقتها انتصاراً عاطفياً. |
-| 12 | الشريك الدائن أو المرشد الماكر كمحرّك كوميدي | Lovably Ruthless Mentor/Creditor Foil | عند تصميم الشخصية التي تدفع البطل للعمل والمغامرة بسخرية محبّبة. |
-| 13 | تفضيلات حسية مميزة تحوّل المعرفة إلى ألفة | Signature Preference & Sensory Anchor | عند ربط الهدايا والوصفات والمشروبات بذاكرة اللاعب وتفاصيل كل ضيف. |
-| 14 | سمات سلوكية توليدية تصنع قصصاً عفوية للأتباع | Emergent Quirk-Driven Follower Personalities | عند إدارة عشرات الأتباع أو الزبائن بسمات متفاعلة دون نص مكتوب لكل فرد. |
-| 15 | كيمياء الثنائيات المتناقضة فوق المنضدة | Contrasting Duo Chemistry Across the Counter | عند وضع شخصيتين متعاكستين في مساحة متجر أو مقهى لتوليد شرارة حية. |
-| 16 | تمثيل الشيخوخة والضعف وفقدان الذاكرة بوقار إنساني | Authentic Aging, Memory Loss & Frailty Portrayal | عند كتابة وتحريك شخصيات مسنّة بصدق وكرامة دون كليشيهات عاطفية رخيصة. |
-| 17 | خصومة النظام والزمن والشك بدل الشرير الكرتوني | Systemic/Ambiguous Antagonism Over Cartoon Villains | عند تصميم مصدر الصراع والضغط في عالم دافئ دون شرير كرتوني مبتذل. |
-| 18 | تطور روتين الشخصية ومكانها استجابةً لنمو العلاقة | Relationship-Responsive Routine Evolution | عند ترجمة شفاء الشخصية أو صداقتها لتغييرات ملموسة في يومياتها ومكانها. |
-| 19 | التحريك اليدوي إطاراً بإطار كناقل مباشر للحميمية | Frame-by-Frame Hand-Drawn Empathy | عند توزيع ميزانية التحريك اليدوي على اللحظات الصغيرة الأكثر دفئاً. |
-| 20 | الشخصية العابرة ذات الأثر الخاطف الذي لا يُنسى | Memorable One-Scene Eccentric Encounters | عند تصميم متنزه أو زبون عابر يظهر دقيقتين ويعلق في الذهن طويلاً. |
-| 21 | المسكن والمقتنيات كامتداد صامت لشخصية صاحبه | Space & Belongings as Character Extension | عند تأثيث غرف السكان أو أكواخ السفينة لتروي سيرتهم بلا جملة واحدة. |
-| 22 | صدق البدايات اليافعة بين الحماس وقلق المسؤولية | Grounded Coming-of-Age Earnestness | عند كتابة بطل يافع يتحمل مسؤولية جديدة بعفوية ورهبة بشرية مقنعة. |
-| 23 | الزبون الغامض كاختبار حدس وثقة للاعب | Morally Ambiguous Patron Mystery | عند تصميم زوار المتجر في ألعاب الغموض والتحقيق والتجارة المشبوهة. |
-| 24 | تمايز آليات التأقلم المعيبة تحت الضغط والألم | Distinct Character Coping Mechanisms | عند تفريق استجابات الطاقم للحزن والضغط حتى لا يتكلم الجميع بنبرة واحدة. |
-| 25 | تنوع القامات ووضعيات الوقوف لإيقاع بصري حي | Expressive Scale & Posture Hierarchy | عند مراجعة صف الشخصيات (Lineup) وتباين الأحجام والانحناءات في المشهد. |
-| 26 | الشخصية الصامتة المعبّرة بالإتقان والنظرة والعمل | Actions-Speak-Louder Quiet Characters | عند بناء طاهٍ أو حرفيّ قليل الكلام يفيض بالحضور عبر أفعاله الصامتة. |
-| 27 | استلهام الشخصيات من بشر حقيقيين وتجارب عاشها المطور | Real-Life-Inspired Emotional Grounding | عند كسر قوالب الورق وبثّ تناقضات بشرية أصيلة مستمدة من الواقع. |
-| 28 | تنوع الهويات والخلفيات بصورة عضوية داخل نسيج المكان | Organic Cast Diversity Rooted in World Fabric | عند تشكيل مجتمع البلدة أو المقهى ليشبه حياً حقيقياً لا استعراضاً مصطنعاً. |
-| 29 | عكس تحولات الشخصية بصرياً في مظهرها وحالتها | Visual State Progression on Characters | عند ربط المراحل الدرامية والمواسم بتغييرات ملموسة في هيئة الشخصية. |
-| 30 | هندسة الغياب المؤثر بعد رحيل الشخصية | The Architecture of Memorable Absence | عند تصميم لحظات الوداع والفراغ المكاني الذي تتركه الشخصية خلفها. |
-
----
-
-## 01. عيوب نفسية صادقة تكسر مثالية القرى المصطنعة (Real Psychological Flaws Over Utopian Villagers)
-
-### 1. الجوهر البشري
-القرية التي يبتسم لك فيها الجميع من اليوم الأول ليست "دافئة"، بل هي فندق مسكون بدمى الشمع. في ألعاب المحاكاة السردية، ينتظر اللاعب أن يشعر بالانتماء الحقيقي، والانتماء لا قيمة له إن لم يكن مكتسباً وسط أناس لهم مزاجهم السيئ وجراحهم القديمة ومشاكلهم التي لا تدور حول البطل. حين تكتشف أن البائع الكئيب أو الحرفيّ المنعزل يحارب إحساساً حقيقياً بالفشل أو الإدمان أو المكابرة، يتحول حوارك اليومي معه من "جمع نقاط صداقة" إلى فعل إنساني يشدّك في صدرك.
-
-### 2. التنفيذ العملي
-- امنح كل شخصية رئيسية **عيباً فعالاً (Active Flaw)** يظهر في سلوكها وأخطائها، لا مجرد "عيب لطيف" كالتأخر عن المواعيد أو حب الكعك.
-- وزّع احتكاك السكان مع اللاعب في الأسبوع الأول: اجعل 25%–35% من الطاقم فاترين أو دفاعيين أو غير مبالين تماماً بوجودك عند أول 3 محادثات.
-- اربط العيب النفسي بآثار يومية ملموسة في العالم: غرفة غير مرتبة، نوبة غضب قصيرة أمام متجر، هروب ليلي إلى رصيف الميناء، أو اعتذار متأخر بعد يومين.
-- تجنّب "الشفا السحري" بالهدية العاشرة؛ اجعل التعافي جزئياً، متذبذباً، ومشروطاً برغبة الشخصية نفسها لا بكون اللاعب "منقذاً خارقا".
-- امنع تماماً لغة "العلاج النفسي الآلي" (AI Therapy-Speak)؛ البشر المجروحون يلتفّون حول ألمهم بالسخرية أو الصمت أو الإنكار لا بعبارات توعوية مصقولة.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حدّاد القرية يقول لك في اليوم الأول بابتسامة واسعة: "أهلاً أيها الجار الجديد! أعاني أحياناً من بعض القلق لكنني ممتن لطاقتك الإيجابية اليوم، أحضر لي خمس قطع نحاس لنصبح أصدقاء!".
-- **حيّ ✅ (ذائقة بشرية):** موظف متجر منهك يردّ عليك بجفاء وهو يحدّق في الأرض: "لا أعرفك. ولدي ما يكفي من الهموم، اتركني وشأني" — ثم بعد أسبوعين من ثبات حضورك الصامت، يعترف لك وسط المطر أنه لم يعد يرى سبباً للاستيقاظ.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Stardew Valley:** كتب إريك بارون سكان Pelican Town بعيوب وجفاء أولي وصراعات حقيقية كالاكتئاب والإدمان والوحدة (مثل Shane الذي يصدّك بخشونة، وPam المثقلة بالإحباط، وGeorge الحاد الطبع)، لأن كسب ثقة إنسان حقيقي مجروح أصدق بكثير من مجاملة دمية ترحيبية. ويقول بارون في [Cheerful Ghost Interview](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley) إن همومه الشخصية تسرّبت إلى القصص، وفي [PC Gamer Interview](https://www.pcgamer.com/stardew-valley-interview/) إن صنعها وحده جعلها أكثر شخصية.
-- **Spiritfarer:** حتى أرواح السفينة المحبوبة تحمل أنانية وندماً وخيانة وتناقضات أخلاقية (كخيانة Giovanni لزوجته Astrid، وعناد Gwen وتدخينها)، مما جعل وداعهم معقداً وإنسانياً لا وعظياً. ويقول مخرجها الإبداعي في [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن الفريق أراد للأرواح أن تبدو أناساً حقيقيين يحتضرون، فصارت ذكريات من رحلوا من حياة أفراده جوهر هوياتها.
-- **VA-11 Hall-A:** كل زبون في الحانة يحمل ندوباً طبقية ومهنية وعاطفية تتسرب من بين النكات الجافة والشكوى من الفواتير.
-
-### 5. تطبيقها في الإنتاج
-أضف في ملف تعريف الشخصية (`CharacterProfile` Resource في Godot أو جدول البيانات) ثلاثة حقول إلزامية بجانب الاسم والعمر: `core_wound` (الجرح الخفي)، `defense_behavior` (السلوك الدفاعي الظاهر للغريب)، و`relapse_trigger` (ما يعيدها للانغلاق حتى في المستويات المتقدمة). اجعل جدول الحوارات يقرأ `trust_tier` (من 0 إلى 4) بحيث تبقى الطبقة 0 و1 حذرة أو جافة، ولا تُفتح الطبقة 3 إلا بعد حدث مشترك ملموس في مشهد خاص، لا عبر إغراق الشخصية بالهدايا المتكررة فقط.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا جعلت 100% من سكان البلدة مكتئبين وعدائيين دفعة واحدة، فستتحول لعبتك من ملاذ دافئ إلى غرفة انتظار كئيبة تنفّر اللاعب في أول نصف ساعة. التوازن الذهبي هو بقاء مرساتين دافئتين من البداية (شخصية مرحّبة ورفيق لطيف) تمنحان اللاعب أماناً نفسياً ليصبر على اكتشاف الشخصيات الأكثر تعقيداً وجفاءً.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا حذفت كل جمل الترحيب والمهمات من حوارات هذه الشخصية، هل تستطيع وصف عيب نفسي حقيقي يزعج الناس من حولها ويكشف عن ألمها دون أن تشرحه هي بصراحة؟
-> **شرط الرفض:** إذا بدت الشخصية "لطيفة وممتنة لوجودك" منذ اليوم الأول، أو شرحت مشكلتها النفسية بمصطلحات تنمية بشرية جاهزة، فالشخصية ميتة ويجب إعادة كتابتها.
-
----
-
-## 02. الترميز الحيواني المعبّر عن الطباع الخفية (Anthropomorphic Species-as-Personality Metaphor)
-
-### 1. الجوهر البشري
-في الألعاب التي تعتمد على كائنات حيوانية مؤنسنة، لا يُختار نوع الحيوان بالقرعة ليبدو "لطيفاً في التسويق". النوع الحيواني هو استعارة نفسية فورية تخبر دماغ اللاعب بشخصية الكائن قبل أن يقرأ سطراً واحداً: هل هو هشّ متوجس كغزال، أم صاخب واسع الصدر كضفدع عملاق، أم متغطرس متفاخر كأسد، أم هشّ منكمش كقنفذ مسنّ؟ حين ينسجم الحيوان مع الطباع الخفية — أو يصطدم بها بذكاء محسوب — تتحول كل حركة أذن وذيل ومنقار إلى سطر حوار صامت.
-
-### 2. التنفيذ العملي
-- ابدأ **بالنواة النفسية والوظيفة السردية** للشخصية أولاً، ثم اختر النوع الحيواني الذي يجسد توترها الداخلي أو قناعها الخارجي.
-- حدّد **حركتين تشريحيتين خاصتين بالنوع** تظهر بهما الشخصية في لحظات التوتر أو الفرح (انتصاب أذني الأيل عند القلق، انكماش القنفذ، نفش ريش الطائر عند الغضب، أو تحريك شارب الأسد عند التباهي).
-- تجنّب تكرار نفس الفصيلة لشخصيتين رئيسيتين داخل نفس القرية أو السفينة إلا لصلة قرابة مقصودة، حتى يحتفظ كل نوع بهويته البصرية والفكرية.
-- استخدم **التضاد المحسوب** في 15%–20% من الطاقم فقط (مثل طائر طنان صغير يتصرف كزعيم عصابة صاخب)، لئلا تفقد القاعدة العامة وضوحها القرائي.
-- اصنع تبايناً مقصوداً في "الملمس المتخيّل" بين الطاقم: فراء ناعم، جلد برمائي أملس، ريش مشعث، أو قوقعة صلبة — لتشعر العين بتنوع حيوي حقيقي.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** طاقم قرية مكوّن من أرنب لطيف، وثعلب لطيف، وقطة لطيفة، ودب لطيف — كلهم بنفس الرأس الدائري المتطابق وبنفس الوقفة المستقيمة والابتسامة الوردية، وكأن الحيوان مجرد قناع بلاستيكي مبدّل فوق هيكل واحد.
-- **حيّ ✅ (ذائقة بشرية):** أيل أنيق طويل العنق يدخّن بسخرية متعالية تخفي هشاشته، وبجانبه ضفدع عملاق ممتلئ يملأ المطبخ بالضوضاء والدفء، وقنفذة مسنّة قصيرة تتهادى بخطوات صغيرة ممسكةً بشالها.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Spiritfarer:** اختارت Thunder Lotus لكل روح هيئة حيوانية مجازية تلخص قصتها؛ فـ Gwen أيل رشيق متوجّس، وAlice قنفذ صغير حنون، وAtul ضفدع عملاق مرح، وGiovanni أسد متبجح — بحيث تشعر بطبيعة كل ضيف بمجرد صعوده على متن السفينة. ويقول مخرجها الإبداعي في [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن كل روح اتخذت هيئة حيوانية وارتبطت بزهرة، رمزاً ومعنى.
-- **A Short Hike:** تجسيد Claire كطائر صغير لا يعطيها مجرد مظهر لطيف، بل يدمج هويتها الجسدية بميكانيكية التسلق والانزلاق نحو القمة وإيقاع طموحها اليافع. ويقول آدم روبنسون-يو في [PlayStation Blog](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) إنك ترشد Claire إلى القمة مستكشفاً الجبل بحرية ومساعداً من تلقاهم.
-- **Cult of the Lamb:** اختيار الحمل تحديداً كقائد للطائفة يوظّف رمز "الأضحية البريئة" ليقلب الطاولة درامياً ويجعله صاحب التاج والسلطة.
-
-### 5. تطبيقها في الإنتاج
-أثناء مرحلة تصميم الشخصيات (Concept Sheet)، امنع نسخ الـ Base Mesh أو قالب الـ Rig بين أنواع مختلفة دون تعديل نسب العمود الفقري والرأس ومركز الثقل. في Blender أو محرك التحريك ثنائي الأبعاد، اربط لكل فصيلة 2–3 عظام ثانوية (Secondary Motion) خاصة بها (ذيل، أذنان، عرف، شوارب) تتفاعل مع `emotional_state` للشخصية، فتصبح حركة الفصيلة مؤشراً بصرياً مباشراً للحالة المزاجية دون الحاجة لأيقونة إيموجي فوق الرأس في كل مرة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المبالغة في التنميط الحيواني المبتذل (الثعلب دائماً محتال، والبومة دائماً عجوز حكيمة، والخنزير دائماً جشع) يحوّل الترميز إلى كليشيه طفولي متوقع. اترك دائماً طبقة إنسانية غير متوقعة تكسر أول انطباع، واجعل الاختيار الحيواني يعكس الجوهر العاطفي لا النكتة السطحية.
+# Cozy sim with story: characters
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Give every main villager an active flaw](#01-give-every-main-villager-an-active-flaw) | You are writing resident profiles and the village cast is turning into interchangeable friendly dolls. |
+| 02 | [Pick the animal after the personality](#02-pick-the-animal-after-the-personality) | You are choosing species for the non-human guests of a shop, ship, or town. |
+| 03 | [Make the hero someone who gets tired](#03-make-the-hero-someone-who-gets-tired) | You are designing the playable character's proportions and want the player to root for them at once. |
+| 04 | [Put a sinister job behind a cute face](#04-put-a-sinister-job-behind-a-cute-face) | You are mixing an innocent look with a ritual or scheming commercial role to get a memorable character. |
+| 05 | [Animate a different hug for every main character](#05-animate-a-different-hug-for-every-main-character) | You are designing care, greeting, and hug actions that should reveal character without words. |
+| 06 | [Give villagers schedules that ignore the player](#06-give-villagers-schedules-that-ignore-the-player) | You are programming how residents move through hours, seasons, and weather. |
+| 07 | [Test the cast as solid black shapes](#07-test-the-cast-as-solid-black-shapes) | You are checking that characters can be told apart in wide shots and small sprites. |
+| 08 | [Save exaggerated comedy for a few beats](#08-save-exaggerated-comedy-for-a-few-beats) | You want short, exaggerated animations to break up the routine of management. |
+| 09 | [Let the portrait contradict the line](#09-let-the-portrait-contradict-the-line) | You are drawing facial states and linking them to subtext during conversation. |
+| 10 | [Add a silent pet that never leaves](#10-add-a-silent-pet-that-never-leaves) | You are designing a pet or silent companion to balance the weight of visitors' stories. |
+| 11 | [Give the rude character a reason](#11-give-the-rude-character-a-reason) | You are building a harsh or arrogant character whose trust should feel like a win. |
+| 12 | [Make the debt collector funny](#12-make-the-debt-collector-funny) | You are designing the character who pushes the hero into work and adventure with likable sarcasm. |
+| 13 | [Give each guest a taste worth remembering](#13-give-each-guest-a-taste-worth-remembering) | You are linking gifts, recipes, and drinks to what the player remembers about each guest. |
+| 14 | [Let clashing traits write the stories](#14-let-clashing-traits-write-the-stories) | You are managing dozens of followers or customers without scripted text for each one. |
+| 15 | [Seat two opposites at the counter](#15-seat-two-opposites-at-the-counter) | You are placing two contrasting characters in a shop or café to get live friction. |
+| 16 | [Write old age with a history](#16-write-old-age-with-a-history) | You are writing and animating elderly characters and want honesty without cheap sentiment. |
+| 17 | [Replace the villain with rent and time](#17-replace-the-villain-with-rent-and-time) | You are choosing the source of conflict and pressure in a warm world. |
+| 18 | [Move characters after their story moves](#18-move-characters-after-their-story-moves) | You are turning a character's recovery or friendship into visible changes in their day and place. |
+| 19 | [Spend hand-drawn frames on four moments](#19-spend-hand-drawn-frames-on-four-moments) | You are dividing a hand-drawn animation budget and want it to land on the warmest small moments. |
+| 20 | [Give the passer-by one sharp detail](#20-give-the-passer-by-one-sharp-detail) | You are designing a hiker or passing customer who appears for two minutes and should be remembered. |
+| 21 | [Let the room introduce its owner](#21-let-the-room-introduce-its-owner) | You are furnishing residents' rooms or ship cabins so they tell a life story without a line of text. |
+| 22 | [Mix young enthusiasm with fear of failing](#22-mix-young-enthusiasm-with-fear-of-failing) | You are writing a young hero who takes on a new responsibility. |
+| 23 | [Make the player doubt a polite customer](#23-make-the-player-doubt-a-polite-customer) | You are designing shop visitors in games about mystery, investigation, or shady trade. |
+| 24 | [Give each character their own bad coping habit](#24-give-each-character-their-own-bad-coping-habit) | Everyone in the cast responds to grief and pressure in the same voice. |
+| 25 | [Make the row of heads uneven](#25-make-the-row-of-heads-uneven) | You are reviewing the cast lineup for contrast in size and posture. |
+| 26 | [Let the quiet one speak through work](#26-let-the-quiet-one-speak-through-work) | You are building a chef or craftsman of few words who should still fill the scene. |
+| 27 | [Start from a person you knew](#27-start-from-a-person-you-knew) | A character feels assembled from stock parts and needs a contradiction taken from life. |
+| 28 | [Cast the people who would really come in](#28-cast-the-people-who-would-really-come-in) | You are forming the community of a town or café and want it to resemble a real neighborhood. |
+| 29 | [Show on the body what changed](#29-show-on-the-body-what-changed) | You are linking story stages and seasons to visible changes in a character's appearance. |
+| 30 | [Leave the chair empty after they go](#30-leave-the-chair-empty-after-they-go) | You are designing goodbyes and the empty space a character leaves behind. |
+
+## 01. Give every main villager an active flaw
+
+**Use when:** you are writing resident profiles and the village cast is turning into interchangeable friendly dolls.
+
+### 1. Human core
+A village where everyone smiles on day one feels like a hotel staffed by wax figures. Belonging has to be earned among people with bad moods, old wounds, and problems that have nothing to do with you.
+
+### 2. In practice
+- Give each main character an active flaw that shows in their behavior and mistakes. Running late or loving cake does not count.
+- In the first week, keep 25% to 35% of the cast cool, defensive, or indifferent for the first 3 conversations.
+- Tie each flaw to a daily trace in the world: an untidy room, a short outburst outside a shop, a night walk to the pier, an apology that arrives two days late.
+- Do not cure anyone with the tenth gift. Recovery is partial, uneven, and depends on what the character wants, never on a player savior.
+- Ban therapy-speak. Hurt people circle their pain with sarcasm, silence, or denial.
+
+### 3. Dead vs alive
+- **Dead:** the blacksmith, day one, beaming: "Welcome, new neighbor! I struggle with a little anxiety, but I'm so grateful for your positive energy. Bring me five copper and we'll be friends!"
+- **Alive:** a worn-out clerk, eyes on the floor: "I don't know you. I've got enough going on. Leave me be." Two weeks of quiet visits later, in the rain: "Alarm goes off and I just lie there. Can't think what it's for."
+
+### 4. In real games
+- *Stardew Valley*: Eric Barone gave Pelican Town early coldness and struggles such as depression, addiction, and loneliness (Shane rebuffs you, Pam is frustrated, George is short-tempered). He says his own worries leaked into the stories ([Cheerful Ghost Interview](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley)) and that making the game alone made it more personal ([PC Gamer Interview](https://www.pcgamer.com/stardew-valley-interview/)).
+- *Spiritfarer*: Giovanni betrayed his wife Astrid, and Gwen is stubborn and smokes, so the goodbyes are complicated. The creative director told [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that the team wanted the spirits to feel like real dying people, and that memories of people they had lost became the core of the spirits' identities.
+- *VA-11 Hall-A*: customers' class, work, and romantic scars slip out between dry jokes and complaints about bills.
+
+### 5. In production
+Add three required fields to the `CharacterProfile` resource (or spreadsheet): `core_wound` (the hidden hurt), `defense_behavior` (what a stranger sees), and `relapse_trigger` (what closes them up again, even at high trust). Have the dialogue table read `trust_tier` from 0 to 4. Tiers 0 and 1 stay guarded or curt. Tier 3 opens only after a concrete shared event in a private scene, never through gifts alone.
+
+### 6. Limits
+If 100% of the town is depressed and hostile, players leave within half an hour. Keep two warm anchors from the start: one welcoming character and one gentle companion.
+
+### 7. Taste test
+> **Ask:** If you delete every greeting and quest line from this character's dialogue, can you still describe a flaw that annoys the people around them and reveals their pain without them explaining it?
+>
+> **Reject if:** they are sweet and grateful for you from day one, or explain their problem in ready-made self-help terms.
+
+## 02. Pick the animal after the personality
+
+**Use when:** you are choosing species for the non-human guests of a shop, ship, or town.
+
+### 1. Human core
+The species speaks before the first line of text does. A deer reads as wary, a giant frog as loud and generous, a lion as vain, an old hedgehog as fragile. When the animal fits the temperament, or clashes with it on purpose, every ear and tail movement is silent dialogue.
+
+### 2. In practice
+- Start from the character's psychological core and story function. Then pick the species that carries their inner tension or their outer mask.
+- Define two anatomical movements specific to the species for moments of stress or joy: a stag's ears going up, a hedgehog curling in, a bird puffing its feathers in anger, a lion stroking his whiskers when he brags.
+- Do not repeat a species between two main characters in one village or ship unless they are related.
+- Use deliberate contrast in only 15% to 20% of the cast (a tiny hummingbird who acts like a loud gang boss), so the general rule stays readable.
+- Vary the texture the eye imagines: soft fur, smooth amphibian skin, ragged feathers, hard shell.
+
+### 3. Dead vs alive
+- **Dead:** a cute rabbit, a cute fox, a cute cat, and a cute bear, all with the same round head, upright stance, and pink smile.
+- **Alive:** an elegant long-necked deer smokes with a sarcasm that hides how brittle she is. A huge round frog fills the kitchen with noise, and a short elderly hedgehog shuffles past, holding her shawl closed.
+
+### 4. In real games
+- *Spiritfarer*: Gwen is a graceful, wary deer, Alice a small affectionate hedgehog, Atul a giant cheerful frog, Giovanni a swaggering lion. The creative director told [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that every spirit took an animal form and was tied to a flower, for symbol and meaning.
+- *A Short Hike*: making Claire a small bird ties her body to the climbing and gliding. Adam Robinson-Yu describes guiding her to the peak while exploring freely and helping the people you meet ([PlayStation Blog](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/)).
+- *Cult of the Lamb*: the symbol of innocent sacrifice wears the crown and leads the cult.
+
+### 5. In production
+At the concept sheet stage, forbid copying a base mesh or rig template between species without changing spine proportions, head proportions, and center of gravity. In Blender or your 2D animation tool, give each species 2 to 3 secondary-motion bones of its own (tail, ears, mane, whiskers) that respond to the character's `emotional_state`. The movement shows the mood, with fewer emoji over heads.
+
+### 6. Limits
+Stock typecasting (every fox a con artist, every owl a wise elder, every pig greedy) makes the coding childish and predictable. Leave one human layer that breaks the first impression, and let the animal reflect the emotional core instead of a surface joke.
+
+### 7. Taste test
+> **Ask:** If you swap this animal for a random one (the hedgehog becomes a giraffe), do its look, its movement, and the player's feeling toward it break at once?
+>
+> **Reject if:** you can swap heads between characters and nothing changes in the feel of the scene or the way they move.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا استبدلت نوع هذا الحيوان بنوع عشوائي آخر (مثلاً حوّلت القنفذ إلى زرافة)، هل تنكسر هويته البصرية وحركته وشعور اللاعب تجاهه فوراً؟
-> **شرط الرفض:** إذا كان يمكن تبديل رؤوس الشخصيات بين بعضها دون أن يتغير شيء في إحساس المشهد أو طريقتها في التحرك، فالترميز الحيواني زخرفة ميتة ويجب إعادة التصميم.
+## 03. Make the hero someone who gets tired
 
----
+**Use when:** you are designing the playable character's proportions and want the player to root for them at once.
 
-## 03. البطل العادي القابل للألفة بدل البطل الخارق (Lovable Everyman Protagonist Proportions)
+### 1. Human core
+In a shop game, a muscled war god puts glass between the player and the world. People warm to someone they might sit beside on a night train: a heavyset diver who pants when he runs, a bartender thinking about the electricity bill, a girl who inherited a shop full of debt. Small wins then feel earned.
 
-### 1. الجوهر البشري
-في ألعاب القتال الملحمي يريد اللاعب أن يشعر أنه إله حرب مفتول العضلات، لكن في ألعاب الإدارة والمتاجر والقصص الدافئة، البطل الخارق يصنع حاجزاً زجاجياً بارداً بينك وبين العالم. اللاعب يقع في حب البطل الذي يشبه إنساناً حقيقياً قد تجلس بجانبه في قطار الليل: غواص ممتلئ القوام يلهث حين يركض ولا يرفض طلباً لأصدقائه، أو نادلة مرهقة تفكر في فاتورة الكهرباء، أو فتاة عادية ورثت محلاً مثقلاً بالديون. القابلية للعطب والبساطة الجسدية تجعل كل نجاح صغير في المتجر انتصاراً دافئاً يستحقه البطل بجهده.
+### 2. In practice
+- Break the classic heroic proportion of 7.5 to 8 heads. Use 2.5 to 4.5 heads in pixel or cartoon styles, or a natural, imperfect build: shoulders slightly bent from fatigue, a belly, work clothes that do not quite match.
+- Add one everyday mark that shows the trade and the money situation: a stained apron, an overloaded bag, a wetsuit a little too tight, faint circles under the eyes in the late-night portrait.
+- Animate effort: a short pant after lifting a heavy crate, a small stumble, a wipe of the brow, a flustered beat when something embarrassing happens.
+- Tie the hero to a real living pressure (monthly rent, weekly debt, a night shift, a family duty) so the player knows why the shop opens every morning.
 
-### 2. التنفيذ العملي
-- اكسر النسبة البطولية الكلاسيكية (7.5–8 رؤوس) لصالح نسب أكثر قرباً وحميمية: **2.5–4.5 رؤوس** في البيكسل/الكرتون، أو قوام طبيعي غير مثالي (كتفان منحنيان قليلاً من التعب، بطن بارز، ثياب عمل غير متناسقة تماماً).
-- أضف **علامة إنسانية يومية** لزي البطل تعكس حرفته ووضعه المادي: مئزر ملطخ، حقيبة مثقلة، بدلة غوص ضيقة قليلاً، أو هالات تعب خفيفة في بورتريه آخر الليل.
-- صمّم حركات البطل لتُظهر الجهد البشري لا الرشاقة الخارقة: لهاث قصير بعد حمل صندوق ثقيل، تعثّر خفيف، مسح العرق عن الجبين، أو ارتباك لطيف حين يتعرض لموقف محرج.
-- اجعل البطل **مربوطاً بضغط معيشي واقعي** (إيجار شهري، دين أسبوعي، نوبة عمل ليلية، أو التزام عائلي) ليفهم اللاعب لماذا يفتح المتجر كل صباح.
+### 3. Dead vs alive
+- **Dead:** an alchemy shop owner who looks like a handsome anime lead, with perfect spiky hair and a legendary coat flapping in the wind. He harvests gems without a smudge on his palms.
+- **Alive:** a heavyset diver in a stretched rubber suit, sweating as he runs sushi plates through a packed restaurant. A difficult customer finally nods, and he gives an embarrassed thumbs-up.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطل متجر كيمياء يشبه بطل أنمي وسيم بشعر شائك مثالي ومعطف أسطوري يرفرف بالرياح، يمشي بثقة عارض أزياء ويحصد الجواهر دون أن يتسخ كفّه ولا تتعرق جبهته.
-- **حيّ ✅ (ذائقة بشرية):** غواص ممتلئ الجسم ببدلة مطاطية مشدودة، يتصبب عرقاً وهو يركض حاملاً أطباق السوشي في مطعم مزدحم، ثم يرفع إبهامه بابتسامة مرتبكة حين ينجح في خدمة زبون صعب.
+### 4. In real games
+- *Dave the Diver*: heavyset, warm Dave breaks the handsome-adventurer mold, and every movement, from slow swimming to carrying trays, makes him familiar ([ArtStation Breakdown](https://www.artstation.com/retrostyle-games1/blog/9A23g/dave-the-diver-mixing-pixel-art-with-3d)).
+- *VA-11 Hall-A*: Jill is a tired bartender who counts her apartment expenses and looks after her cat, which gives the dialogue its class weight ([Class & Games](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee)).
+- *Recettear*: Recette suddenly has to pay off her father's debt by running a small shop. She is an early model of this hero.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dave the Diver:** اختيار Dave كرجل عادي ممتلئ القوام ودافئ الطباع منح اللعبة هوية كوميدية وإنسانية فريدة كسرت قالب "الغواص المغامر الوسيم"، وجعلت كل حركة جسدية له (من السباحة البطيئة إلى حمل الصواني) مصدراً للألفة ([ArtStation Breakdown](https://www.artstation.com/retrostyle-games1/blog/9A23g/dave-the-diver-mixing-pixel-art-with-3d)).
-- **VA-11 Hall-A:** البطلة Jill ليست مخترِقة أسطورية تنقذ المدينة، بل عاملة حانة متعبة تحسب مصروف شقتها وتهتم بقطتها، وهو ما أعطى الحوارات وزناً طبقياً وإنسانياً حقيقياً ([Class & Games](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee)).
-- **Recettear:** الشابة البسيطة Recette التي تجد نفسها فجأة مضطرة لتسديد دين والدها عبر إدارة متجر صغير تقف كنموذج تأسيسي للتعاطف مع البطل العادي تحت ضغط الحياة.
+### 5. In production
+Add 3 small states of human effort to the player controller and animation files:
+- `exhausted_walk`, when energy drops below 20%.
+- `carry_heavy_idle`, a changed stance while holding goods.
+- `awkward_react`, a flustered move of 0.4 to 0.6 seconds after a wrong order or a surprise.
 
-### 5. تطبيقها في الإنتاج
-أثناء تصميم الـ Player Controller وملفات التحريك، أدرج 3 حالات جسدية صغيرة للجهد البشري: `exhausted_walk` (عند انخفاض الطاقة تحت 20%)، `carry_heavy_idle` (تغيّر الوقفة عند حمل بضاعة)، و`awkward_react` (حركة ارتباك قصيرة مدتها 0.4–0.6 ثانية عند خطأ في الطلب أو مفاجأة). في النماذج ثلاثية الأبعاد أو البيكسل، تحقق من أن خطوط البطل تحتوي على منحنيات دافئة (`Soft Curves`) تتباين مع زوايا الأدوات والمنضدة، مما يبقيه لطيفاً ومقروءاً في كل كادر.
+In 3D or pixel art, check that the hero's outline has soft curves (`Soft Curves`) that contrast with the angles of the tools and counter, so they stay readable.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-البطل العادي القابل للألفة لا يعني بطلاً عاجزاً أو مملاً بلا إرادة ولا كاريزما. إذا صار البطل أخرق طوال الوقت أو مجرد "ورقة بيضاء صامتة" تتحرك بلا رأي ولا دفء، فسيملّ منه اللاعب سريعاً؛ يجب أن يملك البطل ميزة إنسانية واضحة (إخلاصه، فضوله، لطفه العنيد، أو حماسه لعمله) تجعل مرافقته متعة.
+### 6. Limits
+A hero who is clumsy all the time, or a silent blank page with no opinions, wears out fast. Give them one clear human strength: loyalty, curiosity, stubborn kindness, or enthusiasm for the work.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يبدو بطلك كشخص حقيقي قد يشتكي من ألم ظهره بعد نوبة عمل طويلة في المتجر، ومع ذلك تتمنى له النجاح من قلبك؟
-> **شرط الرفض:** إذا كان تصميم البطل يشبه بطل غلاف خيالي بلا أثر للعمل أو العفوية أو العيوب الجسدية، أو يبدو كمجرد أفاتار تجميلي فارغ، فالتصميم ميت ويجب تبسيطه وأنسنته.
+### 7. Taste test
+> **Ask:** Does your hero look like a real person who might complain about their back after a long shift in the shop, and do you still want them to succeed?
+>
+> **Reject if:** they look like a fantasy cover star with no trace of work, spontaneity, or physical flaws, or like an empty cosmetic avatar.
 
----
+## 04. Put a sinister job behind a cute face
 
-## 04. مفارقة اللطف الكرتوني والدور المظلم أو الماكر (Cute-Exterior vs. Sinister-Role Dissonance)
+**Use when:** you are mixing an innocent look with a ritual or scheming commercial role to get a memorable character.
 
-### 1. الجوهر البشري
-اللطف الخالص بلا حافة حادة يتحول سريعاً إلى حلوى مصنّعة تبعث على الغثيان، والظلام الخالص بلا سخرية يثقل القلب في لعبة إدارة يومية. السحر الأيقوني يولد في نقطة التصادم بينهما: مخلوق برأس دائري وعينين واسعتين وخدين ورديين يقود طقوساً غامضة أو يفرض عليك ديوناً قاسية بابتسامة ملائكية! دماغ الإنسان يُدمن المفارقة لأنها تولّد ضحكة دهشة متجددة وتجعل الشخصية تلتصق بالذاكرة البصرية من أول لقطة شاشة في متجر Steam.
+### 1. Human core
+Pure sweetness turns sickly, and pure darkness with no humor weighs down a game you play every day. The memorable character sits where the two collide: pink cheeks and an angelic smile, enforcing a harsh debt. The mismatch gets a surprised laugh.
 
-### 2. التنفيذ العملي
-- ابنِ الهيكل الخارجي للشخصية من **أشكال دائرية وبيضاوية مريحة** (نسبة الرأس إلى الجسم بين `1:1.5` و`1:2.2`، عيون كبيرة عالية اللمعان، أطراف قصيرة)، لتطلق استجابة الحنان الفطرية في عين المشاهد.
-- ازرع **عنصر توتر بصري واحد قاطع** يكسر البراءة دون تدميرها: تاج بعين تفتح وتغلق، عباءة قرمزية حادة، دفتر ديون ضخم، أو ابتسامة واسعة أكثر من اللازم أثناء مشهد جاد.
-- صمّم **تحولاً لحظياً في التعبير (Snap-Switch)** يدوم 3–6 إطارات فقط: من وجه بريء مسالم إلى نظرة جادة أو طقوسية حادة عند تنفيذ فعل ماكر أو مظلم، ثم العودة السريعة للبراءة.
-- حافظ على نبرة **الدعابة السوداء الذكية** لا القسوة المزعجة؛ يجب أن يشعر اللاعب بالتواطؤ الساخر مع مكر الشخصية لا بالاشمئزاز الحقيقي.
+### 2. In practice
+- Build the exterior from soft circles and ovals: head-to-body ratio between `1:1.5` and `1:2.2`, large glossy eyes, short limbs.
+- Plant one sharp element of visual tension that cracks the innocence without destroying it: a crown with an eye that opens and closes, a sharp crimson cloak, a huge debt ledger, a smile slightly too wide for a serious scene.
+- Design a snap-switch in expression that lasts only 3 to 6 frames, from peaceful face to hard or ritual stare at the moment of the dark act, then quickly back to innocence.
+- Keep the tone at clever black comedy. The player should feel like an accomplice to the scheming. If they feel disgust, you went past it.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية شريرة مظلمة مرسومة بجماجم وأنياب ودماء وجلد أسود مشقق لتخبرك بصراخ أنها "سيدة الظلام"، أو على النقيض جنية وردية تبتسم بلا أي حس فكاهي أو حدة.
-- **حيّ ✅ (ذائقة بشرية):** خروف صغير أبيض يرفرف صوفه بنعومة ويغمر أتباعه بالبركات بعيون لامعة، ثم تنفتح العين الحمراء في تاجه فجأة وهو يعلن "طقس الصيام الإجباري" بصوت بوق طريف ومهيب.
+### 3. Dead vs alive
+- **Dead:** a villain covered in skulls, fangs, blood, and cracked black skin, announcing herself as the Mistress of Darkness. Or the reverse: a pink fairy who smiles with no humor and no edge.
+- **Alive:** a small white sheep with softly bouncing wool blesses its followers, eyes shining. The red eye in its crown snaps open, and to a horn that is both silly and solemn it declares the Rite of Compulsory Fasting.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Cult of the Lamb:** جاءت هوية اللعبة من الأشكال الكرتونية الناعمة والعيون الواسعة المتصادمة مع طقوس الطائفة واللوحة اللونية المنقسمة (الأبيض والكريمي والقرمزي ضد الظلام الموحش)، فخلقوا أيقونة لا تُنسى ([ArtStation Analysis](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained)). ويقول Jay Armstrong، مخرج التصميم في Massive Monster، في [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) إن الفن اللطيف هو ما أتاح وضع أفعال مروّعة في اللعبة دون أن تبدو منفّرة.
-- **Recettear:** الجنية الصغيرة Tear ذات الأجنحة الرقيقة والمظهر الطفولي تمارس دهاءً رأسمالياً صارماً كمحصّلة ديون لا ترحم، ما خلق تبايناً كوميدياً يدفع حلقة المتجر كلها.
+### 4. In real games
+- *Cult of the Lamb*: the game's identity comes from soft cartoon shapes and wide eyes colliding with cult rituals, and from a split palette of white, cream, and crimson against bleak darkness ([ArtStation Analysis](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained)). Jay Armstrong, design director at Massive Monster, says the cute art is what let them put horrific acts in the game without it becoming repellent ([Game Developer, Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb)).
+- *Recettear*: Tear, a small childlike fairy with delicate wings, is a merciless debt collector. That contrast drives the whole shop loop.
 
-### 5. تطبيقها في الإنتاج
-افصل في شجرة التحريك (Animation Tree أو `SpriteFrames`) طبقة الـ `Body_Cute_Loop` المستمرة عن طبقة `Ominous_Accent` (التاج، العين، الإضاءة القرمزية، أو تعبير الوجه). عند تفعيل فعل مظلم أو ماكر (تضحية، رفع سعر جشع، طقس سري)، أطلق تحولاً سريعاً مدته 0.15 ثانية مع صوت منخفض التردد (`Low-End Stinger`) متبوعاً فوراً بصوت كرتوني مرح؛ هذا التتابع الصوتي-البصري هو ما يصنع المفارقة دون تكلفة إنتاجية عالية.
+### 5. In production
+In the animation tree or `SpriteFrames`, separate the constant `Body_Cute_Loop` layer from an `Ominous_Accent` layer (crown, eye, crimson light, or facial expression). When a dark or sly act fires (a sacrifice, a greedy price hike, a secret rite), run a fast transition of 0.15 seconds with a low-frequency sound (`Low-End Stinger`), followed at once by a cheerful cartoon sound. That sequence sells the contrast cheaply.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أصبحت المفارقة نكتة مكررة تتفجر كل عشر ثوانٍ، تفقد حدّتها وتتحول إلى "حيلة ميمز رخيصة" (Edgy Meme Bait). وإذا ذهب الجانب المظلم بعيداً نحو القسوة الحقيقية غير المبررة أو السخرية من ألم صادق تريد للعبة أن تحترمه، فسينكسر العقد العاطفي الدافئ مع اللاعب فوراً.
+### 6. Limits
+If the joke goes off every ten seconds it loses its edge and becomes cheap meme bait. If the dark side moves into unjustified real cruelty, or mocks a sincere pain you want the game to respect, the warm contract with the player breaks immediately.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع مشاهد غريب أن يبتسم لـ"لطافة" هذه الشخصية من أول نظرة، ثم يضحك بدهشة بعد ثلاث ثوانٍ حين يرى ما تفعله فعلاً في عالم اللعبة؟
-> **شرط الرفض:** إذا كان مظهر الشخصية يصرخ بالشر الكرتوني المبتذل منذ الثانية الأولى، أو كان سلوكها لطيفاً تماماً بلا أي لدغة أو دهاء، فقد ماتت المفارقة ويجب إعادة ضبط التباين.
+### 7. Taste test
+> **Ask:** Would a stranger smile at how cute this character is at first glance, then laugh in surprise three seconds later when they see what it does?
+>
+> **Reject if:** the look screams stock cartoon evil from the first second, or the behavior is entirely sweet with no sting and no cunning.
 
----
+## 05. Animate a different hug for every main character
 
-## 05. توقيع العناق والتفاعل الجسدي الفريد لكل شخصية (Signature Physical-Affection Animation Identity)
+**Use when:** you are designing care, greeting, and hug actions that should reveal character without words.
 
-### 1. الجوهر البشري
-بإمكانك كتابة ثلاثين سطراً تشرح فيها أن شخصية ما "متحفظة لكنها تحبك في أعماقها"، ومع ذلك لن يصدقك قلب اللاعب ربع ما سيصدّق حركة واحدة مدتها ثانيتان: ترددها لجزء من الثانية عند فتح ذراعيك، ثم إغماض عينيها واستسلامها للعناق بكل ثقلها. في ألعاب الرعاية والضيافة، اللمس والتحية الجسدية ليسا مجرد زر يرفع عدّاد المزاج `+10`؛ بل هما مرآة عارية للمسافة النفسية بين الشخصيتين. كيف تسلّم عليك الشخصية، وكيف تتلقى العناق أو كوب الشاي، يفضح تاريخها العاطفي أصدق من أي مونولوج.
+### 1. Human core
+Thirty lines explaining that someone is reserved but loves you convince less than one two-second movement: a moment of hesitation when you open your arms, then closed eyes and their whole weight against you. How someone takes a hug tells you their history.
 
-### 2. التنفيذ العملي
-- لا تشارك أبداً نفس تحريك التفاعل الجسدي (العناق، المصافحة، التسليم، التربيت) بين شخصيتين رئيسيتين؛ امنح كل شخصية **إيقاعاً حركياً مستقلاً (Anticipation -> Contact -> Hold -> Release)**.
-- اجعل مدة وزاوية كل مرحلة ترجمة حرفية لطباع الشخصية:
-  - **المتحفظة:** 6–10 إطارات تردد وتصلب كتفين، ثم استرخاء مفاجئ قصير، ثم ابتعاد سريع محرج.
-  - **الحنونة الصاخبة:** انفتاح ذراعين واسع، رفع البطل قليلاً عن الأرض، وهزّة دافئة لثانيتين.
-  - **الهشّة المسنّة:** انحناء البطل لأسفل ليناسب قامتها، ولمسة بطيئة مرتجفة تمنحها أماناً ووقاراً.
-  - **الصارمة العنيدة:** رفض مبدئي للتفاعل الجسدي في المراحل الأولى، ثم سماح نادر ومؤثر في ذروة القصة فقط.
-- أضف استجابة صوتية دقيقة مرافقة للتفاعل (تنهيدة صغيرة، ضحكة مكتومة، صوت همهمة دافئة، أو قرقعة ثياب) تدعم الإحساس اللمسي.
+### 2. In practice
+- Never share a physical interaction animation (hug, handshake, handing over, pat) between two main characters. Give each their own rhythm: `Anticipation -> Contact -> Hold -> Release`.
+- Translate temperament into the duration and angle of each phase:
+  - **Reserved:** 6 to 10 frames of hesitation with stiff shoulders, a sudden short release of tension, then a quick embarrassed retreat.
+  - **Loud and loving:** arms thrown wide, the hero lifted slightly off the ground, a warm shake for two seconds.
+  - **Frail and old:** the hero bends down to their height, and the touch is slow and trembling, which gives them safety and dignity.
+  - **Strict and stubborn:** refuses contact early on, then allows it once, at the peak of the story.
+- Add a small matching sound: a sigh, a muffled laugh, a warm hum, or the rustle of clothes.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** زر "عانق" يشغّل نفس الرسوم المتحركة العامة لكل سكان القرية (انحناءتان سريعتان للأمام + خروج 3 قلوب وردية عائمة في الهواء + صوت جرس موحد).
-- **حيّ ✅ (ذائقة بشرية):** عند معانقة القنفذة المسنّة، تركع البطلة على ركبتيها لتحتضنها برقة، بينما يقفز الطفل الصغير مباشرة في أحضانها، وتتجمد الصديقة الساخرة للحظة بدهشة قبل أن تعانقها بشدة وكأنها لم تُعانق منذ سنوات.
+### 3. Dead vs alive
+- **Dead:** the Hug button plays the same generic animation for every villager: two quick forward bobs, 3 pink hearts floating up, one shared chime.
+- **Alive:** the heroine kneels to hold the elderly hedgehog gently. The little boy jumps into her arms. The sarcastic friend freezes for a moment, then grips her as if nobody has hugged her in years.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Spiritfarer:** جعلت Thunder Lotus العناق في قلب النظام الميكانيكي والعاطفي معاً، ورسَمَت لكل روح توقيع عناق مخصصاً بالكامل؛ فـ Atul يغمر Stella بعناق ضفدعي دافئ شامل، وAlice تنحني لها Stella برقة، وGwen تتفاجأ ثم تشدّ بقوة، وStanley يقفز في حضنها، فيما ترفض Elena العناق طوال رحلتها تقريباً لتجعله لحظة نادرة لا تُنسى. ويقول مخرجها في [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن العناق صار مركزياً لتعزيز العناية بالآخرين، وتذكر [Hypercritic Review](https://hypercritic.org/collection/thunder-lotus-spiritfarer-2020-review) أن معظم مهام Stella تدور حول إسعاد الأرواح بالعناق والطبخ والإصغاء.
+### 4. In real games
+*Spiritfarer* draws a custom hug for each spirit. Atul wraps Stella in a full froggy embrace, Stella bends gently to Alice, Gwen is startled and then squeezes hard, and Stanley jumps into her arms. Elena refuses hugs for nearly her whole journey, which makes hers rare. The director told [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that hugging became central in order to reinforce caring for others. The [Hypercritic Review](https://hypercritic.org/collection/thunder-lotus-spiritfarer-2020-review) notes that most of Stella's tasks revolve around making the spirits happy by hugging, cooking, and listening.
 
-### 5. تطبيقها في الإنتاج
-إذا كانت ميزانيتك لا تحتمل رسماً إطاراً بإطار لـ 20 شخصية، خصص **التوقيع الجسدي الفريد لأهم 6–8 شخصيات محورية** فقط، أو نفّذه بذكاء عبر `Blend/Pose Overrides` في التحريك الهيكلي (تحريك الرأس والكتفين وتوقيت التوقف `Hold Duration` وتعبير العينين) مع مفتاح ربط `interaction_anchor` يضبط ارتفاع البطل ليتماشى مع قامة الضيف. ولا تجعل التفاعل قابلاً للضغط العشوائي كل ثانية (Spam)؛ ضع فترة تهدئة طبيعية (`Cooldown` ليوم أو نصف يوم) حتى لا تتحول اللحظة الحميمة إلى نقرة ميكانيكية ميتة.
+### 5. In production
+If you cannot afford frame-by-frame work for 20 characters, reserve unique signatures for the 6 to 8 most important ones. You can also build them with `Blend/Pose Overrides` in skeletal animation: head, shoulders, `Hold Duration`, and eye expression, plus an `interaction_anchor` key that adjusts the hero's height to the guest's. Do not let players spam the action every second. Set a `Cooldown` of a day or half a day.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إطالة تحريك العناق أو التحية لأكثر من 3–3.5 ثوانٍ دون إمكانية إنهاء طبيعي سريع يخنق إيقاع اللعب بعد 20 ساعة حين يمر اللاعب على 8 شخصيات يومياً. احتفظ بالإيقاع بين 1.4 و2.6 ثانية للحالات اليومية، وادّخر اللحظات الأطول للمشاهد المفصلية الأولى والأخيرة.
+### 6. Limits
+A hug or greeting longer than 3 to 3.5 seconds with no quick natural exit chokes the pace after 20 hours, when the player visits 8 characters a day. Keep everyday versions between 1.4 and 2.6 seconds, and save longer ones for the pivotal first and last scenes.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أغلقت الصوت وأخفيت كل النصوص، هل تستطيع تخمين شخصية الضيف ومدى أمانه العاطفي بمجرد مشاهدة طريقة مصافحته أو عناقه للبطل؟
-> **شرط الرفض:** إذا كانت كل الشخصيات تؤدي نفس حركة التحية المعلّبة مع نفس مؤثر القلوب الطائرة، فالميزة ميتة ومجرد زر مكافأة آلي يجب إعادة تحريكه.
+### 7. Taste test
+> **Ask:** With sound off and all text hidden, can you guess a guest's personality and how emotionally safe they feel from the way they shake hands with or hug the hero?
+>
+> **Reject if:** every character performs the same canned greeting with the same flying hearts.
 
----
+## 06. Give villagers schedules that ignore the player
 
-## 06. الجداول اليومية المستقلة كبرهان على حياة السكان (Autonomous Daily & Weather-Driven Schedules)
+**Use when:** you are programming how residents move through hours, seasons, and weather.
 
-### 1. الجوهر البشري
-أسرع طريقة لتدمير سحر أي بلدة دافئة هي أن يكتشف اللاعب أن السكان ينتظرون واقفين في نفس البلاطة ليل نهار مثل تماثيل عرض في محل ملابس. الإحساس بأن البلدة "حية" يولد في اللحظة التي تذهب فيها للبحث عن النجار الساعة الرابعة عصراً فلا تجده في ورشته لأنه ذهب إلى البقالة، أو تلاحظ أن الرسامة تترك التلة وتلجأ للمقهى حين يهطل المطر. الجدول اليومي المستقل يقول للاعب بصمت: "هؤلاء الناس لهم حياة وهوايات ومسؤوليات قبلك وبعدك، وأنت ضيف محظوظ تتقاطع طرقك معهم".
+### 1. Human core
+A cozy town dies when the player notices residents standing on the same tile day and night. It comes alive when you look for the carpenter at four in the afternoon and find her workshop empty because she went to the grocer.
 
-### 2. التنفيذ العملي
-- ابنِ لكل ساكن رئيسي **3 قوالب جدولية على الأقل**: يوم عمل عادي، يوم عطلة/تجمّع أسبوعي (مثل تجمع الجمعة في الحانة أو السوق)، وجدول بديل **لليوم الممطر/العاصف**.
-- أضف **حدثاً صغيراً غير وظيفي** داخل جدول كل شخصية (لا علاقة له بخدمة اللاعب): الوقوف على الجسر لتأمل النهر ساعةً، زيارة قبر قريب، التدرب على آلة موسيقية في الغرفة، أو القراءة تحت شجرة بعينها.
-- صمّم **نقاط تقاطع اجتماعية (Social Intersections)** يلتقي فيها ساكنان أو أكثر تلقائياً في أوقات محددة، فيشعر اللاعب أن بين السكان علاقات مستقلة عنه.
-- اجعل انتقال الشخصية بين المواقع مرئياً في العالم (تمشي فعلياً من بيتها لعملها) لا عبر اختفاء وظهور سحري خلف الستار، لأن مصادفتها في الطريق تصنع قصصاً عفوية.
+### 2. In practice
+- Build at least 3 schedule templates for each main resident: a normal workday, a day off or weekly gathering (Friday at the tavern, market day), and an alternative for rainy or stormy days.
+- Put one small non-functional event in every schedule, unrelated to serving the player: an hour on the bridge watching the river, a visit to a relative's grave, practicing an instrument in their room, reading under one particular tree.
+- Design social intersections where two or more residents meet at set times, so they have relationships without the player.
+- Show the travel. Characters walk from home to work instead of vanishing and reappearing, because meeting them on the road makes unplanned stories.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** الخباز يقف خلف طاولته من 6 صباحاً حتى 12 ليلاً طوال 365 يوماً، سواء أمطرت السماء أم انعقد مهرجان، ولا يغادر مكانه إلا عندما يختفي عند منتصف الليل.
-- **حيّ ✅ (ذائقة بشرية):** يفتح المتجر في التاسعة، ويغلق أبوابه يوم الأربعاء للتسوّق والزيارة العائلية، وفي مساء الجمعة يترك المئزر ليحتسي مشروباً مع أصدقائه في الحانة، وإذا أمطرت السماء يلتزم البيت ويقرأ عند النافذة.
+### 3. Dead vs alive
+- **Dead:** the baker stands behind his counter from 6 a.m. to midnight, 365 days a year, through rain and festivals, then disappears at midnight.
+- **Alive:** he opens at nine and closes on Wednesdays to shop and see family. On Friday evening he hangs up the apron and drinks with friends at the tavern. When it rains he stays in and reads by the window.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Stardew Valley:** صمم إريك بارون نظام جداول يومية وأسبوعية وموسمية وطقسية معقدة لكل ساكن في Pelican Town (كذهاب Sebastian للبحيرة ليدخّن في الأيام الماطرة، وجلسة تمارين النساء يوم الثلاثاء، وتجمّع الجمعة في Stardrop Saloon)، مما جعل القرية تتنفس ككائن مستقل قبل وبعد وصول اللاعب. ويقول إريك بارون في [PC Gamer — Stardew Valley Interview](https://www.pcgamer.com/stardew-valley-interview/) إن صنعه اللعبة كاملة بنفسه جعلها أكثر شخصية.
-- **Spiritfarer:** رغم محدودية مساحة السفينة، تملك كل روح روتيناً مستقلاً يتغير حسب الوقت والمزاج؛ فـ Summer تعزف للنباتات في الحديقة، وAtul يطرق بالمنشار ويصلح ويأكل، وAlice تجلس عند مقدمة السفينة، فتشعر أن السفينة بيت عامر لا شاشة قائمة.
+### 4. In real games
+- *Stardew Valley*: Eric Barone built daily, weekly, seasonal, and weather schedules for each resident. Sebastian smokes by the lake on spring evenings but goes to the beach or the saloon when it rains, the women exercise together on Tuesday, and Friday brings people to the Stardrop Saloon. Barone says that making the whole game himself made it more personal ([PC Gamer, Stardew Valley Interview](https://www.pcgamer.com/stardew-valley-interview/)).
+- *Spiritfarer*: each spirit has a routine that changes with time and mood. Summer plays music to the garden plants, Atul saws, repairs, and eats, and Alice sits at the bow.
 
-### 5. تطبيقها في الإنتاج
-لا تكتب الجداول كشروط `if/else` مبعثرة داخل كود الشخصية. استخدم ملف بيانات بسيطاً (`ScheduleTable` بصيغة JSON أو Godot `Resource`) يعتمد على أولويات طبقية: `SpecialEvent > WeatherOverride > SeasonDayOfWeek > DefaultDaily`. كل مدخل يحتوي فقط على `(time_hhmm, target_waypoint_id, facing_dir, idle_anim_state, context_dialogue_tag)`. هكذا يستطيع المصمم تعديل يوميات 15 شخصية في جدول واحد دون لمس سطر كود، مع ربط `context_dialogue_tag` بحوار مقتضب يناسب المكان الحالي (جملة مختلفة حين تلقاها في المطر مقابل ورشتها).
+### 5. In production
+Do not scatter schedules as `if/else` conditions through character code. Use a simple data file (`ScheduleTable`, as JSON or a Godot `Resource`) with layered priorities: `SpecialEvent > WeatherOverride > SeasonDayOfWeek > DefaultDaily`. Each entry holds only `(time_hhmm, target_waypoint_id, facing_dir, idle_anim_state, context_dialogue_tag)`. A designer can then edit the days of 15 characters in one table. Link `context_dialogue_tag` to a short line that fits the place, so the carpenter says one thing in the rain and another in the workshop.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الواقعية المفرطة في الجداول قد تتحول إلى إزعاج خالص حين يركض اللاعب خلف تاجر 10 دقائق فقط ليشتري بذوراً أو يسلم طلباً قبل نفاد وقت اليوم. حلّها الذكي هو احترام توقعات اللاعب: ثبّت ساعات العمل الأساسية بوضوح (مكتوبة على لافتة الباب)، وأضف وسيلة عادلة لتحديد مواقع السكان أو صندوق تسليم عند الطوارئ دون إلغاء استقلالهم.
+### 6. Limits
+Realism becomes a chore when the player chases a merchant for 10 minutes to buy seeds before the day ends. Fix the core opening hours and write them on the door sign. Add a fair way to locate residents, or an emergency drop-off box, without canceling their independence.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا راقبت هذه الشخصية بصمت ليوم مشمس ثم ليوم ممطر دون أن تكلمها إطلاقاً، هل تكتشف هوايةً أو عادةً أو علاقةً اجتماعية لا تخص اللاعب؟
-> **شرط الرفض:** إذا بقيت الشخصية مسمّرة في نقطة واحدة طوال اليوم أو كررت نفس المسار الآلي تماماً تحت الشمس والمطر وفي العطل، فالبلدة مسرح كرتوني ميت ويجب بناء جدولها من جديد.
+### 7. Taste test
+> **Ask:** If you silently watch this character for one sunny day and one rainy day and never speak to them, do you discover a hobby, a habit, or a relationship that has nothing to do with the player?
+>
+> **Reject if:** they stay nailed to one spot all day, or repeat exactly the same route in sun, in rain, and on days off.
 
----
+## 07. Test the cast as solid black shapes
 
-## 07. قراءة الظل والشكل الهندسي للشخصية في لمحة (Instant-Read Iconic Character Silhouettes)
+**Use when:** you are checking that characters can be told apart in wide shots and small sprites.
 
-### 1. الجوهر البشري
-في ألعاب الإدارة والقرى والسفن، تتقاسم الشخصيات الشاشة مع حقول وأرفف وموائد ومؤثرات بصرية مزدحمة، وكثيراً ما تُرى من مسافة بعيدة أو بحجم `32×32` بيكسل. إذا احتاج اللاعب إلى نصف ثانية ليقرأ الاسم أو يحدّق في لون القميص ليعرف من هذا الواقف عند الباب، فقد خسرت السحر البصري. الظل الواضح والشكل الهندسي الصادق يحوّلان الشخصية إلى أيقونة تُعرَف من طرف العين حتى في الليل أو وسط الزحام: قبعة ضخمة متمايلة، تاج يعلو رأساً دائرياً، أو بدلة غوص مستديرة مع أسطوانة أكسجين.
+### 1. Human core
+Characters share the screen with fields, shelves, and effects, often from far away or at `32×32` pixels. If the player needs half a second to read a name or study a shirt color, the design has failed. A clear outline is recognized from the corner of the eye.
 
-### 2. التنفيذ العملي
-- اخضع كل شخصية **لاختبار التعبئة السوداء (Solid Black Fill Test)**: حوّل الشخصية بالكامل إلى ظل أسود صامت على خلفية رمادية؛ يجب أن تتعرف عليها بنسبة 100% خلال أقل من **0.5 ثانية** وسط بقية الطاقم.
-- اعتمد على **شكل هندسي مهيمن واحد** لكل شخصية رئيسية (دائرة للوداعة والدفء، مثلث مقلوب أو مستقيم للثبات أو الحدة، مربع للثقل والموثوقية) بدلاً من خلط كل الأشكال في جسم واحد.
-- خصّص **إكسسوار توقيع واحد بارز خارج الكتلة (Silhouette Breaker)** لكل شخصية: قبعة كبيرة مائلة، وشاح طويل يتدلى، قرون أيل، نظارة شمسية مربعة مع ربطة رأس، أو سلة ظهر عريضة — لا تضع 5 إكسسوارات صغيرة تتزاحم وتفقد القراءة.
-- حافظ على **مساحة سلبية مقروءة (Negative Space)** بين الذراعين والجذع أو حول الرأس والعنق حتى لا تذوب الشخصية في كتلة واحدة غامضة عند الحركة.
+### 2. In practice
+- Run the solid black fill test. Turn each character fully black on a gray background. People should recognize them 100% of the time, among the rest of the cast, in under 0.5 seconds.
+- Pick one dominant shape for each main character instead of mixing all of them in one body: a circle for gentleness and warmth, an upright or inverted triangle for steadiness or sharpness, a square for weight and reliability.
+- Give each character one signature accessory that breaks out of the body mass (a silhouette breaker): a big tilted hat, a long hanging scarf, antlers, square sunglasses with a headband, a wide back basket. Do not pile on 5 small ones that compete.
+- Keep readable negative space between arms and torso and around the head and neck, so the character does not melt into one blob in motion.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ثمانية سكان في قرية زراعية يملكون نفس الجسم المربع بالبيكسل ونفس قصة الشعر المتوسطة، والفرق الوحيد بينهم هو تبديل لون السترة من أزرق إلى أخضر إلى أصفر.
-- **حيّ ✅ (ذائقة بشرية):** بمجرد لمح القبعة الصفراء العملاقة بجانب الكرة المضيئة تعرف فوراً أنها Stella، وبلمح التاج الصغير فوق الكتلة الصوفية الدائرية تعرف الحمل، وبلمح القامة الممتلئة والزعانف وأنبوبة الغوص تعرف Dave حتى قبل أن ترى وجهه.
+### 3. Dead vs alive
+- **Dead:** eight farm villagers with the same blocky pixel body and the same medium haircut. The only difference is a jacket recolored blue, green, or yellow.
+- **Alive:** a giant yellow hat beside a glowing ball is Stella. A small crown on a round woolly mass is the Lamb. A heavy frame with fins and a breathing tube is Dave, before you see his face.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Cult of the Lamb:** استثمرت اللعبة في تباين هندسي صارخ: جسم دائري أبيض ناعم تعلوه زاويتان حادتان للتاج والعباءة القرمزية، ما يضمن قراءة فورية وسط فوضى القتال والقاعدة ([ArtStation Breakdown](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained)).
-- **Dave the Diver:** حافظت MINTROCKET على ظل عريض وممتلئ ومميز لـ Dave مع عتاد الغوص أو مئزر المطعم، في مقابل قامة Bancho المستقيمة الحادة بربطة الرأس، فبرزت الشخصيات بوضوح فائق فوق الخلفيات البحرية ثلاثية الأبعاد ([ArtStation Breakdown](https://www.artstation.com/retrostyle-games1/blog/9A23g/dave-the-diver-mixing-pixel-art-with-3d)).
-- **Spiritfarer:** قبعة Stella الصفراء الواسعة وقرون Gwen وظهر Atul العريض تتيح للاعب تحديد مكان كل روح على السفينة متعددة الطوابق في لمحة بصر.
+### 4. In real games
+- *Cult of the Lamb*: a soft round white body against the sharp angles of the crown and crimson cloak reads instantly in the chaos of combat and the base ([ArtStation Breakdown](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained)).
+- *Dave the Diver*: Dave keeps a wide, full outline in diving gear or apron, against Bancho's straight, sharp figure with a headband. Both stand out over 3D sea backgrounds ([ArtStation Breakdown](https://www.artstation.com/retrostyle-games1/blog/9A23g/dave-the-diver-mixing-pixel-art-with-3d)).
+- *Spiritfarer*: Stella's wide yellow hat, Gwen's antlers, and Atul's broad back let you locate each of them on a multi-deck ship at a glance.
 
-### 5. تطبيقها في الإنتاج
-قبل الدخول في التلوين والتظليل النهائي، أنشئ مشهداً واحداً في محركك أو أداة الرسم باسم `Cast_Silhouette_Lineup` يضع جميع الشخصيات بجانب بعضها بحجمها الفعلي داخل كاميرا اللعب (`In-Game Pixel Density`) مع Shader يحوّلها للأسود الكامل. قارنها من مسافة ذراع عن الشاشة؛ أي شخصيتين تتشابه ظلالهما بنسبة تتجاوز 70% يجب تعديل طول إحداهما أو زاوية كتفيها أو عنصرها الخارجي فوراً قبل رسم أي إطار تحريك إضافي.
+### 5. In production
+Before final color and shading, make one scene named `Cast_Silhouette_Lineup` in your engine or art tool. Put every character side by side at real size inside the gameplay camera (`In-Game Pixel Density`), with a shader that turns them fully black. Compare them at arm's length from the screen. If two silhouettes are more than 70% alike, change one character's height, shoulder angle, or outer element before animating further.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المبالغة في "كسر الظل" بإكسسوارات ضخمة عشوائية لكل شخصية ثانوية تخلق ضوضاء بصرية تشبه ألعاب الـ Gacha الصاخبة وتفسد سكون العالم الدافئ. ادّخر الظلال الأشد جرأة وتميزاً للبطل والشخصيات المحورية، واجعل الشخصيات العابرة بظلال أبسط وأهدأ تخدم الخلفية.
+### 6. Limits
+Huge random accessories on every minor character create the visual noise of a loud gacha game. Save the boldest outlines for the hero and key characters. Give passers-by simpler, quieter ones that sit in the background.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا حوّلت صف شخصياتك بالكامل إلى ظلال سوداء بحجمها الفعلي داخل شاشة اللعب، هل يستطيع شخص رآها مرتين أن يسمّي كل شخصية دون تردد؟
-> **شرط الرفض:** إذا كانت الشخصيات تعتمد على لون القميص أو تفاصيل الوجه الدقيقة فقط للتمييز بينها، فالتصميم ميت بصرياً ويجب إعادة نحت الكتلة والظل.
+### 7. Taste test
+> **Ask:** With the lineup turned into black shapes at gameplay size, can someone who has seen the characters twice name each one without hesitating?
+>
+> **Reject if:** the characters depend only on shirt color or fine facial detail to be told apart.
 
----
+## 08. Save exaggerated comedy for a few beats
 
-## 08. الحركة الكوميدية المبالغ فيها لإظهار خفة الروح (Exaggerated Comedy-Beat Sprite Animation)
+**Use when:** you want short, exaggerated animations to break up the routine of management.
 
-### 1. الجوهر البشري
-ألعاب الإدارة والمتاجر تميل بطبعها إلى إيقاع هادئ متكرر: صيد، طبخ، بيع، نوم. إذا سارت كل حركات الشخصيات بنفس النعومة الرصينة طوال 25 ساعة، يزحف الخدر إلى عيني اللاعب. لكن حين تفاجئه فجأة بحركة كوميدية مبالغ فيها في لحظة ذروة — قفزة بطن مدوّية في الماء، أو ومضة حماسية لطاهي سوشي يشحذ سكينه وكأنه بطل أنمي، أو رقصة مبتهجة لطائفة كاملة — ينفجر الدوبامين بضحكة حقيقية، وتشعر أن اللعبة نفسها تبتسم لك وتستمتع معك.
+### 1. Human core
+Shop games settle into a calm loop: fish, cook, sell, sleep. If every movement has the same polite smoothness for 25 hours, the player goes numb. One overblown movement at a peak gets a real laugh.
 
-### 2. التنفيذ العملي
-- طبّق مبدأ **التحضير المبالغ فيه والذروة القصيرة (`Squash & Stretch` + `Smear Frames`)** في اللحظات الاحتفالية والانتقالية فقط (تطوير طبق، قفزة بدء النهار، فتح وصفة نادرة، أو رد فعل صدمة طريفة).
-- اجعل مدة اللقطة الكوميدية القصيرة بين **0.8 و2.2 ثانية** للقطات المتكررة (وحتى 4 ثوانٍ قابلة للتخطي للقطات ترقية الأطباق والأسلحة النادرة)، مع توقف إطارين (`Hit-Stop / Hold`) في ذروة التعبير المضحك لتلتقطه العين.
-- اصنع **تبايناً صارخاً مع الوقار**: أجمل كوميديا حركية تحدث حين يؤديها شخص جاد المظهر جداً أو ممتلئ القوام غير متوقع الرشاقة.
-- ادعم ذروة الحركة بتأثير صوتي واحد حاد ومضبوط (فرقعة، طرطشة ماء ثقيلة، صليل سكين، أو صوت تنهيدة مرتفعة) — الكوميديا البصرية نصفها توقيت سمعي.
+### 2. In practice
+- Use exaggerated anticipation and a short peak (`Squash & Stretch` + `Smear Frames`) only at celebrations and transitions: upgrading a dish, the jump that starts the day, unlocking a rare recipe, a funny shock.
+- Keep repeated gags between 0.8 and 2.2 seconds. Dish upgrades and rare weapon upgrades can run up to 4 seconds if skippable. Freeze for two frames (`Hit-Stop / Hold`) at the funniest expression so the eye catches it.
+- Contrast it with dignity. Physical comedy works best from someone who looks very serious, or a heavyset person who turns out to be agile.
+- Support the peak with one sharp, well-timed sound: a pop, a heavy splash, a knife's ring, a loud sigh. Half of visual comedy is audio timing.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عند ترقية وصفة سوشي أو بدء جولة عمل جديدة، يظهر شريط تقدم أزرق ونص "تم التطوير بنجاح!" بينما تقف الشخصية في نفس وقفة الخمول الجامدة دون أن ترمش.
-- **حيّ ✅ (ذائقة بشرية):** يقفز الغواص الممتلئ من القارب بقفزة بطن كوميدية ضخمة تطلق عموداً من الرذاذ، وفي المساء تنقلب الشاشة فجأة للقطة بيكسل سينمائية مبالغ فيها للطاهي الصامت وهو يقطّع التونة بسرعة البرق وسط لمعان نجمي.
+### 3. Dead vs alive
+- **Dead:** you upgrade a sushi recipe or start a new shift. A blue progress bar fills, "Upgrade successful!" appears, and the character stands in their idle pose without blinking.
+- **Alive:** the heavyset diver leaves the boat in an enormous belly flop that sends up a column of spray. That evening the screen cuts to a pixel close-up of the silent chef slicing tuna at lightning speed in a shower of sparkles.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dave the Diver:** تحوّل لقطات الـ Pixel-Art الكوميدية المبالغ فيها (تحضير Bancho للأطباق المطوّرة، ردود فعل Duff المهووس، وقفزة Dave في البحر) المهام الإدارية المتكررة إلى مكافآت بصرية ينتظرها اللاعب بابتسامة في كل جلسة ([ArtStation Breakdown](https://www.artstation.com/retrostyle-games1/blog/9A23g/dave-the-diver-mixing-pixel-art-with-3d)). ويقول مخرجها في [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) إنهم مزجوا فن البكسل بعناصر ثلاثية الأبعاد ليكتسب العالم عمقاً.
-- **Cult of the Lamb:** تبالغ اللعبة في ردود فعل الأتباع الكرتونية — القفز المبتهج بعيون متسعة، أو التقيؤ الكرتوني الصاخب، أو التلويح العنيف في الطقوس — لتخفيف وطأة الإدارة وإبقاء الطرافة حية. ويقول Jay Armstrong، مخرج التصميم في Massive Monster، في [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) إن الفن اللطيف يقرّب الأتباع منك فتعظم الكلفة العاطفية حين تؤذيهم، أو حتى حين يموت المفضّل منهم هرماً.
+### 4. In real games
+- *Dave the Diver*: exaggerated pixel-art cutscenes (Bancho preparing upgraded dishes, the obsessive Duff's reactions, Dave's jump into the sea) turn repeated tasks into rewards players look forward to ([ArtStation Breakdown](https://www.artstation.com/retrostyle-games1/blog/9A23g/dave-the-diver-mixing-pixel-art-with-3d)). Its director says they mixed pixel art with 3D elements to give the world depth ([Game Developer, Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver)).
+- *Cult of the Lamb*: followers overreact with wide-eyed jumps, noisy vomiting, and wild waving at rituals. Jay Armstrong, design director at Massive Monster, says the cute art brings followers closer to you, so the emotional cost grows when you hurt them, or when a favorite dies of old age ([Game Developer, Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb)).
 
-### 5. تطبيقها في الإنتاج
-لا تبدد وقت الرسام على تحريك كل مهمة صغيرة بشكل كوميدي؛ اختر **5 إلى 8 "محطات إيقاعية" (Beat Anchors)** فقط تتكرر بمعدل 1–3 مرات في الساعة (فتح المتجر، ترقية سلاح/أداة، أول بيع ناجح لسلعة نادرة، إخفاق طريف في الطهي). اعمل لها `AnimationPlayer` مستقل بزوم كاميرا خفيف (`1.0x -> 1.15x`) وهزة طفيفة (`Camera Shake` بمقدار 2–4 بيكسل) مع زر تخطي فوري (`Skip`) بعد أول مرة يشاهدها اللاعب حتى لا تتحول النكتة إلى عائق بعد التكرار العاشر.
+### 5. In production
+Do not animate every small task as comedy. Choose 5 to 8 beat anchors that come up 1 to 3 times an hour: opening the shop, upgrading a weapon or tool, the first sale of a rare item, a funny cooking failure. Give each its own `AnimationPlayer` with a light camera zoom (`1.0x -> 1.15x`) and a slight `Camera Shake` of 2 to 4 pixels. Add an instant `Skip` button after the first viewing, so the joke survives its tenth showing.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الكوميديا المبالغ فيها إذا حُشرت داخل مشهد حزن صادق أو لحظة اعتراف عاطفي تكسر الصدق وتجعل اللاعب يشعر أن اللعبة تسخر من مشاعره. كما أن تشغيل مشهد كوميدي مدته 5 ثوانٍ غير قابل للتخطي في كل عملية تصنيع متكررة يحوّل الابتسامة الأولى إلى غضب عارم في الساعة العاشرة.
+### 6. Limits
+Exaggerated comedy inside sincere grief makes the player feel mocked. An unskippable 5-second gag on every repeated craft turns the first smile into anger by hour ten.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل هناك لحظتان على الأقل في أول ساعة لعب جعلتا عين المختبِر تلمع بابتسامة عفوية بسبب حركة جسدية مبالغ فيها وطريفة لشخصية ما؟
-> **شرط الرفض:** إذا كانت كل أفعال الشخصيات تؤدى بحركات خطية هادئة ومحايدة بلا ذروة كوميدية ولا مفاجأة في التوقيت، فالتحريك جامد ويجب حقن محطات الإيقاع بحيوية حركية حقيقية.
+### 7. Taste test
+> **Ask:** In the first hour of play, are there at least two moments where a tester smiles spontaneously at an exaggerated, funny physical movement?
+>
+> **Reject if:** every action is performed in calm, neutral, linear motion with no comic peak and no surprise in the timing.
 
----
+## 09. Let the portrait contradict the line
 
-## 09. التغيرات الدقيقة في تعابير البورتريه أثناء الحوار (Micro-Expressive Portrait Shifts During Dialogue)
+**Use when:** you are drawing facial states and linking them to subtext during conversation.
 
-### 1. الجوهر البشري
-في ألعاب المقهى والحانة والقرية، يقضي اللاعب ساعات يقرأ الحوار وهو يحدّق في بورتريه الشخصية على الشاشة. إذا بقي البورتريه جامداً كصورة جواز سفر أو اكتفى بأربع صور فجة (سعيد، غاضب، حزين، عادي)، يموت المعنى الخفي (Subtext) بين السطور. في الواقع البشري، أصدق اللحظات هي الارتجافة الصغيرة: إشاحة العين جانباً عند الكذب، ارتخاء الكتفين بعد رشفة دافئة، ابتسامة متكلفة تخفي الإحراج، أو رمشة بطيئة تكشف الإرهاق. هذه الإشارات الدقيقة هي ما يحوّل مربع النص إلى إنسان يجلس أمامك فعلاً.
+### 1. Human core
+If a portrait stays as still as a passport photo, or has only four blunt faces (happy, angry, sad, normal), the subtext dies. People give themselves away in small movements: eyes sliding off during a lie, a slow tired blink.
 
-### 2. التنفيذ العملي
-- صمّم **6 إلى 10 حالات تعبيرية دقيقة** لكل شخصية محورية، وخصص نصفها لمشاعر مركّبة لا أساسية: `forced_smile` (ابتسامة مجاملة)، `averted_gaze` (نظرة جانبية متهربة)، `tired_sigh` (إرهاق مسائي)، `embarrassed_blush` (خجل خفيف)، و`quiet_relief` (ارتياح دافئ بعد الشرب).
-- غيّر تعبير البورتريه **داخل الجملة الواحدة** عبر وسوم نصية (`Inline Tags`) لا فقط عند بداية الفقرة؛ تغيّر النظرة في منتصف الجملة عند كلمة حساسة يعطي إيقاع تمثيل مسرحي مذهل.
-- أضف حركة خمول حية للبورتريه نفسه: **رمش عيون غير منتظم** (كل 2.5–6 ثوانٍ بعشوائية طبيعية، وأحياناً رمشتان متتابعتان)، وتنفس خفيف بمقدار 1–2 بيكسل، أو حركة يد ترفع الكوب وتضعه.
-- استخدم **التنافر بين الكلام والبورتريه** كأداة سردية: الشخصية تقول "أنا بخير تماماً، لا تقلق" بينما يتحول البورتريه قبل الكلمة الأخيرة إلى نظرة هابطة وابتسامة متوترة.
+### 2. In practice
+- Design 6 to 10 fine expression states for each key character, half of them mixed emotions: `forced_smile` (polite), `averted_gaze` (evasive side glance), `tired_sigh` (evening fatigue), `embarrassed_blush` (light shyness), `quiet_relief` (warmth after a drink).
+- Change the expression inside a single sentence with `Inline Tags`, as well as at the start of a paragraph.
+- Give the portrait idle life: irregular blinks every 2.5 to 6 seconds, sometimes two in a row, light breathing of 1 to 2 pixels, or a hand that lifts the cup and puts it down.
+- Use disagreement between speech and portrait. "I'm completely fine, don't worry," she says, and just before the last word her eyes drop and her smile tightens.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** زبون المقهى يحكي عن فشله العاطفي لمدة ثلاث دقائق وصورته الثابتة تبتسم نفس الابتسامة العريضة منذ دخوله، ثم تتبدل فجأة لصورة "حزن مبالغ فيه مع دموع أنمي" عند آخر سطر.
-- **حيّ ✅ (ذائقة بشرية):** أثناء قول الزبون "الأمور في البيت ممتازة!" يشيح البورتريه بعينيه نحو الكوب وتنخفض زاوية فمه قليلاً، وحين يرشف القهوة الدافئة تتنهد الشخصية وترتخي حاجباها ببطء فيشعر اللاعب أنه اخترق قناعها دون كلمة واحدة.
+### 3. Dead vs alive
+- **Dead:** a café customer talks about a failed relationship for three minutes with the same broad smile he walked in with. On the last line he swaps to an exaggerated sad face with anime tears.
+- **Alive:** the customer says "Things at home are great!" while his eyes slide to the cup and one corner of his mouth drops. He sips, sighs, and his brows slowly loosen.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Coffee Talk:** اعتمدت Toge Productions على تغيرات دقيقة في وضعيات الرأس والنظرات والإيماءات فوق المنضدة (إمساك الكوب، الالتفات، التوتر الخفي) لتعويض ثبات الكاميرا وإشعار اللاعب بحميمية الجلسة الليلية.
-- **VA-11 Hall-A:** بورتريهات الـ Pixel-Art وتبدلاتها اللحظية مع حركة الشفاه ونظرات Jill والزبائن — خاصة عند تأثرهم بنسبة الكحول — تكشف السخرية والتعب والانكسار بين سطور الحوار الجاف ([Medium Analysis](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b)).
-- **Stardew Valley:** رغم صغر بورتريهات البيكسل، استخدم بارون تعبيرات محددة جداً كالخجل والتجهم والدهشة والنظرة الجانبية لفضح تناقضات السكان مع كلامهم. ويقول بارون في [PC Gamer — Stardew Valley Interview](https://www.pcgamer.com/stardew-valley-interview/) إنه لم يرسم فن البكسل قبلها، وظلّ يعيد العمل كلما تحسنت مهارته.
+### 4. In real games
+- *Coffee Talk*: small changes in head position, gaze, and gesture over the counter (holding the cup, turning away) make up for the fixed camera and keep the late-night talk intimate.
+- *VA-11 Hall-A*: quick portrait swaps, lip movement, and the looks of Jill and her customers, especially as alcohol takes effect, reveal tiredness and hurt between dry lines ([Medium Analysis](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b)).
+- *Stardew Valley*: Barone used very specific expressions (blushing, scowling, surprise, a side glance) to expose where residents contradict their own words. He says he had not drawn pixel art before and kept redoing work as he improved ([PC Gamer, Stardew Valley Interview](https://www.pcgamer.com/stardew-valley-interview/)).
 
-### 5. تطبيقها في الإنتاج
-وفّر 60% من جهد الرسم ببناء البورتريه كطبقات منفصلة (`Modular Portrait Layers`): طبقة الجسم/الكتفين (2–3 وضعيات)، طبقة العينين (5 حالات + إطار نصف مغمض للرمش)، طبقة الحاجبين (4 حالات)، وطبقة الفم (4 حالات + إطاري حركة كلام متزامنين مع أصوات الحروف `Voice Blips`). اربطها بوسوم نصية بسيطة مثل `[expr=avert_gaze]` و`[pause=0.35]` داخل نص الحوار في محركك (Godot `RichTextLabel` أو أداة الحوار)، فيتحكم الكاتب مباشرةً بإيقاع التمثيل دون انتظار المبرمج.
+### 5. In production
+Save 60% of the drawing work by building portraits from separate layers (`Modular Portrait Layers`):
+- Body and shoulders: 2 to 3 poses.
+- Eyes: 5 states plus one half-closed frame for blinking.
+- Brows: 4 states.
+- Mouth: 4 states plus two talking frames synced to the `Voice Blips`.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تغيير البورتريه مع كل ثلاث كلمات يحوّل المشهد إلى عرض متشنج يشتت القراءة ويفقد الإيماءة وزنها. اجعل التبديل محصوراً بالتحولات العاطفية الحقيقية (1–2 تبديل لكل جملتين أو ثلاث)، واترك للوجه وقتاً ليستقر وتقرأه العين بوضوح.
+Drive them with tags in the dialogue text, such as `[expr=averted_gaze]` and `[pause=0.35]`, through Godot's `RichTextLabel` or your dialogue tool, so the writer controls the acting.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل هناك مشهد حوار واحد على الأقل يكذّب فيه تعبير البورتريه الدقيق ما تقوله الشخصية بلسانها، ويفهم اللاعب الكذبة فوراً دون شرح؟
-> **شرط الرفض:** إذا كانت البورتريهات ثابتة كملصقات جامدة، أو تقتصر على 3–4 مشاعر فجة تتغير مع بداية الصندوق فقط، فالتمثيل ميت ويجب إضافة طبقة التعابير الدقيقة.
+### 6. Limits
+Changing the portrait every three words makes the scene twitch and robs each gesture of weight. Switch only on real emotional turns (1 to 2 changes per two or three sentences), and give the face time to settle so it can be read.
 
----
+### 7. Taste test
+> **Ask:** Is there at least one dialogue scene where a fine portrait expression contradicts what the character says, and the player catches the lie at once?
+>
+> **Reject if:** portraits are static stickers, or are limited to 3 or 4 blunt emotions that change only at the start of a text box.
 
-## 10. الرفيق الحيواني الصامت كمرساة حنان ثابتة (Tactile Companion Mascot Anchor)
+## 10. Add a silent pet that never leaves
 
-### 1. الجوهر البشري
-حين تتعامل لعبتك مع موضوعات ثقيلة — وداع الأرواح، مؤامرات غامضة، إيجار متأخر، أو هموم زبائن منهكين — يحتاج اللاعب إلى "نقطة ارتكاز عاطفية" لا تخونه ولا تحاكمه ولا ترحل عنه ولا تطلب منه حلّ أزمتها النفسية. الرفيق الحيواني الصامت (قطة نائمة على حافة الطاولة، أو هرّة صغيرة تلاحقك فوق أسطح السفينة) يعمل كمُعدّل حراري للقلب: لمسة واحدة، صوت خرخرة دافئ، والتفاف ذيل كسول يعيدان للاعب شعور "البيت" وسط كل ما يتقلب حوله.
+**Use when:** you are designing a pet or silent companion to balance the weight of visitors' stories.
 
-### 2. التنفيذ العملي
-- ضع الرفيق في **قلب الفضاء اليومي** (على طرف منضدة المتجر، بجانب السرير، أو ملازماً لخطوات البطل)، بحيث تراه العين في 70%+ من وقت اللعب الهادئ.
-- اجعل التفاعل معه **لمسياً فورياً وبلا قوائم**: نقرة واحدة أو زر واحد يمنحك استجابة حسية فورية (خرخرة `Purr` دافئة، انحناء ظهر، غلق عينين بارتياح، أو قفزة صغيرة) في أقل من 0.2 ثانية.
-- أعطِ الرفيق **حياة صغيرة مستقلة** في الخلفية: ينام ملفوفاً عند المطر، يتبع ذبابة أو حشرة بعينيه، يتمطى عند بزوغ الصباح، أو ينكمش قليلاً عند دخول زبون مريب ليكون مؤشراً حدسياً صامتاً.
-- لا تثرثر بلسان الرفيق ولا تحوّله إلى "مساعد شرح تعليمي مزعج" (Tutorial Navi) يقاطعك بالنصائح؛ قوته كلها في صمته الدافئ ووجوده الملموس.
+### 1. Human core
+When your game deals with goodbyes, late rent, or exhausted customers, the player needs one thing that will not betray them, judge them, leave, or ask to be fixed. A cat asleep on the edge of the counter does that job.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** طائر أو قطة تطفو بجانب البطل وتفتح نافذة نص كل دقيقتين لتقول: "مرحباً! لا تنسَ الضغط على زر B لفتح المخزون! أنت تقوم بعمل رائع يا صديقي!".
-- **حيّ ✅ (ذائقة بشرية):** قطة سوداء تنام بهدوء على زاوية مكتب الأعشاب وسط المطر الإنجليزي، لا تنطق حرفاً، لكن كلما مسحت عليها برقت عيناها وخرخرت بصوت عميق يهدّئ أعصابك، أو تلتفت بقلق خفيف حين يقف أمامك زائر غير مأمون.
+### 2. In practice
+- Put the companion at the center of daily space (the end of the counter, beside the bed, at the hero's heels), visible for 70% or more of quiet play time.
+- Make interaction tactile, instant, and free of menus. One click or button gives a physical response in under 0.2 seconds: a warm `Purr`, an arched back, contented closed eyes, a small hop.
+- Give it a small life of its own in the background. It sleeps curled up when it rains, follows a fly with its eyes, stretches at dawn, and shrinks back a little when a suspicious customer enters, which serves as a silent warning.
+- Do not speak for it or turn it into a tutorial helper that interrupts with tips. Its strength is silence and presence.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Strange Horticulture:** أصبحت القطة السوداء Hellebore النائمة على طاولة المتجر — وإمكانية مداعبتها لتسمع خرخرتها الدافئة وسط أجواء الغموض الغامق — أحد أكثر التفاصيل المحبوبة في اللعبة لأنها رسّخت دفء "المكان الآمن" مقابل رعب المدينة بالخارج ([PC Gamer](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/)).
-- **Spiritfarer:** ترافق القطة Daffodil البطلة Stella في كل قفزة ومهمة ووداع (وحتى في اللعب التعاوني)، فتظل الثابت الحنون الوحيد حين ترحل كل الأرواح الأخرى عبر Everdoor.
+### 3. Dead vs alive
+- **Dead:** a cat floats beside the hero and opens a text box every two minutes: "Hi there! Don't forget to press B to open your inventory! You're doing great, friend!"
+- **Alive:** a black cat sleeps on the corner of the herbalist's desk while English rain runs down the window. It never says a word. Stroke it and its eyes gleam and it purrs, low and deep. When an untrustworthy visitor stands at the counter, it turns its head, slightly uneasy.
 
-### 5. تطبيقها في الإنتاج
-بناء مرساة حنان لا يكلف ميزانية ضخمة: يكفي 4–5 حلقات تحريك بسيطة (`sleep_loop`, `pet_react`, `stretch`, `curious_look`, `alert_ear_twitch`) مع 3 عينات صوتية حقيقية مسجلة لخرخرة أو همهمة حيوانية تُشغَّل بنغمة متغيرة قليلاً (`pitch_scale` بين `0.95` و`1.05`) لتجنب التكرار الآلي. اربط حالة `alert_ear_twitch` بوسم بسيط على الزوار المريبين أو الطقس العاصف لتدمج الرفيق عضوياً في سرد العالم دون سطر حوار واحد.
+### 4. In real games
+- *Strange Horticulture*: Hellebore, the black cat asleep on the shop table, can be petted for a warm purr. She became one of the game's best-loved details because she made the shop a safe place against the dread outside ([PC Gamer](https://www.pcgamer.com/how-strange-horticultures-devs-went-from-flash-to-one-of-the-best-games-of-the-year/)).
+- *Spiritfarer*: the cat Daffodil goes with Stella through every jump, task, and goodbye, including in co-op play. Daffodil is the one constant as the other spirits leave through the Everdoor.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا حوّلت رعاية الرفيق الحيواني إلى شريط جوع مرهق يعاقبك بمرضه أو موته عند انشغالك بالمتجر، فقد حولت مرساة الأمان إلى عبء قلق جديد يدمر وظيفتها النفسية. كما أن حشر "زر مداعبة الكلب" كعنصر دعاية منفصل بلا اندماج في المكان والإضاءة والصوت يبدو كحيلة تسويقية جوفاء.
+### 5. In production
+4 to 5 simple animation loops are enough (`sleep_loop`, `pet_react`, `stretch`, `curious_look`, `alert_ear_twitch`), with 3 real recorded samples of purring or animal murmurs. Vary their pitch slightly (`pitch_scale` between `0.95` and `1.05`) to avoid mechanical repetition. Link `alert_ear_twitch` to a simple tag on suspicious visitors or stormy weather, and the companion joins the storytelling without a line of dialogue.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يعود اللاعبون لمداعبة الرفيق الحيواني أو النظر إليه بعد انتهاء مشهد ثقيل دون وجود أي مكافأة رقمية أو نقاط خبرة تجبرهم على ذلك؟
-> **شرط الرفض:** إذا كان الرفيق مجرد أداة شروح تعليمية ثرثارة، أو زينة جامدة بلا استجابة لمسية ولا صوتية ولا تفاعل مع جو المكان، فهو ميت ويجب إعادة تصميمه ككائن حي دافئ.
+### 6. Limits
+If you add a hunger bar that punishes the player with the pet's illness or death while they are busy in the shop, the safe anchor becomes another source of worry. A pet-the-dog button added for publicity, with no connection to the place, its light, or its sound, comes across as hollow marketing.
 
+### 7. Taste test
+> **Ask:** After a heavy scene, do players go back to pet or look at the companion when no number or experience points push them to?
+>
+> **Reject if:** it is a chatty tutorial device, or a stiff ornament with no touch response, no sound, and no reaction to the mood of the place.
 
----
+## 11. Give the rude character a reason
 
-## 11. القشرة الصعبة التي تخفي هشاشة مؤثرة (Abrasive Shell Hiding Earned Vulnerability)
+**Use when:** you are building a harsh or arrogant character whose trust should feel like a win.
 
-### 1. الجوهر البشري
-الشخصية التي تصدّك في البداية بجفاء أو تعالٍ أو صرامة مزعجة تصنع توتراً درامياً لا تملكه الشخصيات الودودة بطبعها. في ألعاب المحاكاة السردية، لا يُقاس عمق العلاقة بعدد القلوب بل بحجم الحاجز الذي تكسّر بصبر اللاعب؛ وحين تكتشف أن الغطرسة مجرد درع هشّ يخفي خوفاً مريعاً من الفقد أو العجز أو الرفض، تتحول أول ابتسامة صادقة منها إلى انتصار عاطفي يظل عالقاً في صدرك.
+### 1. Human core
+A character who pushes you away creates tension that friendly ones cannot. When the arrogance turns out to cover a fear of loss, helplessness, or rejection, the first sincere smile is a victory.
 
-### 2. التنفيذ العملي
-- اربط القسوة السطحية **بدافع نفسي محدد ومقنع** منذ اليوم الأول (كبرياء جريح، خوف من أن يصبح عبئاً، أو محاولة يائسة لحماية شقيق مريض)، لا مجرد وقاحة عشوائية بلا جذر.
-- وزّع انكسار القشرة على **4 مراحل متباعدة**: (1) صدّ فظ وجلي، (2) هفوة عابرة يظهر فيها لطف خجول ثم يُنكَر فوراً، (3) أزمة مكشوفة تهتز فيها السيطرة، (4) اعتراف متأخر يفسّر القسوة دون أن يمحو حدّة طبع الشخصية تماماً.
-- خصّص **سلوكاً غير متوقع** يفضح الهشاشة قبل الحوار بزمن طويل: عجوز متجهم يترك طعاماً للطيور سراً، أو فتاة متعالية تحتفظ بصورة قديمة باهتة في درج غرفتها.
-- احتفظ بنسبة **30% من خشونة الشخصية** حتى بعد كسب ثقتها؛ الانقلاب المفاجئ من فظّ إلى "ملاك لطيف" يقتل مصداقية القوس الدرامي فوراً.
+### 2. In practice
+- Tie the harshness to a specific, convincing motive from day one: wounded pride, fear of becoming a burden, a desperate attempt to protect a sick sibling.
+- Break the shell in 4 separated stages: (1) blunt, open rejection, (2) a slip of shy kindness, denied at once, (3) an exposed crisis where control shakes, (4) a late confession that explains the harshness without erasing it.
+- Plant one unexpected behavior that betrays the fragility long before the dialogue does. A scowling old man secretly feeds birds. A haughty girl keeps a faded photo in her drawer.
+- Keep 30% of the roughness after trust is won. A flip to sweet angel kills the arc.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية متعجرفة تصرخ في وجهك "أنت مزعج، ابتعد عني!" لمدة ثلاثة أيام، ثم في اليوم الرابع بمجرد إهدائها ثلاث زهور تتبدل فجأة لتقول بخطاب محفوظ: "آسفة، كنت قاسية لأنني أخاف الحب، أنت الآن أعز صديق لي!".
-- **حيّ ✅ (ذائقة بشرية):** شقيقان صاخبان يتنمران على طاقم السفينة ويتشرطان بوقاحة على الوجبات، حتى تكتشف ببطء أن الأصغر متجمد في غيبوبة وأن الأكبر يصرخ في وجه الجميع لأنه مرعوب من اللحظة التي سيضطر فيها للاعتراف بأن أخاه رحل فعلاً.
+### 3. Dead vs alive
+- **Dead:** for three days she shouts, "You're annoying, get away from me!" On day four you hand her three flowers and she recites: "I'm sorry. I was cruel because I'm afraid of love. You're my best friend now!"
+- **Alive:** two loud brothers bully the ship's crew and make rude demands about meals. Slowly you learn that one of them has been unresponsive for a long time, and that the other shouts at everyone because he dreads the moment he must admit his brother is gone.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Spiritfarer:** قدّمت الثنائي Bruce وMickey كأكثر الضيوف استفزازاً وتنّمراً على السفينة حتى يكرههم اللاعب في البداية، قبل أن تكشف الرحلة أن كل هذا الضجيج كان محاولة مكسورة من Bruce لحفظ كرامة أخيه الميت سريرياً وإنكار الفقد، وهو ما حوّل الغضب إلى تعاطف موجع. ويقول مخرجها الإبداعي في [Origin Story](https://www.originstory.show/episodes/nick-guerin) إن الفريق لم يُرد أن يحب اللاعب هذين الأخوين، بل أن يفهم أن عليه رعايتهما رغم سوء طباعهما.
-- **Stardew Valley:** بنى إريك بارون شخصيات مثل Haley المتعالية وGeorge الحادّ المتبرّم بحيث ترفضك بوضوح في الأسابيع الأولى، ليكتشف اللاعب لاحقاً ألم الحادث الذي أقعد George وشعوره بالعجز، وتخلي Haley التدريجي عن السطحية باكتشاف متعة التصوير والبساطة.
+### 4. In real games
+- *Spiritfarer*: Bruce and Mickey are the ship's most provoking guests. The noise turns out to be Bruce's broken attempt to protect the dignity of his brain-dead brother and deny the loss. The creative director says the team did not want the player to love these brothers, but to understand that they must care for them despite their bad temper ([Origin Story](https://www.originstory.show/episodes/nick-guerin)).
+- *Stardew Valley*: haughty Haley and irritable George reject you clearly in the first weeks. Later you learn about the accident that disabled George, and Haley gradually drops her superficiality as she discovers photography.
 
-### 5. تطبيقها في الإنتاج
-أضف في نظام العلاقات حقل `armor_level` منفصل عن `affinity_points` (مثلاً من `3` إلى `0`). لا ينخفض `armor_level` بالهدايا المتكررة وحدها، بل بـ **أفعال ثبات محددة** (عدم الرد بعنف، تلبية طلب صعب بلا تذمر، أو زيارة الشخصية في يوم ممطر). في شجرة الحوار، دع الشخصية تستخدم نفس أسلوبها الجاف لكن مع تغيير بسيط في النية (من "اخرج من هنا" إلى "لا تتأخر في البرد، أغلق الباب خلفك")، فيشعر اللاعب بالتقارب دون خطب درامية مصطنعة.
+### 5. In production
+Add an `armor_level` field (for example from `3` down to `0`), separate from `affinity_points`. Repeated gifts alone never lower it. Specific acts of steadiness do: not answering with aggression, meeting a hard request without complaint, visiting on a rainy day. In the dialogue tree, keep the dry style and shift the intent, from "Get out of here" to "Don't stay out in the cold. Shut the door behind you."
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تجاوزت القسوة الحدّ إلى إساءة مستمرة بلا أي ومضة إنسانية خلال أول 2–3 ساعات، سيتجاهل اللاعب الشخصية تماماً ولن يكتشف هشاشتها أبداً. كما أن تكرار نفس قوس "الفظّ ذو القلب الذهبي" لأكثر من شخصيتين في الطاقم يحوّله من مفاجأة مؤثرة إلى قالب مكرر ومكشوف.
+### 6. Limits
+Constant abuse with no human flash in the first 2 to 3 hours makes players ignore the character, so they never find the fragility. Using the gruff-with-a-heart-of-gold arc for more than two cast members makes it a visible template.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد سبب إنساني حقيقي يبرّر قسوة هذه الشخصية قبل أن تبدأ بالانفتاح، وهل تحتفظ بجزء من طبعها الحادّ حتى بعد أن تثق باللاعب؟
-> **شرط الرفض:** إذا انقلبت الشخصية من عدائية كرتونية إلى طيبة مصطنعة فور بلوغ رقم معين من النقاط دون حدث كاشف ولا بقايا من طبعها الأصلي، فالقوس ميت ويجب إعادة كتابته.
+### 7. Taste test
+> **Ask:** Is there a real human reason for the harshness before the character opens up, and do they keep part of their sharp temper after they trust the player?
+>
+> **Reject if:** they flip from cartoon hostility to artificial kindness at a point threshold, with no revealing event and no trace of the original temper.
 
----
+## 12. Make the debt collector funny
 
-## 12. الشريك الدائن أو المرشد الماكر كمحرّك كوميدي (Lovably Ruthless Mentor/Creditor Foil)
+**Use when:** you are designing the character who pushes the hero into work and adventure with likable sarcasm.
 
-### 1. الجوهر البشري
-البطل الوديع المسترخي يحتاج أحياناً إلى شوكة طريفة في خاصرته تدفعه خارج منطقة راحته. في ألعاب المتاجر والإدارة، وجود شريك ماكر أو دائن صارم خفيف الظل — يبتسم وهو يذكّرك بموعد القسط أو يورّطك في مشروع مجنون باسم "الفرصة الذهبية" — يخلق محرّكاً درامياً وكوميدياً لا ينطفئ. إنه يمنح الحلقة اليومية إلحاحاً مرحاً يجعل العمل والربح لعبة شدّ وجذب ساخرة بين شخصيتين متكاملتين، لا مجرد عدّاد أموال بارد في الزاوية.
+### 1. Human core
+An easygoing hero needs a thorn in the side. A partner or creditor who smiles while reminding you of the installment, or drags you into a mad project as a golden opportunity, gives the daily loop an urgency that a money counter in the corner cannot.
 
-### 2. التنفيذ العملي
-- صمّم **تضاداً طبعياً حاداً** مع البطل: إذا كان البطل طيباً ومستسلماً للهدوء، اجعل الشريك انتهازياً، سريع الكلام، عملياً ببرود مضحك، ومولعاً بالصفقات أو الخطط الملتوية.
-- اجعل ضغطه **ملموساً لكن غير مؤذٍ نفسياً**: مهلة أسبوعية واضحة، نسبة عمولة طريفة، أو مهمة غوص غير مخطط لها يزجّك فيها بحجة "لن تستغرق خمس دقائق".
-- امنح الشريك **ثلاث لحظات إنسانية عابرة** عبر اللعبة (مثلاً يعترف بعجزه حين يشتد الخطر، أو يقف فعلاً لإنقاذك من مأزق حقيقي) ليبقى محبوباً لا مكروهاً.
-- اجعل تدخلاته **قصيرة وإيقاعية** (2–4 أسطر سريعة مع نكتة بصرية أو حركة جسدية مبالغة) عند نقاط التحول بين النهار والليل حتى لا يبطّئ الحلقة الأساسية.
+### 2. In practice
+- Set a sharp contrast of temperament. If the hero is kind and wants quiet, make the partner opportunistic, fast-talking, comically practical, and fond of deals or crooked plans.
+- Make the pressure concrete but not hurtful: a clear weekly deadline, a funny commission rate, an unplanned dive that "won't take five minutes."
+- Give the partner three brief human moments across the game, such as admitting helplessness when danger grows, or stepping in to save you from real trouble.
+- Keep interventions short and rhythmic: 2 to 4 quick lines with a visual gag or exaggerated movement, at the turn between day and night, so the core loop does not slow down.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مستشار تجاري رسمي يظهر في نافذة تعليمية جافة ويقول: "تذكير: لديك 5 أيام لجمع 1000 عملة ذهبية لتجنب الإخفاق، أنصحك ببيع السلع الأعلى هامشاً".
-- **حيّ ✅ (ذائقة بشرية):** جنّية قروض تبتسم بعينين لامعتين وهي تعدّل عقد الدين وتقول للبطلة المرتبكة: "لا تقلقي يا عزيزتي، إما أن تسدّدي عشرة آلاف قطعة يوم الأحد، أو أستولي على بيتك وننتقل للعيش في صندوق كرتوني جميل — الرأسمالية رائعة، أليس كذلك؟".
+### 3. Dead vs alive
+- **Dead:** a business adviser in a tutorial window: "Reminder: you have 5 days to collect 1,000 gold to avoid failure. I recommend selling higher-margin goods."
+- **Alive:** a loan fairy, eyes shining, amends the contract in front of a flustered heroine: "Don't worry, sweetie. Either you pay ten thousand on Sunday, or I take your house and you move into a lovely cardboard box. Isn't capitalism wonderful?"
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dave the Diver:** شخصية Cobra الصاخب الماكر هو الشرارة التي تنتشل Dave من إجازته الشاطئية الهادئة وتورّطه في الغوص في الثقب الأزرق وإدارة مطعم السوشي مع Bancho؛ انتهازيته المرحة وخططه الغريبة تصنع ديناميكية ثلاثية طريفة تجعل كل فصل جديد ينطلق بابتسامة.
-- **Recettear: An Item Shop's Tale:** أرست الجنية Tear القاعدة الذهبية لهذا النوع؛ فهي دائنة صارمة ترغم البطلة العفوية Recette على تعلم التسعير والمساومة وتوظيف المغامرين لتسديد ديون والدها أسبوعياً، فحوّلت التوتر الاقتصادي إلى كوميديا شخصية حيّة لا تُنسى. للاستزادة: [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design).
+### 4. In real games
+- *Dave the Diver*: loud, sly Cobra pulls Dave out of a quiet beach vacation and into diving the Blue Hole and running a sushi restaurant with Bancho. His cheerful opportunism and odd plans make a comic trio that kicks off each new chapter.
+- *Recettear: An Item Shop's Tale*: Tear is a strict creditor who forces the carefree Recette to learn pricing, haggling, and hiring adventurers in order to pay her father's debts week by week. The economic tension becomes character comedy. For further reading: [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design).
 
-### 5. تطبيقها في الإنتاج
-استخدم هذا الشريك بديلاً عضوياً عن واجهة الـ Tutorials والـ Quest Trackers الجافة. اربط حالة الاقتصاد الأسبوعي (`debt_progress_ratio`) بـ 3 حزم حوارات ديناميكية له: حزمة ساخرة متعجلة عند التأخر (`< 40%`)، حزمة مشجعة انتهازية عند الاقتراب (`40%–85%`)، وحزمة مندهشة تخفي إعجابها عند السداد المبكر (`> 85%`). ضعه فيزيائياً في موقع ثابت يمر به اللاعب يومياً (على سطح القارب أو زاوية المنضدة) حتى يصبح حضوره جزءاً من إيقاع الصباح والمساء.
+### 5. In production
+Let this partner replace dry tutorials and quest trackers. Link the weekly economy (`debt_progress_ratio`) to 3 dynamic dialogue packs:
+- Late (`< 40%`): sarcastic and hurried.
+- Getting close (`40%–85%`): encouraging and opportunistic.
+- Paid early (`> 85%`): astonished, hiding admiration.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تجاوزت انتهازية الشريك حدود الطرافة وصار يستولي على تعب اللاعب بلا مقابل أو يهينه باستمرار بلا كاريزما، سيتحول إلى مصدر إحباط حقيقي يقتل دفء اللعبة. كذلك تجنّب جعله يوقف اللعب بمقاطعات إجبارية طويلة كل يوم؛ ضربته الكوميدية تنجح حين تكون سريعة كلسعة ذكية لا كمحاضرة مطوّلة.
+Stand the partner in one fixed place the player passes every day (the boat deck, the corner of the counter), so they become part of the morning and evening rhythm.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يبتسم اللاعب أو يتمتم بسخرية ودودة حين يرى هذا الشريك يلوّح له بفاتورة أو "خطة عبقرية جديدة"، بدلاً من أن ينقر بسرعة لتخطي كلامه؟
-> **شرط الرفض:** إذا بدا الشريك مجرد نافذة شرح إدارية مملة بلا شخصية، أو تحول إلى متنمر مزعج يتمنى اللاعب طرده من المتجر، فالتصميم ميت ويجب إعادة ضبط توازن المكر وخفة الدم.
+### 6. Limits
+If the partner keeps taking the fruit of the player's work for nothing, or insults them constantly without charisma, the warmth dies. Avoid long forced interruptions every day. The gag works as a quick sting and fails as a lecture.
 
----
+### 7. Taste test
+> **Ask:** Does the player smile or mutter something fondly sarcastic when this partner waves a bill or a brilliant new plan, instead of clicking to skip?
+>
+> **Reject if:** the partner is a dull explanation window with no personality, or an annoying bully the player wants thrown out of the shop.
 
-## 13. تفضيلات حسية مميزة تحوّل المعرفة إلى ألفة (Signature Preference & Sensory Anchor)
+## 13. Give each guest a taste worth remembering
 
-### 1. الجوهر البشري
-في الحياة الواقعية، من أعمق صور المحبة أن يضع أحدهم أمامك كوبك المفضل بالطريقة الدقيقة التي تحبها دون أن تسأله. في ألعاب الطبخ والمقاهي والمتاجر، عندما ترتبط كل شخصية بحساسية ذوقية خاصة — وجبة تذكّرها بطفولتها، بهار يثير اشمئزازها، أو مشروب تلجأ إليه فقط حين تكون منهكة — يتحول نظام الحِرفة من تلبية أوامر آلية إلى لغة تعاطف صامتة. لحظة أن يتذكّر اللاعب ذوق الضيف بذاكرته لا بسهم مضيء فوق الشاشة، يشعر أن بينهما علاقة حقيقية.
+**Use when:** you are linking gifts, recipes, and drinks to what the player remembers about each guest.
 
-### 2. التنفيذ العملي
-- امنح كل شخصية رئيسية **ملفاً حسياً رباعياً**: (1) طعام/مشروب مفضل واحد يكشف شيئاً من تاريخها، (2) مكوّن مكروه أو حساسية منطقية، (3) طقس استهلاك مميز (ترشف ببطء، تأكل بحماس، تشمّ البخار أولاً)، (4) ردّة فعل نصية وبصرية حصرية لأول مرة تصيب فيها ذوقها المفضّل.
-- اكشف التفضيلات **تلميحاً لا عبر جدول مفتوح منذ البداية**: جملة عابرة عن مطر الطفولة، شكوى من الأطعمة المقلية، أو شغف بنكهة الزنجبيل؛ واجعل دفتر الملاحظات يسجل ما يكتشفه اللاعب فعلاً بالتجربة لا بالغش المسبق.
-- اربط التفضيل بحدث درامي واحد على الأقل: شخصية ترفض وجبتها المفضلة فجأة لأنها في حزن عميق، أو تطلبها تحديداً قبل رحيلها كوداع أخير.
-- صمّم **3 مستويات استجابة ملموسة** (مفضّل جداً / مقبول / مرفوض) مع اختلاف واضح في الصوت وحركة البورتريه ونبرة الجملة، لا مجرد `+10` و`-5` فوق الرأس.
+### 1. Human core
+Someone putting your favorite cup in front of you, made the way you like it, without asking, is a quiet form of love. Crafting becomes care when the player recalls a guest's taste from memory instead of following a glowing arrow.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطاقة شخصية تعرض قائمة جاهزة من اليوم الأول: "يحب: التفاح، السمك، الخشب (+15 صداقة)"، وعند إعطائه تفاحة يكرر نفس السطر العام: "شكراً لك! أحب هذا العنصر كثيراً!".
-- **حيّ ✅ (ذائقة بشرية):** زبونة ليلية متوترة تكتفي بالقول "شيء دافئ يبعد الصداع"، فيتذكر اللاعب من حديث سابق أنها تحنّ لشاي الزنجبيل بالقرفة والعسل؛ وحين يضعه أمامها تتوقف عن الكتابة، تغمض عينيها مع تصاعد البخار، وتهمس: "كيف عرفت أنني أحتاج هذا بالذات الليلة؟".
+### 2. In practice
+- Give each main character a four-part sensory file: (1) one favorite food or drink that reveals some of their history, (2) a disliked ingredient or plausible allergy, (3) a consumption ritual (sips slowly, eats eagerly, smells the steam first), (4) an exclusive text and visual reaction the first time you get the favorite right.
+- Reveal preferences by hint, never through an open table on day one: a passing line about childhood rain, a complaint about fried food, a passion for ginger. The notebook records only what the player discovers.
+- Tie the preference to at least one dramatic event. A character suddenly refuses their favorite meal out of grief, or asks for it as a last goodbye before leaving.
+- Design 3 levels of response (loved, accepted, rejected) with clear differences in sound, portrait movement, and tone, instead of a `+10` or `-5` overhead.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Coffee Talk:** تعتمد اللعبة على تذكر وصفات الزبائن وفهم ما وراء طلباتهم المبهمة (مثل مشروب Gala الهادئ أو إسبريسو Freya الليلي)، فيغدو إعداد المشروب الصحيح رسالة إنسانية صامتة معناها "أنا أصغي إليك وأتذكرك" تغير مسار القصة ([Toge Productions](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b)).
-- **Spiritfarer:** تمتلك كل روح على السفينة طبقاً مفضلاً وحيداً وأطعمة محبوبة وممنوعات مرتبطة بشخصيتها (مثل حب Atul المفرط للأطباق الدسمة، وحب Gwen للقهوة السوداء، وتجنب Astrid للأطعمة الفاخرة المتكلفة)، مما يجعل الطبخ اليومي في المطبخ فعل رعاية مخصصاً لكل فرد. ويقول مخرجها الإبداعي في [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن العناق صار مركزياً لأنه يعزّز طرقاً ميكانيكية للعناية بالآخرين.
+### 3. Dead vs alive
+- **Dead:** a character card lists everything from day one: "Likes: apples, fish, wood (+15 friendship)." Give an apple and you get the shared line: "Thank you! I love this item!"
+- **Alive:** a tense late-night customer says only, "Something warm. My head's splitting." The player remembers an earlier chat about ginger tea with cinnamon and honey. She stops typing, closes her eyes over the steam, and says quietly: "I never told you I needed this one tonight."
 
-### 5. تطبيقها في الإنتاج
-نظّم التفضيلات عبر جدول وسوم (`Tags`) مثل `comfort`, `bitter`, `sweet`, `spicy`, `nostalgic` بالإضافة إلى معرّف واحد دقيق `signature_item_id`. في واجهة دفتر الشخصيات، اترك خانة "المفضّل" غامضة (`???`) حتى يجرب اللاعب أو يلتقط التلميح، ثم أظهرها بكتابة يدوية مرسومة لا كنص جدول بارد. هكذا تضاعف متعة الاكتشاف بأقل من 20 سطر منطق بيانات، مع كتابة جملة شخصية فريدة واحدة لكل `signature_item_id`.
+### 4. In real games
+- *Coffee Talk*: the game relies on remembering customers' recipes and reading vague orders (Gala's calming drink, Freya's late-night espresso). The right drink says you are listening, and changes the course of the story ([Toge Productions](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b)).
+- *Spiritfarer*: each spirit has one favorite dish, plus liked and refused foods that suit their personality. Atul adores rich dishes, Gwen likes black coffee, and Astrid avoids pretentious fine food. The creative director told [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that hugging became central because it reinforces mechanical ways of caring for others.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا دفنت التفضيل الوحيد خلف 60 مكوّناً بلا أي تلميح حواري أو ثقافي، فسيتحول الاكتشاف إلى تخمين أعمى يدفع اللاعب لفتح الـ Wiki فوراً ويقتل الحميمية. التوازن الصحيح أن تمنح تلميحين طبيعيين في الحوار وتجعل الفشل نفسه لطيفاً وكاشفاً لا عقاباً قاسياً.
+### 5. In production
+Organize preferences with a table of `Tags` such as `comfort`, `bitter`, `sweet`, `spicy`, `nostalgic`, plus one exact `signature_item_id`. In the character notebook, show the favorite as `???` until the player tries it or catches the hint, then reveal it in drawn handwriting. This takes under 20 lines of data logic and one unique line of dialogue per `signature_item_id`.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يعكس المشروب أو الطبق المفضل لهذه الشخصية قصتها أو مزاجها فعلاً، وهل يتغير مشهد تقديمه عاطفياً وحسياً حين يصيبه اللاعب؟
-> **شرط الرفض:** إذا بدت تفضيلات السكان كقائمة عشوائية من خامات اللعبة تُكافأ بنفس الجملة المكررة وعداد أرقام بارد، فالنظام ميت ويجب ربطه بهوية الشخصية وذاكرتها.
+### 6. Limits
+Bury the only favorite under 60 ingredients with no hint and players guess blindly, then open the wiki. Give two natural hints in dialogue, and make failure gentle and informative instead of a harsh punishment.
 
----
+### 7. Taste test
+> **Ask:** Does the favorite drink or dish reflect this character's story or mood, and does the serving scene change emotionally and physically when the player gets it right?
+>
+> **Reject if:** preferences look like a random list of game materials, rewarded with the same repeated sentence and a number.
 
-## 14. سمات سلوكية توليدية تصنع قصصاً عفوية للأتباع (Emergent Quirk-Driven Follower Personalities)
+## 14. Let clashing traits write the stories
 
-### 1. الجوهر البشري
-حين تدير مجتمعاً يضم عشرين تابعاً أو عاملاً في قاعدة حية، يستحيل أن تكتب لكل فرد رواية كاملة، لكن اللاعب يكره أيضاً أن يدير "نسخاً مستنسخة" بلا وجوه ولا طبائع. السحر التوليدي يولد حين تمنح كل فرد تركيبة صغيرة من 2–3 سمات متناقضة — شرِه لكنه جبان، متدين ساذج لكنه كثير الشخير، أو وسواسي نظافة وسط معسكر فوضوي. من اصطدام هذه السمات البسيطة ببعضها وبالنظام اليومي، تنبثق قصص كوميدية ومأساوية عفوية يرويها اللاعب لأصدقائه وكأنها كُتبت له وحده.
+**Use when:** you are managing dozens of followers or customers without scripted text for each one.
 
-### 2. التنفيذ العملي
-- صمّم مصفوفة من **14 إلى 20 سمة سلوكية ملموسة**، ينقسم كل منها إلى تأثير ميكانيكي واضح + سلوك مرئي في العالم (لا تكتفِ بأرقام مثل `+5% سرعة عمل`).
-- وزّع على كل فرد **سمتين إيجابية وسلبية أو طريفة معاً**؛ التناقض الداخلي (مثلاً `Hardworking` + `Snorer` الذي يزعج جيرانه ليلاً) هو المصنع الأول للقصص العفوية.
-- اربط السمات **بتفاعلات متقاطعة بين الأتباع**: التابع المتشكك يحرض التابع الساذج في الساحة، والوسواسي يمرض فوراً إذا نام بجانب تابع مهمل، والمخلص يتدخل للدفاع عن القائد.
-- أضف **مهام صغرى مولّدة من السمات** (طلبات طريفة يركض بها التابع إليك بعيون لامعة) لتترجم الصفة المخفية إلى لحظة درامية مباشرة أمامك.
+### 1. Human core
+You cannot write a novel for each of twenty followers. Give each one 2 or 3 contradictory traits (greedy but cowardly, devout but a loud snorer) and the collisions produce stories players retell to friends.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عشرون قروياً في المعسكر يحملون بطاقات صفات رقمية خفية (`كفاءة: 1.08، حظ: 0.95`)، يمشون بنفس الحركة الآلية نحو نفس الحقل دون أي احتكاك أو موقف فريد يميّز واحداً عن الآخر.
-- **حيّ ✅ (ذائقة بشرية):** تابع لطيف بسمة "ساذج" يهرول إليك بابتسامة بريئة ليقترح بحماس مزحة مقززة ضد زميله، بينما في الطرف الآخر من الساحة يبدأ تابع "متشكك" خطبة تمرد غاضبة فوق صندوق خشبي محاولاً إقناع الجيران بترك الطائفة قبل أن تعود من رحلتك.
+### 2. In practice
+- Design a matrix of 14 to 20 concrete behavioral traits. Each has a clear mechanical effect and a visible behavior in the world. A number like `+5%` work speed is not enough.
+- Give each individual two traits, one positive and one negative or funny. The inner contradiction (`Hardworking` + `Snorer`, who keeps the neighbors awake) is the main source of stories.
+- Connect traits across followers. The cynic stirs up the gullible one in the square. The clean freak falls ill after sleeping beside a slob. The loyal one steps in to defend the leader.
+- Add micro-requests generated by traits, funny errands a follower runs up to you with, eyes shining, so a hidden trait becomes a scene.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Cult of the Lamb:** تعتمد Massive Monster على سمات توليدية متضاربة لكل تابع (مثل `Gullible` و`Cynical` و`Germaphobe` و`Coprophiliac`) تتصادم تلقائياً مع قذارة المعسكر والوجبات الغريبة والطقوس، مما يولّد كوميديا سوداء حية بلا نص مسبق لكل تابع. ويقول Jay Armstrong، مخرج التصميم في Massive Monster، في [Game Developer — Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) إنهم حرصوا على ربط الأنظمة: بعد إضافة الطعام صار طبيعياً أن يقضي الأتباع حاجتهم، وصار الروث سماداً يزيد المحاصيل.
-- **Cult of the Lamb (آلية التمرد السلوكي):** عندما يهبط إيمان المعسكر، ينفجر سلوك التابع ذي الطبع المتمرد إلى خطبة علنية مرئية بصرياً بملامح غاضبة وفقاعات احتجاج، فيضطر اللاعب إما لإعادة تثقيفه يومياً أو سجنه، فتنشأ "قصة عدو داخلي" يذكرها اللاعب باسم التابع وشكله طوال الحملة ([ArtStation Breakdown](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained)).
+### 3. Dead vs alive
+- **Dead:** twenty villagers carry hidden stat cards (efficiency 1.08, luck 0.95) and walk with the same motion to the same field, with no friction to tell one from another.
+- **Alive:** a sweet follower with the gullible trait trots up, smiling innocently, to propose a disgusting prank on a friend. Across the square a cynic climbs a crate and tries to talk the neighbors into leaving the cult before you get back from your trip.
 
-### 5. تطبيقها في الإنتاج
-ابنِ السمات كـ `Resource` بيانات صغير (`TraitDef`) يضم: `stat_modifier`، و`world_emote_id` (ردة فعل مرئية فوق الرأس أو حركة جسم)، و`conflict_tags` (السمات أو الحالات البيئية التي تستفزها)، و`micro_request_pool` (طلبان طريفان مرتبطان بالسمة). شغّل فحصاً خفيفاً كل 30–60 ثانية بين أزواج الأتباع المتقاربين مكانياً ليطلق تفاعلاً صغيراً (جدال، إغماء، ضحكة، أو وشاية) بـ 100 سطر كود فقط ودون الحاجة لنماذج لغة أو آلاف النصوص.
+### 4. In real games
+- *Cult of the Lamb*: traits such as `Gullible`, `Cynical`, `Germaphobe`, and `Coprophiliac` clash with camp filth, strange meals, and rituals, producing black comedy with no script per follower. Jay Armstrong, design director at Massive Monster, says they took care to connect the systems: once food was in, it was natural for followers to relieve themselves, and the dung became fertilizer that increases crops ([Game Developer, Corralling the Inherent Cuteness](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb)).
+- The same game's dissent: when faith drops, a rebellious follower breaks into a public speech with an angry face and protest bubbles. The player must re-educate them daily or imprison them, and remembers that enemy within by name ([ArtStation Breakdown](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained)).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت 80% من السمات مجرد عقوبات مزعجة تُتلف اقتصاد المعسكر، سيغضب اللاعب ويبدأ بالتخلص الآلي من كل فرد يحمل سمة سلبية فتخسر التنوع القصصي. اجعل السمات السلبية مضحكة وقابلة للإدارة أو لها وجه نافع خفي، ولا تتجاوز 3 سمات لكل فرد حتى لا يضيع اللاعب في بحر من الأيقونات.
+### 5. In production
+Build each trait as a small data `Resource` (`TraitDef`) with `stat_modifier`, `world_emote_id` (a visible reaction overhead or a body movement), `conflict_tags` (traits or conditions that provoke it), and `micro_request_pool` (two funny requests). Every 30 to 60 seconds, run a light check between pairs of nearby followers and trigger a small interaction: an argument, a faint, a laugh, a bit of informing. This takes about 100 lines of code and no language model.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب بعد ساعتين أن يتذكر تابعاً أو عاملاً واحداً على الأقل بلقبه أو شكله بسبب موقف عفوي طريف صنعته سماته؟
-> **شرط الرفض:** إذا بدت سمات الشخصيات الثانوية مجرد نسب مئوية صامتة لا تغيّر شيئاً في سلوكها المرئي أو علاقاتها داخل المكان، فالنظام ميت ويجب ربط كل سمة بردّ فعل حي في العالم.
+### 6. Limits
+If 80% of traits are penalties that wreck the camp economy, players purge anyone with a negative trait and you lose the variety. Make negative traits funny, manageable, or secretly useful, and stop at 3 per individual.
 
----
+### 7. Taste test
+> **Ask:** After two hours, can the player remember at least one follower by nickname or look because of a funny moment their traits created?
+>
+> **Reject if:** traits are silent percentages that change nothing in visible behavior or relationships.
 
-## 15. كيمياء الثنائيات المتناقضة فوق المنضدة (Contrasting Duo Chemistry Across the Counter)
+## 15. Seat two opposites at the counter
 
-### 1. الجوهر البشري
-الحوار الثنائي الدائم بين البطل وزبون واحد فقط يتحول سريعاً إلى جلسة استجواب رسمية. لكن لحظة أن يجلس شخصان متناقضو الطبع والخلفية جنباً إلى جنب أمام منضدتك — مصاص دماء ساخر بجوار مستذئب رصين، أو طاهٍ صامت مهيب مقابل غواص عفوي مرتبك — تشتعل شرارة حية لا يستطيع أي حوار فردي تقليدها. اللاعب يستمتع بلذة "التصنّت الدافئ": يصبّ المشروب ويستمع إلى النقاش والمداعبة والخلاف الحقيقي، فيشعر أن عالم المتجر ينبض بحياة أوسع من علاقته الشخصية بكل فرد.
+**Use when:** you are placing two contrasting characters in a shop or café to get live friction.
 
-### 2. التنفيذ العملي
-- كوّن **2 إلى 3 ثنائيات متكررة** في طاقمك تتضاد في محورين على الأقل: (1) إيقاع الكلام (ثرثار متسرع مقابل هادئ مقتضب)، (2) النظرة للحياة أو الطبقة الاجتماعية (مثالي حالم مقابل واقعي متعب).
-- اجعل للثنائي **تاريخاً مشتركاً سابقاً على وصول اللاعب**: مزحة قديمة لا تُشرح بالكامل، خلاف عائلي لم يُحسم، أو ديْن معنوي صغير يشير إلى عالم كان حياً قبل فتحك المتجر.
-- امنح كل طرف **إيقاع مقاطعة وتجاوب**: جمل قصيرة متبادلة (4–7 تبادلات سريعة) يتغير فيها تعبير المستمع أثناء كلام الآخر، لا مونولوجين طويلين متعاقبين.
-- اجعل قرار اللاعب (المشروب، الوجبة، أو الصمت) **يؤثر على توازن الثنائي**؛ فكوب واحد خاطئ قد يترك أحدهما متوتراً فيفسد مصارحته لشريكه.
+### 1. Human core
+The hero talking to one customer at a time turns into a formal interview. Seat two people of opposite temperament side by side and the player gets the pleasure of eavesdropping: pouring drinks while a sarcastic vampire needles a composed werewolf.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصيتان تدخلان المقهى معاً، تتكلم الأولى فقرة طويلة تشرح قصتها، ثم تلتفت الثانية للبطل وتقول: "فعلاً كلامك عميق جداً، وأنا أيضاً لدي مشكلة مشابهة يا صاحب المقهى، اسمع قصتي!".
-- **حيّ ✅ (ذائقة بشرية):** مصاص دماء عارض أزياء يرمي نكتة لاذعة عن قلق صديقه المستذئب من نوبات غضبه، فيردّ المستذئب بهدوء رصين يكشف غرور صديقه أمامك، ثم يلتفتان إليك معاً وكأنك الحكم الصامت خلف آلة الإسبريسو.
+### 2. In practice
+- Create 2 to 3 recurring duos that oppose each other on at least two axes: (1) speech rhythm (hurried talker, quiet and brief), (2) outlook or social class (dreamy idealist, tired realist).
+- Give the duo a shared history older than the player's arrival: an old joke never fully explained, an unsettled family dispute, a small moral debt.
+- Write interruption and response. Use short exchanges (4 to 7 quick turns) in which the listener's expression changes while the other talks. Do not write two long monologues in sequence.
+- Let the player's decision (drink, meal, or silence) shift the balance. One wrong cup can leave one of them tense and spoil a confession to the other.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Coffee Talk:** صاغت Toge Productions ثنائيات لا تُنسى فوق المنضدة — كالعلاقة المتوترة بين الجني الأرستقراطي Baileys والشيطانة اللطيفة Lua وسط رفض عائلتيهما، وشدّ وجذب Hyde الساخر مع Gala الهادئ — مما حوّل المقهى إلى مسرح اجتماعي دافئ يشهد فيه اللاعب حوارات حقيقية بين الناس لا معه وحده. ويقول Kris Antoni Hadiputra في [Unwinnable — Developing Coffee Talk's Cast](https://unwinnable.com/2020/04/29/cozy-in-the-cafe-kris-antoni-hadiputra-on-developing-coffee-talk/) إنهم أرادوا قصص الشخصيات مرآة تعكس تجاربهم وأحوال العالم.
-- **VA-11 Hall-A:** كيمياء Jill الساخرة المنهكة مع مديرتها الصاخبة القوية Dana، وتقاطع Alma العقلانية مع Dorothy المتحررة فوق طاولة الحانة، منحت المشاهد طاقة كوميدية وإنسانية تضاعف صدق هموم العمل والوحدة في Glitch City.
+### 3. Dead vs alive
+- **Dead:** two characters enter together. The first explains his story in a long paragraph. The second turns to you: "What deep words. I have a similar problem, café owner. Listen to my story!"
+- **Alive:** a vampire model makes a cutting joke about his werewolf friend's fear of his own rages. The werewolf calmly answers with something that exposes the vampire's vanity. Then both look at you, the silent referee behind the espresso machine.
 
-### 5. تطبيقها في الإنتاج
-أثناء تخطيط جدول الحضور اليومي (`EncounterSchedule`)، خصّص 35%–45% من الليالي أو الزيارات لحضور **ثنائي متزامن** لا زبون منفرد. في مشهد المنضدة، ادعم **موضعين للبورتريه على الشاشة** مع خفض سطوع المتكلم الصامت بنسبة `15%–20%` مع بقاء تغيرات تعبيره الفورية مفعّلة (`reactive_emote`) أثناء كلام شريكه؛ هذه الخدعة البسيطة تعطي إحساساً مذهلاً بالكيمياء الحية دون أي كلفة إنتاجية إضافية.
+### 4. In real games
+- *Coffee Talk*: the strained romance between the aristocratic elf Baileys and the gentle demon Lua, against both families' refusal, and sarcastic Hyde's back-and-forth with calm Gala, let the player overhear people talking to each other. Kris Antoni Hadiputra says they wanted the characters' stories to mirror their own experiences and the state of the world ([Unwinnable, Developing Coffee Talk's Cast](https://unwinnable.com/2020/04/29/cozy-in-the-cafe-kris-antoni-hadiputra-on-developing-coffee-talk/)).
+- *VA-11 Hall-A*: worn-out, sarcastic Jill with her loud, strong boss Dana, and rational Alma crossing paths with free-spirited Dorothy, make the worries about work and loneliness in Glitch City more believable.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تكلّم الثنائي فيما بينهما لمدة عشر دقائق متواصلة متجاهلين وجود اللاعب تماماً وبلا أي تفاعل أو قرار خدمة، فسيتحول اللاعب من مضيف مشارك إلى مشاهد سجين في رواية مرئية جامدة. أعدْ إشراك اللاعب كل 90–120 ثانية بطلب حسي، أو نظرة جانبية تسأله رأيه، أو تفاصيل يلتقطها من خلف المنضدة.
+### 5. In production
+When you plan the daily attendance table (`EncounterSchedule`), reserve 35% to 45% of nights or visits for a duo present at the same time. In the counter scene, support two portrait positions on screen. Dim whoever is not speaking by `15%–20%`, and keep their live expression changes (`reactive_emote`) running while the partner talks.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يختلف أسلوب كلام الشخصية أ حين تجلس مع الشخصية ب عنه حين تجلس وحدها مع اللاعب، وهل يتولّد بينهما احتكاك أو مداعبة حقيقية؟
-> **شرط الرفض:** إذا بدت الشخصيتان تتناوبان على قراءة مذكراتهما للبطل دون أن تتأثر إحداهما بنبرة الأخرى أو تقاطعها أو تستفزها، فالكيمياء ميتة ويجب إعادة بناء المشهد.
+### 6. Limits
+If the duo talk to each other for ten minutes with no service decision, the host becomes a captive viewer of a static visual novel. Bring the player back every 90 to 120 seconds with a sensory request, a sidelong look that asks their opinion, or a detail to catch from behind the counter.
 
----
+### 7. Taste test
+> **Ask:** Does character A speak differently beside character B than alone with the player, and is there real friction or teasing between them?
+>
+> **Reject if:** the two take turns reading their diaries to the hero, and neither is affected, interrupted, or provoked by the other.
 
-## 16. تمثيل الشيخوخة والضعف وفقدان الذاكرة بوقار إنساني (Authentic Aging, Memory Loss & Frailty Portrayal)
+## 16. Write old age with a history
 
-### 1. الجوهر البشري
-معظم الألعاب تختزل المسنّين في قالبين سطحيين: إما "جدّة لطيفة توزّع الحلوى والحِكَم المعلّبة" أو "عجوز عصبي مضحك للسخرية". لكن في ألعاب القصص الدافئة التي تجرؤ على ملامسة قلب اللاعب، يظهر التقدم في السن بما فيه فعلاً: جسد يبطؤ شيئاً فشيئاً، تعلق حنون بالروتين القديم، كبرياء يأبى الشفقة، ولحظات ارتباك مؤلمة حين تتسرّب الذاكرة من بين الأصابع. عندما يُقدَّم هذا الضعف بوقار وحنان بلا استغلال رخيص للمشاعر، يلمس اللاعب إنسانية نادرة تُشبه أحبّاءه في الحياة الحقيقية.
+**Use when:** you are writing and animating elderly characters and want honesty without cheap sentiment.
 
-### 2. التنفيذ العملي
-- ترجم الضعف الجسدي إلى **تفاعل مكاني ولعبي صادق** لا مجرد سطر نصي: سرعة مشي أبطأ قليلاً، صعوبة صعود السلالم العالية التي تتطلب نقل المنزل لطابق سفلي، أو حاجة لمساندة ذراع اللاعب في الممرات.
-- اكتب تقلب الذاكرة **بتدرج واقعي مؤدب**: يبدأ بنسيان اسم أداة أو موعد وجبة، ثم خلط الزمن الحالي بذكرى قديمة دافئة، ثم لحظة صمت مهيبة تدرك فيها الشخصية نفسها أنها تنسى — بلا تهريج ولا مبالغة ميلودرامية.
-- امنح الشخصية المسنّة **هوية حقيقية سابقة على شيخوختها**: حرفة كانت تتقنها، ذوق خاص في الملابس أو الموسيقى، وموقف واضح من العالم حتى لا تُختزل في "كونها عجوزاً فقط".
-- اجعل تعامل البطل معها قائماً على **المجاراة الحنونة وحفظ الكرامة** (لا تصحيح أخطائها بفظاظة ولا معاملتها كطفل صغير).
+### 1. Human core
+Most games reduce old people to a sweet grandmother with candy and canned wisdom, or a cranky old man to laugh at. Real age is a body that slows down, attachment to routine, pride that refuses pity, and painful moments when memory slips.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** جدّة تقف في نفس البقعة طوال اللعبة وتقول بحماس شاب: "أوه يا بني، الحياة زهرة جميلة، تذكر أن تبتسم دائماً وخذ هذه الفطيرة السحرية!".
-- **حيّ ✅ (ذائقة بشرية):** قنفذة مسنّة لم تعد تقوى على صعود السلالم تطلب منك بخجل أن تنقل كوخها لسطح السفينة السفلي؛ وبعد أيام تناديك باسم ابنتها وتصرّ على الوقوف في البرد بانتظار موعد قديم، فلا تجد وسيلة لمواساتها إلا ارتداء نفس الثياب التي تتذكرها ومرافقتها خطوة بخطوة ببطء.
+### 2. In practice
+- Turn physical frailty into honest interaction in space: a slightly slower walk, trouble with tall stairs that means moving a home to a lower floor, a need for the player's arm in the corridors.
+- Write memory loss in realistic, respectful steps. First a tool's name or a mealtime is forgotten, then the present mixes with a warm old memory, then comes a silence in which the character realizes they are forgetting. No clowning and no melodrama.
+- Give the character an identity older than their age: a craft they mastered, a taste in clothes or music, a clear view of the world.
+- Have the hero go along with them kindly and protect their dignity. No blunt corrections and no baby talk.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Spiritfarer:** تجسد قصة القنفذة Alice أحد أصدق تمثيلات الخرف والشيخوخة في تاريخ الألعاب؛ إذ يفرض ضعفها المتدرج تعديلاً حقيقياً على تصميم سفينتك، وتضطر لمرافقتها متأبطاً ذراعها بسرعة مشيها البطيئة حين تنسى مكانها، فيتحول اللعب نفسه إلى فعل رعاية صامت يحفظ كرامتها حتى الوداع. وترى [قراءة Cambridge Good Death Project](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) أن أفعال العناية في اللعبة تمنح المحتضر راحة عاطفية وجسدية.
-- **Stardew Valley:** يعرض الزوجان Evelyn وGeorge شيخوخة واقعية متماسكة؛ فـ George يصارع ألم الإعاقة والعجز بكبرياء حاد، بينما ترعى Evelyn حدائق البلدة وتتمسك بعادة خبز البسكويت بحنان هادئ يمزج الحب اليومي بقبول هشاشة العمر.
+### 3. Dead vs alive
+- **Dead:** a grandmother stands on the same spot all game and chirps like a teenager: "Oh, my child, life is a beautiful flower! Always remember to smile, and take this enchanted pie!"
+- **Alive:** an elderly hedgehog who can no longer manage the stairs shyly asks you to move her cabin to the lower deck. Days later she calls you by her daughter's name and insists on standing in the cold for an old appointment. All you can do is put on the clothes she remembers and walk with her, slowly, step by step.
 
-### 5. تطبيقها في الإنتاج
-اسمح لنظام الحركة (`MovementController`) بتعديل `walk_speed` و`idle_posture` للشخصية المسنّة عبر مراحل القصة (`act_stage 1 -> 3`)، وأضف فعل تفاعل خاص `escort_walk` يُزامن سرعة البطل تلقائياً مع خطوتها البطيئة حين يمسك ذراعها. في الصوتيات، استبدل القفزات الصوتية الحادة بنبرة دافئة أبطأ إيقاعاً مع وقفات صغيرة (`[pause=0.45]`) تمنح اللاعب مساحة لالتقاط أنفاسه واحترام إيقاع المشهد.
+### 4. In real games
+- *Spiritfarer*: Alice's story portrays dementia and age through play. Her growing frailty makes you change the ship's layout, and when she forgets where she is you walk her arm in arm at her slow pace. A [Cambridge Good Death Project reading](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) argues that the game's acts of care give the dying emotional and physical comfort.
+- *Stardew Valley*: George struggles with disability and helplessness through sharp pride, while Evelyn tends the town's gardens and holds on to baking cookies.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تحويل ضعف المسنّ أو فقدان ذاكرته إلى "نكتة متكررة" أو إلى عائق ميكانيكي مزعج يُبطّئ اللاعب قسراً في مهام متكررة يدمّر التعاطف ويولد نفوراً. احصر اللحظات البطيئة في المشاهد السردية المقصودة، وابتعد تماماً عن استدرار الدموع بموسيقى حزينة صاخبة تشرح للاعب ما يجب أن يشعر به.
+### 5. In production
+Let the `MovementController` change the elderly character's `walk_speed` and `idle_posture` across story stages (`act_stage 1 -> 3`). Add a special interaction, `escort_walk`, that automatically matches the hero's speed to their slow step while holding their arm. In audio, replace sharp voice blips with a warm, slower tone and small pauses (`[pause=0.45]`) that give the player room to breathe.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تشعر بعد إنهاء قوس هذه الشخصية المسنّة أنك عرفت إنساناً له تاريخ وكرامة، لا مجرد "تميمة حكمة لطيفة" أو أداة لاستدرار الدموع؟
-> **شرط الرفض:** إذا كانت الشخصية المسنّة تنطق بحكم جاهزة بلا تاريخ ولا أثر مادي لعمرها، أو يُستخدم نسيانها كمجرد مزحة سطحية، فالتصميم ميت ويجب إعادة كتابته باحترام وصدق.
+### 6. Limits
+Memory loss used as a running joke, or frailty used as an obstacle that slows the player in repeated tasks, destroys empathy. Keep slow moments inside intended story scenes. Do not pull tears with loud, sad music that tells the player what to feel.
 
----
+### 7. Taste test
+> **Ask:** After this character's arc, do you feel you knew a person with a history and dignity, or a cute wisdom mascot and a device for tears?
+>
+> **Reject if:** they speak ready-made wisdom with no history and no physical trace of age, or their forgetting is used as a shallow joke.
 
-## 17. خصومة النظام والزمن والشك بدل الشرير الكرتوني (Systemic/Ambiguous Antagonism Over Cartoon Villains)
+## 17. Replace the villain with rent and time
 
-### 1. الجوهر البشري
-إقحام "ساحر شرير يضحك بقهقهة مظلمة ليحكم القرية" في لعبة متجر أو مقهى دافئ يمزّق عقد المصداقية النفسية فوراً. الصراعات التي تؤلم الإنسان المعاصر فعلاً — وتناسب نبرة هذا التصنيف — ليست وحوشاً تقاتلها بسيف، بل قوى صامتة أو رمادية: شركة كبرى تبتلع روح الحيّ بأسعار أرخص، فاتورة إيجار لا ترحم، زمن يمضي ويأخذ الأحبّة، أو زوار يحملون نوايا غامضة قد تكون مبررة من زاويتهم. هذا النوع من الخصومة يُبقي العالم ناضجاً ومثيراً للتأمل دون أن ينقلب إلى كرتون صباحي.
+**Use when:** you are choosing the source of conflict and pressure in a warm world.
 
-### 2. التنفيذ العملي
-- عرّف **الخصم الرئيسي كقوة بنيوية أو معضلة أخلاقية** (ضغط معيشي، جشع مؤسسي، شُحّ موارد، أو مؤامرة متشعبة بلا طرف أبيض ناصع) بدلاً من شخص واحد شرير بلا دوافع.
-- إذا احتاج النظام إلى "وجه بشري" يمثله (مثل مندوب شركة أو زعيم طائفة)، امنحه **منطقاً عملياً مقنعاً جزئياً** ("الناس يريدون الراحة والسعر الأرخص، لماذا تلومني؟") حتى يضطر اللاعب للتفكير لا مجرد الكراهية الآلية.
-- اجعل أثر الخصم **يتسلل للروتين اليومي**: إعلانات بريدية، ارتفاع تكلفة الإيجار، تراجع زبائن المتجر، أو أخبار مقلقة على الراديو والصحيفة الصباحية.
-- قدّم للمعضلة **تكلفة حقيقية للمقاومة**: الوفاء لمجتمعك أو قيمك أبطأ وأصعب من الاستسلام للحل السهل الذي يعرضه النظام، وهو ما يمنح اختيار اللاعب وزناً أخلاقياً حقيقياً.
+### 1. Human core
+A cackling wizard who wants to rule the village breaks belief in a shop game. The conflicts that hurt people today are quiet or gray: a corporation swallowing the neighborhood with lower prices, merciless rent, time that takes loved ones.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تاجر منافس بشارب معقوف يقتحم متجرك في اليوم الثاني ويصرخ: "هاهاها! سأدمر متجرك الصغير لأنني أكره السعادة والصداقة وأعشق الذهب فقط!".
-- **حيّ ✅ (ذائقة بشرية):** شاشة أخبار مسائية خلف منضدة الحانة تمرّر ببرود أنباء تسريح عمال ورفع إيجارات الحي، بينما يجلس شرطي منهك وعامل مياوم يشربان بصمت دون شرير واحد يمكن لكمه، فينبع التوتر من ثقل المدينة نفسها.
+### 2. In practice
+- Define the main antagonist as a structural force or moral dilemma (living costs, corporate greed, scarcity, a tangled conspiracy with no spotless side) instead of one evil person without motives.
+- If the system needs a face, such as a company rep or cult leader, give them practical logic that half convinces: "People want convenience and a lower price. Why blame me?"
+- Let the antagonist seep into the daily routine: flyers in the mail, rising rent, fewer customers, worrying news on the radio and in the morning paper.
+- Put a real cost on resistance. Loyalty to your community is slower and harder than the easy solution the system offers.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **VA-11 Hall-A:** الخصم الحقيقي في Glitch City ليس زعيماً نهائياً، بل نظام العمل والطبقة وتآكل الأجور وضغط الإيجار الذي يطارد Jill وزبائنها كل ليلة، وهو ما جعل الحوارات اليومية مشحونة بوزن سياسي وإنساني صادق ([Class & Games](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee)).
-- **Strange Horticulture:** بدلاً من عدو كرتوني واضح، تنسج اللعبة شبكة من الجماعات الغامضة والزوار ذوي الدوافع الرمادية حول بلدة Undermere، حيث يكون الشك نفسه وخطأك في قراءة النباتات والرسائل هو الخطر الصامت الذي يشكّل النهاية ([Game Developer](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture)).
-- **Stardew Valley:** تمثّل JojaCorp جشع التنميط المؤسسي البارد مقابل جهد المجتمع اليدوي، حتى أن Morris يغريك فعلياً بطريق أسهل وأسرع للترقية إذا اخترت التخلي عن روح القرية. ويقول إريك بارون في [Cheerful Ghost — Eric Barone](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley) إن في اللعبة خيارات تؤثر على المجتمع بشكل أو بآخر.
+### 3. Dead vs alive
+- **Dead:** on day two a rival merchant with a curled mustache bursts into your shop: "Hahaha! I'll destroy your little store, because I hate happiness and friendship and love only gold!"
+- **Alive:** the evening news behind the bar coldly scrolls past layoffs and rent hikes in the district. A cop and a day laborer drink in silence. There is nobody to punch.
 
-### 5. تطبيقها في الإنتاج
-بثّ حضور الخصم البنيوي عبر **3 قنوات بيئية منخفضة الكلفة**: (1) نشرة يومية أو رسائل بريد قصيرة تتغير كل 3 أيام، (2) تعديل ملموس في واجهة الفواتير أو حركة الشارع بالخلفية، (3) جملتان عابرتان من الزبائن العاديين تكشفان أثره على حياتهم. وتجنب تماماً بناء "مواجهة زعيم كلامية أخيرة" مصطنعة تشرح فيها خطط الشر؛ دع أثر الخيارات يتراكم بهدوء في حالة البلدة والمتجر.
+### 4. In real games
+- *VA-11 Hall-A*: the real opponent in Glitch City is the system of work, class, shrinking wages, and rent that follows Jill and her customers every night ([Class & Games](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee)).
+- *Strange Horticulture*: mysterious groups and visitors with gray motives surround the town of Undermere. Suspicion, and your mistakes in reading plants and letters, shape the ending ([Game Developer](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture)).
+- *Stardew Valley*: JojaCorp stands for cold corporate uniformity against the community's manual effort, and Morris tempts you with an easier, faster upgrade path if you give up the village spirit. Eric Barone says the game has choices that affect the community in one way or another ([Cheerful Ghost, Eric Barone](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley)).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّل الخصم البنيوي إلى شعور دائم بالعجز الكامل دون أي مساحة لتأثير اللاعب — ولو على نطاق صغير وحميم — فستغرق اللعبة في الكآبة وتفقد جوهرها الدافئ. يجب أن يشعر اللاعب أن متجره أو تعاطفه يصنع فرقاً حقيقياً وملموساً حتى لو لم يُصلح العالم كله.
+### 5. In production
+Broadcast the structural antagonist through 3 cheap channels: (1) a daily bulletin or short letters that change every 3 days, (2) a concrete change in the bills screen or the street traffic in the background, (3) two passing lines from ordinary customers that show its effect on their lives. Do not build a final verbal boss fight that explains the evil plan. Let the effects of choices pile up quietly in the state of the town and shop.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع الطرف المزعج أو المقلق في قصتك أن يدافع عن موقفه بجملة واقعية قد يقتنع بها إنسان عادي في يوم سيئ؟
-> **شرط الرفض:** إذا كان الصراع قائماً على شرير مسطح يكره الخير لمجرد الشر، أو غاب أي توتر بنيوي/معنوي حقيقي عن عالم المتجر، فالسرد ميت ويجب إعادة بنائه.
+### 6. Limits
+If the structural enemy becomes constant total helplessness, the game drowns in gloom. The player's shop or sympathy must make a concrete difference at a small, close scale, even if the world stays unfixed.
 
----
+### 7. Taste test
+> **Ask:** Can the troubling party in your story defend their position with one realistic sentence that an ordinary person might accept on a bad day?
+>
+> **Reject if:** the conflict rests on a flat villain who hates good for the sake of evil, or the shop's world has no real structural or moral tension.
 
-## 18. تطور روتين الشخصية ومكانها استجابةً لنمو العلاقة (Relationship-Responsive Routine Evolution)
+## 18. Move characters after their story moves
 
-### 1. الجوهر البشري
-في كثير من ألعاب المحاكاة، تعيش مشهداً مؤثراً تقرر فيه الشخصية أن تتعافى أو تفتح صفحة جديدة، ثم في صباح اليوم التالي تجدها واقفة في نفس الزاوية الكئيبة تكرر نفس الجدول كأن شيئاً لم يحدث! هذا التناقض يكسر الإيمان بالعالم فوراً. عندما يرى اللاعب — دون رسالة تهنئة منبثقة — أن الساكن الذي كان يهرب إلى الحانة كل مساء صار يمشي صباحاً إلى عمله الجديد أو يجلس بجانب البحيرة يعتني بطيوره، يشعر بأعظم مكافأة في ألعاب المحاكاة: أن تعاطفه ترك أثراً مادياً حياً في نسيج اليوم.
+**Use when:** you are turning a character's recovery or friendship into visible changes in their day and place.
 
-### 2. التنفيذ العملي
-- صمّم **جدولين يوميين على الأقل (`Schedule_Before` و`Schedule_After`)** لكل شخصية رئيسية يرتبط التحول بينهما بإنجاز قوسها السردي أو نقطة تحول في البلدة.
-- بدّل **موقعاً واحداً ملموساً على الأقل** في مسارها اليومي: تبديل الجلوس المنعزل إلى الجلوس مع جار آخر، أو بدء نشاط جديد (القراءة في الساحة، رعاية دجاج، التطوع في المتجر).
-- أضف **تغييراً بصرياً صغيراً في المسكن أو المحيط** يتزامن مع تبدل الروتين: تنظيف الزجاجات الفارغة، فتح الستائر صباحاً، أو إضافة أداة هواية جديدة فوق الطاولة.
-- لا تعلن عن تغيّر الروتين بلافتة واجهة (`"تم تحديث جدول الشخصية!"`)؛ دع اللاعب يكتشف الأمر بنفسه حين يبحث عنها في مكانها القديم فلا يجدها ثم يلمحها في مكانها الجديد.
+### 1. Human core
+A character decides, in a moving scene, to start again. The next morning they stand in the same gloomy corner, and belief breaks. When the man who fled to the tavern every evening walks to a new job in the morning, the player sees that their empathy left a mark.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تقنع حرفياً مكتئباً بترك عزلته والعودة إلى النجارة في مشهد مؤثر، ثم تزوره صباح اليوم التالي فتجده مستلقياً في السرير حتى الرابعة عصراً بنفس الجدول الثابت طوال السنة.
-- **حيّ ✅ (ذائقة بشرية):** بعد إصلاح الحافلة واستعادة ثقة السكان، تخرج صباحاً فتفاجأ بسائقة الحافلة واقفة بزيّها أمام المحطة في الموعد المحدد بدلاً من بقائها حبيسة المقطورة، ويتغير كلامها العابر تلقائياً ليعكس امتنانها العملي للعودة إلى العمل.
+### 2. In practice
+- Design at least two daily schedules (`Schedule_Before` and `Schedule_After`) for each main character. The switch is tied to finishing their story arc or to a turning point in the town.
+- Change at least one concrete place in their route: from sitting alone to sitting with a neighbor, or to a new activity (reading in the square, raising chickens, volunteering at the shop).
+- Pair the new routine with a small visual change at home: empty bottles cleared, curtains open in the morning, a new hobby tool on the table.
+- Do not announce it with a UI banner ("Character schedule updated!"). Let the player look for them in the old place, find nobody, and then spot them in the new one.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Stardew Valley:** تتغير جداول السكان ومساراتهم عضوياً مع تطور العلاقات وإعادة إحياء البلدة؛ فإصلاح الحافلة يعيد Pam إلى دوام يومي فعلي بدلاً من الخمول الصباحي، وإحياء المركز الاجتماعي يجلب السكان إليه في أيام محددة، كما تتبدل تفاصيل حياة Shane بعد مشهد تعافيه ليقضي وقته مع دجاجه الأزرق.
-- **Spiritfarer:** يتعدل سلوك الأرواح ومواقعها على سطح السفينة تبعاً لمزاجها وتقدم رحلتها؛ فعند السعادة القصوى تشاركك الأرواح الإنتاج والموسيقى وتتحرك بحيوية عبر الطوابق، ومع اقتراب لحظة الوداع تنسحب تدريجياً إلى مقدمة السفينة في سكون ينذر اللاعب عاطفياً قبل أن تنطق بطلب الرحيل. ويذكر مخرجها الإبداعي في [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) أن من تحديات التصميم الموازنة بين الدراما والخفة.
+### 3. Dead vs alive
+- **Dead:** in a touching scene you persuade a depressed craftsman to leave his isolation and return to carpentry. The next morning he is in bed until 4 p.m., on the same schedule he keeps all year.
+- **Alive:** the bus is repaired. In the morning you find the driver in uniform at the station, on time, instead of shut in her trailer. Her small talk has changed too: "Mind the step. She pulls left, but she runs."
 
-### 5. تطبيقها في الإنتاج
-في محرك الجداول (`ScheduleResolver`)، اجعل الجدول يعتمد على قائمة أولويات مشروطة: `StoryFlagSchedule` > `WeatherSchedule` > `DayOfWeekSchedule` > `DefaultSchedule`. بتغيير علم حالة واحد (`story_flags["pam_bus_restored"] = true` أو `arc_stage >= 3`) يُستبدل ملف نقاط المسار (Waypoints) وملف الدعائم المرئية في الغرفة (`RoomPropVariant`) دون كسر أي كود قديم. هكذا تمنح العالم ذاكرة مكانية عميقة ببنية بيانات نظيفة ومحدودة النطاق.
+### 4. In real games
+- *Stardew Valley*: repairing the bus returns Pam to a daily job instead of idle mornings, and reviving the community center brings residents there on certain days. It also puts JojaMart out of business, so Shane stops working there and spends weekday mornings at Marnie's Ranch.
+- *Spiritfarer*: spirits' behavior and position on the ship follow their mood and their journey. At peak happiness they join in production and music and move through the decks with energy. As the goodbye nears they gradually withdraw to the bow before they ask to leave. The creative director told [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that balancing drama and lightness was one of the design challenges.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تغيير مكان كل السكان بشكل عشوائي ومفاجئ بعد كل قلب صداقة يحوّل البحث عن الشخصيات لتسليم المهمات إلى متاهة محبطة. احصر تغييرات الروتين في **محطتين واضحتين فقط لكل شخصية**، وتأكد أن موقعها الجديد منطقي ويمكن توقعه بسهولة من قصتها (أو واضح على خريطة الحي).
+### 5. In production
+In the schedule engine (`ScheduleResolver`), use a conditional priority list: `StoryFlagSchedule` > `WeatherSchedule` > `DayOfWeekSchedule` > `DefaultSchedule`. Changing one state flag (`story_flags["pam_bus_restored"] = true` or `arc_stage >= 3`) swaps the waypoint file and the file of visible room props (`RoomPropVariant`) without breaking old code.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أوقفت النصوص الحوارية تماماً وراقبت هذه الشخصية ليوم كامل قبل وبعد أزمتها النفسية، هل سترى بعينك فرقاً حقيقياً في أين تذهب وماذا تفعل؟
-> **شرط الرفض:** إذا بقيت الشخصية تسير في نفس الدائرة اليومية وتقف في نفس الزاوية قبل وبعد تحوّلها الدرامي، فالتطور حبر على ورق ويجب ربطه بالروتين والمكان.
+### 6. Limits
+Moving every resident suddenly after each friendship heart turns quest delivery into a maze. Limit routine changes to two clear turning points per character. Make the new location easy to predict from their story, or show it on the neighborhood map.
 
----
+### 7. Taste test
+> **Ask:** With dialogue text off, if you watch this character for a full day before and after their crisis, can you see a real difference in where they go and what they do?
+>
+> **Reject if:** they walk the same daily circle and stand in the same corner before and after the dramatic change.
 
-## 19. التحريك اليدوي إطاراً بإطار كناقل مباشر للحميمية (Frame-by-Frame Hand-Drawn Empathy)
+## 19. Spend hand-drawn frames on four moments
 
-### 1. الجوهر البشري
-الرسوم المحرّكة بهياكل عظمية آلية (Puppet Rigging) قد تكون اقتصادية وسريعة، لكنها كثيراً ما تترك إحساساً بلاستيكياً بارداً حين تبطئ الكاميرا للحظة إنسانية صامتة. في المقابل، يكفي أن ترى شخصية مرسومة باليد تتنهد فتسقط كتفاها فعلاً، أو تمسح يدها على مئزرها، أو ترفع رأسها ببطء نحو البحر، ليشعر دماغ اللاعب فوراً بلمسة إنسان رسم كل خط بعناية. هذا الصدق العضوي في الحركة هو ما يحوّل رسماً ثنائي الأبعاد إلى كائن تتعاطف معه وتخشى فراقه.
+**Use when:** you are dividing a hand-drawn animation budget and want it to land on the warmest small moments.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **ميزانية التركيز (Hero-Beat Budgeting)**: لا تستنزف الفريق في تحريك كل خطوة مشي بـ 24 إطاراً؛ استثمر التحريك اليدوي الكثيف (12–16 إطاراً/ثانية مع `Smears` و`Anticipation`) في **أربع لحظات حميمية فقط لكل شخصية**: الخمول المعبّر (Idle)، تلقي الرعاية أو الوجبة المفضلة، العناق، والوداع.
-- أضف **تفاصيل ثانوية لا تصنعها الهياكل الآلية**: التفاف شال مع الريح، ارتجافة يد عجوز، تغير زاوية الوجه ثلاثية الأبعاد (Head Turn) بتحريف خطوط اليد، وارتخاء الوزن الجسدي بعد التنهد.
-- اجعل لحركات الخمول **دورة غير رتيبة**: بدلاً من تكرار نفس التنفس الآلي كل ثانيتين، أدرج حركة بشرية عابرة كل 8–14 ثانية (تفقد ساعة، فرك عينين، تمطّي، أو تأمل السماء).
-- حافظ على **ملمس الخط اليدوي الدافئ** (تباين سماكة الخطوط وارتعاش طفيف مدروس `Line Boil` في لحظات العاطفة العالية) لتشعر العين بدفء الكتاب المصور الحي.
+### 1. Human core
+Puppet rigging is fast and cheap, but it turns plastic when the camera slows down for a silent human moment. A drawn sigh that drops the shoulders reads as a person.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية مجمّعة من قصاصات منفصلة (رأس وذراعان وجذع) تتأرجح دورانياً بنعومة رياضية باردة (`Sine Wave`) طوال الوقت، وحين تعانقها تنزلق صورتها خطياً نحو البطل دون أي انحناء حقيقي للظهر أو تغيّر في الكتلة.
-- **حيّ ✅ (ذائقة بشرية):** عند تقديم طبقها المفضل، تلمع عينا الروح وتنكمش كتفاها بحماس ثم تميل للأمام وهي تلتهم اللقمة بانتقالات مرسومة إطاراً بإطار تُشعرك بحجم جسمها وثقله وبهجته الحقيقية.
+### 2. In practice
+- Use hero-beat budgeting. Do not exhaust the team on 24-frame walk steps. Spend dense hand animation (12 to 16 frames per second, with `Smears` and `Anticipation`) on four intimate moments per character: the expressive idle, receiving care or a favorite meal, the hug, and the goodbye.
+- Add secondary detail that rigs do not make: a shawl wrapping in the wind, an old hand trembling, a head turn that redraws the lines, body weight loosening after a sigh.
+- Break the idle cycle. Instead of the same breath every two seconds, insert a passing human action every 8 to 14 seconds (checking a watch, rubbing the eyes, stretching, watching the sky).
+- Keep the warmth of the drawn line: varied thickness, and a slight, deliberate `Line Boil` in highly emotional moments.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Spiritfarer (التفاعلات اليومية على السفينة):** راهنت Thunder Lotus على التحريك التقليدي إطاراً بإطار لكل روح من أرواح السفينة — من طريقة رقص Atul وطريقته في التلويح بالمطرقة إلى تدخين Gwen الأنيق وانحناءة Stella عند العزف للنباتات — فبثّت دفئاً ملموساً يعادل أفلام الرسوم الكلاسيكية ورفع قيمة الروتين اليومي فوق أي محاكي إدارة آخر. ويثني مخرجها في [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) على محرّكي الفريق لأنهم التقطوا شخصيات Stella والأرواح في تحريك العناق.
-- **Spiritfarer (لحظة العناق الأخير عند Everdoor):** بلغت الحميمية ذروتها في الإطارات اليدوية المصممة خصيصاً لكل وداع داخل القارب؛ تباطؤ التوقيت، انحناء الرأس، ذوبان الشكل الحيواني في الضوء، واحتضان Stella الصامت صنعت لحظات بكاء صادقة بلا كلمة حوار واحدة. ويرى [Hypercritic — Spiritfarer Review](https://hypercritic.org/collection/thunder-lotus-spiritfarer-2020-review) أن تعلّق اللاعب بكل شخصية ضروري كي ينفعل حين يحين إطلاقها.
+### 3. Dead vs alive
+- **Dead:** a character assembled from cutouts (head, arms, torso) sways in a constant cold `Sine Wave`. In a hug the image slides straight toward the hero, with no bend in the back.
+- **Alive:** you serve a spirit's favorite dish. The eyes light up, the shoulders scrunch with excitement, and the whole body leans in for the bite. Every transition is drawn, so you feel its size and weight.
 
-### 5. تطبيقها في الإنتاج
-إذا كان فريقك صغيراً ولا يقدر على تحريك كل اللعبة يدوياً، اعتمد **الهجين الذكي**: حرّك المشي والأعمال البعيدة بأسلوب اقتصادي (`6–8 FPS` أو هيكل مبسّط)، وخصص **مقاطع مرسومة يدوياً على `12 FPS` (On Twos)** فقط للّقطات القريبة ومشاهد التفاعل العاطفي والـ Hero Idles. استخدم `AnimationPlayer` في Godot للتحكم الدقيق بفترات التوقف (`Hold Frames`) لـ 3–4 إطارات عند ذروة الإيماءة، لأن **التوقيت والوقفة** يصنعان 70% من الإحساس الحي بأقل عدد ممكن من الرسومات.
+### 4. In real games
+- *Spiritfarer*, daily life: every spirit is animated frame by frame, from Atul's dancing and hammer swing to Gwen's elegant smoking. The director praises the animators in [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) for capturing the characters of Stella and the spirits in the hugs.
+- *Spiritfarer*, the last hug at the Everdoor: each goodbye has its own drawn frames. The timing slows, the head bows, and the animal form dissolves into light. The [Hypercritic Spiritfarer Review](https://hypercritic.org/collection/thunder-lotus-spiritfarer-2020-review) finds that the player must be attached to each character to feel it when the time comes to let go.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إنفاق 80% من ميزانية التحريك اليدوي على رقصات فرعية يراها اللاعب مرة واحدة وترك الحركات اليومية المتكررة (المشي، الحديث، التفاعل) جامدة ومهملة يصنع تفاوتاً بصرياً فاضحاً يشتت العين. كما أن إطالة رسوم الخمول الإجبارية التي تقفل تحكم اللاعب أكثر من 1.5 ثانية في حلقة سريعة تحوّل الجمال إلى بطء مزعج.
+### 5. In production
+A small team can go hybrid. Animate walking and distant work economically (`6–8 FPS` or a simplified rig), and reserve hand-drawn clips at `12 FPS` (on twos) for close-ups, emotional interactions, and hero idles. Use `AnimationPlayer` in Godot to control `Hold Frames` of 3 to 4 frames at the peak of a gesture. Timing and pauses give about 70% of the sense of life with the fewest drawings.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أوقفت الصوت وأخفيت النصوص وشاهدت هذه الشخصية في حالة خمول وتفاعل لمدة 15 ثانية فقط، هل تشعر بثقل جسدها ومزاجها وحنان الرسام تجاهها؟
-> **شرط الرفض:** إذا بدت الحركة كقصاصات ورقية تدور حول مفاصل جامدة بلا وزن ولا تنفس ولا وقفة تعبيرية، فالشخصية ميتة بصرياً ويجب حقنها بإطارات يدوية في لحظاتها المحورية.
+### 6. Limits
+Spending 80% of the hand-drawn budget on side dances seen once, while walking, talking, and interacting stay stiff, creates an obvious visual gap. Forced idle animation that locks player control for more than 1.5 seconds in a fast loop turns beauty into irritation.
 
----
+### 7. Taste test
+> **Ask:** With sound off and text hidden, after watching this character idle and interact for only 15 seconds, do you feel their body weight, their mood, and the artist's tenderness toward them?
+>
+> **Reject if:** the movement looks like paper cutouts turning on stiff joints, with no weight, no breath, and no expressive pause.
 
-## 20. الشخصية العابرة ذات الأثر الخاطف الذي لا يُنسى (Memorable One-Scene Eccentric Encounters)
+## 20. Give the passer-by one sharp detail
 
-### 1. الجوهر البشري
-بعض أجمل ذكريات السفر ليست مع من عشت معهم شهوراً، بل مع ذلك الغريب الغامض الذي التقيته لدقيقتين على منحدر جبلي أو خلف منضدة المتجر وترك فيك ابتسامة أو دهشة لا تزول. في ألعاب المحاكاة السردية، لا يجب أن يملك كل شخص تقابله عشر مراحل صداقة وشجرة مهام؛ بل إن وجود شخصيات عابرة غريبة الأطوار بلمسة ذكية واحدة يوسّع إحساس العالم ويمنع شعور "القرية المغلقة على عشرة أشخاص فقط"، ويكافئ فضول اللاعب بكنوز إنسانية خاطفة.
+**Use when:** you are designing a hiker or passing customer who appears for two minutes and should be remembered.
 
-### 2. التنفيذ العملي
-- التزم **بقانون التفصيل الواحد الحادّ**: أعطِ الشخصية العابرة هوساً واحداً غريباً أو تناقضاً واحداً لا يُنسى (فنان يشك في نفسه فوق جرف، طفل مغرور يبيع ريشة بسعر فلكي لدفع رسوم جامعته، أو زبون يطلب جرعة لمشكلة منزلية مضحكة بجدية تامة).
-- اجعل اللقاء **خاطفاً ومكثّفاً (60 إلى 150 ثانية فقط)**؛ تبدأ بنكتة أو فضول، وتصل إلى لحظة إنسانية صغيرة أو تفاعل ملموس، ثم تغادر بذروة خفيفة قبل أن تستهلك نفسها.
-- اربط بعض العابرين **بمكافأة عالمية صغيرة أو صدى متأخر**: رسالة شكر تصل بالبريد بعد ثلاثة أيام، أو ظهور ثانٍ عابر في موقع غير متوقع يذكر ما فعلته معه.
-- ضع الشخصيات العابرة في **الطرق الأقل ارتياداً (Off the Beaten Path)** أو وسط زبائن المتجر العاديين لتشعر اللاعب أنه اكتشف سراً خاصاً لم يُجبر عليه.
+### 1. Human core
+Some of the best travel memories are of a stranger you met for two minutes on a slope. A few eccentric passers-by keep the world from feeling like a village closed around ten people, and they reward curiosity.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عابر طريق يقف عند الجسر ويقول جملة حشو باهتة: "يا له من يوم مشمس جميل! سمعت أن المدينة مليئة بالمغامرين، حظاً سعيداً في رحلتك!".
-- **حيّ ✅ (ذائقة بشرية):** طائر صغير غريب الأطوار على الشاطئ يعرض عليك لعبة كرة شاطئ بقوانين عبثية يخترعها لحظياً، ويمنحك جائزة سخيفة بكل فخر إذا حققت عشرة ضربات متتالية، ثم تضحك وتتذكره حتى بعد إنهاء اللعبة.
+### 2. In practice
+- Follow the law of one sharp detail. Give the passer-by one strange obsession or contradiction: a self-doubting artist on a cliff, a cocky kid selling a feather at an astronomical price to pay for college, a customer who asks in full seriousness for a potion for a silly household problem.
+- Keep it to 60 to 150 seconds. Open with a joke or a puzzle, reach a small human moment or concrete interaction, and leave at a light peak.
+- Give some of them a small reward or a late echo: a thank-you letter in the mail three days later, or a second brief appearance somewhere unexpected that mentions what you did.
+- Place them off the beaten path or among ordinary shop customers, so meeting them feels like the player's own discovery.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **A Short Hike:** امتلأت الجزيرة الصغيرة بعابرين خاطفين لا يُنسَون — كالرسّام القَلِق الذي يخشى عرض لوحاته، والطائر الصغير المهووس ببيع ريشة بسعر خيالي لتمويل دراسته، ومتزلج الباركور المتفاخر — فيصنع كل لقاء قصير دفئاً وشعوراً بأن الجزيرة مليئة بحيوات مستقلة تكافئ الانحراف عن الطريق الرئيسي. وفي [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) أنه أدخل شخصيات وأماكن جديدة على امتداد الطريق ليبقى الاهتمام حيّاً.
-- **Strange Horticulture:** يتخلل خط القصة الرئيسي زوار عابرون غامضون بطلبات محددة ومثيرة للفضول — كمن يبحث عن نبتة لإنقاذ نومه أو لهدف شخصي مريب في جملة واحدة حادة — فيحول كل دقيقتين خلف المنضدة إلى قصة قصيرة مكتملة الأثر ([Game Developer](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture)).
+### 3. Dead vs alive
+- **Dead:** a traveler by the bridge says: "What a beautiful sunny day! I hear the city is full of adventurers. Good luck on your journey!"
+- **Alive:** an odd little bird on the beach invites you to a ball game with absurd rules it invents as you play. "That one bounced off a cloud. Clouds are worth two." Reach ten hits in a row and it presents a ridiculous prize with total pride.
 
-### 5. تطبيقها في الإنتاج
-لا تُهدر وقت التطوير ببناء ملف علاقة كامل و10 بورتريهات للشخصية العابرة؛ يكفي **تشكيل بصري واحد مميز** (قبعة غير مألوفة أو أداة يحملها) + **بورتريهان اثنان فقط** (عادي ومتحمس/مرتبك) + **10 إلى 18 سطر حوار حاد ومشذّب** + تفاعل صغير واحد (`MicroEvent`). بهذا الأسلوب يمكنك زرع 6–8 لقاءات لا تُنسى عبر عالمك بتكلفة تعادل تطوير شخصية رئيسية واحدة فقط.
+### 4. In real games
+- *A Short Hike*: quick, memorable strangers include the young painter who keeps moving because no spot feels right, the blue bird reselling golden feathers at a markup to pay for college, and Avery, who challenges you to parkour races. The [GDC 2020 A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) describes introducing new characters and places along the way to keep interest alive.
+- *Strange Horticulture*: mysterious visitors break up the main story with specific requests, such as a plant to rescue their sleep, or a suspicious personal purpose given in one sharp sentence ([Game Developer](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture)).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّلت الغرابة إلى عشوائية سخيفة ("أنا بطاطس تتكلم من الفضاء!") بلا جذر إنساني، فستكسر نبرة العالم وتبدو كمحاولة يائسة لإضحاك اللاعب. وكذلك لا تُكثر من الشخصيات العابرة على حساب عمق الطاقم الأساسي؛ العابر هو "البهار النادر" الذي يرفع مذاق الطبخة، لا الوجبة كلها.
+### 5. In production
+Do not build a full relationship file and 10 portraits for a passer-by. You need one distinctive visual feature (an unfamiliar hat, a tool they carry), only two portraits (normal, and excited or flustered), 10 to 18 lines of trimmed dialogue, and one small interaction (`MicroEvent`). That buys 6 to 8 memorable meetings for about the cost of one main character.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا سألت لاعباً أنهى لعبتك قبل شهر عن "أغرب أو أطرف شخص قابله لدقيقتين فقط"، هل سيقفز اسم أو موقف هذه الشخصية العابرة إلى ذهنه فوراً؟
-> **شرط الرفض:** إذا بدت الشخصية العابرة مجرد جملة ملء فراغ عن الطقس أو إرشاد طريق جاف يمكن لأي كائن آخر قولها، فهي ميتة ويجب إما شحنها بتفصيل بشري لا يُنسى أو حذفها تماماً.
+### 6. Limits
+Random silliness with no human root ("I'm a talking potato from space!") breaks the tone and looks desperate for a laugh. Do not add passers-by at the expense of depth in the main cast.
 
+### 7. Taste test
+> **Ask:** If you ask someone who finished your game a month ago about the strangest or funniest person they met for only two minutes, does this character come to mind at once?
+>
+> **Reject if:** the passer-by is a filler line about weather or dry directions that anyone could say. Charge them with a memorable human detail or delete them.
 
----
+## 21. Let the room introduce its owner
 
-## 21. المسكن والمقتنيات كامتداد صامت لشخصية صاحبه (Space & Belongings as Character Extension)
+**Use when:** you are furnishing residents' rooms or ship cabins so they tell a life story without a line of text.
 
-### 1. الجوهر البشري
-غرفة الإنسان تفضح عنه في ثلاث ثوانٍ ما قد يُخفيه في ثلاث ساعات من الكلام. في ألعاب المحاكاة السردية، عندما يفتح اللاعب باب كوخ أو غرفة أحد السكان أو ينظر خلف منضدة حرفه، يجب أن تحكي الفوضى والترتيب والإضاءة والمقتنيات المنسية سيرة صاحبه بلا جملة شرح واحدة. المسكن ليس "خلفية جميلة لوضع الشخصية فيها"، بل هو جلدها الخارجي الثاني الذي يكشف وحدتها، أو هوسها بالتفاصيل، أو حنينها إلى ماضٍ لم تغادره بعد.
+### 1. Human core
+A room gives away in three seconds what its owner could hide through three hours of talk. The mess, the order, the light, and the forgotten objects show loneliness, obsession, or a past they have not left yet.
 
-### 2. التنفيذ العملي
-- وزّع داخل كل غرفة أو كوخ **ثلاثة أنواع من التفاصيل الصامتة**: (1) **دليل الحرفة** (أدوات نحت، أسطوانات موسيقى، ملفات طبية)، (2) **دليل الحالة النفسية** (علب مبعثرة، سرير مرتّب بصرامة عسكرية، أو ستائر مغلقة نهاراً)، (3) **مقتنى سري واحد (Anchor Prop)** يروي ماضياً لم تذكره الشخصية بعد (صورة مقلوبة، ميدالية صدئة، أو تذكرة قطار قديمة).
-- اربط **لوحة الألوان ومادة البناء** للمسكن بطبع صاحبه: خشب دافئ مزدحم للشخصية المنفتحة، زوايا حادة وألوان داكنة باردة للمتحفّظ، وأقمشة ناعمة مزهرة للحنون المتمسك بالذكريات.
-- اجعل **ترقية المسكن أو تأثيثه طلباً شخصياً له دلالة نفسية**؛ حين يطلب ضيف إضافة جهاز غراموفون أو خزانة ملابس قديمة أو كرسي هزاز، فأنت لا تشتري أثاثاً بل تساعده على ترميم ذاكرته.
-- أضف **3–5 نقاط فحص قصيرة (Inspect Prompts)** داخل الغرفة تمنح اللاعب جملة ملاحظة ذكية من البطل عن تفاصيل الأشياء دون إجباره على قراءتها.
+### 2. In practice
+- Place three kinds of silent detail in every room: (1) evidence of the craft (carving tools, records, medical files), (2) evidence of the state of mind (scattered cans, a bed made with military strictness, curtains closed by day), (3) one secret `Anchor Prop` that tells a past the character has not mentioned (a photo turned face down, a rusty medal, an old train ticket).
+- Match palette and building material to temperament: crowded warm wood for someone open, sharp angles and dark cool colors for someone reserved, soft floral fabric for someone tender who holds on to memories.
+- Make furnishing a personal request with meaning. A guest who asks for a gramophone, an old wardrobe, or a rocking chair is asking you to help repair a memory.
+- Add 3 to 5 short `Inspect Prompts` that give the hero's sharp remark about an object, without forcing the player to read them.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** كل بيوت القرية تستخدم نفس القالب الداخلي المتطابق (سرير أزرق، طاولة خشبية، لوحة جدارية عامة) ولا يختلف بيت الشاعرة الكئيبة عن بيت الصياد الصاخب سوى بتغيير لون السجادة.
-- **حيّ ✅ (ذائقة بشرية):** تدخل قبواً معتماً بلا نوافذ فتجد حاسوباً مضاءً في الزاوية، وحوض ضفدع صغير، ودراجة نارية مفككة جزئياً، ومنفضة سجائر — فتفهم فوراً شعور الشاب بالاختناق داخل بيت عائلته قبل أن يتفوه بكلمة.
+### 3. Dead vs alive
+- **Dead:** every house uses the same interior (blue bed, wooden table, generic painting). Only the rug color separates the gloomy poet's home from the loud fisherman's.
+- **Alive:** you walk down into a dim basement with no windows. A computer glows in the corner beside a small frog tank, a half-dismantled motorcycle, and an ashtray. You know how trapped he feels in his family's house before he says a word.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Spiritfarer:** كل روح على متن السفينة تطلب بناء كوخ فريد يعكس جوهرها تماماً — من منزل Gwen الأنيق الصارم ذي الألوان الباردة وجهاز الأسطوانات، إلى ورشة Atul الدافئة المزدحمة بأدوات النجارة، إلى كوخ Alice المليء بالصوف والألوان الحنونة — فتتحول سفينة اللاعب نفسها إلى لوحة فسيفساء لشخصيات ضيوفه.
-- **Stardew Valley:** صمّم إريك بارون غرف سكان Pelican Town كسير ذاتية صامتة؛ ففوضى غرفة Shane، وغرفة تحميض الصور السرية لدى Haley، وكوخ Leah المليء بمنحوتات الخشب، وقبو Sebastian المعتم تمنحك فهماً عميقاً لكل ساكن بمجرد تجاوز عتبة بابه. ويروي إريك بارون في [Game Developer — Road to the IGF: Stardew Valley](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) أنه بنى اللعبة وحده على مدى سنوات، مصمّماً ومبرمجاً ورسّاماً وكاتباً وملحّناً.
+### 4. In real games
+- *Spiritfarer*: each spirit asks for a cabin that reflects them, from Gwen's strict, elegant, cool-colored house with a record player, to Atul's warm workshop crowded with carpentry tools, to Alice's cabin full of wool.
+- *Stardew Valley*: Shane's messy room, Haley's darkroom, Leah's cottage of wood sculptures, and Sebastian's dim basement explain each resident as you cross the threshold. Eric Barone says he built the game alone over years, as designer, programmer, artist, writer, and composer ([Game Developer, Road to the IGF: Stardew Valley](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-)).
 
-### 5. تطبيقها في الإنتاج
-قبل رسم الغرفة في Godot أو Blender، املأ بطاقة صغيرة من 5 خانات باسم `RoomDNA`: `clutter_ratio` (من 0.1 صارم إلى 0.9 مبعثر)، `light_temp` (دافئ/بارد/معتم)، `hero_prop` (القطعة المركزية)، `hidden_story_prop` (القطعة التي تكشف الماضي)، و`upgrade_evolution` (ما يتبدل فيها بعد تحسّن العلاقة). يكفي 4–6 عناصر فريدة (Props) فوق مجموعة قطع بناء مشتركة (Modular Tileset) لتحويل كل غرفة إلى هوية بصرية لا تُخطئها العين دون تضخيم حجم الإنتاج.
+### 5. In production
+Before drawing the room in Godot or Blender, fill in a five-field card called `RoomDNA`:
+- `clutter_ratio`: from 0.1 (strict) to 0.9 (scattered).
+- `light_temp`: warm, cool, or dim.
+- `hero_prop`: the central piece.
+- `hidden_story_prop`: the piece that reveals the past.
+- `upgrade_evolution`: what changes as the relationship improves.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تكديس الغرفة بعشرات القطع العشوائية لمجرد إظهار "الكثافة البصرية" يطمس التفاصيل الدالة ويجعل العين تمرّ عليها كضجيج ديكوري. احصر العناصر ذات المعنى في 3–5 بؤر واضحة القراءة، ولا تستخدم غرف السكان كمعرض مقتنيات جامد لا يتغير أبداً طوال القصة.
+4 to 6 unique props on a shared modular tileset give each room its own identity.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا دخل لاعبٌ جديد غرفةَ هذه الشخصية وهي غير موجودة فيها، هل يستطيع تخمين مهنتها وحالتها النفسية وسرّ واحد على الأقل من حياتها خلال عشر ثوانٍ؟
-> **شرط الرفض:** إذا بدت الغرفة كغرفة فندق متكررة يمكن تبديل ساكنها بآخر دون أن يلاحظ أحد، فالتصميم البيئي ميت ويجب إعادة تأثيثه من قلب الشخصية.
+### 6. Limits
+Dozens of random objects added for density bury the telling details. Limit meaningful items to 3 to 5 clear focal points, and let the room change through the story.
 
----
+### 7. Taste test
+> **Ask:** If a new player enters this room while its owner is out, can they guess the owner's job, state of mind, and at least one secret within ten seconds?
+>
+> **Reject if:** it looks like a repeated hotel room whose occupant could be swapped without anyone noticing.
 
-## 22. صدق البدايات اليافعة بين الحماس وقلق المسؤولية (Grounded Coming-of-Age Earnestness)
+## 22. Mix young enthusiasm with fear of failing
 
-### 1. الجوهر البشري
-البطل اليافع في كثير من الألعاب إما طفل ساذج مبالغ في لطافته أو مراهق ساخر يتظاهر بأنه أذكى من الجميع. لكن الصدق الحقيقي لبدايات النضج يقع في منطقة إنسانية رقيقة جداً: مزيج متذبذب بين حماس عفوي لاكتشاف العالم وبين خوف صامت من خذلان من نحب أو الفشل في مسؤولية أكبر من عمرنا. حين يشعر اللاعب بهذا التوتر الصادق في البطل — اندفاعه اللطيف نهاراً وارتباكه الصامت أمام سؤال ثقيل — تتولد ألفة نادرة تلامس طفولة اللاعب وذكريات نضجه معاً.
+**Use when:** you are writing a young hero who takes on a new responsibility.
 
-### 2. التنفيذ العملي
-- ابنِ صوت البطل اليافع على **توازن 70/30**: 70% فضول عملي، عفوية، وحماس صغير للتجربة (تسلّق صخرة، تسعير أول بضاعة، تجميع أصداف)، و30% لحظات صمت أو قلق خفي يتسلل بين المزاح دون أن يصرّح به البطل فوراً.
-- امنح البطل **تعثّرات واقعية بريئة**: يسيء تقدير سعر سلعة في البداية، يتردد قبل طرح سؤال محرج، أو يحاول إخفاء توتره بالانشغال بنشاط جانبي بسيط.
-- أجّل الكشف عن **الثقل العاطفي الكامن وراء الرحلة** حتى منتصف التجربة أو ذروتها؛ حين يكتشف اللاعب متأخراً لماذا كان البطل يصرّ على الوصول للقمة أو إنقاذ المتجر، تكتسب كل لحظة مرحة سبقتها عمقاً مضاعفاً.
-- حافظ على **لغة يومية غير متكلفة**: جمل قصيرة، ردود فعل تلقائية، بلا خطب بطولية ولا نضج فلسفي زائف لا يناسب عمر الشخصية.
+### 1. Human core
+Young heroes are usually either sugary children or sarcastic teens who act smarter than everyone. The honest version wavers between eagerness to discover the world and a silent fear of letting down someone they love.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطلة شابة تقف أمام متجرها الجديد وترفع قبضتها للسماء قائلة بخطاب أنمي مستهلك: "سأصبح أعظم تاجرة في تاريخ المملكة بقوة الصداقة والإصرار! لا شيء سيوقف حلمي!".
-- **حيّ ✅ (ذائقة بشرية):** طائرة صغيرة تضحك وتتمازح مع المتنزهين وتجمع ريشاً ذهبياً لصعود الجبل بحجة "إشارة الهاتف"، حتى تصل أخيراً إلى القمة وتردّ على مكالمة أمها بصوت مرتجف يكشف أنها كانت طوال الوقت تخفي قلقها من عمليتها الجراحية.
+### 2. In practice
+- Build the voice on a 70/30 balance: 70% practical curiosity and small enthusiasm (climbing a rock, pricing the first goods, collecting shells), and 30% silence or hidden worry that slips in between jokes and is not admitted at once.
+- Give the hero innocent, realistic stumbles: misjudging a price early on, hesitating before an embarrassing question, hiding nerves by getting busy with a side activity.
+- Delay the emotional weight behind the journey until the middle or the peak. When the player learns late why the hero insisted on reaching the summit or saving the shop, every earlier light moment gains depth.
+- Keep the language everyday: short sentences and spontaneous reactions, with no heroic speeches and no fake philosophical maturity.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **A Short Hike:** برع آدم روبنسون-يو في بناء Claire كبطلة يافعة صادقة تماماً؛ فهي تشتت توترها بالاستكشاف المرح ولعب الكرة ومساعدة الغرباء طوال الصعود، ثم تتحول كل تلك الخفة في قمة الجبل إلى لحظة نضج عاطفي هادئة وصادقة عند مكالمة والدتها. وفي [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) أنه لم يجعلها بطلة صامتة، بل تتكلّم كثيراً، لأن المحادثة الطبيعية طرفان. ويقول في [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) إنه أراد للقصة أن تمسّ بعض مخاوفه وهمومه.
-- **Recettear: An Item Shop's Tale:** تقف Recette وسط مأزق دين عائلي حقيقي دون ادعاء البطولة الملحمية؛ حماسها العفوي لتعلّم البيع والمساومة مع ارتباكها الطفولي أمام إفلاس وشيك منحا حلقة إدارة المتجر خفّة روح وإنسانية لم تبهت منذ سنوات.
+### 3. Dead vs alive
+- **Dead:** a young heroine stands before her new shop and raises a fist to the sky: "I'll become the greatest merchant in the kingdom's history, with the power of friendship and determination! Nothing will stop my dream!"
+- **Alive:** a little bird jokes with hikers and collects golden feathers to climb the mountain, supposedly for a phone signal. At the top her mother calls, and her voice shakes. She has been hiding her worry about the operation the whole way up.
 
-### 5. تطبيقها في الإنتاج
-عند كتابة خيارات ردّ البطل اليافع (Player Choices)، قدّم دائماً خيارين صادقين بنفس الإيقاع النفسي: خيار "حماس عفوي/فضول" وخيار "تردد خجول/قلق مهذّب"، وابتعد عن خيار "الشرير الساخر" الذي يكسر وحدة الشخصية. اربط لحظات الارتباك بحركات جسدية صغيرة (فرك الرقبة، التراجع خطوة، أو تشتيت النظرة لثانية واحدة `0.6s` قبل الرد)، لأن الجسد يفضح قلق البدايات بأصدق مما تفعله فقرات المونولوج الداخلي.
+### 4. In real games
+- *A Short Hike*: Claire scatters her tension in playful exploring, ball games, and helping strangers, then the summit brings a quiet phone call with her mother. In the [GDC 2020 A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8), Adam Robinson-Yu explains that Claire talks a lot instead of being a silent hero, because natural conversation has two sides. The story was also meant to touch on some of the developer's own fears and worries ([PlayStation Blog, Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/)).
+- *Recettear: An Item Shop's Tale*: Recette faces a real family debt without posing as an epic hero. Her eagerness to learn selling and haggling, and her childlike fluster at the edge of bankruptcy, keep the shop loop light.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تحويل عفوية البطل اليافع إلى حماقة متكررة تُجبر اللاعب على اتخاذ قرارات غبية يولّد غضباً فورياً، كما أن إغراق المشاهد بشكوى مستمرة من التوتر يفقدها إشراقة البدايات. اجعل البطل ذكياً عملياً وقادراً على التعلم، لكنه ببساطة يخطو خطواته الأولى بقلب مفتوح.
+### 5. In production
+When you write player choices for a young hero, always offer two honest options: spontaneous enthusiasm or curiosity, and shy hesitation or polite worry. Leave out the sarcastic villain option, which breaks the character. Pair flustered moments with small body movements before the reply: rubbing the neck, a step back, or a glance away for `0.6s`.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يجمع هذا البطل الشاب بين دفء الاندفاع العفوي وبين خوف إنساني هادئ من المسؤولية الجديدة دون أن يبدو كخطيب مثالي ولا كمهرّج ساذج؟
-> **شرط الرفض:** إذا كان البطل يتكلم بشعارات حماسية جاهزة أو يتصرف بثقة بطل خارق لا يهاب الفشل منذ الدقيقة الأولى، فالشخصية مصطنعة ويجب إعادة صياغتها بصدق بشري.
+### 6. Limits
+Repeated foolishness that forces stupid decisions on the player causes instant anger, and constant complaining about nerves kills the brightness. Make the hero smart and able to learn, only new at this.
 
----
+### 7. Taste test
+> **Ask:** Does this young hero combine warm impulsiveness with a quiet human fear of the new responsibility, without sounding like an orator or a naive clown?
+>
+> **Reject if:** they speak in ready-made slogans, or act from the first minute with the confidence of a superhero who does not fear failure.
 
-## 23. الزبون الغامض كاختبار حدس وثقة للاعب (Morally Ambiguous Patron Mystery)
+## 23. Make the player doubt a polite customer
 
-### 1. الجوهر البشري
-ليس كل من يطرق جرس متجرك الدافئ في ليلة ممطرة يبحث عن شاي يهدّئ أعصابه. في ألعاب المتاجر الغامضة والحرفية، متعة الزبون الملتبس أخلاقياً أنه لا يدخل عليك بقرنين شيطانيين ولا بموسيقى شريرة؛ بل يقف أمامك بأدب بارد ونظرة ثابتة ويطلب نبتة نادرة أو جرعة مريبة لسبب "مقنع جزئياً". هنا تتوقف اللعبة عن كونها خدمة زبائن آلية وتتحول إلى اختبار حدس وثقة: هل تصدّق حكايته، أم تلاحظ التناقض في خط رسالته فتستبدل طلبه ببديل أهدأ وتتحمل العواقب؟
+**Use when:** you are designing shop visitors in games about mystery, investigation, or shady trade.
 
-### 2. التنفيذ العملي
-- صمّم الزبون الغامض وفق **قاعدة التلميحين المتعارضين**: مظهر هادئ وأدب لغوي راقٍ يصطدمان بتفصيل صغير مقلق (ندبة مخفية، جملة مقتضبة تتهرب من سؤال، أو طلب غريب التوقيت مثل نبتة مخدّرة بحجة "الأرق").
-- امنح اللاعب **هامش قرار حرفي داخل المهنة نفسها** لا عبر أزرار "خير/شر" الفجة: يمكنه تسليم النبتة/الجرعة المطلوبة تماماً، أو تمرير بديل خفيف ومخادع، أو رفض البيع تماماً مع خسارة الربح.
-- اجعل **المعلومات ناقصة عمداً** لحظة البيع بنسبة 30%–40%؛ يتكوّن اليقين الكامل فقط عبر ربط ما قاله هذا الزبون برسالة زائر آخر أو قصاصة جريدة بعد يومين.
-- تجنّب **الحكم الأخلاقي الفوري** من اللعبة (لا أيقونة "سمعة شريرة -10" تصرخ في وجهك)؛ دع أثر ثقتك أو شكك يعود إليك كخبر هادئ أو تحول مصيري في زيارة لاحقة.
+### 1. Human core
+A morally unclear customer has no horns and no evil music. They stand at your counter with cool manners and ask for a rare plant for a reason that half convinces you. Serving customers becomes a judgment of trust.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** زبون يرتدي عباءة سوداء بعيون حمراء ويقول بصوت متقطع: "أعطني سمّاً قاتلاً لأقتل به العمدة الطيب! [خيار 1: بيع السم - أخلاق شريرة] [خيار 2: رفض - أخلاق طيبة]".
-- **حيّ ✅ (ذائقة بشرية):** سيدة وقورة ذات صوت خافت تشكر هدوء متجرك، ثم تطلب زهرة نادرة تسبّب فقدان الذاكرة "لأن شخصاً تحبه يعاني من كوابيس لا تُحتمل" — فتتذكر رسالة مريبة وصلتك صباحاً وتقف حائراً بين الرحمة والارتياب.
+### 2. In practice
+- Use the rule of two conflicting hints. A calm look and refined speech collide with one small, worrying detail: a hidden scar, a clipped sentence that dodges a question, or an oddly timed request, such as a sedative plant for "insomnia."
+- Give the player room to decide inside the trade itself instead of blunt good and evil buttons. They can hand over exactly what was asked for, pass off a mild and deceptive substitute, or refuse the sale and lose the profit.
+- Leave the information deliberately 30% to 40% incomplete at the moment of sale. Certainty forms only by linking what this customer said to another visitor's letter or a newspaper clipping two days later.
+- Avoid instant moral judgment (no "Evil reputation -10" icon). Let trust or suspicion come back as quiet news or a fateful turn in a later visit.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Strange Horticulture:** يزور متجرك الدافئ أشخاص مهذبون وهادئون ينتمون لجماعات خفية متناحرة حول بلدة Undermere، ولا تملك اللعبة أشرطة أخلاق بل تضعك أمام استنتاجك الخاص: هل تعطي الزائرة النبتة السامة التي طلبتها حقاً أم تخدعها بنبتة شبيهة وتغيّر بذلك مسار التحقيق والنهاية بالكامل؟ ([Game Developer](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture) | [GameDiscoverCo](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures)).
-- **Potion Craft:** يتسلل بين الزبائن العاديين زوار يطلبون جرعات التسميم أو التخفي أو التخريب بصياغات ملطفة وطريفة، فيوازن اللاعب بين سمعة متجره وبين الإغراء المالي دون محاضرات وعظية. ويؤكد تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) أن الحِرفة المنفصلة عن السرد تغدو جدول بيانات.
+### 3. Dead vs alive
+- **Dead:** a customer in a black cloak with red eyes says in a broken voice: "Give me a deadly poison to kill the kind mayor! [Option 1: Sell poison, evil] [Option 2: Refuse, good]"
+- **Alive:** a dignified, soft-spoken woman compliments how quiet your shop is, then asks for a rare flower that causes memory loss. "Someone I love has nightmares. I'd like them to stop." You remember the odd letter that came this morning, and your hand stays on the drawer.
 
-### 5. تطبيقها في الإنتاج
-أضف لكل زائر غامض في جدول الطلبات مصفوفة صغيرة `accepted_deliverables` تحوي 3 مخرجات متوقعة: `requested_exact` (المطلوب حرفياً)، `sabotage_substitute` (بديل شبيه يبطل خطره)، و`wrong_or_refused` (رفض أو خطأ). اربط كل مخرج بعلم حالة واحد (`patron_x_outcome`) يؤثر على رسالة بريدية لاحقة أو مشهد بعد 3 أيام. هذا التصميم يمنحك تحقيقاً أخلاقياً متشعباً بسطور حالة محدودة ودون شجرة حوار ضخمة.
+### 4. In real games
+- *Strange Horticulture*: polite people from hidden rival groups around Undermere visit your shop. There are no morality bars. Do you give the visitor the poisonous plant she asked for, or fool her with a lookalike and change the investigation and the ending? ([Game Developer](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture) | [GameDiscoverCo](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures))
+- *Potion Craft*: visitors ask for poisoning, stealth, or sabotage potions in softened, funny wording, so the player weighs the shop's reputation against the money without a lecture. An [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) analysis stresses that crafting cut off from narrative becomes a spreadsheet.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كان كل زبون في المتجر كاذباً ومخادعاً، فسيصاب اللاعب بجنون الارتياب ويفقد دفء "المكان الآمن" الذي يميز التصنيف. حافظ على أغلبية من الزوار الصادقين أو البسطاء (65%–75%)، واجعل الزبون الغامض حالة مقلقة ومشوّقة تبرز وسطهم بوضوح.
+### 5. In production
+In the orders table, give each mysterious visitor a small `accepted_deliverables` array with 3 expected outcomes: `requested_exact` (literally what they asked for), `sabotage_substitute` (a lookalike that cancels the danger), and `wrong_or_refused`. Tie each outcome to one state flag (`patron_x_outcome`) that affects a later letter or a scene 3 days on.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يجد اللاعب نفسه يتوقف فعلاً لمدة 10 ثوانٍ وهو يمسك السلعة في يده متردداً: "هل أثق بهذا الشخص أم لا؟" قبل أن يضعها على المنضدة؟
-> **شرط الرفض:** إذا كانت نوايا الزبون مكشوفة ككرتون شرير من أول نظرة، أو لم يكن لقرار اللاعب المهني أي أثر متأخر على ما يحدث في البلدة، فالميكانيكية ميتة ويجب تعميق التباسها.
+### 6. Limits
+If every customer lies, the player becomes paranoid and loses the safe place that defines the genre. Keep a majority of honest or simple visitors (65% to 75%), so the mysterious one stands out.
 
----
+### 7. Taste test
+> **Ask:** Does the player really stop for 10 seconds with the item in hand, unsure whether to trust this person, before putting it on the counter?
+>
+> **Reject if:** the customer's intentions are as obvious as a cartoon villain's at first sight, or the player's professional decision has no delayed effect on the town.
 
-## 24. تمايز آليات التأقلم المعيبة تحت الضغط والألم (Distinct Character Coping Mechanisms)
+## 24. Give each character their own bad coping habit
 
-### 1. الجوهر البشري
-أسوأ علامة على كتابة مصطنعة أو مولّدة آلياً أن يمرّ خمسة سكان بأزمات مختلفة، فيتفاعلون جميعاً بنفس الطريقة: تنهد حزين، اعتراف صريح بالمشاعر، ثم شكر للبطل. البشر الحقيقيون لا ينهارون على وتيرة واحدة؛ أحدهم يهرب إلى النكات الصاخبة والطعام الدسم، والثاني يتحصن خلف سخرية باردة وعزلة متعالية، والثالث يغرق في عمل قهري كي لا يفكر، والرابع ينكر المرض بالطقوس والانضباط. تمايز آليات التأقلم المعيبة هو ما يجعل طاقم لعبتك يبدو كعالم من النفوس الحقيقية لا كنسخ متعددة من كاتب واحد.
+**Use when:** everyone in the cast responds to grief and pressure in the same voice.
 
-### 2. التنفيذ العملي
-- خصّص لكل شخصية رئيسية **آلية تأقلم واحدة غير متكررة** في جدول التصميم (`CopingMatrix`): (1) الإلهاء الصاخب وإسعاد الآخرين، (2) التهكم والبرود الدفاعي، (3) الهوس بالعمل والانشغال المفرط، (4) الانسحاب الجغرافي والانعزال، (5) الإنكار المتفائل المفرط.
-- أظهر **ثمن آلية التأقلم المعيبة** على من حولها: فالمُلهي الصاخب يرهق نفسه ويختفي فجأة حين ينكسر، والمتهكم يجرح أقرب أصدقائه دون قصد، والمنغمس في العمل ينسى احتياجاته الأساسية.
-- طبّق **اختبار الضغط الموحّد**: تخيّل خبراً سيئاً واحداً (عاصفة، إغلاق متجر، أو رحيل صديق) واكتب ردّة فعل 4 شخصيات مختلفة؛ يجب ألا تتشابه استجابتان في البنية النفسية أو اختيار الكلمات.
-- اسمح لبعض الآليات أن **تتعثر أو تنجح جزئياً فقط**؛ الشخصية التي تواجه الألم بالسخرية الجافة قد تبقى ساخرة حتى في أصدق لحظات حزنها، فالسخرية أحياناً هي طريقتها الوحيدة للتماسك.
+### 1. Human core
+When five residents in five crises all sigh, state their feelings, and thank the hero, you hear one writer. In life one person hides in loud jokes and heavy food, another in cold sarcasm, another in compulsive work, and another denies the illness through ritual.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بعد أزمة في البلدة، يزورك ثلاثة سكان فيقول الأول: "أشعر بالحزن لكنني سأعالج مشاعري"، ويقول الثاني: "هذا صعب عاطفياً لكن الدعم مهم"، ويقول الثالث: "قلبي مثقل لكني أقدّر مساحتك الآمنة".
-- **حيّ ✅ (ذائقة بشرية):** عند مواجهة الفقد والمرض، يغرق الضفدع المرح في طبخ ولائم صاخبة للجميع لكي لا يصمت للحظة، بينما تغلق الأيل بابها وتدخن في الزاوية ببرود قاطع، وتلوذ السيدة الأخرى بالتأمل وإطعام النباتات لمواجهة "تنين" مرضها المتكرر.
+### 2. In practice
+- Assign each main character one coping mechanism, with no repeats, in a design table (`CopingMatrix`): (1) loud distraction and making others happy, (2) sarcasm and defensive coldness, (3) work obsession, (4) physical withdrawal and isolation, (5) excessive optimistic denial.
+- Show what the habit costs. The loud distractor burns out and disappears when they break. The sarcastic one hurts their closest friends without meaning to. The workaholic forgets basic needs.
+- Run a uniform pressure test. Take one piece of bad news (a storm, a shop closing, a friend leaving) and write the reaction of 4 different characters. No two may share psychological structure or word choice.
+- Let some mechanisms fail, or work only in part. A dry, sarcastic character may stay sarcastic in their most sincere grief, because it is how they hold together.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Spiritfarer:** قدّم كل ضيف استجابة نفسية مغايرة تماماً للموت والألم؛ فقد واجه Atul ثقله بالبهجة الصاخبة والعمل المستمر ثم رحل فجأة بلا وداع تقليدي، ولجأت Gwen إلى العزلة والاعتداد الجاف، بينما حاربت Summer مرضها باليقظة الروحية وترويض "التنين" الداخلي — وهو ما جعل كل قصة فصلاً نفسياً قائماً بذاته.
-- **Stardew Valley & VA-11 Hall-A:** في *Stardew Valley* وزّع بارون استجابات الألم بين انعزال Linus التام في الطبيعة، وتخدير Shane ليأسه، وهروب Penny إلى تعليم الأطفال بعيداً عن فوضى بيتها (ويقول بارون في [Cheerful Ghost — Eric Barone](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley) إن همومه الشخصية تسرّبت إلى القصص)؛ بينما تبرز *VA-11 Hall-A* الدعابة السوداء والانغماس في الهوايات والانفصال العاطفي كآليات بقاء يومية تحت ضغط المدينة.
+### 3. Dead vs alive
+- **Dead:** after a crisis, three residents visit. The first: "I feel sad, but I'll process my emotions." The second: "This is hard emotionally, but support matters." The third: "My heart is heavy, but I appreciate your safe space."
+- **Alive:** facing loss and illness, the cheerful frog cooks loud feasts for everyone so he never has to be quiet. The deer shuts her door and smokes in the corner. Another guest meditates and feeds her plants to hold off the dragon, her name for the illness that keeps coming back.
 
-### 5. تطبيقها في الإنتاج
-أثناء جلسة التخطيط السردي (`Cast Bible`)، ارسم مصفوفة بسيطة تمنع التكرار: عمود لـ `StressResponse` (الهرب/التهكم/العمل/الصخب/الإنكار) وعمود لـ `VisibleTell` (ما تفعله الشخصية في المشهد عند التوتر). عندما يكتب المؤلف مشهد أزمة، يراجع العمودين أولاً ليتأكد أن ردّ الفعل يخرج من **تشوّه الشخصية الخاص** لا من صوت الكاتب المعتاد.
+### 4. In real games
+- *Spiritfarer*: Atul met his burden with noisy joy and constant work, then left suddenly with no traditional goodbye. Gwen turned to isolation and dry pride. Summer fought her illness with spiritual mindfulness and by taming an inner dragon.
+- *Stardew Valley* and *VA-11 Hall-A*: Barone spread the responses to pain between Linus's isolation in nature, Shane numbing his despair, and Penny escaping a chaotic home by teaching children. He says his own worries leaked into the stories ([Cheerful Ghost, Eric Barone](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley)). In *VA-11 Hall-A*, black humor, hobbies, and emotional detachment are daily ways to survive the city.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا حوّلت آلية التأقلم إلى مرض سريري معقد يشرح نفسه بمصطلحات طبية ثقيلة، ستفقد اللعبة بساطتها الإنسانية وتغدو كدراسة حالة جامعية باردة. أرِ اللاعب السلوك الحي في المواقف الصغيرة واترك له حرية فهم ما وراءه بحدسه.
+### 5. In production
+In the `Cast Bible`, draw a simple matrix that prevents repetition: a `StressResponse` column (escape, sarcasm, work, noise, denial) and a `VisibleTell` column (what the character does on screen when tense). A writer starting a crisis scene checks both columns first, so the reaction comes from the character's own distortion.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا وضعت أربع شخصيات من طاقمك أمام نفس المأزق العاطفي، هل تتصرف كل واحدة بطريقة متميزة ومعيبة تخصها وحدها وتكشف شيئاً مختلفاً عن داخلها؟
-> **شرط الرفض:** إذا كانت الشخصيات تعالج ألمها بنفس الأسلوب الخطابي الهادئ والمتشابه، فالنفسية مسطحة ويجب تفريق آليات التأقلم جذرياً.
+### 6. Limits
+A coping habit that becomes a clinical illness explaining itself in medical terms turns the game into a cold case study. Show the behavior in small situations and let players work out what is behind it.
 
----
+### 7. Taste test
+> **Ask:** If you put four of your characters in the same emotional trap, does each act in a distinct, flawed way that reveals something different inside them?
+>
+> **Reject if:** the characters handle pain in the same calm, speech-like manner.
 
-## 25. تنوع القامات ووضعيات الوقوف لإيقاع بصري حي (Expressive Scale & Posture Hierarchy)
+## 25. Make the row of heads uneven
 
-### 1. الجوهر البشري
-عندما تصطف شخصيات لعبتك كلها بنفس الطول ونفس الوقفة المستقيمة ونفس المساحة البصرية، تموت الموسيقى الصامتة للمشهد حتى لو كانت رسوماتها جميلة فردياً. العين البشرية تعشق الإيقاع والتباين: ضئيلة رشيقة تقف بجانب عملاق رحب الصدر، أو عجوز محدّب الظهر أمام طاهٍ شامخ منتصب الكتفين كرمح. هذا التفاوت في القامات والانحناءات لا يصنع جمالية تكوين فقط، بل يروي علاقات القوة والدفء والحماية بين الشخصيات في لمحة واحدة دون سطر حوار.
+**Use when:** you are reviewing the cast lineup for contrast in size and posture.
 
-### 2. التنفيذ العملي
-- طبّق **سلم القامات الرباعي (4-Tier Scale Ladder)** على طاقمك بحيث لا تتطابق شخصيتان متجاورتان في الارتفاع: (1) قزم/ضئيل (`0.65x–0.8x` من طول البطل)، (2) متوسط (`1.0x`)، (3) طويل رشيق (`1.35x–1.55x`)، (4) عملاق عريض الكتلة (`1.7x–2.2x`).
-- حدّد **خط العمود الفقري (Line of Action)** لوضعية الوقوف الأساسية لكل شخصية: انحناءة خجولة للأمام (حرف C)، استقامة متعالية مشدودة للخلف، اتكاء مائل مسترخٍ على المنضدة، أو ثقل منخفض قريب من الأرض.
-- استثمر **فارق القامة في المشاهد التفاعلية**: البطل يرفع رأسه للنظر في عيني الضيف العملاق، أو ينحني ليعانق القنفذة الصغيرة، أو يقف خلف منضدة تكشف تفاوت أكتاف الزبائن الجالسين عليها.
-- أجرِ **اختبار صفّ الطاقم (Cast Lineup Sheet)** قبل اعتماد أي Sprite نهائي: ضع كل الشخصيات على خط أرضي واحد وتأكد أن رؤوسها ترسم خطاً متموجاً حياً لا خطاً أفقياً مستقيماً مملاً.
+### 1. Human core
+Characters of the same height and upright stance make a dull group, even when each drawing is beautiful. A tiny figure beside a broad giant, or a bent old woman in front of a chef straight as a spear, shows power, warmth, and protection at a glance.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** اثنا عشر قروياً مرسومين على نفس القالب المتطابق (`32×48` بيكسل بنفس ارتفاع الرأس وعرض الأكتاف)، يقفون جميعاً باستقامة عسكرية واحدة فلا يفرّقهم عن بعضهم إلا لون الشعر والسترة.
-- **حيّ ✅ (ذائقة بشرية):** فوق سطح السفينة تقف البطلة الضئيلة بجانب ضفدع عملاق يفوقها طولاً بمرتين، وقنفذة مسنّة منحنية تصل لخصرها، وأيل ممشوق العنق يرفع رأسه بكبرياء؛ فيصبح كل تجمع على السطح لوحة سينمائية نابضة بالتباين.
+### 2. In practice
+- Use a four-tier scale ladder so that no two neighboring characters match in height: (1) tiny (`0.65x–0.8x` of the hero's height), (2) medium (`1.0x`), (3) tall and slim (`1.35x–1.55x`), (4) giant and broad (`1.7x–2.2x`).
+- Set the line of action of each default stance: a shy forward curve (a C shape), a haughty backward tension, a relaxed lean on the counter, a low weight close to the ground.
+- Use height differences in interaction scenes. The hero looks up into a giant guest's eyes, bends to hug the small hedgehog, or stands behind a counter that shows the uneven shoulders of the seated customers.
+- Make a `Cast Lineup Sheet` before approving any final sprite. Put everyone on one ground line and check that their heads draw a lively wave instead of a flat horizontal.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Spiritfarer:** بنت Thunder Lotus تفاوتاً درامياً مذهلاً بين القامات والوضعيات — من ضآلة Stella وAlice المنحنية، إلى امتداد عنق Gwen الرشيق، إلى ضخامة Atul وGiovanni — مما جعل كل عناق وكل حوار على السفينة يحمل ثقلاً نحتياً وعاطفياً فريداً.
-- **Dave the Diver & Coffee Talk:** في *Dave the Diver* يصنع تباين القوام بين Dave الممتلئ القصير نسبياً وBancho الطويل المنتصب كالسيف وCobra المائل بوقفة انتهازية تكويناً بصرياً ساحراً داخل المطعم (وتذكر [Unity Case Study](https://unity.com/resources/dave-diver) أن اللعبة تمزج البكسل بالفن ثلاثي الأبعاد)؛ وفي *Coffee Talk* يمنح اختلاف عرض الأكتاف وارتفاع العيون فوق المنضدة (مثل ضخامة Myrtle مقابل رشاقة Freya ووقار Gala) إيقاعاً حياً لكل جلسة ليلية.
+### 3. Dead vs alive
+- **Dead:** twelve villagers drawn on one template (`32×48` pixels, same head height and shoulder width), all standing with the same military straightness. Only hair and jacket color separate them.
+- **Alive:** the small heroine stands on deck beside a giant frog twice her height, a bent old hedgehog who comes up to her chest, and a long-necked deer with her head held high.
 
-### 5. تطبيقها في الإنتاج
-ثبّت في مستند التوجيه الفني ملف `CastLineup_Master.png` بمقياس وحدات حقيقي (مثلاً `16px = 30cm` أو وحدة متر في Blender) واجعل **جميع الشخصيات تُرسم وتُصدَّر وفق هذا المقياس الصارم** بدلاً من تغيير `Scale` عشوائياً داخل المحرك (الذي يفسد سماكة الخطوط وحجم البيكسل `Mixels`). أضف مع كل شخصية نقطة ارتكاز للرأس `eye_target_marker` حتى ينظر البطل تلقائياً للأعلى أو للأسفل حسب قامة من يحدثه — تفصيل صغير بـ 5 سطور كود يضاعف الإحساس بالحضور الفيزيائي.
+### 4. In real games
+- *Spiritfarer*: small Stella, bent Alice, Gwen's long graceful neck, and the bulk of Atul and Giovanni give every hug and conversation its own weight.
+- *Dave the Diver* and *Coffee Talk*: relatively short, heavyset Dave, tall Bancho standing straight as a sword, and Cobra leaning like an opportunist compose the restaurant. The [Unity Case Study](https://unity.com/resources/dave-diver) mentions that the game mixes pixel art with 3D art. In *Coffee Talk*, different shoulder widths and eye heights above the counter (big Myrtle, slender Freya, dignified Gala) give each night its rhythm.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المبالغة في تكبير شخصية عملاقة داخل ممرات ضيقة أو منضدة متجر صغيرة يحجب واجهة اللعب أو يتسبب في تداخل مزعج مع العناصر التفاعلية (Hitboxes). صمّم ارتفاع الأبواب والسلالم وإطار الكاميرا منذ البداية ليستوعب أطول وأقصر شخصية في طاقمك بسلاسة.
+### 5. In production
+Fix a `CastLineup_Master.png` file in the art guide at a real unit scale (such as `16px = 30cm`, or meters in Blender). Draw and export every character at that strict scale. Do not change `Scale` at random in the engine, because it ruins line thickness and pixel size (`Mixels`). Add an `eye_target_marker` on each head so the hero looks up or down according to who is speaking. It takes about 5 lines of code.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا رسمت خطاً أفقياً واحداً يربط بين أعين شخصيات طاقمك وهي واقفة جنباً إلى جنب، هل يتذبذب الخط صعوداً وهبوطاً بوضوح وتختلف زوايا انحناء أكتافهم؟
-> **شرط الرفض:** إذا اصطفّت الشخصيات على ارتفاع واحد ووضعية وقوف متطابقة كدمى مصنع، فالتكوين البصري ميت ويجب إعادة توزيع القامات والوضعيات.
+### 6. Limits
+An oversized giant in narrow corridors or at a small counter blocks the interface or overlaps interactive hitboxes. Design doors, stairs, and camera framing from the start to fit both your tallest and your shortest character.
 
----
+### 7. Taste test
+> **Ask:** If you draw one line through the eyes of your cast as they stand side by side, does it clearly rise and fall, and do their shoulder angles differ?
+>
+> **Reject if:** the characters stand at one height and in identical poses, like factory dolls.
 
-## 26. الشخصية الصامتة المعبّرة بالإتقان والنظرة والعمل (Actions-Speak-Louder Quiet Characters)
+## 26. Let the quiet one speak through work
 
-### 1. الجوهر البشري
-في ألعاب تعتمد على السرد والحوار، يقع الكتّاب غالباً في فخ الثرثرة: كل شخصية لا بد أن تلقي فقرات طويلة لتثبت أنها "عميقة". لكن الحضور الأكثر هيبةً ومحبّة أحياناً هو حضور الحرفيّ قليل الكلام: طاهٍ يقطع السمك بسكون مهيب، أو بطلة صامتة تعبّر عن حبها بالطبخ والعزف والعناق. قلة الكلام هنا ليست فراغاً كتابياً، بل مسرحٌ تتحدث فيه اليدان والنظرة وإتقان الصنعة، فيشعر اللاعب أن الإيماءة الصامتة أو الكلمة الواحدة التي يلفظها هذا الشخص تساوي عشر صفحات من الثرثرة.
+**Use when:** you are building a chef or craftsman of few words who should still fill the scene.
 
-### 2. التنفيذ العملي
-- طبّق **قانون الاقتصاد اللفظي**: اجعل جمل الشخصية الصامتة أو المقتضبة لا تتجاوز **3 إلى 8 كلمات في معظم المشاهد**، مع حذف أي حشو مجاملة ("أهلاً، كيف حالك اليوم؟") لصالح جمل قاطعة ذات وزن ("السمك طازج. ابدأ." أو "...لا بأس بها.").
-- عوّض قلة الكلام بـ **ثلاث قنوات تعبير بديلة قوية**: (1) إتقان بصري مذهل أثناء ممارسة الحرفة (حركة السكين، ضبط النار، ترتيب الأدوات بدقة متناهية)، (2) تعابير صامتة خاطفة (تضييق عينين، إيماءة رأس بطيئة، إشاحة نظر تحمل فخراً مخفياً)، (3) أفعال رعاية غير معلنة (ترك طبق ساخن للبطل، إصلاح أداة سراً).
-- ادّخر **لحظة انفتاح كلامية واحدة نادرة** في الثلث الأخير من اللعبة؛ حين يتكلم الصامت أخيراً بفقرة قصيرة صادقة عن ماضيه أو شغفه، يضرب وقعها قلب اللاعب بقوة مضاعفة.
-- في حال كان البطل نفسه صامتاً، اجعل **حركاته التفاعلية ومشاعره الجسدية** (قفزة حماس، عناق، جلوس بجانب حزين، عزف موسيقى) هي صوته السردي الكامل.
+### 1. Human core
+Writers often have every character deliver long paragraphs to prove depth. A chef who cuts fish in silence can have more presence. When the hands do the talking, one word from that person carries weight.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** طاهٍ يوصف في ملفه بأنه "هادئ ومهيب"، لكنه في أول لقاء يلقي خطاباً من ثلاث شاشات يشرح فيه طفولته وفلسفته في المطبخ ولماذا لا يحب الكلام الكثير.
-- **حيّ ✅ (ذائقة بشرية):** طاهي سوشي صامت بنظارة داكنة لا ينطق إلا بجملتين حاسمتين عن احترام "قلب أمنا الطبيعة"، لكنه حين يُقدَّم له سمك نادر تشتعل الشاشة بمشهد تقطيع مهيب ينضح شغفاً، وحين يرضى عن عملك يكتفي بإيماءة رأس بطيئة تجعلك تفخر بنفسك طوال الليل.
+### 2. In practice
+- Follow a law of verbal economy. Keep the quiet character's lines to 3 to 8 words in most scenes. Cut courtesy filler ("Hi, how are you today?") for flat lines with weight: "Fish is fresh. Start." or "...Not bad."
+- Replace speech with three strong channels: (1) visible mastery of the craft (knife work, heat control, exact arrangement of tools), (2) brief silent expressions (narrowed eyes, a slow nod, a look away that hides pride), (3) undeclared acts of care (a hot plate left for the hero, a tool repaired in secret).
+- Save one rare spoken opening for the last third of the game: a short, sincere paragraph about the character's past or passion.
+- If the hero is the silent one, make their interactions and physical emotions their full narrative voice: an excited jump, a hug, sitting beside someone sad, playing music.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dave the Diver:** تحوّل الطاهي Bancho إلى أيقونة محبوبة رغم اقتصاد كلامه الصارم؛ فجديّته المهيبة، وهوسه بإتقان السوشي، وتصاعد الأنميشن السينمائي عند طهوه للأطباق النادرة جعلت صمته وحرفيته مصدراً دائماً للإعجاب والضحك الدافئ معاً. ويقول مخرجها في [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) إن Bancho يؤمن بأن لكل سمكة طعمها الفريد.
-- **Spiritfarer:** البطلة Stella صامتة تماماً ولا تنطق بكلمة واحدة طوال 30 ساعة، ومع ذلك يشعر اللاعب بشخصيتها الحنونة الدافئة بعمق عبر أفعالها المرسومة بعناية: العزف على الغيتار لتسريع نمو النباتات، والانحناء لعناق الأرواح، والجلوس بهدوء بجانبهم في قارب الوداع.
+### 3. Dead vs alive
+- **Dead:** a chef whose profile says "quiet and awe-inspiring" gives a three-screen speech on first meeting, about his childhood, his kitchen philosophy, and why he dislikes talking.
+- **Alive:** a sushi chef in dark glasses says two things all evening, both about respecting the fish. Bring him a rare catch and the screen erupts into a solemn, passionate cutting scene. When he approves of your work, he gives one slow nod, and you are proud of it all night.
 
-### 5. تطبيقها في الإنتاج
-صمّم للشخصية المقتضبة **مكتبة إشارات غير لفظية صغيرة (`MicroReactions`)**: 4 حركات جسدية (إيماءة احترام `nod_approve`، رفع حاجب ساخر، صقل سكين/أداة بتركيز، وتنهيدة صامتة `...`) مقترنة بمؤثرات صوتية ملموسة (وقع سكين نظيف على الخشب، صوت همهمة منخفضة `Hmm`). هذه الـ 4 ردود فعل تمنح الشخصية حضوراً طاغياً وتغنيك عن كتابة مئات سطور الحشو.
+### 4. In real games
+- *Dave the Diver*: Bancho became a favorite despite his strict economy of words. His solemn obsession with perfect sushi and the rising cinematic animation for rare dishes earn both admiration and laughter. The game's director says Bancho believes each fish has its own unique taste ([Game Developer, Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver)).
+- *Spiritfarer*: Stella does not say a word in 30 hours. Her tenderness comes through drawn actions: playing guitar to speed up plant growth, bending to hug the spirits, sitting quietly beside them in the farewell boat.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت الشخصية صامتة وجامدة بلا حركات حرفية معبّرة ولا ردود فعل جسدية، فسيظنها اللاعب مجرد "قطعة ديكور ناقصة المحتوى" لا شخصية عميقة. كذلك لا تجعل أكثر من شخصيتين في الطاقم صامتتين تماماً حتى لا يبرد إيقاع المحادثات اليومية.
+### 5. In production
+Design a small library of nonverbal signals (`MicroReactions`) for the quiet character. Use 4 movements: a respectful nod (`nod_approve`), a sarcastic eyebrow, focused polishing of a knife or tool, and a silent sigh (`...`). Pair them with tactile sounds, such as a clean knife landing on wood or a low `Hmm`. These 4 replace hundreds of lines of filler.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب وصف شخصية هذا الحرفي أو البطل الصامت وقيمه العليا بدقة رغم أنه لم يقرأ له سوى بضع جمل قصيرة (أو لم يقرأ له كلاماً قط)؟
-> **شرط الرفض:** إذا كان الصمت يبدو مجرد فراغ بلا تعبير جسدي ولا إتقان مرئي في العمل، أو إذا تراجع الكاتب فجعل "الشخصية الصامتة" تثرثر في شرح نفسها، فالتنفيذ ميت ويجب إعادة ضبطه.
+### 6. Limits
+A character who is silent and also stiff, with no expressive craft movements or physical reactions, looks like unfinished content. Keep fully silent characters to two at most, or daily conversation goes cold.
 
----
+### 7. Taste test
+> **Ask:** Can the player describe this silent craftsman or hero, and what they value most, after reading only a few short lines (or none)?
+>
+> **Reject if:** the silence is an empty space with no body language and no visible mastery, or the writer gave in and made the silent character chatter about themselves.
 
-## 27. استلهام الشخصيات من بشر حقيقيين وتجارب عاشها المطور (Real-Life-Inspired Emotional Grounding)
+## 27. Start from a person you knew
 
-### 1. الجوهر البشري
-الشخصيات المصممة من "مصفوفة أنماط جاهزة" (خجول + يحب القراءة + قبعة خضراء) تبدو من اللحظة الأولى كمنتج مصنع بلا رائحة ولا ذاكرة. في المقابل، الشخصيات التي تخترق دفاعات اللاعب وتجعله يبكي أو يضحك من أعماقه تحمل دائماً بذرة إنسان حقيقي عرفه المطور أو جرحاً عاشه بنفسه: تناقض غريب لا يخترعه عقل نظري، مثل جدّ صارم يبكي على أغنية قديمة، أو صديق مخلص يغار من نجاحك ثم يعود ليساعدك بخجل. هذه التفاصيل "غير المنطقية هندسياً" هي بالضبط ما يصرخ في أذن اللاعب: "هذا إنسان حقيقي!".
+**Use when:** a character feels assembled from stock parts and needs a contradiction taken from life.
 
-### 2. التنفيذ العملي
-- ابدأ ملف كل شخصية رئيسية بـ **بذرة واقعية شخصية (Real-Life Anchor)**: شخص حقيقي قابلته، عادة غريبة لعزيز فقدته، أو قلق مهني/وجودي عشتَه فعلاً أثناء تطوير اللعبة — ثم حوّل الملامح والأسماء والسياق مع الإبقاء على **التناقض العاطفي الأصيل** كما هو.
-- احفظ في كل شخصية **تفصيلاً واحداً غير قابل للتلخيص في قالب (Anti-Trope Detail)**: صفة أو عادة صغيرة تبدو غريبة قليلاً عن نمطها الظاهري لكنها تشبه تعقيد البشر الحقيقيين.
-- تجنّب "التنظيف المفرط" للشخصيات أثناء المراجعة؛ حين يطلب أحدهم إزالة تناقض مزعج في شخصية محبوبة لتبدو "أكثر قابلية للتسويق"، تذكّر أن ذلك التناقض بالذات هو ما يجعلها تُصدَّق.
-- اكتب **مشهداً واحداً على الأقل** من ذاكرة حسية حقيقية عشتها (حوار متقطع في سيارة ليلاً، انتظار مكالمة مقلقة، أو غسل الصحون بعد شجار)، فالتفاصيل الحقيقية المستعارة من الحياة تفضح زيف الكليشيهات فوراً.
+### 1. Human core
+A character built from a type matrix (shy, likes reading, green hat) reads as a factory product. The ones that make players cry or laugh carry a seed of someone the developer knew or a hurt they lived through: a strict grandfather who cries at an old song, a loyal friend who envies your success and then comes back, embarrassed, to help.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ملف شخصية مُجمّع من قوالب مكررة: "خَبّازة طيبة تحب الكعك وتخشى الفشل وتريد أن تجعل الجميع سعداء"، تخلو من أي تفصيل شخصي غريب أو تناقض عاطفي حقيقي.
-- **حيّ ✅ (ذائقة بشرية):** روح مستلهمة من جدّ حقيقي أو قريب فقده الفريق: شجاع ومحبّ ومتذوّق للحياة، لكنه خائن في وفائه العاطفي ولا يبرر نفسه بالكامل، فتجمع في وداعه بين المحبة الصادقة والعتاب الذي لم يُشفَ.
+### 2. In practice
+- Open every main character's file with a `Real-Life Anchor`: a person you met, an odd habit of someone you lost, or a professional or existential worry you had during development. Then change the features, names, and context, and keep the emotional contradiction as it was.
+- Give each character one `Anti-Trope Detail` that no template can summarize: a small trait or habit that sits oddly with the surface type.
+- Do not over-clean in review. When someone asks you to remove an annoying contradiction from a loved character to make them more marketable, remember that it is what makes them believable.
+- Write at least one scene from a real sensory memory: a broken conversation in a car at night, waiting for a worrying call, washing dishes after a fight.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Spiritfarer:** صرّح المخرج الإبداعي نيكولاس غيران أن معظم أرواح السفينة استُلهمت مباشرة من أشخاص حقيقيين عرفهم أعضاء فريق Thunder Lotus وفقدوهم، وهو ما منح الشخصيات تناقضات حادة غير معقّمة وجعل وداعها يحمل وزناً روحياً صادقاً لا يمكن تصنيعه من قوالب جامدة ([Origin Story Podcast](https://www.originstory.show/episodes/nick-guerin)).
-- **Stardew Valley:** كشف إريك بارون بصراحة أنه صبّ مخاوفه الوجودية واهتماماته الشخصية في سكان Pelican Town؛ هذه البذرة الذاتية هي السبب الخفي وراء بقاء شخصيات بيكسل بسيطة حية في قلوب ملايين اللاعبين بعد سنوات ([Cheerful Ghost Interview](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley)).
+### 3. Dead vs alive
+- **Dead:** a character file assembled from templates: "A kind baker who loves cake, fears failure, and wants to make everyone happy."
+- **Alive:** a spirit inspired by a real grandfather or a relative the team lost. He is brave, loving, and full of appetite for life. He was also unfaithful, and he never fully justifies himself, so his goodbye holds love together with a grievance that did not heal.
 
-### 5. تطبيقها في الإنتاج
-أدرج في قالب وثيقة التصميم (`CharacterSheet.md`) سؤالاً داخلياً إلزامياً لا يظهر للاعب: `"ما التناقض الحقيقي المأخوذ من إنسان واقعي الذي بُنيت حوله هذه الشخصية؟"`. إذا كتب المصمم إجابة عامة من نوع "نريد شخصية مرحة توازن الكآبة"، تُرفض البطاقة فوراً قبل بدء الرسم أو البرمجة؛ لأن الوظيفة الميكانيكية تأتي بعد النواة البشرية لا مكانها.
+### 4. In real games
+- *Spiritfarer*: creative director Nicolas Guérin has said that most of the ship's spirits were inspired directly by real people whom Thunder Lotus team members knew and lost. That gave the characters sharp contradictions that nobody sanitized, and gave their goodbyes weight ([Origin Story Podcast](https://www.originstory.show/episodes/nick-guerin)).
+- *Stardew Valley*: Eric Barone has said openly that existential fears and personal interests of his went into the residents of Pelican Town ([Cheerful Ghost Interview](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley)).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-استنساخ شخص حقيقي بحذافيره مع أسراره الخاصة دون تحويل إبداعي قد يتحول إلى تنفيس شخصي ضيق لا يفهمه أحد خارج دائرة المطور أو يمسّ خصوصية أناس حقيقيين. استلهم **الجوهر العاطفي والتناقض السلوكي** ثم أعد صهره في عالم لعبتك ليصبح كونياً يفهمه كل لاعب.
+### 5. In production
+Add one required internal question to the design template (`CharacterSheet.md`), never shown to the player: what real contradiction, taken from a real person, is this character built around? If the designer writes a general answer such as "we want a cheerful character to balance the gloom," reject the card before any drawing or programming begins. The mechanical function comes after the human core and cannot stand in for it.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تمتلك هذه الشخصية تفصيلاً أو تناقضاً واحداً غريباً ومؤثراً يشعر القارئ أنه مستحيل أن يكون قد خرج من "قائمة صفات جاهزة" أو مولّد نص آلي؟
-> **شرط الرفض:** إذا أمكن تلخيص الشخصية بالكامل في قالب من كلمتين ("الحداد القاسي" أو "الفتاة المرحة") دون أن يبقى شيء يربك التلخيص أو يثير التفكير، فالشخصية ورقية ويجب حقنها ببذرة بشرية حقيقية.
+### 6. Limits
+Copying a real person exactly, private secrets included, can become venting that nobody outside the developer's circle understands, or can violate someone's privacy. Take the emotional core and the behavioral contradiction, then recast them in your game's world so any player can recognize them.
 
----
+### 7. Taste test
+> **Ask:** Does this character have one strange, affecting detail or contradiction that could not have come from a ready-made list of traits or a text generator?
+>
+> **Reject if:** two words sum the character up completely ("harsh blacksmith," "cheerful girl") and nothing remains that disturbs the summary.
 
-## 28. تنوع الهويات والخلفيات بصورة عضوية داخل نسيج المكان (Organic Cast Diversity Rooted in World Fabric)
+## 28. Cast the people who would really come in
 
-### 1. الجوهر البشري
-الحيّ الحقيقي أو المقهى الليلي المفتوح بعد منتصف الليل لا يسكنه أشخاص من عمر واحد وطبقة واحدة ومهنة واحدة. عندما يضم متجرك أو حانتك شابة مهاجرة تحاول إثبات نفسها، وعجوزاً محافظاً، ومطور ألعاب مرهقاً، وشرطياً متعباً في نوبة ليلية، وعاملة تكافح الإيجار — ويدخل كل منهم بحكايته وهمومه اليومية بطبيعية تامة — يشعر اللاعب أنه جالس وسط مدينة حقيقية تتنفس. السحر هنا في **العضوية**: التنوع جزء طبيعي من نسيج المكان، لا لوحة إعلانية مصطنعة تلقي خطباً على اللاعب.
+**Use when:** you are forming the community of a town or café and want it to resemble a real neighborhood.
 
-### 2. التنفيذ العملي
-- وزّع طاقمك عبر **أربعة محاور واقعية متقاطعة**: (1) **الأعمار** (طفل أو يافع، شباب، منتصف العمر، مسنّون)، (2) **الطبقات والمهن** (حرفيون، عمال ليل، فنانون، أثرياء متعبون، موظفون بسطاء)، (3) **الجذور والخلفيات الثقافية/الاجتماعية**، (4) **القيم المتفاوتة** بحيث يختلف الناس حول موضوعات الحياة اليومية بلطف وصدق.
-- أظهِر الخلفية والهوية عبر **تفاصيل الحياة اليومية لا عبر الشرح المباشر**: تفضيل نوع شاي من بلد الأم، ضغط أسرة تقليدية على زواج الابنة، قلق عامل من تأخر الراتب، أو أسلوب مخاطبة خاص بالمهنة (`Sociolect`).
-- اجعل **التفاعل بين الخلفيات المختلفة ينتج احتكاكاً واقعياً وتفاهماً مكتسباً**؛ الناس يسيئون فهم بعضهم أحياناً بحسن نية ثم يتعلمون الإصغاء فوق كوب ساخن.
-- احذر تحويل أي فئة أو خلفية إلى "معلم أخلاقي مثالي بلا عيوب"؛ المساواة الحقيقية في الكتابة تعني منح **كل** الشخصيات حقها الكامل في الطرافة والخطأ والتعقيد البشري.
+### 1. Human core
+A café open after midnight does not serve one age, one class, and one profession. When a young immigrant, a conservative old man, a tired cop on night shift, and a worker struggling with rent each walk in with their own day, the player feels surrounded by a city.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** طاقم متجانس بالكامل من شباب في العشرينات بنفس الثقافة والهموم، أو على النقيض، شخصية تظهر فجأة لتلقي خطبة تعريفية جافة عن هويتها في ثلاث فقرات ثم تختفي دون حياة يومية أو عيوب أو علاقات مع باقي الحي.
-- **حيّ ✅ (ذائقة بشرية):** مقهى سياتل ليلي يدخله جني ومستذئب وصحفية شابة ومبرمجة أوكرانية-الأصل ومغنية متعبة وشرطي منهك؛ يتحدثون عن ضغط الآباء والهجرة والأرق والعمل الإضافي بعفوية أصدقاء ساهرين، فتغدو القضايا الكبيرة إنسانية ومألوفة وقريبة للقلب.
+### 2. In practice
+- Spread the cast across four crossing axes: (1) age (child or teen, young adult, middle-aged, elderly), (2) class and profession (craftspeople, night workers, artists, tired rich people, ordinary employees), (3) roots and cultural or social background, (4) differing values, so people disagree about everyday topics gently and honestly.
+- Show background through daily life: a preferred tea from a parent's country, a traditional family pressing a daughter to marry, a worker's worry about late wages, a way of speaking that belongs to a job (`Sociolect`).
+- Let contact between backgrounds produce realistic friction and earned understanding. People misread each other in good faith, then learn to listen.
+- Do not turn any group into a flawless moral teacher. Every character has the right to be funny, wrong, and complicated.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Coffee Talk:** صاغت Toge Productions طاقماً شديد التنوع في الأعمار والمهن والانتماءات داخل مقهى صغير واحد، مستخدمةً كائنات الفانتازيا الحضرية كعدسة عضوية للحديث عن ضغوط العائلة والهوية والعمل بأسلوب علاجي حميمي خالٍ من الوعظ الفوقي ([Unwinnable](https://unwinnable.com/2020/04/29/cozy-in-the-cafe-kris-antoni-hadiputra-on-developing-coffee-talk/)). ويقول فريقها في [Game Developer Deep Dive](https://www.gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-) إن المارّة خلف النافذة بسماتهم الخيالية يذكّرون بأنه عالم تعيش فيه الأعراق الخيالية مع البشر.
-- **VA-11 Hall-A:** نجحت الحانة الصغيرة في تمثيل شريحة واسعة من طبقة العمل والمهمّشين والصحفيين والعاملين في الأمن داخل Glitch City عبر فروقات واضحة في اللهجة المهنية والوضع المادي والهموم اليومية، مما صنع مجتمعاً حياً مقنعاً من أول ليلة.
+### 3. Dead vs alive
+- **Dead:** a cast entirely made of people in their twenties with the same culture and worries. Or the opposite: a character who delivers three dry paragraphs about their identity and vanishes, with no daily life, flaws, or ties to the neighborhood.
+- **Alive:** into a late-night Seattle café come an elf, a werewolf, a young journalist, a programmer from an immigrant family, a tired singer, and an exhausted cop. They talk about parents, immigration, insomnia, and overtime like old friends.
 
-### 5. تطبيقها في الإنتاج
-أثناء تصميم قائمة الطاقم (Cast Matrix)، أضف أربعة أعمدة إلزامية: `AgeBracket`، `EconomicBracket`، `DailyWorkShift`، و`SpeechRegister`. إذا لاحظت أن 80% من الطاقم في خانة `20s + Artist/Shopkeeper`، أعد توزيع الشخصيات فوراً قبل الكتابة؛ فاختلاف **المهنة ونوبة العمل والعمر** يولّد تلقائياً تنوعاً حقيقياً في الحوارات والجداول الزمنية (من يأتي الفجر مقابل من يأتي منتصف الليل) بأقل جهد إضافي.
+### 4. In real games
+- *Coffee Talk*: Toge Productions put a cast of very different ages, jobs, and affiliations in one small café, using urban fantasy beings to talk about family, identity, and work without preaching ([Unwinnable](https://unwinnable.com/2020/04/29/cozy-in-the-cafe-kris-antoni-hadiputra-on-developing-coffee-talk/)). The team says the passers-by outside the window, with their fantasy features, are a reminder that fantasy races live alongside humans in this world ([Game Developer Deep Dive](https://www.gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-)).
+- *VA-11 Hall-A*: the bar covers a wide slice of workers, marginalized people, journalists, and security staff in Glitch City, told apart by speech, money, and daily worries.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المعاملة التجميلية السطحية للتنوع ("قائمة شطب" لتفادي النقد دون بحث صادق في لهجة الشخصية ومهنتها وهمومها) تنكشف فوراً للقارئ وتبدو مصطنعة وفوقية. كذلك فإن التضحية بالترابط العضوي لعالم المتجر بحشر شخصيات لا يوجد سبب منطقي لزيارتها هذا المكان بالذات يضعف تصديق العالم.
+### 5. In production
+Add four required columns to the cast matrix: `AgeBracket`, `EconomicBracket`, `DailyWorkShift`, and `SpeechRegister`. If 80% of the cast sits in `20s + Artist/Shopkeeper`, redistribute before writing. Differences in job, shift, and age generate variety in dialogue and schedules (who comes at dawn, who at midnight) cheaply.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تبدو خلفيات وأعمار ومهن زوار هذا المكان نتيجة طبيعية لمن يعيش ويسهر في هذا الحيّ فعلاً، وهل يتكلم كل منهم من داخل تجربته اليومية لا كمتحدث رسمي باسم فئته؟
-> **شرط الرفض:** إذا بدت المدينة وكأنها تضم فئة عمرية وثقافية واحدة مستنسخة، أو بدت الشخصيات المتنوعة كملصقات وعظية بلا عيوب ولا تفاصيل معيشية، فالطاقم ميت ويجب إعادة بنائه من نسيج المكان.
+### 6. Limits
+Checklist diversity, with no honest research into a character's speech, job, and worries, reads as condescending. Characters with no logical reason to visit this place also weaken belief in the world.
 
----
+### 7. Taste test
+> **Ask:** Do the visitors' backgrounds, ages, and jobs follow naturally from who lives and stays up late in this neighborhood, and does each speak from daily experience instead of as a spokesperson for a group?
+>
+> **Reject if:** the city holds one cloned age group and culture, or the diverse characters are preachy stickers with no flaws and no details of how they live.
 
-## 29. عكس تحولات الشخصية بصرياً في مظهرها وحالتها (Visual State Progression on Characters)
+## 29. Show on the body what changed
 
-### 1. الجوهر البشري
-الزمن والمشاعر يتركان أثرهما على وجوه البشر وثيابهم وأجسادهم. في لعبة إدارة وسرد تمتد ثلاثين ساعة عبر فصول السنة وأزمات القصة، إذا بقيت الشخصية ترتدي نفس القميص وتقف بنفس الحيوية في الشتاء كما في الصيف، وفي لحظة المرض أو التمرد كما في لحظة الفرح، يشعر عقل اللاعب أن القصة مجمدة خلف زجاج. حين تنعكس التحولات بصرياً مباشرةً على هيئة الشخصية — شيب يغزو شعر تابع، شحوب مرض، رداء شتوي دافئ، أو توهّج سكينة قبل الرحيل — تظل عين اللاعب مربوطة بالدراما دون حاجة لنص يشرح التغيّر.
+**Use when:** you are linking story stages and seasons to visible changes in a character's appearance.
 
-### 2. التنفيذ العملي
-- حدّد **3 إلى 5 حالات بصرية ملموسة (`Visual States`)** تنطبق على الشخصية في العالم لا في البورتريه فقط: (1) حالة عادية، (2) حالة جسدية/طقسية (معطف شتاء، مبلّل بالمطر، شاحب مريض)، (3) حالة عمرية أو درامية (شيخوخة منحنية، انكسار، أو إشراقة تعافٍ)، (4) حالة طارئة سلوكية (غضب/تمرد بملامح وهالة واضحة).
-- اربط **تغيّر الهيئة بتغيّر الحركة والوقفة** لا بتبديل لون واحد فقط: الشخصية المسنّة أو المرهقة يبطؤ إيقاع تنفسها وتنحني كتفاها قليلاً، بينما تنتصب القامة عند التعافي أو الحماس.
-- استخدم **تغييراً بصرياً مقصوداً في لحظة التحول السردي الكبرى**: خلع قناع، قصّ شعر، ارتداء زي عمل جديد، أو الانتقال من شبح مقنّع غامض إلى هيئة واضحة ملونة بعد كسب الثقة.
-- اجعل **قراءة الحالة فورية خلال 0.5 ثانية** من الكاميرا البعيدة (عبر لون واضح، أو وضعية جسم، أو مؤشر عضوي كالعرق والارتعاش والشيب) لخدمة الإدارة والقصة معاً.
+### 1. Human core
+In a thirty-hour game that crosses seasons and crises, a character with the same shirt and energy in winter, illness, and rebellion makes the story feel frozen.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تابع في المعسكر يعاني من "مرض خطير وشيخوخة وتمرد" وفق بطاقة النص، لكنه على الشاشة يبتسم بنفس الشكل الشاب النشيط ولا يميّزه إلا أيقونة جمجمة صغيرة جامدة تطفو فوق رأسه.
-- **حيّ ✅ (ذائقة بشرية):** بمجرد تقدم التابع في السن ينحني ظهره، يكسو البياض ملامحه، ويمشي ببطء متكئاً بينما تتغير تعابير عينيه؛ وإذا مرض يشحب لونه ويرتعش؛ وإذا تمرد تحمرّ عيناه وتلتف حوله هالة غضب تجعلك تلمحه فوراً من أقصى المعسكر.
+### 2. In practice
+- Define 3 to 5 concrete `Visual States` that apply to the character in the world as well as the portrait: (1) normal, (2) physical or weather (winter coat, soaked by rain, pale with illness), (3) age or drama (bent with age, broken, bright with recovery), (4) behavioral emergency (anger or dissent, with a clear face and aura).
+- Tie the change to movement and posture instead of a single color swap. An old or exhausted character breathes slower with slightly bent shoulders. Recovery or excitement straightens them.
+- Use one deliberate visual change at the big narrative turn: a mask removed, hair cut, new work clothes, or a masked ghost becoming a clear, colored figure once trust is won.
+- Make the state readable within 0.5 seconds from the distant camera, through color, pose, or a bodily sign such as sweat, trembling, or gray hair.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Cult of the Lamb:** تترجم اللعبة كل حالة نظامية ودرامية للتابع إلى تحول بصري كامل على جسده وملامحه — من براءة الشباب بعيون لامعة إلى شيب الشيخوخة وانحناء القامة، ومن اخضرار المرض إلى احمرار التمرد ورداء الولاء الخاص — ما يبقي المعسكر مقروءاً عاطفياً وميكانيكياً بلمحة عين ([ArtStation Breakdown](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained)).
-- **Spiritfarer & Stardew Valley:** في *Spiritfarer* يبدأ كل ضيف كشبح مقنّع متوهج غامض ثم يتكشّف بمرور العلاقة في هيئته الحيوانية الكاملة، وتظهر علامات الضعف أو الاستعداد الروحاني على جسده قبل الوداع — ويقول مخرجها في [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن لكل روح هيئة حيوانية —؛ بينما يعكس *Stardew Valley* تبدّل المواسم والطقس والمناسبات عبر أزياء الشتاء وحفلات الزفاف وتغيّر تعابير السكان على مدار العام. ويروي بارون في [Game Developer — Road to the IGF](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) أنه رسم هذا العالم وكتبه بنفسه.
+### 3. Dead vs alive
+- **Dead:** a follower's card says "seriously ill, elderly, dissenting." On screen he smiles with the same lively young body under a small skull icon.
+- **Alive:** as a follower ages, the back bends, the hair whitens, and the walk slows. When ill, they turn pale and shiver. When they rebel, their eyes redden and an angry aura wraps around them, so you spot them from the far side of the camp.
 
-### 5. تطبيقها في الإنتاج
-لا ترسم كل Sprite Sheet من الصفر لكل حالة؛ استخدم **نظام طبقات ومبادلة (Layered Sprite / Shader Overlay)** في Godot: طبقة الجسم الأساسية + طبقة `OutfitSlot` (عادي/شتوي/عمل) + طبقة `ConditionOverlay` (شحوب مرض، احمرار غضب، شيب، مطر) + تعديل سرعة `AnimationPlayer.speed_scale` (مثلاً `0.7x` للشيخوخة والتعب). بهذه البنية التراكمية، تمنح 15 شخصية تحولات بصرية غنية بأقل من 25% من كلفة الرسم الكامل.
+### 4. In real games
+- *Cult of the Lamb*: every system and story state appears on the follower's body, from bright-eyed youth to gray hair and a stoop, from the green of illness to the red of dissent and a special loyalty robe. The camp reads at a glance ([ArtStation Breakdown](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained)).
+- *Spiritfarer*: each guest begins as a glowing masked ghost and is later revealed in full animal form, and weakness shows on the body before the goodbye. The director says each spirit has an animal form ([Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-)).
+- *Stardew Valley*: winter outfits, weddings, and changing expressions follow the year. Barone drew and wrote this world alone, by his own account ([Game Developer, Road to the IGF](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-)).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تكديس أربع حالات بصرية متداخلة في آنٍ واحد (مريض + مسنّ + غاضب + مبلّل + أيقونة مهمة) يحوّل الشخصية إلى فوضى بصرية غير مقروءة تدمّر جمال التصميم. ضع **أولوية عرض واضحة** لحالة بصرية واحدة سائدة فوق الأخرى، وأبقِ التغييرات منسجمة مع اللوحة اللونية العامة للمشهد.
+### 5. In production
+Use layers and swaps (`Layered Sprite / Shader Overlay`) in Godot: a base body, an `OutfitSlot` layer (normal, winter, work), a `ConditionOverlay` layer (illness, anger, gray hair, rain), and a change to `AnimationPlayer.speed_scale` (such as `0.7x` for age and fatigue). This covers 15 characters for under 25% of the cost of full drawing.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تستطيع بنظرة واحدة على الشخصية داخل العالم — بلا نافذة نص ولا شريط صحة — أن تعرف أن شيئاً كبيراً قد تغيّر في موسمها أو صحتها أو مرحلتها السردية؟
-> **شرط الرفض:** إذا بقيت الشخصية بنفس الشكل والملابس والحيوية من الساعة الأولى حتى الساعة الأربعين رغم كل ما مرّت به من أزمات ومواسم، فالعرض ميت بصرياً ويجب إضافة طبقات التطور المرئي.
+### 6. Limits
+Four states at once (ill, old, angry, wet, plus a quest icon) are unreadable. Set a display priority so one state dominates, and keep changes within the scene's palette.
 
----
+### 7. Taste test
+> **Ask:** With one look at the character in the world, no text window and no health bar, can you tell that something big has changed in their season, health, or story stage?
+>
+> **Reject if:** they keep the same look, clothes, and energy from the first hour to the fortieth, despite every crisis and season.
 
-## 30. هندسة الغياب المؤثر بعد رحيل الشخصية (The Architecture of Memorable Absence)
+## 30. Leave the chair empty after they go
 
-### 1. الجوهر البشري
-الوداع لا يوجع قلب اللاعب لأن الموسيقى حزينة في مشهد النهاية؛ الوداع يوجع لأنك بنيت قبله **عادة يومية دافئة** ثم سحبتها فجأة وتركت مكانها صامتاً. في أعظم ألعاب المحاكاة السردية، يختبر اللاعب الحزن الحقيقي ليس أثناء مشهد الرحيل وحده، بل في صباح اليوم التالي: حين يمدّ يده لطهي الوجبة المفضلة فيتذكر أن صاحبها لم يعد هنا، أو يقفز فوق كوخ فارغ ظلّ واقفاً على سطح السفينة، أو ينظر إلى كرسي خالٍ على منضدة الحانة. هندسة الغياب هي قمة فن الشخصيات، لأنها تجعل غياب الإنسان برهاناً على كم كان حياً في قلبك.
+**Use when:** you are designing goodbyes and the empty space a character leaves behind.
 
-### 2. التنفيذ العملي
-- أسِّس قبل أي رحيل **ثلاث عادات حسية يومية متكررة** للشخصية (صوت مميز عند الصباح، مكان ثابت تجلس فيه، ووجبة أو خدمة مرتبطة بها وحدها) لمدة لا تقل عن 2–4 ساعات من اللعب حتى يألفها الجهاز العصبي للاعب.
-- اترك **أثراً مادياً صامتاً دائماً بعد الرحيل**: بيتاً يبقى واقفاً بأثاثه وبابه موارب، زهرة مضيئة فوق الوسادة، تذكاراً صغيراً فوق المنضدة، أو وصفة باسمها تبقى في كتاب الطبخ — ولا تمحُ وجودها من الخريطة كأنها لم تكن!
-- اجعل **ردّ فعل الشخصيات الباقية على الغياب واقعياً ومقتضباً**: جملة عابرة بعد يومين ("كان يحب هذا المطر...") أو نظرة نحو الكرسي الفارغ، مما يثبت أن العالم نفسه يتذكر من رحل.
-- نوّع **إيقاع الوداع** إذا تعددت حالات الرحيل في اللعبة: وداع مكتمل هادئ يختاره الضيف برضا، مقابل غياب مفاجئ واحد على الأقل بلا وداع رسمي يحاكي صدمة الفقد الحقيقية في الحياة.
+### 1. Human core
+A goodbye hurts because you built a warm daily habit and then took it away. The grief arrives the next morning, when the player starts cooking a favorite meal and remembers that nobody is there to eat it.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تنتهي قصة الشخصية بفقرة وداع درامية طويلة، ثم في اللحظة التالية يختفي بيتها من الخريطة، وتُحذف من القائمة، ولا يذكرها أحد من السكان قط، ويحل محلها فوراً زائر جديد ليملأ المقعد دون ثانية واحدة من الصمت.
-- **حيّ ✅ (ذائقة بشرية):** يرحل العمّ الضفدع الصاخب فجأة ذات ليلة دون مشهد وداع خطابي، تاركاً فقط زهرة روح متوهجة فوق سريره؛ وفي الأيام التالية تمرّ أمام ورشته الصامتة فلا تسمع صوت مطرقته ولا ضحكته، فتدرك بوجع هادئ كم كان يملأ السفينة حياة.
+### 2. In practice
+- Before any departure, establish three repeated sensory habits for the character (a distinct morning sound, a fixed place to sit, a meal or service only they get) over at least 2 to 4 hours of play.
+- Leave a permanent, silent physical trace: a house still standing with its furniture and its door ajar, a glowing flower on the pillow, a small keepsake on the counter, a recipe in their name in the cookbook. Do not erase them from the map.
+- Keep the others' reactions realistic and brief: a passing line two days later ("He'd have liked this rain.") or a look at the empty chair.
+- If the game has several departures, vary the rhythm. Set quiet, complete goodbyes that the guest chooses against at least one sudden absence with no formal goodbye.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Spiritfarer:** بنت Thunder Lotus هندسة الغياب في صلب الميكانيكا؛ فأكواخ الأرواح الراحلة تبقى قائمة على سفينتك كآثار معمارية للذاكرة وبداخل كل منها زهرة روحية، وتتحول لحظة اختفاء Atul المفاجئ بلا وداع — مقابل الوداعات الهادئة عند Everdoor — إلى تجربة فقد صادقة تشبه الحياة الحقيقية وتظل عالقة في ذاكرة اللاعب لسنوات. ويقول المخرج نيكولاس غيران في [Origin Story Podcast](https://www.originstory.show/episodes/nick-guerin) إن من رحلوا يبقون معنا لأنهم شكّلونا.
-- **VA-11 Hall-A:** حين يغيب زبون معتاد عن ليالي الحانة أو يتبدل مصيره وتصمت زاويته فوق المنضدة وسط دوران زبائن Glitch City الآخرين، تشعر Jill واللاعب بثقل الفراغ العابر وبهشاشة العلاقات التي تنشأ وتفترق في مدينة متعبة ([Medium Analysis](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b)).
+### 3. Dead vs alive
+- **Dead:** the story ends in a long farewell paragraph. A moment later the house is gone from the map, nobody mentions the character again, and a new visitor fills the seat.
+- **Alive:** one night the loud frog uncle is gone. No speech, only a glowing spirit flower on his bed. For days you walk past his workshop and hear no hammer and no laugh.
 
-### 5. تطبيقها في الإنتاج
-صمّم للكيان المكاني الخاص بكل شخصية حالةً ثالثة صريحة: `inhabited` -> `departing` -> `memorial_empty`. في حالة `memorial_empty`، أوقف صوت الأنشطة الدورية للشخصية (`ambient_hammer_sfx` أو همهمتها)، واخفض إضاءة المسكن بنسبة `25%` مع إبقاء عنصر تذكاري واحد مضاء بلطف (`KeepsakeProp`) قابل للتفقد بجملة ذكرى قصيرة. ولا تقم بتعبئة مقعدها بشخصية جديدة قبل مرور **دورة يوم/ليلة كاملة على الأقل** ليحصل الفراغ على مساحة تنفس حقيقية.
+### 4. In real games
+- *Spiritfarer*: the cabins of departed spirits stay on your ship, each with a spirit flower inside. Atul's sudden disappearance, set against the calm goodbyes at the Everdoor, feels like a loss in real life. Director Nicolas Guérin says that those who are gone stay with us because they shaped us ([Origin Story Podcast](https://www.originstory.show/episodes/nick-guerin)).
+- *VA-11 Hall-A*: when a regular stops coming, their corner of the bar goes quiet while other customers keep turning over, and Jill and the player feel how fragile these ties are ([Medium Analysis](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b)).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-قتل أو ترحيل شخصية قبل أن يرتبط بها اللاعب يومياً لساعات كافية يحوّل مشهد الغياب إلى محاولة مبتذلة لاستدرار تعاطف غير مستحق. كما أن إغراق النصف الأخير من اللعبة بسلسلة رحيلات متلاحقة بلا فسحة دفء ولا حياة جديدة متجددة يصيب اللاعب بـ"إجهاد الحزن" ويجعله ينسحب عاطفياً كي لا يتألم.
+### 5. In production
+Give each character's place an explicit third state: `inhabited` -> `departing` -> `memorial_empty`. In `memorial_empty`, stop their recurring activity sounds (`ambient_hammer_sfx` or their humming) and lower the home's lighting by `25%`. Keep one keepsake (`KeepsakeProp`) softly lit, inspectable with a short memory line. Do not fill their seat with a new character before at least one full day and night cycle has passed.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد مغادرة هذه الشخصية بساعة لعب كاملة، هل لا يزال اللاعب يلمح في المكان أثراً مادياً أو صمتاً ملموساً يذكّره بروتينها اليومي ويحرك في صدره حنيناً حقيقياً؟
-> **شرط الرفض:** إذا اختفت الشخصية بمسحها الفوري من العالم واستبدالها ببديل مماثل دون أي فراغ مكاني أو أثر في ذاكرة السكان وروتين اللاعب، فالغياب ميت ويجب إعادة هندسته من لحظة الحضور حتى ما بعد الرحيل.
+### 6. Limits
+If a character leaves before the player has spent enough daily hours with them, the absence is a cheap grab for sympathy. A string of departures through the last half of the game, with no warmth or new life between them, tires players of grief, and they withdraw.
+
+### 7. Taste test
+> **Ask:** A full hour of play after this character leaves, does the player still notice a physical trace or a silence that recalls their routine and makes them miss it?
+>
+> **Reject if:** they are wiped from the world and replaced by an equivalent, with no gap in the space, the residents' memory, or the player's routine.

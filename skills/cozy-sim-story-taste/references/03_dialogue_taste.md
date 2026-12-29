@@ -1,1134 +1,1041 @@
-# ذائقة الحوارات والكتابة (Dialogue, Subtext & Voice — عربي + إنجليزي) — محاكاة وإدارة مع قصة وشخصيات قوية
-
-> **ملاحظة تحريرية للوكيل:** ارجع إلى هذا الدليل قبل كتابة أي سطر حوار أو رسالة بريد أو طلب زبون أو ترجمة عربية في ألعاب المحاكاة وإدارة المتاجر القصصية. الهدف ليس ملء الفقاعات بكلام مهذّب ناعم، بل صناعة أصوات بشرية حقيقية تترك أثراً خلف المنضدة وتجتاز "الاختبار الأعمى" بالعربية والإنجليزية معاً. أي سطر يشبه ترجمة حرفية ميتة أو وعظاً آلياً يُرفض فوراً عند بوابة الذائقة.
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-| :--- | :--- | :--- | :--- |
-| 01 | الاختبار الأعمى: تمييز المتحدث دون اسمه وصورته | The Blind-Test Voice Differentiation Rule | عند تصميم أصوات طاقم البلدة أو مراجعة المسودة الأولى للحوار |
-| 02 | المشروب أو السلعة كسطر حوار غير منطوق | Served Item as Non-Verbal Dialogue Line | عند ربط قرارات الصنعة والخدمة بتفرع القصة بدل أزرار النص |
-| 03 | المعنى الخفي تحت أحاديث الطعام والطقس اليومية | Domestic Subtext Masking Deep Vulnerability | عند كتابة مشاهد بوح حساسة دون الوقوع في المباشرة الفجّة |
-| 04 | توظيف الصمت والفواصل كأداة حوارية حيّة | Intentional Silence & Conversational Pauses | عند ضبط إيقاع المشاهد الهادئة واللحظات العاطفية الليلية |
-| 05 | الواقعية المنمّقة بدل ثرثرة اليوميات المملة | Stylized Naturalism Over Literal Small-Talk | عند تنقيح الحوارات اليومية وتقليص الحشو السطحي |
-| 06 | صياغة اللكنات الطبقية والمهنية والثقافية (Sociolects) | Class & Subculture Sociolect Crafting | عند تفريق كلام العمال والموظفين والفنانين وكبار السن |
-| 07 | الدفء المكتسب عبر الاحتكاك والجفاء الأولي | Earned Warmth Through Initial Friction | عند بناء أقواس الصداقة والثقة مع شخصيات متحفظة أو جافة |
-| 08 | طرافة الإرهاق اليومي والسخرية العمالية الجافة | Dry Working-Class Wit & Fatigue | عند كتابة صوت البطل العامل وروتين الدوام والإيجار |
-| 09 | طلبات زبائن قصصية وتلميحية لا أوامر آلية | Ambiguous, Story-Rich Customer Requests | عند كتابة طلبات المتجر أو الكيمياء أو المقهى |
-| 10 | بناء العالم عرضاً بلا خطب تعريفية مملة | Zero-Exposition Organic Worldbuilding | عند تعريف تاريخ المدينة والنظام الاقتصادي وسط الحديث العابر |
-| 11 | تجنب لغة العلاج النفسي الاصطناعية (Anti-AI Slop) | Eliminating Hollow AI Therapy-Speak | عند مراجعة مشاهد المواساة والحزن وتنقية العبارات الوعظية |
-| 12 | التأرجح المباغت بين المزاح ووخزة الصدق | Banter-to-Gut-Punch Cadence | عند صياغة ذروة مشهد درامي مفاجئ داخل جلسة دافئة |
-| 13 | حوارات تفاعلية تستجيب للطقس والموسم وأحداث الأمس | Context-Aware Reactive Dialogue Pools | عند بناء مجمّع الحوارات الديناميكي المربوط بحالة العالم |
-| 14 | الأحاديث المتقاطعة بين الزبائن فوق المنضدة | Overheard Cross-Counter Banter | عند كتابة مشاهد يجلس فيها أكثر من ضيف في المتجر أو المقهى |
-| 15 | تقطيع الفقاعات لإيقاع قراءة دافئ ومتنفس | Micro-Chunked Cozy Reading Rhythm | عند تقسيم النص داخل صناديق الحوار ومنع جدران الكلام |
-| 16 | التردد والمقاطعة الذاتية كدليل صدق نفسي | Stammers, Self-Interruptions & Hedging | عند التعبير عن الخجل أو الذنب أو التهرّب دون قولها صراحة |
-| 17 | صوت البطل المستمع دون أن يصبح لوحاً فارغاً | Active-Listener Protagonist Voice | عند موازنة إصغاء البطل للزوار مع احتفاظه بشخصية حية |
-| 18 | لزمات لفظية دقيقة بلا تحوّل إلى كاريكاتير | Subtle Verbal Tics Without Flanderization | عند منح كل شخصية بصمة كلامية قابلة للتنويع عبر القصة |
-| 19 | مكافحة التكرار الميت عند نفاد الحوارات الجديدة | Anti-Repetition Loop & Graceful Exhaustion | عند كتابة السطور الاحتياطية بعد انتهاء حوار اليوم الأساسي |
-| 20 | لغة الألغاز الغامضة والعادلة في آنٍ واحد | Cryptic-Yet-Fair Occult Phrasing | عند صياغة طلبات التحقيق والأعشاب والجرعات التلميحية |
-| 21 | كوميديا التضاد بين البطل المندهش والشريك المبالغ | Deadpan-vs-Exaggerated Comic Foil Dynamics | عند كتابة الثنائيات الكوميدية داخل المتجر أو المطعم |
-| 22 | موسيقية علامات الترقيم مع النغمات الصوتية القصيرة | Voice-Blip Musicality Matched to Punctuation | عند مزامنة علامات الوقف مع نبرات الهمهمة الصوتية |
-| 23 | حميمية الرسائل والمذكرات لما يعجز عنه الكلام المباشر | Epistolary Intimacy via Letters & Notes | عند كتابة البريد اليومي والبطاقات واليوميات الورقية |
-| 24 | هندسة الدعابة والتورية القابلة للتوطين منذ المسودة | Localization-Ready Idiom & Humor Architecture | عند كتابة النكات وإعداد ملفات السياق لفرق التوطين |
-| 25 | اتساق المعجم الحرفي بين الحوار والموسوعة والواجهة | Cross-System Lexical Consistency | عند ربط مسميات الوصفات والأعشاب بين الحوار والدفتر والواجهة |
-| 26 | جملة الوداع المعلّقة في نهاية المشهد الحواري | Linger-Worthy Scene Exit Lines | عند إنهاء زيارة الزبون أو وداع روح عزيزة بأثر باقٍ |
-| 27 | العربية الحية الدافئة ضد «فصحى الترجمة الخشبية» | Warm Living Arabic vs. Stiff Translationese | عند كتابة أو تعريب الحوارات اليومية بروح عربية طبيعية |
-| 28 | تكييف كيمياء الضيافة والعتاب والملاطفة بروح عربية طبيعية | Arabic Hospitality, Banter & Honorific Adaptation | عند تعريب المساومة والترحيب والعتاب بين البائع والزبون |
-| 29 | صون تمايز أصوات الشخصيات وطبقاتها عند التوطين إلى العربية | Preserving Distinct Character Sociolects in Arabic | عند مراجعة التعريب لمنع ذوبان الشخصيات في نبرة واحدة |
-| 30 | إيقاع فقاعة الحوار العربية وضبط القراءة من اليمين لليسار | Arabic Dialogue-Box Cadence, Length & RTL Readability | عند ضبط طول السطور والتشكيل والترقيم داخل واجهة RTL |
-
----
-
-## 01. الاختبار الأعمى: تمييز المتحدث دون اسمه وصورته (The Blind-Test Voice Differentiation Rule)
-
-### 1. الجوهر البشري
-في ألعاب المحاكاة وإدارة المتاجر، يقضي اللاعب عشرات الساعات جالساً أمام المنضدة نفسها مع نفس الطاقم الصغير؛ إذا كانت كل الشخصيات تتكلم بالبنية النحوية نفسها وبنفس درجة التهذيب، يذوب العالم في ذهن اللاعب ويصبح الجميع مجرد "صوت الكاتب" يرتدي أقنعة مختلفة. المتعة الحقيقية تولد حين تلمح عين اللاعب جملة مكونة من ست كلمات فقط، فيبتسم فوراً لأنه عرف المتحدث من إيقاعه الخاص وبخله في الألفاظ أو استطراده القلق، قبل أن يقرأ بطاقة الاسم حتى.
-
-### 2. التنفيذ العملي
-- حدّد لكل شخصية رئيسية **3 بصمات بنائية ملموسة** في بطاقة الصوت قبل كتابة أول مشهد: متوسط طول الجملة (قصيرة متقطعة 4–7 كلمات، أم متدفقة مركّبة 14–20 كلمة)، ونمط البداية المفضّل (حكم قاطع، سؤال مراوغ، اعتذار مسبق)، ودرجة التجريد مقابل الملموس (تتكلم بالأشياء والمأكولات أم بالمفاهيم).
-- طبّق "الاختبار الأعمى" (Blind Test) على كل مشهد من 12 سطراً فأكثر: انسخ السطور إلى ملف نصي واحذف أسماء المتحدثين بالكامل، ثم اطلب من شخص آخر في الفريق تعيين القائل؛ إذا هبطت الدقة عن 85% فأعد الصياغة فوراً.
-- امنع تشابه شخصيتين داخل الدائرة اليومية في **سرعة الدخول في الموضوع**؛ إن كان الزبون الأول يطلب حاجته مباشرة بجملة جافة، فليكن الثاني يدور حولها بملاحظة عابرة عن المطر أو سعر السكر.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ثلاث شخصيات تدخل المقهى فتقول جميعها بقالب مترجم ميت واحد:  
-  العجوز: «مرحباً أيها الصديق، الجو بارد جداً اليوم وأنا أشعر بالتعب الشديد.» / *"Hello my friend, the weather is very cold today and I feel very tired."*  
-  الطالب: «مرحباً أيها الصديق، يومي كان شاقاً جداً وأحتاج إلى قهوة دافئة.» / *"Hello my friend, my day was very hard and I need a warm coffee."*
-- **حيّ ✅ (ذائقة بشرية):**  
-  العجوز المتبرّم: «المفصل ده بيقرأ المطر قبل النشرة… اسكب لي شيء يدفّي العظم وبلا رغوة.» / *"Knee called the rain before the news did. Pour something hot. Skip the foam."*  
-  الطالب المرهق: «ثلاث محاضرات، محاضر غاضب، وشاحن مكسور — إسبريسو مزدوج قبل أن أنام واقفاً؟» / *"Three lectures, one angry prof, dead charger—double shot before I fold in half?"*
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *VA-11 Hall-A*، يستحيل أن تخلط بين جمل **Jill** الجافة المتعبة، واندفاع **Dana** الصاخب الخالي من التحفظ، ونبرة **Alma** المشبعة بمصطلحات الاختراق والتهكم الدفاعي. وإيجاد صوت فريد لكل شخصية من المسائل التي تطرحها ورشة [GDC Vault — Game Writing 301](<https://gdcvault.com/play/1015167/(301)-Game-Writing>).
-- في *Spiritfarer*، تتمايز **Gwen** بجملها الأنيقة اللاذعة القصيرة عن دفء **Atul** العفوي المنطلق، وعن صياغات **Summer** التأملية الهادئة؛ كل روح تحمل بصمة لفظية تشبه طريقة مشيها وحركتها على السفينة.
-- في *Coffee Talk*، يكشف طاقم المقهى عن هويته من أول سطر؛ **Freya** الكاتبة تراقب وتلخّص وتطرح أسئلة فضولية، بينما **Hyde** يطلق ملاحظات لاذعة مقتصدة وباردة ([Toge Productions](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b)).
-
-### 5. تطبيقها في الإنتاج
-أنشئ ملفاً واحداً صغيراً `voice_bible.md` أو جدولاً في CSV يضم لكل شخصية 4 أعمدة فقط: `cadence` (قصير/متوسط/طويل)، `opening_habit`، `forbidden_words` (كلمات لا تقولها الشخصية أبداً)، و`sample_line_ar` + `sample_line_en`. في Godot أو أدوات التوطين، أضف سكربت فحص بسيط يطبع حوارات المشهد بدون حقل `speaker_id` لمراجعتها أسبوعياً قبل تثبيت النصوص.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-لا تبالغ في تضخيم الفروقات حتى تتحول الشخصية إلى مهرّج ينطق بنكتة مكررة أو لهجة مصطنعة صعبة القراءة. التمايز الحي يأتي من طريقة التفكير وترتيب الأولويات في الجملة، لا من تشويه الإملاء أو حشو كلمات غريبة في كل سطر.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أخفيت أسماء المتحدثين وصورهم في مشهد جماعي من 15 سطراً، هل يستطيع قارئ لم يكتب النص أن يميّز من يتكلم في 13 سطراً على الأقل؟
-> **شرط الرفض:** إذا استطعت تبديل جملتين بين شخصيتين مختلفتين دون أن يشعر القارئ بأي نشاز، فالصوت ميت ويجب إعادة كتابة المشهد.
-
----
-
-## 02. المشروب أو السلعة كسطر حوار غير منطوق (Served Item as Non-Verbal Dialogue Line)
-
-### 1. الجوهر البشري
-في ألعاب المتاجر والمقاهي القصصية، أضعف لحظة هي حين يتحول اللعب إلى قائمة من 3 أزرار نصية باردة: `[واسِه]`، `[تحدَّه]`، `[تجاهله]`. الإنسان في الواقع لا يعزي صديقه بزر اختيار؛ بل يمد له كوباً دافئاً أقل حلاوة مما اعتاد لأنه تذكّر أنه يكره السكر حين يحزن. حين يصبح ما تصبّه أو تخلطه بيديك هو ردّك الحقيقي على ما قيل فوق المنضدة، يندمج اللعب بالسرد في حركة لمسية واحدة لا تُنسى.
-
-### 2. التنفيذ العملي
-- اجعل **3 خصائص ملموسة في السلعة** قابلة للقراءة الدرامية (مثلاً: درجة الحرارة أو القوة/المرارة، المكون الإضافي السري، أو درجة الدقة في تنفيذ الوصفة مقابل الارتجال).
-- اربط كل استجابة سردية بمجموعة شروط حقيقية على السلعة المقدَّمة (`sweetness >= 2` أو `caffeine == 0` أو `exact_match == true`) بدلاً من أزرار حوار لفظية، بحيث يقرأ اللاعب النية العاطفية من كلام الزبون ثم يترجمها بمكوناته.
-- صمّم **3 ردود فعل نصية متباينة** لكل طلب محوري: استجابة "قرأتَ ما بين سطوري" (المثالية)، استجابة "أعطيتني ما طلبته حرفياً فقط" (المحايدة)، واستجابة "أسأتَ فهمي أو تحدّيتني" (المنحرفة)، على أن تبقى الأخيرة مثمرة سردياً لا طريقاً مسدوداً.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** الزبون يشتكي من الأرق، فتظهر نافذة أزرار جامدة:  
-  `[1. أنصحك بالنوم مبكراً لأن ذلك مفيد لصحتك]` / `[1. I advise you to sleep early for your health.]`  
-  وبعدها يأخذ أي كوب تلقائياً بلا فرق في الحوار.
-- **حيّ ✅ (ذائقة بشرية):**  
-  الزبون يفرك عينيه: «عطني أثقل قهوة عندك… لازم أخلّص التقرير قبل الفجر وإلا طرت من المكتب.» / *"Hit me with the darkest roast you've got. Report's due at dawn or I'm out."*  
-  إذا صبّ اللاعب **بابونج دافئ بالعسل** بدل القهوة، يتجمد الزبون لحظة ثم يبتسم بمرارة: «تراهن على نومي بدل ترقيتي؟ …طيب، رشفة واحدة بس.» / *"Betting on my sleep over my job, huh? ...Fine. Just one sip."*
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *VA-11 Hall-A*، أُلغيت أشجار الحوار تماماً وحلّت محلها كمية **Karmotrine** (الكحول) ونوع الكوكتيل؛ إذا خففت المشروب أو زدته أو احترمت رفض **Alma** للمشروب الكحولي، تتغير انكشافات الشخصيات ومساراتها بالكامل دون أن تنطق Jill بخيار نصي واحد ([Evan Hill — VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b)).
-- في *Coffee Talk*، يصبح تحضير **Bedchamber** أو **STMJ** للكاتبة **Freya** بدل قهوتها السوداء المعتادة تدخلاً صامتاً رحيماً يدفعها للتباطؤ والاعتراف بإرهاقها ([Toge Productions](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b)).
-- في *Potion Craft*، قرارك بتمرير جرعة سمّ أو رفضها أو تقديم جرعة نوم بديلة لزبون مريب يعيد تشكيل سمعتك وحوارات الزوار اللاحقين مباشرة عبر ما تضعه على الميزان. ويؤكد تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) أن أقوى أنظمة الحِرفة ما يؤطّر الآلية ضمن قصة.
-
-### 5. تطبيقها في الإنتاج
-في هيكل بيانات الحوار (`DialogueNode` في Godot أو JSON)، استبدل نوع العقدة `ChoiceButtons` بعقدة `ItemEvaluation` تقرأ قاموس وسوم السلعة `item.tags` (مثل `{"warm": true, "bitter": 3, "alcohol": 0}`) وتوجه التدفق إلى `branch_id` المناسب. تأكد من عرض ردّ فعل بصري فوري للزبون (تعبير الوجه + صوت الرشفة) قبل ظهور أول سطر حوار بعد التقديم بمدة `0.4–0.6s`.
+# Cozy sim with story: dialogue
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Make every speaker recognizable without a name tag](#01-make-every-speaker-recognizable-without-a-name-tag) | You are designing the voices of a town's cast or reviewing the first dialogue draft. |
+| 02 | [Let the served drink be the reply](#02-let-the-served-drink-be-the-reply) | You are tying crafting and service decisions to story branches in place of text buttons. |
+| 03 | [Hide the wound under food and weather](#03-hide-the-wound-under-food-and-weather) | You are writing a sensitive confession scene and want to avoid blunt statements of feeling. |
+| 04 | [Give each intimate scene one heavy pause](#04-give-each-intimate-scene-one-heavy-pause) | You are tuning the rhythm of quiet scenes and late-night emotional moments. |
+| 05 | [Keep only small talk that does two jobs](#05-keep-only-small-talk-that-does-two-jobs) | You are polishing everyday conversations and trimming surface filler. |
+| 06 | [Let job and rent shape how people talk](#06-let-job-and-rent-shape-how-people-talk) | You are separating the speech of laborers, office staff, artists, and older people. |
+| 07 | [Make reserved characters warm up in four steps](#07-make-reserved-characters-warm-up-in-four-steps) | You are building friendship and trust arcs with guarded or dry characters. |
+| 08 | [Let the worker joke dryly about the rent](#08-let-the-worker-joke-dryly-about-the-rent) | You are writing the voice of a working protagonist and the routine of shifts and rent. |
+| 09 | [Write customer orders as stories with a clue](#09-write-customer-orders-as-stories-with-a-clue) | You are writing requests for a shop, an alchemy bench, or a café. |
+| 10 | [Leak world history through daily complaints](#10-leak-world-history-through-daily-complaints) | You are introducing a city's history or economy in the middle of passing conversation. |
+| 11 | [Ban therapy-speak from comfort scenes](#11-ban-therapy-speak-from-comfort-scenes) | You are reviewing scenes of consolation and grief and clearing out preachy phrasing. |
+| 12 | [Drop one honest line into the banter](#12-drop-one-honest-line-into-the-banter) | You are writing a sudden dramatic peak inside a warm conversation. |
+| 13 | [Make villagers notice weather and yesterday's events](#13-make-villagers-notice-weather-and-yesterdays-events) | You are building the dynamic dialogue pool tied to world state. |
+| 14 | [Let customers talk to each other across the counter](#14-let-customers-talk-to-each-other-across-the-counter) | You are writing scenes with more than one guest in the shop or café. |
+| 15 | [Break dialogue into bubbles read at a glance](#15-break-dialogue-into-bubbles-read-at-a-glance) | You are splitting text into dialogue boxes and preventing walls of words. |
+| 16 | [Let nervous characters cut themselves off mid-sentence](#16-let-nervous-characters-cut-themselves-off-mid-sentence) | You are showing shyness, guilt, or evasion without having the character say so. |
+| 17 | [Give the listening protagonist a voice of their own](#17-give-the-listening-protagonist-a-voice-of-their-own) | You are balancing how much the protagonist listens to visitors with keeping them a person. |
+| 18 | [Use verbal tics rarely, then break them](#18-use-verbal-tics-rarely-then-break-them) | You are giving a character a speech fingerprint that can vary across the story. |
+| 19 | [Write graceful fallback lines for talked-out characters](#19-write-graceful-fallback-lines-for-talked-out-characters) | You are writing the backup lines that play after the day's main conversation is over. |
+| 20 | [Put two checkable clues in every cryptic request](#20-put-two-checkable-clues-in-every-cryptic-request) | You are writing hinted requests for investigation, herbs, or potions. |
+| 21 | [Let a deadpan hero deflate the dramatic partner](#21-let-a-deadpan-hero-deflate-the-dramatic-partner) | You are writing a comic duo in a shop or restaurant. |
+| 22 | [Play punctuation through the voice blips](#22-play-punctuation-through-the-voice-blips) | You are syncing punctuation marks with a character's mumbled voice sounds. |
+| 23 | [Put in letters what characters can't say aloud](#23-put-in-letters-what-characters-cant-say-aloud) | You are writing daily mail, cards, and paper journals. |
+| 24 | [Write jokes that survive translation from draft one](#24-write-jokes-that-survive-translation-from-draft-one) | You are writing jokes and preparing context files for localization teams. |
+| 25 | [Use one name per ingredient across every screen](#25-use-one-name-per-ingredient-across-every-screen) | You are linking the names of recipes and herbs between dialogue, notebook, and UI. |
+| 26 | [End every important visit on a line that lingers](#26-end-every-important-visit-on-a-line-that-lingers) | You are ending a customer's visit or saying farewell to someone the player loves. |
+| 27 | [Write Arabic that sounds spoken, never translated](#27-write-arabic-that-sounds-spoken-never-translated) | You are writing everyday dialogue in Arabic or localizing it from English. |
+| 28 | [Adapt greetings, haggling, and teasing to Arabic manners](#28-adapt-greetings-haggling-and-teasing-to-arabic-manners) | You are localizing bargaining, welcomes, and affectionate reproach between shopkeeper and customer into Arabic. |
+| 29 | [Keep each character's voice distinct in Arabic](#29-keep-each-characters-voice-distinct-in-arabic) | You are reviewing an Arabic localization to stop the cast from melting into one tone. |
+| 30 | [Set Arabic dialogue boxes for comfortable RTL reading](#30-set-arabic-dialogue-boxes-for-comfortable-rtl-reading) | You are setting line length, vowel marks, and punctuation in a right-to-left (RTL) interface. |
+
+## 01. Make every speaker recognizable without a name tag
+
+**Use when:** you are designing the voices of a town's cast or reviewing the first dialogue draft.
+
+### 1. Human core
+In a shop sim the player sits at the same counter with the same small cast for dozens of hours. If everyone shares one sentence structure and one level of politeness, the cast turns into the writer wearing different masks. The pleasure is in reading six words and knowing who said them before checking the name tag.
+
+### 2. In practice
+- Fix 3 structural fingerprints per main character on a voice card before you write the first scene: average sentence length (clipped, 4–7 words, or flowing, 14–20 words), favorite opening move (flat verdict, evasive question, apology in advance), and concrete versus abstract (do they talk in objects and food, or in concepts?).
+- Run a blind test on every scene of 12 lines or more. Copy the lines to a text file, delete all speaker names, and ask someone else on the team to assign them. Below 85% accuracy, rewrite at once.
+- Never let two daily characters get to the point at the same speed. If one customer orders in a dry sentence, the next circles the order with a remark about the rain or the price of sugar.
+
+### 3. Dead vs alive
+Two regulars walk into the café.
+- **Dead:** Old man: "Hello, my friend. The weather is very cold today and I feel very tired." / Student: "Hello, my friend. My day was very hard and I need a warm coffee."
+- **Alive:** Old man: "Knee called the rain before the news did. Something hot. Skip the foam." / Student: "Okay, so, three lectures, one of them angry, and my charger died, so could I maybe get a double before I fall asleep standing up?"
+
+### 4. In real games
+- In *VA-11 Hall-A* you would not confuse Jill's dry, tired lines with Dana's loud, unguarded rush or Alma's hacking jargon and defensive sarcasm. Finding a unique voice for each character is one of the questions raised by the [GDC Vault — Game Writing 301](<https://gdcvault.com/play/1015167/(301)-Game-Writing>) workshop.
+- In *Spiritfarer*, Gwen speaks in short, elegant, cutting lines, Atul in spontaneous warmth, and Summer in calm reflection. Each voice matches the way the spirit moves around the ship.
+- In *Coffee Talk*, Freya, the writer, observes, sums up, and asks curious questions from her first line, while Hyde drops sparing, cold, barbed remarks ([Toge Productions](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b)).
+
+### 5. In production
+Keep one small `voice_bible.md` (or a CSV) with only 4 columns per character: `cadence` (short/medium/long), `opening_habit`, `forbidden_words` (words this character never says), and `sample_line_ar` + `sample_line_en`. In Godot or your localization tool, add a small script that prints a scene's dialogue without the `speaker_id` field, and review that printout weekly before locking the text.
+
+### 6. Limits
+Do not inflate differences until a character is a clown with one joke or an unreadable accent. Contrast comes from how someone thinks and what they put first in a sentence. Mangled spelling and odd words in every line do not create it.
+
+### 7. Taste test
+> **Ask:** With names and portraits hidden in a 15-line group scene, can a reader who did not write it identify the speaker of at least 13 lines?
+>
+> **Reject if:** you can swap two lines between two different characters and the reader notices nothing wrong. Rewrite the scene.
+
+## 02. Let the served drink be the reply
+
+**Use when:** you are tying crafting and service decisions to story branches in place of text buttons.
+
+### 1. Human core
+Story-driven shop games are weakest when play shrinks to three buttons: `[Comfort]`, `[Challenge]`, `[Ignore]`. People comfort a friend by handing over a warm cup with less sugar, because they remember that this friend can't stand sweet things when sad. When what you pour is your reply, craft and story become one action.
+
+### 2. In practice
+- Give the item 3 concrete properties that can be read dramatically, for example temperature or strength/bitterness, a secret extra ingredient, and exact recipe versus improvisation.
+- Bind every story response to real conditions on the served item (`sweetness >= 2`, `caffeine == 0`, `exact_match == true`) instead of dialogue buttons. The player hears the emotional need and translates it into ingredients.
+- Write 3 distinct reactions for every key order: "you read between my lines" (ideal), "you gave me exactly what I asked for" (neutral), and "you misread me or defied me" (deviant). The last one must still move the story and never dead-end.
+
+### 3. Dead vs alive
+A customer who has not been sleeping sits down.
+- **Dead:** the customer complains of insomnia and a window opens: `[1. I advise you to sleep early for your health.]` Then they accept any cup and the dialogue does not change.
+- **Alive:** the customer rubs their eyes: "Darkest roast you've got. Report's due at dawn or I'm out of a job." The player pours warm chamomile with honey. The customer stares at the cup, then smiles sourly: "So you're betting on my sleep over my promotion. Fine. One sip."
+
+### 4. In real games
+- *VA-11 Hall-A* replaces dialogue trees with the amount of Karmotrine (alcohol) and the type of cocktail. Water a drink down, strengthen it, or respect Alma's refusal of alcohol, and what characters reveal and where they end up changes without Jill picking a line ([Evan Hill — VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b)).
+- In *Coffee Talk*, making Freya a Bedchamber or an STMJ in place of her usual black coffee is a silent, kind push to slow down and admit she is exhausted ([Toge Productions](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b)).
+- In *Potion Craft*, handing a shady customer the poison, refusing, or offering a sleeping potion instead reshapes your reputation and later visitors' dialogue through what you put on the scale. The analysis by [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) holds that the strongest crafting systems frame the mechanic within a story.
+
+### 5. In production
+In your dialogue data (`DialogueNode` in Godot, or JSON), replace the `ChoiceButtons` node type with an `ItemEvaluation` node that reads the `item.tags` dictionary (for example `{"warm": true, "bitter": 3, "alcohol": 0}`) and routes to the right `branch_id`. Show an immediate visual reaction from the customer (facial expression plus a sip sound) `0.4–0.6s` before the first line after serving.
+
+### 6. Limits
+The customer's words must carry an honest hint about what they really need. An ingredient lottery that punishes the player with an unexplained bad ending ruins the whole idea.
+
+### 7. Taste test
+> **Ask:** Does what you make and set on the counter change the course of the conversation and the tone of the customer's confession, or do the same lines play whatever you serve?
+>
+> **Reject if:** the drink or item is a pass key that unlocks the same fixed text, or the choices are text buttons detached from the craft.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تنهار هذه الذائقة إذا أصبح التخمين تعسفياً بلا قرائن واضحة؛ اللاعب يجب أن يلتقط من كلام الزبون تلميحاً صادقاً إلى حاجته الحقيقية، لا أن يلعب يانصيب مكونات عشوائي ثم يعاقَب بنهاية سيئة دون فهم السبب.
+## 03. Hide the wound under food and weather
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يغيّر ما تصنعه وتضعه على المنضدة مسار المحادثة ونبرة اعتراف الزبون، أم أن الحوار يمضي بالسطور نفسها بغض النظر عمّا قدّمته؟
-> **شرط الرفض:** إذا كان المشروب أو السلعة مجرد "مفتاح مرور" يفتح نفس النص الثابت أو مجرد أزرار نصية منفصلة عن الحِرفة، فالتصميم ميت.
+**Use when:** you are writing a sensitive confession scene and want to avoid blunt statements of feeling.
 
----
+### 1. Human core
+People in pain rarely sit down in front of a shopkeeper and announce that they are traumatized by their father's death. They talk with odd insistence about a soup that has not tasted right for two years, or a window that will not shut against the wind. Household talk lets the player find the wound, and that hurts more than a monologue.
 
-## 03. المعنى الخفي تحت أحاديث الطعام والطقس اليومية (Domestic Subtext Masking Deep Vulnerability)
+### 2. In practice
+- For any emotional scene, write the explicit version first (what the character actually feels) in a notes line outside the script. Then remove every feeling word (sad, afraid, lonely, miss, jealous) and rewrite it through a concrete household subject: food, a plant, a tool, the weather, the rent.
+- Keep one deliberate gap between how trivial the subject is and how hard the character holds on to it. Someone gets tense about how the bread must be sliced, because "that's how we ate it before the house emptied out."
+- Leave 30% of the meaning unexplained. The protagonist never follows with "Oh, you mean you miss your mother!" They answer on the same surface, gently enough to prove they understood.
 
-### 1. الجوهر البشري
-البشر في اللحظات الموجعة نادراً ما يجلسون أمام بائع أو جار ليقولوا: «أنا أعاني من صدمة فقدان أبي». بدلاً من ذلك، يتكلمون بإصرار غريب عن وصفة حساء لم تعد تخرج بالطعم نفسه منذ عامين، أو يشتكون من نافذة لا تُغلق جيداً أمام الريح. في ألعاب المحاكاة الدافئة، القيمة الذهبية للمعنى الخفي (Subtext) هي أنه يحترم ذكاء اللاعب ويجعله يكتشف الجرح بنفسه تحت غطاء الحديث المنزلي البسيط، فيشعر بلسعة إنسانية أعمق بعشر مرات من أي مونولوج درامي مباشر.
+### 3. Dead vs alive
+A villager whose sister moved away stops by.
+- **Dead:** "I've felt so sad and lonely since my sister left the village, and I'm afraid she'll never come back."
+- **Alive:** "Did it again. Boiled enough for two pots. My hands are up before I am. You want the second cup? It goes bitter if it sits."
 
-### 2. التنفيذ العملي
-- عند كتابة أي مشهد انكشاف عاطفي، اكتب أولاً **النسخة الصريحة** (ما تشعر به الشخصية فعلاً) في سطر ملاحظات خارجي، ثم امسح كل كلمات المشاعر منها (حزين، خائف، وحيد، أفتقد، أغار) وأعد كتابتها عبر **موضوع منزلي ملموس** (طعام، نبتة، أداة، طقس، إيجار).
-- حافظ على **فجوة واحدة مقصودة** بين تفاهة الموضوع وحرارة التمسك به؛ مثل الإصرار العصبي على أن الخبز يجب أن يُقطع بطريقة معينة لأن «هكذا كنا نأكله قبل أن يفرغ البيت».
-- اترك **30% من المعنى غير مُفسَّر**؛ لا تجعل البطل يقفز في السطر التالي ليشرح للاعب ما فهمه («آه، تقصد أنك تشتاق لوالدتك!»)، بل دعه يجيب على السطح نفسه برقة تُثبت أنه فهم.
+### 4. In real games
+- In *Spiritfarer*, Summer's talk of the "dragon" and of tending seeds and the garden covers her long struggle with illness and her quiet acceptance of the end. Atul's family worries show in his passion for feeding everyone and arranging the perfect dinner. The [Good Death Project](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) observes that the spirits, though they appear as animals, are very human, some of them angry and annoying, some scared and confused.
+- In *Coffee Talk*, Lua and Baileys start with sweet flavors, family parties, and night work, while class and family rejection and the fear of separation seep in underneath.
+- *A Short Hike* starts with a wish to climb the mountain for a phone signal. Small details in Claire's talk with her aunt give away the strain of waiting for a call about surgery. The [GDC Vault — Game Writing 301](<https://gdcvault.com/play/1015167/(301)-Game-Writing>) workshop lists emotional impact among the goals of dialogue writing.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**  
-  «أشعر بالحزن الشديد والوحدة منذ أن رحلت أختي عن القرية، وأنا خائف من ألا تعود أبداً.»  
-  *"I feel deep sadness and loneliness since my sister left the village, and I am afraid she will never return."*
-- **حيّ ✅ (ذائقة بشرية):**  
-  «نسيتُ مرة ثانية وغليتُ الشاي لإبريقين. العادة غبية… الواحد يصحى ويده تتحرك قبل عقله. تشرب الكوب الثاني قبل ما يبرد؟»  
-  *"Did it again—steeped a whole two-person pot. Muscle memory's stupid like that. Want the extra mug before it turns bitter?"*
+### 5. In production
+Add a mandatory `subtext_hidden` column to the script sheet, next to the spoken line (`line_ar` / `line_en`). No emotional scene is approved unless the two columns clearly differ. The field also helps the expression artist and the Arabic translator set the tone without exposing it.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Spiritfarer*، تتحدث **Summer** عن "التنين" وعن العناية بالبذور والحديقة كطبقة يومية حنون تخفي وراءها صراعها الطويل مع المرض والقبول الهادئ للنهاية، كما يلتقط **Atul** كل قلقه العائلي عبر شغفه بإطعام الجميع وتنظيم عشاء مثالي. وتلاحظ [Good Death Project](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) أن الأرواح، وإن جاءت في هيئة حيوانات، إنسانية جداً: منها الغضوب المزعج ومنها الخائف المرتبك.
-- في *Coffee Talk*، تبدأ أحاديث **Lua** و**Baileys** عن المذاقات الحلوة وحفلات العائلة والعمل الليلي، بينما يتسلل تحت السطح توتر الرفض الطبقي والأسري وخوف الفراق.
-- في *A Short Hike*، يبدأ كل شيء برغبة بسيطة في صعود الجبل لالتقاط إشارة هاتف، لكن التفاصيل الصغيرة العابرة في كلام **Claire** مع خالتها تفضح توتر انتظار مكالمة جراحة مقلقة دون خطبة واحدة. وتدرج ورشة [GDC Vault — Game Writing 301](<https://gdcvault.com/play/1015167/(301)-Game-Writing>) الأثر العاطفي ضمن أهداف كتابة الحوار.
+### 6. Limits
+If the game speaks in veiled symbols for 20 hours and nobody opens up honestly in at least one climactic moment, the player feels coldness or forced mystery. Subtext prepares the ground for that one plain moment.
 
-### 5. تطبيقها في الإنتاج
-أضف عموداً إلزامياً في جدول السيناريو (`subtext_hidden`) بجوار عمود الحوار المنطوق (`line_ar` / `line_en`). لا يُعتمد أي مشهد عاطفي ما لم يكن هناك فرق واضح بين ما في العمودين. هذا الحقل نفسه يساعد لاحقاً رسّام التعبيرات والمترجم العربي على ضبط النبرة دون فضحها في النص.
+### 7. Taste test
+> **Ask:** Does the character name the feeling to the player ("I'm scared," "I'm lonely"), or leave a concrete household detail that gives it away?
+>
+> **Reject if:** a confession scene opens or closes by explaining the feeling, or the protagonist interprets the subtext for the player. Rewrite it.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّلت اللعبة كلها إلى رموز غامضة طوال 20 ساعة ولم تنكشف الشخصية بصدق في لحظة ذروة واحدة على الأقل، سيشعر اللاعب ببرود متعجرف أو غموض مفتعل. المعنى الخفي يمهّد للطريق حتى تصبح لحظة الصدق الواحدة لاحقاً صادمة ومستحقة.
+## 04. Give each intimate scene one heavy pause
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تخبر الشخصية اللاعب باسم شعورها مباشرة («أنا خائف / أنا وحيد»)، أم تترك تفصيلاً منزلياً ملموساً يفضح الشعور وحده؟
-> **شرط الرفض:** أي مشهد بوح يبدأ أو ينتهي بشرح صريح للشعور أو بتدخل البطل لتفسير المعنى الخفي للاعب يُعدّ ميتاً ويُعاد صياغته.
+**Use when:** you are tuning the rhythm of quiet scenes and late-night emotional moments.
 
----
+### 1. Human core
+Machine-written dialogue treats silence as a bug to be filled, so the bubbles never stop. In a rainy café or on a ship at sea, the moment people remember is the second when the customer stops talking, lifts the cup, and the player hears rain on the glass before a quieter line arrives. That gap is where the player has time to feel something.
 
-## 04. توظيف الصمت والفواصل كأداة حوارية حيّة (Intentional Silence & Conversational Pauses)
+### 2. In practice
+- Use three fixed grades of silence: a tiny pause inside a line (`0.35s` after a comma or dash), a short silent bubble (`…` with a change of expression for `0.9–1.2s`), and a full environmental pause (`1.5–2.2s`, where the text box disappears and a concrete action such as a sip or a look out the window takes over).
+- Allow one heavy pause per intimate scene. Do not scatter `...` through every sentence, or it turns into cheap stammering.
+- Pair the silence with a small ambient sound (rain, creaking wood, a cup set down on its saucer) so the player does not think the game has frozen.
 
-### 1. الجوهر البشري
-الكتابة الآلية تخاف الصمت كأنه خطأ تقني يجب ردمه بالكلمات؛ فتتوالى الفقاعات بلا توقف كأن الشخصيات في سباق خطابات. لكن في مقهى ممطر أو على ظهر سفينة في عرض البحر، أجمل لحظة في المحادثة هي تلك الثانية التي يتوقف فيها الزبون عن الكلام، يرفع كوبه، يسمع اللاعب صوت المطر على الزجاج، ثم تخرج الجملة التالية بصوت أهدأ. الصمت المقصود هو المساحة التي يتسلل فيها قلب اللاعب إلى داخل المشهد.
+### 3. Dead vs alive
+An old regular returns after years away.
+- **Dead:** "I missed you so much, and I want to tell you that this coffee is amazing and I'm always grateful you're here because you're such a great friend."
+- **Alive:** "Place hasn't changed. Even that scratch on the counter's still there." *(slow sip, 1.4s, rain)* "You kept the chipped mug."
 
-### 2. التنفيذ العملي
-- استخدم **ثلاث درجات مضبوطة من الصمت** في نص اللعبة: وقفة دقيقة داخل السطر (`0.35s` بعد فاصلة أو شرطة `—`)، فقاعة صمت مقتضبة (`…` مع تغيير تعبير الوجه لمدة `0.9–1.2s`)، ووقفة بيئية كاملة (`1.5–2.2s` يختفي فيها صندوق النص ليظهر فعل ملموس مثل الرشفة أو النظر من النافذة).
-- طبّق قاعدة **وقفة واحدة ثقيلة لكل مشهد حميمي**؛ لا تبعثر النقاط الثلاث (`...`) في كل جملة حتى لا تفقد هيبتها وتتحول إلى تلعثم رخيص.
-- اربط لحظة الصمت بصوت بيئي صغير يملأ الفراغ (خشخشة المطر، طقطقة الخشب، صوت وضع الكوب على الصحن) بحيث لا يظن اللاعب أن اللعبة تجمدت.
+### 4. In real games
+- *Coffee Talk* was guided by "Design by Subtraction," a philosophy Mohammad Fahmi borrowed from Fumito Ueda, to keep system noise away and leave room for reflection, rain, and stillness between customers' lines ([Coffee Talk Devlog #1](https://www.gamedeveloper.com/design/coffee-talk-devlog-1-how-the-game-came-to-be-the-seed-the-anxiety-and-the-belief-of-design-by-subtraction)).
+- In *Spiritfarer* the boat slows on its way to the Everdoor and leaves long silences over calm water between the farewell lines. The player gets time to swallow before pressing the advance button. Its director says in [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that the Everdoor was meant to be a place of serenity and awe, neither frightening nor too strange.
+- *A Short Hike* puts stretches of walking and gliding between its passing conversations, so the landscape gets to speak. Adam Robinson-Yu says in [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) that he preferred small bubbles with almost no punctuation, the way he writes when texting, over long monologue boxes.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**  
-  «لقد اشتقت إليك كثيراً وأريد أن أخبرك أن هذه القهوة رائعة جداً وأنني ممتن لوجودك هنا دائماً لأنك صديق رائع.»  
-  *"I missed you so much and I want to tell you this coffee is amazing and I'm always grateful you're here because you're a great friend."*
-- **حيّ ✅ (ذائقة بشرية):**  
-  «المكان ما تغيّر… حتى الخدش اللي على الطاولة لسه هنا.» *(يرتشف بهدوء — وقفة 1.4 ثانية)* «…شكراً إنك ما رميت الكوب القديم.»  
-  *"Place hasn't changed. Even that scratch on the counter's still there."* *(Takes a slow sip — 1.4s beat)* *"...Thanks for keeping the chipped mug."*
+### 5. In production
+Support two simple tags in your Godot text engine: `{pause=0.4}` inside a line and `{beat=1.4, anim=sip}` between lines. Block fast skip only for the first `0.3s` of a dramatic pause, so the player does not miss it with an accidental press. After that the advance button works immediately.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Coffee Talk*، استرشدت اللعبة بفلسفة **"التصميم بالحذف" (Design by Subtraction)** التي استعارها محمد فهمي من Fumito Ueda لإبعاد ضجيج الأنظمة وترك مساحة للتأمل والمطر ولحظات السكون بين سطور الزبائن ([Coffee Talk Devlog #1](https://www.gamedeveloper.com/design/coffee-talk-devlog-1-how-the-game-came-to-be-the-seed-the-anxiety-and-the-belief-of-design-by-subtraction)).
-- في *Spiritfarer*، تتباطأ رحلة القارب نحو بوابة Everdoor فتترك بين عبارات الوداع فواصل صمت مديدة فوق المياه الهادئة؛ هذا التباطؤ هو الذي يمنح اللاعب وقتاً لابتلاع غصّته قبل الضغط على زر التقدم. ويقول مخرجها في [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن Everdoor أُريد لها أن تكون مكان سكينة ومهابة، لا مخيفاً ولا مفرط الغرابة.
-- في *A Short Hike*، تترك اللعبة بين المحادثات العابرة مسافات من المشي والتحليق تتيح للمشهد والهواء أن يتكلّما بدل إغراق اللاعب بنص وعظي. ويقول آدم روبنسون-يو في [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) إنه آثر فقاعات صغيرة بلا ترقيم تقريباً، كما يكتب حين يراسل، على صناديق المونولوغ الطويلة.
+### 6. Limits
+Long, repeated silences in ordinary scenes, or locking input for more than two seconds, turn warmth into sluggishness and make players hammer the skip button. Save silent pauses for moments when something changes inside a character. The daily good morning does not need one.
 
-### 5. تطبيقها في الإنتاج
-ادعم وسمين بسيطين داخل محرك النص في Godot (مثلاً `{pause=0.4}` داخل السطر و`{beat=1.4, anim=sip}` بين السطور) مع تعطيل إدخال "التخطي السريع" فقط لأول `0.3s` من الوقفة الدرامية حتى لا يضغط اللاعب خطأً ويفوّتها، مع إبقاء زر التقدم متاحاً بعدها فوراً لمن يقرأ بسرعة.
+### 7. Taste test
+> **Ask:** With the text turned off, hearing only the scene's rhythm and watching the characters move, is there one still moment where the conversation breathes?
+>
+> **Reject if:** the bubbles run from start to finish at the same mechanical speed with no pause or silent action, or `...` appears in more than half of the lines.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الصمت الطويل المتكرر في المشاهد العادية أو قفل الإدخال لأكثر من ثانيتين يحوّل الدفء إلى بطء خانق يستفز اللاعبين ويدفعهم لضغط زر التخطي بعصبية. احتفظ بالوقفات الصامتة للحظات التحوّل النفسي لا لتحية الصباح اليومية.
+## 05. Keep only small talk that does two jobs
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أغلقت النص وبقيت تسمع إيقاع المشهد وترى حركة الشخصيات، هل توجد لحظة سكون واحدة يتنفس فيها الحوار فعلاً؟
-> **شرط الرفض:** إذا تلاحقت الفقاعات من أول المشهد إلى آخره بنفس السرعة الآلية بلا وقفة أو حركة صامتة أو إذا تكررت علامة `...` في أكثر من نصف الأسطر، فالمشهد ميت.
+**Use when:** you are polishing everyday conversations and trimming surface filler.
 
----
+### 1. Human core
+Writers who want natural dialogue often transcribe real life: "Hi, how are you?" "Fine, thanks, and you?" "Fine. Bit hot today." Real speech is full of dull filler. Good everyday dialogue only sounds overheard. Each line has been cut to show a trait, a mood, or a hidden tension in half the words.
 
-## 05. الواقعية المنمّقة بدل ثرثرة اليوميات المملة (Stylized Naturalism Over Literal Small-Talk)
+### 2. In practice
+- Enter late, leave early on every shop visit. Delete the first two lines of routine greeting and start mid-thought or mid-mood ("Tell me you haven't sold the last bag of cardamom.").
+- Run the double-duty test. Every line in a daily conversation must do at least two of these four jobs: reveal a trait, hint at the state of the world, move a relationship forward, or plant humor or tension. A line whose only job is to welcome gets deleted or merged.
+- Replace empty questions ("How was your day?") with specific observations ("There's blue ink on your hand. Back to fixing the old press?"). Small details create instant familiarity.
 
-### 1. الجوهر البشري
-الخطأ الشائع حين يحاول كاتب أن يجعل حواره "طبيعياً وبشرياً" هو أن ينسخ محادثات الحياة الواقعية بحرفيتها: «أهلاً، كيف حالك؟» «بخير والحمد لله، وأنت؟» «بخير، الجو اليوم حار قليلاً». في الحقيقة، الكلام البشري الحقيقي ممتلئ بحشو ممل؛ أما الكتابة الحية فهي **وهم التلقائية** — كلام يبدو عفوياً ودافئاً كأنه التُقط من جلسة حقيقية، لكن كل جملة فيه منحوتة لتكشف سمة شخصية أو مزاجاً أو توتراً خفياً في نصف عدد الكلمات.
+### 3. Dead vs alive
+A regular walks into the shop mid-morning.
+- **Dead:** Shopkeeper: "Welcome to my shop! How are you today?" / Customer: "I'm fine, thank you. How are you? I would like to buy some tea."
+- **Alive:** Shopkeeper: "You, before noon? Bakery must have sold out." / Customer: "Don't rub it in. Whatever tea goes with watching someone else get the last one."
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **«ادخل متأخراً واخرج مبكراً» (Enter Late, Leave Early)** على كل زيارة متجر: احذف أول سطرين من التحيات الروتينية وابدأ مباشرة من منتصف الفكرة أو المزاج («قل لي إنك ما بعت آخر كيس هيل…»).
-- أجرِ اختبار **الوظيفة المزدوجة**: كل سطر في حوار يومي يجب أن يؤدي وظيفتين على الأقل من أصل أربع (يكشف سمة شخصية، يلمّح لحالة العالم، يدفع علاقة للأمام، أو يزرع طرافة/توتراً). السطر الذي يكتفي بوظيفة "الترحيب" فقط يُحذف أو يُدمج.
-- استبدل الأسئلة الفارغة («كيف كان يومك؟») بملاحظات محددة ملموسة («يدك عليها حبر أزرق، رجعتَ تصلّح المطبعة القديمة؟») لأن التفاصيل الصغيرة تخلق ألفة فورية.
+### 4. In real games
+- In *A Short Hike*, Claire does not trade stiff greetings with the hikers. Each meeting opens on a specific funny situation (a stolen umbrella, a fear of diving, a beach ball contest), so a few bubbles feel like a full conversation. Adam Robinson-Yu says on [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) that the dialogue became more natural when he wrote it the way he texts his friends.
+- In *VA-11 Hall-A* the bar sessions feel like friends chatting after midnight, but the analysis by [Evan Hill](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) shows that each passing joke builds the city and the fragility of a generation at once.
+- The [GDC Vault — Game Writing 301](<https://gdcvault.com/play/1015167/(301)-Game-Writing>) workshop raises the balance between naturalness and brevity as one of its dialogue questions. Think of good dialogue as pruned realism: the filler goes, the warmth and human rhythm stay.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**  
-  البائع: «مرحباً بك في متجري، كيف حالك اليوم؟» / *"Welcome to my shop, how are you today?"*  
-  الزبون: «أنا بخير شكراً لك، كيف حالك أنت؟ أودّ أن أشتري بعض الشاي.» / *"I am fine thank you, how are you? I would like to buy some tea."*
-- **حيّ ✅ (ذائقة بشرية):**  
-  البائع: «جاي قبل الظهر؟ أكيد المخبز خلّص الفطائر بدري.» / *"Before noon? Bakery must've sold out early."*  
-  الزبون: «لا تفتح الجرح… اعطني أي شاي يمسح طعم الخيبة.» / *"Don't rub it in. Pour whatever tea washes down disappointment."*
+### 5. In production
+In the second editing round (the cut pass), strike at least 20% of the words in every daily scene, starting with the first three and last three lines of each conversation. Add a simple counter to your localization files that flags any line opening with "Hello, how are you" or "Welcome, my friend."
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *A Short Hike*، لا تتبادل **Claire** مع المتنزهين تحيات جامدة؛ كل لقاء يبدأ فوراً بموقف طريف محدد (مظلة مسروقة، خوف من الغوص، مسابقة كرة الشاطئ) فيولد إحساس حديث حيّ ومكثّف خلال فقاعات قليلة. ويقول آدم روبنسون-يو في [PlayStation Blog — Crafting a Tiny Open World](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) إن الحوار صار أكثر طبيعية حين كتبه كما يراسل أصدقاءه.
-- في *VA-11 Hall-A*، تبدو جلسات الحانة كثرثرة أصدقاء متأخرة بعد منتصف الليل، لكن تحليل [Evan Hill](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) يكشف أن كل نكتة عابرة تؤسس لبناء المدينة وهشاشة جيل النفسية في الوقت نفسه.
-- تطرح ورشة [GDC Vault — Game Writing 301](<https://gdcvault.com/play/1015167/(301)-Game-Writing>) موازنة الطبيعية بالإيجاز ضمن مسائل الحوار؛ فالحوار الجيد ليس تسجيلاً صوتياً للشارع، بل "واقعية مشذّبة" تحذف الحشو وتحتفظ فقط بالحرارة والإيقاع البشري.
+### 6. Limits
+Overdo the compression and everyone sounds like a philosopher dropping wisdom in every line. Now and then leave in a light, ordinary sentence about being hungry or tired. It lets the text breathe and stops the writer from showing off.
 
-### 5. تطبيقها في الإنتاج
-أثناء جولة التحرير الثانية (Cut Pass)، اشطب **20% على الأقل** من الكلمات في كل مشهد يومي، وخصوصاً الأسطر الثلاثة الأولى والأخيرة من كل حوار. استخدم أداة عدّ بسيطة في ملفات التوطين تضع علامة تنبيه تلقائية على أي جملة تفتتح بـ «مرحباً، كيف حالك» أو «أهلاً بك يا صديقي».
+### 7. Taste test
+> **Ask:** In the first 3 bubbles of a visit, is there a line you could delete without losing a detail about the character, the mood, or the situation?
+>
+> **Reject if:** the conversation spends two or more bubbles on empty polite greetings before any personal color or concrete situation shows up.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التكثيف المبالغ فيه يجعل الشخصيات تتحدث كفلاسفة يلقون حِكماً في كل سطر؛ دع بين الحين والآخر جملة عادية خفيفة عن الجوع أو التعب تمنح النص تنفساً وتكسر الإحساس بأن الكاتب "يستعرض براعته".
+## 06. Let job and rent shape how people talk
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد في أول 3 فقاعات من الزيارة سطر واحد يمكن حذفه دون أن نخسر تفصيلاً عن الشخصية أو المزاج أو الموقف؟
-> **شرط الرفض:** إذا استغرقت المحادثة فقاعتين أو أكثر في تبادل تحيات مهذبة فارغة قبل أن يظهر أي لون شخصي أو موقف ملموس، فالحوار ميت.
+**Use when:** you are separating the speech of laborers, office staff, artists, and older people.
 
----
+### 1. Human core
+Speech carries traces of your job, your sleep, your neighborhood, and what you fear losing at the end of the month. This social and professional accent (sociolect) gives a café's mixed crowd a history and a class divide. The worn-out employee talks in deadlines and free coffee. The old craftsman judges by weight and quality. The young artist jumps between images.
 
-## 06. صياغة اللكنات الطبقية والمهنية والثقافية (Class & Subculture Sociolect Crafting)
+### 2. In practice
+- Build each character a metaphor bank of 6 to 10 words from their work or surroundings. An accountant says "the numbers don't close." A carpenter says "that idea's warped, it needs planing." A doctor on call talks about night shifts, pulses, and sedation.
+- Separate classes by boldness, brevity, and how they ask. Someone with money or rank assumes the thing is available ("You'll have the aged one, I expect?"). A worker counting coins asks the price sideways before ordering.
+- Show social tension as two vocabularies rubbing together. One guest uses cold corporate terms ("restructuring," "expansion") and the other answers in street-level words ("So they fired half the department.").
 
-### 1. الجوهر البشري
-الناس لا يتكلمون من فراغ؛ لغتك اليومية تحمل آثار وظيفتك، وساعات نومك، والحيّ الذي نشأت فيه، وما تخاف خسارته آخر الشهر. في ألعاب المتاجر والمقاهي التي تجمع أطياف مجتمع كامل فوق طاولة واحدة، صياغة **اللكنة الاجتماعية والمهنية (Sociolect)** هي ما يحوّل الطاقم من نماذج كرتونية إلى عالم حقيقي له تاريخ وتفاوت طبقي. الموظف المنهك يتكلم بلغة المهل النهائية والقهوة المجانية، والحِرفي العجوز يقيس الأشياء بوزنها وجودتها، والفنان الشاب يقفز بين الصور والمجازات الحسية.
+### 3. Dead vs alive
+A courier and an executive order at the same counter.
+- **Dead:** Courier: "My job was very tiring today because the company puts a lot of pressure on us." / Executive: "I also face a lot of pressure in my job today."
+- **Alive:** Courier: "Four floors, no elevator, and I lose a star because the pizza cooled for two minutes. What's the cheapest thing that'll keep me up?" / Executive: "We need a small course correction this quarter, before the board meets. The green tea is loose leaf, yes? Not bags."
 
-### 2. التنفيذ العملي
-- ابنِ لكل شخصية **"بنك استعارات مهني" (Metaphor Bank)** من 6 إلى 10 مفردات مستمدة من عملها أو بيئتها: المحاسِب يقول «الحسبة ما بتقفلش معي»، النجّار يقول «الفكرة فيها اعوجاج لازم ينبَرد»، والطبيبة المناوبة تتكلم بـ«نوبتجية»، «نبض»، و«تخدير».
-- فرّق بين الطبقات في **الجرأة والاختصار وطريقة الطلب**: صاحب المال أو المنصب قد يفترض أن طلبه متاح («أظن عندكم الصنف المعتّق، صحيح؟»)، بينما العامل الذي يحسب قروشه يسأل عن السعر بطرف خفي قبل أن يطلب.
-- اعكس التوتر الاجتماعي في **احتكاك المعجمين** حين يتحدث ضيفان من خلفيتين مختلفتين؛ أحدهما يستخدم مصطلحات شركات باردة («إعادة هيكلة»، «توسّع») فيرد الآخر بلغة الشارع الملموسة («يعني طردوا نصف القسم»).
+### 4. In real games
+- [Class & Games — If These Drinks Could Speak](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee) breaks down how class shows in the work mechanics themselves: Jill's money is at stake in every drink in *VA-11 Hall-A*, while the *Coffee Talk* barista works in comfort.
+- In *Coffee Talk*, the speech of pressured game developers (Myrtle and Aqua) clashes with Gala's composure and Baileys's family stiffness, so class and trade show in the vocabulary. Kris Antoni says in an interview with [Unwinnable](https://unwinnable.com/2020/04/29/cozy-in-the-cafe-kris-antoni-hadiputra-on-developing-coffee-talk/) that they wanted to break the stereotypes of fantasy races.
+- In *Stardew Valley*, Pierre, the merchant anxious about competition and profit, talks nothing like calm, frugal Linus, or like Shane, worn down by his JojaMart shifts.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**  
-  عامل التوصيل: «لقد كان عملي مرهقاً جداً اليوم لأن الشركة تضع علينا ضغوطاً كبيرة.» / *"My job was very tiring today because the company puts big pressures on us."*  
-  المدير التنفيذي: «أنا أيضاً أواجه ضغوطاً كبيرة في عملي اليوم.» / *"I also face big pressures in my job today."*
-- **حيّ ✅ (ذائقة بشرية):**  
-  عامل التوصيل: «أربع طوابق بلا مصعد، والتقييم نزل أربع نجوم عشان البيتزا بردت دقيقتين… صبّ لي أرخص شيء يصحّي.» / *"Four flights, no elevator, docked a star 'cause the box cooled two minutes. Pour whatever's cheapest and loud."*  
-  المدير التنفيذي: «الربع ده محتاج "تصحيح مسار" قبل اجتماع المجلس… عندك شاي أخضر أصلي مش أكياس؟» / *"Q3 needs a 'course correction' before the board call. Loose-leaf green—not bags, right?"*
+### 5. In production
+In each character document, list 5 permitted trade words and two examples of how they complain about tiredness, weather, and money. When localizing into Arabic, give the translator a `register` tag (stiff formal / practical direct / casual artistic / traditional dignified). Without it, every class comes out in neutral newspaper Arabic.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تفكك مقالة [Class & Games — If These Drinks Could Speak](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee) كيف تظهر الطبقة الاجتماعية في آليات العمل نفسها: رهان **Jill** المالي في كل مشروب في *VA-11 Hall-A* مقابل راحة باريستا *Coffee Talk*.
-- في *Coffee Talk*، تتصادم لغة مطوّر ألعاب مضغوط (**Myrtle** و**Aqua**) مع رصانة **Gala** وتكلف **Baileys** العائلي، فتظهر الخلفية الطبقية والمهنية تلقائياً في المفردات. ويقول **Kris Antoni** في حوار [Unwinnable](https://unwinnable.com/2020/04/29/cozy-in-the-cafe-kris-antoni-hadiputra-on-developing-coffee-talk/) إنهم أرادوا كسر الصور النمطية للأعراق الخيالية.
-- في *Stardew Valley*، يختلف خطاب **Pierre** التاجر القلق من المنافسة والربح اختلافاً جذرياً عن خطاب **Linus** الهادئ المتقشف، وعن نبرة **Shane** المنهك من دوام JojaMart.
+### 6. Limits
+A trade term in every sentence is caricature, like a cook who keeps saying "this conversation needs salt!" Use the trade metaphor once or twice per scene. Leave the other lines ordinary, shaped by the rhythm of the class and its view of the world.
 
-### 5. تطبيقها في الإنتاج
-أدرج في وثيقة كل شخصية 5 كلمات مهنية مسموحة ومثالين لكيفية شكواها من التعب والطقس والمال. عند التوطين إلى العربية، زوّد المترجم بوسم `register` (رسمي متكلف / عملي مباشر / فني عفوي / تقليدي وقور) حتى لا تُترجم كل الطبقات بنفس المعجم الصحفي المحايد.
+### 7. Taste test
+> **Ask:** Can the player work out a character's job and financial situation from how they talk in the first 5 lines, without the job being named?
+>
+> **Reject if:** you can move the rich manager's lines into the courier's mouth and not one word or assumption sounds out of place.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تتحول اللكنة المهنية إلى كاريكاتير سمج إذا أقحمت الشخصية مصطلحاً من مهنتها في كل جملة (كأن يقول الطباخ «هذا الحديث ينقصه ملح!» في كل سطر). استخدم الاستعارة المهنية مرة أو مرتين في المشهد فقط، ودع بقية السطور طبيعية محكومة بإيقاع الطبقة وموقفها من العالم.
+## 07. Make reserved characters warm up in four steps
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب استنتاج مهنة الشخصية ووضعها المادي من طريقة كلامها خلال أول 5 أسطر دون أن تذكر اسم وظيفتها صراحة؟
-> **شرط الرفض:** إذا استطعت نقل كلام المدير الثري إلى فم عامل التوصيل دون أن يبدو لفظ واحد أو افتراض واحد غير منطقي، فالصياغة الطبقية ميتة.
+**Use when:** you are building friendship and trust arcs with guarded or dry characters.
 
----
+### 1. Human core
+Copycat cozy sims assume that warm means the whole town smiles at you from the first minute and calls you a dear friend on arrival. Warmth that costs nothing is cheap candy, flavorless after two bites. The kind players remember comes from a guarded, sarcastic, or hurt character who turns you away in week one, then leaves an umbrella at your door in week four without saying much.
 
-## 07. الدفء المكتسب عبر الاحتكاك والجفاء الأولي (Earned Warmth Through Initial Friction)
+### 2. In practice
+- Split a reserved character's relationship into 4 language tiers tied to trust. 0–25%: polite coldness or defensive sarcasm, sentences of 3–5 words. 26–50%: the edge softens and a passing complaint slips out. 51–75%: they volunteer a small question about the protagonist. 76–100%: sparing warmth that shows in actions and stays out of gushing compliments.
+- Give the early coldness a psychological reason: tired of strangers passing through, afraid of attachment, worn down by grinding work. Random rudeness does not count.
+- Do not flip the character 180 degrees at the last tier. A dry person who likes you stays dry. Their sarcasm changes from a shield into disguised affection.
 
-### 1. الجوهر البشري
-أكبر كذبة تقتل ألعاب المحاكاة المقلّدة هي الاعتقاد بأن "لعبة دافئة" تعني أن كل سكان البلدة يبتسمون لك من الدقيقة الأولى ويعتبرونك أعز أصدقائهم فور وصولك. الدفء المجاني بلا جهد يشبه حلوى رخيصة تفقد طعمها بعد قضمتين؛ أما الدفء الذي تنتزعه ببطء من شخصية متحفظة أو ساخرة أو مجروحة ترفضك في الأسبوع الأول، ثم تترك لك مظلة عند الباب في الأسبوع الرابع بلا كلام كثير — فهذا هو الدفء الذي يحفر نفسه في الذاكرة.
+### 3. Dead vs alive
+The player meets the village blacksmith.
+- **Dead:** "Welcome, my wonderful friend! I'm so happy you moved to our lovely village. Here's a warm tip!"
+- **Alive:** Day 2 (trust 0%): "Buying or browsing? Iron's cooling." / Day 28 (trust 80%): "Take the file. No, put your money away. Your last piece was clean. Don't get used to hearing it."
 
-### 2. التنفيذ العملي
-- قسّم علاقة الشخصيات المتحفظة إلى **4 عتبات لغوية ملموسة** مربوطة بمستوى الثقة (0–25% جفاء مهذّب أو سخرية دفاعية وجمل من 3–5 كلمات؛ 26–50% تراجع الحدّة وظهور شكوى عابرة؛ 51–75% مبادرة بسؤال صغير عن البطل؛ 76–100% دفء مقتصد يظهر في الأفعال لا في الغزل المفرط).
-- اجعل الجفاء الأولي **مبرراً نفسياً لا وقاحة عشوائية**: تعب من الغرباء العابرين، خوف من التعلق، أو إرهاق من عمل يطحن الروح.
-- لا تقلب الشخصية 180 درجة فجأة عند بلوغ العتبة الأخيرة؛ الشخصية الجافة تظل جافة الأسلوب حتى حين تحبك، لكن سخريتها تتحول من درع طارد إلى مودة مقنّعة.
+### 4. In real games
+- In *Stardew Valley*, Shane, Haley, and Sebastian start out cold. You hear Shane send you away in the first week and later trust you with his anxiety and his love of blue chickens, so the relationship feels real and earned.
+- In *Spiritfarer*, Astrid and Elena begin with firm boundaries and harsh judgments and do not flatter Stella. That adds weight to their few soft moments before departure.
+- In *VA-11 Hall-A*, Alma, Dorothy, and Stella keep a sarcastic or haughty distance until Jill earns their trust with precise service and silent listening ([Evan Hill](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b)).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** أول لقاء مع الحدّاد في القرية:  
-  «أهلاً بك يا صديقي الرائع! أنا سعيد جداً بقدومك إلى قريتنا الجميلة، تفضل هذه النصيحة الدافئة!»  
-  *"Welcome, my wonderful friend! I'm so happy you moved to our lovely village, here is a warm tip!"*
-- **حيّ ✅ (ذائقة بشرية):**  
-  اليوم 2 (ثقة 0%): «تشتري ولا تتفرج؟ الحديد بيبرد وأنا ما عندي وقت للمجاملات.» / *"Buying or browsing? Iron's cooling and I don't do small talk."*  
-  اليوم 28 (ثقة 80%): «خُذ المبرد ده قبل ما تمشي. لا، بلا فلوس… شغلك الأخير كان نضيف، وده نادر هالأيام.» / *"Take the file before you go. No charge—your last piece was clean work. Rare lately."*
+### 5. In production
+Tie greeting and shopping lines to an `affinity_tier` variable (0 to 3) in the dialogue dictionary. Start 30% of the village in the cold/reserved band, 40% as neutral and practical, and only 30% as warm and welcoming. That spread gives the town a natural range of temperature from the first hour.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Stardew Valley*، يظهر جفاء **Shane** و**Haley** و**Sebastian** في البداية؛ لأنك حين تسمع Shane يطردك أول أسبوع ثم يأتمنك لاحقاً على قلقه وحبه للدجاج الأزرق، تشعر بأن العلاقة حقيقية ومستحقة.
-- في *Spiritfarer*، تبدأ **Astrid** و**Elena** بحدود صارمة وأحكام قاسية لا تجامل Stella؛ فتصنع لحظة لينهما القليلة قبل الرحيل ثقلاً عاطفياً مضاعفاً.
-- في *VA-11 Hall-A*، تبقى **Alma** و**Dorothy** و**Stella** محتفظات بمسافاتهن الساخرة أو المتعالية حتى تثبت Jill بالخدمة الدقيقة والإصغاء الصامت أنها تستحق الثقة ([Evan Hill](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b)).
+### 6. Limits
+If the whole town is hostile and crude from the first minute, the player feels unwanted in their own refuge and closes the game. Always keep one or two warm characters who open the door, against dry ones who make winning over the village a journey.
 
-### 5. تطبيقها في الإنتاج
-اربط حوارات التحية والتسوق بمتغير `affinity_tier` (0 إلى 3) في قاموس الحوارات، مع التأكد من وجود 30% من طاقم القرية يبدأ في شريحة "جفاء/تحفّظ" و40% "محايد عملي" و30% فقط "مرحّب دافئ". هذا التوزيع يمنح البلدة تبايناً حرارياً طبيعياً منذ الساعة الأولى.
+### 7. Taste test
+> **Ask:** Do at least two characters refuse to welcome the player warmly in the first 3 days, and does the rhythm of their speech change gradually after two weeks of concrete actions?
+>
+> **Reject if:** every character treats the player as a close friend from day one, or someone angry turns kind in a single scene with no gradual change.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كان جميع سكان البلدة عدائيين وفجّين منذ الدقيقة الأولى، سيشعر اللاعب أنه غير مرغوب فيه في ملاذه ويغلق اللعبة؛ تحتاج دائماً إلى شخصية واحدة أو اثنتين دافئتين تفتحان الباب، مقابل شخصيات جافة تجعل كسب القرية رحلة حقيقية.
+## 08. Let the worker joke dryly about the rent
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل هناك شخصيتان على الأقل في الطاقم ترفضان الترحيب الحار باللاعب في أول 3 أيام، ثم يتغيّر إيقاع كلامهما معه تدريجياً بعد أسبوعين من الأفعال الملموسة؟
-> **شرط الرفض:** إذا عاملت كل شخصيات البلدة اللاعب كصديق حميم منذ اليوم الأول أو تحوّل الغاضب إلى لطيف فجأة في مشهد واحد بلا تدرّج، فالدفء مصطنع وميت.
+**Use when:** you are writing the voice of a working protagonist and the routine of shifts and rent.
 
----
+### 1. Human core
+Shop sims are about work: getting up early, paying rent, wiping tables, being nice to someone who wants the impossible five minutes before closing. A protagonist who beams through all of it like an ad mascot loses the player. One who makes a tired, dry joke about their back, the power bill, or a ridiculous request becomes a coworker, because most players know what the end of a shift feels like.
 
-## 08. طرافة الإرهاق اليومي والسخرية العمالية الجافة (Dry Working-Class Wit & Fatigue)
+### 2. In practice
+- Aim the sarcasm at circumstances, the system, and daily absurdity (rent, fatigue, silly bureaucracy, crowds). Never use it to insult or be cruel to vulnerable customers.
+- Use deliberate understatement for disasters. When orders pile up or the debt doubles, the protagonist does not cry "Oh no, I'm finished!" They mutter, "Lovely. Another week of instant noodles."
+- Place one dry line at each routine turning point: opening the shop in the morning, counting the take at night, cleaning up after a strange customer.
 
-### 1. الجوهر البشري
-ألعاب المحاكاة وإدارة المتاجر تتحدث في جوهرها عن **العمل**: الاستيقاظ مبكراً، دفع الإيجار، تنظيف الطاولات، ومجاملة زبون يطلب المستحيل قبل الإغلاق بخمس دقائق. حين يكتفي البطل بالابتسام المشرق كدمية إعلانية، ينفصل عنه اللاعب فوراً؛ أما حين يطلق نكتة جافة متعبة عن ألم ظهره أو فاتورة الكهرباء أو سخافة طلبات الناس، ينشأ بينه وبين اللاعب تآلف فوري دافئ لأننا جميعاً نعرف طعم نهاية الدوام.
+### 3. Dead vs alive
+A rent notice arrives before opening.
+- **Dead:** "Oh my goodness! I have so much work today and the rent is so high, but I'm optimistic and I'll do my best!"
+- **Alive:** "The landlord put a heart emoji on the rent reminder. First one I've had all year."
 
-### 2. التنفيذ العملي
-- اجعل السخرية العمالية **موجّهة نحو الظروف والنظام والمفارقة اليومية** (الإيجار، التعب، سخافة البيروقراطية، الزحام) لا نحو إهانة الزبائن الضعفاء أو القسوة عليهم.
-- استخدم **التقليل المقصود من شأن المصائب (Understatement)**: حين يغرق المتجر في طلبات متراكمة أو تتضاعف الديون، لا يصرخ البطل «يا للهول لقد انتهى أمري!»، بل يتمتم بجفاف: «جميل، يبدو أنني سآكل معكرونة سريعة التحضير لأسبوع إضافي».
-- ضع سطر سخرية جافة واحداً في لحظات التحوّل الروتينية (فتح المتجر صباحاً، عدّ الدخل ليلاً، تنظيف فوضى زبون غريب) ليحافظ الإيقاع اليومي على نكهة بشرية حية.
+### 4. In real games
+- In *VA-11 Hall-A*, Jill's comments on her apartment rent, her night shifts, and the nonsense in the Glitch City news give the game a class credibility that is rare. The analysis by [Class & Games](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee) points out that a mistake in an order costs Jill her commission and part of her tips, and that failing to pay the rent can end the game early.
+- In *Dave the Diver*, Dave puts up with Cobra's exploitation and Bancho's strict flights of fancy with short, tired remarks while panting after a dive, which makes him easy to like.
+- In *Recettear*, little Recette tries to pay off her father's huge debt under strict pressure from Tear. The mismatch creates a dry economic comedy that links the stress of bills to the fun of haggling.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**  
-  «يا إلهي! لدي الكثير من العمل اليوم وفاتورة الإيجار مرتفعة جداً، لكنني متفائل وسأبذل قصارى جهدي!»  
-  *"Oh my goodness! I have so much work today and the rent is so high, but I'm optimistic and will try my best!"*
-- **حيّ ✅ (ذائقة بشرية):**  
-  «المالك بعث تذكيراً بالإيجار مع إيموجي قلب. بصراحة، ما أعرف أهرب ولا أرد عليه بقلب مكسور.»  
-  *"Landlord sent a rent reminder with a heart emoji. Can't decide whether to pack a bag or send a broken one back."*
+### 5. In production
+Add a category of short `shift_banter` lines (one line, 14 words at most) shown when the door opens or on the daily income summary. Vary them by net profit (`profit < rent_due` versus `profit > target`). Full voice acting is unnecessary. One dry line beside the rent figure does the work of a page of narration.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *VA-11 Hall-A*، تقف **Jill** كأيقونة للسخرية العمالية الجافة؛ تعليقاتها على إيجار شقتها، ومناوباتها الليلية، وهراء أخبار Glitch City هي ما يمنح اللعبة مصداقية طبقية نادرة. ويبيّن تحليل [Class & Games](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee) أن خطأ Jill في الطلب يكلّفها العمولة وجزءاً من الإكراميات، وأن عجزها عن دفع الإيجار قد ينهي اللعبة مبكراً.
-- في *Dave the Diver*، يتحمل **Dave** استغلال **Cobra** وشطحات **Bancho** الصارمة بتعليقات قصيرة متعبة وهو يلهث بعد الغوص، ما يجعله بطلاً قريباً من القلب فوراً.
-- في *Recettear*، تخلق مفارقة الطفلة **Recette** وهي تحاول دفع دين والدها الضخم تحت ضغط **Tear** الصارم طرافة اقتصادية جافة تربط ضغط الفواتير بمتعة المساومة.
+### 6. Limits
+Constant whining and bleak nihilism turn the shop from a refuge into a place people want to leave. Good working humor has a crooked smile and some gentle stubbornness in it. The protagonist is tired, but still takes care over the customer's cup and secretly loves the craft.
 
-### 5. تطبيقها في الإنتاج
-أضف فئة سطور `shift_banter` قصيرة (سطر واحد لا يتجاوز 14 كلمة) تُعرض في لحظة فتح الباب أو شاشة ملخص الدخل اليومي، تتغير حسب صافي الربح (`profit < rent_due` مقابل `profit > target`). لا تحتاج لصوت تمثيلي كامل؛ سطر ساخر جاف واحد بجانب رقم الإيجار يساوي صفحة كاملة من السرد.
+### 7. Taste test
+> **Ask:** Does the protagonist sometimes comment lightly and dryly on their fatigue, debt, or workload without losing their tenderness toward people?
+>
+> **Reject if:** the protagonist cheers all day with ad-copy enthusiasm ("What a wonderful day to work!") or sinks into gloomy complaint with no humor in it.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التذمّر المتواصل والعدمية السوداوية يحوّلان المتجر من ملاذ دافئ إلى كآبة طاردة. السخرية العمالية الحيّة تحمل **ابتسامة مائلة وصموداً لطيفاً**؛ البطل متعب نعم، لكنه ما زال يعتني بكوب الزبون ويحب حرفته في السر.
+## 09. Write customer orders as stories with a clue
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يعلّق البطل أحياناً بخفة وسخرية جافة على تعبه أو ضغط الديون والعمل دون أن يفقد حنوه تجاه الناس؟
-> **شرط الرفض:** إذا كان البطل يهلل طوال الوقت بحماسة إعلانية مفرطة («يا له من يوم رائع للعمل!») أو يغرق في تذمّر كئيب بلا دعابة، فالصوت ميت.
+**Use when:** you are writing requests for a shop, an alchemy bench, or a café.
 
----
+### 1. Human core
+When a customer walks into a potion shop and says "I want 1 × healing potion," the game becomes a vending machine. It gets interesting when they arrive with a small story, a funny predicament, or an embarrassing secret and leave the remedy to you. The player then feels like a skilled craftsperson who understands people, where matching icons would make them a warehouse clerk.
 
-## 09. طلبات زبائن قصصية وتلميحية لا أوامر آلية (Ambiguous, Story-Rich Customer Requests)
+### 2. In practice
+- Build every request from three quick bricks inside one or two bubbles: the concrete situation (why did they come?), an indirect functional clue (what effect is needed?), and one small constraint or preference (an allergy, a hated taste, a budget, a hurry).
+- Increase ambiguity over the game. Days 1–3: a direct, clear clue with a light color tag (`80%` clarity). Days 4–10: the player must connect two clues. Second half: requests with more than one right answer, each with a different effect on the story.
+- Do not name the final product in at least 70% of requests. Hide the herb or the effect in the description of symptoms or in the story.
 
-### 1. الجوهر البشري
-حين يدخل زبون إلى متجر جرعات أو أعشاب أو قهوة ويقول: «أريد 1 × جرعة شفاء»، يتبخر الخيال التفاعلي في لحظة وتتحول اللعبة إلى آلة صرف آلي مملة. السحر الحقيقي يبدأ حين يدخل الزبون بحكاية صغيرة أو مأزق طريف أو سرّ محرج ويترك لك استنتاج ما يناسبه. عندها يشعر اللاعب أنه **حِرفيّ خبير وصاحب بصيرة** يفهم الناس ويداوي مشاكلهم، لا مجرد عامل مستودع يطابق الأيقونات.
+### 3. Dead vs alive
+Someone bursts into the alchemist's shop.
+- **Dead:** "Hello, alchemist. I need one Level 1 Speed Potion made primarily with Windbloom."
+- **Alive:** "So I'm engaged to the baker's daughter, I forgot dinner with her parents, it's three miles away, and it starts in ten minutes. Anything that would make my legs forget about gravity?"
 
-### 2. التنفيذ العملي
-- صغ كل طلب زبون من **ثلاث لبنات سريعة** داخل فقاعة أو فقاعتين: الموقف القصصي الملموس (لماذا جاء؟)، التلميح الوظيفي غير المباشر (ما الأثر المطلوب؟)، وقيد أو تفضيل شخصي صغير (حساسية، طعم مكروه، ميزانية، أو عجلة).
-- تدرّج في الغموض عبر عمر اللعبة: في الأيام 1–3 أورد تلميحاً مباشراً واضحاً بوسم لوني خفيف (`80%` وضوح)، وفي الأيام 4–10 اطلب ربط تلميحين، وفي النصف الثاني قدّم طلبات تحتمل **أكثر من حلّ صحيح** لكل منها أثر سردي مختلف.
-- تجنّب ذكر اسم المنتج النهائي حرفياً في 70% على الأقل من الطلبات؛ دع اسم العشبة أو الأثر يختبئ داخل وصف الأعراض أو الحكاية.
+### 4. In real games
+- In *Potion Craft*, visitors do not ask for potions by name. They tell funny stories (a rusty lock, a dried-out garden, a fight with an ice monster) that turn the order into a light puzzle tied to the mortar and the map. The analysis by [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) describes Potion Craft as making the craft a space where the player feels something physical.
+- In *Strange Horticulture*, visitors bring suspicious stories and details about smells, leaf shapes, or psychological effects, so the player has to search the encyclopedia and compare by eye before handing over the pot ([Finding the Right Plant](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture)).
+- In *Coffee Talk*, a customer sometimes asks for something that warms the throat without milk, or a drink that reminds them of home, so the dialogue calls on the player's memory and recipes.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**  
-  «مرحباً أيها الخيميائي، أحتاج إلى جرعة سرعة من المستوى الأول ومكونها الرئيسي هو عشبة الريح.»  
-  *"Hello alchemist, I need one Level 1 Speed Potion made primarily with Windbloom."*
-- **حيّ ✅ (ذائقة بشرية):**  
-  «تخيل إنني خطبتُ ابنة الخباز، ونسيت موعد العشاء العائلي، وهو يبعد ثلاثة أميال، ويبدأ بعد عشر دقائق… عندك شيء يجعل رجليّ تنسيان الجاذبية؟»  
-  *"Picture this: engaged to the baker's daughter, forgot family dinner, three miles away, starts in ten. Got anything that makes my legs forget gravity?"*
+### 5. In production
+In the orders table, separate `story_prompt` (the text the player reads) from `validation_rules` (the accepted logical tags, such as `effect == "haste"` or `tags.contains("warm") && !tags.contains("dairy")`). That accepts several creative solutions without breaking code. Add a short reminder in the notebook for players who forget the constraint.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Potion Craft*، لا يطلب الزوار أسماء الجرعات مباشرة، بل يروون قصصاً طريفة (قفل صدئ، حديقة تيبّست، معركة مع وحش جليدي) تحوّل الطلب إلى لغز خفيف ممتع يتصل بحِرفة الهاون والخريطة. ويصف تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) Potion Craft بأنها تجعل الحِرفة مساحة يشعر اللاعب فيها بشيء مادي.
-- في *Strange Horticulture*، يدخل الزوار بقصص مريبة وتفاصيل عن روائح أو أشكال أوراق أو آثار نفسية، فيضطر اللاعب للبحث في الموسوعة والمقارنة البصرية قبل تسليم الأصيص ([Finding the Right Plant](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture)).
-- في *Coffee Talk*، يطلب الزبون أحياناً شيئاً يدفّئ الحلق بلا حليب، أو مشروباً يذكّره بالوطن، فيتقاطع الحوار مع ذاكرة اللاعب ووصفاته.
+### 6. Limits
+Ambiguity with no fair clue in the world or the encyclopedia quickly becomes frustration and a trip to the wiki. Every hinted request must be 100% solvable by logic, using only information available inside the game.
 
-### 5. تطبيقها في الإنتاج
-افصل في جدول الطلبات بين حقل `story_prompt` (النص الأدبي الذي يقرؤه اللاعب) وحقل `validation_rules` (الوسوم المنطقية المقبولة مثل `effect == "haste"` أو `tags.contains("warm") && !tags.contains("dairy")`). هذا يسمح بقبول حلول إبداعية متعددة دون كسر الكود، مع ميزة "إعادة تذكير مختصرة" في دفتر الملاحظات عند نسيان القيد.
+### 7. Taste test
+> **Ask:** Does the customer tell their need as a human story that lets the player deduce the answer, or dictate an item name like a printed receipt?
+>
+> **Reject if:** "I want potion X" or "make me a cup of Y" appears in more than a third of the shop's requests with no story or human clue.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الغموض الذي لا يملك قرينة عادلة في العالم أو في الموسوعة يتحول سريعاً إلى إحباط ومراجعة مواقع الحلول (Wiki). القاعدة الذهبية: يجب أن يكون كل طلب تلميحي قابلاً للحل منطقياً بنسبة 100% باستخدام المعلومات المتاحة للاعب داخل اللعبة وحدها.
+## 10. Leak world history through daily complaints
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يروي الزبون حاجته كحكاية بشرية تجعل اللاعب يستنتج الحل، أم يملي عليه اسم السلعة مثل إيصال مطبوع؟
-> **شرط الرفض:** إذا تكرر نمط «أريد جرعة X» أو «اصنع لي كوب Y» في أكثر من ثلث طلبات المتجر بلا حكاية أو تلميح إنساني، فالطلبات ميتة.
+**Use when:** you are introducing a city's history or economy in the middle of passing conversation.
 
----
+### 1. Human core
+People do not explain a war that happened twenty years ago to each other. They grumble about what it did to the price of flour, or the night train it canceled. A story sim loses its ease the moment a character becomes a talking encyclopedia ("As you know, in 1940 the Great War broke out..."). A passing remark or an old poster lets the player draw the larger map.
 
-## 10. بناء العالم عرضاً بلا خطب تعريفية مملة (Zero-Exposition Organic Worldbuilding)
+### 2. In practice
+- Name an institution only through its effect on daily life. Do not explain the imperial tax system. Have the baker curse the new guild stamp that added two coins to every loaf.
+- Delete "As you know..." and everything like it. If both characters already know the fact, the only reason to say it is to spoon-feed the player.
+- Split each world fact into two small lines on different days: the name in passing today, the personal consequence three days later. The player connects them.
 
-### 1. الجوهر البشري
-الناس في عالمهم الحقيقي لا يشرحون لبعضهم دستور بلدهم أو تاريخ حرب وقعت قبل عشرين عاماً؛ هم يتذمرون من أثرها على سعر الدقيق أو من انقطاع القطار الليلي بسببها. في ألعاب المحاكاة القصصية، القراءة المسترخية تنهار فوراً حين تتحول شخصية إلى موسوعة ناطقة تلقي «كما تعلم، في عام 1940 اندلعت الحرب الكبرى…». بناء العالم الحي يتسلل كرائحة القهوة من المطبخ: جملة عابرة، ملصق قديم، أو شكوى صغيرة تدفع خيال اللاعب ليرسم الخريطة الكبرى بنفسه.
+### 3. Dead vs alive
+A power company controls the district.
+- **Dead:** "As you know, the giant Chrono Corp has controlled our district for ten years and charges high electricity fees, which has closed most of the small shops."
+- **Alive:** "Lights blinked twice in the middle of my roast. That's Chrono putting the rate up again before winter. Keep the candles where you can reach them."
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **«لا تذكر اسم المؤسسة إلا عبر أثرها على اليومي»**: بدل شرح نظام الضرائب الإمبراطوري، اجعل الخباز يسبّ "ختم النقابة الجديد" الذي أضاف قرشين على كل رغيف.
-- امسح نهائياً عبارة **«كما تعلم…» / *"As you know..."*** وكل ما يشبهها من حوارات الشخصيات؛ إذا كانتا تعرفان المعلومة، فلا سبب لقولها إلا إطعام اللاعب بمعلقة.
-- وزّع حقائق العالم على **جملتين صغيرتين متباعدتين عبر أيام مختلفة** (الاسم العابر اليوم، والنتيجة الشخصية بعد ثلاثة أيام) حتى يشعر اللاعب بلذة الربط والاكتشاف بدلاً من تلقي محاضرة.
+### 4. In real games
+- In *VA-11 Hall-A* we learn about corporate tyranny, the White Knights police, and Lilim society from passing phone news and customers' sarcastic remarks over drinks. This is close to what the [GDC Vault — Game Writing 301](<https://gdcvault.com/play/1015167/(301)-Game-Writing>) workshop says about worldbuilding: the game's world defines its characters and its story.
+- In *Coffee Talk* we meet the tensions between elves, orcs, and humans in an alternative Seattle through personal details, such as the objection of Baileys's family to his relationship with Lua, and talk about work at the game studio ([Toge Productions](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b)).
+- In *Strange Horticulture* the map of secret cults and the cursed forest in Undermere comes out through terse postcards, a former shopkeeper's margin notes, and visitors' passing remarks. Rob Donkin of Bad Viking says in [Game Developer — Deep Dive: Strange Horticulture](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture) that the two of them held to the theme at every stage, adding factions that combine sorcery with plants, such as the Sisterhood and Seeds of Redemption.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**  
-  «كما تعلم، فإن شركة كرونو العملاقة تسيطر على حيّنا منذ عشر سنوات وتفرض رسوماً باهظة على الكهرباء مما أدى لإغلاق معظم المتاجر الصغيرة.»  
-  *"As you know, the giant Chrono Corp has controlled our district for ten years and charges high electricity fees, closing most small shops."*
-- **حيّ ✅ (ذائقة بشرية):**  
-  «النور رمش مرتين وأنا بأحمص البن… يبدو إن "كرونو" قرروا يرفعوا التسعيرة ثاني قبل الشتاء. خلي الشمع قريب من إيدك.»  
-  *"Lights flickered twice mid-roast. Guess Chrono's hiking the grid again before winter. Keep the candles handy."*
+### 5. In production
+Add a two-line rule to text review. No single bubble may explain a historical or political fact in more than 18 consecutive words, unless the player explicitly asked through an optional element (a newspaper on the counter, an encyclopedia).
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *VA-11 Hall-A*، نفهم استبداد الشركات والشرطة البيضاء (White Knights) ومجتمع الليليم (Lilim) لا عبر مقدمة سردية، بل من أخبار الهاتف العابرة وتعليقات الزبائن الساخرة وهم يشربون؛ وهو من صميم ما تقوله ورشة [GDC Vault — Game Writing 301](<https://gdcvault.com/play/1015167/(301)-Game-Writing>) عن بناء العالم: عالم اللعبة يعرّف شخصياتها وقصتها.
-- في *Coffee Talk*، نتعرف على التوترات العرقية بين الجان والأورك والبشر في سياتل البديلة عبر تفاصيل شخصية مثل رفض عائلة **Baileys** لعلاقته بـ **Lua** ونقاشات بيئة العمل في استوديو الألعاب ([Toge Productions](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b)).
-- في *Strange Horticulture*، تتكشف خريطة الطوائف السرية والغابة الملعونة في Undermere من خلال بطاقات بريد مقتضبة وهوامش بائع سابق وجمل عابرة من الزوار دون خطبة تعريفية واحدة. ويقول Rob Donkin من Bad Viking في [Game Developer — Deep Dive: Strange Horticulture](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture) إنهما تمسّكا بالثيمة في كل مرحلة، فأضافا فصائل تجمع السحر بالنبات كالـSisterhood وSeeds of Redemption.
+### 6. Limits
+If the player needs the information for a real gameplay decision (say, a law against selling a certain herb at night), do not bury it in a hint they may miss. Make practical rules clear through a concrete situation with a visible effect. Keep passing hints for history and politics.
 
-### 5. تطبيقها في الإنتاج
-أضف "قاعدة السطرين" في مراجعة النصوص: لا يُسمح لأي فقاعة واحدة أن تشرح معلومة تاريخية أو سياسية بأكثر من 18 كلمة متصلة، إلا إذا سأل اللاعب بنفسه عنها صراحةً عبر عنصر اختياري (مثل تصفّح جريدة على المنضدة أو موسوعة اختيارية).
+### 7. Taste test
+> **Ask:** In the first 30 minutes of dialogue, does anyone explain the world's history in a continuous paragraph, or do the facts leak out among daily worries?
+>
+> **Reject if:** any bubble runs past two lines to explain history or a political system that has nothing to do with the customer's immediate problem. Cut it immediately.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت المعلومة ضرورية لاتخاذ قرار لعب حقيقي (مثلاً قانون يمنع بيع عشبة معينة ليلاً)، فلا تُخفِها وراء تلميح غامض قد لا ينتبه له اللاعب؛ اجعل القواعد العملية واضحة عبر موقف ملموس واضح الأثر، واترك التلميح العابر لعمق التاريخ والسياسة.
+## 11. Ban therapy-speak from comfort scenes
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو مررت على أول 30 دقيقة من الحوارات، هل يشرح أحدهم للاعب تاريخ العالم في فقرة متصلة، أم تتسرب الحقائق وسط هموم يومية عابرة؟
-> **شرط الرفض:** أي فقاعة تتجاوز سطرين لشرح تاريخ أو نظام سياسي لا يخص أزمة الزبون الآنية تُعدّ خطبة تعريفية ميتة وتُقطع فوراً.
+**Use when:** you are reviewing scenes of consolation and grief and clearing out preachy phrasing.
 
+### 1. Human core
+The quickest way to spot an AI-written cozy game, or one written with sterile optimism, is that every villager talks like a life coach reading a postcard: "your feelings are valid," "it's okay to take a break." People in pain do not speak in polished clinic terms. They stumble, get jealous, apologize badly, and say untidy things that are honest.
 
-## 11. تجنب لغة العلاج النفسي الاصطناعية (Anti-AI Slop — Eliminating Hollow AI Therapy-Speak)
+### 2. In practice
+- Keep a blacklist in the project that bans self-help phrases and canned therapy translations from ordinary dialogue: "your feelings are valid," "your safe space," "you deserve to be kind to yourself," "healing journey," "I'm deeply grateful for your presence."
+- Replace the comforting speech with an imperfect physical act or a stumbling admission. The character holds out a slice of pie with burnt edges and says, "I don't know what people say at times like this, but you haven't eaten since noon."
+- Let characters sometimes get the comforting wrong, or go quiet because they have no answer. Honest helplessness is warmer than ready-made wisdom.
+- Be twice as careful in Arabic. Literal translations such as «أنا أمسك المساحة لك» (word for word, "I am gripping the space for you") or "it's okay not to be okay" read as foreign and artificial enough to put the player off.
 
-### 1. الجوهر البشري
-الوباء الأكبر الذي يفضح ألعاب المحاكاة المولّدة بالذكاء الاصطناعي — أو المكتوبة بسطحية «التفاؤل المعقّم» — هو أن كل ساكن يتكلم كمدرّب تنمية بشرية يقرأ من بطاقة بريدية: «مشاعرك صالحة تماماً»، «لا بأس أن تأخذ استراحة»، «أنا أقدّر مساحتك الآمنة». البشر الحقيقيون حين يتألمون لا يتحدثون بمصطلحات عيادات نفسية مصقولة؛ بل يتلعثمون، يغارون، يعتذرون بشكل أخرق، ويقولون جملاً غير مرتّبة لكنها تنزف صدقاً.
+### 3. Dead vs alive
+A regular comes in after bad news.
+- **Dead:** "I want you to know your feelings are completely valid, and it's okay not to be okay! Remember to be kind to yourself on your healing journey."
+- **Alive:** "Honestly? I'm terrible at this part. But if you want to sit there for two hours and say nothing while I do the glasses, I won't ask you a single question."
 
-### 2. التنفيذ العملي
-- أنشئ «قائمة حظر سوداء» في ملف المشروع تمنع تماماً عبارات التنمية البشرية والترجمة النفسية المعلّبة في الحوارات العادية (مثل: «مشاعرك صالحة»، «مساحتك الآمنة»، «تستحق أن تكون لطيفاً مع نفسك»، «رحلة الشفاء»، «أشعر بالامتنان العميق لوجودك»).
-- استبدل المواساة الوعظية بـ**فعل مادي ناقص أو اعتراف متعثر**: بدلاً من خطاب دعم مثالي، دع الشخصية تمدّ يدها بقطعة فطيرة محروقة الحواف وتقول «لا أعرف ماذا يقال في هذه المواقف، لكنك لم تأكل منذ الظهر».
-- اسمح للشخصية أحياناً أن تُخطئ في المواساة أو تسكت لأنها لا تملك جواباً؛ فالعجز الصادق أكثر دفئاً بمئة مرة من حكمة جاهزة.
-- في العربية، احذر بشكل مضاعف من ترجمة العبارات الإنجليزية العلاجية حرفياً («أنا أمسك المساحة لك» أو «من المقبول ألا تكون بخير»)، لأنها تبدو في العربية غريبة ومصطنعة حدّ النفور.
+### 4. In real games
+- *Stardew Valley* has no ideal comforting language. Shane's cliff scene and the scenes with Pam and Linus are full of embarrassment and honest confusion, without preaching. That separates it from the imitators players criticized harshly in [Reddit — Critique of Stardew Clones](https://www.reddit.com/r/gaming/comments/10w8ugk/unpopular_opinion_there_are_too_many_stardew/). Eric Barone says in [Cheerful Ghost — Eric Barone](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley) that his own interests and fears, such as existential anxiety and fear of failure, inevitably seeped into the game's dialogue and stories.
+- In *Spiritfarer*, Stella does not lecture the spirits about accepting death. She hugs, cooks, and listens. Its creative director says in [Game Developer — Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that the team wanted the journey to be honest and its spirits to be real people.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - «أريدك أن تعلم أن مشاعرك صالحة تماماً، ومن المقبول جداً ألا تكون بخير اليوم! تذكّر أن تكون لطيفاً مع نفسك في رحلة شفائك.»
-  - *English Dead Parallel:* "I want you to know your feelings are completely valid, and it's okay not to be okay! Remember to give yourself grace on your healing journey."
-- **حيّ ✅ (ذائقة بشرية):**
-  - «بصراحة؟ أنا سيئة جداً في هذا الكلام. لكن لو جلستَ هنا صامتاً ساعتين وأنا أنظّف الكؤوس، لن أسألك سؤالاً واحداً.»
-  - *English Living Parallel:* "Honestly? I'm terrible at pep talks. But if you wanna sit here quiet for two hours while I wipe glasses, I won't ask a single question."
+### 5. In production
+Add a regex linter to the build, or run it before text approval. It catches a list of 25 robotic therapy phrases in Arabic and English and warns the editor to rewrite each one as a concrete behavior or a short, imperfect sentence.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Stardew Valley**، تغيب لغة المواساة المثالية؛ فمشهد *Shane* على الجرف ومشاهد *Pam* و*Linus* مشحونة بالخجل والتشوش البشري الصادق بلا وعظ، وهو ما يميزها بوضوح عن مقلديها الذين انتقدهم اللاعبون بقسوة في [Reddit — Critique of Stardew Clones](https://www.reddit.com/r/gaming/comments/10w8ugk/unpopular_opinion_there_are_too_many_stardew/). ويقول إريك بارون في [Cheerful Ghost — Eric Barone](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley) إن اهتماماته ومخاوفه الشخصية، كالقلق الوجودي والخوف من الفشل، تسرّبت حتماً إلى حوارات اللعبة وقصصها.
-- في **Spiritfarer**، لا تحاضر *Stella* الأرواح حول «تقبّل الموت»؛ بل تكتفي بالعناق والطبخ والإصغاء، حتى تظل الرحلة حقيقية بعيدة عن الوعظ الزائف. ويقول مخرجها الإبداعي في [Game Developer — Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن الفريق أراد للرحلة أن تكون صادقة، وأرواحها أناساً حقيقيين.
+### 6. Limits
+If a character really is a therapist, or a pretentious person hiding anxiety behind self-help books, this language can be deliberate and smart. It works only when the other characters expose the pretense or the shell cracks later.
 
-### 5. تطبيقها في الإنتاج
-أضف فحصاً نصياً آلياً (Regex Linter) في مسار البناء أو قبل اعتماد النص يصطاد تلقائياً قائمة من 25 عبارة «علاج نفسي آلي» بالعربية والإنجليزية ويُظهر تحذيراً للمحرر لإعادة صياغتها في صورة سلوك ملموس أو جملة مقتضبة غير مثالية.
+### 7. Taste test
+> **Ask:** Could this line be printed on a store-bought coffee mug, or produced by one prompt to a chatbot?
+>
+> **Reject if:** the scene contains smooth, ideal comforting with no hesitation and no material detail that belongs to this character. Delete it immediately.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت إحدى الشخصيات *فعلاً* معالِجة نفسية أو شخصية متكلّفة تحاول إخفاء قلقها خلف كتب التنمية البشرية، يصبح استخدام هذه اللغة مقصوداً وذكياً فقط حين تفضح بقية الشخصيات تكلّفها أو حين تتشقق قشرتها لاحقاً.
+## 12. Drop one honest line into the banter
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تبدو هذه الجملة كشيء يمكن طباعته على كوب قهوة تجاري أو توليدُه بطلب واحد لروبوت محادثة؟
-> **شرط الرفض:** إذا تضمّن المشهد مواساة مثالية ملساء خالية من التردد أو الخصوصية المادية للشخصية، فهو «AI Slop» ويُحذف فوراً.
+**Use when:** you are writing a sudden dramatic peak inside a warm conversation.
 
----
+### 1. Human core
+Players laugh out loud and find their eyes wet thirty seconds later because of contrast. If a game is sad from the first minute, they go numb and put their guard up. If they are laughing with someone about a strange sandwich or a silly hat, and that person says one quiet, bare sentence about fear or loss, there is no guard in the way.
 
-## 12. التأرجح المباغت بين المزاح ووخزة الصدق (Banter-to-Gut-Punch Cadence)
+### 2. In practice
+- Build the turning scene as `3:1:1`. Three fast, playful exchanges (5–10 words each) to create closeness, then a short hinge of silence (`1.0–1.5s`) or a hand that stops moving, then one short jab line (6–12 words) in a lowered tone. Right after it, the character hurries back to joking to cover the exposure.
+- Do not announce the jab with sad music. Let the light track keep playing, or fade it after the line lands, never before, so the honesty surprises the player as much as the speaker.
+- Make the jab simpler and shorter than the jokes before it. Rhetoric puts out the shock.
+- In Arabic, use the shift from lively sarcastic sentences to a still, undecorated statement ("Kidding. But really, nobody has called me since my last birthday.").
 
-### 1. الجوهر البشري
-السبب الذي يجعل اللاعب يضحك بصوت عالٍ ثم يجد عينيه تدمعان بعد ثلاثين ثانية هو **التباين الصادم**، لا الجدية الثقيلة المستمرة. إذا كانت نبرة اللعبة حزينة منذ الدقيقة الأولى، تتخدّر حواس اللاعب ويرفع دفاعاته؛ أما حين يضحك مع شخصية خفيفة الظل حول شطيرة غريبة أو قبعة سخيفة، ثم تُلقي تلك الشخصية جملة واحدة هادئة وعارية عن الخوف أو الفقد — تنفذ الجملة مباشرة إلى القلب بلا أي مقاومة.
+### 3. Dead vs alive
+Two friends are closing up the bakery.
+- **Dead:** *(sad violin swells early)* "Listen, my friend, I'm going to stop joking now, because I must share a deeply painful truth I've hidden in my heart for so long..."
+- **Alive:** "One more award and I'm buying a paper crown." / "You'd tax the croissants." / "I'd tax the crumbs." *(hands stop on the tray, 1.2s)* "Mom would have liked the crown more than the shop." / "..." / "Anyway. Where's the cinnamon?"
 
-### 2. التنفيذ العملي
-- ابنِ بنية **«3:1:1»** للمشهد التحوّلي: ثلاث تبادلات مرحة سريعة الإيقاع (جمل من 5–10 كلمات) تؤسس للألفة، ثم **مفصل صمت قصير** (`1.0–1.5s`) أو حركة يدوية متوقفة، ثم **جملة وخزة واحدة** قصيرة (6–12 كلمة) بنبرة خافضة، تليها محاولة سريعة من الشخصية لاستعادة المزاح وتغطية انكشافها.
-- لا تمهّد لوخزة الصدق بموسيقى حزينة مسبقة؛ اترك الموسيقى الخفيفة تعمل أو اخفتها *بعد* سقوط الجملة لا قبلها، حتى يباغت الصدقُ اللاعب كما يباغت المتحدث نفسه.
-- اجعل جملة الوخزة أبسط وأقصر من الجمل المازحة قبلها؛ المبالغة البلاغية تطفئ الصدمة بينما البساطة الجارحة تُضاعفها.
-- في العربية، استثمر التحوّل من جمل ساخرة نشيطة إلى جملة خبرية ساكنة تخلو من الزخرفة («أمزح... لكن فعلاً، لم يتصل بي أحد منذ عيد ميلادي الماضي»).
+### 4. In real games
+- *A Short Hike* spends the trip on cheerful banter with birds, frogs, and shell collectors. At the summit, a short, quietly painful call reveals that Claire was looking for a phone signal to check on her mother's surgery. Adam Robinson-Yu says in [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) that he started writing as joking improvisation and did not expect the writing to carry the game.
+- In *Spiritfarer*, Atul and Stanley go from high spirits about play and food to painfully honest moments about the fear of being forgotten. *VA-11 Hall-A* makes the same quick switch between bawdy sarcasm and weary confession, as [Evan Hill — VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) observes.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - (تبدأ الموسيقى الدرامية مسبقاً): «اسمعني يا صديقي، سأتوقف عن المزاح الآن لأنني أريد أن أشاركك حقيقة مؤلمة للغاية أخفيتها في قلبي طويلاً...»
-  - *English Dead Parallel:* *(Sad violin swells early)* "Listen, my friend, I am going to stop joking now because I must share a deeply painful truth I have hidden in my heart..."
-- **حيّ ✅ (ذائقة بشرية):**
-  - «لو فاز هذا المخبز بجائزة أخرى، سأشتري تاجاً ورقياً وأفرض ضريبة على الكرواسون.»
-  - «...»
-  - «تعرِف ما المضحك؟ أمي كانت ستضحك على التاج أكثر مما فرحت بالمحل. المهم، أين صينية القرفة؟»
-  - *English Living Parallel:* "One more bakery award and I'm buying a paper crown and taxing the croissants." → "..." → "Funny thing is, Mom would've laughed harder at the crown than the shop. Anyway—where's the cinnamon tray?"
+### 5. In production
+Add a `[tone_pivot]` tag to the dialogue tool. It delays the music stem fade until about `400ms` after the jab line appears, and moves the portrait from `smirk` to `avert_eyes` instead of an overdone `crying`.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **A Short Hike**، تقضي الرحلة كلها في مزاح مرح مع طيور وضفادع وجامعي صدف فوق الجزيرة، حتى تصل القمة وتكتشف بهدوء موجع في مكالمة قصيرة أن *Claire* كانت تبحث عن إشارة هاتف لتطمئن على عملية أمها الجراحية. ويقول آدم روبنسون-يو في [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) إنه بدأ الكتابة ارتجالاً مازحاً ولم ينتظر منها أن تحمل اللعبة.
-- في **Spiritfarer**، يمرّ *Atul* و*Stanley* من خفة دم عارمة وحماسة للعب والطعام إلى لحظات صدق موجعة تختصر الخوف من أن يُنسى المرء، وتتقن **VA-11 Hall-A** النقل السريع ذاته بين السخرية الماجنة والاعتراف المرهق كما يرصد [Evan Hill — VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b).
+### 6. Limits
+If "joke, then shock" happens in every third conversation, the player learns the pattern and treats each joke as a cheap emotional trap. Use it only two or three times per character across the whole arc.
 
-### 5. تطبيقها في الإنتاج
-أدرج في أداة الحوار وسم `[tone_pivot]` يؤخّر خفض الطبقة الموسيقية (Music Stem Fade) بنحو `400ms` *بعد* ظهور سطر الوخزة، ويدفع الوجه التعبيري من `smirk` إلى `avert_eyes` بدلاً من `crying` المبالغ فيه.
+### 7. Taste test
+> **Ask:** Did the honest line catch me mid-laugh, or did the character announce their sadness with a speech and weeping music first?
+>
+> **Reject if:** the character spends a whole line saying "let's be serious now, I have a deep wound."
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تكرر «المزاح ثم الصدمة» في كل محادثة ثالثة، سيتعلم اللاعب النمط ويصبح متوجساً من كل نكتة كأنها فخ عاطفي رخيص. استخدم هذه الذائقة مرتين أو ثلاثاً فقط لكل شخصية طوال قوسها الكامل حتى تظل قاطعة وغير متوقعة.
+## 13. Make villagers notice weather and yesterday's events
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل باغتتني جملة الصدق وسط الضحكة، أم أعلنت الشخصية عن حزنها بتمهيد خطابي وموسيقى باكية قبل أن تتكلم؟
-> **شرط الرفض:** إذا استغرقت الشخصية سطراً كاملاً لتقول «دعنا نتكلم بجدية الآن لأن لديّ جرحاً عميقاً»، فالمباغتة ميتة.
+**Use when:** you are building the dynamic dialogue pool tied to world state.
 
----
+### 1. Human core
+A town feels lived in when it remembers. A thunderstorm hits, you open a new section in your shop, you sell an odd dish. Next morning the baker mentions the thunder or asks about the dish they could smell from the street. The player feels that the place sees them, and isolated cutscenes do not give that feeling however many hours of them you make.
 
-## 13. حوارات تفاعلية تستجيب للطقس والموسم وأحداث الأمس (Context-Aware Reactive Dialogue Pools)
+### 2. In practice
+- Build a priority stack of 5 layers, checked before a villager's daily line is chosen: (1) a major event yesterday or today (highest priority), (2) a concrete change in the player's shop or a new achievement, (3) exceptional weather (storm, snow, rain), (4) season, weekday, and the villager's current location, (5) the general daily pool.
+- Give every big event (shop upgrade, festival, crisis, rare dish) 3 to 5 quick comments, spread over the characters closest to it, with a short validity window (`48 in-game hours`). Nobody should congratulate you on something that happened two months ago.
+- Color the reaction with the character's nature. In rain, the gardener is glad for the soil, the carpenter complains about swollen wood, and the café owner enjoys the full tables.
+- In Arabic, use warm cues of time and place to tie the line to the present: "last night's storm," "since the day you opened the east window," "the first cold of autumn."
 
-### 1. الجوهر البشري
-الفرق بين «قرية ديكور» و«بلدة تسكنها فعلاً» هو الذاكرة الجماعية. حين تهطل عاصفة رعدية، أو تفتح قسماً جديداً في متجرك، أو تبيع طبقاً غريباً أمس — ثم يعلّق الخبّاز في الصباح على صوت الرعد أو يسألك عن الطبق الذي شمّ رائحته — يشعر اللاعب برعشة سحرية: **العالم يراني ويتنفس معي**. هذا التفاعل الصغير يخلق وهماً بالحياة لا تضاهيه مئات الساعات من المقاطع السينمائية المعزولة.
+### 3. Dead vs alive
+It is pouring, the day after your shop won the cooking contest.
+- **Dead:** "Hello! The weather can be nice sometimes. I hope your shop is always successful!"
+- **Alive:** "I could smell that broth from the far end of the alley last night. If this mean little cloud hadn't soaked my coat, I'd have been at your door before you unlocked it."
 
-### 2. التنفيذ العملي
-- صمّم نظام أولوية حوارية (Priority Stack) من 5 طبقات تُفحص قبل اختيار جملة الساكن اليومية: (1) حدث رئيسي أمس/اليوم (أولوية قصوى)، (2) تغيّر ملموس في متجر اللاعب أو إنجاز جديد، (3) طقس استثنائي (عاصفة/ثلج/مطر)، (4) الموسم ويوم الأسبوع والموقع الحالي للساكن، (5) الوعاء اليومي العام.
-- أرفق بكل حدث كبير في لعبتك (ترقية المتجر، مهرجان، أزمة، طبق نادر) **3 إلى 5 تعليقات سريعة** موزعة على الشخصيات الأقرب صلة بالحدث، مع نافذة صلاحية قصيرة (`48 ساعة داخل اللعبة`) حتى لا يهنّئك الجار بحدث وقع قبل شهرين.
-- اجعل ردّ الفعل متلوّناً بطبع الشخصية: عند هطول المطر، البستاني يبتهج للتربة، والنجار يشتكي من انتفاخ الخشب، وصاحب المقهى يفرح بازدحام الطاولات.
-- في العربية، استخدم إشارات زمنية ومكانية دافئة («عاصفة البارحة»، «من يوم فتحتَ الشباك الشرقي»، «أول برد في الخريف») لربط الجملة بالحاضر الملموس.
+### 4. In real games
+- In *Stardew Valley*, Pelican Town dialogue changes with the day, the season, rain, marriage, the repair of the community center, and the item in your hand.
+- In *Dave the Diver*, comments from the Bancho Sushi staff and phone messages react to your rare catches, to festival seasons (such as the jellyfish or tuna festival), and to nightly restaurant upgrades. Further reading: [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - (أثناء عاصفة رعدية وبعد يوم من فوز متجرك بمسابقة الطبخ): «أهلاً بك! الطقس جميل أحياناً. أتمنى أن ينجح متجرك دائماً!»
-  - *English Dead Parallel:* "Hello! The weather can be nice sometimes. I hope your shop continues to be successful!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - (اليوم التالي لمسابقة الطبخ وسط مطر غزير): «رائحة مرق البارحة وصلت لآخر الزقاق... لو لم تبلّلني هذه السحابة اللئيمة لوقفتُ بالطابور قبل أن تفتح الباب.»
-  - *English Living Parallel:* "Smelled your broth from the end of the alley last night. If this miserable rain hadn't soaked my coat, I'd have been first at your door."
+### 5. In production
+Build a simple event log (`WorldMemoryLog`) that stores the last 5 player event tags with the day number (`{tag: "won_bakeoff", day: 14}`), and a light JSON rule matrix that picks the highest matching rule (`when: {weather: "rain", recent_tag: "won_bakeoff"}`). This yields hundreds of living moments without a bloated branching tree.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Stardew Valley**، تتبدّل حوارات سكان *Pelican Town* حسب اليوم والموسم والمطر والزواج وإصلاح المركز المجتمعي والغرض الذي تحمله بيدك، مما يمنح البلدة نبضاً حياً متجدداً.
-- في **Dave the Diver**، تتفاعل تعليقات طاقم *Bancho Sushi* ورسائل الهاتف مع صيدك النادر ومواسم المهرجانات (مثل مهرجان قنديل البحر أو التونة) ومع ترقيات المطعم الليلية. للاستزادة: [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver).
+### 6. Limits
+If all ten villagers comment on the same event or storm in similar lines on one day, the system behind them shows. It is enough for 30–40% of the characters to react to a single event, each from a different angle.
 
-### 5. تطبيقها في الإنتاج
-ابنِ سجل أحداث بسيطاً (`WorldMemoryLog`) يخزّن آخر 5 وسوم لأحداث اللاعب مع رقم اليوم (`{tag: "won_bakeoff", day: 14}`)، ومصفوفة قواعد خفيفة في JSON تلتقط أعلى قاعدة مطابقة (`when: {weather: "rain", recent_tag: "won_bakeoff"}`). بهذه البساطة تنتج مئات اللحظات الحيّة دون كتابة شجرة متفرعة متضخمة.
+### 7. Taste test
+> **Ask:** If it rained today, or I upgraded my shop yesterday, does at least one villager notice it in their own way before midday?
+>
+> **Reject if:** villagers keep repeating the same neutral summer lines under a thunderstorm or after a huge event in town.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا علّق *جميع* سكان القرية العشرة على نفس الحدث أو نفس العاصفة بجمل متشابهة في يوم واحد، ينكشف النظام البرمجي خلفهم ويشعر اللاعب بالافتعال. يكفي أن يتفاعل 30–40% من الشخصيات مع الحدث الواحد وبزوايا متباينة.
+## 14. Let customers talk to each other across the counter
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أمطرت السماء اليوم أو طوّرتُ متجري أمس، هل يلتفت ساكن واحد على الأقل لما حدث بطريقته الخاصة قبل أن أصل لمنتصف اليوم؟
-> **شرط الرفض:** إذا استمر السكان في ترديد نفس الجمل المحايدة الصيفية تحت عاصفة رعدية أو بعد حدث ضخم في البلدة، فالبلدة صمّاء وميتة.
+**Use when:** you are writing scenes with more than one guest in the shop or café.
 
----
+### 1. Human core
+When every character speaks only to the player, the player feels like a robot waiter in an interrogation room. A café becomes a third place when two guests trade a joke, an argument, or a confession while you grind beans. You are the witness, and now and then the go-between.
 
-## 14. الأحاديث المتقاطعة بين الزبائن فوق المنضدة (Overheard Cross-Counter Banter)
+### 2. In practice
+- Give 35–45% of café or shop scenes two or three characters who address each other directly. The protagonist steps in every 4–6 lines with a brief comment, or by serving a drink that turns the argument.
+- Design natural chemistry pairs: a hasty optimist with a calm cynic, an anxious mother with an ambitious young man, two old colleagues hiding an unsettled dispute.
+- Direct eyes and movement. As the talk passes between guest A and guest B, turn their portraits toward each other. When both turn to you for a ruling ("You tell him, you own the place!"), the player gets the pleasure of being pulled in.
+- In Arabic, keep fast overlap smooth with terse quick replies (4–9 words), light forms of address, and natural interruptions instead of long alternating speeches.
 
-### 1. الجوهر البشري
-عندما تتحدث كل شخصية في متجرك إلى اللاعب وحده وكأن بقية الغرفة غير موجودين، يشعر اللاعب أنه «نادل روبوتي في غرفة استجواب» لا مضيف في مكان حيّ. السحر الحقيقي لـ«المكان الثالث» (The Third Place) يشتعل عندما يتبادل زبونان جالسان فوق المنضدة مزحة أو خلافاً أو اعترافاً بينما أنت منشغل بطحن البن أو ترتيب الرفوف — فتصبح أنت الشاهد الصامت والوسيط الدافئ بين حيوات تتقاطع في متجرك.
+### 3. Dead vs alive
+Two friends disagree about a risk.
+- **Dead:** A, to the player: "Hello, I am sad because my friend B does not agree with me." / B, to the player, ignoring A: "Hello, I think my friend A is too hasty in her decisions."
+- **Alive:** A, to B: "You're not scared of the risk. You're scared I'll be right." / B, sipping: "If you'd been right once this year, I'd have bought the whole street coffee." / A, turning to the player: "You hear this? Pour him something as bitter as he is."
 
-### 2. التنفيذ العملي
-- اجعل 35–45% من مشاهد المقهى أو المتجر تضم **شخصيتين أو ثلاثاً معاً** يتوجه كلامهم لبعضهم مباشرة، بينما يتدخل البطل كل 4–6 أسطر بتعليق مقتضب أو بتقديم مشروب يغيّر اتجاه السجال.
-- صمّم «أزواج احتكاك طبيعي» (Natural Chemistry Pairs): متفائل متعجل مع ساخر هادئ، أمّ قلقة مع شاب طموح، أو زميلان قديمان يخفيان خلافاً عالقاً؛ فالتباين بينهما يولّد الإيقاع تلقائياً دون تدخلك.
-- وزّع توجيه النظر والحركة داخل المشهد: عندما ينتقل الحديث بين الضيف «أ» والضيف «ب»، اجعل صورتيهما تلتفتان لبعضهما، وعندما يلتفتان إليك للتحكيم (`«قل له أنت يا صاحب المحل!»`) يشعر اللاعب فجأة ببهجة المشاركة.
-- في العربية، حافظ على سلاسة التداخل السريع بأسطر مقتضبة (4–9 كلمات للرد السريع) واستخدام النداء الخفيف والمقاطعة الطبيعية بدل خطب متناوبة طويلة.
+### 4. In real games
+- In *Coffee Talk*, crossing conversations between sarcastic Hyde and calm Gala, and between them and the couple Lua and Baileys, drive the nightly drama while the barista makes drinks and listens. Kris Antoni Hadiputra says in [Unwinnable — Coffee Talk Cast](https://unwinnable.com/2020/04/29/cozy-in-the-cafe-kris-antoni-hadiputra-on-developing-coffee-talk/) that they made drinks the substitute for dialogue choices. The Toge Productions team says in [80.lv — Coffee Talk Sequel Postmortem](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk) that their goal is a third place, a warm corner that gives you a short break whenever you play.
+- In *VA-11 Hall-A*, nights when Alma, Dorothy, and Dana share the counter become a lively exchange of mockery and shifting roles that feels like a real community, as [Evan Hill — VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) observes.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - (الزبون أ يكلّم اللاعب): «أهلاً، أنا حزين لأن صديقي ب لا يوافقني الرأي.»
-  - (الزبون ب يكلّم اللاعب متجاهلاً أ): «أهلاً، وأنا أرى أن صديقي أ متسرع جداً في قراراته.»
-  - *English Dead Parallel:* *(Customer A to Player):* "Hello, I am upset that my friend B disagrees with me." → *(Customer B to Player):* "Hello, I believe A is too hasty."
-- **حيّ ✅ (ذائقة بشرية):**
-  - (أ لب): «أنتَ لا تخاف من المخاطرة، أنتَ فقط تخاف أن تكتشف أنني على حق.»
-  - (ب وهو يرتشف): «لو كنتِ على حق مرة واحدة في السنة الأخيرة، لدفعتُ حساب القهوة للحي كله.»
-  - (أ تلتفت للبطل): «اسمعه... صبّ له شيئاً مرّاً يليق بلسانه.»
-  - *English Living Parallel:* *(A to B):* "You're not afraid of risk—you're afraid I'll be right." → *(B, sipping):* "If you were right once this year, I'd buy the whole street coffee." → *(A, turning to player):* "Hear that? Pour him something as bitter as his tongue."
+### 5. In production
+Add a `target_speaker` field next to `speaker` in the dialogue line structure. Use it to set lighting automatically: the speaker at `100%`, the addressee at `85%`, everyone else at `60%`, with a slight head turn. The player can then follow a fast exchange without reading names.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Coffee Talk**، تقود المحادثات المتقاطعة بين *Hyde* الساخر و*Gala* الهادئ، وبينهما وبين الثنائي *Lua* و*Baileys*، قلب الدراما الليلية؛ بينما يصنع الباريستا المشروبات ويستمع. ويقول Kris Antoni Hadiputra في [Unwinnable — Coffee Talk Cast](https://unwinnable.com/2020/04/29/cozy-in-the-cafe-kris-antoni-hadiputra-on-developing-coffee-talk/) إنهم جعلوا المشروبات بديلاً عن خيارات الحوار. ويقول فريق Toge Productions في [80.lv — Coffee Talk Sequel Postmortem](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk) إن هدفهم «مكان ثالث»: ركن دافئ يمنحك استراحة قصيرة كلما لعبت.
-- في **VA-11 Hall-A**، تتحول الليالي التي تجتمع فيها *Alma* و*Dorothy* و*Dana* فوق نفس المنضدة إلى مهرجان حيوي من السخرية المتبادلة وتبدّل الأدوار، مما يمنح الحانة إحساس مجتمع حقيقي كما يرصد [Evan Hill — VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b).
+### 6. Limits
+More than 3 simultaneous speakers at a narrow counter is noise that is hard to follow while working. Never sideline the player for five full minutes without an interaction or reaction that includes them.
 
-### 5. تطبيقها في الإنتاج
-أضف حقلاً بسيطاً `target_speaker` بجانب `speaker` في هيكل السطر الحواري، بحيث يضبط تلقائياً إضاءة الشخصية المتكلمة (`100%`)، والشخصية المخاطَبة (`85%`)، والبقية (`60%`)، مع التفاتة رأس خفيفة؛ ما يجعل متابعة السجال السريع فورية بصرياً دون قراءة الأسماء كل مرة.
+### 7. Taste test
+> **Ask:** Are the characters aware of each other and free to spar, or does each guest wait silently, as in a doctor's waiting room, to talk to the protagonist alone?
+>
+> **Reject if:** a scene with two characters runs ten bubbles without one of them speaking directly to the other.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-وجود أكثر من 3 متحدثين في وقت واحد فوق منضدة ضيقة يشتت الانتباه ويحوّل المشهد إلى ضجيج يصعب تتبعه أثناء العمل. كما يجب ألّا يُهمَّش اللاعب لخمس دقائق كاملة بلا أي تفاعل أو ردة فعل تُشركه في الجلسة.
+## 15. Break dialogue into bubbles read at a glance
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تشعر الشخصيات بوجود بعضها وتتناوش بالكلام بحرية، أم ينتظر كل ضيف دوره بصمت كأنه في عيادة طبيب ليكلم البطل وحده؟
-> **شرط الرفض:** إذا استمر مشهد يضم شخصيتين لعشر فقاعات دون أن تتوجه إحداهما بالكلام المباشر للأخرى مرة واحدة، فالمكان ميت ومفكك.
+**Use when:** you are splitting text into dialogue boxes and preventing walls of words.
 
----
+### 1. Human core
+Reading in a cozy game is closer to listening than to reading an article. When a box drops five crowded lines and 65 words at once, it feels like homework, and the player starts clicking to skip everything. Split the same thought into three short bubbles that move with the music and the changing face, and it stays light.
 
-## 15. تقطيع الفقاعات لإيقاع قراءة دافئ ومتنفس (Micro-Chunked Cozy Reading Rhythm)
+### 2. In practice
+- Set a hard maximum per dialogue box: 18 to 28 words in Arabic, 22 to 34 words in English. That means two lines in the UI, and never more than 3 except in letters and books.
+- One idea plus one feeling per bubble. If the character moves from a question to a joke, or their expression changes from `neutral` to `shy`, break the bubble there.
+- Vary consecutive lengths like music: a medium bubble (18 words), a quick reply (4 words), a calm remark (12 words). Constant length is hypnotic.
+- In Arabic, do not chain three sentences with «و... و... و...» ("and... and... and...") in one bubble. Arabic allows it grammatically, but short linked blocks with clean stops and periods read far more easily.
 
-### 1. الجوهر البشري
-القراءة في لعبة دافئة ليست قراءة مقالة صحفية؛ إنها **استماع بالعين**. عندما ينفجر صندوق الحوار بخمسة أسطر مكتظة من 65 كلمة دفعة واحدة، تنقبض عين اللاعب، ويشعر فجأة أنه يؤدي واجباً مدرسياً لا يستريح في متجر دافئ، فيبدأ بالنقر السريع لتخطي كل شيء! تقطيع الفكرة نفسها إلى ثلاث فقاعات قصيرة تتنفس مع الموسيقى وتغيّر ملامح الوجه يحوّل القراءة إلى متعة إيقاعية خفيفة لا تُرهق العين أبداً.
+### 3. Dead vs alive
+A neighbor's coffee grinder has broken.
+- **Dead:** one bubble: "This morning I tried to fix the old coffee grinder my grandfather left in the back storeroom but the screw broke in my hand and I had to go to the blacksmith who told me he's busy with the autumn festival and won't be done before next Thursday and that's why I've come to you now."
+- **Alive:** (1, scowling) "Grandpa's grinder died this morning. The screw snapped right in my hand." / (2, sighing) "And the blacksmith? Festival. Till Thursday." / (3, half a smile) "So I'm here to beg a cup off you before I bite someone."
 
-### 2. التنفيذ العملي
-- التزم بحدٍّ أقصى صارم لصندوق الحوار الواحد: **18 إلى 28 كلمة كحد أقصى في العربية** (وسطران فقط في الواجهة، ولا يتجاوز 3 أسطر إلا في الرسائل والكتب)، مقابل **22 إلى 34 كلمة في الإنجليزية**.
-- طبّق قاعدة **«فكرة واحدة + شعور واحد لكل فقاعة»**: إذا انتقلت الشخصية من سؤال إلى مزحة، أو غيّرت تعبير وجهها من `neutral` إلى `shy`، فهذه إشارة حتمية لكسر الفقاعة وفتح فقاعة جديدة.
-- نوّع طول الفقاعات المتتالية كالموسيقى: فقاعة متوسطة (18 كلمة)، ثم ردّ خاطف (4 كلمات)، ثم ملاحظة هادئة (12 كلمة)؛ فالثبات الميكانيكي على نفس الطول يصنع رتابة منوّمة.
-- في العربية، تجنّب وصل ثلاث جمل بـ«و... و... و...» داخل فقاعة واحدة؛ فكّكها بوقفات نظيفة ونقاط، لأن العين العربية تقرأ الكتل القصيرة المترابطة بسلاسة مضاعفة.
+### 4. In real games
+- *A Short Hike* uses very short speech bubbles that float over the characters, so a line is read in one glance without stopping the flow of exploration.
+- *Coffee Talk* splits long conversations into short beats timed with expression changes, pouring coffee, and lo-fi music, which keeps hours of reading comfortable. The Coffee Talk team says in [Game Developer — Cozy Therapeutic Coffee Talk](https://www.gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-) that the game's whole design rests on simplicity and comfort.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - (فقاعة واحدة خانقة): «لقد حاولتُ هذا الصباح أن أصلح طاحونة القهوة القديمة التي تركها جدي في المخزن الخلفي ولكن البرغي انكسر في يدي واضطررتُ للذهاب إلى الحدّاد الذي أخبرني أنه مشغول بمهرجان الخريف ولن ينتهي قبل الخميس القادم ولهذا جئتُ إليك الآن.»
-  - *English Dead Parallel:* *(One giant 50-word wall of text explaining the broken grinder, grandfather's shed, blacksmith's schedule, and autumn festival in one suffocating bubble.)*
-- **حيّ ✅ (ذائقة بشرية):**
-  - (فقاعة 1 — وجه متذمّر): «طاحونة جدي ماتت هذا الصباح. انكسر برغيها في يدي.»
-  - (فقاعة 2 — تنهيدة): «والحدّاد؟ مشغول بمهرجان الخريف حتى الخميس.»
-  - (فقاعة 3 — ابتسامة خفيفة): «فجئتُ أتسول كوباً من عندك قبل أن أعضّ أحداً.»
-  - *English Living Parallel:* *(Bubble 1)* "Grandpa's grinder died this morning. Screw snapped right in my palm." → *(Bubble 2)* "And the blacksmith's booked till Thursday." → *(Bubble 3)* "So I'm begging you for a cup before I bite somebody."
+### 5. In production
+In the writing tool or a CI text validator, set a warning at `140 characters` for an Arabic bubble and `175 characters` for an English one, plus a hard red limit at `180 characters` that blocks automatic merging until the text is split. Long words can reach that limit before the word count does, and then the character limit wins. The box must never use a scrollbar in live dialogue.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **A Short Hike**، تعتمد اللعبة فقاعات كلام قصيرة جداً تطفو بخفة فوق الشخصيات بحيث تُقرأ الجملة بلمحة عين واحدة دون توقيف انسياب الاستكشاف.
-- في **Coffee Talk**، قُسّمت المحادثات الطويلة إلى نبضات قصيرة تتزامن مع تبديل تعبيرات الشخصيات وانسكاب القهوة وموسيقى الـ Lo-Fi حتى تبقى القراءة مريحة وعلاجية لساعات متواصلة. ويقول فريق Coffee Talk في [Game Developer — Cozy Therapeutic Coffee Talk](https://www.gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-) إن تصميم اللعبة كله قائم على البساطة والراحة.
+### 6. Limits
+Splitting everything into two-word bubbles forces 20 clicks for one simple idea and tires the player's fingers. Split for rhythm and for changes of expression, never to inflate the click count.
 
-### 5. تطبيقها في الإنتاج
-اضبط في أداة الكتابة أو سكربت التحقق (CI Text Validator) حداً تنبيهياً عند `140 حرفاً` للفقاعة العربية و`175 حرفاً` للإنجليزية، وحدّاً أحمر صارماً عند `180 حرفاً` يمنع الدمج التلقائي قبل تقسيم النص. تأكد أن الصندوق لا يستخدم شريط تمرير (Scrollbar) أبداً في الحوار الحيّ.
+### 7. Taste test
+> **Ask:** Can I read every bubble in the scene in one comfortable pass, without my eye jumping back?
+>
+> **Reject if:** a bubble exceeds 3 crowded lines, or holds two contradictory ideas under one frozen expression. Split it.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الإفراط في التقطيع إلى فقاعات من كلمتين في كل سطر يجبر اللاعب على النقر 20 مرة لقراءة فكرة بسيطة فيُصاب بتعب الأصابع والضجر. التقطيع لخدمة الإيقاع وتغيير الملامح، لا لتضخيم عدد النقرات.
+## 16. Let nervous characters cut themselves off mid-sentence
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل أستطيع قراءة كل فقاعة في المشهد بـ«نظرة واحدة مريحة» خلال ثانيتين دون أن تتراجع عيني للخلف؟
-> **شرط الرفض:** إذا ظهرت فقاعة تتجاوز 3 أسطر مكتظة أو تضم فكرتين متناقضتين بتعبير وجه واحد جامد، فالفقاعة خانقة ويجب تقطيعها.
+**Use when:** you are showing shyness, guilt, or evasion without having the character say so.
 
----
+### 1. Human core
+Someone who delivers every sentence fluently sounds like a liar or a machine. When a character gets near a sore spot, nearly confesses love, or is ashamed to ask for help, the sentence starts one way, brakes, and swaps in a safer word, or jumps to something trivial. That small break shows what they feel without naming it.
 
-## 16. التردد والمقاطعة الذاتية كدليل صدق نفسي (Stammers, Self-Interruptions & Hedging)
+### 2. In practice
+- Use only three tools (`--` marks the cut in these samples):
+  1. **Mid-line pivot:** "I missed y-- I mean, I missed how quiet it is here."
+  2. **Topic dodge:** "If I hadn't left back then, maybe... what time do you close today, by the way?"
+  3. **Hedging:** "It's no big deal, you know... only a passing thought."
+- Tie the interruption dash to text speed. Raise the speed slightly in the first part, then cut it with a `0.4s` pause before the correction, so the player sees the confusion as it happens.
+- Keep hesitation for sensitive feelings and suitable characters (the shy one, the one who hides feelings, or the blunt one surprised by their own words), at most twice per scene.
+- In Arabic, avoid letter-by-letter stuttering such as «أ-أ-أنا» ("I-I-I"), which reads like a bad anime translation. Hesitate through structure instead, starting with «يعني... لا» ("I mean... no") and going on with "forget it, I was about to say something silly."
 
-### 1. الجوهر البشري
-الناس الذين يقولون كل جملة بطلاقة كاملة كأنهم يقرؤون من شاشة تلفزيونية يبدون كذابين أو آليين. حين تقترب شخصية من جرح حساس، أو تكاد تعترف بحبها، أو تخجل من طلب مساعدة — يتعثر عقلها قبل لسانها: تبدأ الجملة بمسار، ثم تفرمل فجأة (`—`) وتغيّر الكلمة إلى أخرى أكثر أماناً، أو تقفز لموضوع تافه لحماية نفسها. هذه الكسرة الصغيرة في الجملة هي بصمة الصدق النفسي الخالص.
+### 3. Dead vs alive
+A shy neighbor brings the player a gift.
+- **Dead:** "I-I-I'm so sorry, I-I think I'm f-feeling nervous because I'm afraid you'll reject my friendship!"
+- **Alive:** "I got you this tart because I-- look, I bought two by accident and I wasn't going to throw one out. Don't make that face."
 
-### 2. التنفيذ العملي
-- استخدم ثلاث أدوات لغوية دقيقة لا غيرها:
-  1. **الفرملة وتبديل الكلمة (Mid-Line Pivot):** «اشتقتُ لـ— أقصد، افتقدتُ هدوء المكان فقط.»
-  2. **القفز الدفاعي (Topic Dodge):** «لو لم أرحل وقتها لكان... على فكرة، متى تغلق اليوم؟»
-  3. **التخفيف الموارب (Hedging):** «ليس الأمر كبيراً، يعني... مجرد فكرة عابرة.»
-- اربط شرطة المقاطعة (`—`) بسرعة ظهور النص: ارفع السرعة قليلاً في المقطع الأول ثم اقطعها فجأة بوقفة `0.4s` قبل الاستدراك، ليشعر اللاعب بارتباك الفكر لحظة وقوعه.
-- احفظ التردد للمشاعر الحساسة والشخصيات المناسبة فقط (الخجول، الكاتم لمشاعره، أو الصريح حين يُفاجأ بنفسه) بمعدل لا يتجاوز مرتين في المشهد الواحد.
-- في العربية، تجنّب التأتأة الحرفية المصطنعة («أ-أ-أنا أ-أشعر...») فهي تبدو كترجمة أنمي رديئة؛ استبدلها بالتردد التركيبي الطبيعي («يعني... لا، دعك من هذا، كنتُ سأقول شيئاً سخيفاً»).
+### 4. In real games
+- In *Spiritfarer*, Alice's memory starts to fade. She trips over the names of things, corrects herself, then forgets what she was saying. The stumbling itself carries the tragedy, with no cold medical explanation.
+- The [GDC Vault — Game Writing (301)](<https://gdcvault.com/play/1015167/(301)-Game-Writing>) workshop lists naturalness among its dialogue questions. Self-interruption and changing course mid-sentence are strong tools for showing inner conflict in story games without adding length.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - «أ-أ-أنا آسف جداً، أ-أعتقد أنني أ-أشعر بالتوتر لأنني أخاف أن ترفض صداقتي!»
-  - *English Dead Parallel:* "I-I-I'm so sorry, I-I think I'm f-feeling nervous because I'm afraid you'll reject my friendship!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - «جلبتُ لكَ هذه الفطيرة لأنني— حسنٌ، اشتريتُ قطعتين بالخطأ، ولم أرد أن أرمي الثانية. لا تنظر لي هكذا!»
-  - *English Living Parallel:* "I brought you this tart because I— look, I bought two by mistake and hate wasting food. Stop looking at me like that."
+### 5. In production
+Fix one punctuation convention in the project style guide. The long dash (U+2014) marks a sharp, sudden interruption and is displayed at fast text speed with no pause before it. The ellipsis (`...`) marks fading, thinking, and calm hesitation, and comes with a `0.5s` pause. Never mix the two, in Arabic or in English.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Spiritfarer**، حين تبدأ ذاكرة *Alice* بالتلاشي وتتعثر في أسماء الأشياء وتصحّح نفسها ثم تنسى ما كانت تقوله، يصبح التعثر اللغوي نفسه هو قلب المأساة الإنسانية دون أي شرح طبي بارد.
-- وتدرج ورشة [GDC Vault — Game Writing (301)](<https://gdcvault.com/play/1015167/(301)-Game-Writing>) الطبيعية ضمن مسائل الحوار؛ والمقاطعة الذاتية وتغيير المسار وسط الجملة هما من أقوى الأدوات لكشف الصراع الداخلي للشخصية في الألعاب السردية دون إطالة.
+### 6. Limits
+If every character stammers, or an interruption dash appears every two lines, reading becomes choppy and irritating and the interruption loses its shock. The more confident and fluent a character usually is, the harder a single self-interruption hits.
 
-### 5. تطبيقها في الإنتاج
-اعتمد اتفاقية ترقيم موحّدة في دليل أسلوب المشروع: الشرطة الطويلة (`—`) للمقاطعة الفجائية الحادة (تُعرض بسرعة نص سريعة بلا وقفة قبلها)، وثلاث النقاط (`...`) للتلاشي والتفكير والتردد الهادئ (تُرفق بوقفة `0.5s`). لا تخلط بينهما أبداً في النص العربي أو الإنجليزي.
+### 7. Taste test
+> **Ask:** Did the break in the sentence expose what the character is trying to hide, without them stating their nervousness?
+>
+> **Reject if:** an awkward confession scene uses repeated-letter stuttering (`I-I-I`), or cold, fluent speech with no stumble at all.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تلعثمت كل شخصية في اللعبة أو تكررت شرطة المقاطعة في كل سطرين، تصبح القراءة متقطعة ومزعجة وتفقد المقاطعة صدمتها النفسية. كلما كانت الشخصية عادةً واثقة وطليقة اللسان، كانت مقاطعتها لنفسها لمرة واحدة أشد تأثيراً.
+## 17. Give the listening protagonist a voice of their own
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل فضحت الكسرة في الجملة ما تحاول الشخصية إخفاءه دون أن تشرح توترها بلفظ صريح؟
-> **شرط الرفض:** إذا استُخدمت تأتأة حروف متكررة (`أ-أ-أنا`) أو كلام طليق بارد بلا أي تعثر في مشهد اعتراف محرج، فالمشهد مصطنع.
+**Use when:** you are balancing how much the protagonist listens to visitors with keeping them a person.
 
----
+### 1. Human core
+Shop games fall into two traps. A silent protagonist stares at customers like a wall and every scene becomes a one-sided monologue. A chatty one steals the light and lectures the guests. Aim for a live listener: 75% attention, 25% short remarks or a quick private thought that shows a sense of humor and a point of view.
 
-## 17. صوت البطل المستمع دون أن يصبح لوحاً فارغاً (Active-Listener Protagonist Voice)
+### 2. In practice
+- Keep the protagonist's share between 20% and 30% of all lines in a normal scene. Their interjections are short (3–10 words) and act like a paddle, steering the talk or bringing the guest back to earth with a dry joke.
+- Give them a visually distinct internal thought channel (italics, a quieter color, or soft parentheses). It appears once or twice per scene to show what they really noticed, or their silent surprise at a strange request, without embarrassing the customer.
+- Give them two fixed personal details that surface in passing across the game, such as loving cats but forgetting their appointments, or saving money to repair the roof.
+- In Arabic, avoid empty automatic replies («أفهم ذلك», "I understand," or "that's interesting"). Use replies that prove listening ("And you believed him?", "Wait, you left the bag on the train?").
 
-### 1. الجوهر البشري
-في ألعاب الضيافة وإدارة المتجر، يقع المطورون غالباً في أحد فخّين: إما بطل صامت تماماً كحائط يحدّق في الزبائن بجمود (فيبدو المشهد كمونولوج من طرف واحد يخنق الكيمياء)، أو بطل ثرثار يسرق الأضواء من زبائنه ويحاضرهم بلا توقف. التوازن الذهبي هو **«المستمع الحيّ»**: بطل يصغي بنسبة 75%، لكنه حين يعلّق بنسبة 25% — أو يهمس لنفسه بتعليق داخلي خاطف — تشعر فوراً أن له دماً وخفة ظل وموقفاً إنسانياً خاصاً.
+### 3. Dead vs alive
+A customer swears a giant owl chased him.
+- **Dead:** the protagonist answers `[...]`, then `[I see. That is very interesting.]`
+- **Alive:** Customer: "It took my hat, and it looked at me with contempt. Personal contempt." / Thought: *(I'll need stronger coffee before I ask what that looks like on an owl.)* / Aloud: "And the hat? Did you discuss a ransom, or is it hers now?"
 
-### 2. التنفيذ العملي
-- حافظ على نسبة مشاركة البطل بين **20% و30%** من إجمالي أسطر الحوار في المشهد العادي: تدخّلاته قصيرة (3–10 كلمات) تعمل كـ«مجداف» يوجّه دفة الحديث أو يلقي نكتة جافة تعيد الضيف إلى الأرض.
-- امنح البطل **قناة أفكار داخلية مميزة بصرياً** (خط مائل أو لون أهدأ أو بين قوسين لطيفين) تظهر مرة أو مرتين في المشهد لتكشف ملاحظته الحقيقية أو دهشته الصامتة أمام طلب غريب، دون إحراج الزبون.
-- اجعل للبطل تفصيلتين شخصيتين ثابتتين تظهران عرضاً عبر اللعبة (مثلاً: يحب القطط لكنه ينسى مواعيده، أو يدّخر المال لترميم السقف)، فيتحول من «كاميرا» إلى «إنسان».
-- في العربية، تجنّب الردود الآلية الخاوية («أفهم ذلك»، «هذا مثير للاهتمام») واستبدلها بردود إصغاء حيّة («وهل صدّقته فعلاً؟»، «انتظر... تقصد أنك تركت الحقيبة في القطار؟»).
+### 4. In real games
+- In *VA-11 Hall-A*, Jill listens to customers' problems for hours without being a blank page. Her terse sarcasm, the journal in her apartment, and her own regret make each conversation a relationship between two real people, as [Evan Hill — VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) analyzes.
+- In *Dave the Diver*, Dave is a humble, flustered listener to Bancho's ambitions, Duff's madness, and Cobra's plans, and he always drops a short, realistic comment that says what the player is thinking. Its director says in [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) that they shaped everything around Dave, so the player is attached to him and accepts what befalls him as the emergencies of daily life.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - (الزبون يروي قصة مجنونة عن مطاردة مع بومة عملاقة، والبطل يرد): `[...]` ثم `[أفهم ذلك. هذا مثير للاهتمام جداً.]`
-  - *English Dead Parallel:* *(Customer shares wild story about fighting a giant owl. Protagonist replies):* `[...]` / `[I see. That is very interesting.]`
-- **حيّ ✅ (ذائقة بشرية):**
-  - (الزبون): «أقسم لك أنها خطفت قبعتي ونظرت إليّ بازدراء شخصي!»
-  - (البطل — همس داخلي): *(سأحتاج لكوب قهوة أقوى قبل أن أسأل كيف تبدو نظرة الازدراء عند البوم.)*
-  - (البطل — بصوت عالٍ): «والقبعة؟ هل فاوضتها على فدية أم تركتها لها؟»
-  - *English Living Parallel:* *(Internal)* *(Gonna need stronger coffee before I ask what judgment looks like on an owl.)* → *(Aloud)* "So—did you negotiate a ransom for the hat, or is it hers now?"
+### 5. In production
+Add two mandatory lines to the protagonist's voice file that state what they do while listening: how they joke, when they go quiet, what provokes their curiosity. Mark thought bubbles with `style: "internal_thought"`, a lighter background, and a soft sound different from their spoken voice.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **VA-11 Hall-A**، تصغي *Jill* لساعات لمشكلات زبائنها، لكنها ليست صفحة بيضاء أبداً؛ تعليقاتها الساخرة المقتضبة ومذكراتها في شقتها وندمها الشخصي تمنح كل حوار ثقل علاقة بين طرفين حقيقيين، كما يحلل [Evan Hill — VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b).
-- في **Dave the Diver**، يعمل *Dave* كمستمع متواضع ومرتبك أمام طموحات *Bancho* وجنون *Duff* وخطط *Cobra*، لكنه يرمي دائماً تعليقاً واقعياً قصيراً ينطق بما يفكر فيه اللاعب بالضبط، مما يجعله محبوباً فوراً. ويقول مخرجها في [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) إنهم شكّلوا كل شيء حول Dave، فاللاعب متعلق به ويتقبّل ما يطرأ عليه كطوارئ الحياة اليومية.
+### 6. Limits
+A protagonist who comments sarcastically inside their head on every line seems superior and kills the scene's emotional safety. Switch the inner voice off completely in moments of honest pain. Keep it for humor and quiet observation.
 
-### 5. تطبيقها في الإنتاج
-أضف سطرين إلزاميين في ملف «صوت البطل» يحددان ما *يفعله* البطل عند الاستماع (كيف يمزح، متى يسكت، وما الذي يستفز فضوله). وميّز تقنياً نوع الفقاعة `style: "internal_thought"` بخلفية أخف ونغمة صوتية ناعمة مختلفة عن كلامه الجهوري كي يقرأها اللاعب فوراً كمناجاة داخلية.
+### 7. Taste test
+> **Ask:** Can I describe the protagonist in three specific human traits from their short replies, without them stealing the light from their guests?
+>
+> **Reject if:** the protagonist says only `...` or "I understand" through the whole first chapter, or talks more than their customers in every scene.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كان البطل يعلّق بسخرية داخلية على *كل* جملة يقولها الضيف، يبدو متعالياً ومتهكّماً ويقتل الأمان العاطفي للمشهد. اسكت الصوت الداخلي تماماً في لحظات الألم الصادق، واتركه للطرافة أو الملاحظة الهادئة.
+## 18. Use verbal tics rarely, then break them
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل أستطيع وصف شخصية البطل في ثلاث صفات إنسانية محددة بناءً على ردوده القصيرة، دون أن يسرق الأضواء من ضيوفه؟
-> **شرط الرفض:** إذا كان البطل يكتفي بـ`...` أو «أفهم» طوال الفصل الأول، أو يتكلم أكثر من زبائنه في كل مشهد، فصوته مكسور.
+**Use when:** you are giving a character a speech fingerprint that can vary across the story.
 
----
+### 1. Human core
+Lazy writing reduces a character to a cartoon tag at the end of each line ("matey!", "meow!", "as we say at sea!"). The player smiles for ten minutes, and after an hour wants to mute them. A human verbal tic is a small habit of thought that moves with mood. It vanishes in anger, doubles under stress, and tells the player how the person is doing.
 
-## 18. لزمات لفظية دقيقة بلا تحوّل إلى كاريكاتير (Subtle Verbal Tics Without Flanderization)
+### 2. In practice
+- Pick a tic that comes from a mental or rhythmic habit, never one repeated word. Someone always counts things ("There are two reasons..."), gives names to their belongings, or opens with an apology and then corrects themselves.
+- Apply a 15% ceiling. The tic appears in no more than one of every 7 lines the character speaks.
+- Make breaking the tic a dramatic signal. When the cheerful character who always uses sea similes drops them entirely in a sad scene, the player knows it is serious.
+- In Arabic, use natural stylistic habits, such as someone who sometimes closes an opinion with «هذا ما أظنه على الأقل» ("that's what I think, at least") or an old man who twists folk proverbs his own way. Do not glue one slang word to the tail of every line.
 
-### 1. الجوهر البشري
-في الكتابة الكسولة، تُختزل الشخصية في «لازمة كرتونية» تُلصق في نهاية كل جملة (مثل «يا صاحبي!»، أو «مياو!»، أو «كما يقولون في البحار!»). في أول عشر دقائق يبتسم اللاعب، وبعد ساعة يتمنى لو يكتم صوت الشخصية للأبد! أما اللازمة البشرية الحقيقية (Verbal Tic) فهي عادة فكرية دقيقة تتنفس مع المزاج: تختفي حين يغضب، وتتكرر مرتين حين يتوتر، وتصير مرآة لحالته النفسية لا ملصقاً إعلانياً على جبينه.
+### 3. Dead vs alive
+- **Dead:** a sailor cat, in every line: "Ahoy there, meow-matey! Lovely weather today, meow! Got any fish, meow? Thanks a bunch, meow!"
+- **Alive:** an exact customer, on a normal day: "Two things. One, it's a pinch short on salt. Two, I'm not ordering anything else for as long as you make this soup." Later, on a bad night: "I'd give you the list, like I always do. There's only one thing on it. I'm scared."
 
-### 2. التنفيذ العملي
-- اختر لازمة نابعة من **عادة ذهنية أو إيقاعية** لا من كلمة مكررة واحدة: مثلاً شخصية تعدّ الأشياء دائماً («هناك سببان...»)، أو شخصية تعطي أشياءها أسماء، أو شخصية تبدأ بالاعتذار ثم تصحّح نفسها.
-- طبّق قاعدة **«سقف 15%»**: لا تظهر اللازمة في أكثر من سطر واحد من كل 6–8 أسطر للشخصية؛ الندرة المدروسة تجعلها ساحرة ومميزة، والكثرة تحوّلها إلى نكتة مملة.
-- اجعل **كسر اللازمة** إشارة درامية قاطعة: حين تتوقف الشخصية المرحة التي تستخدم التشبيهات البحرية دائماً عن استخدامها تماماً في مشهد حزين، يلتقط اللاعب فوراً أن الأمر خطير فعلاً.
-- في العربية، استثمر العادات الأسلوبية الطبيعية (مثلاً شخص يختم رأيه أحياناً بـ«هذا ما أظنه على الأقل»، أو عجوز يقلب الأمثال الشعبية على طريقته) بدل لصق كلمة عامية واحدة في ذيل كل سطر.
+### 4. In real games
+- In *Spiritfarer*, Gustav judges things on a scale of artistic beauty and order, and Summer talks in metaphors of gardens and harmony. In the broken moments near departure, the language sheds these molds and shows their fragility. Its creative director says in [Game Developer — Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that the team wanted the spirits to seem like real people.
+- The [GDC Vault — Game Writing (301)](<https://gdcvault.com/play/1015167/(301)-Game-Writing>) workshop covers how to turn familiar character types around. Avoiding Flanderization starts with building the voice on how the character thinks, instead of on a memorized slogan repeated mechanically.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - (القط البحار في كل جملة): «مرحباً يا مياو-بحّار! الطقس اليوم رائع مياو! هل عندك سمك مياو؟ شكراً جزيلاً مياو!»
-  - *English Dead Parallel:* "Ahoy there, meow-matey! Lovely weather today, meow! Got any fish, meow? Thanks a bunch, meow!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - (الشخصية الدقيقة في يوم عادي): «المسألة ببساطة نقطتان: أولاً، الملح ناقص قليلاً؛ وثانياً، لن أطلب شيئاً آخر ما دمتَ تُتقن هذا الحساء.»
-  - (في لحظة حزن صادق — اللازمة تنكسر): «كنتُ سأعدّد لك الأسباب كعادتي... لكن الحقيقة أنه لا يوجد إلا سبب واحد، وهو أنني خائف.»
-  - *English Living Parallel:* *(Normal)* "Two things: one, it's a pinch short on salt; two, I'm still ordering it every Tuesday." → *(Crisis — tic breaks)* "I'd list my reasons like I usually do, except... there's only one. I'm scared."
+### 5. In production
+Add a simple counter to script review (`tic_frequency_check`) that verifies no defined tic appears more than once in any 7 consecutive lines of that character. In the arc outline, mark at least one scene where the tic is broken on purpose to signal shock or complete honesty.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Spiritfarer**، يملك *Gustav* عادته الدقيقة في تقييم الأشياء بميزان الجمال الفني والتنظيم، بينما تتكلم *Summer* بمجازات الحدائق والتناغم؛ لكن في لحظات الانكسار القريبة من الرحيل تتعرّى اللغة من هذه القوالب لتكشف هشاشتهما الإنسانية. ويقول مخرجها الإبداعي في [Game Developer — Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن الفريق أراد للأرواح أن تبدو أناساً حقيقيين.
-- وتتناول ورشة [GDC Vault — Game Writing (301)](<https://gdcvault.com/play/1015167/(301)-Game-Writing>) كيف تُقلب الأنماط المألوفة للشخصيات؛ فتجنّب التنميط السطحي (Flanderization) يبدأ ببناء البصمة الصوتية على طريقة تفكير الشخصية لا على «شعار محفوظ» يتكرر ميكانيكياً.
+### 6. Limits
+A tic built on a sound joke or an English pun (like `purr-fect`) collapses in Arabic localization and forces the translator into heavy, contrived constructions. Choose mental and structural habits, which cross languages easily.
 
-### 5. تطبيقها في الإنتاج
-أضف عداداً بسيطاً في مراجعة السكربت (`tic_frequency_check`) يتحقق من أن أي لازمة لفظية محددة لا تظهر أكثر من مرة واحدة كل 200 كلمة لتلك الشخصية، وحدّد في خط القوس الدرامي مشهداً واحداً على الأقل تُكسر فيه اللازمة عمداً للدلالة على الصدمة أو الصدق التام.
+### 7. Taste test
+> **Ask:** Will this tic still be pleasant and expressive after 25 hours of play, and does its sudden absence express a real psychological change?
+>
+> **Reject if:** the same verbal slogan repeats in more than two sentences within one short scene.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت اللازمة مبنية على نكتة صوتية أو تلاعب لغوي إنجليزي (مثل `purr-fect`)، فإنها تنهار عند التوطين إلى العربية وتُجبر المترجم على تركيبات مفتعلة وثقيلة. اختر عادات ذهنية وبنيوية تعبر اللغات برشاقة.
+## 19. Write graceful fallback lines for talked-out characters
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل ستظل هذه اللازمة لطيفة ومعبّرة بعد 25 ساعة لعب، وهل يعبر غيابها فجأة عن تغيّر نفسي حقيقي؟
-> **شرط الرفض:** إذا تكرر نفس الشعار اللفظي في أكثر من جملتين داخل مشهد واحد قصير، فالشخصية تحولت إلى كاريكاتير ميت.
+**Use when:** you are writing the backup lines that play after the day's main conversation is over.
 
----
+### 1. Human core
+In a long sim (15–40 hours), nothing breaks a character faster than telling you they love walking by the river today, tomorrow, and the day after, word for word. Once the player finds the end of the tape, the friend becomes a menu of functions. You do not need a million lines. You need repeat visits that are short, tied to the moment, and closed politely.
 
-## 19. مكافحة التكرار الميت عند نفاد الحوارات الجديدة (Anti-Repetition Loop & Graceful Exhaustion)
+### 2. In practice
+- Separate the first daily conversation (a full line tied to story, relationship, or weather) from later murmurs the same day (4–8 words tied to the place or current activity: "I'm finishing this board before sunset."). The murmur reads as a busy person, never as a failed conversation.
+- Draw each dialogue pool from a shuffle bag, without replacement. No ordinary line repeats before 100% of the pool is used, and the same line never appears on two consecutive days.
+- Write at least 12–18 season/weather lines plus 8 location lines (café, garden, market) for every main villager. Crossing these pools covers dozens of days before repetition shows.
+- Add a light response to 3 clicks in a row within the same minute, such as a small laugh and "Still here, friend. Haven't vanished yet."
 
-### 1. الجوهر البشري
-أسرع ما يكسر السحر في لعبة محاكاة طويلة (15–40 ساعة) هو أن تتحدث إلى صديقك المفضل في القرية اليوم، وغداً، وبعد غد — فيعيد عليك حرفياً نفس الجملة عن «أحب المشي قرب النهر» وكأنه شريط كاسيت عالق! بمجرد أن يكتشف اللاعب «نهاية الشريط»، تموت الشخصية في ذهنه وتتحول من إنسان إلى قائمة وظائف. الحل ليس كتابة مليون سطر، بل **هندسة ذكية للتجدّد والإنهاء اللطيف** تجعل التفاعل المتكرر قصيراً، متلوّناً باللحظة، وغير متصنّع.
+### 3. Dead vs alive
+- **Dead:** days 12, 13, and 14, and twice in one minute: "Hello! I really love fresh bread, and I wish you a wonderful day on the farm!"
+- **Alive:** first talk, by the bakery: "Oven's being stubborn today, but the cardamom covers for me." / Second click, a minute later: "Not now. I turn around, the last tray burns." / Next day, in the square, raining: "Rain like this washes the week off. Did you shut your storeroom windows?"
 
-### 2. التنفيذ العملي
-- فرّق برمجياً وكتابياً بين **«الحوار اليومي الأول»** (جملة دسمة مرتبطة بالقصة أو العلاقة أو الطقس) وبين **«الهمسات اللاحقة في نفس اليوم»** (جملة مقتضبة جداً من 4–8 كلمات مرتبطة بالمكان أو النشاط الحالي: «سأكمل صباغة هذا اللوح قبل الغروب»، فلا تشعر أنها محادثة فاشلة بل إشارة لطيفة إلى انشغال الشخصية).
-- استخدم **نظام السحب دون إرجاع (Shuffle-Bag)** لكل وعاء حواري (Pool) بحيث لا تتكرر أي جملة عادية قبل استهلاك 100% من جمل ذلك الوعاء، مع منع ظهور نفس الجملة في يومين متتاليين أبداً.
-- ابنِ على الأقل **12–18 جملة موسمية/طقسية + 8 جمل مكانية** (حسب وجود الشخصية في المقهى أم الحديقة أم السوق) لكل ساكن رئيسي؛ بتقاطع هذه الأوعية يعيش اللاعب عشرات الأيام دون ملاحظة التكرار.
-- أضف استجابة خفيفة عند النقر المتكرر 3 مرات متتالية في نفس الدقيقة (مثلاً: ضحكة صغيرة «ما زلتُ هنا يا صاحبي، لم أختفِ بعد»)، مما يحوّل الفضول المتكرر إلى نكتة دافئة لا تكراراً آلياً.
+### 4. In real games
+- In *Stardew Valley*, some players complain in the very late stages, when villagers' stock of dialogue runs out. That is a natural limit for a game Eric Barone says in [PC Gamer — Stardew Valley Interview](https://www.pcgamer.com/stardew-valley-interview/) he made alone over four years. Imitators are faulted for repeating themselves early, as in [Reddit — Critique of Stardew Clones](https://www.reddit.com/r/gaming/comments/10w8ugk/unpopular_opinion_there_are_too_many_stardew/).
+- In *A Short Hike*, once a character's dialogue is finished, the closing line becomes a brief comment that fits what they are doing (enjoying the view, getting ready for the race), so the conversation feels properly closed.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - (اليوم 12، 13، 14، وفي نفس الدقيقة مرتين): «مرحباً! أنا أحب الخبز الطازج كثيراً وأتمنى لك يوماً سعيداً في المزرعة!»
-  - *English Dead Parallel:* *(Days 12, 13, 14, and twice in a row)* "Hello! I really love fresh bread and wish you a wonderful day on the farm!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - (الحديث الأول قرب المخبز): «الفرن عنيد اليوم، لكن رائحة الهيل تغطي على كل شيء.»
-  - (نقرة ثانية بعد دقيقة وهي تعمل): «انتظر قليلاً، لو التفتُّ الآن سيحترق آخر صاج.»
-  - (اليوم التالي في الساحة وقت المطر): «مطر كهذا يغسل تعب الأسبوع... هل أغلقتَ نوافذ المخزن؟»
-  - *English Living Parallel:* *(First talk)* "Oven's stubborn today, though the cardamom hides my sins." → *(Re-click while working)* "Give me a sec—look away now and the last tray burns." → *(Next day, raining)* "Rain like this washes the whole week off. Shut your shed windows?"
+### 5. In production
+Give each character a `ShuffleBagDialogue` structure with a `last_played_ids` log and a context filter (`location_id`, `time_of_day`, `weather`, `talked_today_count`). When `talked_today_count >= 1`, switch automatically to the `busy_barks` pool: very short lines tied to the character's current activity in the daily schedule.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Stardew Valley**، يشكو بعض اللاعبين في المراحل المتأخرة جداً حين ينفد مخزون حوارات السكان، وهو حدّ طبيعي في لعبة يقول إريك بارون في [PC Gamer — Stardew Valley Interview](https://www.pcgamer.com/stardew-valley-interview/) إنه صنعها وحده على مدى أربع سنوات؛ بينما يُؤخذ على المقلّدات أن تكرارها يبدأ مبكراً كما في [Reddit — Critique of Stardew Clones](https://www.reddit.com/r/gaming/comments/10w8ugk/unpopular_opinion_there_are_too_many_stardew/).
-- في **A Short Hike**، بعد انتهاء حوار أي شخصية، تتحول الجملة الختامية إلى تعليق مقتضب يطابق وضعها الحالي (تأمل المنظر أو الاستعداد للسباق) فيشعر اللاعب أن المحادثة أُغلقت بأناقة لا بجمود.
+### 6. Limits
+Generating hundreds of empty general lines with AI is worse than the repetition, because the player feels the coldness at once. Ten lines tied to place and activity beat a hundred "varied" ones.
 
-### 5. تطبيقها في الإنتاج
-طبّق بنية `ShuffleBagDialogue` لكل شخصية مع سجل `last_played_ids` وفلتر سياق (`location_id`, `time_of_day`, `weather`, `talked_today_count`). حين تكون `talked_today_count >= 1`، انتقل تلقائياً لوعاء `busy_barks` (جمل قصيرة جداً مرتبطة بنشاط الشخصية الحالي في الجدول اليومي).
+### 7. Taste test
+> **Ask:** If I talk to the same villager three days in a row, or click them twice in one minute, do they answer with awareness of the moment and place, or repeat the same sentence word for word?
+>
+> **Reject if:** the same line repeats word for word on two consecutive days, or on a double click, within the first two weeks of play.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-محاولة حل التكرار عبر توليد مئات الجمل العامة الفارغة بالذكاء الاصطناعي أسوأ من التكرار نفسه، لأن اللاعب يحس فوراً بالبرودة والسطحية. عشر جمل حيّة ومرتبطة بالمكان والنشاط تهزم مئة جملة «متنوعة» بلا روح.
+## 20. Put two checkable clues in every cryptic request
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو كلّمتُ نفس الساكن ثلاثة أيام متتالية أو نقرتُ عليه مرتين في دقيقة واحدة، هل يردّ بوعي باللحظة والمكان أم يكرر الجملة نفسها حرفياً؟
-> **شرط الرفض:** إذا تكررت نفس الجملة حرفياً في يومين متتاليين أو عند النقر المزدوج خلال أول أسبوعين من اللعب، فالنظام مكسور.
+**Use when:** you are writing hinted requests for investigation, herbs, or potions.
 
----
+### 1. Human core
+In a shop with an occult edge (rare plants, potions, antiques), the fun is an eccentric visitor whispering a strange description, then the player opening the encyclopedia and finding the link alone. Say too much and the mystery is gone. Give no logical thread and the player feels cheated.
 
-## 20. لغة الألغاز الغامضة والعادلة في آنٍ واحد (Cryptic-Yet-Fair Occult Phrasing)
+### 2. In practice
+- Give every riddle or cryptic description two sensory clues that can be verified against the encyclopedia's wording or the object's shape, even if the whole sentence is wrapped in mood. For example, a color/shape clue ("it blooms like clotted blood") plus a function/place clue ("and silences the river's whispers").
+- Separate atmosphere (poetry, unease) from the deduction key (the exact word that ties the description to the evidence, with no trickery).
+- Avoid deceptive synonyms. If the encyclopedia calls the leaves "serrated," the visitor must not call them "round like the moon."
+- In Arabic, blend the suggestive rhythm of formal Arabic (فصحى) with a clear sensory trait, as in "a plant that does not love the sun... its leaves curl like sleeping fingers."
 
-### 1. الجوهر البشري
-في ألعاب المتاجر ذات المسحة الغامضة أو السحرية (كبيع النباتات النادرة أو الجرعات أو التحف)، يتذوّق اللاعب لذة خاصة حين يدخل زائر غريب الأطوار يهمس بأوصاف شاعرية غامضة، ثم يفتح اللاعب موسوعته ويكتشف الرابط بنفسه كمحقق هادئ. لكن الشعرة بين «غامض آسر» و«معقّد مستفز» دقيقة جداً: إذا كان الكلام واضحاً أكثر من اللازم مات الغموض، وإذا كان مغلقاً بلا خيط منطقي شعر اللاعب بالغش والانكسار.
+### 3. Dead vs alive
+- **Dead:** either blatant: "I want Crimson Belladonna number 14, because it cures insomnia!" Or unfair: "Bring me the whisper of shadow that weeps when the falcon sleeps behind the seventh cloud..." (nothing in the encyclopedia links this to any plant).
+- **Alive:** "I need the herb the dawn watchmen won't walk past. Petals pale as wax, I'm told, and it stings if you pick it without gloves. Don't ask me who it's for."
 
-### 2. التنفيذ العملي
-- طبّق **«قاعدة الخيطين الموثوقين»**: كل لغز أو وصف غامض يقوله الزائر يجب أن يحتوي على **دليلين حسيين قابلين للتحقق** يطابقان معجم الموسوعة أو شكل الغرض (مثلاً: دليل لوني/شكلي «تُزهر كالدم المجمّد» + دليل وظيفي/مكاني «وتُسكِت وساوس النهر»)، حتى لو كانت الجملة كلها مغلّفة بجو غامض.
-- افصل بوضوح بين **النكهة الأجوائية** (الشاعرية والتوجس) وبين **مفتاح الاستنتاج** (الكلمة الدقيقة التي تربط الوصف بالدليل دون تلاعب خادع).
-- تجنّب «المترادفات الخادعة» التي تكسر العدالة: إن كانت الموسوعة تصف الأوراق بأنها «مُسنّنة»، فلا تصفها في كلام الزائر بـ«مستديرة تشبه القمر» بحجة الشاعرية!
-- في العربية، امزج بين إيقاع الفصحى الإيحائية المرهفة («نبتة لا تحب الشمس... تلتفّ أوراقها كأصابع نائمة») وبين وضوح السمة الحسية حتى يشعر اللاعب بسحر الأجواء وعدالة الحل معاً.
+### 4. In real games
+- In *Strange Horticulture*, suspicious visitors mix a Lovecraftian tone with exact botanical description (leaf shape, smell, effect, or an old local name), which the player matches with a magnifying glass and the encyclopedia. Donkin says in [Game Developer — Finding the Right Plant](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture) that a plant may be identified by its drawing, by a description such as wrinkled leaves, or by its feel and smell. Its publisher describes the mood in [GameDiscoverCo — Inside Strange Horticulture's Design](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures) as strangely comfortable, a rainy-day experience with a great rhythm.
+- In *Potion Craft*, oblique requests with suspicious overtones (from a thief or a mysterious sorcerer) give fair functional hints that lead to specific effects on the alchemy map. The analysis by [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) describes finding recipes on that map as experimentation as much as discovery.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — إما فاضح أو ظالم):**
-  - (فاضح وميت): «أريد نبتة بلادونا القرمزية رقم 14 لأنها تعالج الأرق!»
-  - (غامض وظالم): «هاتِ لي همسة الظل التي تبكي حين ينام الصقر خلف سابع سحابة...» *(بلا أي سمة في الموسوعة تربطها بأي نبتة!)*
-  - *English Dead Parallel:* "Give me Red Belladonna #14" *(zero mystery)* OR "Bring me the sigh of the seventh shadow-falcon" *(unsolvable nonsense)*.
-- **حيّ ✅ (ذائقة بشرية):**
-  - «أحتاج العشبة التي يخشاها حراس الفجر... قيل لي إن بتلاتها شاحبة كالشمع، وتلسع الأصابع إن قُطفت بلا قفاز. لا تسألني لمن سأقدمها.»
-  - *English Living Parallel:* "I need the herb the dawn-watchers avoid. Pale wax petals, stings bare fingers if you're careless. Don't ask who it's for."
+### 5. In production
+Run a blind solve test with a tester who has not read the script. Give them only the visitor's request and the encyclopedia. If they cannot narrow it to 1–2 options within 90 seconds, and the cause is vague wording instead of hard thinking, the phrase is unfair. Strengthen one of the two sensory clues at once.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Strange Horticulture**، يتألق السرد الاستنتاجي لأن كلام الزوار المريبين يمزج نبرة غامضة لوفكرافتية بأوصاف نباتية دقيقة (شكل الورقة، الرائحة، أثرها، أو اسمها المحلي القديم) يطابقها اللاعب بالعدسة المكبرة والموسوعة. ويقول Donkin في [Game Developer — Finding the Right Plant](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture) إن النبتة قد تُعرف برسمها، أو بوصف كـ«أوراق مجعّدة»، أو بملمسها ورائحتها، ويصف ناشرها في [GameDiscoverCo — Inside Strange Horticulture's Design](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures) أجواءها بأنها مريحة على نحو غريب، تجربة يوم ماطر بإيقاع رائع.
-- وفي **Potion Craft**، تمنح الطلبات المواربة ذات الدلالات المريبة (كلصّ أو ساحر غامض) تلميحات وظيفية عادلة تقود اللاعب لتأثيرات محددة على خريطة الكيمياء. ويصف تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) اكتشاف الوصفات على خريطة الكيمياء بأنه تجريب بقدر ما هو اكتشاف.
+### 6. Limits
+If every ordinary customer (the baker, the gardener) becomes a seer talking in riddles, the strange ones lose their presence and the town gets tiring. Ordinary people speak warmly and casually. Only suspicious visitors plant cryptic hints.
 
-### 5. تطبيقها في الإنتاج
-أجرِ «اختبار الحل الأعمى» مع مختبر لم يقرأ السكربت: أعطه نص طلب الزائر والموسوعة فقط. إن فشل في تضييق الاحتمالات إلى 1–2 خيار خلال 90 ثانية بسبب غموض الكلمات لا بسبب صعوبة التفكير، فالعبارة ظالمة ويجب تقوية أحد الخيطين الحسيين فوراً.
+### 7. Taste test
+> **Ask:** After I find the answer, do I say "the clue was in front of me the whole time," or "how was I supposed to guess that?"
+>
+> **Reject if:** an independent tester cannot link the customer's words to the encyclopedia through at least two concrete factors. Revise the riddle.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّل كل زبون عادي (كالخباز أو البستاني) إلى متنبّئ غامض يتكلم بالأحاجي، يفقد الغامضون الحقيقيون هيبتهم وتصبح البلدة متعبة ذهنياً. اجعل التباين واضحاً: الناس العاديون يتكلمون بدفء وعفوية، والزوار المريبون فقط يزرعون الإيحاء الغامض.
+## 21. Let a deadpan hero deflate the dramatic partner
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد أن أكتشف الحل الصحيح، هل أقول «يا للروعة، الدليل كان أمام عيني طوال الوقت!» أم «كيف كان يُفترض بي أن أخمن هذا؟»
-> **شرط الرفض:** إذا عجز مختبر مستقل عن ربط كلام الزبون بالموسوعة بعاملين ملموسين على الأقل، فاللغز غير عادل ويجب تعديله.
+**Use when:** you are writing a comic duo in a shop or restaurant.
 
+### 1. Human core
+Daily routine gets heavy when everyone is equally sane. The laugh that brings players back each night comes from two opposite poles: an obsessed partner who treats a slice of fish or a debt notice as life or death, and an ordinary hero who looks at them through one tired eye and asks a practical question. The hero says what the sane player is thinking, so the joke feels like theirs.
 
----
+### 2. In practice
+- Escalate 3 to 1. Let the exaggerating partner rush through two or three sentences loaded with dramatic terms or theatrical zeal (18–28 words). Then the hero lets the air out with a dry line of only 3 to 7 words.
+- Put `0.35–0.50` seconds of audible and visible silence (an eye blink, a brief drop in the music) between the outburst and the cold reply. The joke lives in that gap.
+- Build the comedy on different priorities, never on stupidity. The partner is madly serious about the obsession. The hero is tired and only wants to pay the rent or rest for five minutes.
+- Give the partner one rare moment mid-game that proves the obsession was justified. It turns a running joke into friendship and professional respect.
 
-## 21. كوميديا التضاد بين البطل المندهش والشريك المبالغ (Deadpan-vs-Exaggerated Comic Foil Dynamics)
+### 3. Dead vs alive
+Dinner rush at a sushi counter.
+- **Dead:** Partner: "Haha! I'm such a crazy chef and I love sushi in the funniest way! Let's cook!" / Hero: "Wow, you are really funny and wild, my friend! That's great!"
+- **Alive:** Partner, with the look of a warrior sharpening a blade: "This tuna did not die for nothing! The honor of the whole kitchen hangs on the thickness of this one slice!" / *(0.4s, one blink)* / Hero: "Great. Table four wants water."
 
-### 1. الجوهر البشري
-في ألعاب المتاجر والمطاعم، يثقل الروتين اليومي سريعاً إذا كانت كل الشخصيات متّزنة وعاقلة بالدرجة نفسها. الضحكة الحقيقية التي تشدّ اللاعب للعودة كل ليلة تولد من **الكيمياء المتعاكسة بين قطبين**: شريك مهووس يرى في شريحة سمك أو فاتورة دين مسألة حياة أو موت، وبطل عادي يحدّق فيه بنصف عين متعبة ويسأل سؤالاً عملياً بسيطاً ينسف كل هذا المسرح في ثلاث كلمات. هذا التضاد يجعل البطل ممثّلاً لصوت اللاعب العاقل داخل عالم مجنون، فيشعر أن النكتة تخصّه شخصياً لا أنها «إيفيه» مفروض عليه.
+### 4. In real games
+- In *Dave the Diver*, Dave (an ordinary, exhausted diver dragged into every mess) plays against Bancho (an austere sushi chef with a strict martial philosophy) and Cobra (an eager, opportunistic hustler). The comic rhythm runs through both day and night.
+- In *Recettear* the clash starts in the first scene. Recette is naive, dreamy, and cheerfully excited about capitalism, while the fairy Tear, a cold and strict accountant, pulls her back to the weekly debt schedule. The analysis by [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) describes Recettear's shop as a place where craft and trade are two halves of one money loop.
 
-### 2. التنفيذ العملي
-- طبّق **نسبة التصعيد 3 إلى 1**: دع الشريك المبالغ يندفع في جملتين أو ثلاث مشحونة بالمصطلحات الدرامية أو الحماسة المسرحية (18–28 كلمة)، ثم اجعل البطل المندهش يفرّغ البالون بجملة جافة مقتضبة من **3 إلى 7 كلمات فقط**.
-- ازرع **وقفة صمت سمعية وبصرية قدرها `0.35–0.50` ثانية** (مع تعبير رمش عين أو صمت موسيقي خاطف) بين اندفاع الشريك وردّ البطل البارد؛ النكتة تعيش داخل هذا الفراغ الصغير لا في كثرة الكلام.
-- ابنِ الكوميديا على **اختلاف الأولويات لا على الغباء**: الشريك ليس أحمق بل جادٌّ بجنون في هوسه، والبطل ليس عبقرياً بل متعب يريد فقط أن يدفع الإيجار أو يستريح خمس دقائق.
-- امنح الشريك المبالغ لحظة نادرة في منتصف اللعبة يثبت فيها أن هوسه كان في محله؛ هذا يحوّل النكتة المتكررة إلى علاقة صداقة ومهنية حقيقية.
+### 5. In production
+In the dialogue file, add an explicit timing tag (`beat_pause: 0.4`) and an expression change (`portrait_anim: deadpan_blink`) before the dry reply. Never place two loud jokes in a row without a calm straight-man anchor line between them, in the JSON or in Godot dialogue nodes.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - الشريك: «هاها! أنا طاهٍ مجنون جداً وأحب السوشي بطريقة مضحكة للغاية! هيا نطبخ!»
-  - البطل: «واو، أنت حقاً مضحك ومجنون يا صديقي! هذا رائع!»
-  - *English Dead Parallel:* Partner: "Haha! I am such a crazy obsessed chef who loves sushi so much! Let's cook!" / Hero: "Wow, you are really funny and wild, my friend!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - الشريك (بنظرة محارب يحدّ سكيناً): «هذه التونة لم تمُتْ عبثاً... شرفُ المطبخ كلّه معلّق على سُمك هذه الشريحة!»
-  - البطل (وهو ينشف عرقه): «ممتاز... بس الزبون على طاولة أربعة يطلب ماءً بارداً منذ عشر دقائق.»
-  - *English Living Parallel:* Partner: "This tuna did not give its life in vain—the soul of the kitchen hangs on this millimeter!" / Hero: "Right. Table four just wants tap water, man."
+### 6. Limits
+If the partner becomes a clown who shouts in every scene, even in a crisis, or the hero becomes an arrogant cynic who mocks everyone, the warmth is gone. Keep a quiet mutual respect under the sarcasm.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Dave the Diver**، يبني الثنائي **Dave** (الغواص العادي المنهك الذي ينجرف رغماً عنه في كل ورطة) مقابل **Bancho** (طاهي السوشي المتقشّف ذي الفلسفة القتالية الصارمة) و**Cobra** (المحتال الانتهازي المتحمس) إيقاعاً كوميدياً لا ينطفئ بين النهار والليل.
-- وفي **Recettear**، ينفجر التضاد منذ المشهد الأول بين تفاؤل **Recette** الساذج الحالم («رأسمالية، هووو!») وبين برودة الجنية **Tear** المحاسِبة القاسية التي تعيدها في كل سطر إلى جدول الدين الأسبوعي. ويصف تحليل [Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) متجر Recettear حيث الحِرفة والتجارة نصفا حلقة مال واحدة.
+### 7. Taste test
+> **Ask:** Does the player smile at the contrast between the two reactions without either character explaining the joke or laughing at it?
+>
+> **Reject if:** the line needs words like "you're really crazy!" or typed-out laughter to signal comedy. Cut the hero's reply in half.
 
-### 5. تطبيقها في الإنتاج
-أضف في ملف الحوار وسماً صريحاً للإيقاع (`beat_pause: 0.4`) وتبديل تعبير الوجه (`portrait_anim: deadpan_blink`) قبل سطر الردّ الجاف، ولا تضع نكتتين صاخبتين متتاليتين دون جملة «مُرتكِز هادئ» (Straight-Man Anchor) تفصل بينهما في الـ JSON أو عقد الحوار في Godot.
+## 22. Play punctuation through the voice blips
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّل الشريك إلى مهرّج يصرخ في كل مشهد حتى وقت الأزمات، أو تحوّل البطل إلى ساخر متعجرف يسخر من الجميع، مات الدفء الإنساني تماماً. حافظ على احترام خفي متبادل تحت سطح السخرية.
+**Use when:** you are syncing punctuation marks with a character's mumbled voice sounds.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يبتسم اللاعب من تباين ردود الفعل بين الشخصيتين دون أن يضطر أيّ منهما إلى شرح النكتة أو الضحك عليها؟
-> **شرط الرفض:** إذا استدعى السطر كلمات مثل «أنت مجنون حقاً!» أو ضحكات نصية مفتعلة لتنبيه اللاعب بأن المشهد كوميدي، فالكوميديا ميتة ويجب تقليص رد البطل إلى النصف.
+### 1. Human core
+Without full voice acting, players hear a character through short hums as the letters appear. If the sound fires blindly like a typewriter, they get a headache in ten minutes and mute it. If punctuation controls pitch, pulse, and pauses, reading starts to sound like someone talking, with sighs and an audible smile.
 
----
+### 2. In practice
+- Give each mark a fixed timing and pitch change in the typewriter engine:
+  - Comma (`,` or Arabic `،`): `120–160ms` pause with a slight pitch drop (`-1` semitone).
+  - Ellipsis `...`: `0.5s` pause in total, about `170ms` per dot, with volume fading gradually (`-3dB`), for hesitation or sadness.
+  - Question mark (`?` or Arabic `؟`): a gentle pitch rise (`+2` to `+3` semitones) on the last two blips.
+  - Exclamation mark `!`: letters appear `20%` faster, with a slightly higher first pulse (`+2` semitones).
+- Never play a blip on every letter, in English or in Arabic (Arabic has quick vowel marks and lengthened vowels). Play one every `2` to `3` spoken letters, or at syllable starts, with slight random variation (`±0.06 pitch`) to avoid a machine-gun effect.
+- Give each character their own range (a warm instrument or a vocal hum), for example `C3–E3` for an old fisherman and `A4–D5` for a curious child, so the player knows who is speaking before looking at the box.
 
-## 22. موسيقية علامات الترقيم مع النغمات الصوتية القصيرة (Voice-Blip Musicality Matched to Punctuation)
+### 3. Dead vs alive
+- **Dead:** one sharp `beep.wav` at a fixed `30ms` on every letter, space, and punctuation mark. "Hello, my friend... do you think the rain will stop today?!" comes out like a flat alarm.
+- **Alive:** "Hold on..." *(three warm, slowing hums that sink at the end)* "Did you hear that?" *(a short hum, rising on "that")* "That's the oven. The pies are done!" *(a quick, bright run)*
 
-### 1. الجوهر البشري
-في ألعاب المحاكاة المستقلة التي تستغني عن التمثيل الصوتي الكامل، لا يقرأ اللاعب بعينيه فقط؛ بل يسمع «روح» الشخصية عبر همهمات قصيرة ونغمات إيقاعية ترافق ظهور الحروف. حين تُطلق النغمة عشوائياً كصوت آلة كاتبة ميكانيكية، يصاب اللاعب بالصداع خلال عشر دقائق ويغلق الصوت. أما حين تُعامل علامات الترقيم كأنها نوتة موسيقية تتحكم في طبقة الصوت وسرعة النبض والوقفات، فتتحول القراءة نفسها إلى حديث دافئ له بحة، وتنهيدة، وابتسامة مسموعة.
+### 4. In real games
+- In *Spiritfarer*, each spirit has its own musical language and warm human hums that shift between joy and sorrow and fit the pauses in the text, which deepens empathy without the cost of full dubbing. Its director describes the music in [Game Developer — Inside Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) as sometimes supporting and sometimes leading.
+- In *A Short Hike* and *Cult of the Lamb*, short tones matched to punctuation (light chirps, mischievous cartoon bleats) bring out each creature's personality at once. Adam Robinson-Yu describes in [PlayStation Blog — A Short Hike](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) music whose instruments change with your location, with strings rising when you fly.
 
-### 2. التنفيذ العملي
-- اربط كل علامة ترقيم بتعديل زمني ونغمي ثابت داخل محرك الكتابة التدريجية (Typewriter):
-  - الفاصلة `،` / `,`: وقفة **`120–160ms`** مع هبوط نغمي خفيف (`-1` نصف درجة).
-  - علامة الحذف `...`: وقفة **`260–340ms`** لكل نقطة مع انخفاض تدريجي في شدة الصوت (`-3dB`) لإيصال التردد أو الحزن.
-  - علامة الاستفهام `؟` / `?`: صعود نغمي لطيف (`+2` إلى `+3` نصف درجة) في آخر نغمتين قبل النهاية.
-  - علامة التعجب `!`: تسريع ظهور الحروف بنسبة **`20%`** مع نبضة بداية أعلى قليلاً (`+2` نصف درجة).
-- في العربية والإنجليزية على حد سواء، **لا تُشغّل نغمة صوتية مع كل حرف منفرد** (خصوصاً في العربية ذات الحركات والمدود السريعة)؛ بل شغّل النغمة كل **`2` إلى `3` أحرف منطوقة** (أو عند بدايات المقاطع) بتفاوت عشوائي طفيف في النبرة (`±0.06 pitch`) لمنع رتابة «الرشاش الآلي».
-- خصّص لكل شخصية نطاقاً ترددياً مستقلاً (آلة موسيقية دافئة أو همهمة صوتية): مثلاً `C3–E3` لصياد عجوز، و`A4–D5` لطفل فضولي، بحيث يميّز اللاعب صوت الشخصية قبل النظر إلى الصندوق.
+### 5. In production
+In Godot, make an `AudioStreamRandomizer` per character with 4–6 soft hum samples, low-passed (`LowPass ~3.5kHz`). Have the `RichTextLabel` advance function read the currently visible character, apply `PAUSE_MAP = {"،": 0.14, ",": 0.14, ".": 0.28, "؟": 0.30, "?": 0.30, "\u2014": 0.18}` (`\u2014` is the long dash), handle `...` as one unit so its dots do not each take the full-stop pause, and mute blips on spaces and punctuation. Add a clear setting to lower or mute the blips.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نغمة `beep.wav` حادة واحدة تتكرر بسرعة ثابتة كل `30ms` على كل حرف ومسافة وعلامة ترقيم في الجملة:
-  - «أهلاً بك يا صديقي... هل تظن أن المطر سيتوقف اليوم؟!» *(تخرج كصفير جهاز إنذار متواصل بلا نفس ولا علو ولا هبوط!)*
-  - *English Dead Parallel:* Identical piercing 8-bit square beep firing on every single character including spaces and periods at rigid 30ms intervals.
-- **حيّ ✅ (ذائقة بشرية):**
-  - «توقّف لحظة...» *(ثلاث همهمات دافئة متباطئة تهبط طبقتها في النهاية)* «أسمعتَ ذلك؟» *(همهمة قصيرة ترتفع نغمتها عند «ذلك؟»)* «الفرنُ رنّ — الكعك جاهز!» *(اندفاع إيقاعي سريع ومبهج عند الشرطة والتعجب)*.
-  - *English Living Parallel:* "Wait a second..." *(slow, dipping warm marimba blips)* "Did you hear that?" *(crisp upward inflection)* "Timer went off—pies are done!" *(snappy upbeat cadence)*.
+### 6. Limits
+Above `-14 LUFS`, or with sharp high frequencies, a cute sound becomes annoying in long sessions. Punctuation pauses over `0.4s` that the player cannot skip instantly kill the reading flow.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Spiritfarer**، تستخدم كل روح لغة موسيقية وهمهمات بشرية دافئة مميزة تتبدل نغمتها بين البهجة والأسى وتنسجم مع توقفات النص لتعمّق التعاطف دون إغراق الميزانية في دبلجة كاملة. ويصف مخرجها الموسيقى في [Game Developer — Inside Spiritfarer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) بأنها تلعب دوراً مسانداً حيناً وقيادياً حيناً.
-- وفي **A Short Hike** و**Cult of the Lamb**، تحوّل النغمات القصيرة المتوافقة مع علامات الترقيم (الزقزقة الخفيفة أو الثغاء الكرتوني المشاغب) الحوارات القصيرة إلى طاقة سمعية مبهجة تبرز شخصية كل كائن فوراً. ويصف آدم روبنسون-يو في [PlayStation Blog — A Short Hike](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) موسيقى تتبدل آلاتها حسب موقعك، فتعلو الأوتار حين تطير.
+### 7. Taste test
+> **Ask:** With my eyes closed during a 10-line scene, can I sense the character's mood, hesitation, and excitement from the blips and pauses alone?
+>
+> **Reject if:** the blips sound like evenly spaced typewriter clicks, or keep ringing through spaces and punctuation. Retune the timing.
 
-### 5. تطبيقها في الإنتاج
-في Godot، أنشئ `AudioStreamRandomizer` يحتوي 4–6 عينات همهمة ناعمة مرشّحة بتردد منخفض (`LowPass ~3.5kHz`) لكل شخصية، واجعل دالة التقدم في `RichTextLabel` تقرأ الحرف الظاهر حالياً وتطبّق جدول الوقفات (`PAUSE_MAP = {"،": 0.14, ",": 0.14, ".": 0.28, "؟": 0.30, "?": 0.30, "—": 0.18}`) وتكتم النغمات على المسافات وعلامات الترقيم، مع خيار إتاحة واضح في الإعدادات لخفض أو كتم نغمات الحوار.
+## 23. Put in letters what characters can't say aloud
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تخطى حجم الصوت `−14 LUFS` أو احتوى ترددات عالية حادة، سيتحول الصوت اللطيف إلى إزعاج جسدي في الجلسات الطويلة. كما أن إطالة وقفات الترقيم فوق `0.4s` دون السماح للاعب بالضغط للتخطي الفوري يقتل انسياب القراءة.
+**Use when:** you are writing daily mail, cards, and paper journals.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أغلقتُ عينيّ أثناء تشغيل مشهد من 10 أسطر، هل أستطيع أن أشعر بمزاج الشخصية وترددها وحماسها من إيقاع النغمات والوقفات وحده؟
-> **شرط الرفض:** إذا بدت النغمات كطقطقة آلة كاتبة متساوية الرتم أو استمرت بالرنين أثناء المسافات وعلامات الترقيم، فالتطبيق ميت ويجب إعادة ضبط التوقيت.
+### 1. Human core
+Some apologies and confessions are too embarrassing to say across the counter. A character can still write them at night on a folded sheet and slip it under the door before dawn. A hesitant postscript or a crossed-out phrase is often where players start to love someone.
 
----
+### 2. In practice
+- Use greeting and signature as a gauge of the relationship. The first letter is formal and cold ("To the respected shop owner, ... Regards, M. Harris"). Later ones loosen ("Hey, neighbor, ... your brother, Marwan"). At the peak, the letter starts with no formal greeting, as if continuing yesterday's talk.
+- Hide the deepest truth in the P.S., a bottom margin note, or a small handwritten retreat. People put the polite reason in the body and what hurts in the last line before folding the envelope.
+- Attach a physical trace to every letter: a soup recipe with an oil stain, a rare seed, an old key, a discount coupon.
+- Keep letters to 55–110 words with two short paragraph breaks, so they read in one breath and never become a lore manuscript.
 
-## 23. حميمية الرسائل والمذكرات لما يعجز عنه الكلام المباشر (Epistolary Intimacy via Letters & Notes)
+### 3. Dead vs alive
+The morning after the blacksmith shouted at the player in the market.
+- **Dead:** "Dear Player, thank you for completing Quest 4. Our friendship is now Level 3. Enclosed are 50 gold coins as a reward. Best wishes, The Blacksmith."
+- **Alive:** "I stopped at your door twice yesterday and went home twice. I don't know how to say sorry for the shouting. Iron does what I tell it. My mouth doesn't. / Take the small hammer. It was my father's, and it's wasted on my shelf while your hands are better than mine. Salem / P.S. If we meet tomorrow, you never read the first line."
 
-### 1. الجوهر البشري
-هناك مشاعر واعتذارات واعترافات تخجل الشخصية من قولها وهي تنظر في عينيك فوق المنضدة، لكنها تجرؤ على كتابتها ليلاً على ورقة مطوية وتدسّها تحت الباب أو في صندوق البريد قبل الفجر. في ألعاب المحاكاة وإدارة المتاجر، يمنح فتح رسالة ورقية في الصباح لحظة سكون دافئة لا يقدر الحوار المباشر على تقليدها، لأن الورقة تحمل أثراً مادياً للمسافة والخجل والنية الصادقة. واللاعب الذي يجد في ذيل الرسالة «ملاحظة أخيرة» مترددة أو عبارة مشطوبة يقع في حب الشخصية بلا مقاومة.
+### 4. In real games
+- In *Stardew Valley* the morning mailbox is the village's emotional pulse. Evelyn's warm letters with cookie recipes, Kent's flustered apology when he sends an old bomb from a storeroom drawer, and the letters from Mom and Dad early in the game give characters a depth that is hard to voice face to face.
+- In *Strange Horticulture*, rain-stained cards, anonymous letters, and newspaper clippings slipped under the shop door every day form the backbone of the deductive story. Further reading: [Game Developer — Deep Dive: Strange Horticulture](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture).
 
-### 2. التنفيذ العملي
-- استخدم **التحيّة والتوقيع كمقياس حيّ لتطور العلاقة**: تبدأ الرسالة الأولى رسمية باردة («إلى صاحب المتجر المحترم، ... مع التحية، م. هاريس»)، ثم تتراخى تدريجياً («أهلاً يا جار، ... أخوك مروان»)، حتى تصل في الذروة إلى الدخول في الموضوع بلا تحية رسمية وكأنكما تكملان حديث الأمس.
-- خبّئ **الحقيقة العاطفية الأعمق في «ملاحظة أخيرة» (P.S. / هامش سفلي)** أو في تراجع صغير مكتوب بيد الشخصية؛ فالبشر يكتبون السبب المهذب في متن الرسالة، ثم يبوحون بما يوجعهم فعلاً في السطر الأخير قبل طيّ الظرف.
-- اربط كل رسالة بـ**غرض ملموس أو أثر مادي**: وصفة حساء عليها بقعة زيت، بذرة نادرة، مفتاح قديم، أو قسيمة خصم؛ الرسالة التي تمنحك قطعة من عالم الشخصية تبقى في الذاكرة أكثر من رسالة نصية جافة.
-- حافظ على **إيجاز الرسالة (55–110 كلمات)** مع فاصلين قصيرين للفقرات حتى تُقرأ بمتعة في نفس واحد دون أن تتحول إلى «مخطوطة لور» مملة.
+### 5. In production
+Give each sender a paper and handwriting template (`letter_theme_id`): coal-smudged cardboard for the blacksmith, a neat floral card for the gardener, a torn notebook page for the worker in a hurry. Add a light envelope sound. Store read letters in a "desk drawer" archive so the player can go back and notice how the signatures change over the seasons.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - «عزيزي اللاعب، شكراً لك على إتمام المهمة رقم 4. لقد أصبحت صداقتنا الآن في المستوى الثالث. مرفق لك 50 قطعة ذهبية كمكافأة. مع أطيب التمنيات، الحدّاد.»
-  - *English Dead Parallel:* "Dear Player, thank you for completing Quest #4. Our friendship is now Level 3. Enclosed are 50 gold coins as a reward. Best regards, The Blacksmith."
-- **حيّ ✅ (ذائقة بشرية):**
-  - «توقّفتُ أمام بابك مرتين أمس ثم تراجعتُ. لم أعرف كيف أعتذر عن صراخي في السوق، فالحديد أسهل في التطويع من لساني. خذ هذه المطرقة الصغيرة؛ كانت لأبي، ولا فائدة لها فوق رفّي ما دامت يداك أبرع من يديّ. — سالم.  
-  *ملاحظة: لو قابلتني غداً، تظاهر أنك لم تقرأ السطر الأول.*»
-  - *English Living Parallel:* "Walked past your door twice last night and lost my nerve. Iron's easier to bend than my own tongue. Take this small hammer—was my dad's, wasted on my shelf. —Sal. *P.S. If we pass tomorrow, pretend you skipped line one.*"
+### 6. Limits
+Five long letters every morning turn an intimate ritual into spam that the player clicks away. Send one or two a day at most, and let most days carry a single notification that has weight.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Stardew Valley**، يتحول صندوق البريد الصباحي إلى نبض القرية العاطفي: رسائل **Evelyn** الدافئة بوصفات الكعك، واعتذار **Kent** المرتبك حين يرسل قنبلة قديمة من درج مخزنه، ورسائل الأم والأب في بداية اللعبة، تمنح الشخصيات عمقاً إنسانياً يصعب قوله وجهاً لوجه.
-- وفي **Strange Horticulture**، تشكّل البطاقات الملطخة بالمطر، والرسائل المجهولة، وقصاصات الصحف المدسوسة يومياً تحت باب المتجر العمود الفقري للسرد الاستنتاجي دون الحاجة لثرثرة مباشرة. للاستزادة: [Game Developer — Deep Dive: Strange Horticulture](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture).
+### 7. Taste test
+> **Ask:** Does this letter reveal a shy or honest side the character would never show face to face, and would the reader want to keep it?
+>
+> **Reject if:** the letter reads like a dry system notification ("Congratulations, you received...") or repeats word for word what the character said yesterday. Rewrite it.
 
-### 5. تطبيقها في الإنتاج
-أعطِ كل مرسِل «قالب ورق وخط» مميزاً (`letter_theme_id`: ورق مقوّى متّسخ بالفحم للحدّاد، بطاقة مزهرة مرتبة للبستانية، ورقة ممزقة من دفتر للعامل العجلان) مع صوت فتح ظرف خفيف. خزّن الرسائل المقروءة في أرشيف «درج المكتب» ليتمكن اللاعب من الرجوع إليها وملاحظة تغيّر التوقيعات بمرور المواسم.
+## 24. Write jokes that survive translation from draft one
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إغراق صندوق البريد بـ 5 رسائل طويلة كل صباح يحوّل الطقس الحميمي إلى بريد إلكتروني مزعج يتجاهله اللاعب بنقرات سريعة. اكتفِ برسالة إلى رسالتين كحد أقصى في اليوم، واجعل معظم الأيام تحمل إشعاراً واحداً ذا وزن حقيقي.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تكشف هذه الرسالة جانباً خجولاً أو صادقاً لم تكن الشخصية لتقوله وجهاً لوجه، وهل يشعر القارئ برغبة في الاحتفاظ بها لا مسحها؟
-> **شرط الرفض:** إذا بدت الرسالة كإشعار نظام جاف («مبروك، حصلت على...») أو كررت حرفياً ما قالته الشخصية بالأمس، فهي ميتة ويجب إعادة كتابتها.
-
----
+**Use when:** you are writing jokes and preparing context files for localization teams.
 
-## 24. هندسة الدعابة والتورية القابلة للتوطين منذ المسودة (Localization-Ready Idiom & Humor Architecture)
-
-### 1. الجوهر البشري
-الكثير من ألعاب المحاكاة الساحرة باللغة الإنجليزية تموت تماماً عند ترجمتها للعربية أو اليابانية لأن كاتبها بنى نصف نكاتها على جناس صوتي إنجليزي منغلق (مثل تلاعبات الأسماء والطعام). النكتة التي تعبر الحدود الثقافية وتُضحك اللاعب في الرياض والقاهرة وسياتل وطوكيو معاً ليست نكتة «حروف متشابهة»، بل نكتة **موقف بشري وتناقض شخصية ومبالغة حقيقية** — وحين تضطر لاستخدام تورية لغوية محلية، فإنك تصممها منذ المسودة الأولى ومعها «جسر سياق» يمنح فريق التوطين حرية إعادة الخلق (Transcreation) بدل الترجمة الحرفية المشوّهة.
+### 1. Human core
+Many charming English sims die in Arabic or Japanese because half the jokes are closed sound puns on names and food. A joke that works in Riyadh, Cairo, Seattle, and Tokyo comes from a human situation, a contradiction in a character, or honest exaggeration. When you do need a pun, plan it in the first draft and give the localization team enough context and freedom to recreate it (transcreation).
 
-### 2. التنفيذ العملي
-- اجعل **80% على الأقل من الكوميديا مبنية على الموقف أو المفارقة أو السخرية الذاتية** (شخصية تتباهى بتنظيمها بينما تبحث عن نظارتها فوق رأسها)، وقصُر التلاعب اللفظي الصوتي البحت على أقل من 20% من النكات.
-- أرفق في ملف النصوص عموداً إلزامياً باسم `loc_context` لكل سطر يحمل دعابة أو مثلاً شعبياً أو مرجعاً ثقافياً، موضحاً فيه **ثلاث نقاط فقط**: النية الكوميدية، العلاقة بين المتحدثين، وصلاحية الاستبدال الحر (`SAFE_TO_TRANSCREATE: YES`).
-- تجنّب ربط **حل لغز ميكانيكي** بجناس لفظي إنجليزي (مثلاً اسم عشبة يشبه صوتياً كلمة إنجليزية أخرى)؛ فهذا يحكم على كل نسخة مترجمة بالكسر الميكانيكي أو بالحلول الترقيعية القبيحة.
-- امنع بناء الجمل البرمجية بتقطيع متغيرات داخل نكتة (`"You are " + adj + " like a " + noun`) لأن التذكير والتأنيث والجمع في العربية يكسر التوافق النحوي والوزن الكوميدي فوراً؛ اكتب الجملة كاملة كوحدة مستقلة.
+### 2. In practice
+- Base at least 80% of the comedy on situation, irony, or self-mockery (someone brags about being organized while hunting for the glasses on their head). Keep pure sound puns under 20%.
+- Add a mandatory `loc_note` column for every line with a joke, proverb, or cultural reference. It holds three points only: the comic intent, the relationship between the speakers, and permission to replace freely (`SAFE_TO_TRANSCREATE: YES`).
+- Never tie a mechanical puzzle to an English pun, such as an herb whose name sounds like another word. Every translated version ends up broken or badly patched.
+- Do not assemble jokes from variables (`"You are " + adj + " like a " + noun`). Arabic gender and plurals break the grammar and the comic timing at once. Write the whole sentence as one unit.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — تورية إنجليزية منغلقة تترجم بكارثة):**
-  - الإنجليزية: *"Don't worry, I'm a latte fun—espresso yourself!"*
-  - الترجمة الحرفية الميتة: «لا تقلق، أنا لاتيه ممتع — إسبريسو عن نفسك!» *(غير مفهومة تماماً وتقتل المشهد!)*
-- **حيّ ✅ (ذائقة بشرية — دعابة موقف قابلة لإعادة الخلق الحر):**
-  - الإنجليزية: *"Relax, I'm charming once the caffeine hits. Before that? Legal liability."*
-  - التوطين العربي الحيّ (بإعادة خلق الروح لا الحروف): «لا تحكم عليّ الآن؛ أصير لطيفاً بعد أول رشفة. أما قبل القهوة؟ فالتعامل معي على مسؤوليتك الشخصية.»
-  - *(وإن كان المشهد يتطلب تورية عربية مرحة حول القهوة)*: «يومي كان مُرّاً بما يكفي، فإياك أن تزيد المرارة في الفنجان!»
+### 3. Dead vs alive
+A barista before the first coffee of the day.
+- **Dead:** English: "Don't worry, I'm a latte fun. Espresso yourself!" Literal Arabic: «لا تقلق، أنا لاتيه ممتع. إسبريسو عن نفسك!» ("Don't worry, I am an enjoyable latte. Espresso about yourself!") Neither pun exists in Arabic.
+- **Alive:** English: "Relax, I'm charming once the caffeine hits. Before that? Legal liability." Recreated Arabic: «لا تحكم عليّ الآن؛ أصير لطيفاً بعد أول رشفة. أما قبل القهوة؟ فالتعامل معي على مسؤوليتك الشخصية.» ("Don't judge me yet, I turn nice after the first sip. Before coffee? Deal with me at your own risk.") If the scene needs an Arabic pun: «يومي كان مُرّاً بما يكفي، فإياك أن تزيد المرارة في الفنجان!» ("My day was bitter enough, don't you dare add more to the cup!")
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **VA-11 Hall-A** و**Coffee Talk**، تعتمد معظم اللحظات الطريفة على سخرية العمل اليومي، ومفارقات الزبائن الغريبين، والتنكيت على الإيجار والأرق، وحفظ هذه الروح في لغات أخرى يقتضي صون نبرة الشخصيات وتكييف الفكاهة، كما في دليلي [1StopTranslations — Dialogue Localisation](https://www.1stoptranslations.com/video-games/dialogue-narrative-localisation/) و[Keywords Studios — Game Localization Guide](https://www.keywordsstudios.com/en/about-us/news-events/news/a-step-by-step-guide-to-game-localization/).
-- وفي **Dave the Diver**، تأتي الكوميديا الأنجح عالمياً من التناقض البصري والموقفي بين مبالغة الطاقم وهدوء Dave.
+### 4. In real games
+- In *VA-11 Hall-A* and *Coffee Talk*, most funny moments rest on workday sarcasm, odd customers, and jokes about rent and insomnia. Keeping that spirit in other languages means protecting each character's tone and adapting the humor, as in the guides by [1StopTranslations — Dialogue Localisation](https://www.1stoptranslations.com/video-games/dialogue-narrative-localisation/) and [Keywords Studios — Game Localization Guide](https://www.keywordsstudios.com/en/about-us/news-events/news/a-step-by-step-guide-to-game-localization/).
+- In *Dave the Diver*, the comedy that travels best comes from the visual and situational contrast between the crew's excess and Dave's calm.
 
-### 5. تطبيقها في الإنتاج
-أضف في جدول التوطين (`dialogue.csv`) أعمدة ثابتة: `key`, `speaker`, `text_en`, `text_ar`, `tone_tag`, `loc_note`. لا تقبل دمج أي سطر ساخر في النسخة النهائية إلا إذا كُتب له `loc_note` يوضّح الغرض الدرامي منه (مثال: «سخرية لطيفة لتخفيف توتر الزبون، استبدل المثل الإنجليزي بمثل عربي دارج يحمل خفة الظل نفسها»).
+### 5. In production
+Fix these columns in `dialogue.csv`: `key`, `speaker`, `text_en`, `text_ar`, `tone_tag`, `loc_note`. Do not merge any sarcastic line into the final build without a `loc_note` stating its dramatic purpose, for example: "gentle sarcasm to ease the customer's tension, replace the English proverb with a common Arabic one that is just as light."
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الحذر من التورية المنغلقة لا يعني تحويل الحوار إلى لغة دولية باردة خالية من النكهة الثقافية! المطلوب أن يكون للنسخة الإنجليزية روحها وللنسخة العربية أمثالها وخفّتها الخاصة، لا تسطيح الاثنتين في عبارات ملساء مملة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أرسلتُ هذا المشهد الكوميدي إلى مترجم عربي محترف، هل سيضحك من الموقف ويعرف فوراً كيف ينقله بروح عربية طازجة دون أن يسأل «ما معنى هذه التورية الغريبة»؟
-> **شرط الرفض:** إذا اضطر المترجم لوضع شرح بين قوسين داخل الحوار أو سقطت النكتة تماماً في الترجمة، فبنية الدعابة فاشلة ويجب إعادة بنائها على الموقف.
-
----
-
-## 25. اتساق المعجم الحرفي بين الحوار والموسوعة والواجهة (Cross-System Lexical Consistency)
-
-### 1. الجوهر البشري
-في ألعاب المتاجر والصنعة والتحقيق — حيث يطلب الزبون عشبة أو مشروباً أو جرعة، ثم يلتفت اللاعب إلى الموسوعة أو الرف أو شاشة التحضير — يعتمد الإحساس بالذكاء والانغماس الكامل على **عقد ثقة لغوي غير مكتوب**: الكلمة التي سمعتها من الزبون يجب أن تقودني بصدق إلى الكلمة المكتوبة في الدفتر وعلى الرف. لا شيء يُخرج اللاعب من حالة التدفق الدافئ أسرع من أن يطلب الزبون «إكليل الفجر»، فيبحث اللاعب في الموسوعة فلا يجد إلا «زهرة الصباح»، فيظن أن اللعبة معطوبة أو أن ترجمتها رديئة.
+### 6. Limits
+Avoiding closed puns does not mean cold, international dialogue. Let the English keep its own spirit and the Arabic its own proverbs and wit.
 
-### 2. التنفيذ العملي
-- أنشئ **مصدر حقيقة واحداً للمصطلحات (Single-Source Glossary)** يربط كل مكون أو وصفة أو تأثير بمعرّف ثابت (`term_id`) يُستدعى برمجياً أو يُفحص آلياً عبر جميع الملفات: الحوارات، الموسوعة، بطاقات الرفوف، وأسماء الإنجازات.
-- فرّق بوعي بين **«الاسم الرسمي»** (المكتوب في الموسوعة والواجهة) و**«الاسم الشعبي أو التلميح الحسي»** الذي يقوله الزبون؛ فإذا قال الزبون اسماً شعبياً («عشبة النّعاس» بدل «خزامى الوادي»)، وجب أن يظهر ذلك الاسم الشعبي صراحةً كسطر «تُعرف أيضاً بـ...» داخل مدخل الموسوعة.
-- في النسخة العربية، **ثبّت قرار الترجمة لكل مكون من اليوم الأول** (هل هو «زنجبيل» أم «جنجر»؟ «إكسير الخفّة» أم «جرعة الريش»؟) وامنع وجود مترجمين مختلفين يعملان على ملف الحوار وملف الواجهة دون معجم موحد مغلق (Locked Termbase).
-- لوّن الكلمات المفتاحية المرتبطة بالموسوعة بلون دافئ متماسك (مثل العنبر أو الأخضر الداكن) في الحوار والدفتر معاً، مع الحفاظ على صيغتها الصرفية الواضحة حتى يلتقطها البصر في لحظة.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — تشتّت معجمي بين الواجهة والحوار):**
-  - الزبون يقول: «أعطني كوباً دافئاً فيه *نبتة الكركديه* مع *قرفة*.»
-  - بينما شاشة التحضير تعرض المكونين باسم: `[زهرة الهيبسكس]` و`[دارسين]`!
-  - *English Dead Parallel:* Customer asks for *"Scarlet Petal tea with Honeyroot"*, while the UI pantry lists *"Crimson Leaf"* and *"Sweetbulb"* with zero cross-reference in the recipe book.
-- **حيّ ✅ (ذائقة بشرية — جسر معجمي متماسك وعادل):**
-  - الزبون يقول: «الليلة باردة... حضّر لي *الشاي القرمزي*، ذلك الذي يخلط **الكركديه** بـ**الزنجبيل** و**العسل**.»
-  - في شاشة التحضير: الأزرار تحمل بالضبط `[كركديه]`، `[زنجبيل]`، `[عسل]`. وفي دفتر الوصفات يظهر اسم الوصفة `[الشاي القرمزي]` والمكونات الثلاثة بالمسمى نفسه حرفياً (أو إذا قال الزبون «نبتة الساحل الحامضة»، تذكر الموسوعة تحت *الكركديه*: «يسميها البحارة نبتة الساحل الحامضة»).
-  - *English Living Parallel:* Customer mentions *"Crimson Tea—hibiscus, ginger, honey"*; pantry labels and recipe book use the exact same nouns, and any folk nickname spoken in dialogue is explicitly indexed in the codex.
+### 7. Taste test
+> **Ask:** If I sent this scene to a professional Arabic translator, would they laugh at the situation and know at once how to carry it into fresh Arabic, without asking what the strange pun means?
+>
+> **Reject if:** the translator needs an explanation in parentheses inside the dialogue, or the joke disappears in translation. Rebuild it on the situation.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Strange Horticulture**، يتوقف نجاح اللعبة كله على التطابق الدقيق بين الصفات المذكورة في طلبات الزوار (الأوراق المخملية، الرائحة الحمضية، الأسماء المحلية القديمة) وبين نص الموسوعة والبطاقات اليدوية على الرفوف كما يوضح مقال [Game Developer — Finding the Right Plant](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture).
-- وفي **Potion Craft** و**Coffee Talk**، يؤدي توحيد معجم التأثيرات والمكونات بين كلام الزبائن والواجهة إلى قرارات سريعة وواثقة. وتطلب [1StopTranslations — Dialogue Localisation](https://www.1stoptranslations.com/video-games/dialogue-narrative-localisation/) المعاجم وأدلة الأسلوب في بداية المشروع ضماناً للاتساق.
+## 25. Use one name per ingredient across every screen
 
-### 5. تطبيقها في الإنتاج
-لا تكتب أسماء المكونات يدوياً كنص عادي داخل الحوارات؛ استخدم رموز حقن (`{term:hibiscus}`) تُستبدل عند التشغيل من جدول `glossary.csv` الموحد، أو شغّل سكربت فحص آلي في خط البناء (CI) يبلغ عن أي كلمة مميزة داخل الحوار لا تطابق مدخلاً موجوداً في الموسوعة أو المعجم العربي والإنجليزي.
+**Use when:** you are linking the names of recipes and herbs between dialogue, notebook, and UI.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الاتساق المعجمي لا يعني أن يتكلم الزبائن بلغة قوائم جافة («أريد جرعة صحة مستوى 2»)! المطلوب أن يتطابق **الجذر الدلالي والصفات الحسية**، بينما تظل صياغة الزبون بشرية دافئة وعفوية.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل كل اسم مكون أو وصفة أو أثر يرد في كلام الزبون يطابق حرفياً (أو يرتبط بوضوح موثق) بما يظهر في الموسوعة وواجهة الصنعة في كلتا اللغتين العربية والإنجليزية؟
-> **شرط الرفض:** إذا استُخدم مترادفان مختلفان للمكون نفسه بين الحوار والواجهة دون ربط صريح في الموسوعة، فالنظام مكسور ويجب توحيده فوراً.
-
----
-
-## 26. جملة الوداع المعلّقة في نهاية المشهد الحواري (Linger-Worthy Scene Exit Lines)
-
-### 1. الجوهر البشري
-في ألعاب المقاهي والمتاجر والسفن الدافئة، لا تنتهي اللحظة العاطفية عند آخر معلومة في الحوار، بل في الثانية التي ينهض فيها الزبون من كرسيه ويصل إلى الباب. الكاتب المبتدئ يختم كل مشهد بجمل ميتة مثل «شكراً على القهوة، أراك غداً!» فتتبخر الطاقة الدرامية فوراً. أما الكاتب صاحب الذائقة فيزرع **«جملة وداع معلّقة» (Button / Exit Line)** — التفاتة صغيرة عند العتبة، أو نكتة هادئة، أو اعتراف عابر يُلقى بنبرة خافتة — فتظل تتردد في ذهن اللاعب كصدى جرس الباب وهو يمسح المنضدة ويستعد للزائر التالي.
-
-### 2. التنفيذ العملي
-- طبّق قاعدة **«تأخير الجوهر حتى العتبة»**: اجعل السطر قبل الأخير ينهي المعاملة العملية (دفع الحساب، أخذ النبتة، شكر سريع)، ثم اجعل **السطر الأخير تماماً** هو الالتفاتة الإنسانية القصيرة (6–14 كلمة) التي تحمل صدى المشهد الحقيقي.
-- نوّع بين **أربعة أنماط** لجملة الوداع المعلّقة حتى لا تصبح متوقعة:
-  1. **وعد صغير ملموس** («سأحضر لك قطعة من خبز أمي يوم الجمعة»).
-  2. **مفارقة خفيفة تبتسم لها** («أخبر قطتك أنني لم أسرق مقعدها هذه المرة»).
-  3. **بذرة قلق أو ترقّب هادئ** («بالمناسبة... إن سأل عني أحد يرتدي معطفاً رمادياً، فلم ترني الليلة»).
-  4. **اعتراف بالامتنان دون كلمة «شكراً»** («هذا أول مكان لا أضطر فيه لتمثيل أنني بخير»).
-- اربط اختفاء فقاعة الوداع بـ**إشارة سمعية-مكانية هادئة** بعد `0.4s` (رنين جرس باب المقهى، صوت المطر يعلو لحظة فتح الباب، أو خطوات خفيفة تبتعد) لترك مساحة نفسية لهضم الجملة قبل دخول الزائر التالي.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - الزبون (بعد اعتراف مؤثر عن فشله في الكتابة): «شكراً جزيلاً لك على الاستماع إليّ وعلى هذا الكوب اللذيذ! أتمنى لك ليلة سعيدة، وداعاً!»
-  - *English Dead Parallel:* "Thank you so much for listening to me and for this delicious drink! Have a wonderful evening, goodbye!"
-- **حيّ ✅ (ذائقة بشرية):**
-  - الزبون يضع النقود، يمسك مقبض الباب، ثم يلتفت نصف التفاتة: «لو وجدتَ غداً مسودة ممزقة في سلة المهملات... لا تقرأ الصفحة الثالثة. تصبح على خير.»
-  - *English Living Parallel:* *(Hand on the doorknob, half-turning back)* "If you find crumpled pages in your trash tomorrow... skip page three. Night."
+### 1. Human core
+Shop games run on an unwritten contract: the word I heard from the customer leads to the word in the book and on the shelf. If the customer asks for "dawn wreath" and the encyclopedia only has "morning flower," the player concludes that the game is broken or the translation is bad.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Coffee Talk**، تنتهي زيارات الزبائن في الليل الممطر بملاحظات جانبية دافئة أو أسئلة معلّقة يتركها الضيف قبل أن يرنّ جرس الباب خلفه، فتبقى المحادثة حية في ذهن الباريستا وهو ينظف الكوب كما توثّق [Toge Productions — Brewing a Meaningful Experience](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b). ويقول فريقها في [Game Developer — Making a Cozy Therapeutic Experience](https://www.gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-) إنهم أرادوا مكاناً هادئاً للجلوس كمقهى حقيقي.
-- وفي **Spiritfarer**، تمنح الجمل الأخيرة للأرواح قبل عبور بوابة *Everdoor* أثراً وجدانياً يرافق اللاعب طوال رحلة العودة الصامتة بالقارب. ويرى تحليل [University of Cambridge — Spiritfarer](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) أن الإصغاء ربما كان أهم خدمة تقدّمها Stella للأرواح.
-
-### 5. تطبيقها في الإنتاج
-أضف في أداة الحوار حقلاً مستقلاً باسم `exit_beat` لكل مشهد زيارة، متبوعاً بمهلة صمت إلزامية `post_exit_cooldown: 1.5–2.2s` قبل دخول الزبون التالي؛ فدخول زبون جديد خلال `0.2s` يدهس أثر أجمل جملة وداع كتبتها.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا جعلت كل زبون يختم زيارته بحكمة فلسفية ثقيلة أو جملة درامية كبرى، سيشعر اللاعب أن متجره مليء بخطباء مسرحيين! خصّص الجمل العميقة للمشاهد المفصلية، واكتفِ في الأيام العادية بملاحظات دافئة صغيرة وخفيفة الظل.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد أن يُغلق الباب خلف الشخصية، هل تبقى آخر جملة قالتها تتردد في ذهني لثلاث ثوانٍ على الأقل أم أنساها قبل أن يختفي نصها؟
-> **شرط الرفض:** إذا انتهى المشهد بـ«شكراً، إلى اللقاء!» أو «أراك لاحقاً يا صديقي!» في مشهد درامي أو علاقي مهم، فالخاتمة ميتة وتحتاج إعادة كتابة.
-
----
-
-## 27. العربية الحية الدافئة ضد «فصحى الترجمة الخشبية» (Warm Living Arabic vs. Stiff Translationese)
-
-### 1. الجوهر البشري
-يملك اللاعب العربي راداراً فطرياً شديد الحساسية يكشف «الترجمة الخشبية» من أول سطرين: عبارات ميتة مثل «أنا أشعر بالسعادة البالغة لرؤيتك»، أو «لقد قمتَ بعمل رائع حقاً»، أو «يا للروعة، هذا يبدو جيداً بالنسبة لي!». هذا النمط لا يتكلمه إنسان حيّ في أي بيت أو مقهى عربي، بل هو شبح قواعد إنجليزية لُبّست كلمات عربية قسراً، فيشعر اللاعب فوراً بالبرودة والغربة داخل لعبة يُفترض أن تكون ملاذه الدافئ. العربية الحيّة الدافئة هي **«فصحى بيضاء معاصرة رشيقة»** — واضحة لكل قارئ عربي، قصيرة النفس، تستخدم الأفعال المباشرة بدل التراكيب المتضخمة، وتنساب كأنها تُقال بصوت دافئ حقيقي لا تُقرأ من نشرة أخبار.
-
-### 2. التنفيذ العملي
-- طبّق **«القائمة السوداء للترجمة الحرفية»** واصطد هذه التراكيب الخشبية فوراً في كل مراجعة:
-  - استبدل «أنا أشعر بـ + مصدر» («أنا أشعر بالتعب الشديد») بفعل مباشر حيّ («أشعر أن ظهري انكسر» أو «هلكتُ من التعب اليوم»).
-  - استبدل «قام بـ + مصدر» («لقد قمتُ بتحضير القهوة») بالفعل الصريح («حضّرتُ القهوة» أو «أعددتُ لك القهوة»).
-  - استبدل «هذا يبدو جيداً بالنسبة لي» و«أنا أقدّر ذلك كثيراً» بصياغات عربية طبيعية («موافق، فكرة ممتازة» / «ما قصّرتَ، هذا يعني لي الكثير» / «ممتنٌّ لك حقاً»).
-  - استبدل «هل أنت بخير؟» المكررة آلياً لكل موقف ببدائل سياقية حية («أنت شاحب اليوم، أكلتَ شيئاً؟» / «على رسلك، ما الذي أزعجك؟»).
-- **اقرأ كل سطر عربي بصوت مسموع** قبل اعتماده؛ أي جملة تجبرك على التلعثم أو تبدو كدبلجة كرتون قديم متكلف تُشطب وتُعاد صياغتها بنصف عدد الكلمات.
-- التزم بـ**الفعل قبل الفاعل** وتقديم المهمّ في الجملة العربية بدل تقليد ترتيب الجملة الإنجليزية (`Subject + Verb`) الذي يجعل الحوار يبدو مترجَماً حتى لو كانت كل مفرداته سليمة.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — ترجمة حرفية خشبية):**
-  - *English Source:* "Hey, I really appreciate you staying open late. I'm feeling pretty overwhelmed right now, to be honest."
-  - *عربي ميت:* «مرحباً، أنا أقدّر حقاً بقاءك مفتوحاً في وقت متأخر. أنا أشعر بالإرهاق الشديد في الوقت الحالي، لأكون صادقاً معك.»
-- **حيّ ✅ (ذائقة بشرية — عربية حية دافئة):**
-  - *عربي حيّ:* «زين إنك ما أغلقتَ بعد... بصراحة، اليوم كان أثقل من أن أحتمله وحدي.» *(أو بفصحى بيضاء خالصة لكل القراء)*: «الحمد لله أنك ما زلتَ فاتحاً... بصراحة، لم يبقَ فيّ طاقة لمواجهة البيت وحدي الليلة.»
-  - *English Craft Parallel:* "Thank god the sign was still lit. Honestly? Tonight's a little too heavy to carry home solo."
+### 2. In practice
+- Keep a single-source glossary that ties each ingredient, recipe, or effect to a fixed `term_id`. Call it from code, or check it automatically, across dialogue, encyclopedia, shelf labels, and achievement names.
+- Separate the official name (encyclopedia and UI) from the folk name or sensory hint a customer uses. If a customer says "sleepy weed" for "valley lavender," that folk name must appear as an "also known as..." line in the encyclopedia entry.
+- For Arabic, fix each ingredient's translation on day one. Is ginger «زنجبيل» (the Arabic word) or «جنجر» (the English word in Arabic letters)? Is the potion «إكسير الخفّة» ("elixir of lightness") or «جرعة الريش» ("feather potion")? Never let two translators work separately on the dialogue file and the UI file without a locked termbase.
+- Color encyclopedia keywords in one warm color (amber or dark green) in both dialogue and notebook, and keep their word form clear so the eye catches them.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في ألعاب الحوار الحميمي مثل **Coffee Talk** و**VA-11 Hall-A**، يعتمد سحر اللعبة كاملاً على دفء الإصغاء والبساطة اليومية، ولهذا يحتاج توطينها، بحسب [1StopTranslations — Dialogue Localisation](https://www.1stoptranslations.com/video-games/dialogue-narrative-localisation/)، إلى لغويين كتّاب يفهمون صنعة السرد لا اللغة وحدها؛ وينسجم هذا مع التركيز على القصة والأجواء في [Game Developer — Coffee Talk Devlog #1](https://www.gamedeveloper.com/design/coffee-talk-devlog-1-how-the-game-came-to-be-the-seed-the-anxiety-and-the-belief-of-design-by-subtraction).
-- وتؤكد منهجية [Keywords Studios — Game Localization Guide](https://www.keywordsstudios.com/en/about-us/news-events/news/a-step-by-step-guide-to-game-localization/) أن ضمان الجودة اللغوية (LQA) يجريه ناطقون أصليون يلعبون اللعبة ويحكمون على النبرة، وبه تُكتشف تراكيب الترجمة الحرفية (Calques) التي تقتل الانغماس في ألعاب الحياة اليومية مثل **Stardew Valley**.
-
-### 5. تطبيقها في الإنتاج
-أدرج في مستند أسلوب التعريب (`arabic_style_guide.md`) جدولاً من 15 تركيباً ممنوعاً (`قام بـ`، `أنا أشعر بـ`، `بصفتي`، `بالنسبة لي`، `يا إلهي` المتكررة، `حظاً سعيداً في ذلك`) مع بدائلها الحية، وشغّل فحصاً آلياً بسيطاً (`regex_lint_ar.py`) على ملف الحوارات العربية قبل كل مراجعة لتحرير الكاتب والمراجع لمهام الإحساس والنبرة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الحذر من الفصحى الخشبية لا يعني الإغراق في عامية محلية ضيقة لا يفهمها لاعب من بلد عربي آخر (مثل مصطلحات شعبية شديدة الإقليمية). أفضل توازن لألعاب Steam هو **«الفصحى البيضاء الحيّة»** التي يفهمها الجميع من المحيط إلى الخليج، مع تطعيم خفيف جداً بمفردات مألوفة دافئة عند الحاجة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو قرأتُ هذا السطر بصوت عالٍ لصديق عربي دون أن أخبره أنه من لعبة مترجمة، هل يصدّق أنه كُتب بالعربية أصلاً؟
-> **شرط الرفض:** إذا استطعتُ استنتاج الجملة الإنجليزية الأصلية كلمةً بكلمة من وراء التركيب العربي (مثل «لقد قمتَ بعمل عظيم اليوم»)، فالسطر ميت ويجب إعادة صياغته من الصفر.
-
----
-
-## 28. تكييف كيمياء الضيافة والعتاب والملاطفة بروح عربية طبيعية (Arabic Hospitality, Banter & Honorific Adaptation)
-
-### 1. الجوهر البشري
-في ألعاب المتاجر والمقاهي والمطاعم، نصف السحر يكمن في «المسافة الاجتماعية الدافئة» بين البائع والزبون: كيف يرحّب به، كيف يمازحه أثناء المساومة، كيف يعاتبه بودّ إذا غاب يومين، وبأي لقب يناديه. الثقافة العربية غنيّة بشكل استثنائي بلغة الضيافة والكرم والعتاب اللطيف؛ فحين تُترجم عبارة ودية إنجليزية مثل *"It's on the house, buddy"* إلى «إنها على المنزل يا رفيقي» أو «مجاناً أيها العميل الكريم»، تسقط اللعبة فوراً في بئر البرودة! أما حين تتحول إلى «على حساب المحل يا طيب، استرح بس» أو «ما بيننا حساب اليوم»، ينفجر دفء حقيقي لا تشتريه أي مؤثرات بصرية.
-
-### 2. التنفيذ العملي
-- ابنِ **مصفوفة ألقاب ونداءات عربية طبيعية** حسب العمر والعلاقة والطبقة بدل ترجمة `Mr./Ms./Pal/Dude` حرفياً:
-  - جار كبير في السن قريب من القلب: «عمّي سالم» / «خالتي أمينة» (بدل «السيد سالم» الجافة!).
-  - زبون متكلف أو رسمي في أول لقاء: «أستاذ نبيل» / «سيدي» (ثم تتخلى عنها حين تنضج الصداقة).
-  - صديق مقرب أو شريك عمل: النداء بالاسم المجرد أو ملاطفة خفيفة («يا بطل»، «يا صاحبي» بندرة مدروسة).
-- تكيّف مع **طقس المساومة والضيافة العربي**: في مشاهد التفاوض على السعر، استخدم خفّة الدم والعتاب الحميمي («يا رجل، هذا سعر الجملة بالكاد!» / «من أجلك فقط، سأنزل خمس قطع ولا تخبر أحداً» / «أكرمتني اليوم، تفضل بالهناء»).
-- ميّز بدقة بين **«عتاب المحبة»** (الذي يقرّب المسافة: «غبتَ عنّا ثلاثة أيام، ظننتُك وجدتَ مقهىً أفضل!») وبين **الشكوى الثقيلة** التي تشعر اللاعب بالذنب المزعج.
-- احترم **مرونة الضيافة في سياق العوالم الفانتازية**: اختر عبارات ألفة عربية طبيعية غير مقيدة بتفصيل تاريخي متناقض مع عالم اللعبة (مثلاً «على حسابي الليلة»، «بالهناء والشفاء»، «نوّرت المكان»، «أهلاً بمن غاب وطال»).
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — قوالب أجنبية مستعارة):**
-  - البائع (أثناء المساومة): «شكراً لاهتمامك أيها الزبون العزيز، لكن هذا السعر غير مقبول لمتجري. هذا المشروب على المنزل يا رفيقي!»
-  - *English Source:* "Come on, cut me a break, buddy! Alright, alright—this one's on the house."
-- **حيّ ✅ (ذائقة بشرية — ضيافة وملاطفة عربية حية):**
-  - البائع (أثناء المساومة بابتسامة): «خفّف عنّي قليلاً يا رجل، سأفلس قبل آخر الشهر! ...طيب، عشان وجهك السمح فقط — وهذا الكوب على حساب المحل، اشربه قبل أن يبرد.»
-  - *English Living Parallel:* "Have mercy on me, will ya? Rent's due Friday. ...Fine, just for you—and this cup's on me, drink up while it's hot."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Coffee Talk**، تشكّل كيمياء الترحيب الليلي وتذكّر الطلب المعتاد للزبائن قلب تجربة «المكان الثالث الدافئ».
-- وفي **Recettear** و**Dave the Diver**، يولّد التفاوض اللطيف على السعر وحيوية الترحيب والعتاب فوق منضدة المطعم نصف متعة الحلقة التجارية؛ وتذكر [1StopTranslations — Dialogue Localisation](https://www.1stoptranslations.com/video-games/dialogue-narrative-localisation/) مستشارين ثقافيين يكيّفون الأعراف الاجتماعية للسوق المستهدف.
-
-### 5. تطبيقها في الإنتاج
-أضف مصفوفة `address_map` في ملف الشخصيات تحدد كيف تنادي الشخصيةُ البطلَ في 3 مستويات صداقة (`stranger`, `regular`, `close`) — مثلاً: «يا أستاذ» → «يا جار» → الاسم المجرد — مع مراعاة تذكير وتأنيث خطاب اللاعب في العربية (`{player_m|player_f}`) في كل عبارات الضيافة دون كسر السلاسة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المبالغة في المجاملات والعبارات الترحيبية الطويلة في كل عملية بيع («أهلاً وسهلاً بك يا أغلى الناس نوّرت وشرّفت...») تبطئ إيقاع المتجر وتصيب اللاعب بالملل خلال دقائق. اجعل الضيافة قصيرة، سريعة النبض، وخاصةً باللحظات التي تستحقها.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تبدو طريقة الترحيب والمساومة والعتاب بين البائع والزبون كأنها تدور فعلاً في مقهى أو دكان عربي دافئ يعرف أهله بعضهم بعضاً؟
-> **شرط الرفض:** إذا ظهرت عبارات مثل «على المنزل» (ترجمة *on the house*) أو «أيها العميل الكريم» أو «يا سيدي العزيز» بين صديقين مقرّبين، فالتكييف الثقافي فاشل ويجب إعادة صياغته.
-
----
-
-## 29. صون تمايز أصوات الشخصيات وطبقاتها عند التوطين إلى العربية (Preserving Distinct Character Sociolects in Arabic)
-
-### 1. الجوهر البشري
-أكبر جريمة صامتة يرتكبها التعريب التقليدي في الألعاب القصصية هي **«تذويب الأصوات في فصحى موحّدة باردة»**: في النسخة الإنجليزية تتحدث العاملة المرهقة بجمل مقتضبة ساخرة، ويتحدث الناقد الفني بلغة منتقاة متكلفة، وتتحدث الفتاة المراهقة باندفاع متقطع — ثم تأتي الترجمة العربية فتلبس الثلاثة بدلة مذيع نشرة أخبار واحدة! حين يذوب التمايز الصوتي في العربية، تفقد اللعبة روحها الطبقية والاجتماعية، ويحس اللاعب العربي أنه يقرأ لشخص واحد يتنكر في عشر صور مختلفة.
-
-### 2. التنفيذ العملي
-- ارسم **«سُلّم المستويات الأسلوبية العربية» (Arabic Register Ladder)** من 4 درجات واضحة قبل البدء بالتعريب، وعيّن لكل شخصية درجتها الثابتة:
-  1. **فصحى وقورة أو متأنقة** (للناقد، العالم، الأرستقراطي، الروح القديمة): تراكيب متماسكة، مفردات دقيقة، بلا اختصارات («أخشى أن هذا المزيج يفتقر إلى التوازن المطلوب»).
-  2. **فصحى بيضاء معاصرة رشيقة** (للشخصيات المتوسطة والبطل والصحفية): جمل طبيعية متوسطة الطول ومألوفة («الطعم ناقص شيئاً ما... ربما رشة قرفة؟»).
-  3. **فصحى يومية مقتصدة ذات نفس محكي مهذّب** (للعامل المرهق، البحّار، الميكانيكي): جمل قصيرة مبتورة، أفعال مباشرة، مفردات حسية خشنة قليلاً («شغل اليوم هدّ حيلي... اسكب أي شيء ساخن والسلام»).
-  4. **نبرة شبابية عفوية سريعة** (للمراهق أو الشغوف المتوتر): جمل متلاحقة، تردّدات قصيرة، وقفزات في الفكرة («انتظر، لا — أقصد نعم! جرّبتَها أنت؟ رهيبة صح؟»).
-- حافظ في العربية على **ثلاث رافعات بنائية للتفريق الصوتي** دون الحاجة للهجات محلية مغلقة: **طول الجملة**، **نوع المجازات** (بحرية/مهنية/مطبخية/أكاديمية)، و**طبيعة الفتح والختم** (من يبدأ بسؤال، ومن يبدأ بحكم قاطع، ومن يختم بالتردد).
-- أجرِ **«الاختبار الأعمى بالعربية وحدها»** (Arabic-Only Blind Test): انسخ 15 سطراً معرّباً دون أسماء المتحدثين؛ إذا لم تنجح في التمييز بين الناقد والعامل والفتاة من النص العربي وحده، فقد فشل التوطين حتى لو كان صحيحاً نحوياً 100%.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — الكل يتكلم كـمذيع واحد):**
-  - *العاملة المرهقة:* «إن هذا اليوم كان شاقاً للغاية وأتمنى أن أحصل على مشروب منعش الآن.»
-  - *الناقد المتعالي:* «إن هذا اليوم كان شاقاً للغاية وأتمنى أن أحصل على مشروب ممتاز الآن.»
-  - *English Original:* Worker: *"Today chewed me up. Pour something cold before I pass out."* / Critic: *"An exhausting affair. Do procure something with a modicum of finesse."*
-- **حيّ ✅ (ذائقة بشرية — تمايز عربي واضح لكل صوت):**
-  - *العاملة المرهقة:* «اليوم عصرني عصراً... اسكب لي شيئاً بارداً قبل أن أسقط فوق الطاولة.»
-  - *الناقد المتعالي:* «يومٌ مُرهق للذائقة حقاً... هلا قدّمتَ لي مزيجاً يليق بهدوء هذه الساعة؟»
-  - *المراهق المتحمس:* «يا إلهي لن تصدّق ما حدث عند الميناء — أوه، كوب كاكاو سريعاً أرجوك، القصة طويلة!»
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **VA-11 Hall-A**، تشكّل اللغة الطبقية للعمل اليومي (Working-Class Sociolect) جوهر شخصية **Jill** وتناقضها مع الزبائن الأثرياء والصحفيين. ويحلل مقال [Class & Games — Class and Labour in VA-11 Hall-A and Coffee Talk](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee) كيف تنقل آليات العمل طبقتها الاجتماعية.
-- وفي **Spiritfarer** و**Stardew Valley**، يعتمد تميّز كل ساكن وروح على اختلاف إيقاعه ومعجمه؛ وإيجاد صوت فريد لكل شخصية من مسائل ورشة [GDC Vault — Game Writing (301)](<https://gdcvault.com/play/1015167/(301)-Game-Writing>)، وتشدّد [1StopTranslations — Dialogue Localisation](https://www.1stoptranslations.com/video-games/dialogue-narrative-localisation/) على أن تبقى تلك الأصوات بعد التوطين.
-
-### 5. تطبيقها في الإنتاج
-أضف في ملف بطاقة الصوت (`voice_bible.md`) خانة مخصّصة باسم `arabic_register` (من 1 إلى 4) مع جملتين مرجعيتين معتمدتين بالعربية لكل شخصية، ووزّع مهام التعريب **حسب الشخصية لا حسب رقم السطر** حتى يمسك مترجم/كاتب واحد صوت الشخصية من أول اللعبة إلى آخرها بلا تذبذب.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-محاولة تفريق الأصوات عبر منح كل شخصية لهجة قُطرية مختلفة عشوائياً (الخبّاز مصري، والحداد خليجي، والبستانية شامية في قرية خيالية واحدة!) تشتّت الخيال وتخلق ارتباطات جغرافية واقعية غير مقصودة. اعتمد التنويع الأسلوبي والإيقاعي والمعجمي داخل عربية متناغمة واحدة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند قراءة النص العربي وحده دون الرجوع للإنجليزية، هل أسمع فرقاً واضحاً في الطبقة والعمر والمزاج بين ثلاث شخصيات مختلفة تتحدث في المشهد نفسه؟
-> **شرط الرفض:** إذا استطعت تبديل جمل شخصية أرستقراطية وقورة بجمل عامل متعب في النسخة العربية دون نشاز، فالتعريب صهر الأصوات ويجب إعادة تحريره.
-
----
-
-## 30. إيقاع فقاعة الحوار العربية وضبط القراءة من اليمين لليسار (Arabic Dialogue-Box Cadence, Length & RTL Readability)
-
-### 1. الجوهر البشري
-قد تكتب أجمل حوار عربي دافئ في العالم، ثم تدمره تماماً في لحظة العرض على الشاشة بسبب **إهمال هندسة القراءة العربية (RTL)**: سطور مزدحمة ملتصقة، حروف متقطعة أثناء الكتابة التدريجية، علامات استفهام تقفز إلى يمين السطر بدل يساره، أو كلمات بلا تشكيل تربك القارئ فيقرأ «عَلَم» بدل «عِلْم» و«دَيْن» بدل «دِين». في ألعاب المحاكاة السردية التي يقرأ فيها اللاعب آلاف السطور بحثاً عن السكينة، تصبح راحة العين داخل فقاعة الحوار العربية جزءاً لا يتجزأ من الدفء العاطفي للتجربة — أي إجهاد بصري أو عطب اتجاهي يقتل السحر فوراً.
-
-### 2. التنفيذ العملي
-- اضبط **سقف الطول والتنفس البصري للعربية**:
-  - لا تتجاوز **`36–46` حرفاً في السطر الواحد** بحد أقصى **سطرين إلى ثلاثة أسطر** في الفقاعة (مقابل 55–65 حرفاً في الإنجليزية)، لأن الخط العربي المتصل يحتاج حجماً أكبر بنسبة **`15–20%`** وارتفاع سطر (`line_height`) بين **`1.45` و`1.60`** لتظهر النقاط والحركات بوضوح دون تداخل.
-- اعتمد **«التشكيل الانتقائي الوظيفي»** لا التشكيل الكامل المرهق ولا الإهمال التام: شكّل فقط الحرف الذي يمنع اللبس الدلالي أو النحوي الفوري — مثل أفعال المبني للمجهول («قُطفت»، «وُضع»)، والكلمات المتشابهة رسماً («دَيْن/دِين»، «مُرّ/مَرّ»، «عُشْب»، «شَعْر/شِعْر»).
-- احمِ **الاتجاه الثنائي (BiDi / RTL)** برمجياً وكتابياً:
-  - اضبط اتجاه صندوق النص على `RTL` حقيقي (`text_direction = RTL`) لا مجرد محاذاة لليمين (`align_right` على صندوق `LTR` يرمي علامة الاستفهام والنقطة إلى بداية السطر!).
-  - عند دمج أرقام أو نسب أو أسماء لاتينية داخل سطر عربي (مثل `+15%` أو `250 ذهب`)، غلّفها بعوازل اتجاهية (`FSI ... PDI`) أو اختبر ظهورها داخل المحرك الفعلي حتى لا تنقلب الإشارة `15%+` أو يتشوش الترتيب.
-- **امنع جريمة «تقطيع الحروف المتصلة» في تأثير الآلة الكاتبة**: لا تبنِ النص العربي بإضافة حرف واحد كل إطار (`label.text += char`) لأن ذلك يقطع الوصلات (Ligatures) أو يرتعش بالكلمة كل لحظة؛ بل مرّر السطر الكامل لمحرك التشكيل الخطي (HarfBuzz/TextServer) ثم اكشفه عبر `visible_characters` أو قناع بصري متوافق مع RTL.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — فقاعة RTL مكسورة ومجهدة للعين):**
-  - `؟هل تريد شراء هذه العشبة بـ 50+ قطعة ذهبية اليوم لأنني أحتاج سداد دين قديم قبل حلول المساء والوقت ضيق جداً جداً` *(محاذاة يمين مزيفة قلبت علامة الاستفهام لبداية السطر، إشارة `+` مقلوبة، كلمة «دين» ملتبسة بلا تشكيل، وجدار نص خانق من 4 أسطر متلاصقة!)*
-  - *English Dead Parallel:* Unwrapped 4-line text wall overflowing the box margin with tight 1.0 line-height and awkward mid-word line breaks.
-- **حيّ ✅ (ذائقة بشرية — فقاعة عربية متنفّسة ومضبوطة RTL):**
-  - *(فقاعة 1 — سطران نظيفان، تشكيل انتقائي، RTL حقيقي):*  
-    «أتشتري هذه العشبة بـ 50 قطعة؟  
-    عليّ دَيْن قديم يجب سداده قبل المغرب.»
-  - *(فقاعة 2 — تنفّس بصري هادئ):*  
-    «إن دفعتَ الآن، أضفتُ لك غُصنَ خزامى فوق البيعة.»
-  - *English Living Parallel:* *(Box 1)* "Fifty coins for this bundle? Got an old debt due by dusk." → *(Box 2)* "Pay upfront, and I'll toss in a sprig of lavender."
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- توضّح مراجع التوطين الاحترافية في [Keywords Studios — Game Localization Guide](https://www.keywordsstudios.com/en/about-us/news-events/news/a-step-by-step-guide-to-game-localization/) أن احترام تمدد الخطوط وضبط قيود فقاعات الحوار وتدفق اللغات من اليمين لليسار (RTL) واختبارها داخل الواجهة الفعلية (LQA) شرط أساسي في الألعاب كثيفة النصوص مثل **Coffee Talk** و**Strange Horticulture** و**Potion Craft**. وتضيف [1StopTranslations — Dialogue Localisation](https://www.1stoptranslations.com/video-games/dialogue-narrative-localisation/) ضرورة اتساق الأسماء والعبارات المتكررة في النصوص الكبيرة.
-- ومن المهم أيضاً توازن مساحة النص والخط المقروء مع الخلفية المريحة للمقهى لحماية سكينة اللاعب البصرية خلال جلسات القراءة الطويلة.
-
-### 5. تطبيقها في الإنتاج
-في Godot 4، فعّل `TextServerAdvanced` (مدعوم بـ HarfBuzz وICU BiDi)، واضبط `RichTextLabel.text_direction = Control.TEXT_DIRECTION_RTL` و`layout_direction = Control.LAYOUT_DIRECTION_RTL` مع خط عربي واضح مخصص للشاشات (مثل *IBM Plex Sans Arabic* أو *Cairo* أو خط بيكسل عربي مصمم يدوياً بوضوح عالٍ). اعكس موضع صورة المتحدث (Portrait) إلى اليمين في النسخة العربية بحيث تبدأ عين اللاعب من وجه الشخصية ثم تنساب طبيعياً نحو اليسار عبر الجملة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تشكيل كل حرف في كل كلمة عربية (`التَّشْكِيلُ الكَامِلُ`) يملأ الفقاعة بنقاط وشرطات صغيرة تسبب ضوضاء بصرية شديدة خصوصاً على الشاشات الصغيرة وأجهزة مثل Steam Deck. كما أن تقصير الفقاعة لأقل من 5 كلمات دائماً يكثر النقر ويقطع انسياب الجمل الشاعرية الدافئة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تنساب عيني من اليمين إلى اليسار بسلاسة تامة دون تقطع حروف، ودون قفز علامات الترقيم أو الأرقام، وبوضوح مريح على شاشة 1080p وSteam Deck معاً؟
-> **شرط الرفض:** إذا قفزت علامة استفهام أو نقطة لبداية السطر، أو تقطعت وصلات الحروف أثناء الظهور التدريجي، أو تجاوزت الفقاعة 3 أسطر مزدحمة، فالعرض العربي غير صالح للنشر ويجب إصلاحه قبل أي اختبار لاعبين.
+### 3. Dead vs alive
+- **Dead:** the customer asks for a warm cup with «كركديه» (hibiscus) and «قرفة» (cinnamon). The brewing screen lists `[زهرة الهيبسكس]` ("hibiscus flower," the English word in Arabic letters) and `[دارسين]` (another word for cinnamon). The English version of this mistake: a request for "Scarlet Petal tea with Honeyroot" while the pantry lists "Crimson Leaf" and "Sweetbulb."
+- **Alive:** the customer says, "Cold night. Make me the Crimson Tea, the one with hibiscus, ginger, and honey." The buttons read exactly `[hibiscus]`, `[ginger]`, `[honey]`, and the recipe book lists `[Crimson Tea]` with the same three words. If a customer says "that sour coast plant," the hibiscus entry notes that sailors call it the sour coast plant.
+
+### 4. In real games
+- *Strange Horticulture* depends on an exact match between the traits in visitors' requests (velvety leaves, a citrus smell, old local names), the encyclopedia text, and the handwritten shelf labels, as [Game Developer — Finding the Right Plant](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture) explains.
+- In *Potion Craft* and *Coffee Talk*, one vocabulary of effects and ingredients across customers' speech and the UI leads to quick, confident decisions. [1StopTranslations — Dialogue Localisation](https://www.1stoptranslations.com/video-games/dialogue-narrative-localisation/) asks for glossaries and style guides at the start of the project to ensure consistency.
+
+### 5. In production
+Do not type ingredient names as plain text in dialogue. Use injection tokens (`{term:hibiscus}`) replaced at runtime from one `glossary.csv`. Or run a CI script that reports any highlighted word in dialogue with no matching entry in the encyclopedia or the Arabic and English glossary.
+
+### 6. Limits
+Consistency does not mean customers talk like an inventory list ("I want a level 2 health potion"). The root meaning and sensory traits must match. The customer's phrasing stays warm and casual.
+
+### 7. Taste test
+> **Ask:** Does every ingredient, recipe, or effect a customer names match the encyclopedia and crafting UI word for word (or through a documented link), in both Arabic and English?
+>
+> **Reject if:** two different synonyms are used for the same ingredient in dialogue and UI with no explicit link in the encyclopedia. Unify them immediately.
+
+## 26. End every important visit on a line that lingers
+
+**Use when:** you are ending a customer's visit or saying farewell to someone the player loves.
+
+### 1. Human core
+In a café or shop, the emotional moment ends a little after the last piece of information, when the customer gets up and reaches the door. "Thanks for the coffee, see you tomorrow!" lets all the tension out. A half-turn at the threshold with a quiet joke or an offhand admission stays with the player while they wipe the counter for the next guest.
+
+### 2. In practice
+- Hold the point back until the threshold. The second-to-last line closes the practical business (paying, taking the plant, a quick thanks). The very last line is the short human turn (6–14 words) that carries the echo of the scene.
+- Rotate four types so the exit line stays unpredictable:
+  1. A small, concrete promise: "Friday I'm bringing you some of my mother's bread."
+  2. A light irony: "Tell your cat I didn't steal her seat this time."
+  3. A seed of worry or quiet anticipation: "If anyone in a gray coat asks, you haven't seen me."
+  4. Gratitude without the word "thanks": "First place I haven't had to pretend I'm fine."
+- Tie the disappearing farewell bubble to a quiet spatial sound after `0.4s` (the door bell, rain getting louder as the door opens, light footsteps leaving), so there is room to digest the line before the next visitor.
+
+### 3. Dead vs alive
+A customer has just admitted that they failed as a writer.
+- **Dead:** "Thank you so much for listening to me, and for this delicious drink! Have a wonderful evening, goodbye!"
+- **Alive:** they put down the money, take the door handle, and half turn: "If there's a torn-up draft in your trash tomorrow, skip page three. Night."
+
+### 4. In real games
+- In *Coffee Talk*, visits on rainy nights end with warm side remarks or open questions left before the door bell rings, so the conversation stays alive while the barista cleans the cup, as [Toge Productions — Brewing a Meaningful Experience](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b) documents. The team says in [Game Developer — Making a Cozy Therapeutic Experience](https://www.gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-) that they wanted a quiet place to sit, like a real café.
+- In *Spiritfarer*, the spirits' last lines before crossing the Everdoor stay with the player through the silent boat trip back. The analysis by [University of Cambridge — Spiritfarer](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) suggests that listening may be the most important service Stella offers the spirits.
+
+### 5. In production
+Add a separate `exit_beat` field to every visit scene in the dialogue tool, followed by a mandatory silence `post_exit_cooldown: 1.5–2.2s` before the next customer enters. A new customer arriving within `0.2s` tramples the best exit line you wrote.
+
+### 6. Limits
+If every customer ends with heavy philosophy or a big dramatic line, the shop fills up with stage orators. Save deep lines for pivotal scenes. On ordinary days, small, warm, light remarks are enough.
+
+### 7. Taste test
+> **Ask:** After the door closes, does the character's last line stay in my head for at least three seconds, or have I forgotten it before the text disappears?
+>
+> **Reject if:** an important dramatic or relationship scene ends with "Thanks, goodbye!" or "See you later, my friend!" Rewrite the ending.
+
+## 27. Write Arabic that sounds spoken, never translated
+
+**Use when:** you are writing everyday dialogue in Arabic or localizing it from English.
+
+### 1. Human core
+Arabic players spot wooden translation within two lines. Phrases like «لقد قمتَ بعمل رائع حقاً» ("you have indeed performed great work") use Arabic words on English grammar, and nobody says them in a home or a café. Aim for "white" fusha («فصحى بيضاء»), a light contemporary standard Arabic that every Arab reader understands, with short sentences and direct verbs.
+
+### 2. In practice
+- Keep a blacklist of literal constructions and catch them in every review:
+  - «أنا أشعر بـ» + noun: «أنا أشعر بالتعب الشديد» ("I feel severe tiredness") becomes «هلكتُ من التعب اليوم» ("I'm dead tired today").
+  - «قام بـ» + noun: «لقد قمتُ بتحضير القهوة» ("I performed the preparation of the coffee") becomes «حضّرتُ القهوة» ("I made the coffee").
+  - «هذا يبدو جيداً بالنسبة لي» ("this looks good for me") becomes «موافق، فكرة ممتازة» ("Agreed, great idea"), and «أنا أقدّر ذلك كثيراً» ("I appreciate that a lot") becomes «ما قصّرتَ، هذا يعني لي الكثير» ("You did more than enough, it means a lot").
+  - «هل أنت بخير؟» ("Are you okay?") in every situation becomes a line about the moment: «أنت شاحب اليوم، أكلتَ شيئاً؟» ("You're pale today, have you eaten?").
+- Read every Arabic line aloud before approval. If it makes you stumble or sounds like an old cartoon dub, rewrite it in half the words.
+- Put the verb before the subject and the important thing first. English order (`Subject + Verb`) sounds translated.
+
+### 3. Dead vs alive
+English source: "Hey, I really appreciate you staying open late. I'm feeling pretty overwhelmed right now, to be honest."
+- **Dead:** «مرحباً، أنا أقدّر حقاً بقاءك مفتوحاً في وقت متأخر. أنا أشعر بالإرهاق الشديد في الوقت الحالي، لأكون صادقاً معك.» (Word for word: "Hello, I really value your remaining opened at a late time. I feel severe exhaustion at the current time, to be honest with you.")
+- **Alive:** «الحمد لله أنك ما زلتَ فاتحاً... بصراحة، لم يبقَ فيّ طاقة لمواجهة البيت وحدي الليلة.» ("Thank God you're still open. Honestly, I've got nothing left to face the house alone tonight.")
+
+### 4. In real games
+- *Coffee Talk* and *VA-11 Hall-A* rest on warm listening and everyday simplicity. According to [1StopTranslations — Dialogue Localisation](https://www.1stoptranslations.com/video-games/dialogue-narrative-localisation/), localizing them needs linguists who are writers and understand narrative craft as well as language. This fits the focus on story and atmosphere in [Game Developer — Coffee Talk Devlog #1](https://www.gamedeveloper.com/design/coffee-talk-devlog-1-how-the-game-came-to-be-the-seed-the-anxiety-and-the-belief-of-design-by-subtraction).
+- The method in [Keywords Studios — Game Localization Guide](https://www.keywordsstudios.com/en/about-us/news-events/news/a-step-by-step-guide-to-game-localization/) has linguistic quality assurance (LQA) done by native speakers who play the game and judge the tone. That is how you find calques in daily-life games like *Stardew Valley*.
+
+### 5. In production
+Put a table of 15 banned constructions with live alternatives in `arabic_style_guide.md`: `قام بـ` ("performed"), `أنا أشعر بـ` ("I feel"), `بصفتي` ("in my capacity as"), `بالنسبة لي` ("for me"), repeated `يا إلهي` ("oh my God"), `حظاً سعيداً في ذلك` ("good luck with that"). Run a simple `regex_lint_ar.py` on the Arabic dialogue before each review, so people can judge tone.
+
+### 6. Limits
+Do not swing into a narrow local dialect that players from other Arab countries cannot follow. The best balance for Steam games is white fusha, understood from the Atlantic to the Gulf, with a very light sprinkling of familiar, warm words.
+
+### 7. Taste test
+> **Ask:** If I read this line aloud to an Arab friend without saying it comes from a translated game, would they believe it was written in Arabic?
+>
+> **Reject if:** you can reconstruct the English original word by word from the Arabic structure, as with «لقد قمتَ بعمل عظيم اليوم» ("you have performed great work today"). Rewrite it from scratch.
+
+## 28. Adapt greetings, haggling, and teasing to Arabic manners
+
+**Use when:** you are localizing bargaining, welcomes, and affectionate reproach between shopkeeper and customer into Arabic.
+
+### 1. Human core
+Half the charm of a shop game is the social distance across the counter: how the owner welcomes, haggles, scolds someone for staying away two days, and addresses them. Translate "It's on the house, buddy" as «إنها على المنزل يا رفيقي» ("it is on top of the house, comrade") and the scene goes cold. «على حساب المحل يا طيب» ("on the shop's account, good man") keeps it warm.
+
+### 2. In practice
+- Build a matrix of natural Arabic forms of address by age, closeness, and class. Do not translate `Mr./Ms./Pal/Dude` literally:
+  - A dear older neighbor: «عمّي سالم» ("my uncle Salem") or «خالتي أمينة» ("my aunt Amina"), instead of the dry «السيد سالم» ("Mr. Salem").
+  - A stiff customer at first meeting: «أستاذ نبيل» (a polite "Mr. Nabil") or «سيدي» ("sir"), dropped as the friendship matures.
+  - A close friend or work partner: the bare first name, or a rare light endearment («يا بطل», "champ").
+- Haggle the Arab way, with humor and intimate reproach: «يا رجل، هذا سعر الجملة بالكاد!» ("Man, that's barely wholesale!") / «من أجلك فقط، سأنزل خمس قطع ولا تخبر أحداً» ("For you only, five coins off, and tell no one").
+- Separate loving reproach, which closes distance («غبتَ عنّا ثلاثة أيام، ظننتُك وجدتَ مقهىً أفضل!», "Three days away, I thought you'd found a better café!"), from heavy complaint that makes the player feel guilty.
+- In a fantasy setting, choose phrases with no historical detail foreign to that world: «على حسابي الليلة» ("on me tonight"), «بالهناء والشفاء» ("enjoy it in good health"), «نوّرت المكان» ("you've lit up the place").
+
+### 3. Dead vs alive
+English source: "Come on, cut me a break, buddy! Alright, alright, this one's on the house."
+- **Dead:** «شكراً لاهتمامك أيها الزبون العزيز، لكن هذا السعر غير مقبول لمتجري. هذا المشروب على المنزل يا رفيقي!» ("Thank you for your interest, dear customer, but this price is unacceptable to my shop. This drink is on top of the house, comrade!")
+- **Alive:** «خفّف عنّي قليلاً يا رجل، سأفلس قبل آخر الشهر! ...طيب، عشان وجهك السمح فقط. وهذا الكوب على حساب المحل، اشربه قبل أن يبرد.» ("Go easy on me, man, I'll be broke before the month is out! ...Fine, only for that kind face. And this cup's on the shop, drink it before it cools.")
+
+### 4. In real games
+- In *Coffee Talk*, the nightly welcome and remembering customers' usual orders are the heart of its warm third place.
+- Friendly bargaining in *Recettear*, and lively welcomes and reproach across the counter in *Dave the Diver*, supply half the fun of the trade loop. [1StopTranslations — Dialogue Localisation](https://www.1stoptranslations.com/video-games/dialogue-narrative-localisation/) mentions cultural consultants who adapt social norms for the target market.
+
+### 5. In production
+Add an `address_map` to the characters file that sets how each character addresses the protagonist at 3 friendship levels (`stranger`, `regular`, `close`), for example «يا أستاذ» ("sir"), then «يا جار» ("neighbor"), then the bare name. Arabic address is gendered, so handle the player's gender (`{player_m|player_f}`) in every hospitality line.
+
+### 6. Limits
+Long compliments at every sale («أهلاً وسهلاً بك يا أغلى الناس نوّرت وشرّفت...», "welcome, dearest of people, you light up and honor us...") slow the shop and bore the player within minutes. Keep hospitality short, and save it for moments that deserve it.
+
+### 7. Taste test
+> **Ask:** Do the greeting, haggling, and reproach sound as if they are happening in a warm Arab café or shop where people know each other?
+>
+> **Reject if:** phrases like «على المنزل» (literal "on the house"), «أيها العميل الكريم» ("honored client"), or «يا سيدي العزيز» ("my dear sir") appear between two close friends.
+
+## 29. Keep each character's voice distinct in Arabic
+
+**Use when:** you are reviewing an Arabic localization to stop the cast from melting into one tone.
+
+### 1. Human core
+In English the worker is clipped and sarcastic, the critic is affected, and the teenage girl talks in bursts. Arabic localization often dresses all three in one newsreader's suit, a cold uniform fusha (standard Arabic), and the player reads one person in ten disguises.
+
+### 2. In practice
+- Draw an Arabic register ladder with 4 steps before localization starts, and assign each character a fixed step:
+  1. Dignified or elegant fusha (critic, scholar, aristocrat, ancient spirit): solid structures, precise words, no shortcuts. «أخشى أن هذا المزيج يفتقر إلى التوازن المطلوب» ("I fear this blend lacks the requisite balance").
+  2. Light contemporary fusha (protagonist, journalist, middle characters): natural, medium sentences. «الطعم ناقص شيئاً ما... ربما رشة قرفة؟» ("Something's missing... a pinch of cinnamon, maybe?").
+  3. Sparing daily fusha with a spoken feel (tired worker, sailor, mechanic): short, cut-off sentences, direct verbs, slightly rough sensory words. «شغل اليوم هدّ حيلي... اسكب أي شيء ساخن والسلام» ("Today's work wrecked me... pour anything hot and be done").
+  4. Fast youthful tone (teenager, nervous enthusiast): chained sentences, short hesitations, jumping thoughts. «انتظر، لا، أقصد نعم! جرّبتَها أنت؟» ("Wait, no, I mean yes! Have you tried it?").
+- Keep three structural levers of difference: sentence length, type of metaphor (sea, trade, kitchen, academic), and how lines open and close (a question, a flat verdict, trailing off).
+- Run an Arabic-only blind test. Copy 15 localized lines without speaker names. If you cannot tell the critic, the worker, and the girl apart, the localization has failed, even if it is 100% grammatical.
+
+### 3. Dead vs alive
+English source. Worker: "Today chewed me up. Pour something cold before I pass out." Critic: "An exhausting affair. Do procure something with a modicum of finesse."
+- **Dead:** worker: «إن هذا اليوم كان شاقاً للغاية وأتمنى أن أحصل على مشروب منعش الآن.» ("This day was extremely arduous and I hope to obtain a refreshing drink now.") The critic gets the same sentence with «ممتاز» ("excellent") swapped in.
+- **Alive:** worker: «اليوم عصرني عصراً... اسكب لي شيئاً بارداً قبل أن أسقط فوق الطاولة.» ("Today squeezed me dry... pour me something cold before I drop on the table.") Critic: «يومٌ مُرهق للذائقة حقاً... هلا قدّمتَ لي مزيجاً يليق بهدوء هذه الساعة؟» ("A day most wearying to the palate... might you offer a blend worthy of this quiet hour?")
+
+### 4. In real games
+- In *VA-11 Hall-A*, working-class language is central to Jill and her contrast with rich customers and journalists. [Class & Games — Class and Labour in VA-11 Hall-A and Coffee Talk](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee) analyzes how the work mechanics convey class.
+- In *Spiritfarer* and *Stardew Valley*, each character stands out through rhythm and vocabulary. Finding each a unique voice is one of the questions in the [GDC Vault — Game Writing (301)](<https://gdcvault.com/play/1015167/(301)-Game-Writing>) workshop, and [1StopTranslations — Dialogue Localisation](https://www.1stoptranslations.com/video-games/dialogue-narrative-localisation/) stresses that those voices must survive localization.
+
+### 5. In production
+Add an `arabic_register` field (1 to 4) to the voice card file (`voice_bible.md`), with two approved Arabic reference sentences per character. Assign localization work by character, never by line number, so one translator holds a voice for the whole game.
+
+### 6. Limits
+Do not separate voices by giving each character a random national dialect (Egyptian baker, Gulf blacksmith, Levantine gardener in one imaginary village). It drags in real geography. Vary style, rhythm, and vocabulary inside one harmonious Arabic.
+
+### 7. Taste test
+> **Ask:** Reading only the Arabic, do I hear a clear difference in class, age, and mood between three characters in the same scene?
+>
+> **Reject if:** you can swap a dignified aristocrat's lines with a tired worker's in Arabic and nothing jars. Edit it again.
+
+## 30. Set Arabic dialogue boxes for comfortable RTL reading
+
+**Use when:** you are setting line length, vowel marks, and punctuation in a right-to-left (RTL) interface.
+
+### 1. Human core
+Warm Arabic dialogue can be ruined at the moment of display: crowded lines, letters that come apart during the typewriter effect, question marks on the wrong end of the line. Short vowels are usually left unwritten, so without a mark the reader may take «عِلْم» ("knowledge") for «عَلَم» ("flag").
+
+### 2. In practice
+- Use at most `36–46` characters per line and two to three lines per bubble (English: 55–65). Connected Arabic script needs a font `15–20%` larger and a `line_height` between `1.45` and `1.60` so dots and vowel marks stay clear.
+- Add vowel marks (tashkeel) only on the letter that prevents an immediate misreading: passive verbs («قُطفت» "was picked") and look-alikes («دَيْن» "debt" / «دِين» "religion", «مُرّ» "bitter" / «مَرّ» "passed").
+- Protect bidirectional text (BiDi):
+  - Set the text box to real RTL (`text_direction = RTL`). Right alignment alone (`align_right` on an `LTR` box) throws the question mark and period to the start of the line.
+  - Wrap numbers, percentages, and Latin names (`+15%`, `250 ذهب` "250 gold") in directional isolates (`FSI ... PDI`), or test them in the actual engine, so the sign does not flip to `15%+`.
+- Never build Arabic text one letter per frame (`label.text += char`). It breaks the joins (ligatures) or makes words jitter. Pass the full line to the shaping engine (HarfBuzz/TextServer), then reveal it with `visible_characters` or an RTL-aware visual mask.
+
+### 3. Dead vs alive
+A customer offers an herb to pay off a debt.
+- **Dead:** `؟هل تريد شراء هذه العشبة بـ 50+ قطعة ذهبية لأنني أحتاج سداد دين قديم...` ("?Do you want to buy this herb for 50+ gold pieces because I need to repay an old debt..."). Fake right alignment moved the question mark to the start, the `+` is flipped, unmarked «دين» is ambiguous, and four lines are packed at 1.0 line height.
+- **Alive:** (bubble 1, two lines, real RTL) «أتشتري هذه العشبة بـ 50 قطعة؟ / عليّ دَيْن قديم يجب سداده قبل المغرب.» ("Will you buy this herb for 50? / I've an old debt due before sunset.") (bubble 2) «إن دفعتَ الآن، أضفتُ لك غُصنَ خزامى فوق البيعة.» ("Pay now and I'll add a sprig of lavender.")
+
+### 4. In real games
+- [Keywords Studios — Game Localization Guide](https://www.keywordsstudios.com/en/about-us/news-events/news/a-step-by-step-guide-to-game-localization/) explains that respecting font expansion, bubble limits, and RTL flow, and testing them in the actual UI (LQA), is a basic requirement. It applies to text-heavy games like *Coffee Talk*, *Strange Horticulture*, and *Potion Craft*. [1StopTranslations — Dialogue Localisation](https://www.1stoptranslations.com/video-games/dialogue-narrative-localisation/) adds that names and repeated phrases must stay consistent.
+- Balance the text area and font against the café's restful background so long sessions stay easy on the eye.
+
+### 5. In production
+In Godot 4, enable `TextServerAdvanced` (HarfBuzz and ICU BiDi). Set `RichTextLabel.text_direction = Control.TEXT_DIRECTION_RTL` and `layout_direction = Control.LAYOUT_DIRECTION_RTL`, with a clear screen font such as *IBM Plex Sans Arabic*, *Cairo*, or a high-clarity hand-made Arabic pixel font. In Arabic, mirror the speaker portrait to the right, so the eye starts at the face and flows left.
+
+### 6. Limits
+Marking every letter (`التَّشْكِيلُ الكَامِلُ`, "full vowel marking") creates visual noise, especially on small screens like the Steam Deck. Bubbles that are always under 5 words multiply clicks and break up lyrical sentences.
+
+### 7. Taste test
+> **Ask:** Does my eye flow from right to left with no broken letters and no jumping punctuation or numbers, on both a 1080p screen and a Steam Deck?
+>
+> **Reject if:** a question mark or period jumps to the start of the line, letter joins break during the reveal, or a bubble exceeds 3 crowded lines. Fix it before any playtest.

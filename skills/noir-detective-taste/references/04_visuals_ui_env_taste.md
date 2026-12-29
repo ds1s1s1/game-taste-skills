@@ -1,996 +1,1020 @@
-# ذائقة الألوان والواجهات وتصميم البيئات (Color, UI/UX & Environment Art) — تحقيق واستنتاج / ألعاب مكتب نوار
-
-> **ملاحظة تحريرية للوكيل والمخرج الفني:** هذا المرجع ليس دليلاً للزخرفة البصرية ولا كتالوج «إضاءة سينمائية» جاهزاً؛ بل هو بوصلة **الوضوح القرائي والوزن النفسي** في ألعاب التحقيق والمكتب النوار حيث كل بكسل وظلّ وخط كتابة قد يكون دليلاً أو فخاً. ارجع للذائقة المناسبة قبل رسم أول مشهد أو تصميم أول نافذة، واستخدم «اختبار الذائقة» في نهاية كل بند كحارس بوابة يرفض أي مشهد مظلم موحل أو واجهة بلاستيكية ميتة. إذا تعارضت «الجمالية» مع قدرة عين اللاعب على قراءة الدليل خلال ثانيتين، فالذائقة البشرية تنحاز دائماً للقراءة ثم للمزاج، لا للضوضاء.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-|---|---|---|---|
-| 01 | قصر اللون المشبع على بؤرة الدليل أو الاهتمام وحدها | Saturation Reserved Strictly for Focal Clues | عند ضبط لوحة ألوان مسرح الجريمة أو مشهد التحقيق لمنع تشتت عين اللاعب |
-| 02 | لوحة النوار الملوّن المتحلل بدل الأسود والأبيض المبتذل | Decayed Painterly Noir Over Monochrome Clichés | عند تحديد الهوية اللونية العامة للعبة نوار دون الوقوع في فلتر رمادي كسول |
-| 03 | قيود اللون الواحد (1-Bit) وتدرجات الشاشات القديمة لصقل التركيز | 1-Bit Monochrome & Retro Phosphor Constraint | عند تبني أسلوب لوني مقيد (1-Bit أو فوسفور قديم) لصالح التركيز الذهني |
-| 04 | اختبار التدرج الرمادي للتأكد من أن أفتح قيمة تقود للهدف | Grayscale Value-Check for Focal Hierarchy | قبل اعتماد أي لقطة أو غرفة تحقيق للتحقق من هرمية الضوء والظل |
-| 05 | تباين الدافئ التفاعلي ضد الخلفية الحضرية الباردة | Warm Interactive Accents Against Cold Noir Backdrops | عند تصميم نقاط التفاعل والمصابيح والملفات وسط شوارع وممرات ليلية |
-| 06 | الترميز اللوني الطبقي والوظيفي للدواخل الحضرية المولّدة | Semantic Interior Color Palettes in Noir Cities | عند بناء دواخل متعددة أو إجرائية (شقق، مكاتب، حانات) يجب تمييزها فور الدخول |
-| 07 | توظيف الألوان الترابية الباهتة لإبراز قسوة البيروقراطية | Desaturated Earth & Olive Bureaucratic Palette | عند تصميم ألعاب مكتب وأنظمة شمولية أو إدارية خانقة بلا بهجة زائفة |
-| 08 | توهج الختم الأحمر والأخضر كصدمة بصرية فورية للحكم | High-Contrast Stamp Ink as Instant Verdict Signal | عند تصميم لحظة إصدار القرار أو الختم أو الإدانة على الوثائق |
-| 09 | فصل القريب والوسط والبعيد عبر تدرج الضباب والقيم اللونية | Atmospheric Value Separation Across Depth Planes | عند تداخل الشخصيات والأدلة مع العمارة الخلفية في مشاهد 2D أو 3D |
-| 10 | تلوين شذرات الكلمات المفتاحية وظيفياً لتسريع المسح الذهني | Functional Color-Coding of Lexical Evidence Chips | عند بناء بنك كلمات أو نظام تركيب جمل استنتاجية وشرائح أدلة |
-| 11 | المكتب كحاوية واجهة دايجتيك تغني عن القوائم العائمة | The Deskscape as a Complete Diegetic UI Container | عند تصميم شاشة اللعب الرئيسية لتكون طاولة مادية لا قوائم HUD عائمة |
-| 12 | التايبوغرافي كصوت حيّ يعكس الطبقة والتعليم دون تمثيل صوتي | Dynamic Typography as Character Voice Without VO | عند غياب التمثيل الصوتي أو الرغبة في منح الوثائق والشخصيات نبرة مقروءة |
-| 13 | تقسيم فضاء المكتب لمناطق وظيفية ثابتة تمنع التيه البصري | Zoned Workspace Architecture for High-Speed Inspection | عند ترتيب الشاشة في ألعاب فحص المستندات والاستجواب تحت ضغط الوقت |
-| 14 | الدفتر والمرجع المصوّر كذاكرة خارجية منظِّمة لا مُملِية | The Inspector's Ledger as External Brain, Not Oracle | عند تصميم دفتر التحقيق أو السجل المرجعي دون سرقة الاستنتاج من اللاعب |
-| 15 | الكشف التدريجي للبيانات: ملء بطاقات الهوية مع تقدم الفهم | Progressive Disclosure in Suspect Manifests | عند عرض قوائم مشتبهين طويلة أو شجرات عائلية كثيفة لتفادي الإغراق المعرفي |
-| 16 | لوحة الخيوط والفلين الملموسة لربط الفرضيات بصرياً | Tactile Corkboard & Red-String Hypothesis Mapping | عند تصميم تحقيق مفتوح أو غير خطي يحتاج فيه اللاعب لخريطة ذهنية مادية |
-| 17 | وضوح السؤال المعلّق على الشاشة في كل لحظة تحقيق | Always-Visible Open Objective State on the Case Sheet | عند التأكد أن اللاعب العائد بعد انقطاع يعرف فوراً ما المطلوب إثباته |
-| 18 | إظهار الميكرو-تايبوغرافي والأختام الدقيقة كاختبار بصري حقيقي | Micro-Typography & Seal Details as Inspection Mechanics | عند تصميم جوازات ووثائق وتزويرات بصرية تكون هي جوهر اللغز |
-| 19 | محاكاة أنظمة التشغيل القديمة كواجهة تحقيق أصيلة غير متكلفة | Authentic Retro OS & Dial-Up Browser Diegesis | عند بناء ألعاب أرشيف حاسوبي أو قواعد بيانات شرطة قديمة ومتصفحات تسعينيات |
-| 20 | عكس التدفق البصري RTL وصيانة اتصالية الخطوط في واجهات التحقيق العربية | Full RTL Mirroring & Arabic Cursive Legibility in Case UI | عند تعريب أو تصميم واجهات تحقيق وألواح أدلة وخطوط زمنية باللغة العربية |
-| 21 | الوضوح القرائي أولاً: المساحات السادة تتفوق على التنقيط الصاخب | Readability First: Solid Planes Over Noisy Dithering | عند تطبيق مؤثرات بوست-بروسيسنغ أو ديثيرنغ أو حبوب فيلم فوق مشاهد التحقيق |
-| 22 | اختبار الثواني الثنتين بحجم الشاشة الحقيقي للتحقق من مقروئية الدليل | Two-Second Fullscreen Legibility Test for Clues | عند المراجعة النهائية لكل مسرح جريمة أو لوحة أدلة قبل الشحن |
-| 23 | القطعة البيئية المحددة الواحدة التي تروي الحادثة كاملة | The Singular Specific Prop Over Generic Clutter | عند تأثيث غرفة ضحية أو مكتب مشتبه به دون حشو أغراض متجر أصول مكررة |
-| 24 | السرد البيئي كتسلسل أحداث مرئي عبر تجميع الأغراض لا بعثرتها | Clustered Environmental Storytelling as Visual Sequence | عند ترتيب آثار العنف أو الهروب أو الخيانة في مسرح جريمة صامت |
-| 25 | المشهد الليلي بحاجة لنقطة مضيئة واحدة ومدى كامل من القيم | Night-Scene Lighting With a Focal Pool and Full Value Range | عند إضاءة أزقة ومكاتب ليلية نوار دون إغراقها في سواد مسطّح ميت |
-| 26 | حذف كل ضوء بلا وظيفة إرشادية أو درامية واضحة | Zero Decorative Lights: Every Lamp Serves Composition | عند تنظيف مشاهد 3D أو 2D المثقلة بمصادر ضوء تجميلية تشتت التركيز |
-| 27 | تثبيت الأجسام بالظلال الملامسة للأرض لمنع الطفو البصري | Grounding Shadows Anchoring Characters & Evidence | عند ملاحظة «طفو» الشخصيات أو الأدلة فوق الطاولات والأرضيات |
-| 28 | تباين الشكل النادر وسط الأنماط المتكررة وتجربة إغماض العين | Rare Silhouette Focal Break & Squint-Test Composition | عند تكوين مسارح الجريمة المزدحمة للتأكد من بروز الدليل الشاذ فوراً |
-| 29 | التوازن بين العادي اليومي والغريب المقلق في إضاءة المدن المتهالكة | Balancing the Mundane and the Uncanny in Urban Lighting | عند خلق نوار نفسي معاصر يمزج الواقع اليومي الخانق بقلق داخلي خفي |
-| 30 | قراءة التحول الزمني للمكان عبر تشققات وتعديلات العمارة | Architectural Palimpsest Showing Time Passage | عند إعادة زيارة نفس المكان عبر فصول أو سنوات لكشف التستر والتاريخ المطموس |
-
----
-
-## 01. قصر اللون المشبع على بؤرة الدليل أو الاهتمام وحدها (Saturation Reserved Strictly for Focal Clues)
-
-### 1. الجوهر البشري
-عين المحقق البشري في مسرح الجريمة تلتقط الاستثناء قبل التفاصيل. حين يصرخ كل جدار ولافتة ومصباح في الشاشة بألوان مشبعة، يصاب الدماغ بـ«عمى الضجيج» ويضطر اللاعب لتمشيط البكسلات عشوائياً كمن يبحث عن إبرة في كومة نيون. أما حين تهدئ تشبع البيئة كلها وتحتفظ باللون المشبع كبؤرة نادرة فوق الدليل أو الجرح أو الظرف الورقي، فإن عين اللاعب تنسحب إليه غريزياً دون سهم أصفر ولا توهج مصطنع، فيشعر أنه *اكتشف* الدليل بذكائه البصري لا لأن اللعبة أشارت بإصبعها نحوه.
-
-### 2. التنفيذ العملي
-- طبّق ميزانية تشبع **80 / 15 / 5**: خصّص 80% من مساحة الكادر لدرجات محايدة باهتة (تشبع `Saturation` بين 5% و22%)، و15% للكتل الثانوية (25%–40%)، و5% فقط للبؤرة المحورية بتشبع 65%–85%.
-- امنع تكرار نفس الدرجة المشبعة في الخلفية؛ إذا كان الدم الجاف أو الظرف القرمزي هو الدليل المركزي، اسحب الأحمر من الستائر واللافتات والسجاد في ذلك المشهد.
-- اجعل مساحة البقعة المشبعة صغيرة وحادة الحواف (لا تتجاوز 3%–7% من إجمالي الشاشة) حتى تحافظ على «صدمتها» البصرية ولا تتحول إلى لون خلفية.
-- اختبر المشهد بنظرة خاطفة بعد خفض تشبع البيئة 15% إضافية؛ ستكتشف أن المشهد يزداد فخامة ووقاراً نوارياً مع كل جرعة تهدئة.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مشهد مكتب تحقيق مليء بلافتات نيون وردية وسماوية خارج النافذة، سجادة حمراء فاقعة، كتب زرقاء مشبعة، ومصباح أخضر متوهج — ثم يُضاف فوق الدليل دائرة متلألئة لأن أحداً لا يستطيع رؤيته وسط المهرجان اللوني.
-- **حيّ ✅ (ذائقة بشرية):** شارع مطير كله من الرمادي الأردوازي والكحلي المطفأ والبني المبلول؛ وفي زاوية الرصيف تتدلى بطاقة قطار صفراء خافتة التشبع لكنها الأكثر دفئاً في اللقطة، تشدّ العين فوراً بلا أي أيقونة تفاعل عائمة.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Lacuna**، تبقى ممرات المحطات والمكاتب غارقة في أزرق فولاذي ورمادي خافت بينما تُحجز البقع الدافئة والمشبعة للواجهات الإخبارية الحاسمة والمقتنيات التي تستوجب التوقف، على ضوء مبادئ ضبط الإضاءة والتكوين الليلي في [مقال 80.lv عن تكوين المشاهد الليلية](https://80.lv/articles/working-on-lighting-and-composition-for-a-night-scene)؛ ويرصد تحليل [VaporLens للعبة Lacuna](https://vaporlens.app/app/1364100/lacuna_a_scifi_noir_adventure) إشادة بفنها البكسلي المعبّر.
-- في **Papers, Please**، تلتزم الشاشة كلها بدرجات الرمادي الطيني والزيتوني الباهت، مما يجعل شريط التنبيه الأحمر أو رمز الختم أو علامة التناقض اللونية تصيب عين اللاعب كالإنذار اللحظي؛ وقد خطّط بوب منذ المخططات الأولى في [مدونة لوكاس بوب لتطوير Papers, Please](https://dukope.com/devlogs/papers-please/tig-00/) لأن يقتصر كل عنصر أو خلفية على نحو ثلاث درجات لونية.
-
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، ضع طبقة `WorldEnvironment` مع `Adjustment -> Saturation` مضبوطاً على `0.72`–`0.82` للخلفية، أو مرّر ألوان الخامات عبر باليتة مقيّدة (`Palette LUT`) في Blender قبل الخبز، ثم استثنِ أدوات الدليل التفاعلية بمادة ذات تشبع محلي أعلى قليلاً (`albedo` نظيف دون `emission` فاقع). وفي الألعاب ثنائية الأبعاد، افصل طبقة الخلفية عن طبقة الأدلة بحيث تخضع الخلفية دائماً لعقدة تخفيف تشبع موحدة تضمن تفوق الأدلة تلقائياً.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّل الأمر إلى قاعدة ميكانيكية مكشوفة — كل شيء رمادي وكل غرض ملوّن يعني «اضغط هنا» — فإنك تعيد اختراع `Detective Vision` بأسلوب مستتر وتقتل متعة البحث. اترك دائماً 1–2 عنصر بيئي ثانوي بدرجة لونية معتدلة غير تفاعلية (مثل وردة ذابلة أو لافتة مقهى بعيدة) ليظل الدماغ يميّز بين «الجو» و«الدليل» بذكاء.
+# Noir detective: color, UI, and environments
+
+30 entries. Read the index, then only the entries you need. Entries 1 to 10 cover color, 11 to 20 UI, 21 to 30 environments and light.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Reserve saturated color for the clue](#01-reserve-saturated-color-for-the-clue) | You are setting the palette of a crime scene or investigation shot and the player's eye keeps wandering. |
+| 02 | [Build noir from decayed color instead of grayscale](#02-build-noir-from-decayed-color-instead-of-grayscale) | You are choosing the overall color identity of a noir game and a gray filter looks like the easy answer. |
+| 03 | [Design for one-bit from the first day](#03-design-for-one-bit-from-the-first-day) | You are adopting a restricted color style (1-bit or old phosphor) to help the player concentrate. |
+| 04 | [Check the value hierarchy in grayscale](#04-check-the-value-hierarchy-in-grayscale) | You are about to approve a shot or an investigation room and want proof that light and shadow lead somewhere. |
+| 05 | [Light interactive spots warm against a cold city](#05-light-interactive-spots-warm-against-a-cold-city) | You are placing interaction points, lamps and files in night streets and corridors. |
+| 06 | [Let interior palettes reveal who lives there](#06-let-interior-palettes-reveal-who-lives-there) | You are building many or procedural interiors (apartments, offices, bars) that must be told apart on entry. |
+| 07 | [Use faded olive and brown for bureaucracy](#07-use-faded-olive-and-brown-for-bureaucracy) | You are designing a desk game about a totalitarian or suffocating administration. |
+| 08 | [Save stamp red and green for verdicts](#08-save-stamp-red-and-green-for-verdicts) | You are designing the moment a decision, stamp or conviction lands on a document. |
+| 09 | [Separate depth planes with fog and value](#09-separate-depth-planes-with-fog-and-value) | Characters and clues overlap with background architecture in a 2D or 3D scene. |
+| 10 | [Color word chips by category](#10-color-word-chips-by-category) | You are building a word bank, a deduction sentence builder or evidence chips. |
+| 11 | [Make the desk the whole interface](#11-make-the-desk-the-whole-interface) | You are designing the main play screen as a physical table with no floating HUD. |
+| 12 | [Give each class of speaker its typeface](#12-give-each-class-of-speaker-its-typeface) | There is no voice acting, or you want documents and characters to have a tone the player can read. |
+| 13 | [Lock the desk into fixed zones](#13-lock-the-desk-into-fixed-zones) | You are laying out a document-checking or interrogation screen played under time pressure. |
+| 14 | [Let the notebook record facts, never conclusions](#14-let-the-notebook-record-facts-never-conclusions) | You are designing a detective's notebook or reference ledger and do not want it to solve the case. |
+| 15 | [Unblur suspects as evidence comes in](#15-unblur-suspects-as-evidence-comes-in) | You are showing a long suspect list or dense family tree and want to avoid flooding the player. |
+| 16 | [Let the player pin and string the board](#16-let-the-player-pin-and-string-the-board) | You are designing an open or nonlinear investigation that needs a physical mind map. |
+| 17 | [Keep the open question on screen](#17-keep-the-open-question-on-screen) | You want a player returning after a break to know at once what has to be proven. |
+| 18 | [Draw forgeries the naked eye can catch](#18-draw-forgeries-the-naked-eye-can-catch) | You are designing passports, documents and forgeries that are the puzzle itself. |
+| 19 | [Fake the old computer, keep modern speed](#19-fake-the-old-computer-keep-modern-speed) | You are building a computer archive game, an old police database or a 1990s browser. |
+| 20 | [Mirror the whole case interface for Arabic](#20-mirror-the-whole-case-interface-for-arabic) | You are localizing or designing investigation screens, evidence boards or timelines in Arabic. |
+| 21 | [Keep solid areas over faces and clues](#21-keep-solid-areas-over-faces-and-clues) | You are laying post-processing, dithering or film grain over an investigation scene. |
+| 22 | [Test every scene for two seconds, full screen](#22-test-every-scene-for-two-seconds-full-screen) | You are doing the final review of a crime scene or evidence board before shipping. |
+| 23 | [Pick one specific prop to tell the story](#23-pick-one-specific-prop-to-tell-the-story) | You are furnishing a victim's room or suspect's office and reaching for the asset pack. |
+| 24 | [Cluster props into a readable chain of events](#24-cluster-props-into-a-readable-chain-of-events) | You are arranging traces of violence, escape or betrayal in a silent crime scene. |
+| 25 | [Give every night scene one bright pool](#25-give-every-night-scene-one-bright-pool) | You are lighting noir alleys and offices at night and the screen keeps going flat black. |
+| 26 | [Delete every light that has no job](#26-delete-every-light-that-has-no-job) | You are cleaning up a 3D or 2D scene overloaded with cosmetic lights. |
+| 27 | [Ground everything with contact shadows](#27-ground-everything-with-contact-shadows) | Characters or clues seem to float above tables and floors. |
+| 28 | [Break a repeating pattern at the crime](#28-break-a-repeating-pattern-at-the-crime) | You are composing a crowded crime scene and the odd clue has to stand out at once. |
+| 29 | [Light the city ordinary, then slightly wrong](#29-light-the-city-ordinary-then-slightly-wrong) | You are making contemporary psychological noir that mixes suffocating daily life with hidden unease. |
+| 30 | [Show passing years in the architecture](#30-show-passing-years-in-the-architecture) | The player revisits the same place across chapters or years, and a cover-up or erased history has to show. |
+
+## 01. Reserve saturated color for the clue
+
+**Use when:** you are setting the palette of a crime scene or investigation shot and the player's eye keeps wandering.
+
+### 1. Human core
+A person looking over a crime scene notices the exception first. When every wall, sign and lamp is saturated there is no exception, so the player combs the screen pixel by pixel. Quiet the room and leave one saturated spot on the wound or the envelope, and the player finds it unaided.
+
+### 2. In practice
+- Budget saturation 80 / 15 / 5. Give 80% of the frame to dull neutrals (`Saturation` 5% to 22%), 15% to secondary masses (25% to 40%), and 5% to the focal point (65% to 85%).
+- Do not repeat the focal hue in the background. If dried blood or a crimson envelope is the clue, pull red out of the curtains, signs and carpet in that scene.
+- Keep the saturated patch small and hard-edged, 3% to 7% of the screen at most. Any larger and it reads as a background color.
+- Drop the environment's saturation by another 15% and glance at the shot again. It usually looks more noir.
+
+### 3. Dead vs alive
+- **Dead:** a detective's office with pink and cyan neon outside the window, a bright red carpet, saturated blue books and a glowing green lamp. Someone then adds a sparkling ring over the clue because nobody can see it.
+- **Alive:** a rainy street in slate gray, dull navy and wet brown. At the edge of the curb hangs a small yellow train ticket, the only warm, saturated thing in the shot. No floating icon.
+
+### 4. In real games
+- *Lacuna* keeps its stations and offices in steel blue and soft gray, and holds warm, saturated spots for key news displays and items worth stopping at. [80.lv's article on composing night scenes](https://80.lv/articles/working-on-lighting-and-composition-for-a-night-scene) covers the lighting principles behind this kind of shot. [VaporLens on Lacuna](https://vaporlens.app/app/1364100/lacuna_a_scifi_noir_adventure) records praise for its expressive pixel art.
+- *Papers, Please* sits in muddy gray and faded olive, so a red alert, a stamp or a discrepancy mark hits like an alarm. From the first mockups, [Lucas Pope's development log](https://dukope.com/devlogs/papers-please/tig-00/) planned to limit each element or background to about three tones.
+
+### 5. In production
+In Godot 4, use a `WorldEnvironment` with `Adjustment -> Saturation` at `0.72` to `0.82` for the background, or run material colors through a restricted palette (`Palette LUT`) in Blender before baking. Exempt interactive clues with a material of slightly higher local saturation: clean `albedo`, no loud `emission`. In 2D, run the whole background layer through one desaturation node and keep clues on a separate layer.
+
+### 6. Limits
+If everything is gray and every colored object means "click here," you have rebuilt `Detective Vision` in disguise and killed the search. Always leave 1 or 2 moderately colored props that do nothing, such as a wilted rose or a distant café sign, so the player still has to tell atmosphere from evidence.
+
+### 7. Taste test
+> **Ask:** Does the highest saturation in the frame sit on the key clue or intended dramatic point, with no background decoration competing?
+>
+> **Reject if:** a background sign or dead piece of furniture pulls the eye before the clue in the first second, or the clue needs an interaction sparkle to be seen. Desaturate the background and redistribute.
+
+## 02. Build noir from decayed color instead of grayscale
+
+**Use when:** you are choosing the overall color identity of a noir game and a gray filter looks like the easy answer.
+
+### 1. Human core
+Noir color shows a world that has worn out. A black and white filter over an ordinary 3D scene reads as a surface copy of 1940s films. Rust, bruise purple, sick yellow, mold green and wet harbor fog let the player sense the damp and the poverty before reading a line.
+
+### 2. In practice
+- Build the palette from 4 decayed families: rust and burnt clay (the worn-out past), bruise purple and cloud gray (exhaustion), pale sulfur or nicotine yellow (bad indoor light), and cold coastal blue (isolation).
+- Break pure grays (R=G=B). Mix a cold touch into every shadow (navy or dark moss green) and a dirty warm touch into every lit area (ocher or pale amber), so shadows look painted in oil.
+- Add brushed gradients, damp stains and peeling paint to walls, with `Color Variation` of 8% to 15% on large surfaces, to kill the clean plastic look.
+- Shift the palette with time and the city's mood, such as a pale snowy morning turning into a rusty evening heavy with rain. The walls then show the days of the case passing.
+
+### 3. Dead vs alive
+- **Dead:** a shader with `Desaturate = 100%`, raised `Contrast`, white raindrops and one red lamp in imitation of Sin City, laid over clean store assets with no history.
+- **Alive:** the courtyard of a decaying hotel. Hospital-green paint peels off the walls under a gray-violet sky, and the mud puddles hold the sick yellow of an old kitchen window. One look tells you how this district failed.
+
+### 4. In real games
+- ZA/UM artist Kaspar Tamsalu tells [MCV/DEVELOP](https://mcvuk.com/business-news/we-knew-immediately-that-we-needed-to-make-a-game-with-a-striking-and-unique-look-to-accompany-the-writing-a-look-that-would-balance-the-mundane-with-the-unfamiliar-and-strange-the-art/) that the *Disco Elysium* team wanted a striking look that balanced the ordinary with the unfamiliar, and drew on fine-art painters. The result is an expressive, decaying oil style that fits the political and psychological wreck of Martinaise.
+- *Shadows of Doubt*, with its hard voxels, also avoids black and white. Its gloomy colored palettes, wet and dusty, give each district a lived-in identity. [ColePowered devblog 14](https://colepowered.com/shadows-of-doubt-devblog-14-interior-colours/) documents how interior colors are chosen by the resident's personality.
+
+### 5. In production
+Skip `PBR Photorealism`, which eats the budget and still looks lifeless. In Blender, paint `Albedo` with broad brush strokes and give `Roughness` coarse contrast: 0.65 for flaking plaster, 0.15 for puddles and oil. In Godot 4, use `ColorCorrection` with a `GradientTexture1D` or a 3D `LUT` that pushes shadows toward navy-violet and highlights toward tired amber, instead of a raw desaturation filter.
+
+### 6. Limits
+If every surface becomes a muddy brown of similar value, you get a `Muddy Palette` where characters merge with walls and the shot goes flat. Always keep some cold, fairly clean areas to breathe (sky, wet asphalt, glass). They give the decayed colors weight and contrast.
+
+### 7. Taste test
+> **Ask:** Freeze the shot and hide the main character. Do the colors alone carry gloom and long decay, without a flat black and white filter?
+>
+> **Reject if:** the shot looks artificially gray from a post-process filter, or is one brown mud where edges get lost. Rebuild the palette from the materials themselves.
+
+## 03. Design for one-bit from the first day
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يقع أعلى تشبع لوني في الكادر فوق الدليل المحوري أو النقطة الدرامية المقصودة دون منافسة من زخارف الخلفية؟
-> **شرط الرفض:** إذا سحبت لافتة خلفية أو قطعة أثاث صماء عين المشاهد قبل الدليل في أول ثانية، أو احتجت إلى إضافة «بريق تفاعلي» فوق الدليل ليُرى، فالمشهد ميت ويجب سحب تشبع الخلفية وإعادة التوزيع.
+**Use when:** you are adopting a restricted color style (1-bit or old phosphor) to help the player concentrate.
 
----
+### 1. Human core
+In a pure deduction game, rich color and modern light effects invite the player to admire the view when they should be analyzing it. Two values, or the phosphor of an old monitor (IBM green, Zenith amber), put them in the posture of someone studying an archive illustration. What remains is shapes, faces, and who stands next to whom.
 
-## 02. لوحة النوار الملوّن المتحلل بدل الأسود والأبيض المبتذل (Decayed Painterly Noir Over Monochrome Clichés)
+### 2. In practice
+- Do not add `1-Bit` as a filter in the last week. From day one, build models and lighting to work in pure 8-bit gray, then convert to `1-Bit` with ordered dithering: `8x8 Bayer Matrix` for regular surfaces, `Blue Noise` for organic ones.
+- Anchor the dither pattern to camera angles or a surrounding sphere (`Sphere-Mapped Dithering`), so the dots do not boil or swim when the head turns and make the player dizzy.
+- Offer 3 to 6 historical color profiles in settings: cream paper Macintosh, green IBM 5151 phosphor, warm Zenith amber, low-contrast gray LCD. Pure white on pure black (`#FFFFFF` on `#000000`) tires many players' eyes after about 20 minutes.
+- Draw thin black or white outlines (light `Edge Detection`) only around faces and key objects, to lift them off the dithered surfaces behind.
 
-### 1. الجوهر البشري
-النوار الحقيقي ليس «غياب اللون» بل هو **تآكل العالم ومرض الذاكرة**. عندما يرمي مطوّر كسول فلتر أسود وأبيض فوق مشهد ثلاثي الأبعاد عادي ويسميه «نوار»، يقرأ اللاعب فوراً أنه تقليد سطحي لأفلام الأربعينيات بلا روح. على العكس، حين تلوّن المدينة بدرجات الصدأ والبنفسجي الكدمي والأصفر المريض والأخضر العفن وضباب الميناء الرطب، فإنك تخلق كآبة عضوية تُشعر اللاعب برائحة الرطوبة واليأس الاجتماعي في معدته قبل أن يقرأ سطراً واحداً.
+### 3. Dead vs alive
+- **Dead:** an ordinary 3D scene with arbitrary lighting and a `Threshold 0.5` shader on top. Faces dissolve into solid black and the dots crawl like electric ants whenever the mouse moves.
+- **Alive:** clean geometry on a ship's deck, with lighting contrast planned in advance and dithering that holds still when you turn. Switch to green phosphor or warm paper and every button, tattoo and weapon still reads.
 
-### 2. التنفيذ العملي
-- ابنِ لوحة نوار «مريضة وحيّة» من 4 عائلات لونية متحللة: **صدأ وطين محروق** (الماضي المتهالك)، **بنفسجي كدمي ورمادي سحابي** (الإنهاك النفسي)، **أصفر كبريتي أو نيكوتيني باهت** (الإضاءة الداخلية الرديئة)، و**أزرق ساحلي بارد** (العزلة).
-- اكسر الرماديات الصافية (R=G=B)؛ امزج كل ظل بلمسة باردة (كحلي أو أخضر طحلبي داكن) وكل منطقة مضاءة بلمسة دافئة متسخة (مغرة أو كهرمان باهت) لتبدو الظلال مرسومة بالزيت لا مقتطعة بالحاسوب.
-- أضف تدرجاً سطحياً مرسوماً بالفرشاة أو بقع رطوبة وتقشّر طلاء على الجدران (`Color Variation` بمقدار 8%–15% على المساحات الكبيرة) لقتل مظهر البلاستيك النظيف.
-- اربط تحول اللوحة اللونية بالزمن والحالة النفسية للمدينة (صباح ثلجي شاحب يتحول لمساء صدئ مثقل بالمطر) ليحسّ اللاعب بمرور أيام التحقيق على جدران المكان نفسه.
+### 4. In real games
+- Lucas Pope built the rendering of *Return of the Obra Dinn* around a `1-Bit` limit inspired by early Macintosh computers. The game offers historical display options (Macintosh, IBM 5151, IBM 8503, Zenith ZVM 1240, LCD). Pope covers the inspiration and the handling of dither flicker on [PlayStation Blog](https://blog.playstation.com/archive/2019/10/17/lucas-pope-on-return-of-the-obra-dinns-art-style), and [Game Developer](https://www.gamedeveloper.com/design/lucas-pope-and-the-rise-of-the-1-bit-dither-punk-aesthetic) discusses the rise of the 1-bit aesthetic.
+- [VaporLens' analysis of Obra Dinn reviews](https://vaporlens.app/app/653530/return_of_the_obra_dinn) found that, for all the admiration, some players had eye strain, headaches and trouble telling some faces apart. Treat comfortable two-color palettes as an `Accessibility` requirement.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تطبيق Shader `Desaturate = 100%` مع زيادة `Contrast` وقطرات مطر بيضاء ومصباح أحمر وحيد بأسلوب «Sin City» المبتذل فوق أصول متجر نظيفة وخالية من التاريخ.
-- **حيّ ✅ (ذائقة بشرية):** فناء فندق متآكل جدرانه مغطاة ببقايا طلاء أخضر مستشفي مقشّر، تحت سماء رمادية بنفسجية، بينما تنعكس برك الطين بلون أصفر مريض من نافذة مطبخ قديم، فتقرأ تاريخ الفشل الطبقي للمنطقة بنظرة واحدة.
+### 5. In production
+In Godot 4, render inside a `SubViewport` at a fixed internal resolution (`640×360` or `960×540`, which both scale to 1080p by a whole number) and scale up with `Nearest`, so dots line up without `Bilinear` blur. Write a `canvas_item` shader that compares baked or live gray lighting to `Bayer8x8`. Pass the two colors as `uniform vec4 dark_col, light_col`, so the settings menu switches phosphor modes instantly without rebuilding a material.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Disco Elysium**، يروي فنان ZA/UM كاسبار تامسالو في [حوار MCV/DEVELOP](https://mcvuk.com/business-news/we-knew-immediately-that-we-needed-to-make-a-game-with-a-striking-and-unique-look-to-accompany-the-writing-a-look-that-would-balance-the-mundane-with-the-unfamiliar-and-strange-the-art/) أن الفريق أراد مظهراً لافتاً يوازن بين العادي وغير المألوف، مستلهماً رسامي الفن التشكيلي؛ فجاء أسلوب زيتي تعبيري متحلل يجسّد مدينة مارتينيز المكسورة سياسياً ونفسياً.
-- حتى في **Shadows of Doubt** ذات الـ Voxel الحاد، تتفادى اللعبة الأسود والأبيض المبتذل لصالح باليتات ملوّنة كئيبة مبللة بالمطر والغبار تمنح كل حيّ هوية بصرية معيشة. وفي الدواخل توثّق [مدوّنة ColePowered رقم 14](https://colepowered.com/shadows-of-doubt-devblog-14-interior-colours/) كيف تُختار الألوان بحسب شخصية الساكن.
+### 6. Limits
+If puzzles depend on fine color differences (blood versus wine, matching wires or documents), `1-Bit` destroys them. It causes headaches in fast scenes or action combat, and works best in still or slow ones.
 
-### 5. تطبيقها في الإنتاج
-بدلاً من بناء أصول فائقة الواقعية (`PBR Photorealism`) تستنزف الميزانية وتبدو ميتة، صمّم في **Blender** خامات `Albedo` مرسومة بضربات فرشاة عريضة وتباين خشن في `Roughness` (بين 0.65 للجص المتقشّر و0.15 للبرك والزيت). في **Godot 4**، استخدم `ColorCorrection` بملف `GradientTexture1D` أو `LUT` ثلاثي الأبعاد يميل بالظلال نحو البنفسجي الكحلي وبالأضواء نحو الكهرمان المتعب، بدلاً من فلتر سحب اللون الخام.
+### 7. Taste test
+> **Ask:** Can a stranger read facial expressions and small objects in the one-color scene for 30 minutes straight, with no headache and no jittering dots as the camera moves?
+>
+> **Reject if:** the dither pattern shakes on rotation, or a suspect's face melts into black and white blocks where nose and eyes cannot be told apart. Redo the lighting and anchor the dither.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المبالغة في «اتساخ» اللوحة اللونية وتحويل كل السطوح إلى بني طيني متقارب القيم يُنتج لوحة موحلة (`Muddy Palette`) تتشابه فيها الشخصيات مع الجدران وتفقد اللقطة بريقها. حافظ دائماً على مساحات تنفس باردة نظيفة نسبياً (سماء، إسفلت رطب، زجاج) لتمنح الألوان المتحللة وزناً وتبايناً يريح العين.
+## 04. Check the value hierarchy in grayscale
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أوقفت اللقطة وأخفيت الشخصية الرئيسية، هل تنقل الألوان وحدها إحساس الكآبة والتآكل التاريخي دون أن تلجأ لفلتر أسود وأبيض مسطّح؟
-> **شرط الرفض:** إذا بدت اللقطة كمشهد «رمادي مصطنع» بفعل فلتر ما بعد المعالجة أو كوحل بني موحد تتوه فيه الحواف، فالتوجيه اللوني ميت ويجب إعادة بناء لوحة الألوان من الخامات نفسها.
+**Use when:** you are about to approve a shot or an investigation room and want proof that light and shadow lead somewhere.
 
----
+### 1. Human core
+The eye maps a room by its lightest patch and darkest shadow before it cares about red or blue. If the clue shares the wall's `Value`, the player circles the room until they get bored or start `Pixel Hunting`.
 
-## 03. قيود اللون الواحد (1-Bit) وتدرجات الشاشات القديمة لصقل التركيز (1-Bit Monochrome & Retro Phosphor Constraint)
+### 2. In practice
+- At the end of every lighting pass, convert the full screenshot to grayscale with true `Luminance Desaturation`, not a plain RGB average.
+- Check that the highest `Local Value Contrast`, the lightest value (75% to 95%) beside the deepest shadow (5% to 20%), falls on the clue, victim or suspect. An empty chandelier or side window must not hold it.
+- Split the scene into 3 value ranges that do not overlap: background in a tight band (15% to 35%), middle layer (35% to 55%), and a focal point that breaks upward (70% to 90%) or downward as a sharp `Silhouette` against light.
+- Test twice, once full screen and once at postage-stamp size (`240px` wide). If the target disappears when small, the values are broken however good the colors look.
 
-### 1. الجوهر البشري
-القيود الصارمة حين تكون مقصودة ومبرّرة فنياً تحرر العقل البشري بدلاً من خنقه. في لعبة استنتاج صافي، الألوان الكثيرة والانكسارات الضوئية الحديثة قد تكون مشتتاً يغري الدماغ بالتأمل السلبي بدلاً من التحليل النشط. أما حين تجرّد العالم إلى قيمتين لونيتين فقط (`1-Bit`) أو إلى فوسفور شاشة قديمة (أخضر IBM أو كهرماني Zenith)، فإنك تفرض على العقل وضعية «فحص الأرشيف والرسوم التوضيحية» وتجعله يركز بالكامل على الأشكال، والوجوه، والعلاقات المكانية.
+### 3. Dead vs alive
+- **Dead:** a noir office with lovely colors, walls at 65%, desk at 60%, case file at 62%. Remove the color and the room is one gray carpet with a bright, irrelevant exit sign in the corner.
+- **Alive:** remove the color and the walls drop to a solid dark gray (20% to 30%). In the desk lamp's bright cone (85%) lies a torn statement with a hard shadowed edge. You look there within half a second.
 
-### 2. التنفيذ العملي
-- لا تبنِ أسلوب `1-Bit` كفلتر يُضاف في آخر أسبوع؛ صمّم النماذج والإضاءة منذ اليوم الأول لتعمل على 8-bit رمادي نقي ثم تُحوَّل لـ `1-Bit` بمصفوفة تنقيط منظّمة (`8x8 Bayer Matrix` للأسطح المنتظمة + `Blue Noise` للعضويات).
-- ثبّت خريطة التنقيط بالنسبة إلى زوايا الكاميرا أو الكرة المحيطة (`Sphere-Mapped Dithering`) حتى لا «تغلي» النقاط أو تسبح على الشاشة أثناء حركة الرأس فتصيب اللاعب بالدوار.
-- وفّر في الإعدادات 3 إلى 6 ملفات ألوان تاريخية مريحة للعين (ورقي كريمي Macintosh، فوسفور أخضر IBM 5151، كهرماني دافئ Zenith، رمادي LCD منخفض التباين) لأن التباين الحاد للأبيض النقي مع الأسود النقي (`#FFFFFF` على `#000000`) يُرهق عين شريحة كبيرة من اللاعبين بعد 20 دقيقة.
-- استخدم حدوداً سوداء أو بيضاء رفيعة (`Edge Detection` خفيف) حول الوجوه والأدوات المحورية فقط لفصلها عن الأسطح المنقطة خلفها.
+### 4. In real games
+- Noir lighting needs a full range of values even at night. The artist in [80.lv's article on night lighting and composition](https://80.lv/articles/working-on-lighting-and-composition-for-a-night-scene) says the scene needed at least one bright area. A quick grayscale check confirms that the brightest patch leads to the story target, the principle behind the platforms and stations in *Lacuna*.
+- In 1-bit, *Return of the Obra Dinn* has nothing but value hierarchy, and anything without clear contrast melts into its background. Pope put legibility first, with drawn outlines and calculated dithering, as he explains on [PlayStation Blog](https://blog.playstation.com/archive/2019/10/17/lucas-pope-on-return-of-the-obra-dinns-art-style).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** أخذ مشهد 3D عادي مضاءً بإضاءة عشوائية ورمي Shader عتبة ثنائية (`Threshold 0.5`) فوقه، فتتلاشى الملامح في كتل سوداء صماء وتتراقص النقاط كـ«نمل كهربائي» كلما حرّك اللاعب الفأرة.
-- **حيّ ✅ (ذائقة بشرية):** هندسة نظيفة بتباين إضاءة محسوب مسبقاً على سطح السفينة، مع تنقيط ثابت لا يهتز عند الالتفات، وإمكانية التبديل لفوسفور أخضر أو ورقي دافئ يحفظ وضوح كل زر ووشم وسلاح في المشهد.
+### 5. In production
+In Godot 4, add a `DebugGrayscaleLayer` on a development-only shortcut such as `F9`, with a shader that computes luminance: `dot(col.rgb, vec3(0.2126, 0.7152, 0.0722))`. Make `F9` mandatory before every scene review. In Blender, use `Compositor -> RGB to BW`. Do not start polishing color until the image works completely in black and white.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Return of the Obra Dinn**، بنى لوكاس بوب محرك الإظهار كله حول قيد `1-Bit` مستلهماً حواسيب Macintosh الأولى، مع خيارات شاشات تاريخية داخل اللعبة (Macintosh، IBM 5151، IBM 8503، Zenith ZVM 1240، LCD) لإبقاء اللاعب في حالة تركيز استنتاجي بارد؛ وقد روى بوب في [مقال PlayStation Blog عن أسلوب Obra Dinn الفني](https://blog.playstation.com/archive/2019/10/17/lucas-pope-on-return-of-the-obra-dinns-art-style) مصدر الإلهام ومعالجته لوميض التنقيط، وتناوله [Game Developer عن صعود جمالية الـ 1-Bit](https://www.gamedeveloper.com/design/lucas-pope-and-the-rise-of-the-1-bit-dither-punk-aesthetic).
-- ورغم الإعجاب الكبير، كشف تحليل [VaporLens لمراجعات Obra Dinn](https://vaporlens.app/app/653530/return_of_the_obra_dinn) أن بعض اللاعبين عانوا من إجهاد العين والصداع وصعوبة تمييز بعض الوجوه، مما يثبت أن توفير باليتات ثنائية مريحة ليس رفاهية بل ضرورة إتاحة (`Accessibility`).
+### 6. Limits
+The clue need not be the lightest thing. Sometimes the strongest focus is the darkest mass: a pistol, or a figure in a backlit corridor. The rule is highest local value contrast at the target. Put a white spotlight on every interactive object and the rooms stop being believable.
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، اعمل داخل `SubViewport` بدقة داخلية مضبوطة (مثل `800×450` أو `960×540` مضاعفة بوضوح `Nearest`) بحيث تصطف النقاط بلا تمويه `Bilinear` قبيح. اكتب `canvas_item` shader يقرأ الإضاءة الرمادية المخبوزة أو الحية ويقارنها بـ `Bayer8x8`، مع إرسال لونين متغيرين كـ `uniform vec4 dark_col, light_col` لتبديل أوضاع الفوسفور فورياً في قائمة الإعدادات دون إعادة بناء أي خامة.
+### 7. Taste test
+> **Ask:** With the shot in true grayscale, does a stranger's eye land straight on the clue or intended dramatic point without drifting to the edges of the frame?
+>
+> **Reject if:** the brightest patches are scattered in unimportant corners, or the clue matches its table in gray (less than 20% luminance difference). Refuse the lighting before any color work.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت لعبتك تعتمد على تمييز أدلة لونية دقيقة (مثل كشف بقع دم مقابل نبيذ أو مطابقة ألوان أسلاك ومستندات)، فإن قيد `1-Bit` سيدمر اللغز ويحصر أدواتك. كما أن تطبيقه على مشاهد سريعة الحركة أو قتال حركي يسبب صداعاً فورياً؛ قوته الحقيقية في المشاهد الثابتة أو بطيئة الإيقاع التي تُتأمَّل بهدوء.
+## 05. Light interactive spots warm against a cold city
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب غريب قراءة تعابير الوجوه والأدوات الصغيرة في المشهد أحادي اللون لمدة 30 دقيقة متواصلة دون صداع أو اهتزاز نقاط أثناء تحريك الكاميرا؟
-> **شرط الرفض:** إذا اهتزّت مصفوفة التنقيط عند الدوران أو ذابت ملامح المشتبه به في كتل سوداء وبيضاء متداخلة لا تُميَّز منها الأنف والعينان، فالـ Shader ميت ويجب إعادة ضبط الإضاءة وتثبيت التنقيط.
+**Use when:** you are placing interaction points, lamps and files in night streets and corridors.
 
----
+### 1. Human core
+On a cold, wet night people drift toward warmth: a café behind wet glass, a cigarette ember, a brass desk lamp. Use that pull as silent direction. Keep the streets and dead corridors cold, and let the doors that open, the desks and the people glow warm, so the detective walks there without an arrow.
 
-## 04. اختبار التدرج الرمادي للتأكد من أن أفتح قيمة تقود للهدف (Grayscale Value-Check for Focal Hierarchy)
+### 2. In practice
+- Set background and non-interactive lighting between 5800K and 8500K (moon blue, foggy gray, cold street blue).
+- Set human interaction sources (desk lamps, witnesses' windows, phone booths, live news screens) between 2400K and 3400K (warm amber, tungsten, coppery orange).
+- Blend warm into cold softly at the edge of the pool, with warm light reflected on cold wet asphalt, so the warm spots do not look like stickers.
+- Grade the warmth: warmest for the main goal, less warm for side paths, fully cold for blank walls and closed areas.
 
-### 1. الجوهر البشري
-اللون يجلب المزاج، لكن **القيمة الضوئية (`Value`) هي التي تصنع الفهم**. قبل أن يدرك الدماغ البشري إن كان الجسم أحمر أم أزرق، يكون قد رسم خريطة سريعة للغرفة بناءً على أفتح بقعة وأغمق ظلّ. في ألعاب التحقيق، لو غاب التسلسل الهرمي للقيم الضوئية، يتساوى الدليل مع الحائط، فتدور عين اللاعب في حلقة فارغة حتى يملّ أو يضغط على كل زاوية عشوائياً (`Pixel Hunting`). اختبار التدرج الرمادي هو أشعة X التي تكشف كذب الإضاءة فورياً.
+### 3. Dead vs alive
+- **Dead:** a noir street under equal orange light from every lamp post and window. The crime scene entrance is lost among twenty identical windows, so the designer floats a white arrow over the door: `[E] Enter`.
+- **Alive:** a cold navy alley in thin rain, every window dark or pale blue. At the far end, a line of amber leaks from under the cellar door and lies across a small puddle. The player is already walking.
 
-### 2. التنفيذ العملي
-- حوّل لقطة الشاشة الكاملة إلى تدرج رمادي (`Luminance Desaturation` حقيقية وليست متوسط RGB بسيط) عند نهاية كل تمريرة إضاءة.
-- تحقّق من أن **أعلى تباين موضعي (`Local Value Contrast`)** في الصورة — أي تجاور أفتح قيمة (75%–95%) مع أعمق ظلّ (5%–20%) — يقع بالضبط فوق الدليل أو الضحية أو المشتبه به، وليس فوق ثريا فارغة أو شباك ثانوي.
-- قسّم المشهد إلى 3 نطاقات قيم واضحة لا تتداخل: خلفية مجمّعة في نطاق ضيق (15%–35%)، طبقة وسطى متوسطة (30%–55%)، وبؤرة اهتمام تخترق النطاق للأعلى (70%–90%) أو للأسفل كظل قاطع (`Silhouette`) أمام ضوء.
-- أجرِ الاختبار مرتين: مرة على الشاشة كاملة ومرة بعد تصغير الصورة إلى حجم طابع بريدي (`240px` عرض)؛ إذا ضاع الهدف عند التصغير، فالقيم مكسورة مهما بدت الألوان جذابة.
+### 4. In real games
+- *Lacuna* builds its sci-fi noir identity on the clash between cold blue skies and towers and the warm glow around interview characters, offices and train stations. [VaporLens on Lacuna](https://vaporlens.app/app/1364100/lacuna_a_scifi_noir_adventure) notes wide praise for its pixel art and how it fits the story.
+- *Shadows of Doubt* uses warm amber and wood palettes in apartments and bars, which separates them at once from the dark blue and gray rain outside. In [Devblog 14 on interior colors](https://colepowered.com/shadows-of-doubt-devblog-14-interior-colours/), the developer explains that each apartment's palette is chosen by its resident's personality.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة مكتب نوار جميلة الألوان لكن جدرانها مضاءة بقيمة 65% والطاولة 60% وملف الجريمة 62%؛ بمجرد سحب اللون تصبح الغرفة سجادة رمادية متجانسة، وتبرز فقط لافتة خروج مشرقة في الزاوية لا علاقة لها بالقضية.
-- **حيّ ✅ (ذائقة بشرية):** عند سحب اللون من مشهد التحقيق، تنخفض الجدران إلى رمادي داكن متماسك (20%–30%)، بينما يشكّل مخروط مصباح المكتب بقعة مضيئة (85%) تتوسطها ورقة شهادة ممزقة بحافة مظللة حادة تسحب البصر إليها في نصف ثانية.
+### 5. In production
+In Godot 4, set outdoor ambient light (`DirectionalLight3D`, or `CanvasModulate` in 2D) to a cold blue-gray such as `#6C84A8`. Give every real interaction point (desk lamp, phone, open apartment door) a warm light (`#FFB86B`) with short range and clear falloff. In 3D that is an `OmniLight3D` with a raised `omni_attenuation`. In 2D it is a `PointLight2D` whose `texture` is a radial gradient that fades out fast. Kept consistent, this contrast works as `Diegetic Wayfinding` and removes the need for floating quest markers.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- من قواعد الإضاءة النوارية مدى كامل من القيم ولو في الليل؛ ففي [مقال 80.lv حول الإضاءة والتكوين الليلي](https://80.lv/articles/working-on-lighting-and-composition-for-a-night-scene) يقول الفنان إنه احتاج إلى منطقة ساطعة واحدة على الأقل. ويُعدّ التحويل الفوري إلى التدرج الرمادي أداة أساسية لاكتشاف «سارقي الانتباه» وضمان أن أفتح بقعة تقود العين نحو الهدف السردي، وهو المبدأ الذي تعتمد عليه مشاهد الأرصفة والمحطات في **Lacuna**.
-- وفي **Return of the Obra Dinn**، لا يملك لوكاس بوب بحكم نظام الـ 1-Bit سوى هرمية القيم؛ فأي عنصر بلا تباين واضح يذوب في خلفيته. ولهذا قدّم الوضوح على كل شيء، بحدود مرسومة للأشكال وتنقيط محسوب، كما شرح في [تدوينة PlayStation Blog](https://blog.playstation.com/archive/2019/10/17/lucas-pope-on-return-of-the-obra-dinns-art-style).
+### 6. Limits
+In a sunny daytime setting or an office under cold fluorescents, do not force orange where it has no source. Invert the scheme with care, such as a warm desert with a sharp cold focus like a computer screen or a deep blue shadow. What matters is `Temperature Contrast`, so do not treat blue and orange as a fixed template.
 
-### 5. تطبيقها في الإنتاج
-أضف في مشروعك على **Godot 4** عقدة تصحيح سريعة (`DebugGrayscaleLayer`) مرتبطة بزر اختصار (مثل `F9` في وضع التطوير فقط) تطبق Shader يحسب النصوع الحقيقي `dot(col.rgb, vec3(0.2126, 0.7152, 0.0722))`. اجعل الضغط على `F9` عادة إلزامية قبل كل مراجعة مشهد في المحرر أو داخل **Blender** عبر `Compositor -> RGB to BW`، ولا تنتقل لتجميل الألوان إلا بعد أن تنجح الصورة بالأبيض والأسود تماماً.
+### 7. Taste test
+> **Ask:** In a night street or corridor, can the player pick out the interactive doors, desks and characters from light temperature alone, before getting close enough for the prompt to appear?
+>
+> **Reject if:** blank walls and interaction points share the same temperature, so the player has to touch every door to find the prompt. Redistribute the lighting.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-لا تجعل الدليل دائماً «أفتح شيء» بشكل آلي ساذج؛ أحياناً تكون البؤرة الأقوى هي **أغمق كتلة سوداء** (مثل مسدس أو ظل شخص واقف في ممر مضاء من الخلف) تقطع خلفية فاتحة. القاعدة الحقيقية هي «أعلى تباين قيمة موضعي عند الهدف»، لا مجرد تسليط كشاف أبيض فوق كل غرض تفاعلي حتى تفقد الغرف صدقها الفيزيائي.
+## 06. Let interior palettes reveal who lives there
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد تحويل لقطة المشهد إلى تدرج رمادي حقيقي، هل تقع عين ناظر غريب مباشرة على الدليل أو النقطة الدرامية المقصودة دون تشتت نحو أطراف الكادر؟
-> **شرط الرفض:** إذا تشتّتت أعلى بقع النصوع في زوايا غير مهمة من الغرفة أو تساوى الدليل مع طاولته في الدرجة الرمادية (فارق نصوع أقل من 20%)، فالإضاءة ميتة وتُرفض قبل التلوين.
+**Use when:** you are building many or procedural interiors (apartments, offices, bars) that must be told apart on entry.
 
----
+### 1. Human core
+Opening a suspect's door is the first line of their file. Nobody wants a card that says "wealthy, nervous, tidy." Loud 1970s wallpaper with spotless furniture says money and an outgoing owner. Faded paint with damp stains says poverty and isolation.
 
-## 05. تباين الدافئ التفاعلي ضد الخلفية الحضرية الباردة (Warm Interactive Accents Against Cold Noir Backdrops)
+### 2. In practice
+- Make each interior palette a set of 5 colors: two main colors for walls and floors, two complementary secondary colors for furniture and fabric, and one neutral that ties the room together.
+- Choose the palette from 4 variables of the place or resident. `Modernity`: dull old tones, or bold modern colors for people with money. `Cleanness`: a `Dirt Map` from 0% in official offices to 80% in neglected apartments. `Loudness`: outgoing or arrogant versus introverted. `Emotive`: emotional warmth.
+- Give each function an instant signature that no other uses. Bathrooms and clinics lean to cold sterile green, bureaucratic offices to gray and rusty beige, bars to burnt wood and dim amber, private apartments to their owner's personality.
+- Keep evidence surfaces (papers, fingerprints, keys, notes) in a luminance and contrast range separate from the room palette, so a white sheet never vanishes on a bright white table.
 
-### 1. الجوهر البشري
-في جوف ليل حضري بارد وممطر، ينجذب الإنسان غريزياً نحو الدفء؛ نحو ضوء مقهى خلف زجاج مبتل، أو جمرة سيجارة، أو مصباح مكتب نحاسي يضيء ملفات جريمة. هذا الانحياز البيولوجي يمنح مصمم ألعاب التحقيق لغة توجيه صامتة تفوق كل الأسهم والأيقونات العائمة: اجعل المدينة والشارع والممرات الصامتة باردة (كحلي، أزرق صخري، أخضر رمادي)، واجعل الأبواب القابلة للدخول، والمكاتب، ومناطق التفاعل البشري تنبض بوهج دافئ (كهرماني، أصفر تنغستن، برتقالي خافت) يدعو المحقق للاقتراب.
+### 3. Dead vs alive
+- **Dead:** a procedural city where every apartment, office and restaurant has the same gray-brown walls and randomly colored furniture. Only the nameplate says whether this is a rich killer's home or a guard's office.
+- **Alive:** the eighteenth-floor apartment is crimson, modern orange and sharply clean, the home of a confident executive. In the basement, pale green paint is eaten away by mold at the edges. The player sees the class gap, and a motive, before opening a drawer.
 
-### 2. التنفيذ العملي
-- اضبط درجة حرارة إضاءة الخلفية والمناطق غير التفاعلية بين **5800K و8500K** (أزرق قمري، رمادي ضبابي، أزرق شارع بارد) لخلق مسافة عاطفية وبرودة حضرية.
-- اضبط مصادر التفاعل البشري (مصابيح المكاتب، نوافذ الشهود، أكشاك الهاتف، شاشات الأخبار الحية) بين **2400K و3400K** (كهرمان دافئ، مصابيح تنغستن، برتقالي نحاسي).
-- اجعل التداخل بين البارد والدافئ ناعماً عند حواف البؤرة (انعكاس الضوء الدافئ على إسفلت بارد مبتل) ليلتحم العالم ببعضه دون أن تبدو النقاط الدافئة ملصقات مفصولة.
-- قسّم شدة الوهج الدافئ تدريجياً: الأدفأ للهدف الرئيسي، والأقل دفئاً للمسارات الجانبية، والبارد الخالص للجدران الصماء والمناطق المغلقة.
+### 4. In real games
+- For *Shadows of Doubt*, Cole Jefferies built a color map system in `Shader Graph` with 5-color palettes chosen along 4 axes (`Modernity`, `Cleanness`, `Loudness`, `Emotive`), tied to the generated citizen's personality and income. Details are in [Shadows of Doubt Devblog 14: Interior Colours](https://colepowered.com/shadows-of-doubt-devblog-14-interior-colours/).
+- This keeps a fully procedural world readable for an investigator. The [GamesIndustry.biz interview on making a true detective game](https://www.gamesindustry.biz/making-a-true-detective-game-in-shadows-of-doubt) says the city itself is generated, so its locations differ every time.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شارع نوار غارق في ضوء برتقالي متساوٍ من كل عمود إنارة وكل نافذة، فيضيع مدخل مسرح الجريمة بين عشرين نافذة متماثلة ويضطر المصمم لوضع سهم أبيض يطفو فوق الباب: `[E] ادخل`.
-- **حيّ ✅ (ذائقة بشرية):** زقاق كحلي بارد تغسله أمطار رقيقة وكل نوافذه مطفأة أو زرقاء شاحبة، باستثناء مدخل القبو في آخر الممر حيث ينسلّ خط دافئ كهرماني من تحت الباب وينعكس على بركة ماء صغيرة تقود خطوة اللاعب تلقائياً نحو الداخل.
+### 5. In production
+Do not duplicate hundreds of textures in Blender or Godot. Build one base material with an `RGB Mask`. On walls and floors, red is the first main color, green the second and blue the neutral. On furniture, red and green pick the two secondary colors. Put the `Dirt Mask` in alpha or a separate texture. In Godot 4, make `Resource` files (such as `InteriorPalette.gd`) holding the 5 colors plus class and cleanness values, and swap a room's whole identity through its `ShaderMaterial` with no extra textures.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Lacuna**، تُبنى هوية الخيال العلمي النوار بأكملها على هذا الصدام الشعوري بين سماء وأبراج زرقاء باردة وبين وهج دافئ يحيط بشخصيات الاستجواب والمكاتب ومحطات القطارات، ويرصد [VaporLens لـ Lacuna](https://vaporlens.app/app/1364100/lacuna_a_scifi_noir_adventure) إشادة واسعة بفنها البكسلي وانسجامه مع القصة.
-- وفي **Shadows of Doubt**، توظّف الدواخل لوحات دافئة (كهرمانية وخشبية) داخل الشقق والحانات لتفصلها فورياً عن الشوارع الممطرة الزرقاء والرمادية القاتمة خارج المبنى. ويشرح المطور في [Devblog 14 عن ألوان الدواخل](https://colepowered.com/shadows-of-doubt-devblog-14-interior-colours/) أن لوحة ألوان كل شقة تُختار بحسب شخصية ساكنها.
+### 6. Limits
+Let the algorithm invent colors (`Random RGB`) and you get an ugly carnival. Generation should only choose among 20 to 30 handmade palettes with controlled values.
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، ثبّت إضاءة البيئة الخارجية (`DirectionalLight3D` أو `CanvasModulate` في 2D) بلون أزرق رمادي بارد (`#6C84A8` مثلاً)، ثم اجعل كل نقطة تفاعل حقيقية (مصباح مكتب، هاتف، مدخل شقة مفتوحة) تملك `PointLight2D` / `OmniLight3D` دافئاً (`#FFB86B`) بمدى قصير واضمحلال واضح (`Attenuation` عالٍ). هذا التباين الثابت يعمل كنظام إرشاد دايجتيك (`Diegetic Wayfinding`) يلغي الحاجة لعلامات المهام الطافية.
+### 7. Taste test
+> **Ask:** Drop the player into a closed room for three seconds with no text or characters. Can they guess its function, the resident's income and how neglected it is from color and dirt alone?
+>
+> **Reject if:** three apartments of different social classes look like copies of one gray wall, or loud wallpaper mixes with the papers and evidence on the desk.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت اللعبة تدور كلها في بيئة نهارية مشمسة أو مبنى مكاتب مضاء بالفلورسنت البارد، لا تُقحم اللون البرتقالي الدافئ قسراً في غير سياقه؛ بل اقلب المعادلة بحذر (مثلاً: بيئة صحراوية دافئة مع بؤرة تفاعل باردة حادة كشاشة حاسوب أو ظلّ أزرق عميق). العبرة بتضاد حرارة اللون (`Temperature Contrast`) لا بحفظ معادلة «أزرق وبرتقالي» كقالب جامد.
+## 07. Use faded olive and brown for bureaucracy
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب في شارع أو ممر ليلي تحديد الأبواب والمكاتب والشخصيات التفاعلية من مجرد تباين حرارة الضوء قبل أن يقترب ليظهر زر التفاعل؟
-> **شرط الرفض:** إذا تساوت حرارة الإضاءة بين الجدران الصماء ونقاط التفاعل حتى اضطر اللاعب للمس كل باب للبحث عن أيقونة التفاعل، فالتباين الحراري ميت ويجب إعادة توزيع الإضاءة.
+**Use when:** you are designing a desk game about a totalitarian or suffocating administration.
 
----
+### 1. Human core
+Totalitarian bureaucracy wears people down with monotony, cheap paper and olive concrete. Give a passport booth nothing pleasant to look at and the player starts to feel like staff. Then one small flower, a child's photo or a line of red ink weighs a great deal.
 
-## 06. الترميز اللوني الطبقي والوظيفي للدواخل الحضرية المولّدة (Semantic Interior Color Palettes in Noir Cities)
+### 2. In practice
+- Keep 85% of the desk and official documents in dead earth colors: olive gray (`#5A5D4E` to `#7B7C6C`), cardboard brown (`#8C7A63` to `#A8977E`), dull cement (`#464844`), and faded army green (`#3E4A3D`).
+- Separate countries and agencies with dirty, muted tones from the same family: a pale blue-gray passport, a faded moss permit, a bulletin yellowed like old paper.
+- Make the outside background (the queue or corridor) 10% to 15% darker and colder than the desk, so focus stays on the paper in the player's hands.
+- Avoid pure black and pure white on documents. Replace white with old newsprint beige (`#D6CBB8` or `#CFC7B5`) and black with faded ink charcoal (`#23211E`), so it looks like cheap ink and a typewriter.
 
-### 1. الجوهر البشري
-في مدينة تحقيق مفتوحة أو متعددة الغرف، اللحظة التي تفتح فيها باب شقة مشتبه به أو مكتبه هي **أول سطر في ملفه النفسي**. اللاعب لا يريد قراءة بطاقة تقول «المواطن: ثري، عصبي، منظم»؛ بل يريد أن تصفعه الحقيقة فور عبور العتبة: ورق جدران السبعينيات الصارخ الممزوج بأثاث نظيف يصرخ بطبقة ثرية منفتحة، بينما الدهان الباهت المغطى ببقع الرطوبة يهمس بالعزلة والفقر. الترميز اللوني الطبقي يحوّل الديكور الداخلي من «خلفية مولّدة» إلى دليل اجتماعي صامت.
+### 3. Dead vs alive
+- **Dead:** a document-checking game with bright white windows (`#FFFFFF`), modern blue `Material Design` buttons and soft shadows. It looks like HR software.
+- **Alive:** a cramped booth in cement gray and gloomy olive, yellowed papers, faded ink stamps. By day four the player feels like a forgotten clerk at a frozen border crossing.
 
-### 2. التنفيذ العملي
-- صمّم كل لوحة داخلية كحزمة منضبطة من **5 ألوان**: لونان أساسيان للجدران والأرضيات، ولونان ثانويان متكاملان للأثاث والأقمشة، ولون محايد واحد يربط الفراغ ويمنع الفوضى.
-- اربط اختيار اللوحة بـ **4 متغيرات سلوكية وطبقية** للمكان أو الساكن: **الحداثة (`Modernity`)** (درجات عتيقة مطفأة مقابل ألوان جريئة حديثة لمن يملك المال)، **النظافة (`Cleanness`)** (خرائط اتساخ ورطوبة `Dirt Map` تتراوح من 0% في المكاتب الرسمية إلى 80% في الشقق المهملة)، **الجرأة (`Loudness`)** (شخصيات منفتحة أو متغطرسة مقابل انطوائية)، و**الحرارة العاطفية (`Emotive`)**.
-- امنح كل وظيفة مكانية بصمة فورية لا تتكرر: دورات المياه والعيادات تميل للأخضر المعقّم البارد، المكاتب البيروقراطية للرمادي والبيج الصدئ، الحانات للخشب المحروق والكهرمان الخافت، والشقق الخاصة لألوان تعكس شخصية مالكها.
-- احتفظ بسطوح الأدلة (الأوراق، البصمات، المفاتيح، الملاحظات) في نطاق نصوع وتباين منفصل عن باليتة الغرفة حتى لا تضيع ورقة بيضاء فوق طاولة بيضاء ناصعة.
+### 4. In real games
+- *Papers, Please* draws on the gloom of the 1980s Eastern Bloc for its brown, olive and concrete gray, with no visual pleasure to soften the daily work. [Page 0 of the Papers, Please log](https://dukope.com/devlogs/papers-please/tig-00/) already set the frame: a dystopian state just out of a war, and elements of no more than about three tones each. [Game Informer's ten-year retrospective](https://www.gameinformer.com/2024/01/02/papers-please-10-years-later) says its visuals and themes are heavily influenced by the last decade of the Cold War.
+- *The Case of the Golden Idol* sets official rooms and legal papers beside brutal crimes. For scenes like these, lean toward aged paper and smoky brown, so the dryness of the institution stands against the brutality of the crime.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مدينة مولّدة إجرائياً تبدو فيها كل شقة ومكتب ومطعم بنفس الجدران الرمادية البنية ونفس الأثاث العشوائي الملوّن عشوائياً، فلا يعرف اللاعب إن كان دخل شقة قاتل ثري أم مكتب حارس عقار إلا بعد قراءة لوحة الاسم.
-- **حيّ ✅ (ذائقة بشرية):** تدخل شقة الطابق الثامن عشر فتقابلك ألوان قرمزية وبرتقالية عصرية ونظافة حادة تعكس مدير شركة واثقاً، ثم تهبط للقبو فتجد طلاءً أخضر باهتاً تآكلت أطرافه ببقع العفن، فتدرك الفجوة الطبقية ودافع الجريمة قبل فحص أول درج.
+### 5. In production
+At the start of the project, fix a restricted palette (16 to 24 colors in one file) and force it on every UI and paper asset through `Palette Swap` or a central color reference (`Theme` in Godot 4). Lay a fine `Paper Grain` over every document at 6% to 10% opacity in `Multiply`. Check that every font and text color reaches a `WCAG` contrast ratio of at least `4.5:1` on the aged beige, so gloom does not become unreadable.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Shadows of Doubt**، ابتكر كول جيفريز نظاماً ذكياً لخرائط الألوان عبر `Shader Graph` يستخدم باليتات من 5 ألوان تُختار بناءً على 4 محاور (`Modernity`، `Cleanness`، `Loudness`، `Emotive`) مرتبطة بنظام توليد شخصية المواطن ومستوى دخله؛ التفاصيل الكاملة موثّقة في [Shadows of Doubt Devblog 14: Interior Colours](https://colepowered.com/shadows-of-doubt-devblog-14-interior-colours/).
-- هذا التمايز الداخلي يساعد على إبقاء العالم المحاكى في **Shadows of Doubt** قابلاً للقراءة الاستقصائية رغم التوليد الإجرائي الكامل؛ وتذكر مقابلة [GamesIndustry.biz حول بناء لعبة تحقيق حقيقية](https://www.gamesindustry.biz/making-a-true-detective-game-in-shadows-of-doubt) أن المدينة نفسها تُولَّد إجرائياً فتختلف مواقعها في كل مرة.
+### 6. Limits
+If all documents share one brown, the player will confuse passport, entry permit and work permit when the desk fills up under time pressure. Keep functional differences under a low saturation ceiling (olive green against steel blue against pale ocher), so the hand goes to the right document without searching.
 
-### 5. تطبيقها في الإنتاج
-لا تنسخ مئات الخامات في **Blender** أو **Godot**. ابنِ خامة أساسية واحدة بقناع قنوات لونية (`RGB Mask`: الأحمر للون الأساسي الأول، الأخضر للثاني، الأزرق للمحايد) مرفقة بخريطة اتساخ (`Dirt Mask`) في قناة ألفا أو خامة منفصلة. ثم أنشئ في **Godot 4** ملفات `Resource` (مثل `InteriorPalette.gd`) تحمل مصفوفة الـ 5 ألوان وقيم الطبقة والنظافة، لتبديل هوية الغرفة كاملة عبر `ShaderMaterial` بضغطة واحدة دون زيادة الذاكرة أو عدد المواد.
+### 7. Taste test
+> **Ask:** Do the desk and papers carry institutional monotony and administrative coldness while each document type stays recognizable within half a second?
+>
+> **Reject if:** pure white or clean modern SaaS gray appears, or stacked documents merge into one brown mud that cannot be sorted by eye. Recolor them.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إطلاق الحرية للخوارزمية لتوليد ألوان عشوائية (`Random RGB`) دون باليتات منسّقة يدوياً يحوّل الشقق إلى مهرجان قبيح يكسر أجواء النوار. التوليد الإجرائي يجب أن يختار *بين* باليتات صمّمها فنان بشري بعناية (20–30 باليتة محكومة القيم)، لا أن يخترع ألواناً من تلقاء نفسه.
+## 08. Save stamp red and green for verdicts
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو ألقينا باللاعب داخل غرفة مغلقة لثلاث ثوانٍ دون نص ولا شخصيات، هل يستطيع تخمين وظيفة المكان ومستوى دخل ساكنه ودرجة إهماله من الألوان وخرائط الاتساخ وحدها؟
-> **شرط الرفض:** إذا بدت ثلاث شقق لطبقات اجتماعية مختلفة وكأنها نسخ متشابهة من نفس الجدار الرمادي، أو إذا اختلط لون ورق الجدران الصاخب مع الأوراق والأدلة فوق المكتب، فالنظام ميت ويجب إعادة معايرة الباليتات.
+**Use when:** you are designing the moment a decision, stamp or conviction lands on a document.
 
----
+### 1. Human core
+Bringing a red stamp down on the faded passport of someone who is begging you has a weight that an "OK / Cancel" button cannot give. The color marks a life changed with no undo, so it has to sting.
 
-## 07. توظيف الألوان الترابية الباهتة لإبراز قسوة البيروقراطية (Desaturated Earth & Olive Bureaucratic Palette)
+### 2. In practice
+- Reserve ink crimson (`#B82929` to `#C9332B`) and signal green (`#2D7A47` to `#358F52`) for decisive acts: stamp, penalty slip, conviction, approval. Ban both from all other desk decor.
+- Make the ink physical. Add slightly broken edges (`Ink Bleed` / `Stamp Grunge`) and slight transparency (`88%` to `94%` in `Multiply`), so the passport's paper and lines show through and the stamp looks printed on the page.
+- Pair it with a short, firm motion: the stamp drops in `80–120ms`, the paper recoils `2–3px`, and a brief hold fixes the red or green in memory before the passport can be pulled away.
+- Support `Colorblind Safety` by giving each verdict a different shape, such as a tilted rectangle with an `X` or a sharp "DENIED," against an oval or double frame for "APPROVED."
 
-### 1. الجوهر البشري
-البيروقراطية الشمولية لا تُرعبك بالدم ولا بالوحوش؛ بل تُخدر روحك بالرتابة الجافة ورائحة الورق الرخيص وجدران الأسمنت الزيتوني الكئيب. حين تضع اللاعب داخل كشك فحص جوازات أو أرشيف حكومي بألوان ترابية وزيتونية وبنيّة باهتة بلا أي بهجة بصرية، يتسرب الإرهاق الإداري إلى أعصابه تلقائياً. يصبح الجمال نفسه محظوراً داخل هذا العالم، مما يجعل أي ومضة إنسانية — زهرة صغيرة، صورة طفل، أو حبر أحمر — تشعر اللاعب بثقلها العاطفي مضاعفاً.
+### 3. Dead vs alive
+- **Dead:** two flat gray buttons at the bottom of the screen, "Accept" and "Reject." Click one and the paper slides off to the right, unmarked.
+- **Alive:** you drag the heavy stamp bar over the yellowed passport, choose red and strike. "DENIED" soaks into the paper in crimson. Then your own hand has to push that marked passport back to the frightened traveler.
 
-### 2. التنفيذ العملي
-- احصر 85% من لوحة المكتب والوثائق الرسمية في نطاق **الألوان الترابية الميتة**: رمادي زيتوني (`#5A5D4E`–`#7B7C6C`)، بني ورقي مقوّى (`#8C7A63`–`#A8977E`)، أسمنت باهت (`#464844`)، وأخضر عسكري منطفئ (`#3E4A3D`).
-- فرّق بين الوثائق الرسمية للدول والجهات عبر درجات «وسخة» ومطفأة من نفس العائلة (جواز أزرق رمادي شاحب، تصريح أخضر طحلبي باهت، نشرة صفراء مصفرّة كالورق القديم) بحيث تتمايز المستندات وظيفياً دون أن تبتهج الشاشة أبداً.
-- اجعل الخلفية الخارجية (الطابور أو الممر) أقل نصوعاً وأكثر برودة بـ 10%–15% من سطح المكتب نفسه حتى يبقى التركيز البصري مسمّراً فوق الورق الذي بين يديك.
-- تجنّب الأسود النقي والأبيض النقي في الأوراق؛ استبدل الأبيض ببيج ورق جرائد قديم (`#D6CBB8` أو `#CFC7B5`) واستبدل الأسود بفحم حبري باهت (`#23211E`) لتشعر العين بملمس الحبر الرخيص والآلة الكاتبة.
+### 4. In real games
+- In *Papers, Please*, the green and red stamps and the pink/red `Citation` slip that prints right after a mistake are the strongest visual shocks in the game, because the rest of the booth is deliberately denied sharp color. On [devlog page 5](https://dukope.com/devlogs/papers-please/tig-05/), Lucas Pope calls the game broken and no fun without immediate citations. The story of dragging papers around the desk begins on [page 0](https://dukope.com/devlogs/papers-please/tig-00/).
+- In *The Case of the Golden Idol*, the frame around a deduction goes from neutral gray to a decisive green only when it matches the truth. On legibility, the [Thinky Games interview about its design](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/) says the second game moved from pixel art to digital painting so details stay readable between close-up and panorama.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة فحص وثائق تستخدم نوافذ بيضاء ناصعة (`#FFFFFF`) بأزرار زرقاء حديثة بتصميم `Material Design` وظلال ناعمة، فتبدو كأنها تطبيق موارد بشرية ممل لا دولة قمعية خانقة.
-- **حيّ ✅ (ذائقة بشرية):** كشك ضيق بدرجات الرمادي الإسمنتي والزيتوني الكئيب، وأوراق مصفرّة بأختام حبرية باهتة، حتى يشعر اللاعب مع اليوم الرابع بثقل الخرسانة فوق كتفيه وكأنه موظف منسي في معبر حدودي متجمد.
+### 5. In production
+In Godot 4, put the stamp mark inside the paper's own tree, as a child of `DocumentNode` from the moment of printing, and never on a separate UI layer. When the player drags or flips the passport, the ink moves with it at the same small random angle (`±3°`). A `CanvasItemMaterial` with `BLEND_MODE_MUL` is enough to soak the ink into the paper texture.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Papers, Please**، استلهم لوكاس بوب كآبة الكتلة الشرقية في الثمانينيات لبناء لوحة من البني والزيتوني والرمادي الخرساني تجرّد الكشك من أي متعة بصرية وتضاعف القسوة النفسية للعمل اليومي؛ وقد رسم بوب منذ [مدونة Papers, Please (الصفحة 0)](https://dukope.com/devlogs/papers-please/tig-00/) إطاره: دولة ديستوبية خرجت لتوّها من حرب، وعناصر لا يتجاوز كل منها نحو ثلاث درجات لونية، ويذكر [مقال Game Informer بعد عشر سنوات على Papers, Please](https://www.gameinformer.com/2024/01/02/papers-please-10-years-later) أن مرئياتها وموضوعاتها متأثرة بشدة بالعقد الأخير من الحرب الباردة.
-- وفي **The Case of the Golden Idol**، حين تدخل غرف التحقيق الرسمية أو السجلات القضائية، تُخفَّض بهجة الألوان نحو الورق المعتّق والبني الدخاني ليعكس جفاف المؤسسة مقابل وحشية الجريمة.
+### 6. Limits
+If red and green also appear on side menu buttons, minor alerts and window frames, the stamp becomes one more UI color. Do not shake the whole screen on every routine stamp either. A bureaucratic stamp is dry and controlled.
 
-### 5. تطبيقها في الإنتاج
-أعدّ في بداية المشروع **لوحة باليتة مقيدة** (16 إلى 24 لوناً في ملف واحد) وفرضها على جميع أصول الواجهة والأوراق عبر `Palette Swap` أو مرجع ألوان مركزي (`Theme` في **Godot 4**). أضف خامة حبيبات ورقية دقيقة (`Paper Grain` بشفافية 6%–10% ووضع مزج `Multiply`) فوق كل مستند، وتأكد أن كل خط ولون نص يحقق نسبة تباين `WCAG` لا تقل عن `4.5:1` فوق الورق البيج المعتّق حتى لا تتحول الكآبة إلى عسر قراءة.
+### 7. Taste test
+> **Ask:** Does the verdict stay printed on the document in a high-contrast color that catches the eye at once, with a shape that reads even without color?
+>
+> **Reject if:** the document vanishes on a button press with no physical ink left behind, or the stamp color gets lost among red and green buttons scattered over the screen.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تساوت كل المستندات في نفس الدرجة البنية الكئيبة، فسيخلط اللاعب بين جواز السفر وتصريح الدخول وتصريح العمل عند ازدحام المكتب تحت ضغط الوقت. البيروقراطية الكئيبة لا تعني التماثل الأعمى؛ بل تعني **تمايزاً وظيفياً داخل سقف تشبع منخفض** (أخضر زيتوني ضد أزرق صلب ضد مغرة باهتة) حتى تلتقط اليد الوثيقة المطلوبة دون بحث.
+## 09. Separate depth planes with fog and value
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تنقل لوحة المكتب والأوراق إحساس الرتابة المؤسسية وبرودة الآلة الإدارية مع إبقاء كل نوع وثيقة قابلاً للتمييز خلال نصف ثانية؟
-> **شرط الرفض:** إذا استُخدم الأبيض النقي والرمادي العصري النظيف لواجهات SaaS، أو إذا اندمجت ألوان المستندات المتراكمة في طين بني واحد يصعب فرزه بصرياً، فاللوحة ميتة ويجب إعادة تلوين الوثائق داخل سقف تشبع باهت.
+**Use when:** characters and clues overlap with background architecture in a 2D or 3D scene.
 
----
+### 1. Human core
+Dense places (rainy streets, rooms full of books, harbor docks) fail when the layers stick together and a suspect's back melts into the wall. People read distance through `Atmospheric Perspective`: farther things lose contrast, gain haze and drift toward the color of the air.
 
-## 08. توهج الختم الأحمر والأخضر كصدمة بصرية فورية للحكم (High-Contrast Stamp Ink as Instant Verdict Signal)
+### 2. In practice
+- Split every scene, 2D or 3D, into 3 strict depth layers:
+  - `Foreground`: highest contrast, deepest shadows (5% to 15%), hard edges, solid columns or frames that border the shot.
+  - `Midground / Playable Plane`: characters and clues live here, with clear, balanced contrast (15% to 85%) and clean, readable detail.
+  - `Background`: heavily compressed contrast (shadows lifted to 35% to 45%, highlights lowered to 60% to 65%), a 30% to 60% haze in the color of the sky or rain, and small distracting details removed.
+- Check the area directly behind a character's head. The luminance difference between the character and the wall must be larger than any contrast inside the wall.
+- Keep high-contrast patterns (black and white brick, checkered tile, dense sharp cables) out of the background behind the interactive layer. Group that detail into soft masses.
 
-### 1. الجوهر البشري
-في بحر من الألوان الترابية الباهتة، قطرة الحبر الصريحة تصبح **حكماً مصيرياً ملموساً**. عندما تمسك بختم القبول الأخضر أو الرفض الأحمر وتهوي به فوق جواز شخص يتوسل إليك، فإن التباين الصارخ لحبر الختم ضد الورق الباهت يمنح اللحظة وزناً جسدياً وأخلاقياً يستحيل أن يمنحه زر «موافق / إلغاء» صامت. اللون هنا ليس زخرفة؛ إنه الختم الذي يغير حياة إنسان بلا رجعة، ولهذا يجب أن يلدغ العين فور ظهوره.
+### 3. Dead vs alive
+- **Dead:** a street where buildings 100 meters away have the same sharp lines, black shadows and brick detail as the sidewalk under the detective. The character disappears with every step.
+- **Alive:** the distant city dissolves into a navy blur of rain with little contrast and no loud detail. The character stands in the middle layer with a clean shadow and a clear outline, and every gesture and clue reads at once.
 
-### 2. التنفيذ العملي
-- احجز الأحمر القرمزي الحبري (`#B82929`–`#C9332B`) والأخضر الإشاري الحبري (`#2D7A47`–`#358F52`) حصرياً للقرارات الحاسمة (الختم، الإيصال العقابي، الإدانة، القبول) وامنع ظهورهما الصارخ في أي ديكور مكتبي آخر.
-- اجعل للحبر ملمساً مادياً لا شكلاً متجهاً نظيفاً: أضف حوافاً مثقبة قليلاً (`Ink Bleed` / `Stamp Grunge`) وشفافية طفيفة (`88%–94%` بوضع `Multiply`) حتى يظهر ورق الجواز وخطوطه من تحت الحبر فيشعر اللاعب أن الختم طُبع فعلاً على الورقة لا أنه ملصق فوق الشاشة.
-- اقرن اللحظة البصرية برد فعل حركي قصير وحاسم: هبوط ميكانيكي للختم خلال `80–120ms`، ارتداد دقيق للورقة `2–3px`، وتوقّف لحظي يثبّت الحبر الأحمر أو الأخضر في الذاكرة البصرية قبل سحب الجواز.
-- ادعم عمى الألوان (`Colorblind Safety`) بإقران اللون الأحمر والأخضر بشكل هندسي مختلف تماماً (مثلاً: إطار مستطيل بزاوية مائلة وعلامة `X` أو عبارة «مرفوض» حادة مقابل ختم بيضاوي أو إطار مزدوج لعبارة «مقبول»).
+### 4. In real games
+- In [Game Developer's piece on refining the readability of Sable](https://www.gamedeveloper.com/marketing/how-shedworks-refined-the-art-of-sable-in-pursuit-of-readability), the *Sable* team explains that they built depth from layers of lighting, distance fog, and outlines that fade as they get farther away. The same applies to *Lacuna* and *Disco Elysium*, where calm distant backgrounds free the characters.
+- In *Disco Elysium*, distant waterfronts and ships dissolve into pale, low-contrast coastal fog, while the street and characters keep sharp brush strokes and richer values. In the [MCV/DEVELOP interview](https://mcvuk.com/business-news/we-knew-immediately-that-we-needed-to-make-a-game-with-a-striking-and-unique-look-to-accompany-the-writing-a-look-that-would-balance-the-mundane-with-the-unfamiliar-and-strange-the-art/), a team artist says Aleksander Rostov's bold brush strokes hold the whole style together.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** زران مسطحان في أسفل الشاشة بألوان رمادية باهتة «قبول» و«رفض» يُنقر عليهما فتختفي الورقة فوراً إلى اليمين دون أن تترك أثراً بصرياً أو تشعر اللاعب أنه أصدر حكماً على إنسان.
-- **حيّ ✅ (ذائقة بشرية):** تسحب شريط الأختام الثقيل فوق الجواز المصفّر، تختار الأحمر الحاد وتضرب به فتطبع عبارة «مرفوض» بحبر قرمزي متشرب في الورق، ثم تضطر بيدك لتمرير ذلك الجواز الملطخ بالحكم الأحمر إلى وجه المسافر المذعور.
+### 5. In production
+In Godot 4 3D, enable `Environment -> Fog` (`Depth Fog` starting right behind the playable layer) or `VolumetricFog` with a measured range, so it compresses background contrast without hazing the nearby desk or interview room. In 2D with `Parallax2D`, give each distant layer a `modulate` that moves it step by step toward the fog color, and lower the contrast in that layer's own texture.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Papers, Please**، أصبحت ضربتا الختم الأخضر والأحمر، إلى جانب شريط إيصال العقوبة الوردي/الأحمر (`Citation`) الذي تنفثه الطابعة فور الخطأ، أقوى صدمتين بصريتين في اللعبة بأكملها، لأن بقية الكشك محروم عمداً من الألوان الحادة؛ ويؤكد لوكاس بوب في [Devlog الصفحة 5 عن أثر الإيصال الفوري](https://dukope.com/devlogs/papers-please/tig-05/) أن اللعبة بلا إيصالات فورية «مكسورة وغير ممتعة»، وتبدأ قصة سحب الأوراق على المكتب في [الصفحة 0 لتصميم السحب](https://dukope.com/devlogs/papers-please/tig-00/).
-- وفي **The Case of the Golden Idol**، يتحول لون الإطار وتوهج تثبيت الاستنتاج من الرمادي المحايد إلى إشارة خضراء حاسمة فقط عند مطابقة الحقيقة، مما يمنح لحظة التأكيد مكافأة بصرية فورية تقطع التوتر الذهني. وعن المقروئية يذكر [حوار Thinky Games عن تصميم اللعبة](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/) أن الجزء الثاني انتقل من فن البكسل إلى الرسم الرقمي لتبقى التفاصيل مقروءة بين اللقطة القريبة والبانوراما.
+### 6. Limits
+If the fog enters the playable layer and covers characters and clues in gray, the scene looks `Washed Out` and noir light loses its edge. Keep `0m` to `12m`, the distance of investigation and conversation, fully clear with its darkest shadows intact. Fog starts behind it.
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، اجعل الختم كائناً فيزيائياً داخل شجرة الورقة نفسها (طفلاً لـ `DocumentNode` عند لحظة الطباعة) وليس فوق طبقة الـ UI المنفصلة، حتى إذا سحب اللاعب الجواز أو قلبه تحرك أثر الحبر الأحمر/الأخضر معه بنفس زاوية الختم العشوائية الطفيفة (`±3°`). استخدم قناعاً بسيطاً (`CanvasItemMaterial` مع `BLEND_MODE_MUL`) لتشريب الحبر في نسيج الورق بلمسة كود قصيرة ومقنعة.
+### 7. Taste test
+> **Ask:** Freeze the shot. Does the layer of characters and clues separate from the architecture at one glance, with no edges merging into distant building detail?
+>
+> **Reject if:** distant buildings or walls have black shadows as deep as the playable layer, or their lines tangle with the silhouettes of the detective and suspects. Compress the background contrast.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تكرر استخدام الأحمر والأخضر في أزرار القوائم الجانبية وتنبيهات غير مهمة وإطارات النوافذ، يفقد الختم صدمته النفسية ويصبح مجرد لون واجهة عادي. وكذلك لا تُفرط في اهتزاز الشاشة الكاملة عند كل ختم بسيط؛ الختم البيروقراطي قاسٍ وجاف ومضبوط، لا انفجاراً سينمائياً في لعبة أكشن.
+## 10. Color word chips by category
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يظل أثر الحكم البصري (الختم أو الإدانة) مطبوعاً على الوثيقة بلون عالي التباين يشدّ العين فوراً ويمتلك شكلاً مقروءاً حتى دون ألوان؟
-> **شرط الرفض:** إذا اختفت الوثيقة بمجرد الضغط على زر دون أثر مادي للحبر، أو إذا ضاع لون الختم وسط أزرار حمراء وخضراء مزروعة عشوائياً في بقية الشاشة، فالتنفيذ ميت ويجب إعادة التصميم.
+**Use when:** you are building a word bank, a deduction sentence builder or evidence chips.
 
----
+### 1. Human core
+Pile 40 identical gray words in one box and the player's effort goes into "where is that man's name?" when it should go into "why did he do it?" That is `Clerical Friction`. Color by word type sends the eye straight to the right group.
 
-## 09. فصل القريب والوسط والبعيد عبر تدرج الضباب والقيم اللونية (Atmospheric Value Separation Across Depth Planes)
+### 2. In practice
+- Use 3 or 4 meaning categories. Never pass 5, or nobody can remember the code:
+  - People / agents: calm blue-gray or sandy yellow.
+  - Places / entities: olive green or muted purple.
+  - Verbs / events / causes: rusty crimson or soft orange.
+  - Tools / special values: paper gray with a double frame.
+- Match chip color to blank color only when you want to hint at the word type. If the type is part of the puzzle, leave the blank neutral.
+- Combine color with a small shape cue, so color-blind players can read chips too: slanted edges for verbs, rounded for people, clipped for places.
+- Keep text contrast inside the chip sharp (`>= 7:1` where possible), using muted card backgrounds and no neon.
 
-### 1. الجوهر البشري
-في ألعاب التحقيق ذات العمارة الكثيفة — شوارع مطيرة، غرف مزدحمة بالكتب، أرصفة موانئ — أكبر عدو لقراءة المشهد هو «التصاق الطبقات»: أن يذوب ظهر المشتبه به في الحائط خلفه، أو تختلط خطوط السقالات البعيدة بحافة الطاولة القريبة. العين البشرية تفكّ عمق الفضاء تلقائياً عبر **المنظور الجوي (`Atmospheric Perspective`)**: كلما ابتعد الشيء قلّ تباينه وارتفع ضبابه ومال لونه نحو لون الجو. احترام هذه القاعدة يجعل اللاعب يقرأ المسرح فوراً دون مجهود عصبي.
+### 3. Dead vs alive
+- **Dead:** a long dropdown or table of 55 white words on black in random order. The player rereads the list for two minutes every time they want "poisoned" or "the butler."
+- **Alive:** a bank in calm visual groups: people on pale blue chips, verbs on earthy crimson, objects on aged yellow. The eye goes straight to the right column.
 
-### 2. التنفيذ العملي
-- قسّم كل مشهد (2D أو 3D) إلى **3 طبقات عمق صارمة**:
-  - **القريب (`Foreground`):** أعلى تباين، أعمق ظلال (5%–15%)، حواف حادة، وحضور ملموس للأعمدة أو الإطارات التي تؤطر الكادر.
-  - **طبقة اللعب والوسط (`Midground / Playable Plane`):** هنا تقع الشخصيات والأدلة؛ تباين واضح ومتزن (15%–85%) وتفاصيل مقروءة ونقية تماماً.
-  - **البعيد (`Background`):** تباين مضغوط بشدة (تُرفع الظلال إلى 35%–45% وتُخفض الإضاءات إلى 60%–65%) مع طبقة ضباب جوي بلون السماء أو المطر بنسبة 30%–60% وحذف للتفاصيل الصغيرة المشتتة.
-- قارن تباين الخلفية المباشرة خلف رأس الشخصية؛ يجب أن يكون فارق النصوع بين الشخصية والجدار خلفها أكبر من أي تباين داخلي داخل الجدار نفسه.
-- تجنّب وضع نقوش عالية التباين (طوب أسود وأبيض، بلاط شطرنجي، أسلاك كثيفة حادة) في الخلفية خلف طبقة التفاعل؛ بل اجمع تفاصيلها في كتل ناعمة تتنحى جانباً للحدث.
+### 4. In real games
+- In *The Case of the Golden Idol* and its sequel, colored word chips and their visual match with the blanks on the thinking board help separate exploring from thinking and keep complexity in check. The [Thinky Games feature on Golden Idol's design](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/) says the second game added automatic sorting of the word bank into proper names, nouns and verbs.
+- In [Game Developer's report on frequent testing in Golden Idol](https://www.gamedeveloper.com/business/-the-case-of-the-golden-idol-i-used-frequent-testing-to-improve-its-mystery-solving), the developer considers it bad when a player understands the main mystery right away and then sticks for half an hour on a technical detail.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مشهد شارع 2D أو 3D فيه المباني التي تبعد 100 متر مرسومة بنفس حدة الخطوط وسواد الظلال وتفاصيل الطوب كالرصيف الذي يقف عليه المحقق، فتظهر الصورة كسجادة مسطّحة متشابكة تختفي فيها الشخصية عند كل حركة.
-- **حيّ ✅ (ذائقة بشرية):** عمارة المدينة البعيدة تذوب في غبش مطر كحلي مضغوط التباين بلا تفاصيل صاخبة، بينما تقف الشخصية في الطبقة الوسطى بظل نقي وحدود واضحة تجعل كل إيماءة ومقذوف ودليل يقفز للعين بسلام.
+### 5. In production
+In Godot 4, create `enum WordCategory { PERSON, ACTION, OBJECT, PLACE }` and a central resource (`WordChipStyle.tres`) that maps each category to a muted `StyleBoxFlat` color and its own edge style (`border_width` or a small `12px` icon). Each chip (`WordChip.tscn`) takes its color and shape from the `enum`. Sort chips automatically inside an `HFlowContainer` by category, then alphabetically (in an Arabic build, by the Arabic alphabet with `RTL` flow), to bring scan time under two seconds.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في تحليل مقروئية الفن والبيئات على [Game Developer عن تنقية الوضوح البصري في Sable](https://www.gamedeveloper.com/marketing/how-shedworks-refined-the-art-of-sable-in-pursuit-of-readability)، يشرح فريق Sable أنه بنى قراءة العمق بطبقات من الإضاءة وضباب المسافة وخطوط خارجية تتلاشى كلما ابتعدت. والمبدأ ينطبق على **Lacuna** و**Disco Elysium**: تهدئة الخلفيات البعيدة هي ما يحرر الشخصيات ويجعل المساحات القابلة للاستكشاف تُقرأ دون ارتباك.
-- في **Disco Elysium**، تذوب الواجهات البحرية والسفن البعيدة في ضباب ساحلي باهت منخفض التباين، بينما تحتفظ طبقة الشارع والشخصيات بضربات فرشاة حادة وقيم أغنى تحفظ وضوح كل تفاعل داخل العالم المتشبع بالتفاصيل. وفي [مقابلة MCV/DEVELOP](https://mcvuk.com/business-news/we-knew-immediately-that-we-needed-to-make-a-game-with-a-striking-and-unique-look-to-accompany-the-writing-a-look-that-would-balance-the-mundane-with-the-unfamiliar-and-strange-the-art/) يقول فنان الفريق إن ما يشدّ الأسلوب كله هو ضربات فرشاة ألكسندر روستوف الجريئة.
+### 6. Limits
+If the board has one yellow tool and one yellow blank, you have filled the blank for the player. In advanced cases, color only the chips in the bank and give every blank the same neutral paper color, so the player decides whether it takes a person, a tool or a place.
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4 (3D)**، فعّل `Environment -> Fog` (ضباب عمق `Depth Fog` يبدأ خلف طبقة اللعب مباشرة) أو `VolumetricFog` بمدى محسوب بحيث يضغط تباين الخلفية دون تغبيش المكتب أو غرفة الاستجواب القريبة. وفي **Godot 4 (2D)** مع `Parallax2D`، أضف لكل طبقة بعيدة `modulate` يمزجها تدريجياً نحو لون الضباب الجوي مع خفض التباين في خامة الطبقة البعيدة نفسها.
+### 7. Taste test
+> **Ask:** Can the player find any keyword in a bank of 30+ chips in under two seconds thanks to color and shape, without the color solving a blank for them?
+>
+> **Reject if:** words get lost in uniform black and white, or there are more than 5 colors and the bank becomes a rainbow, or a unique color matches a single blank and burns the deduction.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا دخل الضباب الجوي إلى طبقة اللعب نفسها وغطى الشخصيات والأدلة بغلالة رمادية كثيفة، فسيبدو المشهد باهتاً ومغسولاً (`Washed Out`) وتفقد الإضاءة النوارية حدّتها. يجب أن تبقى مسافة `0m` إلى `12m` (مسافة التحقيق والحوار) نقية ذات أسود عميق ووضوح كامل، ثم يبدأ الضباب الجوي خلفها.
+## 11. Make the desk the whole interface
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند إيقاف اللقطة، هل تنفصل طبقة الشخصيات والأدلة عن العمارة الخلفية في لمحة واحدة دون أن تندمج حوافها بتفاصيل المباني البعيدة؟
-> **شرط الرفض:** إذا امتلكت المباني أو الجدران البعيدة ظلالاً سوداء بنفس عمق طبقة اللعب أو تداخلت خطوطها المعمارية مع هيئة المحقق والمشتبهين، فالفصل العمقي ميت ويجب ضغط تباين الخلفية.
+**Use when:** you are designing the main play screen as a physical table with no floating HUD.
 
----
+### 1. Human core
+A translucent blue menu floating over the room reminds the player they are operating software. Put the rulebook on the left, the lamp above, the computer in the middle, the paper tray on the right and the phone in the corner, and every click becomes a hand moving through a room.
 
-## 10. تلوين شذرات الكلمات المفتاحية وظيفياً لتسريع المسح الذهني (Functional Color-Coding of Lexical Evidence Chips)
+### 2. In practice
+- Turn every system function into a fixed object on the table: settings and log in a side folder or booklet, evidence as stacked papers and envelopes, the family tree or diagram as a board you pull out, time as a desk clock or changing window light.
+- Make papers react to the cursor. A dragged sheet lifts with an `elevation shadow` of `4–8px` and tilts (`±1.5°` with the drag direction), then settles over `100ms` with a real paper sound.
+- Allow `Controlled Clutter`. Files pile up, and clicking any visible corner brings that sheet forward (`Bring to Front`), so the player arranges their own desk.
+- Keep camera moves between desk tools smooth and spatial (`0.22–0.32s`, `ease_out_cubic`), so the player never feels they left the chair.
 
-### 1. الجوهر البشري
-في ألعاب الاستنتاج اللغوي — حيث يجمع اللاعب أسماء وأفعالاً وأماكن وأدوات ليركّب منها سيناريو الجريمة — أكبر عدو لمتعة التفكير هو **الاحتكاك الإداري (`Clerical Friction`)**. عندما تتكدس 40 كلمة رمادية متشابهة في صندوق واحد، يهدر اللاعب طاقته الذهنية في البحث عن «أين اسم ذاك الرجل؟» بدلاً من التفكير في «لماذا قتله؟». تلوين شذرات الكلمات وظيفياً حسب نوعها النحوي والدلالي يتيح للعين مسح بنك الأدلة بلمحة سريعة كأنها لوحة تحكم مصمّمة لعقل بشري، لا قائمة نصية جافة.
+### 3. Dead vs alive
+- **Dead:** a pretty AI-made noir desk as a static background, with five flat floating buttons: `[Evidence] [Characters] [Notebook] [Search] [Settings]`. Each opens a dark popup that covers the desk.
+- **Alive:** no floating buttons. You sit at a wooden table under a lamp, pick up the rulebook and leaf through it, drag an old magazine beside the 1998 monitor to compare photo and article, and write on the yellow legal pad at the table's edge.
 
-### 2. التنفيذ العملي
-- حدّد **3 إلى 4 فئات دلالية قصوى** فقط (لا تتجاوز 5 أبداً وإلا انهار الترميز وتشتّتت الذاكرة):
-  - **الأشخاص / الفاعلون** (مثلاً: أزرق رمادي هادئ أو أصفر رملي).
-  - **الأماكن / الكيانات** (مثلاً: أخضر زيتوني أو بنفسجي مطفأ).
-  - **الأفعال / الأحداث / الأسباب** (مثلاً: قرمزي صدئ أو برتقالي خافت).
-  - **الأدوات / القيم الخاصة** (مثلاً: رمادي ورقي مميّز بإطار مزدوج).
-- طابق لون شريحة الكلمة مع لون الخانة الفارغة التي تقبلها فقط عندما تريد توجيه النوع النحوي (أو اترك الخانة محايدة مع تمييز الشريحة نفسها إذا كان إخفاء النوع جزءاً من اللغز).
-- اجمع التلوين مع **علامة شكلية صغيرة أو إطار مميّز** (حواف مائلة للأفعال، مستديرة للأشخاص، مقصوصة للأماكن) لضمان القراءة الفورية لضعاف تمييز الألوان ولإعطاء الشريحة شخصية بصرية.
-- حافظ على تباين نص حاد داخل الشريحة (`>= 7:1` إن أمكن) باستخدام ألوان خلفية مطفأة للبطاقات لا ألوان نيون فاقعة تعمي القراءة.
+### 4. In real games
+- On [page 0 of the Papers, Please log](https://dukope.com/devlogs/papers-please/tig-00/), Lucas Pope says the first version, which showed papers in fixed columns on a click, felt somewhat lifeless and cramped. The desk became a real table where the player drags, flips and pushes passports.
+- *The Roottrees are Dead* makes its night-time desk one diegetic container for the old computer, family tree board, notebook and printed evidence, as Robin Ward explains in [the post on building it](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قائمة منسدلة طويلة أو جدول من 55 كلمة بيضاء على خلفية سوداء مرتبة عشوائياً دون تصنيف بصري؛ يضيع اللاعب دقيقتين في قراءة القائمة كل مرة يريد سحب فعل «سمّم» أو اسم «الخادم».
-- **حيّ ✅ (ذائقة بشرية):** بنك كلمات مرتب في مجموعات بصرية هادئة: أسماء الأشخاص بشرائح زرقاء باهتة، والأفعال بشرائح قرمزية ترابية، والأغراض بشرائح صفراء معتّقة، فتقفز عين اللاعب فوراً للعمود الصحيح وتنصبّ طاقته كلها على الاستنتاج المنطقي.
+### 5. In production
+In Godot 4, build the screen as `DeskRoot (Control / Node2D)` holding `DraggablePaper` objects whose `z_index` rises on click. Add a `Clamp Rect` so no essential document can be thrown off screen for good. Include a small diegetic control, such as a paper clip or a "tidy desk" corner, that restacks everything neatly.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **The Case of the Golden Idol** (والجزء الثاني)، يُعدّ التمييز اللوني الصارم لشرائح الكلمات (الأشخاص، الأسماء، الأفعال، الأشياء) والمطابقة البصرية مع فراغات لوحة التفكير ركيزة أساسية في فصل طور الاستكشاف عن طور التفكير والسيطرة على «سقف التعقيد». ويذكر [مقال Thinky Games حول تصميم Golden Idol](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/) أن الجزء الثاني أضاف فرزاً تلقائياً لبنك الكلمات إلى أعلام وأسماء وأفعال.
-- وتقليل العبء الإداري في تصفح الأدلة والفرز البصري حاسم لكي لا يتحول الاستنتاج إلى ملل تنظيمي؛ وفي [تقرير Game Developer عن الاختبار المتكرر في Golden Idol](https://www.gamedeveloper.com/business/-the-case-of-the-golden-idol-i-used-frequent-testing-to-improve-its-mystery-solving) يعدّ المطور من السوء أن يفهم اللاعب اللغز الرئيس فوراً ثم يعلق نصف ساعة على تفصيلة تقنية.
+### 6. Limits
+If checking a note the player reads 50 times an hour takes four clicks and a slow camera move, the charm of minute five is torture by hour three. Give every main desk object a hotkey (`Tab`, `1–4`) that brings it close in `0.18s` or less.
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، أنشئ `enum WordCategory { PERSON, ACTION, OBJECT, PLACE }` ومورداً مركزياً (`WordChipStyle.tres`) يربط كل فئة بلون `StyleBoxFlat` مطفأ ونمط حافة خاص (`border_width` أو أيقونة صغيرة `12px`). اجعل كل شريحة كلمة (`WordChip.tscn`) تستمد لونها وشكلها تلقائياً من الـ `enum` نفسه، وأضف ترتيباً تلقائياً داخل `HFlowContainer` يجمع الكلمات حسب الفئة والأبجدية العربية (بمراعاة `RTL`) لتقليل وقت المسح إلى أقل من ثانيتين.
+### 7. Taste test
+> **Ask:** With all floating HUD text and decoration hidden, can the player finish 100% of the core investigation loop by touching and moving objects on the desk?
+>
+> **Reject if:** the desk is a dead background covered by ordinary menu windows for every action, or papers can be lost off screen with no way back. Rebuild it as a real table.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-احذر من أن يفضح التلوين اللغز نفسه! إذا لم يكن في اللوحة سوى «أداة» واحدة صفراء وفراغ واحد أصفر، فقد حللت الفراغ للمستخدم مجاناً بلا تفكير. في القضايا المتقدمة، لوّن الشرائح في بنك الكلمات لتسريع المسح، لكن اجعل الفراغات نفسها بلون ورقي محايد واحد كي يقرر اللاعب بنفسه هل هذا الفراغ يقبل شخصاً أم أداة أم مكاناً.
+## 12. Give each class of speaker its typeface
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب إيجاد أي كلمة مفتاحية داخل بنك يحوي 30+ شريحة خلال أقل من ثانيتين بفضل الترميز اللوني والشكلي، دون أن يغشّشه اللون بحلّ الفراغ تلقائياً؟
-> **شرط الرفض:** إذا تاهت الكلمات في بحر أبيض وأسود متشابه، أو إذا زاد عدد الألوان على 5 فصار البنك قوس قزح مشتتاً، أو إذا تطابق لون فريد مع خانة وحيدة فحرق الاستنتاج، فالواجهة ميتة ويجب إعادة ضبطها.
+**Use when:** there is no voice acting, or you want documents and characters to have a tone the player can read.
 
+### 1. Human core
+Full voice acting is expensive and slows investigative reading. Setting the killer, the monk, the farmer and the judge all in `Roboto` or `Arial` makes an interrogation read like a spreadsheet. A typeface per class, inked letter by letter with live corrections, lets the player hear a voice from the shape of the words.
 
----
+### 2. In practice
+- Tie each social class or education level to a distinct, legible type family: a sober book face for judges and government papers (Naskh in Arabic), quick handwriting for street witnesses and private notes (Ruqaa), heavy geometric or printed type for newspapers and official notices (Kufi), and a tense or stumbling slant for the sick or disturbed.
+- Reveal text as spreading ink (`Ink-Bleed Reveal`) at the speaker's pace: slow and even for the careful, fast and tumbling for the nervous, with a `250–400ms` pause before a lie or a sudden strike-out.
+- Change a character's typeface as a reveal. When the "illiterate" farmer turns out to know Latin or to be an educated spy, the script shifts mid-conversation from rough to refined.
+- Always offer an `Easy-Read Accessibility Font` in settings for players with dyslexia or tired eyes.
 
-## 11. المكتب كحاوية واجهة دايجتيك تغني عن القوائم العائمة (The Deskscape as a Complete Diegetic UI Container)
+### 3. Dead vs alive
+- **Dead:** a long interrogation in a translucent black box at the bottom of the screen, all in the default `Sans-Serif`. The inspector, the monk and the pickpocket sound like one typewriter.
+- **Alive:** a threat printed in unevenly inked type, answered by a confession in broken handwriting. While the player watches, the writer strikes out "accident" and writes "murder."
 
-### 1. الجوهر البشري
-في ألعاب التحقيق المكتبي، اللحظة التي تفتح فيها نافذة قائمة زرقاء شفافة تطفو فوق العالم هي اللحظة التي يصحو فيها اللاعب من الوهم ويتذكر أنه يضغط أزرار برنامج. أما حين يكون **المكتب نفسه هو الواجهة بأكملها** — دفتر القوانين عن اليسار، المصباح في الأعلى، شاشة الحاسوب في الوسط، صندوق الأوراق على اليمين، والهاتف في الزاوية — فإن كل نقرة تصبح حركة يد حقيقية داخل الغرفة، فيتحوّل فحص الأدلة إلى طقس جسدي مشبع بالحضور والملمس.
+### 4. In real games
+- For *Pentiment*, director Josh Sawyer and type studio Lettermatic made fonts do the voice acting. Monks speak in gothic manuscript script, peasants in rough handwriting, printers in type. The font changes when the hero learns a speaker's real education, and misspellings are struck out and corrected in live ink. See [Game Developer on Pentiment's fonts](https://www.gamedeveloper.com/design/pentiment-director-explains-how-going-all-in-on-fonts-helped-elevate-the-medieval-detective-rpg-) and [Lettermatic's case study](https://lettermatic.com/custom/pentiment).
+- *Papers, Please* and *The Case of the Golden Idol* both hand the player official messages and private notes. When your game does the same, set the two in different faces to separate the voice of the state from the voice of a person.
 
-### 2. التنفيذ العملي
-- حوّل كل وظيفة نظامية إلى **غرض مادي ثابت على الطاولة**: الإعدادات/السجل داخل ملف جانبي أو كتيب، الأدلة على شكل أوراق ومظاريف مكدسة، شجرة العائلة أو المخطط كلوحة قابلة للسحب، والوقت كساعة مكتبية أو ضوء نافذة يتبدل.
-- اجعل الأوراق والأدوات تتفاعل فيزيائياً مع حركة المؤشر: عند سحب ورقة فوق أخرى تتحرك بظل مرتفع قليلاً (`elevation shadow` بمقدار `4–8px`) ودوران طفيف (`±1.5°` حسب اتجاه السحب)، وعند إفلاتها تستقر بـ `100ms` تباطؤ وصوت احتكاك ورق حقيقي.
-- اسمح بـ **الفوضى المحكومة (`Controlled Clutter`)**: تكديس الملفات فوق بعضها مع إمكانية النقر على طرف أي ورقة لإحضارها للأمام (`Bring to Front`) يخلق إحساساً بأن هذه طاولتك الشخصية التي رتّبتها بعقلك لا شبكة مربعات مفروضة عليك.
-- أبقِ انتقال الكاميرا أو التكبير بين أدوات المكتب (مثلاً من لوحة شجرة العائلة إلى شاشة الكمبيوتر أو دفتر الملاحظات) سلساً ومكانياً (`0.22–0.32s` مع `ease_out_cubic`) حتى لا يفقد اللاعب إحساسه ببقائه جالساً على نفس الكرسي.
+### 5. In production
+In Godot 4, use `RichTextLabel` with `BBCode` and a `FontVariation` per character group. Tune `spacing_glyph` and `variation_embolden` carefully for Arabic, whose joined letters break when spaced. Add a custom `RichTextEffect` for drying ink or trembling words when a contradiction lands. Give each `CharacterProfile` a `voice_font`, `typing_cadence` and `paper_sound_pitch`, so new dialogue inherits the system.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** خلفية ثابتة لمكتب نوار جميلة بالذكاء الاصطناعي، وفوقها خمسة أزرار UI عائمة بأيقونات مسطحة: `[الأدلة] [الشخصيات] [الدفتر] [البحث] [الإعدادات]` تفتح نوافذ منبثقة داكنة تغطي المكتب بالكامل وتُفقد وجوده أي معنى.
-- **حيّ ✅ (ذائقة بشرية):** لا توجد أي أزرار عائمة؛ تجلس أمام طاولة خشبية مضاءة بمصباح مكتبي، فتلتقط بيدك دفتر القواعد لتتصفحه، وتسحب المجلة القديمة بجانب شاشة حاسوب 1998 لتقارن الصورة بالمقال، وتكتب ملاحظتك مباشرة فوق دفتر أصفر مسطّر على طرف الطاولة.
+### 6. Limits
+Heavily ornamental type (tangled Diwani, dense Thuluth, closed gothic) turns dialogue into decoding. A sentence must read at 90% or more of normal speed. Reject any font that makes the player stare for three seconds at one word, however authentic it is.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Papers, Please**، روى لوكاس بوب في [الصفحة 0 من مدونة التطوير](https://dukope.com/devlogs/papers-please/tig-00/) أن النسخة الأولى التي كانت تعرض الأوراق بنقرة في أعمدة ثابتة بدت «بلا حياة» بعض الشيء وضيّقة؛ فحوّل المكتب إلى طاولة فعلية يسحب عليها اللاعب الجوازات ويقلبها ويدفعها بنفسه.
-- وفي **The Roottrees are Dead**، صمّم المطورون طاولة التحقيق الليلية بالكامل كحاوية دايجتيك تجمع الحاسوب العتيق ولوحة شجرة العائلة والدفتر والأدلة المطبوعة داخل حيز واحد متماسك، كما يشرح روبن وارد في [مقال بناء The Roottrees are Dead](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/).
+### 7. Taste test
+> **Ask:** With speaker names and portraits hidden, can the player tell class or profession from typeface and reveal rhythm alone, without reading slower?
+>
+> **Reject if:** every speaker and document shares one neutral digital font, or an ornamental font is hard to read and settings offer no easy-read option.
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، ابنِ شاشة اللعب كعقدة `DeskRoot (Control / Node2D)` تحوي حاوية للأغراض القابلة للسحب (`DraggablePaper`) تعتمد `z_index` ديناميكياً يرتفع عند النقر، مع حدود حبس (`Clamp Rect`) تمنع اللاعب من رمي مستند أساسي خارج حدود الشاشة للأبد! وأضف زراً دايجتيك صغيراً (مثل مشبك ورق أو ركن «ترتيب الطاولة») يعيد تكديس الأوراق في رزمة مرتبة لمن تشتّت مكتبه.
+## 13. Lock the desk into fixed zones
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تطلّبت «الدايجتيك» من اللاعب تنفيذ أربع نقرات وحركة كاميرا بطيئة لمجرد مراجعة ملحوظة يقرؤها 50 مرة في الساعة، فسيتحول الإبهار في الدقيقة الخامسة إلى عذاب في الساعة الثالثة. اجعل لكل غرض مكتبي أساسي اختصار لوحة مفاتيح سريع (`Tab`، `1–4`) يقرّبه فوراً بحركة خاطفة لا تتجاوز `0.18s`.
+**Use when:** you are laying out a document-checking or interrogation screen played under time pressure.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أخفيت كل عناصر الـ HUD النصية والزخرفية العائمة، هل يستطيع اللاعب إنجاز 100% من دورة التحقيق الأساسية عبر لمس وتحريك الأغراض المادية فوق المكتب وحده؟
-> **شرط الرفض:** إذا كان المكتب مجرد صورة خلفية صماء تُغطى بنوافذ قوائم تقليدية عند كل إجراء، أو إذا أمكن للأوراق أن تضيع خارج حدود الشاشة بلا استرجاع، فالواجهة ميتة ويجب إعادة بنائها كطاولة حقيقية.
+### 1. Human core
+Under a clock, players stop looking for controls and move from `Spatial Muscle Memory`. If the suspect, the incoming papers, the rulebook and the stamp never change place, hand and eye get faster until the work reaches a tense `Flow State`.
 
----
+### 2. In practice
+- Divide the screen into 3 or 4 zones whose borders and proportions never change:
+  1. Presence and observation (25% to 30% of the screen): the suspect's or traveler's face, the place, the queue or event strip.
+  2. Exchange (10% to 15%): the narrow counter where papers arrive and go back.
+  3. Main inspection space (50% to 60%): the wide table where documents lie side by side for comparison (name to name, photo to face, stamp to rulebook).
+  4. Pull-out tool dock (at the side): stamp bar, scanner or `Inspect Mode` button, hidden when unused so it takes no table space.
+- Separate zones with real architecture (a window frame, the wooden table edge, a metal stamp rail), never faint HTML lines.
+- Trace the mouse through one full cycle: receive, spread, check against the rulebook, stamp, return. It should be an economical loop with no random jumps.
 
-## 12. التايبوغرافي كصوت حيّ يعكس الطبقة والتعليم دون تمثيل صوتي (Dynamic Typography as Character Voice Without VO)
+### 3. Dead vs alive
+- **Dead:** document windows pop up mid-screen and cover the face you need to compare with the photo. "Approve" sits bottom right one time and inside the rulebook window the next.
+- **Alive:** the traveler's face always stays in the left quarter, the queue runs along the top, and the wide table on the right holds passport and rulebook together. Nothing ever covers the face or the photo.
 
-### 1. الجوهر البشري
-التمثيل الصوتي الكامل يستهلك ميزانيات ضخمة وغالباً ما يبطئ وتيرة القراءة الاستقصائية؛ لكن النصوص المطبوعة بخط واحد موحّد (`Roboto` أو `Arial`) للقاتل والراهب والفلاح والقاضي تقتل روح الشخصيات وتحوّل الاستجواب إلى قراءة جدول بيانات. عندما يختار المخرج خطاً مختلفاً لكل طبقة وثقافة، ويرسمه بحبر يتمدد حرفاً بحرف مع أخطاء شطب وتصحيح حية، فإن الدماغ البشري **يسمع نبرة الصوت داخل رأسه** بمجرد رؤية شكل الحرف.
+### 4. In real games
+- *Papers, Please* had its booth layout from early mockups: a strip on top for the queue and border, the lower left for the traveler's window, microphone and scale, the right half for documents and sliding stamps. On [devlog page 4](https://dukope.com/devlogs/papers-please/tig-04/), Lucas Pope says the space for shuffling documents matters to play, and tells [Game Informer ten years later](https://www.gameinformer.com/2024/01/02/papers-please-10-years-later) that moving papers was fun in itself, so the game was built on it.
+- *The Case of the Golden Idol* keeps the word strip at the bottom and the switch between scene and thinking in the same place in every case.
 
-### 2. التنفيذ العملي
-- اربط كل فئة اجتماعية أو خلفية تعليمية بـ **عائلة خطية مقروءة ومميزة**: خط نسخ كلاسيكي رصين للقضاة والوثائق الحكومية، خط رقعة عفوي سريع لشهود الشارع والمذكرات الشخصية، خط كوفي هندسي أو مطبعي ثقيل للصحف والمنشورات الرسمية، وخط مائل متوتر أو متعثر للمرضى أو المضطربين.
-- طبّق **تأثير الكتابة الحية بحبر يتمدد (`Ink-Bleed Reveal`)**: ظهور الكلمات بإيقاع يناسب مزاج المتحدث (بطيء متزن للحذر، سريع متلاحق للمتوتر، مع توقف `250–400ms` قبل الكذبة أو الشطب المفاجئ).
-- استثمر **تغيير الخط داخل نفس الشخصية** ككشف نفسي: حين يكتشف المحقق أن الفلاح الأمي يعرف اللاتينية أو يعمل جاسوساً مثقفاً، يتبدّل خطه في منتصف الحوار من خشن غير منسق إلى خط متعلم منمّق — لحظة قشعريرة بصرية بلا صوت!
-- وفّر دائماً خيار **«خط قراءة سهل موحد» (`Easy-Read Accessibility Font`)** في الإعدادات لمن يعاني عسر القراءة أو إرهاق العين، بحيث يظل الابتكار الفني اختيارياً ومراعياً للجميع.
+### 5. In production
+In Godot 4, build the frame from `Control` nodes with fixed relative `Anchor Presets`, or `HSplitContainer` / `VSplitContainer` that cannot collapse. Give each document a default spawn point inside the table zone, clear of the face. Test at `16:9` and `16:10` (Steam Deck), so the comparison space does not shrink and the stamp never covers passport numbers.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حوار تحقيق طويل في صندوق أسود شبه شفاف أسفل الشاشة بخط رقمي واحد بلا شخصية (`Sans-Serif` افتراضي)، فيبدو كلام المفتش والراهب واللص الصغير وكأنه كُتب بآلة كاتبة واحدة بلا روح ولا فرق طبقي.
-- **حيّ ✅ (ذائقة بشرية):** رسالة تهديد مطبوعة بحروف مطبعية متفاوتة الحبر، يقابلها اعتراف مكتوب بخط يد متقطع يشطب فيه الكاتب كلمة «حادث» ويستبدلها بـ«جريمة» أمام عين اللاعب في الوقت الفعلي.
+### 6. Limits
+Do not shrink the table for scenery or an art frame that eats 35% of the screen. Do not make the player stack 6 large documents on a table that fits two, unless cramped space is deliberate tension (as when the required documents pile up in *Papers, Please*) and tidying is quick.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Pentiment**، ذهب المخرج جوش سوير واستوديو الخطوط **Lettermatic** إلى أقصى مدى ممكن في تحويل الخطوط نفسها إلى تمثيل صوتي: فالرهبان يتكلمون بخط مخطوطات قوطي، والفلاحون بخط يد خشن، والطبّاعون بحروف مطبعية، بل إن الخط يتغير عندما يكتشف البطل المستوى الحقيقي لتعليم المتحدث، مع شطب أخطاء إملائية وتعديلها بحبر حي؛ القصة الكاملة موثّقة في [مقال Game Developer عن خطوط Pentiment](https://www.gamedeveloper.com/design/pentiment-director-explains-how-going-all-in-on-fonts-helped-elevate-the-medieval-detective-rpg-) ودراسة [Lettermatic لتصميم خطوط Pentiment](https://lettermatic.com/custom/pentiment).
-- وفي **Papers, Please** و**The Case of the Golden Idol**، يختلف الخط بين البرقيات الرسمية والمذكرات اليدوية السرية ليفرّق العقل لا شعورياً بين «صوت الدولة» و«صوت الإنسان».
+### 7. Taste test
+> **Ask:** At top speed, can the player compare two photos or documents with the suspect's face side by side, with no popup covering a vital part?
+>
+> **Reject if:** the player must close a window to see the face or reference number they are comparing, or core tools change place between stages.
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، استخدم `RichTextLabel` مع `BBCode` وموارد `FontVariation` مخصصة لكل شريحة شخصية (مع ضبط `spacing_glyph` و`variation_embolden` بدقة للخط العربي دون كسر التشبيك). أضف `RichTextEffect` مخصصاً يحاكي جفاف الحبر أو ارتعاش الكلمات المرتجفة عند كشف التناقض، واربط كل `CharacterProfile` بمورد `voice_font` و`typing_cadence` و`paper_sound_pitch` لتعمل المنظومة تلقائياً في كل حوار جديد.
+## 14. Let the notebook record facts, never conclusions
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الخط الزخرفي المبالغ فيه (كالخط الديواني المتشابك جداً أو الثلث الكثيف أو الخطوط القوطية المغلقة) يدمّر سرعة القراءة ويحوّل الحوار إلى فكّ طلاسم مرهق. القاعدة الحديدية: **يجب أن تُقرأ الجملة بنفس السرعة الطبيعية بنسبة 90% على الأقل**؛ أي خط يجبر اللاعب على التحديق لثلاث ثوانٍ لفك كلمة واحدة يُرفض فوراً مهما كان جميلاً تاريخياً.
+**Use when:** you are designing a detective's notebook or reference ledger and do not want it to solve the case.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أخفيت أسماء المتحدثين وصورهم، هل يستطيع اللاعب تمييز الطبقة الاجتماعية أو الخلفية المهنية للمتكلم من شكل الخط وإيقاع ظهوره وحدهما دون إبطاء قراءته؟
-> **شرط الرفض:** إذا تشارك كل المتحدثين والوثائق خطاً رقمياً محايداً واحداً بلا روح، أو إذا كان الخط الزخرفي عسير القراءة ولم يُرفق بخيار «خط سهل» في الإعدادات، فالتايبوغرافي ميت ويُعاد تصميمه.
+### 1. Human core
+Nobody holds 60 names, 12 locations and 30 timestamps in their head. Players also resent a notebook that writes "Note: the culprit appears to be the cook, who was carrying a knife!" A good ledger is an `External Brain`. It stores raw facts, sketches and maps and lets you jump between them, and the last sentence forms in the player's own head.
 
----
+### 2. In practice
+- Split the ledger into plain reference indexes with side tabs (`Bookmark Tabs`), one click each: names or crew, floor plans, face sketches, timeline or chapter log.
+- Make it `Cross-Referencing`. Clicking a name, face or place opens the pages or scenes where it appears, without saying what the appearance means.
+- Ban it from summarizing theories. It records what was literally seen or heard ("Body found in the cellar, lower floor") and leaves the deduction fields (Identity, Motive, Cause) empty for the player.
+- Add a `Ribbon Bookmark`, or free notes and temporary doubt marks for threads still being tested.
 
-## 13. تقسيم فضاء المكتب لمناطق وظيفية ثابتة تمنع التيه البصري (Zoned Workspace Architecture for High-Speed Inspection)
+### 3. Dead vs alive
+- **Dead:** a `Quest Log` that updates after every conversation: "You now know the butler is lying about dinner. Confront him in the kitchen with the silver knife!"
+- **Alive:** a leather inspector's log with a ship map marked with an X for each body, a group sketch of the crew, and a list of names, nationalities and jobs. The player flips between page 14 and page 42, links tattoo, accent and bunk, and says out loud: "That's the third officer!"
 
-### 1. الجوهر البشري
-عندما يشتد ضغط الوقت في لعبة فحص وثائق أو استجواب متوتر، لا يفكّر اللاعب بالبحث عن الأزرار بل يتحرّك بـ **الذاكرة العضلية والبصرية (`Spatial Muscle Memory`)**. إذا كانت الشاشة مقسّمة إلى مناطق وظيفية ثابتة لا تتبدل أماكنها من أول يوم حتى اليوم الأخير — أين يقف المشتبه به، أين تُلقى الوثائق، أين يرقد دفتر القوانين، وأين يُضرب الختم — يصبح المكتب امتداداً ليد اللاعب وعينيه، فيتصاعد إيقاع الفحص حتى يصل لحالة «التدفق» (`Flow State`) المثيرة للأعصاب.
+### 4. In real games
+- The book in *Return of the Obra Dinn* organizes 60 crew names, deck plans, sketches and every death scene, and shows which scenes a given person attended. It never states a deduction. Emily Short sums up what you record in [an analysis of the game](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/): who died, how, and who killed them. Mark Brown notes in [GMTK's piece on great detective games](https://gmtk.substack.com/p/what-makes-a-great-detective-game) that it asks no leading questions, so there is no way to guess or try every option.
+- In *The Roottrees are Dead*, the notebook and family tree archive every article you find and let you attach drafts, without suggesting the answer.
 
-### 2. التنفيذ العملي
-- قسّم الشاشة إلى **3 أو 4 مناطق دائمة الحدود** لا تتغير نسبها أبداً:
-  1. **منطقة الحضور والمراقبة (25%–30% من الشاشة):** وجه المشتبه به/المسافر، سياق المكان، وشريط الأحداث أو الطابور.
-  2. **منطقة التبادل والتسليم (10%–15%):** الرف أو الكاونتر الضيق الذي تصلك عبره الأوراق وتعيدها من خلاله.
-  3. **مساحة الفحص والتشريح الرئيسية (50%–60%):** الطاولة الواسعة حيث تُفرد المستندات جنباً إلى جنب للمقارنة البصرية (الاسم ضد الاسم، الصورة ضد الوجه، الختم ضد الدفتر).
-  4. **رصيف الأدوات القابلة للسحب (جانبي):** شريط الأختام، الماسح، أو زر المقارنة (`Inspect Mode`) يخرج عند الحاجة ويختبئ حين لا يُستخدم كي لا يسرق مساحة الطاولة.
-- حافظ على **مقياس تباعد مريح بين المناطق** عبر فواصل معمارية حقيقية (إطار شباك، حافة طاولة خشبية، سكة معدنية للختم) لا خطوط HTML باهتة.
-- اختبر مسار حركة الفأرة في دورة واحدة كاملة: استلام → فرد → مطابقة مع الدفتر → ختم → إعادة؛ يجب أن يرسم المؤشر حلقة اقتصادية بلا قفزات عشوائية متقاطعة عبر الشاشة.
+### 5. In production
+In Godot 4, make the ledger a raw data resource (`LedgerDatabase`) that separates `ObservedFacts[]`, filled automatically when evidence is examined, from `PlayerHypotheses{}`, which the system touches only during batch confirmation. Turn pages in `<= 120ms` with a soft paper sound that fast clicks can skip. A full second of 3D page animation stops people looking things up.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نوافذ وثائق تنبثق في منتصف الشاشة فتغطي وجه المشتبه به الذي تحتاج لمقارنته بالصورة، وزر «موافقة» يظهر مرة في أسفل اليمين ومرة داخل نافذة الدفتر، فيضيع اللاعب بين غلق النوافذ وفتحها طوال الوقت.
-- **حيّ ✅ (ذائقة بشرية):** وجه المسافر ثابت في الربع الأيسر دائماً، الطابور والأحداث في الشريط العلوي، وطاولة الفحص الواسعة في اليمين حيث تضع الجواز بجانب دفتر القواعد وتقارن الوجه بالصورة دون أن تغطي واحدة منهما الأخرى أبداً.
+### 6. Limits
+If the player must copy long phone numbers and dates onto real paper because the game does not log what they found, coming back after three days is a punishment. Log every discovered raw fact automatically and faithfully. Withhold only interpretation and conclusion.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Papers, Please**، هندس لوكاس بوب تقسيم الكشك منذ المخططات المبكرة: شريط علوي للطابور الخارجي والحدود، وربع سفلي أيسر لنافذة المسافر والميكروفون والميزان، ونصف أيمن كامل لطاولة المستندات والأختام المنزلقَة. ويذكر في [Devlog الصفحة 4](https://dukope.com/devlogs/papers-please/tig-04/) أن مساحة تقليب المستندات مهمة للعب، ويقول في [مقال Game Informer بعد 10 سنوات](https://www.gameinformer.com/2024/01/02/papers-please-10-years-later) إن مجرد تحريك الأوراق كان ممتعاً له فبنى عليه، وتصنع الحركة المتكررة ذاكرة عضلية محمومة مع تصاعد القواعد.
-- وفي **The Case of the Golden Idol**، يظل الشريط السفلي للوحة المفردات والانتقال بين «المشهد» و«التفكير» ثابت الموقع في كل قضية، فلا يعيد اللاعب تعلّم أين يضع عينه عند الانتقال لفصل جديد.
+### 7. Taste test
+> **Ask:** Does the notebook keep every raw fact (name, map, statement, clue location) comparable within two seconds, with no line that reaches a conclusion before the player?
+>
+> **Reject if:** it writes "X appears to be the killer," puts an exclamation mark on the contradictory clue and links it for the player, or needs more than 3 clicks to get from map to suspect list.
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، صمّم الهيكل الرئيسي للواجهة باستخدام `Control` بمراسي نسبية ثابتة (`Anchor Presets`) أو `HSplitContainer` / `VSplitContainer` غير قابلة للانهيار، واضبط كل مستند بحيث يملك «نقطة ظهور افتراضية» داخل منطقة الطاولة لا تتداخل مع منطقة وجه المشتبه به. اختبر التخطيط على نسبتَي شاشة (`16:9` و`16:10` كما في Steam Deck) لضمان عدم انكماش مساحة المقارنة أو تغطية الختم لأرقام الجواز.
+## 15. Unblur suspects as evidence comes in
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-لا تُصغّر «مساحة الطاولة» أكثر من اللازم لصالح ديكور خارجي أو إطار فني عريض يلتهم 35% من الشاشة؛ في ألعاب المكتب، **مساحة الفرد هي الأكسجين**. كما يجب ألا تجبر اللاعب على رصّ 6 مستندات ضخمة فوق طاولة لا تتسع إلا لورقتين إلا إذا كان ضيق المكتب نفسه جزءاً مقصوداً ومدروساً من التوتر (مثل اليوم 15 في *Papers, Please*) مع إمكانية الترتيب السريع.
+**Use when:** you are showing a long suspect list or dense family tree and want to avoid flooding the player.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب في ذروة السرعة مقارنة صورتين أو وثيقتين مع وجه المشتبه به جنباً إلى جنب دون أن تغطي نافذة منبثقة عنصراً حيوياً من المقارنة؟
-> **شرط الرفض:** إذا اضطر اللاعب لإغلاق نافذة لرؤية الوجه أو الرقم المرجعي الذي يقارن به، أو تبدّل موضع الأدوات الأساسية بين مراحل اللعبة، فتقسيم المكتب ميت ويجب إعادة هندسة مناطقه.
+### 1. Human core
+Forty suspect cards and hundreds of blank fields in the first minute cause `Cognitive Overload`. A blurred face that sharpens when there is enough evidence, or a gray card that gains a name and a job, shows progress and says where to look next.
 
----
+### 2. In practice
+- Design 4 visual states for each suspect card or identity slot:
+  1. Unknown (`Locked / Fogged`): a silhouette or blurred face (`Gaussian Blur` or unfinished ink) with a question mark. It shows the size of the puzzle and no detail.
+  2. Ready to deduce (`Unblurred / Solvable`): once the player has the minimum evidence to identify this person, the face clears, with a quiet difficulty mark such as 1 to 3 triangles or faint lines.
+  3. Tentative (`Pencil / Draft`): the player's entry appears in faint pencil, so a guess never looks like a proven fact.
+  4. Confirmed (`Inked / Locked`): after confirmation, usually in batches of three, the text turns to heavy black ink, the card is stamped, and the player can stop thinking about it.
+- Do not reveal the whole network or tree at once. Open wings as evidence is confirmed, or show the structure faded and light only the active section.
 
-## 14. الدفتر والمرجع المصوّر كذاكرة خارجية منظِّمة لا مُملِية (The Inspector's Ledger as External Brain, Not Oracle)
+### 3. Dead vs alive
+- **Dead:** the first screen is a giant Excel list of 50 suspects with full names, clear photos and dozens of open dropdowns. The player cannot tell where to start or who can be solved now.
+- **Alive:** most sailors on the crew board stay blurred. After the player has seen enough memories about one of them, that face alone clears, which quietly says you already have what you need to name this man.
 
-### 1. الجوهر البشري
-الذاكرة العاملة للإنسان لا تحفظ 60 اسماً و12 موقعاً و30 توقيتاً في وقت واحد؛ لكن اللاعب في لعبة تحقيق يرفض أيضاً أن يكتب له «الدفتر السحري» عبارة: «ملاحظة: يبدو أن الجاني هو الطباخ لأنه كان يحمل سكيناً!». الفارق بين التحفة والرداءة هو أن يعمل الدفتر كـ **عقل خارجي منظِّم (`External Brain`)**: يحفظ الحقائق الخام، والرسومات، والخرائط، وأرقام الصفحات، ويتيح لك التنقل السريع والربط البصري، بينما يترك **جملة الاستنتاج الأخيرة** تتشكل داخل رأس اللاعب وحده.
+### 4. In real games
+- *Return of the Obra Dinn* gradually unblurs portraits (`Unblurring Portraits`) and rates difficulty with three triangles, so the player does not waste time on a sailor whose evidence has not appeared yet. [Predy Games' comparison of deduction games](https://www.predygames.com/en/media/articles/steam-deduction-games-comparison/) notes you can leave people unidentified, open later scenes and come back.
+- In *The Roottrees are Dead*, the family tree goes from empty cards to locked pictures, jobs and names with each correct batch, as [Robin Ward's post on building Roottrees](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/) explains.
 
-### 2. التنفيذ العملي
-- قسّم الدفتر إلى **فهارس مرجعية باردة ومنظمة** بألسنة جانبية (`Bookmark Tabs`) قابلة للوصول بنقرة واحدة: قائمة الأسماء/الطاقم، مخطط المكان/الطوابق، الرسوم التوضيحية للوجوه، والخط الزمني أو سجل الفصول.
-- اجعل الدفتر **تفاعلياً بالربط المرجعي (`Cross-Referencing`)**: عند النقر على اسم أو وجه أو موقع في صفحة ما، يفتح لك الصفحات أو المشاهد التي ظهر فيها هذا الشخص دون أن يخبرك ما يعنيه ظهوره.
-- امنع تماماً تلخيص الدفتر للفرضيات نيابة عن اللاعب؛ اكتب في الدفتر ما *شوهد أو سُمع حرفياً* فقط (مثل: «وُجدت الجثة في القبو — الطابق السفلي»)، ودع خانات الاستنتاج (`الهوية`، `الدافع`، `المسبب`) فارغة يملؤها اللاعب بيده.
-- أضف ميزة **تثبيت إشارة مرجعية (`Ribbon Bookmark`)** أو مسودة ملاحظات حرة يكتبها اللاعب بنفسه (أو يختار علامات شكّ مؤقتة) ليعود لخيط كان يختبره دون تضييعه.
+### 5. In production
+In Godot 4, give each suspect `enum DisclosureState { HIDDEN, BLURRED, SOLVABLE, DRAFT, VERIFIED }`. `HIDDEN` means the branch is not on the board yet; the other values are the four states above. Tie `BLURRED` to `SOLVABLE` to an explicit data condition (every item in `required_clue_ids` examined). From `DRAFT` to `VERIFIED`, play a satisfying transition: slanted pencil gray becomes upright black ink over `0.35s` through a `ShaderMaterial`.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قائمة «مذكرات المهمة» (`Quest Log`) تتحدث تلقائياً بعد كل حوار بعبارة: «الآن عرفت أن الخادم يكذب بشأن وقت العشاء؛ اذهب لتواجهه في المطبخ بسكين الفضة!»، فتتحول اللعبة إلى تنفيذ أوامر إملائية.
-- **حيّ ✅ (ذائقة بشرية):** سجل مفتش جلدي أنيق يضم خريطة السفينة بعلامات X على مواقع الجثث، ولوحة رسم جماعية للطاقم، وقائمة أسماء وجنسيات وألقاب مهنية؛ يقلّب اللاعب بين الصفحة 14 والصفحة 42 فيربط الوشم باللكنة والسرير ليصيح داخل غرفته: «هذا هو الضابط الثالث!».
+### 6. Limits
+If only one face is clear while all others are locked, the indicator cheats by telling the player this is the person named in the last line. Keep 3 to 6 faces open in parallel, so the player still compares and deduces instead of eliminating.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Return of the Obra Dinn**، يُعدّ «دفتر السفينة» أعظم مثال في تاريخ الألعاب على «العقل الخارجي»: فهو ينظم قائمة الطاقم (60 اسماً)، والمخططات الهندسية للطوابق، ولوحة الرسومات، وكل مشهد وفاة بترتيب واضح، بل ويعرض لك المشاهد التي حضرها شخص محدد — لكنه لا ينطق أبداً باستنتاج واحد. وتلخّص إيميلي شورت في [تحليلها لـ Return of the Obra Dinn](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) ما تسجّله أنت: هوية الميت وطريقة موته وقاتله. ويلاحظ مارك براون في [مقال GMTK حول ما يصنع لعبة تحقيق عظيمة](https://gmtk.substack.com/p/what-makes-a-great-detective-game) أنها لا تطرح أسئلة موجِّهة، فلا سبيل إلى التخمين أو تجريب كل الاحتمالات.
-- وفي **The Roottrees are Dead**، يعمل دفتر الأدلة وشجرة العائلة كأرشيف مرجعي يحفظ كل مقال عثرت عليه ويسمح لك بتعليق مسوداتك عليه دون أن يقترح عليك الحل.
+### 7. Taste test
+> **Ask:** Can the player tell the four states apart at a glance: no evidence yet, solvable now, my draft, proven fact?
+>
+> **Reject if:** confirmed cards look like tentative guesses, or all twenty cards open in the first minute before any evidence about them.
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، صمّم الدفتر كمورد بيانات خام (`LedgerDatabase`) يفصل تماماً بين `ObservedFacts[]` (تُضاف تلقائياً بمجرد فحص الدليل) و`PlayerHypotheses{}` (لا يلمسها النظام أبداً إلا عند التحقق الدفعي). اجعل تقليب الصفحات سريعاً (`<= 120ms` مع صوت ورق لطيف قابل للتخطي بالنقر السريع) لأن الدفتر الذي يستغرق ثانية كاملة في أنيميشن ثلاثي الأبعاد عند كل صفحة يقتل الرغبة في البحث المرجعي!
+## 16. Let the player pin and string the board
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التطرف المعاكس — إجبار اللاعب على تدوين أرقام هواتف وتواريخ طويلة على ورقة حقيقية خارج اللعبة دون تسجيل الوقائع الخام التي عثر عليها بالفعل — يتحول من «تحدٍّ ذكي» إلى عقوبة إدارية للاعب الذي يعود بعد ثلاثة أيام. سجّل الحقائق الخام التي اكتشفها اللاعب تلقائياً وبأمانة، وامنع فقط تسجيل **التفسير والاستنتاج**.
+**Use when:** you are designing an open or nonlinear investigation that needs a physical mind map.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يحفظ الدفتر كل حقيقة خام (اسم، خريطة، نص شاهد، موقع دليل) بطريقة تتيح المقارنة في ثانيتين، دون أن تحتوي سطوره على جملة استنتاجية واحدة تسبق عقل اللاعب؟
-> **شرط الرفض:** إذا كتب الدفتر «يبدو أن X هو القاتل» أو وضع علامة تعجب فوق الدليل المتناقض وحلّ الربط نيابة عن اللاعب، أو إذا احتاج اللاعب لأكثر من 3 نقرات للانتقال بين الخريطة وقائمة المشتبهين، فالدفتر ميت ويجب تنقيته.
+### 1. Human core
+A print on a glass, a payphone call, a bar receipt and an apartment address soon outgrow a list. A corkboard gives the player free space to group cards, pull a string from suspect to scene and see a `Pattern`. It earns its place only as a thinking tool. As police decoration it is wasted.
 
----
+### 2. In practice
+- Make the board a free `Pan & Zoom Canvas`, smooth from `0.4x` for the overview to `1.6x` for small print.
+- Give every card the same small hierarchy: a photo or evidence-type icon on top (person, place, print, call), a bold title readable from far away, and 2 or 3 short facts below. No paragraphs.
+- Allow 3 string or pin colors at most, such as red for proven links or strong suspicion, yellow for hypotheses, blue for time or family. Add a `Sticky Note` for a couple of handwritten words.
+- Offer optional help against clutter. Hovering a person's card lightly highlights their strings and fades the rest by 40%, so the board does not become red spaghetti after an hour.
 
-## 15. الكشف التدريجي للبيانات: ملء بطاقات الهوية مع تقدم الفهم (Progressive Disclosure in Suspect Manifests)
+### 3. Dead vs alive
+- **Dead:** a fully automatic board. Red strings connect cards the moment you pick up a clue, and the player cannot move a card or test a wrong link. It is a progress tree with pins on it.
+- **Alive:** you pin the victim's photo in the center, hang the print from the trash can, the gas receipt and the shift report around it, and pull a string yourself from the unknown number to the office colleague. The sticky note says: "Lied about 11."
 
-### 1. الجوهر البشري
-رمي 40 بطاقة مشتبه به ومئات الخانات الفارغة في وجه اللاعب منذ الدقيقة الأولى يصيبه بـ **شلل الإغراق المعرفي (`Cognitive Overload`)**؛ فيشعر أنه أمام امتحان نهائي مستحيل لا أمام لغز مشوّق. الإنسان يحب أن يرى الغموض يتكشف تدريجياً كضباب ينقشع: وجه مغبّش يصبح واضحاً لحظة توفّر الأدلة الكافية عنه، وبطاقة رمادية صماء تكتسب اسماً وصورة ومهنة كلما أمسك اللاعب بطرف خيط جديد، مما يخلق شعوراً ملموساً ومكافئاً بالتقدم البصري.
+### 4. In real games
+- The customizable `Case Board` in *Shadows of Doubt* holds citizens, addresses, prints and phone numbers under free zoom, and makes a whole simulated city manageable. The [GamesIndustry.biz interview](https://www.gamesindustry.biz/making-a-true-detective-game-in-shadows-of-doubt) says the player chooses which evidence to pin and uses colored strings to highlight possible links.
+- Spatial tools give players ownership of the case as long as they avoid clutter. [Predy Games' Steam deduction comparison](https://www.predygames.com/en/media/articles/steam-deduction-games-comparison/) describes comparing crew lists and sketches with frozen scenes, and matching collected words to faces and blanks.
 
-### 2. التنفيذ العملي
-- صمّم **4 حالات بصرية متدرجة** لكل بطاقة مشتبه به أو خانة هوية:
-  1. **مجهول كلياً (`Locked / Fogged`):** صورة ظلية أو وجه مغبّش تماماً (`Gaussian Blur` أو حبر غير مكتمل) مع علامة استفهام، يوضح حجم اللغز دون إغراق بالتفاصيل.
-  2. **متاح للاستنتاج (`Unblurred / Solvable`):** بمجرد أن يجمع اللاعب الحد الأدنى من الأدلة المنطقية التي تسمح بمعرفة هذا الشخص، ينقشع التغبيش عن وجهه (مع إشارة بصرية هادئة لصعوبة الاستنتاج مثل 1–3 مثلثات أو خطوط خافتة).
-  3. **فرضية مؤقتة (`Pencil / Draft`):** عند ملء اللاعب للبطاقة، تظهر بخط رصاص خافت أو لون باهت ليميّز بعينه بين «ما خمنته» و«ما ثبت».
-  4. **مثبّت رسمياً (`Inked / Locked`):** بعد التحقق (بالدفعات الثلاثية غالباً)، يتحول النص إلى حبر أسود ثقيل مقفول وتُختم البطاقة بوضوح بصري يريح العين ويغلق هذا الفرع من الذاكرة العاملة.
-- لا تُظهر كل فروع الشبكة أو الشجرة العائلية دفعة واحدة إذا كان بإمكانك فتح الأجنحة تباعاً مع ثبوت الأدلة، أو اعرض الهيكل العام باهتاً وأضئ فقط القسم النشط حالياً.
+### 5. In production
+In Godot 4, use a fully restyled `GraphEdit`, or a custom `Control` inside a `SubViewport` with `Line2D` strings. Give strings a slight downward `Bezier` sag so they hang like real thread. Add a `Pin Thud` on pinning and a string-pull sound on dragging. Save card positions and links in the case save (`JSON`), and give each card a small button that opens its full file without leaving the board.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** فتح الشاشة الأولى فتظهر قائمة Excel ضخمة تحوي 50 مشتبهاً بأسمائهم الكاملة وصورهم الواضحة وعشرات القوائم المنسدلة المفتوحة معاً منذ الثانية الأولى، فلا يعرف اللاعب من أين يبدأ وأي شخص يمكن حله الآن فعلاً.
-- **حيّ ✅ (ذائقة بشرية):** في لوحة الطاقم، تبقى وجوه معظم البحارة مغبّشة؛ وحين تعاين ذكريات كافية تكشف أدلة حقيقية حول أحدهم، ينقشع الضباب عن وجهه وحده فيخبرك بصمت أن «كل ما تحتاجه لتسمية هذا الرجل صار بين يديك الآن».
+### 6. Limits
+Forcing manual stringing in a simple linear case of 4 clues or fewer feels like craft class. With 40 cards and no way to fold closed cases or isolate links on hover, the board becomes a web that players close and never reopen.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Return of the Obra Dinn**، ابتكر لوكاس بوب آلية «إزالة التغبيش التدريجي للوجوه» (`Unblurring Portraits`) ومؤشر المثلثات الثلاثة للصعوبة، بحيث لا يهدر اللاعب وقته في محاولة حل هوية بحار لم تظهر أدلته بعد — بل يرى الوجوه التي أصبحت قابلة للحل تتضح تدريجياً. وتذكر [مقارنة ألعاب الاستنتاج على PredyGames](https://www.predygames.com/en/media/articles/steam-deduction-games-comparison/) أنك تستطيع ترك أشخاص مجهولين وفتح مشاهد لاحقة قبل العودة إليهم.
-- وفي **The Roottrees are Dead**، تتحول شجرة العائلة من بطاقات فارغة باردة إلى صور ووظائف وأسماء مرسومة ومقفولة تدريجياً مع كل دفعة صحيحة، مما يمنح اللاعب بوصلة بصرية لمدى تقدمه كما شرح [Robin Ward في تدوينة بناء Roottrees](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/).
+### 7. Taste test
+> **Ask:** With 15 cards and 20 strings, can the player isolate one suspect's links and follow them within two seconds, with no overlapping text or tangled lines?
+>
+> **Reject if:** the game connects every string without the player, or 12+ cards turn the board into red chaos with titles stacked on each other and no separation on hover.
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، أضف لكل كيان مشتبه به آلة حالة بسيطة `enum DisclosureState { HIDDEN, BLURRED, SOLVABLE, DRAFT, VERIFIED }`. اربط الانتقال من `BLURRED` إلى `SOLVABLE` بشرط بيانات صريح (`required_clue_ids` تم فحصها كلها) وليس بمتغيرات عشوائية. وعند التبديل من `DRAFT` إلى `VERIFIED`، شغّل انتقالاً بصرياً مبهجاً ومهيباً (تغيير الخط من رمادي رصاصي مائل إلى أسود حبري ثابت مع إزالة التغبيش عبر `ShaderMaterial` خلال `0.35s`).
+## 17. Keep the open question on screen
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أزال النظام التغبيش عن وجه واحد فقط في لحظة ما بينما بقية الوجوه مغلقة، فسيتحوّل المؤشر إلى «غشاش» يصرخ باللاعب: «هذا الشخص هو الذي سُمّي في الجملة الأخيرة!». تأكد دائماً أن **مجموعة من 3 إلى 6 وجوه** تكون واضحة ومتاحة بالتوازي في آنٍ واحد ليظل اللاعب يمارس الاستنتاج والمقارنة الحرة لا الإقصاء الميكانيكي الساذج.
+**Use when:** you want a player returning after a break to know at once what has to be proven.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب في أي لحظة تفريق الحالات الأربع ببصرة واحدة: «لم أجمع أدلته بعد»، «قابل للحل الآن»، «فرضيتي المؤقتة»، و«حقيقة مثبّتة»؟
-> **شرط الرفض:** إذا تساوت بصرياً البطاقات المؤكدة مع التخمينات المؤقتة، أو انفتحت كل البطاقات العشرين دفعة واحدة في أول دقيقة قبل جمع أي دليل عنها، فالتكشف التدريجي ميت ويجب إعادة بنائه.
+### 1. Human core
+A player opens a save after two days, stares, and wonders what they were supposed to prove. Many quit there without complaining. Not knowing the answer is the fun of the genre. Not knowing the question is just being lost, so the case sheet must state which questions are still open.
 
----
+### 2. In practice
+- Keep a `Case Sheet` one click away or always visible in a corner. Write open questions as incomplete sentences or precise questions: "Who fired?", "With what weapon?", "Why was the telegram forged?"
+- Separate answered questions (quiet check mark, light strike or dark ink) from open ones (a dotted blank or softly lit line), so progress and remainder show at a glance.
+- Avoid loose goals like "explore the city" or "look for clues." Phrase each question as something that can be proven or disproven ("Prove where the witness was at 22:00").
+- Never show 10 open questions together. Show 1 to 3 active ones, and let closing them reveal the deeper questions of the larger conspiracy.
 
-## 16. لوحة الخيوط والفلين الملموسة لربط الفرضيات بصرياً (Tactile Corkboard & Red-String Hypothesis Mapping)
+### 3. Dead vs alive
+- **Dead:** no case sheet, or a vague quest strip that says "Continue investigating the hotel case." The player wanders for twenty minutes, unsure whether they need a name, a safe code or a chat that triggers the next scene.
+- **Alive:** the sheet opens at any second and reads: "Who planted the explosives? [choose a suspect]" and "What reason was security given? [choose evidence]". Below are the clues collected so far.
 
-### 1. الجوهر البشري
-في التحقيق المفتوح أو المتشعب، يتجاوز عدد الروابط — بصمة على كوب، مكالمة من هاتف عمومي، إيصال حانة، وعنوان شقة — قدرة النص الخطي على احتوائها. هنا تولد الحاجة الفطرية لـ **لوحة الفلين والخيوط الحمراء**: مساحة بصرية حرة يُسقط عليها المحقق عقله الخارجي، يجمع فيها البطاقات المتقاربة مكانياً، ويشدّ خيطاً بين المشتبه به ومكان الجريمة فيرى النمط (`Pattern`) بعينيه يلمع وسط الفوضى. إنها ليست مجرد «ثيم بوليسي» بل أداة تفكير مكانية حقيقية.
+### 4. In real games
+- *Lacuna* replaced vague traditional inventory puzzles with `Case Sheets` that state the open question from the first moment of a case until it is submitted, right or wrong. The decision is detailed in [the Lacuna devlog on puzzles versus story](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) on Game Developer.
+- The `Thinking Panel` in *The Case of the Golden Idol* always shows what is open, through sentences with blanks and pictures waiting for names. A fixed panel has a cost. [Thinky Games](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/) reports that a single thinking screen constrained the developers, who replaced it with popup windows in the second game.
 
-### 2. التنفيذ العملي
-- اجعل اللوحة **مساحة تفكير حرة قابلة للتكبير والتصغير والتحريك (`Pan & Zoom Canvas`)** بنعومة تامة (`0.4x` لنظرة الطائر حتى `1.6x` لقراءة التفاصيل الصغيرة على كل بطاقة).
-- صمّم البطاقات بتسلسل هرمي مصغّر وموحد: صورة صغيرة أو أيقونة نوع الدليل في الأعلى (شخص، مكان، بصمة، اتصال)، عنوان جريء مقروء من مسافة بعيدة، و2–3 حقائق مختصرة أسفلها — لا فقرات طويلة تُقرأ بالمجهر.
-- امنح اللاعب **3 ألوان خيوط أو دبابيس بحد أقصى** (مثلاً: أحمر للروابط المثبتة/الشك القوي، أصفر للفرضيات، أزرق للروابط الزمنية أو العائلية) مع إمكانية إضافة «ملاحظة لاصقة» (`Sticky Note`) يكتب عليها كلمتين بيده.
-- أضف **مساعدة ذكية اختيارية** تمنع الفوضى دون مصادرة الحرية: عند تمرير المؤشر فوق بطاقة شخص، تضيء بخفة الخيوط المرتبطة به وتخفت بقية الخيوط بنسبة 40% حتى لا تتحول اللوحة بعد ساعة إلى «صحن سباغيتي أحمر» يستحيل تتبّعه.
+### 5. In production
+In Godot 4, build a `CaseSheetHUD` that folds and opens instantly, or a very thin strip in the top corner ("Open question: 1/3") that expands on hover or `Tab`. Bind the text to `CaseResource.tres`, where each question is an object with `prompt_text`, `status (OPEN | DRAFTED | SUBMITTED)` and `linked_evidence_count`. Someone returning after two weeks should be working again in 5 seconds.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لوحة أدلة «آلية بالكامل» تتصل فيها البطاقات بخيوط حمراء تلقائياً بمجرد التقاط الدليل في العالم، ولا يملك اللاعب حتى حق تحريك البطاقات أو رسم رابط خاطئ يختبره؛ فتصبح مجرد شجرة تقدم مزخرفة بدبابيس!
-- **حيّ ✅ (ذائقة بشرية):** تثبّت بنفسك صورة الضحية في المنتصف، وتعلّق حولها ورقة البصمة من سلة المهملات وإيصال البنزين وتقرير الدوام، ثم تشدّ خيطاً بيدك بين «رقم الهاتف الغامض» و«زميل المكتب» وتضيف ملاحظة «كذب بشأن الساعة 11».
+### 6. Limits
+A question can spoil the story. "Who is the victim's secret brother?" ruins the reveal if the player has not learned there is a brother. Use `Dynamic Question Refinement`: start with "Who in the family is involved?" and narrow it only after the player finds evidence of the brother.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Shadows of Doubt**، تُعدّ لوحة القضية (`Case Board`) القابلة للتخصيص بالكامل — حيث يثبت اللاعب بطاقات المواطنين والعناوين والبصمات وأرقام الهواتف ويربطها بالخيوط الملونة مع تقريب حرّ — القلب البصري الذي يروّض تعقيد المدينة المحاكاة بأكملها. وفي [مقابلة GamesIndustry.biz حول Shadows of Doubt](https://www.gamesindustry.biz/making-a-true-detective-game-in-shadows-of-doubt) أن اللاعب يختار ما يثبّته من أدلة على لوحة الجريمة ويستعمل خيوطاً ملوّنة لإبراز الروابط المحتملة.
-- وأدوات الربط البصري المكاني تمنح اللاعبين إحساساً عالياً بالملكية الشخصية للقضية متى ما تجنبت التكديس المزعج؛ وتصف [مقارنة PredyGames لألعاب الاستنتاج على Steam](https://www.predygames.com/en/media/articles/steam-deduction-games-comparison/) كيف تُقارن قائمة الطاقم والرسومات بالمشاهد المجمّدة، وتُطابَق الكلمات المجموعة مع الوجوه والفراغات.
+### 7. Taste test
+> **Ask:** Stop at any minute and seat a player who has been away for a week. Does the sheet tell them within 3 seconds what is left to prove, without spoiling a surprise they have not found?
+>
+> **Reject if:** the only visible goal is something like "Uncover the truth," or a question's wording reveals a secret whose evidence the player has not found.
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، استخدم `GraphEdit` مخصّصة الشكل بالكامل أو `Control` مخصصاً داخل `SubViewport` مع `Line2D` (بمنحنى `Bezier` خفيف للأسفل يقلّد جاذبية الخيط المشدود لا خطاً مستقيماً قاسياً!) وصوت غرز دبوس (`Pin Thud`) عند التثبيت وشدّ خيط عند السحب. احفظ مواقع البطاقات والروابط في ملف حفظ القضية (`JSON`) بدقة، واجعل لكل بطاقة زراً صغيراً للانتقال لملفها الكامل دون مغادرة سياق اللوحة.
+## 18. Draw forgeries the naked eye can catch
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أصبحت اللوحة «إلزامية للرسم اليدوي» في قضية خطية بسيطة لا تتعدى 4 أدلة، سيشعر اللاعب بأنك تضيع وقته في أشغال يدوية سخيفة. وإذا تراكمت عليها 40 بطاقة دون ميزة «إخفاء/طي القضية المغلقة» أو «عزل الروابط عند التمرير»، ستنهار الفائدة وتتحول لشبكة عنكبوت فوضوية تُغلق ولا تُفتح مجدداً.
+**Use when:** you are designing passports, documents and forgeries that are the puzzle itself.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو امتلأت اللوحة بـ 15 بطاقة و20 خيطاً، هل يستطيع اللاعب في ثانيتين عزل علاقات مشتبه به واحد وتتبّع خيوطه دون أن تتداخل النصوص أو تتشابك الخطوط في كومة غير مقروءة؟
-> **شرط الرفض:** إذا ربطت اللعبة كل الخيوط تلقائياً دون مشاركة اللاعب، أو تحوّلت اللوحة عند وجود 12+ بطاقة إلى فوضى حمراء تتراكب فيها العناوين فوق بعضها بلا تمييز عند التمرير، فاللوحة ميتة وتحتاج إعادة هندسة.
+### 1. Human core
+In a document game the graphic design is the puzzle. Spotting by eye that a country name is missing a letter (`Arstozka` for `Arstotzka`), that the Ministry of Admission seal is slightly rotated, or that the expiry date is set in a different weight makes the player feel like an inspector.
 
----
+### 2. In practice
+- Give every document a consistent anatomy with real rules: a distinct state header, an official seal of fixed shape with `3–5` comparable details (number of stars, direction of the eagle, double frame), a photo area, one date format (`YYYY.MM.DD`) and a patterned serial number.
+- Keep the smallest type `Pixel-Crisp` at the target resolution (`1080p` and below). No character that must be inspected goes under `13–15px` apparent size. Otherwise supply a diegetic magnifier that enlarges the document `1.5x` in one smooth press.
+- Make forgeries 100% fair and visible, never one impossible pixel: a clearly different seal shape, an obvious misspelling, a city that is not on that country's list, or a plainly altered expiry year, sex or weight.
+- Add innocent wear (light ink loss, a fold, a faint thumbprint) only outside the `Safe Text Zone`, so dirt is never mistaken for forgery.
 
-## 17. وضوح السؤال المعلّق على الشاشة في كل لحظة تحقيق (Always-Visible Open Objective State on the Case Sheet)
+### 3. Dead vs alive
+- **Dead:** blurry low-resolution documents or pale gray `9px` text. Real and forged seals are the same smudge, and the player loses points over a "forged seal" no human eye could catch.
+- **Alive:** a clean, sharp pixel passport. The rulebook shows the correct seal: a round frame, two crossed swords, a star on top. On the passport the star is missing, and "Obristan" is spelled without its final n.
 
-### 1. الجوهر البشري
-أسوأ شعور في لعبة تحقيق — وسبب صامت لترك اللعبة بعد أول انقطاع لمدة يومين — هو أن يفتح اللاعب ملف الحفظ ثم يحدّق في الشاشة متسائلاً: «ماذا كنت أفعل؟ وما الذي يُفترض بي إثباته أصلاً؟». الفرق شاسع بين **الغموض الممتع** (لا أعرف *الجواب* بعد) وبين **التيه المزعج** (لا أعرف *السؤال* أصلاً!). يجب أن تضمن ورقة القضية في كل لحظة إجابة واضحة ومختصرة عن سؤال واحد: «ما الأسئلة المعلّقة التي ينتظر المحقق إثباتها الآن؟».
+### 4. In real games
+- *Papers, Please* makes official seals, issuing cities, serial formats and exact dates the core of play, at low resolution. [Devlog page 0](https://dukope.com/devlogs/papers-please/tig-00/) shows the first layout of the booth and its documents. [Devlog page 4](https://dukope.com/devlogs/papers-please/tig-04/) tells how Lucas Pope tried TTF fonts in place of pixel fonts and the documents became harder to read.
+- In *The Roottrees are Dead*, players pick small dates in magazine margins, photographer credits and newspaper ads to connect ages and family lines. [Robin Ward](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/) describes building a highlighter that sends any detail to the notebook and takes you back to its source in one click.
 
-### 2. التنفيذ العملي
-- ضع **ورقة قضية (`Case Sheet`)** واضحة ومستمرة الوصول (بنقرة واحدة أو زاوية مرئية دائماً) تعرض الأسئلة المفتوحة بصيغة جمل ناقصة أو تساؤلات محددة بدقة: «من أطلق النار؟»، «بأي سلاح؟»، «ما الدافع وراء تزوير البرقية؟».
-- فرّق بصرياً بين **السؤال المحلول/المملوء** (بعلامة صحّ هادئة أو شطب خفيف أو لون حبري غامق) و**السؤال المعلّق** (فراغ منقط أو سطر مضيء بلطف ينتظر الإجابة) حتى يرى اللاعب رصيد ما أنجزه وما تبقى عليه في لمحة.
-- تجنّب الأهداف الفضفاضة مثل «استكشف المدينة» أو «ابحث عن أدلة»؛ صغ كل سؤال معلق كفرضية ملموسة قابلة للإثبات أو النفي («أثبت أين كان الشاهد الساعة 22:00»).
-- لا تُغرق الشاشة بـ 10 أسئلة معلقة معاً؛ اعرض **1 إلى 3 أسئلة نشطة** في القضية الحالية، وعند إغلاقها تتكشف الأسئلة الأعمق للمؤامرة الكبرى.
+### 5. In production
+Never ship documents as compressed flat images (`JPEG Artifacts`). In Godot 4, build them as composite scenes (`Composite Control / SubViewport`): a clean paper background, an uncompressed `SVG/PNG` seal (`Filter: Nearest` for pixel art, `MSDF` for vector fonts) and live `Label` fields. Code can then make forgeries by swapping the seal layer (`seal_valid` → `seal_forged_missing_star`) or changing one character, and the text stays legible at every resolution.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غياب كامل لورقة قضية، أو شريط مهام مبهم يقول «تابع التحقيق في قضية الفندق» بينما يتجول اللاعب عشرين دقيقة ضائعاً لا يدري هل يحتاج لاسم القاتل أم لرمز الخزنة أم لمجرد التحدث مع شخص معين لبدء المشهد التالي.
-- **حيّ ✅ (ذائقة بشرية):** تفتح ورقة القضية في أي ثانية فتجد أمامك سطراً واضحاً كالسكين: «من وضع المتفجرات؟ [اختر مشتبهاً] — ما المبرر الذي أُعطي للأمن؟ [اختر دليلاً]»، وتحتها الأدلة التي جمعتها حتى الآن؛ فتفهم فوراً ما ينقصك وتنطلق للبحث بعين صقر.
+### 6. Limits
+A seal that differs by a `1px` line, or two near-identical letters swapped in small ornate type, destroys trust. Every forgery must show at once when the document lies beside the reference.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Lacuna**، استبدل المطورون ألغاز الحقيبة التقليدية المبهمة بـ **أوراق القضايا (`Case Sheets`)** التي تحدد السؤال المفتوح بوضوح تام منذ اللحظة الأولى للقضية وحتى لحظة تسليمها (صحيحةً كانت أم خاطئة)، وهو القرار التصميمي المفصّل في [Devlog Lacuna على Game Developer حول الألغاز مقابل القصة](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-).
-- وفي **The Case of the Golden Idol**، تجيب «لوحة التفكير» (`Thinking Panel`) في كل ثانية وبلا أي لبس عن السؤال المعلق عبر الجمل ذات الفراغات المرقّمة والصور التي تنتظر الأسماء. وللثبات ثمن: يذكر [Thinky Games](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/) أن شاشة التفكير الواحدة قيّدت المطورين، فاستبدلوها في الجزء الثاني بنوافذ منبثقة.
+### 7. Taste test
+> **Ask:** With the forged document beside the official reference at full screen and no outside zoom, does the flaw in seal, spelling or date stand out sharply within 3 seconds, with no confusion with design noise?
+>
+> **Reject if:** blurry texture, small type or decorative stains hide the forgery or make letters unfairly alike. Redraw it.
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، ابنِ مكون `CaseSheetHUD` قابل للطيّ والفتح الفوري (أو شريط رفيع جداً في الزاوية العليا يعرض «السؤال المعلق الحالي: 1/3» ويتمدد عند التمرير أو الضغط على `Tab`). اربط نص الأسئلة مباشرة بملف `CaseResource.tres` بحيث يكون كل سؤال كائناً يملك `prompt_text` و`status (OPEN | DRAFTED | SUBMITTED)` و`linked_evidence_count`، وبذلك يضمن أي عائد للعبة بعد أسبوعين أنه يستأنف التحقيق في 5 ثوانٍ.
+## 19. Fake the old computer, keep modern speed
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا احتوى السؤال المعلّق على تلميح مفضوح يحرق المفاجأة القادمة — مثل «من هو الشقيق السري للضحية؟» قبل أن يكتشف اللاعب أصلاً وجود شقيق سري! — فإن ورقة القضية تفسد السرد. اجعل صياغة السؤال تتحدث ديناميكياً (`Dynamic Question Refinement`): تبدأ بـ «من المتواطئ داخل العائلة؟» ثم تتخصص فقط بعد العثور على دليل وجود الشقيق.
+**Use when:** you are building a computer archive game, an old police database or a 1990s browser.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أوقفت اللعب في أي دقيقة وأتيت بلاعب عاد بعد انقطاع أسبوع، هل تجيبه ورقة القضية خلال 3 ثوانٍ بوضوح عن «ما الذي بقي عليّ إثباته؟» دون أن تحرق عليه مفاجأة لم يكتشفها بعد؟
-> **شرط الرفض:** إذا كان الهدف الوحيد الظاهر هو عبارة عامة مثل «اكشف الحقيقة»، أو إذا كشف نص السؤال المعلّق سراً لم يعثر اللاعب على دليله بعد، فالواجهة ميتة وتحتاج إعادة صياغة.
+### 1. Human core
+A 1994 police terminal or a 1998 `Dial-Up` browser belongs to a time of silent searching, before recommendations and ready answers. Raised gray window frames (`Beveled 3D Borders`), a dim face reflected in the CRT glass and a grinding hard disk put the player among files somebody forgot.
 
----
+### 2. In practice
+- Build one complete visual language for the target era, such as 1994 to 1999: `2px` beveled frames, light on top/left and dark on bottom/right, a hard-colored title bar, heavy square buttons, and clear `Bitmap / Pixel` or classic `System UI` fonts.
+- Use measured `Micro-Latency`. After "Search," wait `0.25–0.45s` with a flickering load icon and a faint disk or modem sound. Never pass half a second on repeated actions.
+- Add very light screen glass: slight curvature or a faint reflection of the room lamp, and `Scanlines` at `4%–7%` opacity at most, with an off switch in settings.
+- Keep modern comfort underneath: copy and paste, mouse wheel, clickable `Search History`, and classic purple `Visited Link` marks for files already seen.
 
-## 18. إظهار الميكرو-تايبوغرافي والأختام الدقيقة كاختبار بصري حقيقي (Micro-Typography & Seal Details as Inspection Mechanics)
+### 3. Dead vs alive
+- **Dead:** a "nineties" police system with a modern dark UI and rounded corners, under thick, warped green CRT lines that blur the text. Every click fakes a 5-second load until the player quits.
+- **Alive:** a gray 1994 desktop with a plain police database window that returns only five clips per search word. The room reflects faintly in the glass, the search log is clear, and viewed links change color.
 
-### 1. الجوهر البشري
-في ألعاب المكتب والتحقيق الوثائقي، التصميم الجرافيكي للمستند ليس «رسماً للخلفية» بل هو **ساحة اللغز نفسها**. عندما تكتشف بعينك وحدها أن حرفاً واحداً في اسم المدينة مفقود (`Arstozka` بدل `Arstotzka`)، أو أن ختم وزارة القبول مقلوب بزاوية دقيقة، أو أن خط تاريخ الانتهاء مختلف سُمْكه عن بقية الأرقام، تشعر بقشعريرة المحقق الحقيقي الذي التقط التزوير بحاسة الملاحظة لا برسالة منبثقة.
+### 4. In real games
+- *Her Story*, by Sam Barlow, turns a simple 1990s police desktop (`L.O.G.I.C. Database`), with key clicks, a faint face reflected in the screen and a cap of 5 clips per search word, into the whole play space. [The Guardian's review](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) finds the interface ideal for its purpose: convincing you that you are at an old police station computer, watching something you should not see.
+- *The Roottrees are Dead* offers a 1998 browser with early web pages, an archival search engine and a digital newspaper library, while navigation and search stay smooth. [Robin Ward's post](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/) says the game has nine UI themes, because each interface is meant to look and feel different.
 
-### 2. التنفيذ العملي
-- صمّم لكل مستند **تشريحاً جرافيكياً متسقاً ومحكوماً بقواعد حقيقية**: ترويسة دولة مميزة، ختم رسمي له شكل هندسي ثابت (`3–5` تفاصيل قابلة للمقارنة كعدد النجوم أو اتجاه النسر أو الإطار المزدوج)، منطقة صورة، تاريخ بصيغة ثابتة (`YYYY.MM.DD`)، ورقم تسلسلي بنمط محدد.
-- اضبط حجم الخط الأصغر في المستندات ليكون **مقروءاً بحدة تامة (`Pixel-Crisp`)** عند الدقة المستهدفة (`1080p` وما دونها): لا يقل حجم أي حرف مطلوب فحصه عن `13–15px` ظاهرياً (أو وفّر عدسة مكبرة دايجتيك عند الحاجة لتكبير المستند `1.5x` بضغطة سلسة).
-- اجعل التزويرات **عادلة وبصرية 100%** وليست خطأً في بكسل واحد مستحيل الرؤية: فارق واضح في شكل الختم، تهجئة محرّفة بوضوح، اسم مدينة لا ينتمي لقائمة تلك الدولة، أو تلاعب مفضوح في سنة الانتهاء أو الجنس أو الوزن.
-- أضف تفاصيل واقعية غير مزوّرة (تآكل حبر خفيف، طيّة ورقة، بصمة إبهام باهتة) بشرط ألا تتداخل مع منطقة القراءة الفحصية (`Safe Text Zone`) حتى لا يُشتبه بالاتساخ الفني كتزوير!
+### 5. In production
+In Godot 4, make a full `Theme` in the style of `Windows 95 / Classic Mac` with `9-Patch` `StyleBoxTexture` and pixel-sharp edges. Render the system in a `SubViewport` placed on a 3D monitor or a 2D desk frame. Keep `CRT / Glare` as a separate shader layer whose `crt_intensity` starts at a gentle `0.15` and can drop to `0.0` in settings without breaking any UI.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مستندات مولّدة بصور مشوشة منخفضة الدقة أو نصوص صغيرة رمادية باهتة (`9px`)، حيث يبدو الختم الأصلي والمزور ككتلتين ضبابيتين متطابقتين، فيخسر اللاعب نقاطاً على «تزوير ختم» لم يكن بوسع عين بشرية رؤيته أصلاً.
-- **حيّ ✅ (ذائقة بشرية):** جواز سفر مرسوم ببيكسل نظيف حاد؛ في دفتر القواعد ترى الختم الرسمي الصحيح (إطار دائري بداخله سيفان متقاطعان)، وحين تنظر للجواز تلاحظ بعينك المجردة أن الختم ينقصه النجمة العليا وأن «أوبريستان» كُتبت بلا حرف النون.
+### 6. Limits
+Browsers in 1997 froze, lost their scroll bars and took 15 seconds to load an image. Reproduce that literally in a 2026 game and the bad reviews come at once. Borrow the look, sound and rhythm of the 1990s, and keep response, search, history and legibility cues at modern standards.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Papers, Please**، حوّل لوكاس بوب تفاصيل الميكرو-تايبوغرافي — الأختام الرسمية، وأسماء المدن المصدرة، وصيغ الأرقام التسلسلية، والتواريخ الدقيقة — إلى صميم اللعب نفسه، بدقة منخفضة: يعرض [Devlog الصفحة 0](https://dukope.com/devlogs/papers-please/tig-00/) أول تخطيط للكشك ووثائقه، ويحكي [Devlog الصفحة 4](https://dukope.com/devlogs/papers-please/tig-04/) كيف جرّب استبدال الخطوط البكسلية بخطوط TTF فصارت المستندات أصعب قراءة.
-- وفي **The Roottrees are Dead**، يلتقط اللاعب التواريخ الصغيرة في هوامش المجلات وتوقيعات المصورين وإعلانات الصحف المصوّرة ليربط الأنساب والأعمار بدقة. ويشرح [Robin Ward](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/) أنه بنى تظليلاً يرسل أي تفصيل من الأدلة إلى الدفتر ويعيدك إلى موضعه بنقرة.
+### 7. Taste test
+> **Ask:** Does the interface feel like an archive computer of its era within seconds, while text stays fully sharp and search and navigation stay comfortable for hours?
+>
+> **Reject if:** CRT lines or flicker damage reading, repeated searches make the player wait more than half a second, or files already viewed are not marked.
 
-### 5. تطبيقها في الإنتاج
-لا تُولّد المستندات كصور مقصوصة عالية الضغط (`JPEG Artifacts`) أبداً! في **Godot 4**، ابنِ الوثائق كـ **مشاهد مركّبة (`Composite Control / SubViewport`)** تجمع خلفية ورقية متجهة/نظيفة + ختم `SVG/PNG` غير مضغوط (`Filter: Nearest` للبكسل أو `MSDF` للخطوط المتجهة) + حقول نصية حيّة (`Label`)، بحيث يمكنك توليد نسخ مزوّرة برمجياً عبر تبديل طبقة الختم (`seal_valid` → `seal_forged_missing_star`) أو تغيير حرف في السلسلة النصية مع ضمان مقروئية 100% على كل دقة شاشة.
+## 20. Mirror the whole case interface for Arabic
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التزوير المجهري الظالم — كأن يختلف الختم المزور بسمك خط بمقدار `1px` أو بتبديل حرفين متشابهين جداً في خط مزخرف صغير — يدمّر ثقة اللاعب ويجعله يشعر أن اللعبة «تخدعه» لا «تختبره». أي تزوير بصري يجب أن ينجح في اختبار «المقارنة السريعة»: بمجرد وضع المستند بجانب المرجع، يدرك اللاعب الفارق فوراً ويبتسم: «آها، صدتك!».
+**Use when:** you are localizing or designing investigation screens, evidence boards or timelines in Arabic.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند وضع المستند المزور بجوار المرجع الرسمي على الشاشة الكاملة دون تقريب خارجي، هل يبرز الخلل في الختم أو التهجئة أو التاريخ بحدة تامة خلال 3 ثوانٍ دون لبس مع تشويش التصميم؟
-> **شرط الرفض:** إذا تسبّبت ضبابية الخامة أو صغر الخط أو تداخل البقع الجمالية في إخفاء التزوير أو جعل الحروف متشابهة بشكل ظالم، فالمستند ميت ويجب إعادة رسمه بحدة كاملة.
+### 1. Human core
+Arabic readers scan pages, timelines and chains of cause from right to left (`RTL`), and Arabic letters join into words. Leave the timeline running left to right, or let a chip show `ا ل ق ا ت ل` ("the killer" broken into loose letters), and the reader fights the interface instead of the case.
 
----
+### 2. In practice
+- Mirror the whole layout (`Full Layout Mirroring`), beyond text alignment:
+  - `Timelines` and cause-to-effect chains run from right to left.
+  - Notebook `Tabs`, scroll bars, previous/next icons and page turns flip, because an Arabic book opens from the right.
+  - Leave non-directional things alone: a compass on a map, standard play/stop icons, a foreign passport shown in its own language.
+- Check letter joining (`Arabic Shaping & Ligatures`) in every dynamic component: draggable chips, `Typewriter Reveal`, blanks inside deduction sentences. Many engines break joins when text is cut or a word is colored mid-sentence with BBCode.
+- Test `Text Overflow & Line Height`. Arabic needs `15%–25%` more `Line Height` than Latin for its dots, vowel marks and tall and deep strokes. A card sized tightly for English clips the dots, and dots are all that separate تَرك ("left") from بَرك ("knelt").
+- Watch grammatical gender and dual forms. Arabic verbs mark gender, so "[name] قَتَلَ/قَتَلَتْ" ("he killed / she killed") exposes the killer's sex before the solution. Use a template like "الفاعل: [اسم]" ("Perpetrator: [name]").
 
-## 19. محاكاة أنظمة التشغيل القديمة كواجهة تحقيق أصيلة غير متكلفة (Authentic Retro OS & Dial-Up Browser Diegesis)
+### 3. Dead vs alive
+- **Dead:** Arabic text dropped into the left-to-right layout. Letters appear loose and reversed on the chips, and the crime sentence reads "[فراغ] سرقت الخاتم" ("[blank] stole the ring," with a feminine verb). That gives away a woman as the thief before any search.
+- **Alive:** a notebook that turns from right to left in clean joined ink, a timeline that runs the same way, and a neutral blank: "الجهة المسؤولة عن السرقة: [فراغ]" ("Party responsible for the theft: [blank]").
 
-### 1. الجوهر البشري
-الجلوس أمام شاشة حاسوب شرطة قديمة من عام 1994 أو متصفح `Dial-Up` من 1998 يفتح في الوعي البشري بوابة حنين وتوتر معاً: إنها حقبة **البحث الصامت بلا خوارزميات توصية ولا إجابات جاهزة**. حين تحاكي بطء النبض الجمالي لذاك الزمن — النوافذ ذات الإطارات الرمادية البارزة (`Beveled 3D Borders`)، انعكاس وجه المحقق الخافت على زجاج الـ CRT، وصرير القرص الصلب عند جلب نتائج البحث — فإنك تغمر اللاعب في أرشيف حي يشعر معه أنه ينقّب فعلاً في ملفات منسية.
+### 4. In real games
+- Localization guides from [GTE Localize](https://gtelocalize.net/arabic-game-localization/), [LocalizeDirect](https://www.localizedirect.com/posts/arabic-game-localization/) and [LocPick, on RTL and pronoun traps](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity) list neglected mirroring, pronouns and joined fonts among the main reasons Arabic versions stumble.
+- *Pentiment* had to handle several historical scripts with gradual writing. Complaints about *The Case of the Golden Idol* collected by [VaporLens](https://vaporlens.app/app/1677770/the_case_of_the_golden_idol) show how careless translation ruins word puzzles. Build text and UI with language in mind from the start.
 
-### 2. التنفيذ العملي
-- ابنِ **لغة بصرية متكاملة لعصر النظام المستهدف** (مثلاً 1994–1999): إطارات نوافذ بحواف بارزة `2px` فاتحة من الأعلى/اليسار وداكنة من الأسفل/اليمين، شريط عنوان ملون حاد، أزرار مربعة ثقيلة، وخطوط `Bitmap / Pixel` أو `System UI` كلاسيكية واضحة.
-- وظّف **الاحتكاك الصوتي والزمني المحسوب (`Micro-Latency`)**: تأخير قصير ومقنع جداً عند الضغط على «بحث» (`0.25–0.45s` مع وميض أيقونة تحميل وصوت قرص صلب أو مودم خافت)، يخلق لحظة ترقب قبل ظهور النتائج — لكن لا تجعله انتظاراً مملاً يتجاوز نصف ثانية في العمليات المتكررة!
-- أضف طبقة **زجاج وإضاءة شاشة خفيفة جداً** (انحناء طفيف أو انعكاس خافت لمصباح الغرفة خارج الشاشة، وخطوط مسح `Scanlines` بشفافية لا تتجاوز `4%–7%`) مع خيار إطفائها في الإعدادات لمن يفضّل حدة نقية.
-- احتفظ بـ **الراحة الحديثة تحت الغطاء العتيق**: دعم كامل للنسخ واللصق، عجلة الفأرة للتمرير، تاريخ البحث القابل للنقر (`Search History`)، وإشارة بصرية للملفات التي شاهدتها بالفعل (`Visited Link` بالبنفسجي الكلاسيكي) حتى لا يضيع اللاعب في أخطاء UX التسعينيات الحقيقية!
+### 5. In production
+Godot 4 shapes Arabic natively (`HarfBuzz / ICU`). Set `Control.layout_direction = LAYOUT_DIRECTION_APPLICATION_LOCALE` on the root. `Label` and `RichTextLabel` handle bidirectional text by themselves. Set their `text_direction` to `TEXT_DIRECTION_RTL` when an Arabic line opens with a Latin name. For the typewriter effect, never cut strings with `substr()`. Animate `visible_characters` or `visible_ratio` on the full text, with `visible_characters_behavior` set to `VC_CHARS_AFTER_SHAPING`, so letters keep their joined shapes. Test legible fonts (`IBM Plex Sans Arabic`, `Noto Naskh Arabic`, `Amiri` for historical documents) before drawing the first document.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نظام شرطة «من التسعينيات» بواجهة مظلمة عصرية مستديرة الحواف، وفوقه فلتر خطوط CRT خضراء سميكة ومشوهة تشوّش النص، مع محاكاة بطء تحميل يستغرق 5 ثوانٍ في كل نقرة حتى يغلق اللاعب اللعبة غضباً.
-- **حيّ ✅ (ذائقة بشرية):** سطح مكتب رمادي من عام 1994 يضم نافذة قاعدة بيانات شرطة بسيطة تحدّ النتائج بخمس لقطات فقط لكل كلمة بحث، مع انعكاس باهت للغرفة على زجاج الشاشة، وسجل كلمات واضحة وألوان روابط تتبدل فور المشاهدة.
+### 6. Limits
+Do not `Flip Horizontal` the scene art when `RTL` is on. Clock faces, mirrors and directions in testimony ("I saw him run to the right-hand door!") would reverse and break whole cases. Mirror the interface, timeline and reading flow, and keep crime scene geography and pictorial documents fixed.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Her Story**، حوّل سام بارلو سطح مكتب شرطة بسيطاً من التسعينيات (`L.O.G.I.C. Database`) مع صوت نقر المفاتيح، انعكاس وجه اللاعب الخافت على الشاشة، وسقف الـ 5 مقاطع لكل كلمة بحث إلى كامل ساحة اللعبة؛ وترى [مراجعة The Guardian لـ Her Story](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) أن هذه الواجهة مثالية لغرضها: أن تقنعك بأنك أمام حاسوب قديم في مركز شرطة تشاهد ما لا ينبغي لك رؤيته.
-- وفي **The Roottrees are Dead**، قدّم الفريق متصفح إنترنت من عام 1998 بصفحات مبكرة ومحرك بحث أرشيفي ومكتبة صحف رقمية تحاكي إحساس «البحث الليلي في بداية الويب» مع الحفاظ على سلاسة التنقل والبحث الحديث. ويذكر [Robin Ward في مدونة بناء Roottrees](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/) أن في اللعبة تسع سمات واجهة، لأنها تتعمّد أن يختلف شكل كل واجهة وإحساسها.
+### 7. Taste test
+> **Ask:** Do all chips, timelines and typewriter text run in Arabic with fully joined letters, complete RTL flow, line spacing that keeps the dots, and grammar that does not leak the suspect's gender?
+>
+> **Reject if:** one letter disconnects during the reveal, a card edge clips a dot or vowel mark, the timeline runs left to right, or a feminine verb exposes the culprit.
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، أنشئ `Theme` متكاملاً يحاكي `Windows 95 / Classic Mac` عبر `StyleBoxTexture` مقطّع بتقنية `9-Patch` (ثابت الحواف بحدة بكسلية)، واعرض النظام داخل `SubViewport` مركّب فوق نموذج شاشة ثلاثية الأبعاد أو إطار مكتب 2D. اجعل مؤثرات `CRT / Glare` طبقة Shader منفصلة تماماً بمتغير `crt_intensity` يبدأ بقيمة لطيفة (`0.15`) ويمكن خفضه إلى `0.0` من الإعدادات دون كسر أي عنصر واجهة.
+## 21. Keep solid areas over faces and clues
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الوقوع في فخ **«الأصالة القاتلة للتجربة»**: في عام 1997 كانت المتصفحات تتجمد وتفقد شريط التمرير وتستغرق 15 ثانية لتحميل صورة؛ محاكاة هذه المعاناة حرفياً في لعبة 2026 سيؤدي إلى مراجعات سلبية فورية. استعِر *الجمالية والصوت والإيقاع النفسي* من التسعينيات، لكن أبقِ *سرعة الاستجابة والبحث والتاريخ وإشارات المقروئية* بمعايير UX حديثة لا تشوبها شائبة.
+**Use when:** you are laying post-processing, dithering or film grain over an investigation scene.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تنقل الواجهة العتيقة إحساس الغوص في حاسوب أرشيفي من تلك الحقبة خلال ثوانٍ، مع إبقاء النصوص حادة تماماً وسرعة البحث والتنقل مريحة لساعات؟
-> **شرط الرفض:** إذا شوّهت خطوط الـ CRT أو الوميض قراءة النصوص، أو أجبر النظام اللاعب على انتظار تحميل متكرر يتجاوز ثانية واحدة في كل بحث، أو افتقر لتتبع الروابط التي فُحصت بالفعل، فالمحاكاة ميتة وتحتاج إعادة معايرة.
+### 1. Human core
+Artists fall in love with texture (`Noise / Film Grain / Heavy Dithering`) and forget that the player is hunting for a clue in the corner of the room. When dots cover a suspect's face or a small weapon, the player spends effort decoding the image before any thinking starts.
 
----
+### 2. In practice
+- Keep `Rest Areas Over Clues`. Confine `Dithering`, coarse grain and noise to wide gradients in shadows, ceilings and secondary floors. Key objects (faces, hands, weapons, papers, rings, badges) stay solid and high contrast.
+- Cut detail frequency on the surfaces around clues by 40% to 60%. A plain wooden table in two quiet tones makes the paper, envelope and key on it far easier to read than wood full of knots and cracks.
+- Hold post effects (`Film Grain`, `Chromatic Aberration`, `Vignette`) to a minimum: `Film Grain <= 0.05`, and zero `Chromatic Aberration` over text or documents, because color shift on letters is sickening to read.
+- Push face and clue materials toward solid light or dark (`> 80%` or `< 20%`). The middle gray band (`40%–60%`) produces the densest checkerboard and swallows nose and eyes.
 
-## 20. عكس التدفق البصري RTL وصيانة اتصالية الخطوط في واجهات التحقيق العربية (Full RTL Mirroring & Arabic Cursive Legibility in Case UI)
+### 3. Dead vs alive
+- **Dead:** thick grain and checkerboard dither over suspects' faces, shirts and table alike. Faces look like a broken TV, and nobody can tell whether the man wears glasses or has a scar.
+- **Alive:** the ship's floor and walls carry a controlled dither gradient for mood. Sailors' faces, badges, tattoos and rings are solid areas with clear outlines, so an earring reads in one look.
 
-### 1. الجوهر البشري
-في ألعاب التحقيق، **الواجهة هي الدليل، والتدفق البصري هو مسار المنطق**. العين العربية تمسح الصفحة، والخط الزمني، وسلسلة الجريمة، وتقليب الصفحات من **اليمين إلى اليسار (`RTL`)**. عندما تُترجم لعبة تحقيق إلى العربية ثم يُترك الخط الزمني يسير من اليسار لليمين، أو تُعكس الأسهم، أو تتقطع الحروف العربية (`ا ل ق ا ت ل`) داخل شرائح الأدلة، فإن اللعبة لا تبدو رخيصة فحسب، بل **تُربك الاستنتاج المنطقي نفسه** وتجعل المحقق العربي يصارع الواجهة بدلاً من مصارعة الجاني.
+### 4. In real games
+- For *Return of the Obra Dinn*, Lucas Pope concluded on [PlayStation Blog](https://blog.playstation.com/archive/2019/10/17/lucas-pope-on-return-of-the-obra-dinns-art-style) that the most important thing about dithering is to use as little of it as possible, after finding that big pixels at full screen stop the eye from blending them into grays.
+- [Game Developer's article on the 1-bit aesthetic](https://www.gamedeveloper.com/design/lucas-pope-and-the-rise-of-the-1-bit-dither-punk-aesthetic) notes that Pope kept most objects solid black or white because they were clearer in 3D space, and left dithering for depth and shading.
 
-### 2. التنفيذ العملي
-- اعكس **الهندسة الكاملة للواجهة لا مجرد محاذاة النص (`Full Layout Mirroring`)**:
-  - الخطوط الزمنية (`Timelines`) وتسلسل الأحداث (السبب → النتيجة) تتجه من اليمين إلى اليسار.
-  - ألسنة فهارس الدفتر (`Tabs`)، وأشرطة التمرير، وأيقونات «السابق/التالي» واتجاه تقليب الصفحات تنعكس بالكامل لتوافق فتح الكتاب العربي من اليمين.
-  - حافظ على **ثبات العناصر غير الاتجاهية** (مثل خريطة البوصلة شمال/شرق، أو رموز الـ Play/Stop القياسية، أو جواز سفر أجنبي يُعرض عمداً بلغته كوثيقة) ولا تعكسها عشوائياً.
-- افحص **تشكيل واتصالية الحروف (`Arabic Shaping & Ligatures`)** في كل مكون ديناميكي: شرائح الكلمات القابلة للسحب، النصوص المكتوبة بحرف-بحرف (`Typewriter Reveal`)، والفراغات داخل الجمل الاستنتاجية — لأن محركات كثيرة تكسر التشبيك عند قص النص أو تلوين كلمة وسط جملة بالـ BBCode.
-- اختبر **تمدد النص والتداخل (`Text Overflow & Line Height`)**: الخط العربي يحتاج `Line Height` أعلى بنسبة `15%–25%` من اللاتيني بسبب النقاط والتشكيل والصواعد والهابطات؛ أي بطاقة مشتبه به صُممت بإحكام ضيق على الإنجليزية ستقطع النقاط السفلية للياء والباء وتُخفي الفارق بين «تَرك» و«بَرك»!
-- انتبه لفخ **التذكير والتأنيث والمثنى في الجمل الاستنتاجية المركّبة**: صمّم القالب النحوي العربي بحذر (مثل «الفاعل: [اسم]» بدل جمل «[اسم] قَتَلَ/قَتَلَتْ» التي تفضح جنس القاتل قبل الحل!).
+### 5. In production
+In Godot 4, if a `Dither`, `Halftone` or `Oil Paint` shader covers the screen, feed it a mask from a separate channel (`Roughness`, or a custom depth/material mask through a `Viewport`) that cuts dither strength by `70%` on characters and interactive clues. Or light their materials with a `Toon / Banded Ramp` that pushes values out of the noisy middle into solid areas.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** استبدال النصوص الإنجليزية بترجمة عربية داخل نفس واجهة اليسار-لليمين، فتظهر الحروف مقطعة ومقلوبة داخل شرائح الأدلة، وتبدأ جملة الجريمة بصيغة «[فراغ] سرقت الخاتم» فتفضح فوراً أن السارق امرأة قبل أن يفحص اللاعب غرفة واحدة!
-- **حيّ ✅ (ذائقة بشرية):** دفتر تحقيق يُقلب من اليمين لليسار بحبر عربي متصل نقي، وخط زمني يمتد من اليمين لليسار، وجمل استنتاجية مصاغة بذكاء محايد نحوياً («الجهة المسؤولة عن السرقة: [فراغ]») تحافظ على نزاهة اللغز بالكامل.
+### 6. Limits
+Strip all texture without rich geometry or deliberate brushwork to replace it, and the game looks like cheap `Flat Vector Clip-Art`. Contrast the density: let shadow and architecture carry the texture, and clear a quiet island around every face and key clue.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تفصّل أدلة توطين الألعاب العربية المتخصصة في [GTE Localize عن توطين الألعاب للعربية](https://gtelocalize.net/arabic-game-localization/) و[LocalizeDirect حول تحديات التعريب](https://www.localizedirect.com/posts/arabic-game-localization/) و[LocPick عن اتجاهية RTL وفخاخ الضمائر العربية](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity) أن إهمال عكس التخطيط والضمائر والخطوط المتصلة من أبرز أسباب تعثر النسخ العربية.
-- وقد أظهرت تجارب **Pentiment** (في التعامل مع الخطوط التاريخية المتعددة والكتابة التدريجية) و**The Case of the Golden Idol** (حيث كشفت شكاوى [VaporLens لـ Golden Idol](https://vaporlens.app/app/1677770/the_case_of_the_golden_idol) كيف تدمّر الترجمة غير المحسوبة ألغاز الكلمات) أن نظام النص والواجهة يجب أن يُبنى بوعي لغوي منذ النواة الأولى لا كرقعة متأخرة.
+### 7. Taste test
+> **Ask:** Look at a suspect's face or a small clue (ring, tattoo, number). Is it made of solid areas with clear edges, or does it crack under dither or grain?
+>
+> **Reject if:** dense checkerboard dither, film noise or `Chromatic Aberration` breaks up a face or an investigation object. Tame the filter.
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4** (الذي يضم دعماً أصلياً لمحرّك تشكيل النصوص `HarfBuzz / ICU` للغة العربية)، اضبط `Control.layout_direction = LAYOUT_DIRECTION_LOCALE` على الجذر، وفعّل `bi_di` في `Label` و`RichTextLabel`، وتجنّب قص السلاسل حرفاً بحرف في تأثير الآلة الكاتبة باستخدام `substr()` — بل استخدم خاصية `visible_characters` أو `visible_ratio` على النص الكامل المشكّل مسبقاً ليبقى التشبيك العربي سليماً 100%! واختبر خطوطاً عربية عالية المقروئية (`IBM Plex Sans Arabic`، `Noto Naskh Arabic`، `Amiri` للوثائق التاريخية) قبل رسم أول مستند.
+## 22. Test every scene for two seconds, full screen
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا عكست أصول المشهد الفني نفسه (`Flip Horizontal` لمسرح الجريمة!) أثناء تفعيل `RTL`، فقد تنقلب أرقام الساعات والمرايا والاتجاهات المذكورة في شهادات الشهود («رأيته يركض نحو الباب الأيمن!») فتتكسر القضايا بأكملها. اعكس **الواجهة والخط الزمني وتدفق القراءة** فقط، وأبقِ جغرافيا مسرح الجريمة والوثائق التصويرية ثابتة الاتجاه بدقة.
+**Use when:** you are doing the final review of a crime scene or evidence board before shipping.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تعمل كل شرائح الأدلة والخطوط الزمنية وتأثير الكتابة التدريجية بالعربية بحروف متصلة تماماً، وتدفق RTL كامل، وتباعد أسطر يحفظ النقاط، وصياغة نحوية لا تسرّب جنس المشتبه به؟
-> **شرط الرفض:** إذا تقطّع حرف واحد أثناء الكتابة التدريجية، أو انقطع تشكيل/نقطة حرف بحدود البطاقة، أو سار الخط الزمني من اليسار لليمين، أو فضح تأنيث الفعل هوية الجاني، فالواجهة العربية ميتة وتُرفض فوراً.
+### 1. Human core
+You built the scene in a small `Preview Window` or painted it at `300%` zoom, and you placed the clue yourself, so you see it before your eye finds it. A stranger at `Full Screen 1080p/1440p` with every filter on may not know the floor from the ceiling, or where the body is.
 
+### 2. In practice
+- Show each crime scene at true size (100% fullscreen) with final filters, lighting and UI, never a Blender render or small preview.
+- Give someone who did not design it `2.0s`, hide it, and ask 3 questions:
+  1. Where am I? (What type of place?)
+  2. Who is here? (How many, and doing or facing what?)
+  3. Where is the clue or event? (Where did the eye go first?)
+- If they fail any of the three, do not tell yourself they would find it with a longer look. Raise value contrast, simplify the background or change the camera angle until two seconds is enough.
+- Repeat on two screens: a `27 inch` desktop monitor, which exposes noise and dither, and a small `7 inch / Steam Deck` screen, which exposes tiny clues and fonts.
 
----
+### 3. Dead vs alive
+- **Dead:** a crime scene approved from a small editor window. At full screen the noise spreads, the body disappears among dark furniture of similar value, and the player spends 15 seconds asking what happened here.
+- **Alive:** within two seconds you read an aristocratic dining room, four people around a table, a man falling from his chair with a hand at his throat, and a tipped glass leaking something dark toward the edge of the white tablecloth.
 
-## 21. الوضوح القرائي أولاً: المساحات السادة تتفوق على التنقيط الصاخب (Readability First: Solid Planes Over Noisy Dithering)
+### 4. In real games
+- Lucas Pope tells [PlayStation Blog](https://blog.playstation.com/archive/2019/10/17/lucas-pope-on-return-of-the-obra-dinns-art-style) that the graphics of *Return of the Obra Dinn* worked in a small window but tired the eye full screen on a 27-inch monitor. That led to a new technique tying dither patterns to the 3D camera, plus slightly higher resolution. Player feedback on [VaporLens](https://vaporlens.app/app/653530/return_of_the_obra_dinn) later confirmed how much this matters.
+- For *Papers, Please*, Pope tried TTF fonts and vector graphics on [devlog page 4](https://dukope.com/devlogs/papers-please/tig-04/) and found documents much harder to read. Photo, name and expiry date have to register in a quick glance against the clock.
 
-### 1. الجوهر البشري
-في ألعاب التحقيق ذات الطابع الفني الجريء — سواء كانت `1-Bit` أو بكسل آرت نوار أو لوحة زيتية مفلترة — يقع الفنان غالباً في غرام النسيج والضوضاء (`Noise / Film Grain / Heavy Dithering`) وينسى أن اللاعب لا يتفرّج على بوستر معلّق على حائط، بل **يفتش عن دليل عمره 3 ثوانٍ في زاوية الغرفة**. حين تغطي التنقيطات الكثيفة وجه مشتبه به أو أداة جريمة صغيرة، يتعب العصب البصري ويضطر العقل لبذل جهد لفك التشفير قبل أن يبدأ التفكير أصلاً. المساحات السادة النظيفة فوق الأجسام المهمة هي التي تمنح العين راحةً وتُبرز التفاصيل الدقيقة كالسيف.
+### 5. In production
+Make it a mandatory `Art Sign-Off Checklist` step. Before closing a scene, capture a `PNG` from the actual `Build` at `1920×1080` and `1280×800`, and show it on a `2s` timer to another team member or outside tester with no explanation. Record the first place their eye landed. If it was not the body, clue or key person, fix lighting and framing in Godot.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **«مناطق الهدوء فوق الأدلة» (`Rest Areas Over Clues`)**: احصر التنقيط (`Dithering`) والحبوب الخشنة والضوضاء البصرية في التدرجات الواسعة للظلال والأسقف والأرضيات الثانوية، بينما تحتفظ الأجسام المحورية (وجوه، أيدي، أسلحة، أوراق، خواتم، شارات) بمساحات سادة نقية عالية التباين.
-- خفّض تردد التفاصيل على الجدران المحيطة بالأدلة بنسبة **40%–60%**؛ سطح طاولة خشبي سادة بدرجتين لونيتين هادئتين يرفع مقروئية الورقة والظرف والمفتاح فوقه أضعاف ما تفعله خامة خشب مليئة بالعقد والشقوق الصاخبة.
-- اضبط شدة مؤثرات ما بعد المعالجة (`Film Grain`، `Chromatic Aberration`، `Vignette`) بقسوة وبحدود دنيا: `Film Grain <= 0.05`، وصفر `Chromatic Aberration` فوق أي نص أو مستند، لأن الإزاحة اللونية فوق الحروف تسبب غثياناً بصرياً فورياً.
-- ادفع التباين في مواد الوجوه والأدلة نحو حدود الإضاءة السادة (`> 80%` فاتح أو `< 20%` داكن) لتتجنب «منطقة الرمادي الوسطي `40%–60%`» التي تُنتج أقصى كثافة تنقيط شطرنجي وتبلع ملامح الأنف والعينين.
+### 6. Limits
+The test covers the stage, the event and the first focal point. Hidden secondary clues, such as a ring in a pocket or a note under a pillow, are supposed to take curiosity and time after the first minute.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مشهد تحقيق نوار غارق في طبقة حبوب فيلم سميكة وتنقيط شطرنجي كثيف يغطي وجوه المشتبهين وقمصانهم والطاولة معاً، فتبدو الوجوه كأنها مشوشة بتلفاز مكسور ولا يُعرف إن كان الرجل يرتدي نظارة أم لديه ندبة.
-- **حيّ ✅ (ذائقة بشرية):** أرضية السفينة وجدرانها تنبض بتدرج تنقيط منضبط يخلق المزاج، لكن وجوه البحارة والشارات والوشوم والخواتم مصمَّمة بمساحات سادة حادة القيمة مع حدود واضحة تُمكّن اللاعب من تمييز القرط والخاتم بنظرة واحدة.
+### 7. Taste test
+> **Ask:** After two seconds with the full-screen shot and all filters on, does a stranger correctly name the place, the people and the center of the event on the first try?
+>
+> **Reject if:** they hesitate and say it is too dark to tell, or misplace the center of the event because of visual clutter. Recompose before merging.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Return of the Obra Dinn**، خلص لوكاس بوب في [مقال PlayStation Blog عن الأسلوب الفني لـ Obra Dinn](https://blog.playstation.com/archive/2019/10/17/lucas-pope-on-return-of-the-obra-dinns-art-style) إلى أن أهم ما في استعمال التنقيط هو استعماله بأقل قدر ممكن، بعدما وجد أن البكسلات الكبيرة على الشاشة الكاملة تُعجز العين عن دمجه في درجات رمادية.
-- كما حلل [مقال Game Developer عن جمالية الـ 1-Bit](https://www.gamedeveloper.com/design/lucas-pope-and-the-rise-of-the-1-bit-dither-punk-aesthetic) أن بوب أبقى معظم الأجسام سوداء أو بيضاء مصمتة لأنه وجدها أوضح في الفضاء ثلاثي الأبعاد، وترك التنقيط لإضافة العمق والتظليل.
+## 23. Pick one specific prop to tell the story
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، إذا كنت تستخدم `Dither` أو `Halftone` أو `Oil Paint` Shader على الشاشة، مرّر له قناعاً من قناة منفصلة (مثل `Roughness` أو قناع عمق/مادة مخصص عبر `Viewport`) يخفض قوة التنقيط بنسبة `70%` على الشخصيات والأدلة التفاعلية، أو اضبط موادها بإضاءة `Toon / Banded Ramp` تدفع قيمها خارج النطاق الوسطي الصاخب نحو المساحات السادة النظيفة.
+**Use when:** you are furnishing a victim's room or suspect's office and reaching for the asset pack.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أزلت النسيج والضوضاء كلياً من كل المشهد في عالم نوار معاصر دون تعويضها بهندسة غنية أو ضربات فرشاة واعية، ستظهر اللعبة كرسوم متجهة بلاستيكية رخيصة (`Flat Vector Clip-Art`). القاعدة هي **تباين الكثافة**: اجعل مساحات الظل والعمارة تحمل الملمس، وافرغ «جزيرة هدوء صافية» حول كل وجه وكل دليل حاسم.
+### 1. Human core
+Forty similar books, 5 wooden crates and two random vases say nothing about anyone. A pocket watch smashed at `11:14` does. So does an empty child's chair beside an overflowing ashtray, or a wedding photo with the husband's face cut out. One exact, odd object can overturn what the player thinks of a character.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند النظر لوجه مشتبه به أو دليل صغير (خاتم، وشم، رقم)، هل تتشكل ملامحه من مساحات سادة واضحة الحواف أم تتشقق تحت شبكة تنقيط أو حبوب فيلم صاخبة؟
-> **شرط الرفض:** إذا تقطّعت ملامح وجه أو غرض تحقيقي بفعل تنقيط شطرنجي كثيف أو ضوضاء فيلم أو إزاحة لونية (`Chromatic Aberration`)، فالفلتر ميت ويجب ترويضه لصالح الوضوح القرائي.
+### 2. In practice
+- Before furnishing, write one sentence naming the secret or conflict this room hides. Then choose one `Hero Storytelling Prop` that shows it with no explanation.
+- Remove 30% to 50% of the generic scatter (duplicate crates, anonymous papers, random empty cups) and leave real `Negative Space` around the hero prop, so its oddness registers.
+- Contrast the prop with its surroundings in kind or time: a love letter tied in silk on a butcher's cold desk, expensive heart medicine in a poor farmer's cupboard, a ship's key beside a religious painting.
+- Tie it to a fact the player can verify later (a date, a symbol, a habit), so it is a link in the deduction as well as a sad decoration.
 
----
+### 3. Dead vs alive
+- **Dead:** a victim's room full of repeated `Victorian Pack` furniture: ten identical paintings, untitled books, glasses anywhere. A note on the bed explains it all: "I fear my brother will kill me tonight!"
+- **Alive:** a dinner table carefully set for two. One plate is wiped clean. Across from it are a broken cup and a chair knocked backward, and behind the teapot somebody forgot a tin of rat poison. No confession needed.
 
-## 22. اختبار الثواني الثنتين بحجم الشاشة الحقيقي للتحقق من مقروئية الدليل (Two-Second Fullscreen Legibility Test for Clues)
+### 4. In real games
+- Harvey Smith (with Matthias Worch) says in a [Nieman Storyboard interview on environmental storytelling](https://niemanstoryboard.org/2011/01/14/harvey-smith-on-environmental-storytelling-and-embedding-narrative/) that one piece can transform a whole scene, and that elements of a place should add up to a larger picture, each with its own meaning.
+- In *Return of the Obra Dinn*, a tattoo on an arm, slippers beside a numbered bed or a wedding ring on a passenger's hand can open a whole identity. [Emily Short](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) notes that exploring the ship builds a solid mental model of it and its people. In *The Case of the Golden Idol*, single items in pockets or on a table carry the same weight.
 
-### 1. الجوهر البشري
-واحدة من أخطر خدع تطوير الألعاب هي أن المطور يصمم المشهد في نافذة محرر مصغّرة (`Preview Window`)، أو يقرّب الكاميرا `300%` أثناء الرسم، وبحكم أنه وضع الدليل بيده فهو *يرى* موضعه في عقله قبل أن تراه عينه. حين يفتح اللاعب الغريب اللعبة على شاشة حقيقية كاملة (`Full Screen 1080p/1440p`) وبكل الفلاتر مفعّلة، قد يتحول المشهد «الفني الرائع» إلى لغز ضبابي لا يُفهم منه أين الأرض وأين السقف وأين الجثة! «اختبار الثواني الثنتين» هو الاختبار القاسي الذي يفضح هذا الوهم قبل الشحن.
+### 5. In production
+In Blender / Godot, split room assets into two folders: `Shell_Static` (walls and simple, quiet structural furniture) and `Hero_Clue_Props` (pieces drawn or modeled for this scene). Approve no room until its file has a `hero_prop_story` field, one sentence saying what the prop tells us if all dialogue in the room is removed.
 
-### 2. التنفيذ العملي
-- اعرض لقطة من كل مسرح جريمة أو مشهد تحقيق **بحجم الشاشة الحقيقي الكامل (100% Fullscreen)** مع تفعيل كل الفلاتر والإضاءة والـ UI النهائية — لا لقطة من Blender ولا نافذة معاينة صغيرة.
-- اعرض الصورة لشخص لم يصمم المشهد لمدة **ثانيتين فقط (`2.0s`)** ثم أخفها، واسأله 3 أسئلة حرفية:
-  1. **أين أنا؟** (هل فهم نوع المكان والغرفة/الشارع فوراً؟)
-  2. **من هنا؟** (كم شخصية في المشهد وأين يتجهون أو ماذا يفعلون؟)
-  3. **أين بؤرة الدليل أو الحدث؟** (إلى أين انجذبت عينه أولاً؟)
-- إذا فشل الشخص في إجابة أي سؤال من الثلاثة، لا تُبرر له بـ«سيكتشفها لو تأمّل أكثر»؛ عُد للمشهد فوراً وارفع تباين القيم أو بسّط الخلفية أو عدّل زاوية الكاميرا حتى ينجح في ثانيتين.
-- كرّر الاختبار على **شاشتين مختلفتين**: شاشة مكتب `27 inch` (حيث تظهر عيوب الضوضاء والتنقيط) وشاشة محمولة صغيرة `7 inch / Steam Deck` (حيث تظهر عيوب صغر الأدلة والخطوط).
+### 6. Limits
+A bare room with one clue on an empty table looks like a museum, and the player sees the developer's hand. Plant 2 or 3 quiet everyday objects from the place's routine around the prop, so finding it takes some wit.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** اعتماد مشهد مسرح جريمة بعد معاينته في نافذة محرر صغيرة؛ وعندما يشغله اللاعب على شاشة كاملة، تتمدد الضوضاء وتضيع الجثة الملقاة وسط كومة أثاث مظلم متقارب القيم، فيتساءل اللاعب 15 ثانية «ماذا حدث هنا أصلاً؟».
-- **حيّ ✅ (ذائقة بشرية):** بمجرد فتح اللقطة على الشاشة الكاملة، تقرأ العين خلال ثانيتين: غرفة طعام أرستقراطية، أربعة أشخاص متجمدون حول طاولة، رجل يسقط من كرسيه ممسكاً بحنجرته، وكأس مقلوب يسيل منه سائل داكن نحو حافة المفرش الأبيض.
+### 7. Taste test
+> **Ask:** With all text and notes removed, is there one specific object that tells the detective this place's tragedy or its owner's secret at a glance?
+>
+> **Reject if:** the room is full of repeated asset-store items with no tie to this character, or needs a paper note to explain what the objects should have said.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- روى لوكاس بوب في [تدوينة PlayStation Blog عن Obra Dinn](https://blog.playstation.com/archive/2019/10/17/lucas-pope-on-return-of-the-obra-dinns-art-style) أن رسوم اللعبة كانت جيدة في نافذة صغيرة، لكنها على شاشة 27 بوصة كاملة صارت متعبة للعين؛ ولذلك ابتكر تقنية تنقيط جديدة توحّد الكاميرا ثلاثية الأبعاد مع أنماط التنقيط ورفع الدقة قليلاً، وهو ما أكّدت أهميته لاحقاً ملاحظات اللاعبين في [VaporLens لـ Return of the Obra Dinn](https://vaporlens.app/app/653530/return_of_the_obra_dinn).
-- وفي **Papers, Please**، جرّب بوب في [Devlog الصفحة 4](https://dukope.com/devlogs/papers-please/tig-04/) خطوط TTF ورسومات متجهة فوجد المستندات أصعب قراءة بكثير؛ فالأولوية أن تلتقط العين الصورة والاسم وتاريخ الانتهاء خلال لمحة سريعة تحت ضغط الساعة.
+## 24. Cluster props into a readable chain of events
 
-### 5. تطبيقها في الإنتاج
-أضف خطوة إلزامية في خط الإنتاج (`Art Sign-Off Checklist`): قبل إغلاق أي مشهد تحقيق، التقط لقطة `PNG` حقيقية من البناء الفعلي (`Build`) بدقتَي `1920×1080` و`1280×800`، واعرضها في مجلد مراجعة بؤقت `2s` لعضو فريق آخر أو مختبِر خارجي دون أي شرح شفهي. سجّل أول نقطة وقعت عليها عينه؛ إذا لم تكن «الجثة / الدليل / الشخص المحوري»، افتح المشهد في **Godot** وعدّل الإضاءة والتأطير فوراً.
+**Use when:** you are arranging traces of violence, escape or betrayal in a silent crime scene.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المقصود باختبار الثواني الثنتين هو وضوح **المسرح والحدث والبؤرة الأولى**، وليس كشف كل «الأدلة الخفية الثانوية» في ثانيتين! الدليل الخفي الذكي (مثل خاتم مخفي في جيب أو ملاحظة تحت وسادة) يُفترض أن يُكشف بالتأمل والفضول بعد الدقيقة الأولى — أما الإجابة عن «أين أنا؟ من هنا؟ ما الحادثة؟» فيجب أن تكون فورية بلا أي لبس.
+### 1. Human core
+Random scatter says mess and nothing else. A detective replays physics: step, stumble, struggle, fall, escape. Traces grouped into `Visual Clusters` along that path let the player's eye walk where the killer walked.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند عرض لقطة اللعب الكاملة بعد كل الفلاتر لشخص غريب لمدة ثانيتين فقط، هل يجيب بدقة عن «أين المكان؟ من الموجودون؟ وأين مركز الحدث؟» من أول محاولة؟
-> **شرط الرفض:** إذا تردّد المشاهد وقال «المشهد مظلم جداً، ماذا أرى هنا؟» أو أخطأ تحديد مركز الحدث بسبب فوضى بصرية على الشاشة الكاملة، فالمشهد ميت ويُعاد تكوينه قبل الدمج.
+### 2. In practice
+- Build every crime scene as a path of 3 or 4 clusters in time order (`Beat 1 → Beat 2 → Beat 3`):
+  - Cluster 1, the start: an open door with its lock intact (the victim let the killer in) and two warm cups on the table.
+  - Cluster 2, the turn: a chair dragged hard, tea drops flung to the left, a broken watch under the edge of the rug.
+  - Cluster 3, the outcome: muddy prints toward the open window, a coat thread caught on a nail in the frame.
+- Run a deletion test. Point at each object and ask whether removing it would break the sequence or the identity of the place. If not, delete it or merge it into the faded background.
+- Draw silent `Leading Lines` between clusters: the direction of a spill, the angle of a knife, a folded rug, the gaze of frozen characters.
+- Keep physical directions exact. If the glass lies outside, the window was broken from inside to disguise the crime.
 
----
+### 3. Dead vs alive
+- **Dead:** bloodstains in every corner, three tables overturned in no direction, papers spread evenly over the floor and a knife in the middle, all placed with a `Scatter Brush`.
+- **Alive:** the window glass lies on the sidewalk outside. By the table, a single shoe points to the back door. A broken trail of blood stops dead at the wardrobe.
 
-## 23. القطعة البيئية المحددة الواحدة التي تروي الحادثة كاملة (The Singular Specific Prop Over Generic Clutter)
+### 4. In real games
+- The workshop [What Happened Here?](https://slidetodoc.com/level-design-workshop-what-happened-here-environmental-storytelling/) and [Game Developer's article on design principles in level art](https://www.gamedeveloper.com/art/applying-the-elements-of-design-and-principles-of-design-in-level-art) explain how players connect separate elements into a meaningful whole, and how grouped objects compose better than scattered ones. That is why `Vignettes` showing before, during and after an event read so clearly.
+- In *The Case of the Golden Idol*, each frozen crime is built from tight clusters (a hand's movement, the path of a poison, a gaze, an open pocket) with little left over. [Thinky Games](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/) reports that each scenario in the second game takes one to two months to reach the required quality. In *Disco Elysium*, tire tracks, bottles and the hanging tree tell several days of story in one yard.
 
-### 1. الجوهر البشري
-غرفة مملوءة بـ 40 كتاباً متشابهاً، و5 صناديق خشبية، ومزهريتين عشوائيتين من متجر أصول هي **غرفة صماء بلا روح** مهما بلغ عدد مضلّعاتها. أما وضع **قطعة واحدة محدّدة وغريبة بدقة جراحية** — ساعة جيب محطمة توقفت عند `11:14`، أو مقعد طفل فارغ بجانب منفضة سجائر ممتلئة حتى الحافة، أو صورة زفاف قُصّ منها وجه الزوج بالمقص وترك جسده — فيروي حياةً كاملة ومأساةً كاملة في ثانية صامتة ويقلب قراءة اللاعب للشخصية رأساً على عقب.
+### 5. In production
+Before opening Blender or Godot, draw a `Top-Down Crime Timeline Sketch`: the killer's path in one color, the victim's in another, and the three crossing points where clusters go. Build furniture to serve those three. Then check from the real player camera that the eye reads cluster 1 → 2 → 3.
 
-### 2. التنفيذ العملي
-- قبل تأثيث أي غرفة مشتبه به أو مسرح جريمة، اكتب جملة واحدة تجيب عن: **«ما السر أو الصراع الذي يختبئ في هذه الغرفة؟»** ثم اختر **قطعة واحدة فريدة (`Hero Storytelling Prop`)** تجسّد هذا السر بصرياً دون كلمة شرح.
-- طبّق قاعدة **«تصفية الديكور الصامت»**: احذف 30%–50% من الأغراض العامة المتناثرة (الصناديق المكررة، الأوراق المجهولة، الأكواب الفارغة العشوائية) وأفرغ مساحة تنفس حقيقية (`Negative Space`) حول القطعة الفريدة حتى تتنفس وتلتقط العين شذوذها فوراً.
-- امنح القطعة الفريدة **تبايناً نوعياً أو زمانياً مع محيطها**: رسالة حب مطوية بشريط حريري وسط مكتب جزار بارد، أو دواء قلب باهظ الثمن مخبأ داخل خزانة فلاح فقير، أو مفتاح سفينة مرمي بجانب لوحة دينية.
-- اربط القطعة الفريدة بحقيقة قابلة للتحقق لاحقاً (تاريخ، رمز، عادة شخصية) حتى لا تكون مجرد «زينة حزينة» بل حلقة حقيقية في سلسلة الاستنتاج.
+### 6. Limits
+Too much symmetry, or clues in a straight line, reveals the designer's hand. Bend the path with a natural turn or a believable furniture obstacle, and leave one cluster that needs the camera rotated.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة ضحية في لعبة تحقيق ممتلئة بأثاث حزمة `Victorian Pack` مكرر — عشر لوحات متطابقة، كتب بلا عناوين، وكؤوس موزعة عشوائياً — ثم ورقة ملاحظة ملقاة على السرير تشرح القصة كلها كتابياً: «أخشى أن أخي سيقتلني الليلة!».
-- **حيّ ✅ (ذائقة بشرية):** طاولة عشاء مرتبة بعناية لشخصين، لكن طبقاً واحداً فقط ممسوحاً ونظيفاً بينما الطبق المقابل أمامه كوب مكسور وعلبة سم فئران نُسيت خلف إبريق الشاي، وكرسي مقلوب للخلف؛ فتقرأ الخيانة العائلية كاملة بلا مذكرة اعتراف سخيفة.
+### 7. Taste test
+> **Ask:** Can an observant player retell the start, the decisive moment and the escape by following the clusters, without reading a word?
+>
+> **Reject if:** the mess is spread evenly like a `Scatter Brush` with no physical path, or 15 random objects that do not serve the sequence remain.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يلخّص المصمم الأسطوري هارفي سميث (مع ماتياس وورش) الأمر في [مقابلته مع Nieman Storyboard حول السرد البيئي](https://niemanstoryboard.org/2011/01/14/harvey-smith-on-environmental-storytelling-and-embedding-narrative/): **قطعة واحدة** قد تحوّل المشهد كله، وعناصر المكان يجب أن تتجمع في صورة أكبر وأن يكون لكل منها دلالته.
-- وفي **Return of the Obra Dinn**، يكفي وشم واحد على ذراع بحار، أو شبشب شرقي بجوار سرير مرقّم، أو خاتم زواج في يد مقطوعة لفتح لغز كامل (وتشير [إيميلي شورت](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) إلى أن استكشاف السفينة يبني لديك نموذجاً ذهنياً متيناً لها ولأهلها)؛ ومثلها في **The Case of the Golden Idol** حيث كل عنصر واحد في جيوب الشخصيات أو فوق الطاولة يحمل دلالة جراحية تحلّ خيطاً في المؤامرة.
+## 25. Give every night scene one bright pool
 
-### 5. تطبيقها في الإنتاج
-أثناء بناء المستوى في **Blender / Godot**، افصل أصول الغرفة في مجلدين صريحين: `Shell_Static` (الجدران والأثاث الهيكلي البسيط منخفض الضجيج) و`Hero_Clue_Props` (القطع الفريدة المرسومة أو المنمذجة خصيصاً لهذا المشهد). لا تسمح لأي غرفة في جدول الإنتاج بأن تُعتمد ما لم يحتوِ ملفها على حقل `hero_prop_story` يشرح بجملة واحدة ما الذي تقوله القطعة الفريدة لو أزلنا كل حوارات الغرفة.
+**Use when:** you are lighting noir alleys and offices at night and the screen keeps going flat black.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت الغرفة فارغة تماماً إلا من الدليل الوحيد الموضوع وسط طاولة جرداء في منتصف القاعة، فسيبدو المشهد كمتحف بلا حياة ويصبح الدليل مفضوحاً بابتذال («واضح أن المطور وضع هذا هنا لأضغط عليه»). ازرع حول القطعة الفريدة **2 إلى 3 أغراض يومية هادئة ومألوفة** تنتمي لروتين المكان فتُخفي اصطناع المصمم وتجعل اكتشاف القطعة الفريدة لحظة ذكاء حقيقية.
+### 1. Human core
+Beginners read "night scene" as "dark screen," and flat darkness only tires the eyes until the player closes the game. Noir comes from contrast inside the dark: a hard `Focal Pool of Light` (`85%–95%` value) against deep shadow (`5%–15%`), with colored midtones keeping the architecture apart.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو حذفنا كل النصوص والمذكرات من هذه الغرفة، هل توجد قطعة بيئية محددة واحدة تحكي للمحقق مأساة المكان أو سر صاحبه بنظرة واحدة؟
-> **شرط الرفض:** إذا امتلأت الغرفة بأغراض متجر أصول مكررة لا تخص هذه الشخصية بالذات، أو اضطررت لوضع مذكرة ورقية تشرح ما كان يجب أن ترويه الأغراض، فالبيئة ميتة وتُعاد صياغتها.
+### 2. In practice
+- Keep a `Full Value Range at Night`. Check the `Histogram`: the scene runs from cold blue shadows at 4% to 8%, never a dead 0%, up to a real bright point (`85%–95%`) at the center of interest.
+- Build one main `Hero Light Pool` over the investigation: a lone lamp post above the body, a low desk lamp over the case papers, or a window beam cutting through dust to the interrogation chair.
+- Use a faint cold rim (`Backlight / Edge Rim`, 25% to 35%) to lift shoulders and furniture edges off deep shadow, so a figure standing in the dark still reads.
+- Divide the frame into `60%–70%` shadow, `20%–25%` midtones and `10%–15%` focal pool.
 
----
+### 3. Dead vs alive
+- **Dead:** someone lowers `Exposure` or drops ambient light to `0.08`. Now 95% of the screen is black mud between `0%` and `22%`, door and wall look the same, and the player turns monitor brightness up to 100% to look for the clue.
+- **Alive:** an alley in deep shadow. The entrance lamp drops a bright gold pool on wet pavement around the victim and a dropped ID card. Cold moonlight draws a thin silver edge on the shoulder of a witness standing in the dark.
 
-## 24. السرد البيئي كتسلسل أحداث مرئي عبر تجميع الأغراض لا بعثرتها (Clustered Environmental Storytelling as Visual Sequence)
+### 4. In real games
+- [80.lv's article on lighting and composing a night scene](https://80.lv/articles/working-on-lighting-and-composition-for-a-night-scene) states the rule from its author's experience: a night scene has to be dark, but most of the composition must stay visible, and a full value range calls for at least one bright area.
+- In *Lacuna* and *Shadows of Doubt*, office lamps, shopfronts and reflections in rain are clear light points in a blue, foggy city, which keeps the trail readable. See [Shadows of Doubt Devblog 14](https://colepowered.com/shadows-of-doubt-devblog-14-interior-colours/) on interior colors, and the praise for expressive pixel art and mood on [VaporLens for Lacuna](https://vaporlens.app/app/1364100/lacuna_a_scifi_noir_adventure).
 
-### 1. الجوهر البشري
-البعثرة العشوائية للأغراض في مسرح جريمة توحي بـ «الفوضى» لا بـ «القصة». عقل المحقق البشري يعمل كآلة إعادة تمثيل فيزيائية: يرى خطوة → تعثر → صراع → سقوط → هروب. عندما ترتب الأدلة والآثار في **عناقيد بصرية مترابطة (`Visual Clusters`)** تصنع خطاً زمنياً صامتاً عبر الغرفة — وتحذف بلا رحمة كل غرض لا ينقص فهم الواقعة بغيابه — فإن اللاعب يمشي بعينيه على المسار نفسه الذي مشى عليه القاتل فيعيش الجريمة في رأسه كفيلم صامت.
+### 5. In production
+In Godot 4, use `Tonemap -> ACES` or `AgX` in `WorldEnvironment` so the pool rolls off softly without `Clipped White`, and a faint night-blue `Ambient Light` (`Energy 0.12–0.20`) so shadows do not become black holes. Put a narrow, soft-edged `SpotLight3D` (or a `PointLight2D` with a cone mask) over the key clue. Give the wet ground `Roughness 0.15–0.25` to reflect the pool and explain the space for free.
 
-### 2. التنفيذ العملي
-- صمّم كل مسرح جريمة كـ **مسار بصري من 3 إلى 4 عناقيد متسلسلة (`Beat 1 → Beat 2 → Beat 3`)** تحكي ما حدث بترتيب زمني:
-  - **العنقود 1 (المدخل/البداية):** باب مفتوح بقفل سليم من الداخل (إذن الضحية فتح للقاتل بنفسه!) + كوبان دافئان على الطاولة.
-  - **العنقود 2 (لحظة التحول/الصراع):** كرسي مسحوب بعنف، قطرات شاي متطايرة باتجاه اليسار، وساعة مكسورة تحت حافة السجادة.
-  - **العنقود 3 (النتيجة/الهروب):** آثار طين تتجه نحو النافذة المفتوحة مع خيط معطف عالق بمسمار الإطار.
-- طبّق **«اختبار الحذف القاسي»**: أشر إلى كل غرض في المشهد واسأل «لو حذفت هذا الغرض الآن، هل يختل التسلسل المنطقي أو هوية المكان؟»؛ إذا كانت الإجابة «لا»، احذفه أو ادمجه في الكتلة الخلفية الباهتة.
-- ارسم **خطوطاً قائدة صامتة (`Leading Lines`)** بين العناقيد: اتجاه انسكاب السائل، زاوية السكين، انحناء السجادة المطوية، أو اتجاه نظر الشخصيات المجمدة — كلها توجه عين اللاعب من العنقود الأول إلى الثاني فالثالث بسلاسة طبيعية.
-- حافظ على الاتساق الفيزيائي الدقيق للاتجاهات (اتجاه الشظايا الزجاجية: إذا كان الزجاج مبعثراً *للخارج* فقد كُسرت النافذة من *الداخل* لتمويه الجريمة — متعة استنتاجية خالصة!).
+### 6. Limits
+Four pools of equal brightness (`90%`) in four corners compete, and the focus is gone. A night room has one king of light. Every other source stays secondary, at half its intensity or less.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة «مسرح جريمة» فيها بقع دم عشوائية في كل زاوية، ثلاث طاولات مقلوبة بلا اتجاه، أوراق مبعثرة على كامل الأرضية بالتساوي، وسكين موضوع في المنتصف كأنه استُنسخ بفرشاة تشتيت (`Scatter Brush`) بلا أي منطق حركة.
-- **حيّ ✅ (ذائقة بشرية):** زجاج النافذة مكسور ومبعثر فوق السجادة الخارجية للرصيف لا داخل الغرفة، وبجوار الطاولة حذاء مخلوع واحد فقط يتجه نحو الباب الخلفي، وخيط دم متقطع يقف فجأة أمام خزانة الثياب — كل عنقود يسلم العين للذي يليه كصفحة قصص مصورة صامتة.
+### 7. Taste test
+> **Ask:** Does the night scene have one clear bright pool on the focus of the investigation, and readable character edges in the shadow?
+>
+> **Reject if:** 90% of pixels pile up in the dark lower third of the histogram with no lit focal point, or characters and walls vanish into black and force the player to raise screen brightness. Relight it.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تشرح ورشة تصميم المستويات في [عرض «What Happened Here?» عن السرد البيئي](https://slidetodoc.com/level-design-workshop-what-happened-here-environmental-storytelling/) ومقال [Game Developer عن تطبيق مبادئ التصميم في فن المستويات](https://www.gamedeveloper.com/art/applying-the-elements-of-design-and-principles-of-design-in-level-art) كيف يربط اللاعب العناصر المتفرقة في كلٍّ ذي معنى، وكيف أن تجميع الأغراض في مجموعات أجمل للتكوين من بعثرتها؛ ولهذا تضاعف «البؤر القصصية» (`Vignettes`) التي تحكي قبل/أثناء/بعد الحادثة قوة الفهم البصري وتمنع التشتت.
-- وفي **The Case of the Golden Idol**، كل لوحة جريمة مجمدة عبارة عن عناقيد بصرية محكمة (حركة اليد، مسار السم، زاوية النظر، الجيب المفتوح) يندر فيها العنصر الزائد، وبحسب [مقال Thinky Games](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/) يستغرق كل سيناريو في الجزء الثاني شهراً إلى شهرين ليبلغ الجودة المطلوبة؛ وكذلك في **Disco Elysium** حيث تحكي آثار العجلات وزجاجات الكحول والشجرة المشنوق عليها الرجل قصة أيام كاملة في فناء واحد.
+## 26. Delete every light that has no job
 
-### 5. تطبيقها في الإنتاج
-قبل فتح **Blender** أو وضع أول أصل في **Godot**، ارسم **مخططاً ثنائي الأبعاد من الأعلى (`Top-Down Crime Timeline Sketch`)** يحدد خط حركة القاتل بلون وخط حركة الضحية بلون آخر، وحدد نقاط التقاطع الثلاث التي ستضع عليها العناقيد البصرية. بعد ذلك فقط ابنِ الأثاث لخدمة هذه العناقيد الثلاثة، وراجع المشهد من كاميرا اللاعب الحقيقية لتتأكد أن العين تقرأ `العنقود 1 → 2 → 3` بترتيب منطقي واضح.
+**Use when:** you are cleaning up a 3D or 2D scene overloaded with cosmetic lights.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التناظر الهندسي الزائد أو ترتيب الأدلة على خط مستقيم واضح أكثر من اللازم يفضح «يد المصمم» ويجعل مسرح الجريمة يبدو كمعرض متحفي مفتعل. اكسر استقامة المسار بزاوية انعطاف طبيعية أو عائق أثاث واقعي، واترك عنقوداً واحداً يتطلب التدوير أو تغيير زاوية الكاميرا ليكافئ فضول اللاعب.
+### 1. Human core
+When a scene feels unfinished, the easy habit is to add 12 more lamps: blue neon here, a green bulb over a painting, a `Fill Light` in the corner, a glow on every screen. Each one steals attention and eats the shadows noir depends on.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب مراقب إعادة سرد تسلسل الأحداث الثلاثي (البداية، اللحظة الحاسمة، والهروب) بمجرد تتبّع عناقيد الأغراض في الغرفة دون قراءة نص واحد؟
-> **شرط الرفض:** إذا تبعثرت الفوضى بالتساوي في أرجاء الغرفة كـ`Scatter Brush` دون مسار حركة فيزيائي منطقي، أو بقيت في الغرفة 15 قطعة عشوائية لا تخدم التسلسل، فالسرد البيئي ميت ويجب إعادة تجميعه.
+### 2. In practice
+- Run a `Solo Toggle Audit` on every lit scene. Switch off one source at a time and ask whether the clue got harder to read, the player's path broke, or the mood died. Three times no means delete the light.
+- Cap active sources in one frame: one main focal light (`Key / Focal`), one faint edge light (`Rim / Separation`), and one source that exists in the world (`Practical Lamp / Window`). A fourth or fifth needs a written story reason.
+- Give every light a visible or logical physical source (desk lamp, doorway, screen, a sign in the rain outside). `Floating Invisible Fill Lights` flatten objects and look fake.
+- Prevent `Multi-Shadow Soup`. Shadows thrown in opposing directions make a detective's office look like a football field. Let one source cast hard shadows, or two that are clearly far apart.
 
----
+### 3. Dead vs alive
+- **Dead:** a suspect's apartment with 9 neon and colored decorative lamps, plus 4 hidden fill lights hung in the air so every corner is equally bright. The shadows are gone and the eye jumps between shiny spots that mean nothing.
+- **Alive:** three justified lights. A cold slit through metal blinds draws bars on the wall, one table lamp lights the open letter, and a dim red glow blinks on the answering machine, where a message has not been heard.
 
-## 25. المشهد الليلي بحاجة لنقطة مضيئة واحدة ومدى كامل من القيم (Night-Scene Lighting With a Focal Pool and Full Value Range)
+### 4. In real games
+- 80.lv's guide on [why lighting matters and how to improve it](https://80.lv/articles/lighting-in-3d-art-why-it-matters-how-to-improve-it/) and its article on [composing night scenes](https://80.lv/articles/working-on-lighting-and-composition-for-a-night-scene) explain that using few lights, each serving composition and story, separates polished work from amateur scenes loaded with cosmetic ones.
+- Study the corridors and offices of *Lacuna* and *Shadows of Doubt*, and ask of each lit lamp whether it leads you to a door, reveals a face or guards a security camera's corner. Lamps that do one of these take part in the investigation.
 
-### 1. الجوهر البشري
-الخطأ الأشهر والأكثر إماتةً لألعاب النوار المبتدئة هو الاعتقاد بأن «المشهد الليلي يعني شاشة سوداء مظلمة». الظلام المسطّح لا يصنع نواراً؛ بل يصنع إرهاقاً بصرياً وإغلاقاً فورياً للعبة! النوار الكلاسيكي الحقيقي — في السينما وفي الألعاب العظيمة — لا يُبنى بالظلام وحده بل بـ **التباين الدرامي داخل الظلام**: بركة ضوء مركزة ساطعة (`Focal Pool of Light`) تصنع بقعة بيضاء/ذهبية حقيقية (`85%–95%` قيمة)، تقابلها ظلال عميقة غنية (`5%–15%`) وتدرجات وسطى ملوّنة تفصل الكتل المعمارية بوضوح.
+### 5. In production
+In Godot 4, sort all lights in the `Scene Tree` under a `Lights_Group` node with mandatory functional names: `Key_DeskClue`, `Rim_SuspectSilhouette`, `Practical_StreetWindow`. Treat any node called something like `OmniLight3D4` as suspicious in art and performance review. Removing decorative lights also raises `FPS` and reduces overlapping shadow problems in `Forward+` and `Mobile`.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **«المدى الكامل للقيم داخل الليل» (`Full Value Range at Night`)**: تأكد عبر الهستوغرام (`Histogram`) أن المشهد الليلي يمتد من ظلال داكنة (ليست سوداء ميتة 0% بل 4%–8% مشبعة بزرقة ليلية باردة) وصولاً إلى نقطة سطوع بؤرية حقيقية (`85%–95%`) في مركز الاهتمام.
-- أنشئ **بركة ضوء محورية واحدة رئيسية (`Hero Light Pool`)** فوق مكان التحقيق: عمود إنارة وحيد فوق الجثة، مصباح مكتب نازل فوق أوراق القضية، أو شعاع نافذة يخترق الغبار نحو كرسي الاستجواب.
-- استخدم **الإضاءة المرتدة الخافتة والـ Rim Light (`Backlight / Edge Rim`)** لفصل أكتاف الشخصيات وحواف الأثاث عن الظلال العميقة (بقيمة خافتة 25%–35% باردة)، حتى تقرأ العين هيئة الشخص والجسم حتى وهو يقف داخل الظل.
-- اجعل مساحة الظل تغطي `60%–70%` من الكادر، والوسط `20%–25%`، وبركة الضوء المحورية `10%–15%` — هذه النسبة هي التي تخلق توتر النوار دون إظلام الشاشة.
+### 6. Limits
+Do not throw out `Bounce Light / GI` with the decorative lights. If you remove all fill in an engine with no indirect lighting (`SDFGI / LightmapGI`), shadows go solid black and objects lose volume. Use baked `LightmapGI` or a soft `ReflectionProbe` to let shadows breathe, and delete only the cosmetic local lamps.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تقليل `Exposure` أو سحب إضاءة البيئة بالكامل إلى `0.08` فتصبح 95% من الشاشة طيناً أسود داكناً بقيم بين `0%` و`22%`، لا تُميز فيه باباً من حائط ويضطر اللاعب لرفع سطوع شاشته 100% ليحاول رؤية الدليل.
-- **حيّ ✅ (ذائقة بشرية):** زقاق ليلي عميق الظلال، لكن مخروط مصباح المدخل يسقط بركة ضوء ذهبية ساطعة على الرصيف المبتل تحيط بجثة الضحية وبطاقته المرمية، بينما يرسم ضوء القمر البارد حافة فضية رقيقة على كتف الشاهد الواقف في العتمة.
+### 7. Taste test
+> **Ask:** Does every light in the frame have a specific job (lead to a clue, bring out a suspect's features, justify the mood), so that switching it off breaks the meaning?
+>
+> **Reject if:** you can switch off a third of the lights and the clue and composition hold up or improve. The scene was stuffed with decoration, so clean it.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يلخّص [مقال 80.lv حول إضاءة وتكوين المشهد الليلي](https://80.lv/articles/working-on-lighting-and-composition-for-a-night-scene) هذا القانون من تجربة صاحبه: المشهد الليلي لا بد أن يكون داكناً، لكن معظم التكوين يجب أن يبقى مرئياً، والمدى الكامل من القيم يقتضي منطقة ساطعة واحدة على الأقل.
-- وفي **Lacuna** و**Shadows of Doubt**، تلمع مصابيح المكاتب والواجهات والمطر المنعكس كبؤر إضاءة واضحة وسط عتمة حضرية غنية بالزرقة والضباب، مما يبقي مسار التحقيق مقروءاً دوماً. انظر [Devblog 14 لـ Shadows of Doubt](https://colepowered.com/shadows-of-doubt-devblog-14-interior-colours/) عن نظام ألوان الدواخل، وثناء مراجعي [VaporLens لـ Lacuna](https://vaporlens.app/app/1364100/lacuna_a_scifi_noir_adventure) على فنها النقطي المعبّر وجوّه.
+## 27. Ground everything with contact shadows
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، استخدم `Tonemap -> ACES` أو `AgX` داخل `WorldEnvironment` لتمنح بركة الضوء الساطعة تدرجاً ناعماً بلا احتراق رقمي قبيح (`Clipped White`)، واضبط `Ambient Light` بلون أزرق ليلي خافت (`Energy 0.12–0.20`) حتى لا تتحول الظلال إلى ثقوب سوداء مطلقة. ضع فوق الدليل المحوري `SpotLight3D` (أو `PointLight2D` بقناع مخروطي) ذي زاوية ضيقة وحافة ناعمة، وأضف على الأرضية المبتلة `Roughness 0.15–0.25` لتعكس بركة الضوء وتضاعف القراءة المكانية مجاناً.
+**Use when:** characters or clues seem to float above tables and floors.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في وضع 4 برك ضوء بنفس الشدة الساطعة (`90%`) في أربع زوايا من نفس الغرفة، فقدت «البؤرة الواحدة» وتساوى المشهد مرة أخرى في فوضى بصرية متنافسة. يجب أن تملك الغرفة الليلية **ملكاً ضوئياً واحداً**، وتبقى المصادر الأخرى خافتة ثانوية لا تتجاوز نصف شدته.
+### 1. Human core
+People judge where an object sits from the small dark line where it touches a surface, the `Contact Shadow / Grounding Shadow`. Remove it from under a shoe, a poisoned cup or the edge of a passport and the object becomes a sticker in the air. In a detective game that also confuses distance, size and the exact position of evidence.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمتلك المشهد الليلي بركة ضوء ساطعة واحدة واضحة تقع على بؤرة التحقيق، وحوافاً مقروءة للشخصيات داخل الظل دون أن يغرق المشهد في سواد مسطّح؟
-> **شرط الرفض:** إذا تكدّس 90% من بكسلات المشهد في الثلث الأسفل المظلم من الهستوغرام بلا بؤرة مضيئة، أو اختفت أطراف الشخصيات والجدران في سواد أصم يجبر اللاعب على رفع سطوع الشاشة، فالإضاءة ميتة وتُعاد.
+### 2. In practice
+- Give every 3D or 2D object a direct, sharp shadow at the meeting point (`Ambient Occlusion / Contact Shadow`) that fades over a short distance: `5–15cm` for furniture and characters, `2–6px` for papers and clues on a desk.
+- In broad or flat, cartoon-like lighting, where long cast shadows are light or off, keep a soft oval `Blob / Grounding Shadow` attached to feet and objects, `30%–45%` darker than the surface below.
+- On a 2D desk (`Deskscape`), tie the shadow to paper height:
+  - Resting: tight and fine (`offset 1–2px`, `28%` opacity).
+  - Lifted during a drag: wider, farther and softly blurred (`offset 4–8px`, `18%` opacity). On release it snaps back to the wood.
+- Check small decisive objects (a bullet on the floor, a key, an envelope, an ink drop), so they do not look painted on the screen.
 
----
+### 3. Dead vs alive
+- **Dead:** a detective walks a corridor with no contact shadow. Too much `Bias Offset`, added to hide `Shadow Acne`, leaves 15 cm between foot and shadow. Glasses and clues look like pasted Photoshop cutouts.
+- **Alive:** every shoe, overturned chair, envelope and dropped pistol rests on a rich contact shadow. You see at once that the pistol fell under the edge of the chair, and that the paper has weight.
 
-## 26. حذف كل ضوء بلا وظيفة إرشادية أو درامية واضحة (Zero Decorative Lights: Every Lamp Serves Composition)
+### 4. In real games
+- In [Game Developer's piece on refining Sable for readability](https://www.gamedeveloper.com/marketing/how-shedworks-refined-the-art-of-sable-in-pursuit-of-readability), contact shadows stand out as a basic way to anchor objects and characters in simplified, graphic styles. *Disco Elysium* holds its painted characters to the streets of Martinaise the same way.
+- *Return of the Obra Dinn* freezes complicated deaths crowded with sailors, ropes and crates, so depth and the position of feet and guns depend on fine contrast at contact points. Lucas Pope explains on [PlayStation Blog](https://blog.playstation.com/archive/2019/10/17/lucas-pope-on-return-of-the-obra-dinns-art-style) that outlines drawn around shapes make 3D space much easier to understand.
 
-### 1. الجوهر البشري
-أسهل عادة سيئة يقع فيها مطور 3D أو 2D عند شعوره أن مشهده «ناقص» هي إلقاء 12 مصباحاً إضافياً عشوائياً: نيون أزرق هنا، لمبة خضراء فوق تلك اللوحة، ضوء تعبئة (`Fill Light`) في الزاوية، وتوهج على كل شاشة! النتيجة الفورية هي **انعدام التوتر وموت التكوين**: كل ضوء إضافي بلا وظيفة يسرق جزءاً من تركيز العين ويهدم الظلال التي تصنع هيبة النوار. المصمم المتمكن لا يضيف أضواء لـ«تزيين» الغرفة، بل يحذف كل ضوء لا يدافع عن وجوده بوظيفة إرشادية أو درامية حاسمة.
+### 5. In production
+In Godot 4 3D, enable `SSAO` at medium quality and tune `Shadow Bias` carefully, so shadows do not detach from feet and small clues (`Peter-Panning`). Or put a soft contact shadow `Decal` under feet and static furniture, which is cheap and holds up even with low-resolution shadows. In a 2D desk game, give each draggable document a sibling `TextureRect / Panel` shadow whose position and opacity `Tween` over `0.06s` on pickup and `0.1s` on release.
 
-### 2. التنفيذ العملي
-- أجرِ **«اختبار الإطفاء الفردي» (`Solo Toggle Audit`)** على كل مشهد بعد إضاءته: أطفئ كل مصدر ضوء واحد تلو الآخر واسأل: «هل ضعف وضوح الدليل؟ هل انكسر مسار توجيه اللاعب؟ هل مات المزاج الدرامي؟» — إذا كانت الإجابة ثلاث «لا»ات، **احذف هذا الضوء فوراً**.
-- التزم بسقف صارم للمصادر الفاعلة في الكادر الواحد: **ضوء بؤري رئيسي (`Key / Focal`)** + **ضوء فصل حواف خافت (`Rim / Separation`)** + **مصدر بيئي عملي واحد (`Practical Lamp / Window`)** يبرر الإضاءة داخل العالم؛ أي مصباح رابع أو خامس يحتاج مبرراً قصصياً مكتوباً!
-- تأكد أن لكل ضوء **مصدر فيزيائي مرئي أو منطقي** داخل المشهد (مصباح مكتب، فتحة باب، شاشة، لافتة مطر خارج الشباك)؛ الأضواء السحرية العائمة في الهواء دون مصدر (`Floating Invisible Fill Lights`) تقتل الصدق البصري وتسطّح الأجسام.
-- امنع «تضارب الظلال المتعددة» (`Multi-Shadow Soup`): تعدد المصادر الملقية للظلال في اتجاهات متعاكسة يجعل الغرفة تبدو كملعب كرة قدم لا كمكتب تحقيق نوار! اجعل مصدراً واحداً فقط — أو اثنين متباعدين بوضوح — يلقي ظلالاً حادة.
+### 6. Limits
+A pitch-black, hard-edged shadow (`#000000` at 90% opacity) under every small object on a light floor looks like a table full of holes and overpowers the clue. Use a `Soft Falloff` and tint the shadow toward a dark mix of surface and ambient color.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شقة مشتبه به تحتوي على 9 مصابيح نيون وزينة ملونة و4 أضواء تعبئة خفية معلّقة في الفراغ لتنير كل ركن بالتساوي، فتختفي الظلال النوارية تماماً وتتشتت العين بين عشر بقع لامعة لا تعني شيئاً.
-- **حيّ ✅ (ذائقة بشرية):** شقة تغمرها ثلاثة أضواء مبرّرة فقط: شقّ ضوء بارد من الستارة المعدنية يرسم قضباناً على الحائط، ومصباح طاولة وحيد يضيء الرسالة المفتوحة، ووهج أحمر خافت من جهاز الرد الآلي يغمز برسالة صوتية لم تُسمع بعد.
+### 7. Taste test
+> **Ask:** Does every foot, piece of furniture and paper or metal clue sit on its surface with convincing weight, through a contact shadow with no air gap?
+>
+> **Reject if:** characters or clues seem to float because the contact shadow is missing or detached (`Peter-Panning`). Anchor them before approval.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يشرح دليل الإضاءة الاحترافي على [80.lv عن أهمية الإضاءة وكيفية تحسينها](https://80.lv/articles/lighting-in-3d-art-why-it-matters-how-to-improve-it/) ومقال [تكوين المشاهد الليلية على 80.lv](https://80.lv/articles/working-on-lighting-and-composition-for-a-night-scene) أن الاقتصاد في عدد الأضواء وإخضاع كل مصباح لخدمة التكوين والسرد هو ما يفصل الأعمال المتقنة عن المشاهد الهاوية المثقلة بالأضواء التجميلية.
-- وفي **Lacuna** و**Shadows of Doubt**، كل لمبة مضيئة داخل الممر أو المكتب إما أن تقودك لباب تفاعلي، أو تكشف وجهاً، أو تحرس زاوية كاميرا أمنية — مما يجعل الإضاءة جزءاً من ميكانيك التحقيق نفسه لا زخرفة فارغة.
+## 28. Break a repeating pattern at the crime
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، استفد من لوحة `Scene Tree` لفرز كل الأضواء داخل عقدة `Lights_Group` بتسمية وظيفية إلزامية: `Key_DeskClue`، `Rim_SuspectSilhouette`، `Practical_StreetWindow`. أي عقدة تحمل اسماً عشوائياً مثل `OmniLight3D4` تُعدّ مشبوهة في مراجعة الأداء والفن. بالإضافة لتحسين التكوين، فإن حذف الأضواء الزخرفية يرفع أداء الإطارات (`FPS`) ويقلل مشاكل تداخل الظلال في `Forward+` و`Mobile` تلقائياً.
+**Use when:** you are composing a crowded crime scene and the odd clue has to stand out at once.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-لا تخلط بين «حذف الأضواء الزخرفية» وبين إهمال الإضاءة المرتدة (`Bounce Light / GI`)! إذا حذفت كل أضواء التعبئة وتركت الظلال سوداء صلبة في محرك بلا إضاءة غير مباشرة (`SDFGI / LightmapGI`)، ستفقد الأجسام حجمها. استخدم الإضاءة غير المباشرة المخبوزة (`LightmapGI`) أو `ReflectionProbe` ناعمة لتنفس الظلال، واحذف فقط المصابيح الموضعية التجميلية التي تسرق الانتباه.
+### 1. Human core
+Rows of columns, shelves, chairs, planks or ward beds are your ally, because people spot a `Pattern Break` in a fraction of a second. Make the crime the one odd shape (a chair overturned in a tidy hall, an arm hanging out of a row of hammocks) and it shows even through half-closed eyes.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمتلك كل مصدر ضوء في الكادر وظيفة محددة (توجيه العين نحو دليل، إبراز ملامح مشتبه به، أو تبرير مزاج المشهد) بحيث يختل المعنى لو أطفأناه؟
-> **شرط الرفض:** إذا استطعنا إطفاء ثلث مصادر الضوء في المشهد ولم يتأثر وضوح الدليل أو التكوين بل تحسّن وهدأ المشهد، فالمشهد كان متخماً بأضواء زخرفية ميتة ويجب تنظيفه.
+### 2. In practice
+- Run the `Squint Test` (or `Gaussian Blur 8px`) on every crime scene. When detail is gone and only big light and dark masses remain, does the shape that carries the event still pull the eye?
+- Build surroundings with calm, repeating direction (vertical books and columns, or horizontal planks and tables). Break the rhythm only at the crime, with a `Diagonal Break` or rare organic shape: a body fallen at an angle, a torn curtain, a tilted lamp.
+- Check the `Pure Silhouette Read`. Fill the character or clue with black on white. Is it clear from the outline that they hold a rifle, are being stabbed, or hide an envelope behind their back?
+- Do not repeat the anomaly. Overturn 8 chairs, tilt 6 paintings and scatter 12 books, and the anomaly becomes a new random pattern.
 
----
+### 3. Dead vs alive
+- **Dead:** a palace room with dozens of clashing sharp shapes, tilted angles and heavy ornament. Squint and it is gray tangle, with no victim, weapon or direction of movement.
+- **Alive:** a long ship's berth with 14 hammocks in quiet parallel lines. In the middle, one with a cut rope drops at a steep angle. The detective sees it within half a second and wants to know why only that rope was cut.
 
-## 27. تثبيت الأجسام بالظلال الملامسة للأرض لمنع الطفو البصري (Grounding Shadows Anchoring Characters & Evidence)
+### 4. In real games
+- 80.lv's article [Environment Done Right: Geometry, Space, Light](https://80.lv/articles/environment-done-right-geometry-space-light/) details how the `Squint Test`, massing and the rare shape separate messy composition from one that leads the eye. [Game Developer's article on design principles in level art](https://www.gamedeveloper.com/art/applying-the-elements-of-design-and-principles-of-design-in-level-art) supports it with rhythm and its breaks.
+- In *Return of the Obra Dinn* and *The Case of the Golden Idol*, strong death scenes cut a hard `Silhouette` into an orderly pattern: one man shaking in a row of guests who sit still, or a sea creature whose curved arms invade the repeating geometry of the deck.
 
-### 1. الجوهر البشري
-دماغ الإنسان يحسب موضع الأجسام في الفضاء الثلاثي وثنائي الأبعاد عبر نقطة التماس الصامتة بين الجسم والسطح الذي يحمله: **ظل التلامس (`Contact Shadow / Grounding Shadow`)**. حين تختفي هذه البقعة الداكنة الدقيقة تحت حذاء المشتبه به، أو أسفل كوب السم فوق الطاولة، أو تحت حواف الجواز المسحوب فوق المكتب، ينطلق جرس إنذار لاواعٍ في العقل البشري يهمس: «هذا ملصق مزيّف يطفو في الهواء!». في ألعاب التحقيق، «الطفو البصري» لا يفسد الجمال فحسب، بل يربك تقدير المسافات والأحجام وموضع الدليل الدقيق.
+### 5. In production
+Add a quick check to the `Blocking / Greybox Phase`, before any texture. In Blender or Godot, switch to an `Unlit / Flat Silhouette` view or put a `Blur 8–10px` filter on the main camera shot. If the break does not stand out in `Greybox`, no `4K` texture will save it. Change furniture and camera angle first.
 
-### 2. التنفيذ العملي
-- اجعل لكل عنصر ثلاثي أو ثنائي الأبعاد **ظل تلامس مباشر وحاد عند نقطة الالتقاء (`Ambient Occlusion / Contact Shadow`)** يتلاشى بنعومة على مسافة قصيرة (`5–15cm` للأثاث والشخصيات، `2–6px` للأوراق والأدلة فوق المكتب).
-- في المشاهد ذات الإضاءة المتسعة أو الكرتونية/المسطحة (حيث تكون الظلال الإسقاطية الطويلة خفيفة أو معطّلة)، أبقِ **ظل القاعدة البيضاوي أو المخملي (`Blob / Grounding Shadow`)** ملتصقاً بالقدمين والأغراض بقيمة أغمق بـ `30%–45%` من السطح تحته.
-- في ألعاب المكتب 2D (`Deskscape`)، اربط ارتفاع الورقة عن الطاولة بقوة وإزاحة ظلها ديناميكياً:
-  - **مستقرة على الطاولة:** ظل تلامس لصيق ودقيق (`offset 1–2px`، شفافية `28%`) يثبّتها على الخشب.
-  - **مرفوعة باليد أثناء السحب:** يتوسع الظل ويبتعد (`offset 6–10px`، تمويه ناعم، شفافية `18%`)، وعند الإفلات ينكمش فوراً للالتصاق بالخشب — إحساس ملموس يجنّن اليد!
-- افحص ظلال التلامس حول الأشياء الصغيرة الحاسمة (رصاصة على الأرض، مفتاح، ظرف، قطرة حبر) حتى لا تبدو مرسومة على الشاشة بدلاً من كونها راقدة على السطح الفعلي.
+### 6. Limits
+If every room is in military order with one overturned object in the middle, the player sees the trick by the second chapter. Vary the break: direction (a diagonal among verticals), size (a large void in a crowd), or human posture (one person looking away from everyone else).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصيات متجمدة في مسرح جريمة أو محقق يمشي في ممر دون ظل تلامس تحت الأحذية وبفجوة ضوئية (`Shadow Acne / Bias Offset`) تفصل الظل عن القدم بمسافة 15 سم، بينما تقع الكؤوس والأدلة فوق الطاولة كأنها «ملصقات فوتوشوب» مقصوصة ومُلصقة عشوائياً.
-- **حيّ ✅ (ذائقة بشرية):** كل حذاء وكل كرسي مقلوب وكل ظرف ورقي وكل مسدس ملقى يرتكز على ظل تلامس غني يلصقه بالأرضية والخشب، فتقرأ العين فوراً أن المسدس ساقط *تحت* حافة الكرسي لا فوقه، وأن الورقة راقدة فوق المكتب بوزن حقيقي.
+### 7. Taste test
+> **Ask:** Under the squint test (or `8px` blur), does the pattern-breaking shape stand out clearly on the intended story focus?
+>
+> **Reject if:** the masses dissolve into evenly clashing mess, or the key event merges with the repeating background. Rearrange from `Greybox`.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في دراسة الوضوح البصري على [Game Developer حول تنقية فن Sable من أجل القراءة المكانية](https://www.gamedeveloper.com/marketing/how-shedworks-refined-the-art-of-sable-in-pursuit-of-readability)، برزت ظلال التلامس كعنصر أساسي لتثبيت الأجسام والشخصيات داخل الأساليب الفنية المبسّطة والرسومية لمنع شعور الطفو؛ وهو الدرس نفسه الذي تبرع فيه **Disco Elysium** حين تثبّت شخصياتها التعبيرية المرسومة فوق شوارع مارتينيز بظلال أرضية متماسكة.
-- وفي **Return of the Obra Dinn**، حيث المشاهد متجمدة بلقطات موت معقدة مكدسة بالبحارة والحبال والصناديق، يعتمد إدراك العمق ومواقع الأقدام والبنادق على تباين دقيق عند نقاط التلامس؛ ويشرح [لوكاس بوب في PlayStation Blog](https://blog.playstation.com/archive/2019/10/17/lucas-pope-on-return-of-the-obra-dinns-art-style) أن الحدود المرسومة حول الأشكال تسهّل كثيراً فهم الفضاء ثلاثي الأبعاد.
+## 29. Light the city ordinary, then slightly wrong
 
-### 5. تطبيقها في الإنتاج
-في **Godot 4 (3D)**، فعّل `SSAO` بدقة متوسطة واضبط `Shadow Bias` بعناية فائقة لتجنب انفصال الظل (`Peter-Panning`) عن أقدام الشخصيات والأدلة الصغيرة، أو أضف `Decal` ناعماً لظل التلامس تحت الأقدام والأثاث الثابت (رخيص جداً ومضمون 100% حتى مع الظلال منخفضة الدقة). وفي **Godot 4 (2D)** لألعاب المكتب، أضف لكل مستند قابلاً للسحب `TextureRect / Panel` شقيقاً لظل التلامس يتغير موقعه وشفافيته مع `Tween` خلال `0.08s` عند التقاط الورقة وإفلاتها.
+**Use when:** you are making contemporary psychological noir that mixes suffocating daily life with hidden unease.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كان ظل التلامس أسود فاحماً حاد الحواف (`#000000` بشفافية 90%) تحت كل غرض صغير على أرضية فاتحة، فستبدو الطاولة وكأنها مليئة بثقوب سوداء وتطغى الظلال على شكل الدليل نفسه. حافظ على نعومة الحافة (`Soft Falloff`) وميل لون الظل قليلاً نحو درجة لون السطح الداكنة الممزوجة بظل الجو العام.
+### 1. Human core
+Loud strangeness (winged monsters, laser portals) wears off, and gray realism never starts. What stays with players is the tension between them (`The Mundane vs. The Uncanny`): pale coastal morning light on a trash can and a familiar grocery, and in one second-floor window, a sick yellow glow.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تستقر كل قدم شخصية وكل قطعة أثاث وكل دليل ورقي أو معدني بوزن مادي مقنع فوق سطحه عبر ظل تلامس متصل بلا فجوة هوائية؟
-> **شرط الرفض:** إذا بدت الشخصيات أو الأدلة «تطفو» فوق الأرضية أو الطاولة بسبب انعدام ظل التلامس أو انفصال الظل (`Peter-Panning`)، فالمشهد ميت بصرياً ويجب تثبيته قبل الاعتماد.
+### 2. In practice
+- Spend 80% of the lighting on ordinary, unheroic reality: flat wet overcast, a slightly flickering grocery fluorescent, a dim stairwell bulb, shy winter afternoon sun. This makes the player believe the world.
+- Spend 20% on a `Localized Uncanny Accent`: broken disco light on a rotting corpse, a strange sulfur or purple glow leaking from an abandoned cellar, light unnaturally still in an empty church while a storm rages outside.
+- Tie lighting to state of mind and progress. Everyday places stay cold and honest. As the detective nears the trauma or the buried political secret, shift the grade by an unnoticed `5%–10%` toward feverish warmth or sick green.
+- Keep tangible daily details inside the strange light: plastic coffee cups, garbage bags, worn elevator buttons, wet receipts. The trivial beside the sacred or terrible is what gives the chill.
 
----
+### 3. Dead vs alive
+- **Dead:** either a gray `Google Street View` copy in flat sun that raises no curiosity, or a cyber-fantasy city drowned in purple fog and supernatural neon with no human roots.
+- **Alive:** a dirty backyard in familiar gray coastal daylight, tired snowflakes falling. A body hangs from a dead tree in shiny ceramic boots. In the hostel next door one window glows weak amber, homely and nauseating.
 
-## 28. تباين الشكل النادر وسط الأنماط المتكررة وتجربة إغماض العين (Rare Silhouette Focal Break & Squint-Test Composition)
+### 4. In real games
+- ZA/UM artist Kaspar Tamsalu tells [MCV/DEVELOP](https://mcvuk.com/business-news/we-knew-immediately-that-we-needed-to-make-a-game-with-a-striking-and-unique-look-to-accompany-the-writing-a-look-that-would-balance-the-mundane-with-the-unfamiliar-and-strange-the-art/) that the team knew at once *Disco Elysium* needed a striking, unique look to go with the writing, one that balanced the ordinary with the unfamiliar and strange. You see it where the worn, realistic streets of Martinaise meet dreamlike touches such as the Pale and the church on the coast.
+- *Pentiment* also sets the familiar daily light of a Bavarian village (bakery, field, monastery) beside sharp, strange visuals in its mind palace and nightmare scenes.
 
-### 1. الجوهر البشري
-النظام المعماري المتكرر — صفّ من الأعمدة، رفوف كتب مصفوفة، طوابير كراسي، ألواح خشبية متوازية، أو صفوف أسرّة في عنبر — هو الحليف السري لأعظم مصممي مسارح الجريمة. العقل البشري مبرمَج تطوّرياً لاكتشاف **الشكل الشاذ الذي يكسر النمط (`Pattern Break`)** خلال جزء من الثانية. حين تضع الجريمة أو الدليل كـ«شكل نادر» يكسر هندسة الغرفة المنتظمة (كرسي واحد مقلوب في قاعة مرتبة، ذراع ممدودة خارج صف أرجوحات البحارة، كتاب مائل وحيد في مكتبة مصفوفة)، تلتقطه العين فوراً حتى عند إغماض العينين نصف إغماضة!
+### 5. In production
+In Godot 4, use `Environment` files or `Area3D` zones that blend (`Lerp` over `1.5–2.5s`) with no sudden cut. Keep a calm everyday `DirectionalLight3D` as the base for the whole city. At key trauma or mystery locations, add local sources in slightly strange hues (`#8E6FA8`, `#C2B954`, `#488A7E`) that reflect on ordinary worn materials (`Concrete / Rust / Wet Asphalt`).
 
-### 2. التنفيذ العملي
-- طبّق **«اختبار إغماض العين» (`Squint Test` / تمويه `Gaussian Blur 8px`)** على تكوين كل مسرح جريمة: حين تغمض عينيك نصف إغماضة لتختفي كل التفاصيل الدقيقة وتبقى فقط الكتل الكبرى (غامق/فاتح) والخطوط العامة، هل ما زال الشكل النادر الذي يمثل الحدث أو الدليل بارزاً ويشدّ النظر؟
-- ابنِ المحيط بهندسة **هادئة ومتكررة الاتجاه** (خطوط عمودية للكتب والأعمدة، أو خطوط أفقية للألواح والطاولات)، ثم اكسر الإيقاع بـ **خط مائل قطري (`Diagonal Break`)** أو شكل عضوي نادر عند بؤرة الجريمة فقط (جسم ساقط بزاوية قطرية، ستارة ممزقة، مصباح مائل).
-- تحقق من **قراءة الظل الصامت (`Pure Silhouette Read`)**: لو لوّنت الشخصية أو الدليل بالأسود الكامل أمام خلفية بيضاء، هل يُفهم من هيئته الخارجية فوراً أنه يحمل بندقية، أو يتلقى طعنة، أو يخفي ظرفاً خلف ظهره؟
-- تجنّب «تكرار الشذوذ»: إذا قلبت 8 كراسٍ وميّلت 6 لوحات وبعثرت 12 كتاباً، انقلب «الشذوذ» إلى نمط عشوائي جديد واختفى أثر الكسر البصري تماماً!
+### 6. Limits
+If strangeness fills 80% of every street, the eye adjusts within ten minutes and it becomes fantasy decor. The `Uncanny` depends on economy. It unsettles only because it comes out of a world that looks like our own streets.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة قصر مزدحمة بعشرات الأشكال الحادة المتنافرة والزوايا المائلة والزخارف الثقيلة؛ عند إغماض العينين تتحول اللقطة إلى فوضى رمادية متشابكة لا تبرز فيها الضحية ولا أداة الجريمة ولا اتجاه الحركة.
-- **حيّ ✅ (ذائقة بشرية):** عنبر سفينة طويل تصطف فيه 14 أرجوحة نوم بخطوط متوازية هادئة؛ وفي المنتصف تقطع أرجوحة واحدة مقطوعة الحبل المشهد بزاوية سقوط حادة، فتقع عين المحقق عليها في نصف ثانية وتتساءل فوراً: «لماذا قُطع هذا الحبل وحده؟».
+### 7. Taste test
+> **Ask:** Does the city combine worn, touchable daily life with local lighting anomalies that raise unease and questions, without sliding into loud fantasy?
+>
+> **Reject if:** the city is a dull ordinary street with no psychological tone, or an exaggerated neon or fantasy world with no everyday detail. Rebalance the dose.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يفصّل مقال [80.lv حول «البيئة المتقنة: الهندسة والفراغ والضوء»](https://80.lv/articles/environment-done-right-geometry-space-light/) كيف يكشف اختبار إغماض العين (`Squint Test`) وتكوين الكتل والشكل النادر الفارق بين تكوين فوضوي وتكوين يقود العين بدقة سينمائية، وهو ما تعززه مبادئ الإيقاع والكسر في [مقال Game Developer عن مبادئ التصميم في فن المستويات](https://www.gamedeveloper.com/art/applying-the-elements-of-design-and-principles-of-design-in-level-art).
-- وفي **Return of the Obra Dinn** و**The Case of the Golden Idol**، تُبنى أبرز لوحات الموت عبر كسر قاطع في الظل (`Silhouette`) داخل نمط منظم: رجل يرتجف وسط صف من الضيوف الجالسين بثبات، أو مخلوق بحري يقتحم هندسة سطح السفينة المتكررة بأذرع منحنية صادمة.
+## 30. Show passing years in the architecture
 
-### 5. تطبيقها في الإنتاج
-أضف في مسار مراجعة الفن (`Blocking / Greybox Phase`) خطوة اختبار سريعة قبل وضع أي خامة: في **Blender** أو **Godot**، فعّل وضع العرض السطحي البسيط (`Unlit / Flat Silhouette`) أو ألقِ فلتر تمويه (`Blur 8–10px`) فوق لقطة الكاميرا الأساسية. إذا لم يبرز الكسر الهندسي لبؤرة الجريمة في مرحلة الكتل الرمادية (`Greybox`)، فلن تنقذه أي خامات `4K` لاحقاً؛ عدّل وضعية الأثاث وزاوية الكاميرا أولاً.
+**Use when:** the player revisits the same place across chapters or years, and a cover-up or erased history has to show.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أصبحت كل غرفة في اللعبة مرتبة بكمال عسكري مع غرض واحد مقلوب دائماً في المنتصف، سيكشف اللاعب «الحيلة الإخراجية» في الفصل الثاني وتصبح البيئات مصطنعة ومتوقعة. نوّع شكل الكسر النادر بين المشاهد: مرة كسر اتجاه (خط مائل وسط عمودي)، ومرة كسر حجم (فراغ كبير وسط ازدحام)، ومرة كسر وضعية بشرية (شخص وحيد ينظر للجهة المعاكسة لبقية الحشد).
+### 1. Human core
+Old buildings are written over like a `Palimpsest`. Murals get whitewashed, and a name is chiseled off to hide a family's shame. When the player returns years later and finds their own verdict in the paint, the building has become a witness.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند تطبيق اختبار إغماض العين (أو تمويه `8px`) على لقطة مسرح الجريمة، هل يبرز الشكل النادر الكاسر للنمط بوضوح فوق البؤرة السردية المقصودة؟
-> **شرط الرفض:** إذا تشتّتت الكتل في فوضى متساوية التنافر عند إغماض العينين أو اندمجت هيئة الحدث الجوهري مع أنماط الخلفية المتكررة، فالتكوين ميت ويجب إعادة ترتيبه من مرحلة الـ `Greybox`.
+### 2. In practice
+- Give every key revisited location two or three physical `Temporal Layers`:
+  - Historical base: traces older than the story (columns ruined in an old revolution, a faded, painted-over mural, unrepaired bullet holes).
+  - Investigative present: current use trying to cover the past (new wallpaper on a cracked wall, a company sign that does not quite hide the old letters).
+  - `Post-Verdict Evolution`: after years or a wrong verdict, a window is boarded up, a memorial stands for an executed innocent, or a mural wears away and shows an old truth.
+- Use small material contradictions as direct evidence: bright fresh paint on one square of wall, a floor tile with cleaner cement than its neighbors, one name scraped from a stone list of founders.
+- Tie change to the player's memory. Skip the "7 years later" text. Walk them past the bakery where they once ate, its sign broken, half its windows shut, a new mural showing what they did.
 
----
+### 3. Dead vs alive
+- **Dead:** a black screen says "10 years later." Every wall, bench, sign and lamp in the square is identical to the pixel.
+- **Alive:** you return seven years after sending someone to the guillotine. A new mural covers the wall where the old argument took place. Frost cracks have opened the plaster and show the edge of a Roman carving.
 
-## 29. التوازن بين العادي اليومي والغريب المقلق في إضاءة المدن المتهالكة (Balancing the Mundane and the Uncanny in Urban Lighting)
+### 4. In real games
+- In *Pentiment*, Josh Sawyer and Obsidian built the Bavarian village of Tassing as a living `Palimpsest` across 25 years of story. Murals are covered and reworked, buildings go up or are abandoned, and your accusations show in its graves and archives. Sawyer says in [Game Developer's article on small storytelling](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment) that handing over an accused person changes parts of the story across the years, and in [the piece on its fonts](https://www.gamedeveloper.com/design/pentiment-director-explains-how-going-all-in-on-fonts-helped-elevate-the-medieval-detective-rpg-) that the text was designed to feel like being inside a living illustrated book.
+- In *Disco Elysium*, bullet holes left from the revolution decades earlier, rusty docks and layers of peeling billboards record a political history older than the detective's arrival.
 
-### 1. الجوهر البشري
-ما يجعل ألعاب التحقيق النفسية الكبرى عالقة في الذاكرة لسنوات ليس «الغرابة الصاخبة» (كوحوش مجنّحة أو بوابات ليزر) ولا «الواقعية الرمادية المملة» (كشارع إسفلتي عادي بلا روح)، بل ذلك **التوتر الرقيق بين العادي اليومي المبتذل وبين الغريب المقلق (`The Mundane vs. The Uncanny`)**. أن تقف تحت ضوء صباح ساحلي شاحب عادي جداً أمام سلة مهملات ومتجر بقالة مألوف، بينما يتسلل من نافذة الدور الثاني وهج أصفر مريض أو شقّ ضوئي غريب يهمس بأن هذا العالم مصاب بشيء أعمق من مجرد جريمة قتل.
+### 5. In production
+Do not build three separate maps and triple the cost. In Godot 4, keep one `BaseArchitecture` and add switchable layers on top: `Decals` for cracks, painted-over areas and bullet holes, and an `EraState_Act1 / Act2 / Act3` node that shows or hides 5 to 8 meaningful changes (a mural, sign, boarded window or memorial) driven by the player's decisions (`WorldFlags`).
 
-### 2. التنفيذ العملي
-- ابنِ **80% من الإضاءة على واقع يومي عادي وغير بطولي**: ضوء نهار غائم مسطّح ومبلول، فلورسنت متجر بقالة يرتعش بخفة، مصباح درج عمارة باهت، أو شمس عصر شتوية خجولة — فهذا «العادي» هو الذي يرسّخ تصديق اللاعب للعالم.
-- احقن **20% من الغرابة المقلقة الموضعية (`Localized Uncanny Accent`)**: انعكاس ضوء ديسكو مكسور على جثة متعفنة، وهج كبريتي أو بنفسجي غريب يتسرب من قبو مهجور، أو سكون ضوئي غير طبيعي داخل كنيسة فارغة يتناقض مع عاصفة الخارج.
-- اربط **تطور الإضاءة بالحالة الذهنية والتحقيقية**: في الأماكن العادية اليومية تكون الإضاءة باردة صادقة، وعندما يقترب المحقق من نواة الصدمة النفسية أو السر السياسي المدفون، يميل التدرج الضوئي ببطء غير ملحوظ (`5%–10%`) نحو دفء محموم أو خضرة مريضة تزرع القلق في اللاوعي.
-- حافظ على تفاصيل الحياة العادية الملموسة داخل الإضاءة الغريبة: أكواب قهوة بلاستيكية، أكياس قمامة، أزرار مصعد متآكلة، وإيصالات مبللة — فتجاور «التافه اليومي» مع «المقدس أو المرعب» هو مصنع القشعريرة النوارية.
+### 6. Limits
+If the player no longer recognizes the place, the comparison is lost. Keep 75% to 80% of the familiar structure fixed, so the changed 20% stings: this is the same wall, and they painted over the name.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** إما مدينة رمادية محاكية لـ `Google Street View` بضوء شمس مسطّح ممل لا يثير أي فضول ولا رهبة، وإما مدينة سايبر-فانتازيا مبالغ فيها تغرق كلها في ضباب أرجواني ونيون خارق للطبيعة يفقدها أي جذور إنسانية واقعية.
-- **حيّ ✅ (ذائقة بشرية):** فناء خلفي متسخ يغمره ضوء نهار ساحلي رمادي مألوف تتساقط فيه ندف ثلج متعبة، بجانب شجرة جافة عُلّقت عليها جثة بأحذية سيراميك لامعة، بينما تضيء نافذة النُزُل القريب بضوء كهرماني خافت مريض يبعث الحنين والاشمئزاز معاً.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Disco Elysium**، لخّص فنان ZA/UM كاسبار تامسالو هذه الفلسفة بدقة نادرة في [حوار MCV/DEVELOP](https://mcvuk.com/business-news/we-knew-immediately-that-we-needed-to-make-a-game-with-a-striking-and-unique-look-to-accompany-the-writing-a-look-that-would-balance-the-mundane-with-the-unfamiliar-and-strange-the-art/): «عرفنا فوراً أننا نحتاج إلى لعبة بمظهر لافت وفريد يرافق الكتابة، مظهر يوازن بين العادي وغير المألوف والغريب» — وهو ما يتجسد في التقاء شوارع مارتينيز الواقعية المتهالكة بلمسات ضوئية وحلمية حادة كالـ Pale وكنيسة الساحل.
-- وفي **Pentiment** أيضاً، تتجاور إضاءة القرية البافارية اليومية المألوفة (المخبز، الحقل، الدير) مع لحظات بصرية غرائبية حادة داخل «قصر العقل» ومشاهد الهواجس الكابوسية، فيضاعف العادي من وقع الغريب.
-
-### 5. تطبيقها في الإنتاج
-في **Godot 4**، أنشئ ملفات `Environment` أو مناطق `Area3D` متدرجة الانتقال (`Lerp` عبر `1.5–2.5s`) تبدّل طيف الإضاءة بلطف دون قطع مفاجئ؛ حافظ على `DirectionalLight3D` يومي هادئ كطبقة أساسية في كل المدينة، ثم ازرع داخل المواقع المحورية («بؤر الصدمة أو اللغز») مصادر موضعية بدرجات لونية غرائبية خفيفة (`#8E6FA8`، `#C2B954`، `#488A7E`) تنعكس على خامات يومية عادية متآكلة (`Concrete / Rust / Wet Asphalt`) فتولد الواقعية السحرية القاتمة بأقل جهد تقني.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أصبحت الغرابة هي القاعدة العامة بنسبة 80% في كل شارع وممر، اعتادت عليها العين خلال عشر دقائق وفقدت صفتها كـ«غريب مقلق» لتتحول إلى مجرد ديكور فانتازيا مكرر. سرّ الـ `Uncanny` هو **الاقتصاد**: لا يبدو الشذوذ مخيفاً أو مؤثراً إلا لأنه ينبثق من وسط عالم عادي جداً يشبه شوارعنا الحقيقية.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تجمع إضاءة المدينة بين يوميات مألوفة متهالكة يمكن لمسها باليد وبين شذوذ ضوئي موضعي يثير القلق والتساؤل دون أن ينزلق لفانتازيا صاخبة؟
-> **شرط الرفض:** إذا بدت المدينة إما «محاكاة شارع عادي مملة بلا أي نبرة نفسية» أو «عالم نيون/فانتازيا مبالغاً فيه يفتقر للتفاصيل اليومية العادية»، فالتوازن ميت ويجب إعادة ضبط جرعة العادي والغريب.
-
----
-
-## 30. قراءة التحول الزمني للمكان عبر تشققات وتعديلات العمارة (Architectural Palimpsest Showing Time Passage)
-
-### 1. الجوهر البشري
-المباني في ألعاب التحقيق العظيمة ليست «خرائط جامدة لا تشيخ»؛ بل هي **مخطوطات مكشوطة ومُعاد الكتابة فوقها (`Palimpsest`)** تحمل على جدرانها آثار الحرائق القديمة، واللوحات التي طُمست بالجير عمداً، والأسماء المحفورة التي أُزيلت لإخفاء عار عائلة، والشقوق التي اتسعت عبر عشرين عاماً. حين يعود اللاعب إلى نفس القاعة أو الساحة بعد مرور فصل أو سنوات فيجد آثار قراراته السابقة والتستر التاريخي محفورة في الحجر والطلاء، تتحوّل العمارة نفسها إلى **شاهد عيان صامت** يبكّي القلب ويدين المذنبين.
-
-### 2. التنفيذ العملي
-- صمّم كل موقع محوري يُعاد زيارته في **طبقتين أو ثلاث طبقات زمنية مادية (`Temporal Layers`)**:
-  - **الأساس التاريخي:** آثار أقدم من زمن القصة (أعمدة مدمرة من ثورة قديمة، لوحة جدارية باهتة مطموسة، ثقوب رصاص لم تُرمم).
-  - **الحاضر التحقيقي:** الاستخدام الحالي للمكان الذي يحاول التغطية على الماضي (ورق جدران جديد فوق جدار متشقق، لافتة شركة جديدة لا تغطي بالكامل أثر الحروف القديمة تحتها).
-  - **أثر الزمن والقرار (`Post-Verdict Evolution`):** بعد مرور سنوات أو بعد حكم خاطئ أصدره اللاعب، يتغير المكان مادياً — نافذة تُغلق بالألواح، نصب تذكاري يُبنى لضحية بريئة أُعدمت، أو جدارية تتآكل وتنكشف تحتها حقيقة قديمة!
-- استخدم **التناقض المادي الدقيق كدليل تحقيق مباشر**: طلاء حديث ناصع على مربع واحد فقط من الجدار (ماذا أُخفي تحته؟)، أو بلاطة أرضية أسمنتها أنظف من جاراتها، أو حجر محفور كُشط منه اسم شخص واحد في قائمة المؤسسين.
-- اربط التحول المعماري بالذاكرة العاطفية للاعب: لا تخبره بنص «مرت 7 سنوات وتدهور الحي»؛ دعه يمر بنفس المخبز الذي أكل فيه سابقاً فيجد لافتته مكسورة ونصف نوافذه مغلقة ورسماً جدارياً جديداً يحكي ما صنعته يداه.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تقفز القصة «بعد 10 سنوات» في شاشة سوداء، لكن حين تعود للساحة والمباني تجد كل جدار ومقعد ولافتة ومصباح مطابقاً بالبكسل لما كان عليه قبل عقد كامل دون صدأ ولا ترميم ولا أثر لقرارات اللاعب، وكأن الزمن لم يمسّ الحجر.
-- **حيّ ✅ (ذائقة بشرية):** تعود إلى القرية بعد سبع سنوات من إرسالك شخصاً للمقصلة، فتجد في الساحة جدارية جديدة مرسومة فوق الجدار الذي شهد النقاش القديم، والطباعة الحديثة حلّت محل المخطوطات في ورشة الدير، وتشققات الصقيع كشفت طرف نقش روماني قديم كان مطموساً بالجصّ طوال تلك السنين.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Pentiment**، بنى جوش سوير وفريق Obsidian القرية البافارية «تاسينغ» على مدى 25 عاماً كـ`Palimpsest` معماري واجتماعي حيّ: فالجداريات تُطمس وتُعاد صياغتها، والمباني تُشيَّد أو تُهجر، وآثار اتهاماتك السابقة تتجسّد في قبور القرية وعمارتها وأرشيفها. ويقول سوير في [مقال Game Developer حول قيمة السرد الصغير في Pentiment](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment) إن تسليم المتهم يغيّر عناصر من القصة عبر السنوات، ويشرح في [حديثه عن خطوط Pentiment](https://www.gamedeveloper.com/design/pentiment-director-explains-how-going-all-in-on-fonts-helped-elevate-the-medieval-detective-rpg-) أن النص نفسه صُمّم ليُحسّ كأنك داخل كتاب مصوّر حيّ.
-- وفي **Disco Elysium**، تنطق جدران مارتينيز بأثر ثقوب الرصاص الباقية منذ الثورة الفاشلة قبل أربعين عاماً، وصدأ الأرصفة، واللوحات الإعلانية المتقشرة التي تتراكم طبقاتها كشهادة تاريخية وسياسية متصلة تسبق وصول المحقق.
-
-### 5. تطبيقها في الإنتاج
-لا تبنِ ثلاث خرائط منفصلة لكل فصل فتضاعف تكلفة الإنتاج ثلاث مرات! في **Godot 4**، احتفظ بهيكل معماري واحد (`BaseArchitecture`)، وأضف فوقه عقد تبديل طبقات (`Decals` للشقوق وطمس الطلاء وثقوب الرصاص، وعقدة `EraState_Act1 / Act2 / Act3` تخفي وتُظهر 5–8 تعديلات معمارية عالية الدلالة مثل جدارية، لافتة، نافذة مغلقة، أو نصب تذكاري) مرتبطة بمتغيرات قرارات اللاعب (`WorldFlags`). هكذا تمنح إحساس مرور عقود بكلفة إنتاجية ضئيلة جداً.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا بدّلت معالم المكان ومخططه الهندسي جذرياً بين الفصول حتى لم يعد اللاعب يتعرف على المكان القديم، فقد خسرت القوة العاطفية للمقارنة! القاعدة الجوهرية في الـ `Palimpsest` هي **بقاء 75%–80% من الهيكل المألوف ثابتاً** حتى يلدغ التغيير الـ 20% ذاكرة اللاعب فوراً فيقول: «يا إلهي... هذا هو الجدار نفسه، لكنهم طمسوا اسمه!».
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند إعادة زيارة موقع محوري بعد مرور زمن أو قرار مصيري، هل يقرأ اللاعب تحوّل التاريخ أو محاولة التستر من الشقوق والطلاء المطموس وتعديلات العمارة دون شاشة نص تشرح له ما تغيّر؟
-> **شرط الرفض:** إذا عادت القاعة أو الشارع متطابقة تماماً عبر الفصول الزمنية بلا أثر مادي للزمن أو القرارات، أو إذا تغيّر المكان كلياً حتى انقطعت صلته بذاكرة اللاعب، فالعمارة ميتة ويجب بناء طبقاتها الزمنية.
+### 7. Taste test
+> **Ask:** On returning after time or a fateful decision, can the player read the change or the cover-up from cracks, painted-over areas and altered architecture, without a text screen?
+>
+> **Reject if:** the hall or street comes back identical with no physical trace of time or decisions, or has changed so completely that it no longer connects to the player's memory.

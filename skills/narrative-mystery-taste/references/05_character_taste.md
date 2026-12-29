@@ -1,976 +1,1002 @@
-# ذائقة تصميم الشخصيات (Character Design, Silhouettes & Psychology) — مغامرة سردية وغموض / إثارة نفسية للاعب العام
-
-> **ملاحظة تحريرية للوكيل:** استخدم هذا الدليل عندما تصمّم طاقم شخصيات، أو ترسم ظلالاً وبورتريهات، أو تكتب دوافع نفسية لعالم غموض وإثارة نفسية؛ لا تبحث فيه عن "أشكال بطولية جذّابة"، بل عن العيوب اليومية القابلة للتصديق التي تجعل اللاعب يتعلّق أو يرتعد دون شرح مباشر.
-> كل ذائقة هنا تعمل كعدسة إخراجية كاملة: راجع القسم العملي لتثبيت المقاييس والنسب، وقارن عملك فوراً بفقرة **حيّ مقابل ميت**، ثم مرّره على **اختبار الذائقة** قبل اعتماد أي نموذج أو بورتريه أو مشهد حواري.
-> إذا تعارضت ذائقة مع ميزانية مشروع مستقل (Indie)، فانحز دائماً للأثر النفسي الأعلى بأقل تكلفة هندسية (ظلّ مقروء، وقفة صادقة، بورتريه حاد، صمت ثقيل) لا للتفاصيل الواقعية الفارغة.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-| :-: | :--- | :--- | :--- |
-| 01 | قناع «الشخص العادي» الذي يُخفي تحته انهياراً نرجسياً | The Ordinary 'Everyman' Mask Concealing Narcissistic Ruin | عند تصميم بطل غير موثوق يبدأ محبوباً أو مألوفاً ثم ينكشف جُبنه. |
-| 02 | الهروب العاطفي كعيب مأساوي مشترك يجمع البطل برفيقه | Mutual Avoidant Escapism as Shared Flaw | عند بناء كيمياء ثنائية ناضجة يوحّدها التهرّب من الواقع. |
-| 03 | الخصم المهووس بالسيطرة الإبداعية والوحدة بدل الشرّ المطلق | Tragic Control-Freak Antagonist Driven by Loneliness | عند صياغة سجّان أو خصم رئيسي تريد للاعب أن يحزن لرحيله. |
-| 04 | البطل اليومي المكسور والتائه بلا نداء بطولي | The Aimless, Stagnating Everyday Protagonist | عند تأسيس بطل يمسّ قلق اللاعب العام بلا حبكة إنقاذ عالم. |
-| 05 | الظل التعبيري والنسب الكرتونية القارئة للمزاج بلمحة | Expressive Cartoon Silhouettes & Mood-Driven Proportions | عند تصميم شخصيات ثنائية الأبعاد أو مبسّطة دون تعابير وجه واقعية. |
-| 06 | البطل الصامت بلا ملامح الذي تتكلم فيزياء جسده عنه | Faceless Protagonist Communicated Purely Through Reactive Physics | عند إخراج بطل صامت أو بلا وجه يعتمد كلياً على الحركة والوقفة. |
-| 07 | الشخصية المحورية غير المرئية التي تُبنى بالصوت والخيال فقط | The Off-Screen Voice-Only Anchor Character | عند توفير ميزانية النمذجة ببناء رفيق مركزي عبر الصوت أو اللاسلكي. |
-| 08 | الشاهد العاجز الصامت كمرآة أخلاقية خانقة للبطل | The Maimed Mute Witness as Silent Moral Mirror | عند توظيف شخصية ضحية أو شاهد صامت يضاعف ثقل الذنب. |
-| 09 | البورتريهات الثابتة المشحونة بالهشاشة والغرابة الخفية | Haunting Static Portraits Doing Heavy Emotional Lifting | عند بناء لعبة سردية تعتمد على رسوم وجوه ثنائية الأبعاد ثابتة. |
-| 10 | الحركات الدقيقة والوقفة التعبيرية عند بعد الكاميرا | Micro-Fidgets & Staging Posture at Zoomed-Out Scale | عند إخراج حوارات بكاميرا بعيدة حيث تشغل الشخصية مساحة صغيرة. |
-| 11 | تصدّع أدوار طاقم العمل المألوفة تحت ضغط الاحتجاز | Subverted Ensemble Roles Under Claustrophobic Stress | عند كتابة طاقم صغير محاصر في سفينة أو محطة أو جزيرة. |
-| 12 | الأقنعة الخشبية وتقمّص الشخصيات كاستعراض مسرحي مرعب | Swappable Masks as Theatrical Character Shift | عند تحويل خصم واحد إلى عدة أدوار بمسرحية نفسية خانقة. |
-| 13 | إحياء الشخصيات الغائبة والمنقرضة عبر مشاكساتها وعاداتها الصغيرة | Extinct Ancestors Humanized by Petty Quirks & Tenderness | عند كتابة شخصيات ميتة أو حضارات منقرضة عبر السجلات والآثار. |
-| 14 | الأصدقاء المتضادون كمرآة لمسارات النضج والتكيّف المختلفة | Contrasting Friend Foils Mirroring Divergent Coping | عند تصميم دائرة أصدقاء تعكس خيارات البطل ومخاوفه المتناقضة. |
-| 15 | سكان البلدة الساحلية المصابون بتآكل نفسي وكوني صامت | Eerie Local NPCs Showing Gradual Cosmic Wear | عند ملء بلدة أو ميناء بسكان عاديين يتسرّب الجنون تحت هدوئهم. |
-| 16 | الرفاق المساخرون المحبوسون داخل أغراض اللعب لكسر العزلة | Dry, Conflicting Talking Companions Inside Objects | عند كسر عزلة لاعب وحيد عبر رفقاء ساخرين داخل أدوات أو بطاقات. |
-| 17 | معاملة القارب الصغير أو الجسد المتهالك كشخصية هشة تستثير الحماية | The Vessel or Failing Body as Vulnerable Character | عند تحويل وسيلة النقل أو جسد البطل إلى كيان يتعاطف اللاعب معه. |
-| 18 | استبدال «شرير الكرتون» بالأنانية العادية والخوف من الفشل | Banishing Cartoon Villains for Grounded Everyday Selfishness | عند اختبار دوافع الجاني حتى لا يسقط في كليشيه الشرير الكاريكاتوري. |
-| 19 | التعاطف مع شخصيات معيبة دون تبرير أذاها أو تلميعه | Holding Empathy Without Excusing Harm | عند كتابة أخطاء إنسانية جارحة تريد توازنها بين الفهم والمساءلة. |
-| 20 | شخصيات ثانوية تمتلك مصائرها الخاصة خارج محور اللاعب | Self-Contained NPCs With Independent Survival Agendas | عند منع تحوّل الـ NPCs إلى تماثيل تنتظر أوامر البطل. |
-| 21 | تضاد الخصم العاطفي الحالم مع الخصم البارد المهووس بالكفاءة | Ideological Antagonist Foil Contrast | عند تبديل الخصم بين الفصول لتجديد الروح الفنية والفكرية للعبة. |
-| 22 | إبقاء مساحات غامضة في ماضي الشخصية بدل ملف ويكي مشروح | Preserving Character Mystery Over Clinical Backstories | عند تحرير خلفيات الشخصيات وحذف الشروحات السريرية الزائدة. |
-| 23 | ديناميكية المراهقين الحادة والمتناقضة بين القسوة والولاء | Sharp-Edged Teen Dynamics With Contradictory Loyalties | عند كتابة شلّة شباب أو مراهقين بصدق عمري بعيداً عن المثالية. |
-| 24 | التفريق البصري الفوري للظلال داخل طاقم صغير محدود | Instant Visual Silhouette Separation in Small Casts | عند مراجعة صفّ شخصيات اللعبة (Lineup) في الظلام والمسافة. |
-| 25 | الأثر المادي المتراكم على مظهر الشخصية ومساحتها عبر القصة | Physical Wear & Visual State Changes Reflecting Arc | عند ربط التحوّل النفسي بتغيّرات مرئية متدرجة في الجسد والمكان. |
-| 26 | نحت شخصية كاملة الروح في مشهد قصير لا يتجاوز خمس دقائق | Five-Minute Vignette Characters With Full Souls | عند تصميم شخصيات عابرة أو فصول قصيرة تحتاج بصمة وجدانية فورية. |
-| 27 | فضح النفاق الأخلاقي في اللحظات الصغيرة لا الخطب الكبرى | Micro-Moments Exposing Character Hypocrisy | عند كشف الوجه القبيح للشخصية عبر تفصيل عابر بدل اعتراف خطابي. |
-| 28 | ظلّ الآباء والسلطة الغائبة كجرح صامت يشكّل توتّر الأبناء | Absent or Overbearing Guardians Shaping Quiet Trauma | عند حضور جيل الآباء كأثر معماري ونفسي دون محاضرات علاج نفسي. |
-| 29 | صناعة الألفة والمحبة عبر طقوس مشتركة صغيرة ومتكررة | Intimacy Forged Through Small Shared Rituals | عند بناء رابطة عاطفية دافئة تسبق الكارثة أو الصدمة السردية. |
-| 30 | الشخصية المرآة التي تُحاكِم افتراضات اللاعب نفسه بعد النهاية | The Mirror Character Who Indicts the Player's Assumptions | عند صياغة نهاية ترتدّ على توقّعات اللاعب وعاداته في استهلاك الألعاب. |
-
----
-
-## 01. قناع «الشخص العادي» الذي يُخفي تحته انهياراً نرجسياً (The Ordinary 'Everyman' Mask Concealing Narcissistic Ruin)
-
-### 1. الجوهر البشري
-أعمق صدمة نفسية في ألعاب الغموض لا تأتي حين تكتشف أن الغريب في الزاوية قاتل، بل حين تدرك بعد ثلاث ساعات أنك كنت تسكن رأس الجاني وتؤيّد أعذاره طوال الوقت. اللاعب العام مبرمج على الثقة بالبطل ما دام يبدو عادياً ومرتدياً زيّ عمل باهتاً ويتحدّث بنبرة «الشخص العملي الوحيد في الغرفة». كسر هذا التواطؤ الفطري ببطء يحوّل التجربة من فرجة آمنة إلى قشعريرة أخلاقية لا تُمحى.
-
-### 2. التنفيذ العملي
-- صمّم المظهر الخارجي للبطل بألوان وظيفية رمادية أو مطفأة (تشبّع أقل من 25%) وبملامح غير بارزة كي يعمل كـ «وعاء فارغ» يتماهى معه اللاعب خلال أول 30–45 دقيقة.
-- امنحه لغة منطقية ظاهرياً في البداية: جُملاً قصيرة تدّعي تحمّل المسؤولية («لا بد أن يُصلح أحدهم هذا العبث») لتكسب ثقة اللاعب قبل بدء التصدّع.
-- ازرع 3 إلى 4 شقوق صغيرة في النصف الأول: تعليق متعالٍ عابر، انزعاج غير مبرّر عند مدح زميل أنجح، أو تجاهل قلق شخص أضعف في الغرفة.
-- اربط التحوّل النفسي بتغيّر نبرة أهداف المهام (Objective Text)؛ تبدأ مهنية محايدة ثم تنزلق تدريجياً إلى أوامر دفاعية تبريرية تكشف فقدان البطل لاتصاله بالواقع.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطل له ندبة درامية تحت عينه، يبتسم ابتسامة جانبية أمام المرآة في الدقيقة الخامسة ويهمس: «الجميع أغبياء وسأريهم مَن القائد الحقيقي»، فيفهم اللاعب الحيلة فوراً ويفقد أي تورّط عاطفي.
-- **حيّ ✅ (ذائقة بشرية):** مساعد طيار ببدلة عمل عادية يواسي زميلته بفتور مصطنع ثم يقاطعها قائلاً: «أنا من يدير السفينة الآن، ركّزي في عملك»، فتصدق حماسته أولاً، ثم تعود بعد الكشف لتشعر بالغثيان من أنك أومأت له برأسك.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Mouthwashing*، يظهر Jimmy بملامح عادية وباهتة مقارنة بكاريزما القبطان Curly، مما يسمح للاعب بالاندماج معه بوصفه الرجل العملي المحاصر بالكارثة، قبل أن يكشف الزمن المكسور نرجسيته وهروبه الجبان من عواقب أفعاله. وتقول Johanna Kasurinen في [محاضرتها «Unseen and Unsaid»](https://www.youtube.com/watch?v=ftU11EgP3yo) إنها أرادت أن يبدو أولاً بديلاً باهتاً للاعب ورجلاً عادياً، بينما يُهيَّأ اللاعب للارتياب في Curly (وللاستزادة: [مقابلة MinnMax](https://www.youtube.com/watch?v=bSK8kWoAlD0)).
-- في *Firewatch*، يرتدي Henry مظهر رجل أربعيني لطيف وساخر بقميص صياد بسيط، غير أن خياراته الأولى في اللاسلكي تُسرّب تدريجياً جُبناً بشرياً مألوفاً خلف خفة دمه وهروبه من مرض زوجته ([Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal)).
-
-### 5. تطبيقها في الإنتاج
-لا تهدر ميزانية على «وجه شرير خفي» أو تحوّلات بصرية مبكرة؛ صمّم نموذج البطل (أو ذراعيه في المنظور الأول) بأبسط خامات زيّ العمل نفسه لباقي الطاقم، واجعل الكشف يعمل عبر نظام الحالات في السكربت: في Godot أو `Yarn Spinner` اربط متغيّراً واحداً `delusion_tier` (من 0 إلى 3) يغيّر بهدوء صياغة أوصاف الفحص (Inspect Strings) وملاحظات الواجهة عندما ينظر البطل لنفس الغرض في فصول مختلفة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا جعلت البطل مقززاً أو قاسياً بوضوح منذ الدقائق العشر الأولى، فسينفصل اللاعب عنه ويرفض المضي قدماً بدلاً من التورّط معه. وتخرب الخدعة أيضاً إذا انكشفت كـ «انفصام شخصية سحري» مفاجئ دون جذور متسقة في أنانية يومية يسهل تصديقها.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو قرأ لاعب جديد أول 30 دقيقة فقط، هل سيتعاطف مع البطل تلقائياً ويظنه الشخص الأكثر عقلانية في الغرفة؟
-> **شرط الرفض:** إذا استطاع مختبِر خارجي تخمين أن البطل هو الجاني من تصميم وجهه أو جُمله الافتتاحية المريبة، فالقناع مكشوف والعمل ميت ويجب تبسيطه وتهدئته فوراً.
-
----
+# Narrative mystery: characters
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Hide the culprit inside an ordinary worker](#01-hide-the-culprit-inside-an-ordinary-worker) | You are designing an unreliable protagonist who starts out likable or familiar and is later exposed as a coward. |
+| 02 | [Give both partners something to run from](#02-give-both-partners-something-to-run-from) | You are building an adult two-person chemistry held together by avoidance. |
+| 03 | [Make the captor afraid of being alone](#03-make-the-captor-afraid-of-being-alone) | You are writing a jailer or main antagonist whose departure should make the player sad. |
+| 04 | [Start with someone behind on the rent](#04-start-with-someone-behind-on-the-rent) | You are setting up a protagonist who touches ordinary players' worries, with no save-the-world plot. |
+| 05 | [Make the mood readable from the silhouette](#05-make-the-mood-readable-from-the-silhouette) | You are designing 2D or simplified characters without realistic facial animation. |
+| 06 | [Let the silent hero's body do the talking](#06-let-the-silent-heros-body-do-the-talking) | You are directing a silent or faceless protagonist who depends entirely on movement and posture. |
+| 07 | [Keep the anchor character off screen](#07-keep-the-anchor-character-off-screen) | You want to save modeling budget by building a central companion through voice or radio alone. |
+| 08 | [Send the player back to the silent witness](#08-send-the-player-back-to-the-silent-witness) | You are using a victim or silent witness to increase the weight of guilt. |
+| 09 | [Put the backstory in a still portrait](#09-put-the-backstory-in-a-still-portrait) | You are building a narrative game that relies on static 2D face art. |
+| 10 | [Direct body language for the distant camera](#10-direct-body-language-for-the-distant-camera) | You are staging dialogue with a far camera where characters take up little of the screen. |
+| 11 | [Break each crew member at their weakest point](#11-break-each-crew-member-at-their-weakest-point) | You are writing a small crew trapped on a ship, a station, or an island. |
+| 12 | [Let one antagonist wear every mask](#12-let-one-antagonist-wear-every-mask) | You are turning a single antagonist into several roles through a tense piece of theater. |
+| 13 | [Give the long-dead petty jokes and habits](#13-give-the-long-dead-petty-jokes-and-habits) | You are writing dead characters or extinct civilizations through logs and ruins. |
+| 14 | [Split the hero's dilemma between two friends](#14-split-the-heros-dilemma-between-two-friends) | You are designing a circle of friends that reflects the protagonist's options and conflicting fears. |
+| 15 | [Let the townspeople wear down one visit at a time](#15-let-the-townspeople-wear-down-one-visit-at-a-time) | You are filling a town or harbor with ordinary residents who are quietly losing their minds. |
+| 16 | [Trap sarcastic companions inside the player's tools](#16-trap-sarcastic-companions-inside-the-players-tools) | You are breaking a lone player's isolation with companions who live in tools or cards. |
+| 17 | [Make the boat something the player protects](#17-make-the-boat-something-the-player-protects) | You are turning a vehicle or the protagonist's body into something the player cares for. |
+| 18 | [Give the culprit a small, selfish motive](#18-give-the-culprit-a-small-selfish-motive) | You are testing a culprit's motive so it does not fall into caricature. |
+| 19 | [Understand the character without excusing the harm](#19-understand-the-character-without-excusing-the-harm) | You are writing hurtful human mistakes that need both understanding and accountability. |
+| 20 | [Let side characters leave without the player](#20-let-side-characters-leave-without-the-player) | You are stopping NPCs from becoming statues that wait for the player's orders. |
+| 21 | [Hand the game to an opposite antagonist](#21-hand-the-game-to-an-opposite-antagonist) | You are switching antagonists between chapters to renew the game's artistic and intellectual energy. |
+| 22 | [Leave part of the past unexplained](#22-leave-part-of-the-past-unexplained) | You are editing character backgrounds and cutting clinical explanations. |
+| 23 | [Write teenagers who wound and then defend](#23-write-teenagers-who-wound-and-then-defend) | You are writing a group of teenagers or young adults who should sound their age, without idealizing them. |
+| 24 | [Separate the cast by outline in the dark](#24-separate-the-cast-by-outline-in-the-dark) | You are reviewing the character lineup for darkness and distance. |
+| 25 | [Wear down the body and the room together](#25-wear-down-the-body-and-the-room-together) | You are tying a psychological change to gradual visible changes in body and place. |
+| 26 | [Build a whole person in five minutes](#26-build-a-whole-person-in-five-minutes) | You are designing passing characters or short chapters that need an immediate emotional mark. |
+| 27 | [Expose hypocrisy in a three-second slip](#27-expose-hypocrisy-in-a-three-second-slip) | You are showing a character's ugly side through a passing detail instead of a confession speech. |
+| 28 | [Let absent parents show in the house](#28-let-absent-parents-show-in-the-house) | The parents' generation should be present as an architectural and psychological trace, without therapy lectures. |
+| 29 | [Repeat a small ritual before the disaster](#29-repeat-a-small-ritual-before-the-disaster) | You are building a warm bond before a catastrophe or story shock. |
+| 30 | [Make the flawed character share the player's habits](#30-make-the-flawed-character-share-the-players-habits) | You are writing an ending that turns back on the player's expectations and gaming habits. |
+
+## 01. Hide the culprit inside an ordinary worker
+
+**Use when:** you are designing an unreliable protagonist who starts out likable or familiar and is later exposed as a coward.
+
+### 1. Human core
+Players trust whoever they control, as long as that person looks normal, wears a faded uniform, and sounds like the only practical one in the room. Finding out after three hours that you have been living in the culprit's head and nodding at his excuses hurts more than any stranger in the corner.
+
+### 2. In practice
+- Dress the protagonist in gray or muted work colors (saturation under 25%) and give him unremarkable features, so the player can settle into him for the first 30 to 45 minutes.
+- Open with language that sounds responsible: short sentences that claim the burden ("Somebody has to fix this mess"). Earn the trust before you crack it.
+- Plant 3 to 4 small cracks in the first half: a passing condescending remark, irritation when a more successful colleague is praised, a weaker person's worry ignored.
+- Let the objective text carry the slide. It starts neutral, then drifts into defensive, self-justifying orders that show him losing contact with reality.
+
+### 3. Dead vs alive
+- **Dead:** a hero with a dramatic scar under one eye smirks at the mirror in minute five: "They're all fools. I'll show them who the real captain is." The player has the twist and stops caring.
+- **Alive:** a co-pilot in standard overalls pats a crewmate's shoulder a little too stiffly, then cuts her off: "I'm running the ship now. Just focus on your work." The first time, it sounds like leadership. After the reveal, the player feels sick for having agreed.
+
+### 4. In real games
+- In *Mouthwashing*, Jimmy looks plain and washed out next to the charismatic captain, Curly, so the player accepts him as the practical man stuck in a disaster until the broken timeline exposes his narcissism and his flight from what he did. In [her talk "Unseen and Unsaid"](https://www.youtube.com/watch?v=ftU11EgP3yo), Johanna Kasurinen says she wanted him to read at first as a bland player stand-in and an ordinary man, while the player is primed to suspect Curly. The [MinnMax interview](https://www.youtube.com/watch?v=bSK8kWoAlD0) has more.
+- In *Firewatch*, Henry is a kind, sarcastic man in his forties in a plain shirt. His early radio choices slowly leak a familiar cowardice behind the jokes: he ran from his wife's illness ([Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal)).
+
+### 5. In production
+Spend nothing on a secretly evil face or early visual transformations. Build his model (or his first-person arms) from the same simple uniform materials as the rest of the crew. Run the reveal through script state: in Godot or `Yarn Spinner`, one variable, `delusion_tier` (0 to 3), quietly rewrites the inspect strings and interface notes when he looks at the same object in different chapters.
+
+### 6. Limits
+If he is plainly cruel or repulsive in the first ten minutes, the player detaches and never becomes complicit. The trick also collapses if it becomes a sudden split personality with no roots in everyday selfishness.
+
+### 7. Taste test
+> **Ask:** After only the first 30 minutes, does a new player side with him by default and think he is the most reasonable person in the room?
+>
+> **Reject if:** an outside tester can guess he is the culprit from his face or his suspicious opening lines. Simplify him and calm him down.
+
+## 02. Give both partners something to run from
+
+**Use when:** you are building an adult two-person chemistry held together by avoidance.
+
+### 1. Human core
+Two people who support each other with perfect maturity are dull company in a mystery. Two people hiding from their lives in the same remote place are not. The jokes work because the warmth is real, and they sit uneasily because each is using the other to put off going home.
+
+### 2. In practice
+- Give each of them a different real-world wound from before the game starts (a sick partner, a professional failure, the loss of a parent). Both chose an isolated job or trip to get away from it.
+- Write 70% of their early dialogue as smart jokes, daily observations, and light compliments that build real affection. The other 30% is awkward questions they both hop over with a quick joke.
+- Enforce an invisible line. Whenever the talk nears a promise to meet, or any real commitment after the job ends, one of them changes the subject to the mystery outside.
+- Make the mystery itself a shared escape. Both inflate the danger because it is easier than going home.
+
+### 3. Dead vs alive
+- **Dead:** in the second scene she says, "I think we're both running from our past traumas, and we should help each other heal." It sounds like a therapy session, and the tension is gone.
+- **Alive:** the two of them have spent the morning giving the mountains rude names and calling themselves the Investigation Unit. / "So why'd you take this job?" / "Great dental plan. Hey, is that smoke, off to the east?"
+
+### 4. In real games
+- In *Firewatch*, Henry and Delilah click because both have fled painful obligations for isolated lookout towers. The player expects the warmth to end in a new romance, then finds that the friendship could only exist because it had no real consequences. [Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) notes that Henry came to the job after his wife developed dementia.
+- In *Night in the Woods*, Mae and her friend Gregg share a love of smashing light tubes and reckless outings. The fun holds off the admission that they are scared of poverty, illness, and adult life ([Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods)).
+
+### 5. In production
+In the dialogue tree, give every deep conversation one sarcastic, defensive option and one partly honest option. Count the dodges in a simple `deflection_count`. You do not need a relationship engine. It is enough for the companion to recall the evasive answers or silences in the last chapter and say, in one short sentence, that the two of them were playing a comfortable part together.
+
+### 6. Limits
+If avoidance turns into mutual cruelty or bitter sarcasm in the first hour, the player will hate the companion and want the radio off. The warm moments must be good enough that the player secretly hopes it works out, knowing how fragile it is.
+
+### 7. Taste test
+> **Ask:** Does the player smile at their jokes and, at the same time, notice that they keep dodging any talk of their real lives?
+>
+> **Reject if:** either one explains the flaw in psychological terms ("I have a fear of commitment"), or the relationship is flat and has no warmth. Rewrite it with indirection and jokes.
+
+## 03. Make the captor afraid of being alone
 
-## 02. الهروب العاطفي كعيب مأساوي مشترك يجمع البطل برفيقه (Mutual Avoidant Escapism as Shared Flaw)
-
-### 1. الجوهر البشري
-الشخصيات المثالية التي «تدعم بعضها بنضج صحي» تبدو مملة ومصطنعة في قصص الغموض، بينما تُشعل الكيمياء الحقيقية شرارتها عندما يلتقي هاربان من حياتهما في مكان معزول. اللاعب يقع في حب مزاحهما وخفّة روحهما لأن الدفء بينهما حقيقي، لكنه يشعر في عمق بطنه بغصّة غير مريحة: كلاهما يستعمل الآخر كمخدّر لطيف يؤجّل به مواجهة الواقع المؤلم خارج السياج.
-
-### 2. التنفيذ العملي
-- أسّس جرحاً واقعياً مختلفاً لكل طرف قبل بدء اللعبة (مرض شريك، فشل مهني، خسارة أبوية)، ثم اجعل كلاهما يختار وظيفة أو رحلة معزولة للهروب منه.
-- اكتب 70% من حواراتهما الأولى كمزاح ذكي وملاحظات يومية ومجاملات خفيفة تبني مودة حقيقية، و30% فقط كـ «أسئلة محرجة» يقفز الطرفان فوقها بنكتة سريعة.
-- طبّق قاعدة «الحدّ غير المرئي»: كلما اقترب الحوار من الوعد بلقاء فعلي أو التزام حقيقي بعد نهاية المهمة، دع أحد الطرفين يغيّر الموضوع فوراً نحو اللغز الخارجي.
-- استخدم اللغز نفسه كوسيلة هروب مشتركة؛ كلاهما يبالغ في تضخيم خطر الغموض لأنه أسهل من العودة إلى المنزل.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** رفيقة تشرح في المشهد الثاني مباشرة: «أعتقد أننا نهرب من صدماتنا الماضية ويجب أن نساعد بعضنا على الشفاء»، بنبرة جلسة علاج نفسي تقتل التوتر والصدق.
-- **حيّ ✅ (ذائقة بشرية):** رفيقان يضحكان وهما يخترعان أسماء ساخرة للجبال ويسمّيان نفسيهما «فريق التحقيق»، لكن حين يسأله الرفيق عن سبب وجوده هنا، يجيب: «التأمين الصحي هنا ممتاز... على فكرة، هل رأيت الدخان شرقاً؟».
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Firewatch*، تشتعل العلاقة بين Henry وDelilah لأن كليهما هارب من التزامات مؤلمة إلى أبراج مراقبة معزولة؛ وحين يظن اللاعب أن هذه الكيمياء الدافئة ستنتهي ببداية رومانسية جديدة، تنهار الأوهام أمام حقيقة أن صداقتهما وُلدت أصلاً لأنها بلا تبعات واقعية. ويذكر [Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) أن Henry جاء إلى هذه الوظيفة بعد إصابة زوجته بالخرف.
-- في *Night in the Woods*، تشترك Mae وصديقها Gregg في هوس تكسير المصابيح والمغامرات المتهورة كدرع مرح يؤجّل اعترافهما بالذعر من الفقر والمرض والانتقال لحياة الكبار ([Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods)).
-
-### 5. تطبيقها في الإنتاج
-في شجرة الحوار، صمّم لكل محادثة عميقة خياراً «دفاعياً ساخراً» وخياراً «صريحاً جزئياً»، وتتبع عبر عدّاد بسيط (`deflection_count`) عدد مرات التهرّب. لا تحتاج لمحرك علاقات معقّد: يكفي أن تتذكّر الرفيقة في الفصل الأخير إجابات البطل المتهرّبة أو صمته لتعكس له في جملة واحدة قصيرة أنهما كانا يمثّلان دوراً مريحاً معاً.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا انقلب الهروب العاطفي إلى قسوة متبادلة أو سخرية مريرة منذ الساعة الأولى، سيكره اللاعب الرفيق ويتمنى إغلاق اللاسلكي. يجب أن تكون اللحظات الدافئة حقيقية ومبهجة بما يكفي ليتمنى اللاعب سراً أن تنجح العلاقة رغم معرفته بهشاشتها.
+**Use when:** you are writing a jailer or main antagonist whose departure should make the player sad.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يبتسم اللاعب لمزاحهما معاً وفي الوقت ذاته يلاحظ أنهما يتهربان باستمرار من الحديث عن حياتهما الحقيقية؟
-> **شرط الرفض:** إذا شرحت إحدى الشخصيتين عيبها الهروبي بمصطلحات نفسية صريحة («أنا عندي خوف من الالتزام»)، أو بدت العلاقة مملة بلا دفء إنساني، فالمشهد ميت ويجب إعادة كتابته بالتورية والمزاح.
+### 1. Human core
+A monster who wants to eat your soul is forgotten at the credits. A frightening captor who keeps you only because he cannot bear for the session to end, and to sit alone in the dark, stays with people. Every trap he sets becomes one more attempt to stretch the time you have together, so dread and pity arrive at once.
 
----
+### 2. In practice
+- Give the antagonist a craft he visibly cares for inside the world: carving masks, setting stage lights, writing riddles, arranging a game table.
+- Break the scary image with three small gestures of odd care: he warmly congratulates a clever move, gets flustered when you ignore his staging, or waives a harsh rule because the scene will look better.
+- Keep his lethal tools (punishments and traps) separate from his motive (terror of being switched off, of silence, of losing his audience).
+- In the final chapter, strip away his power and his set piece by piece while he clings to his small rituals to the last moment.
 
-## 03. الخصم المهووس بالسيطرة الإبداعية والوحدة بدل الشرّ المطلق (Tragic Control-Freak Antagonist Driven by Loneliness)
+### 3. Dead vs alive
+- **Dead:** a dark entity with a deep echo: "Foolish mortal, your suffering shall feed my eternal darkness!" It laughs at intervals and reacts to nothing the player does.
+- **Alive:** beaten, the jailer fumbles off his wooden mask and starts putting out the candles one at a time. "Doesn't matter who won, really. One more round? No scoring. Just until it all goes."
 
-### 1. الجوهر البشري
-الوحش الذي يريد تدمير العالم أو أكل روحك يُنسى فور ظهور شاشة النهاية، أما السجّان المرعب الذي يحتجزك فقط لأنه لا يطيق أن تنتهي الجلسة ويبقى وحيداً في الظلام فيكسر قلبك. عندما تبني خصم الغموض على هوس مَرَضي بالأجواء وسرد القصص والخوف من الفراغ، يتحوّل كل فخّ ينصبه لك إلى محاولة يائسة لتمديد وقتكما معاً، فيشعر اللاعب بمزيج نادر من الرهبة والشفقة.
+### 4. In real games
+- In *Inscryption*, `Leshy` begins as the frightening thing in the cabin who photographs losers and locks their souls in cards. His theatrical care for mood, his praise for drama, and his honest grief when the world is wiped at the end make him one of the most painful antagonists in indie games ([Inscryption: Winning Isn't Everything](https://uppercutcrit.com/inscryption-winning-isnt-everything/)).
+- In *Oxenfree*, the ghosts of the sunken submarine act out of panic, refusal of nothingness, and a desperate wish to borrow the teenagers' bodies and return to living time. [Oxenfree Narrative Design](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation) presents the game as an interactive ghost story steered by how the player contributes to its conversation.
 
-### 2. التنفيذ العملي
-- امنح الخصم «هواية حرفية» يعتني بها بشغف ملموس داخل عالم اللعبة: نحت أقنعة، ضبط إضاءة مسرحية، كتابة ألغاز، أو تنسيق طاولة لعب.
-- اكسر صورته المخيفة بثلاث لفتات صغيرة من «الاهتمام الغريب»: يهنئك بحرارة على حركة ذكية، يرتبك إذا تجاهلت تفاصيله المسرحية، أو يتنازل عن قاعدة قاسية لمجرد أن المشهد «سيبدو أجمل».
-- افصل بين **أدواته القاتلة** (آليات العقاب والفخاخ) وبين **دافعه الداخلي** (رعبه من الإطفاء أو الصمت أو فقدان الجمهور).
-- في الفصل الختامي، جرّده تدريجياً من سلطته وديكوره مع بقاء تمسّكه الحزين بطقوسه الصغيرة حتى اللحظة الأخيرة.
+### 5. In production
+Show the antagonist in a tight, limited frame: two lit eyes in the dark plus two hands working the table, or a radio voice that meddles with the rules. Put the saved time into 25 to 35 reactive barks in which he comments on the player's exact decisions. The sense that he watches you with personal interest builds the later sympathy without a single flashback.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** كيان مظلم يتحدث بصوت صدى عميق: «أيتها الفانية الحمقاء، عذابك سيغذّي ظلامي الأبدي!» بينما يطلق ضحكات شريرة متقطعة بلا أي تفاعل مع ما يفعله اللاعب.
-- **حيّ ✅ (ذائقة بشرية):** سجّان يخلع قناعه الخشبي بارتباك حين تتفوّق عليه، يطفئ الشموع ببطء ويقول بهدوء خجول: «لا بأس إن انتصرنا أم خسرنا... هل نلعب جولة أخيرة بلا عدّادات، فقط قبل أن يختفي كل شيء؟».
+### 6. Limits
+Do not reveal his loneliness before the player has felt real danger from him. If he begs for sympathy in chapter one he loses his menace, and tension turns into bored pity. Terror first, then the crack, then the grief.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Inscryption*، يبدأ `Leshy` كوحش كوخ مخيف يلتقط صور الخاسرين ويحبس أرواحهم في بطاقات، لكن طريقته المسرحية في إدارة الجو وإشادته بالدراما وحزنه الصادق حين يُمسح العالم في النهاية تحوّله إلى أحد أكثر الخصوم إيلاماً وتعقيداً في الألعاب المستقلة ([Inscryption: Winning Isn't Everything](https://uppercutcrit.com/inscryption-winning-isnt-everything/)).
-- وفي *Oxenfree*، لا يتحرّك أشباح الغواصة الغارقة بدافع الشر المجاني، بل من ذعر وجودي خانق ورفض للعدم ورغبة يائسة في استعارة أجساد المراهقين للعودة إلى الزمن الحيّ. وتقدّم [Oxenfree Narrative Design](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation) اللعبة بوصفها قصة أشباح تفاعلية تشكّل مساهمة اللاعب في حديثها مسارها.
+### 7. Taste test
+> **Ask:** When the player is about to defeat him or bring down his world, do they hesitate for one second before the last button press, out of guilt?
+>
+> **Reject if:** the player is as pleased to be rid of him as with any ordinary boss and feels no sting at the farewell. Plant his obsession and fragility in what he does.
 
-### 5. تطبيقها في الإنتاج
-وفّر جهدك الإنتاجي عبر إظهار الخصم في إطار محدود ومكثّف (عينان مضيئتان في الظلام + يدان متفاعلتان فوق الطاولة، أو صوت مذياع يتدخل في القواعد)، وخصّص وقت الكتابة لـ 25–35 رداً تفاعلياً (Reactive Barks) يعلّق فيها الخصم على قرارات اللاعب الدقيقة؛ هذا الإحساس بأنه «يشاهدك باهتمام شخصي» هو ما يبني التعاطف لاحقاً دون مشهد فلاشباك واحد.
+## 04. Start with someone behind on the rent
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-لا تفضح وحدته أو بؤسه مبكراً قبل أن يشعر اللاعب بالخطر الحقيقي منه؛ إذا استجدى التعاطف منذ الفصل الأول فسيفقد هيبته ورعبه، ويتحوّل التوتر النفسي إلى شفقة باردة مملّة. الرعب أولاً، ثم التصدّع، ثم الفجيعة.
+**Use when:** you are setting up a protagonist who touches ordinary players' worries, with no save-the-world plot.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند هزيمة الخصم أو الإطاحة بعالمه، هل يتردّد اللاعب ثانيةً واحدة قبل الضغط على الزر الأخير لشعوره بالذنب تجاهه؟
-> **شرط الرفض:** إذا فرح اللاعب بتخلّصه منه كأي زعيم ألعاب تقليدي ولم يشعر بأي وخزة حزن أو تعاطف عند وداعه، فالخصم مسطّح وميت ويجب زرع هوسه الإنساني وهشاشته داخل أفعاله.
+### 1. Human core
+Most players wake up thinking about rent, a job that wears out their body, or the vague feeling that their friends are growing up while they stand still. Put a tired, ordinary person at the center of a strange mystery and the cosmic fear becomes an extension of that daily one.
 
----
+### 2. In practice
+- Write the character sheet from 3 concrete, down-to-earth crises (growing debt, dropping out, a breakup, a body failing without care). Ban heroic titles, rare gifts, and secret military pasts.
+- Use the first 15 minutes to show a shaky routine: sleeping late, checking messages and not answering them, a cheap meal, repetitive physical work to cover today's bill.
+- Keep their in-game abilities fragile and ordinary: they run out of breath fast, get awkward with strangers, or depend on dice luck and basic work tools.
+- Tie the big mystery of the town or station to the same wound. An economically dying town mirrors a person who sees no future for themselves.
 
-## 04. البطل اليومي المكسور والتائه بلا نداء بطولي (The Aimless, Stagnating Everyday Protagonist)
+### 3. Dead vs alive
+- **Dead:** a 22-year-old waitress who happens to be a legendary detective's daughter, was born able to see ghosts, and strikes a confident superhero pose at the first crime scene.
+- **Alive:** a young woman who left college for a reason she cannot explain to her mother. She sleeps until noon and wanders her collapsing town to put off the question "So what's your plan?" She trips over the dark thing while looking for anything to fill the afternoon.
 
-### 1. الجوهر البشري
-اللاعب العام على Steam لا يصحو صباحاً وهو يفكر في نبوءات الملوك، بل يصحو وهو قلق من الإيجار، أو متعب من وظيفة تستنزف جسده، أو عالق في شعور غامض بأن أصدقاءه ينضجون بينما هو يقف في مكانه. حين تضع بطلاً عادياً منهكاً في قلب لغز غريب، يصبح الخوف الميتافيزيقي امتداداً لقلقه الحقيقي اليومي، فيشعر أن اللعبة تتحدث عنه شخصياً لا عن شخصية خيالية بعيدة.
+### 4. In real games
+- In *Night in the Woods*, Mae Borowski, 20, drops out of college and comes home to a dying coal town. Her fear of emptiness and of her friends changing is what makes the later cosmic creep hurt and convince ([Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods)).
+- In *Citizen Sleeper*, you are a runaway synthetic worker whose body is programmed to decay fast, looking for a living and a stable condition on a capitalist space station. Every science fiction puzzle is rooted in gig work and daily survival ([How Citizen Sleeper Was Inspired by Gig Work](https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work)).
+- In *Firewatch*, middle-aged Henry takes a quiet seasonal job because he cannot bear the collapse of his wife's memory, with no appetite for adventure ([Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal)).
 
-### 2. التنفيذ العملي
-- اكتب بطاقة تعريف البطل من 3 أزمات أرضية ملموسة (دين متراكم، فصل من الدراسة، انهيار علاقة، أو جسد يتلف بلا رعاية) وامنع تماماً أي لقب بطولي أو «موهبة نادرة» أو ماضٍ عسكري سري.
-- اجعل الدقائق الـ 15 الأولى تُظهر روتينه المألوف المرتبك: نوم متأخر، تفحّص رسائل يتجاهل الردّ عليها، وجبة رخيصة، أو جهد جسدي متكرر لدفع فاتورة اليوم.
-- صمّم مهاراته داخل اللعب لتكون **هشّة وعادية**: يلهث سريعاً، يرتبك أمام الغرباء، أو يعتمد على حظ النرد وأدوات عمل بدائية بدل قدرات خارقة.
-- اربط اللغز الأكبر في البلدة أو المحطة بجرحه المعيشي نفسه (مثلاً: البلدة المحتضرة اقتصادياً تعكس شعوره بأنه بلا مستقبل).
+### 5. In production
+Put the fragility into assets and data. Give them a small, repeating wardrobe (an old jacket, worn shoes) and inspect lines that drift to trivial things: cheap food, torn job ads, piled-up laundry. In your state systems, let small daily resources (energy, money, time) press on story decisions so the player handles the weight of getting by.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطلة عمرها 22 عاماً تعمل نادلة لكنها «بالمصادفة» ابنة محقق أسطوري وتمتلك قدرة روحية فطرية على رؤية الأشباح، وتقف بوقفة بطل خارق واثق فور ظهور أول جريمة.
-- **حيّ ✅ (ذائقة بشرية):** شابة تركت الجامعة دون سبب واضح تستطيع شرحه لأمها، تنام حتى الظهيرة، تتسكّع في شوارع بلدتها المنهارة لتؤجّل سؤال «ماذا ستفعلين بحياتك؟»، فتتعثر باللغز المظلم صدفةً وهي تبحث فقط عن شيء يكسر فراغها.
+### 6. Limits
+Ordinary and broken does not mean passive. Two hours of complaining without curiosity, stubbornness, or a friend to protect will tire the player out. Give them a spark (stubbornness, dry humor, a suspicious curiosity) that opens the locked door even when they are exhausted.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Night in the Woods*، تعود Mae Borowski بعمر العشرين بعد انسحابها من الجامعة إلى بلدة فحم محتضرة؛ قلقها من الفراغ وتبدّل أصدقائها هو ما يجعل الزحف الكوني لاحقاً موجعاً ومقنعاً ([Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods)).
-- في *Citizen Sleeper*، تبدأ بوصفك عاملاً اصطناعياً هارباً بجسد مبرمج للتلف السريع يبحث عن لقمة العيش وتثبيت حالته في محطة فضائية رأسمالية، مما يجذّر كل لغز علمي خيالي في قلق العمل المؤقت والنجاة اليومية ([How Citizen Sleeper Was Inspired by Gig Work](https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work)).
-- وفي *Firewatch*، يهرب Henry في منتصف العمر إلى وظيفة موسمية صامتة لا رغبةً في المغامرة بل عجزاً عن تحمّل انهيار ذاكرة زوجته ([Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal)).
+### 7. Taste test
+> **Ask:** Can the player picture this person beside them on a bus or in a grocery store before the mystery starts?
+>
+> **Reject if:** the character needs a "chosen one" or "former intelligence training" to justify being in the story. Strip out every heroic privilege.
 
-### 5. تطبيقها في الإنتاج
-ترجم هشاشة البطل مباشرة في أصوله الفنية وبياناته: امنحه خزانة ملابس بسيطة متكررة (سترة قديمة، حذاء متآكل)، وحوارات فحص بيئي تشتت انتباهه نحو تفاصيل تافهة (طعام رخيص، إعلانات وظائف ممزقة، غسيل متراكم). في أنظمة الحالة، اجعل الموارد اليومية الصغيرة (الطاقة، المال، الوقت) تضغط على قراراته السردية بحيث يشعر اللاعب بثقل العيش اليومي في يده.
+## 05. Make the mood readable from the silhouette
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-«العادي والمكسور» لا يعني «السلبي الخامل بلا رغبة»؛ إذا قضى البطل ساعتين في التذمر دون فضول أو عناد أو رغبة في حماية صديق، فسيتعب اللاعب من صحبته. امنحه شرارة عناد أو فكاهة ساخرة أو فضولاً مريباً يدفعه لفتح الباب المغلق رغم إرهاقه.
+**Use when:** you are designing 2D or simplified characters without realistic facial animation.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمكن للاعب أن يتخيل هذا البطل جالساً بجانبه في حافلة عامة أو متجر بقالة قبل أن تبدأ أحداث الغموض؟
-> **شرط الرفض:** إذا كان البطل يحتاج إلى «مختار النبوءة» أو «تدريب استخباراتي سابق» لتبرير وجوده في القصة، فالتصميم مصطنع وميت ويجب تجريده من كل الامتيازات البطولية.
+### 1. Human core
+A small studio that chases AAA facial capture usually lands in the uncanny valley, and the emotion freezes. Deliberate cartoon proportions and a slouching silhouette give the mental state in one glance. The player reads sarcasm, boredom, or terror from a bent shoulder and a wide pupil before the first line of dialogue.
 
----
+### 2. In practice
+- Run the black silhouette test at 6% of screen height. Fill the protagonist with solid black on white. If you cannot tell age and general mood at once (slack, tense, rigid, fragile), rework the proportions.
+- Choose the head-to-body ratio as a psychological statement. A large head (`1:2.5` to `1:3`) makes eyes and confusion readable from a distant camera. A long thin torso with low shoulders reads as exhaustion and withdrawal.
+- Make 5 to 7 sharply different body and eye states (normal pupil, terrified wide pupil, sarcastic half-closed lids, tense raised shoulders, a slump of despair) in place of 40 faint in-between moves nobody notices.
+- Keep the character's flat colors at least 25% apart in value from the background, so the set does not swallow the body language.
 
-## 05. الظل التعبيري والنسب الكرتونية القارئة للمزاج بلمحة (Expressive Cartoon Silhouettes & Mood-Driven Proportions)
+### 3. Dead vs alive
+- **Dead:** a semi-realistic figure at `1:7` in a barely adjusted T-pose, standing straight through every conversation while the text swings between panic and laughter.
+- **Alive:** a short figure with rounded shoulders and a baggy jacket. When embarrassed, the neck shrinks 10% and the pupils drop to the floor. When terrified, the white eyes widen and the tail or arms freeze, readable from across the room.
 
-### 1. الجوهر البشري
-في ألعاب الميزانية المستقلة، محاولة منافسة استوديوهات AAA بملامح واقعية والتقاط حركة للوجه تقود غالباً إلى «الوادي الغريب» (Uncanny Valley) وتُجمّد العاطفة. على العكس، النسب الكرتونية المدروسة والظلّ الصريح المتكاسل يختصران الحالة النفسية في لمحة عين واحدة، فيقرأ اللاعب السخرية والتململ والرعب من انحناءة الكتف واتساع الحدقة قبل أن يقرأ السطر الأول من الحوار.
+### 4. In real games
+- In *Night in the Woods*, simple cartoon proportions, clear silhouettes, and deliberate leaning poses replace complex facial animation for Mae and her friends. Laziness, worry, and surprise carry across a wide screen. For the game's design philosophies, see the coverage of Scott Benson's talk in [GDC18: The Design of Night in the Woods](https://80.lv/articles/gdc18-the-design-of-night-in-the-woods).
+- In *Oxenfree*, the teenagers are tiny against the island, yet thin proportions, Alex's turquoise hair, and loose jackets make every flinch or step back readable without a close-up. [How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation) says the camera was pulled back to fit four or five characters at once.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة «اختبار الظلّ الأسود عند 6% من ارتفاع الشاشة»: املأ شخصية البطل باللون الأسود الكامل فوق خلفية بيضاء؛ إن لم تتعرّف فوراً على عمرها ومزاجها العام (متراخٍ، متوتر، صلب، هشّ)، فأعد نحت النسب.
-- استخدم نسبة الرأس إلى الجسد كبيان نفسي لا كقرار عشوائي: رأس كبير نسبياً (`1:2.5` إلى `1:3`) يعظّم قراءة العيون والارتباك في الكاميرا البعيدة، بينما جذع طويل نحيل مع كتفين منخفضتين ينقل الإرهاق والانعزال.
-- خصّص 5 إلى 7 حالات جسدية/عينية حادة التباين (مثلاً: حدقة طبيعية، حدقة متّسعة مرعوبة، جفون نصف مغلقة ساخرة، كتفان مرفوعتان بتوتر، انحناءة يأس) بدل 40 حركة وسطية باهتة لا يلاحظها أحد.
-- اجعل الألوان المسطّحة للشخصية تتباين بوضوح (فرق قيمة ضوئية لا يقل عن 25%) عن ألوان الخلفية حتى لا تبتلع البيئة لغة الجسد.
+### 5. In production
+In Godot 2D (`Skeleton2D` or `AnimatedSprite2D`), split head, eyes, and arms into small modular layers. Build the 5 to 7 states as a ready library called by simple tags in the text, such as `[pose=slouch]` or `[eyes=wide]`. This saves weeks of hand animation and lets the writer direct the scene while writing it.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية متوسطة الواقعية بنسب `1:7` ووقفة T-pose معدّلة بالكاد، تقف مستقيمة تماماً طوال كل حوار بينما تتغيّر نصوص الحوار بين الهلع والضحك دون أي تغيّر في شكلها العام.
-- **حيّ ✅ (ذائقة بشرية):** شخصية بقامة قصيرة وكتفين مقوّستين وسترة فضفاضة؛ حين تُحرج تنكمش رقبتها 10% وتنقلب حدقتاها نحو الأرض، وحين ترتعب تتسع عيناها البيضاوان مع تجمّد ذيلها أو ذراعيها بوضوح يقرؤه اللاعب عبر الغرفة كلها.
+### 6. Limits
+Rubbery squash and stretch, as in children's films, breaks a psychological thriller during moments of grief. In moments of terror, make movement sharper and more frozen, with less bounce, so the safety of the cartoon itself breaks.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Night in the Woods*، تُغني النسب الكرتونية البسيطة لـ Mae وأصدقائها والظلّ الواضح والميلان المتعمّد في الوقفة عن أي تحريك وجهي معقّد، إذ تنقل كسلها وقلقها ودهشتها عبر الشاشة العريضة بوضوح مذهل. وعن فلسفات تصميم اللعبة راجع تغطية محاضرة Scott Benson في [GDC18: The Design of Night in the Woods](https://80.lv/articles/gdc18-the-design-of-night-in-the-woods).
-- وفي *Oxenfree*، ورغم صغر حجم المراهقين أمام جغرافية الجزيرة الواسعة، فإن النسب النحيلة والشعر التركوازي لـ Alex والسترات الواسعة تجعل كل قفزة توتر أو تراجع جسدي مقروءة فورياً دون الحاجة لصورة قريبة (Close-up)، مع كاميرا يذكر [How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation) أنها أُبعدت لتتّسع لأربع أو خمس شخصيات معاً.
+### 7. Taste test
+> **Ask:** With the sound off and the text box hidden, can a player tell within two seconds who is flustered and who is angry from silhouette and stance alone?
+>
+> **Reject if:** every character shares the same upright stance and relies on exclamation marks or icons overhead to explain a feeling. Resculpt the poses and proportions.
 
-### 5. تطبيقها في الإنتاج
-في Godot (`2D Skeleton2D` أو `AnimatedSprite2D`)، افصل الرأس والعيون والذراعين كطبقات معيارية صغيرة مع مكتبة من 6–8 تعابير جاهزة تُستدعى بوسوم بسيطة داخل النص (مثل `[pose=slouch]` أو `[eyes=wide]`). هذه البنية توفّر أسابيع من التحريك اليدوي وتمنح الكاتب نفسه قدرة إخراج المشهد أثناء الكتابة.
+## 06. Let the silent hero's body do the talking
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المبالغة الكرتونية المطاطية (Squash & Stretch كأفلام الأطفال) تكسر هيبة الإثارة النفسية إذا استُعملت أثناء لحظات الفجيعة؛ اجعل الحركات في لحظات الرعب أكثر تجمّداً وحدةً وأقل ارتداداً، كي يشعر اللاعب أن أمان الكرتون نفسه قد انكسر.
+**Use when:** you are directing a silent or faceless protagonist who depends entirely on movement and posture.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أوقفت الصوت وأخفيت صندوق النص في مشهد حواري، هل يفهم اللاعب خلال ثانيتين أي شخصية مرتبكة وأيها غاضبة من شكل ظلّها ووقفتها فقط؟
-> **شرط الرفض:** إذا بدت جميع الشخصيات بنفس الوقفة المستقيمة الموحّدة واعتمدت بالكامل على علامات التعجب أو أيقونات فوق الرأس لتفسير شعورها، فالتصميم ميت ويجب إعادة نحت الوقفات والنسب.
+### 1. Human core
+A silent protagonist is still written, in weight, bones, and breath. With no eyes to read and no lines to hear, the player watches the tilt of the head, the stumble of the knees, and how fast the body turns toward danger. Those involuntary reactions earn more sympathy than an inner voice explaining the fear.
 
----
+### 2. In practice
+- Add anticipatory procedural look-at. Head and torso turn 15° to 35° on their own toward the nearest danger, suspicious movement, or searchlight, two steps before the player reaches it.
+- Tie weight to the mood of the place. In safety the step is loose and rhythmic. Near guards or bodies the center of gravity drops 8 to 12%, the stride narrows, and a hand touches the nearest wall for support.
+- Add deliberate human errors: a light stumble over an unexpected ledge, a one-second held breath after a hard landing, shoulders jerking at a bark or a loud metallic sound.
+- Make letting go of the stick part of the performance. After a 5-second run the hero does not snap to idle. He bends slightly and catches his breath for two seconds with a faint inhale.
 
-## 06. البطل الصامت بلا ملامح الذي تتكلم فيزياء جسده عنه (Faceless Protagonist Communicated Purely Through Reactive Physics)
+### 3. Dead vs alive
+- **Dead:** the hero slides along like a physics capsule at constant speed, turns 180 degrees in one frame, and stands to attention while a monster passes one meter away.
+- **Alive:** a faceless boy whose shoulder pulls back when headlights sweep near. He raises a hand against sudden light. His legs shake when he has to drag a corpse or join a silent crowd of workers.
 
-### 1. الجوهر البشري
-الصمت في ألعاب الغموض ليس غياباً للكتابة؛ إنه نقلٌ للكتابة من الحبال الصوتية إلى الجاذبية والعظام والتنفس. عندما لا يملك البطل عينين ولا جملة حوار واحدة، يراقب اللاعب لا شعورياً ميلان رأسه وتعثّر ركبتيه وسرعة التفاته نحو الخطر؛ هذه الاستجابات الفيزيائية اللاإرادية تستدرّ تعاطفاً غريزياً أعمق بكثير من أي صوت داخلي يشرح خوفه.
+### 4. In real games
+- In *Inside*, the boy in the red shirt never speaks and has no readable face. His body tells the story: hesitation before a jump, a neck that keeps turning toward the chasing dogs, a trembling retreat from surveillance ([GDC Narrative Review on INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf)).
+- *Dredge* does it without a visible human body, through the boat's sharp sway, the hesitating engine, and the shaking searchlight in thick fog. [Crafting Dredge — Unity](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror) says that at night you hear little beyond the creak of the boat and the slap of waves before the monster's musical cue catches you.
 
-### 2. التنفيذ العملي
-- طبّق نظام **الالتفات الاستباقي (Procedural Look-At)**: اجعل رأس البطل وجذعه يلتفتان بزاوية 15°–35° تلقائياً نحو أقرب مصدر خطر أو حركة مريبة أو ضوء كشّاف قبل أن يصل اللاعب إليه بخطوتين.
-- اربط وزن الحركة بالبيئة النفسية: في الأمان تكون الخطوة مرنة وإيقاعية، وعند الاقتراب من حراس أو جثث ينخفض مركز ثقل البطل 8–12%، وتضيق خطوته، وتلامس يده الجدار الأقرب للتماسك.
-- أضف «أخطاء جسدية بشرية» مقصودة: تعثّر خفيف عند القفز فوق عتبة مفاجئة، توقّف تنفس لثانية بعد هبوط قاسٍ، أو ارتداد كتفين عند سماع نباح أو صوت معدني عالٍ.
-- اجعل التوقّف عن الضغط على أزرار الحركة جزءاً من التمثيل: بعد ركض لـ 5 ثوانٍ، لا يتجمّد البطل في وضع الوقوف الفوري، بل ينحني قليلاً ليلتقط أنفاسه لثانيتين مع صوت شهيق خافت.
+### 5. In production
+You do not need thousands of mocap clips. In Godot or Blender, build a light procedural layer (additive IK plus a spring damper on head, chest, and arms). Feed it from a sensing area (`Area3D` / `Area2D`) that picks up the nearest threat (`threat_target`) and its value (`dread_level`, `0.0` to `1.0`), and drive head angle, breathing rate, and shoulder tension from those in real time.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطل صامت منزلق على الأرض ككبسولة فيزيائية بسرعة ثابتة، يدور 180 درجة في إطار واحد دون قصور ذاتي، ويقف باستقامة عسكرية باردة بينما يمرّ وحش مرعب على بُعد متر واحد منه.
-- **حيّ ✅ (ذائقة بشرية):** صبيّ بلا ملامح يتراجع كتفه تلقائياً عند سماع كشاف سيارة، يمدّ يده لحماية وجهه من ضوء فجائي، وتهتز ساقاه ببطء متردّد حين يُجبر على سحب جثة أو دخول حشد صامت من العمال.
+### 6. Limits
+Do not let physical realism slow the controls. If a jump or turn waits on a heavy stumble animation, the game feels broken. Keep input response immediate, and put hesitation and trembling in visual layers on top of the movement, never in a lock on the player's commands.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Inside*، لا ينطق الصبيّ ذو القميص الأحمر كلمةً ولا يملك ملامح وجهية مقروءة، ومع ذلك يحكي جسده الفيزيائي ملحمة رعب كاملة عبر تردّده قبل القفز، والتفات رقبته المستمر نحو الكلاب المطاردة، وانسحابه المرتعش أمام المراقبة الشمولية ([GDC Narrative Review on INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf)).
-- وبمنطق مشابه دون جسد بشري مرئي، تنقل *Dredge* ذعر الصياد الصامت عبر تمايل القارب الحاد وتردّد المحرك وتوجّه الكشّاف المرتجف وسط الضباب الكثيف. وتذكر [Crafting Dredge — Unity](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror) أنك ليلاً لا تكاد تسمع سوى صرير القارب وارتطام الموج قبل أن تباغتك نغمة الوحش.
+### 7. Taste test
+> **Ask:** Walk the hero past a threat without touching any extra button. Do posture and gaze change on their own, so that you sense his fear?
+>
+> **Reject if:** the hero plays the same neutral walk or idle cycle in the safe forest and in front of a lethal threat. Build a contextual physical reaction layer.
 
-### 5. تطبيقها في الإنتاج
-لا تحتاج آلاف لقطات التقاط الحركة (Mocap) لتحقيق هذا الإحساس؛ في Godot أو Blender يمكنك بناء طبقة تحريك إجرائية خفيفة (Additive IK + Spring Damper على الرأس والصدر والذراعين) تتغذّى من منطقة استشعار (`Area3D` / `Area2D`) تلتقط أقرب عنصر خطر (`threat_target`) وقيمته (`dread_level` من `0.0` إلى `1.0`) لتعديل زاوية الرأس وسرعة التنفس وتوتر الكتفين في الزمن الحقيقي.
+## 07. Keep the anchor character off screen
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-احذر من أن تعيق «الواقعية الفيزيائية» استجابة أزرار التحكم؛ إذا تأخّر القفز أو الالتفاف بسبب أنيميشن تعثّر ثقيل فسيشعر اللاعب أن اللعبة مكسورة لا متعاطفة. حافظ على استجابة تحكّم فورية (Input Responsiveness) واجعل التردد والارتجاف في الطبقات البصرية المضافة فوق الحركة لا في حجز أوامر اللاعب.
+**Use when:** you want to save modeling budget by building a central companion through voice or radio alone.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند تمرير البطل بجوار خطر مرعب دون لمس أزرار إضافية، هل يغيّر جسده تلقائياً وضعيته واتجاه نظره بحيث تشعر بخوفه ككائن حيّ؟
-> **شرط الرفض:** إذا استمر البطل في تشغيل دورة المشي أو الوقوف المحايدة نفسها في الغابة الآمنة وأمام التهديد القاتل، فالبطل دمية ميتة ويجب بناء طبقة تفاعل فيزيائي سياقي له.
+### 1. Human core
+When players never see a face, they build one from the tone of voice, the broken laughs, and the sudden silences, and they grow attached to their own version. You save the cost of a second animated lead and gain lasting tension, because nobody can check what the distance hides.
 
----
+### 2. In practice
+- Make the distance a physical part of the world: a far lookout tower whose small light shows on the horizon, a thick wall between two rooms, a channel that works only on high ground.
+- Give them a non-verbal presence on the line: a lighter clicking, a sip of coffee, wind noise, a sigh 0.8 seconds before the answer.
+- Scatter physical evidence that hints at them without revealing them: a handwritten note, a forgotten cup, a caricature they drew of you, things left behind before they went.
+- Carry anger or suspicion through a late reply (3 to 5 seconds of awkward silence on the line) instead of dramatic shouting.
 
-## 07. الشخصية المحورية غير المرئية التي تُبنى بالصوت والخيال فقط (The Off-Screen Voice-Only Anchor Character)
+### 3. Dead vs alive
+- **Dead:** the standard radio guide, reading objectives in a smooth broadcast voice and naming the button to press, with no opinions, moods, or life outside serving you.
+- **Alive:** a supervisor in a distant tower interrupts your walk to mock your shirt through her binoculars, then goes quiet because she has spotted a stranger in your sector. At the end you stand in her empty tower with a pencil sketch and never see her for a second.
 
-### 1. الجوهر البشري
-الخيال البشري يملأ الفراغ البصري بجمال وتفاصيل لا يقدر عليها أي محرك رسومي؛ وحين تتعلق بشخصية لم ترَ وجهها قط، تصبح صورتها في ذهنك خليطاً حميماً من نبرة صوتها وضحكاتها المتقطعة وصمتها المفاجئ. في ألعاب الغموض المستقلة، هذه الخدعة مزدوجة العبقرية: إنها توفر تكلفة نمذجة وتحريك بطل ثانٍ كامل، وفي الوقت نفسه تولّد توتراً نفسياً دائماً لأنك لا تستطيع قطّ التأكد مما تخفيه خلف المسافة.
+### 4. In real games
+- In *Firewatch*, Delilah is the emotional center of the whole game and only ever a voice on the radio. The player imagines her face and decides how far to trust her. According to the [Firewatch GDC Talk](https://www.youtube.com/watch?v=wj-2vbiyHnI), the actors for Henry and Delilah recorded from their own home studios on one shared call, so each reacted to the other's performance in the moment ([Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal)).
+- In *Inscryption*, most of `Leshy`'s body stays in darkness, with only his glowing eyes and hands showing, which makes him more imposing than a fully lit 3D character. [Inscryption: Winning Isn't Everything](https://uppercutcrit.com/inscryption-winning-isnt-everything/) describes his eyes glowing red when the player exceeds his expectations.
 
-### 2. التنفيذ العملي
-- اجعل المسافة الفيزيائية جزءاً ملموساً من العالم: برج مراقبة بعيد يظهر ضوؤه الصغير في الأفق، جدار سميك يفصل الغرفتين، أو قناة اتصال لا تعمل إلا في نقاط مرتفعة.
-- امنحها «حضوراً غير كلامي» داخل القناة الصوتية: قرقعة قداحة، رشفة قهوة، تشويش هواء، أو تنهيدة قبل الإجابة بـ 0.8 ثانية؛ هذه التفاصيل الصغيرة تُشعر اللاعب أن هناك إنساناً يتنفس على الطرف الآخر لا ملفاً صوتياً مسجّلاً.
-- ازرع أدلة مادية متفرقة تلمّح إليها دون كشفها: ملاحظة بخط يدها، كوب منسي، رسم كاريكاتوري رسمته لك، أو أشياء تركتها خلفها قبل رحيلها.
-- اسمح للغضب أو الشك أن يمرّ عبر **تأخير الردّ** (3–5 ثوانٍ من الصمت المحرج على الخط) بدلاً من الصراخ الدرامي.
+### 5. In production
+Play the voice through a contextual system that never freezes the player. In Godot, use a dedicated audio bus with an `AudioEffectHighPassFilter` at `300Hz`, an `AudioEffectLowPassFilter` at `3200Hz`, and a dynamic static layer that grows as the player moves away or enters a cave. Follow the rule from the *Firewatch* GDC talk: every radio line needs a no-reply path (timeout fallback), so the character grumbles or worries naturally when ignored.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** صوت «المرشد الإذاعي» التقليدي الذي يقرأ أهداف المهمة بنبرة إذاعية ناعمة ويشرح لك أين تضغط الزر التالي دون رأي شخصي أو تقلّب مزاج أو حياة مستقلة خارج خدمتك.
-- **حيّ ✅ (ذائقة بشرية):** مشرفة في برج بعيد تقاطعك وسط مشيك لتسخر من قميصك بالمنظار، ثم تصمت فجأة حين تلمح شخصاً مجهولاً في منطقتك، وتتركك في النهاية أمام برجها الفارغ وملاحظة مرسومة بقلم رصاص دون أن تراها ولو لثانية.
+### 6. Limits
+Do not reward the player in the last scene by showing the character as a modestly animated 3D model. It wrecks the image they spent six hours building. The device also fails when the character talks so much that there is no quiet to take in the place.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Firewatch*، تتحوّل Delilah إلى القلب العاطفي للعبة كاملة دون أن يراها اللاعب أبداً؛ فحضورها كلّه صوت في اللاسلكي يترك لخيال اللاعب أن يرسم ملامحها وموثوقيتها. وفي [Firewatch GDC Talk](https://www.youtube.com/watch?v=wj-2vbiyHnI) أن ممثّلَي هنري وديليلا سجّلا، كلٌّ في استوديو بيته، على مكالمة واحدة، فيردّ كلٌّ منهما على أداء الآخر لحظتها ([Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal)).
-- وفي *Inscryption*، يظل معظم جسد `Leshy` غارقاً في العتمة ولا يبرز منه سوى عينيه المضيئتين ويديه، ما يضخّم رهبته ويمنحه سطوة خيالية لا تضاهيها شخصية ثلاثية الأبعاد مضاءة بالكامل. ويصف [Inscryption: Winning Isn't Everything](https://uppercutcrit.com/inscryption-winning-isnt-everything/) كيف تتوهّج عيناه بالأحمر حين يتجاوز اللاعب توقّعاته.
+### 7. Taste test
+> **Ask:** After an hour of play, does the player raise the radio unprompted, to hear what this person says about some ordinary object?
+>
+> **Reject if:** the player wishes for a mute button because the character only dictates dull instructions. That is a tutorial NPC.
 
-### 5. تطبيقها في الإنتاج
-أدر الصوت عبر نظام سياقي لا يجمّد حركة اللاعب: استخدم حافلة صوتية مخصّصة (Audio Bus) في Godot بفلتر تمرير نطاقي (`BandPassFilter` بين `300Hz` و`3200Hz`) مع طبقة تشويش ديناميكي يزداد كلما ابتعد اللاعب أو دخل كهفاً. وتذكّر القاعدة الذهبية من GDC *Firewatch*: صمّم مسار «عدم الردّ» (Timeout Fallback) في كل جملة لاسلكية لتعلّق الشخصية بتذمّر أو قلق طبيعي إذا تجاهلها اللاعب.
+## 08. Send the player back to the silent witness
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يموت سحر الشخصية غير المرئية فوراً إذا كافأت اللاعب في المشهد الأخير بظهورها كنموذج ثلاثي الأبعاد متواضع التحريك؛ الواقع الرسومي المحدود سيهدم الصورة الساحرة التي بناها خيال اللاعب طوال ست ساعات. كما تخرب التجربة إذا أصبحت الشخصية ثرثارة لا تترك للاعب لحظات صمت يتأمل فيها المكان.
+**Use when:** you are using a victim or silent witness to increase the weight of guilt.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد ساعة من اللعب، هل يبادر اللاعب برفع الجهاز ليتحدث مع هذه الشخصية من تلقاء نفسه فقط ليرى ردّ فعلها على غرض عادي وجده؟
-> **شرط الرفض:** إذا تمنى اللاعب وجود زر «كتم الصوت» لأن الشخصية لا تفعل شيئاً سوى إملاء التعليمات المملّة، فالشخصية ميتة كـ NPC إرشادي وليست شريكاً نفسياً.
+### 1. Human core
+No judge is harsher than someone who knows exactly what you did, looks straight at you, and cannot speak or move to stop you. With that person in the play space, every lie the protagonist tells and every care task is hard to sit through. The player is hiding from one look.
 
----
+### 2. In practice
+- Place the witness somewhere central that the protagonist must return to regularly (a medical bay, a living room, a bed in the middle of the house), so avoidance is impossible.
+- Remove normal means of expression and leave one primitive channel: a single eye that slowly tracks the protagonist, broken breathing, or fingers that tremble when the culprit comes near.
+- Attach a repeated task that looks like care (giving medicine, straightening a blanket, reading a report) and make it harsher and more painful as the chapters go on.
+- Let other characters project onto the silence. The culprit justifies himself too much and too nervously. Another victim cries at the bedside, asking for protection the witness can no longer give.
 
-## 08. الشاهد العاجز الصامت كمرآة أخلاقية خانقة للبطل (The Maimed Mute Witness as Silent Moral Mirror)
+### 3. Dead vs alive
+- **Dead:** a wounded figure in a bed as a bloody static prop. It never turns, its condition never changes, and the player deals with it in a single cutscene.
+- **Alive:** a burned captain in bandages with one wide, unblinking eye. Every day the player has to force painkillers down his throat by hand while the protagonist chats to him in a flattering, lying voice. The routine becomes the longest thirty seconds in the game.
 
-### 1. الجوهر البشري
-ليس هناك قاضٍ أقسى من إنسان يعرف جريمتك كاملة، وينظر في عينيك مباشرة، ولا يملك القدرة على النطق أو الحركة لمنعك. وجود شاهد مشلول أو محروم من الكلام داخل مساحة اللعب يحوّل كل كذبة يقولها البطل وكل مهمة «روتين عناية» إلى طقس سادي خانق؛ فاللاعب لا يختبئ من وحش، بل يختبئ من نظرة واحدة صامتة تفضح زيفه في كل مرة يدخل الغرفة.
+### 4. In real games
+- In *Mouthwashing*, the mutilated, paralyzed captain Curly was among the game's first images. Johanna Kasurinen says in the [MinnMax interview](https://www.youtube.com/watch?v=bSK8kWoAlD0) that she wanted a sight that makes you ask at once what happened to him. His open eye and his inability to speak turn each of Jimmy's rounds in the medical bay into a trial that exposes Curly's past complicity and Jimmy's present narcissism. Her first drawing of him is shown in [the talk by Mouthwashing's writer, Johanna Kasurinen ("Unseen and Unsaid")](https://www.youtube.com/watch?v=ftU11EgP3yo).
+- In *Inside*, the crowd of will-less workers acts as silent witnesses. Their mechanical obedience to the boy's movements makes the player face what an independent body is worth ([GDC Narrative Review on INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf)).
 
-### 2. التنفيذ العملي
-- ضع الشاهد في موقع مركزي يضطر البطل للعودة إليه بانتظام (عيادة طبية، غرفة جلوس، سرير في قلب المنزل) بحيث يصبح تجنّبه مستحيلاً.
-- جرّده من وسائل التعبير التقليدية وأبقِ له قناة تواصل بدائية واحدة فقط: عين واحدة تلاحق حركة البطل ببطء، تنفّس متقطّع، أو ارتعاش أصابع عند اقتراب الجاني.
-- اربط به مهمة ميكانيكية متكررة يراها اللاعب «عناية» في الظاهر (إعطاء دواء، تعديل غطاء، قراءة تقرير) لكن تنفيذها يزداد قسوة وإيلاماً مع تقدّم الفصول.
-- دع الشخصيات الأخرى تُسقط مشاعرها المتناقضة فوق صمته: الجاني يتحدث إليه بتبرير عصبي مفرط، والضحية الأخرى تبكي عنده طلباً لحماية لم يعد يقدر عليها.
+### 5. In production
+This character is cheap for what it returns: a simple static model, one bone for tracking the pupil (`look_at(player_camera)`), and a breathing loop that speeds up when the player comes within two meters. Light the bed with a cold, direct local lamp so the bandages and the eye stand out in the dark room.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية جريحة ممدّدة في سرير كمجرد ديكور دموي ثابت (Static Prop) لا يلتفت نحو اللاعب ولا تتغيّر حالته ولا يضطر اللاعب للتعامل معه سوى في مشهد سينمائي واحد.
-- **حيّ ✅ (ذائقة بشرية):** قبطان محترق ملفوف بالضمادات بعين واحدة واسعة لا ترمش، يضطر البطل كل يوم لإجباره بيده على بلع مسكّنات الألم بينما يحدّثه بنبرة متملّقة كاذبة، فتتحوّل المهمة الروتينية إلى أطول ثلاثين ثانية من الذنب الصامت.
+### 6. Limits
+With physical disgust as the only purpose and no history with the protagonist, this is torture porn. Show this person healthy, alive, and talking in a flashback or earlier scene, so the player can measure what the silence cost.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Mouthwashing*، كان القبطان Curly المشوّه والمشلول من أولى صور اللعبة: تقول Johanna Kasurinen في [مقابلة MinnMax](https://www.youtube.com/watch?v=bSK8kWoAlD0) إنها أرادت منظراً يدفعك فوراً إلى السؤال عمّا جرى له. وعينه المفتوحة العاجزة عن الكلام تحوّل كل جولة لـ Jimmy في العيادة الطبية إلى محاكمة نفسية مرعبة تعرّي تواطؤ Curly السابق ونرجسية Jimmy الحالية (وأوّل رسمة رسمتها له معروضة في [محاضرة كاتبة Mouthwashing، Johanna Kasurinen («Unseen and Unsaid»)](https://www.youtube.com/watch?v=ftU11EgP3yo)).
-- وفي *Inside*، يؤدي حشد العمال الفاقدين للإرادة دور الشهود الصامتين الذين يتبعون حركات الصبيّ بطاعة آلية تفرض على اللاعب إدراكاً مؤلماً لقيمة الجسد المستقل ([GDC Narrative Review on INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf)).
+### 7. Taste test
+> **Ask:** Does the player feel real reluctance before opening the door to this room, even with no horror music?
+>
+> **Reject if:** the player walks past the witness as if they were furniture, or feels surface disgust with no guilt or moral question. Tie the witness to warm past scenes and repeated close interaction.
 
-### 5. تطبيقها في الإنتاج
-من الناحية التقنية، هذه الشخصية منخفضة التكلفة وعالية العائد العاطفي: لا تحتاج سوى نموذج ثابت بسيط مع عظمة واحدة لتتبّع بؤبؤ العين (`look_at(player_camera)`) وصوت تنفّس دوري يتسارع حين يقترب اللاعب لمسافة أقل من مترين. اجعل الإضاءة الموضعية فوق السرير باردة ومباشرة لتبرز الضمادات والعينين وسط عتمة الغرفة.
+## 09. Put the backstory in a still portrait
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يتحوّل الشاهد العاجز إلى «عنف مجاني مقزّز» (Torture Porn) إذا كان الغرض منه استدرار الاشمئزاز الجسدي فقط دون تاريخ إنساني يربطه بالبطل. يجب أن يرى اللاعب هذا الشاهد حياً سليماً ومتكلّماً في فلاشباك أو مشهد سابق كي يشعر بحجم الكارثة الأخلاقية في صمته الحالي.
+**Use when:** you are building a narrative game that relies on static 2D face art.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يشعر اللاعب بضيق حقيقي في صدره قبل فتح باب الغرفة التي يرقد فيها هذا الشاهد، حتى بدون وجود أي موسيقى رعب؟
-> **شرط الرفض:** إذا مرّ اللاعب أمام الشاهد الجريح بلا مبالاة وكأنه أثاث خلفي، أو شعر بالاشمئزاز السطحي دون ذنب أو تساؤل أخلاقي، فالتنفيذ ميت ويجب ربط الشاهد بمشاهد ماضية دافئة وتفاعل حميمي متكرر.
+### 1. Human core
+A still drawing gives the eye time. The player studies the dark circles, the matching scars, the slight bend at the corner of the mouth, and projects each line of text onto them, the way we read a graphic novel. It can stay in memory longer than a talking 3D face with a million polygons.
 
----
+### 2. In practice
+- Give every character a clear human mark in the face and shoulders: repeated work scars, sea salt, one sunken, asymmetrical eye, a visible medical wire, or a tired gaze that points 5° away from the camera.
+- Stop at 2 to 4 radical expressions per main character (tired neutral, wary, broken, guarded smile), with no exaggerated face swap on every sentence.
+- Separate the portrait from a busy background with a tight frame and a set color contrast. A cold rim light lifts the shoulders off the dark and gives the figure sculptural weight.
+- For mystery characters, plant a hidden oddity that the eye takes three seconds to find: a strange reflection in the pupil, unexplained dirt on a collar, features that are uneasily familiar.
 
-## 09. البورتريهات الثابتة المشحونة بالهشاشة والغرابة الخفية (Haunting Static Portraits Doing Heavy Emotional Lifting)
+### 3. Dead vs alive
+- **Dead:** near-identical AI portraits with fashion-model faces, skin without pores or traces of work, and random pink and blue neon that turns the old sailor into a polished anime lead.
+- **Alive:** a food vendor on a space station whose skin is marked with symmetrical scars from the ports of an old bone suit. The eyes are warm and tired, the wide shoulders slightly bent. You know his working history before he says a word.
 
-### 1. الجوهر البشري
-بورتريه مرسوم بعناية فائقة لا يتحرك فيه حرف واحد قد يعلق في ذاكرة اللاعب عشر سنوات أكثر من وجه ثلاثي الأبعاد ناطق بمليون مضلّع. السرّ أن الرسم الثابت يترك عين اللاعب تتأمل الهالات الداكنة، والندوب المتناظرة، والانحناءة الخفيفة في زاوية الفم، فيسقط عليها انفعالات النص لحظةً بلحظة كما نفعل حين نقرأ رواية مصوّرة عظيمة.
+### 4. In real games
+- For *Citizen Sleeper*, comic artist Guillaume Singelin drew static portraits with heavy lines and a tired humanity (starting with Emphis and the bone-suit scars, then Lem and his daughter Mina). They stand in for voice acting and 3D models. In the [Gareth Damian Martin Interview](https://www.pointnthink.fr/en/interview-gareth-damian-martin-2/), Martin says the character's scene is written first, and only then is Singelin asked to draw them.
+- In *Dredge*, islanders painted with sharp brushstrokes and sunken eyes fill each short dock conversation with suspicion ([Crafting Dredge — Unity](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror)).
 
-### 2. التنفيذ العملي
-- ارسم كل شخصية بـ **«بصمة بصرية إنسانية»** واضحة في الوجه والكتفين (ندوب عمل متكررة، آثار ملح بحر، عين غائرة غير متماثلة، سلك طبي بارز، أو نظرة مرهقة تميل 5° بعيداً عن الكاميرا).
-- اكتفِ بـ 2 إلى 4 حالات تعبيرية جذرية فقط لكل شخصية رئيسية (محايد مرهق، متوجّس، مكسور، مبتسم بتحفظ) بدلاً من تبديل تعابير كرتونية مبالغ فيها مع كل جملة.
-- اعزل البورتريه عن خلفية مزدحمة باستخدام إطار ضيق وتباين لوني محدد: ضوء حافّي بارد (Rim Light) يفصل الكتفين عن الظلام ويمنح الشخصية ثقلاً نحتياً.
-- ازرع «غرابة خفية» تتأخر العين في اكتشافها لثلاث ثوانٍ في شخصيات الغموض: انعكاس غريب في البؤبؤ، اتساخ غير مبرّر على الياقة، أو ملامح مألوفة على نحو مقلق.
+### 5. In production
+Add whisper-level life for almost no cost. In Godot, use a light displacement shader (3 to 5 pixels of micro-parallax following the mouse) or a breathing cycle on the shoulder layer (1.5 pixels over 4 seconds), with a soft `0.18s Crossfade` when the character's state changes. Keep one drawing resolution and one light direction across all portraits so the cast looks like it comes from one world.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بورتريهات متماثلة بالذكاء الاصطناعي بوجوه ناعمة مشرقة كعارضي أزياء، بشرة بلا مسام أو أثر عمل، وإضاءة نيون وردية وزرقاء عشوائية تجعل البحّار العجوز يبدو كبطل أنمي مصقول.
-- **حيّ ✅ (ذائقة بشرية):** بائع طعام في محطة فضائية تغطي جلده ندوب متناظرة من فتحات «بدلة العظم» القديمة، عيناه دافئتان ومتعبتان، وكتفاه عريضتان منحنيتان قليلاً؛ بلمحة واحدة تفهم تاريخه العمالي كاملاً قبل أن ينطق بحرف.
+### 6. Limits
+If every portrait is equally sad, sunken, and seen from the same angle, the player cannot tell the kind, exhausted one from the one losing their mind. Vary the angles (three-quarter, profile, straight on) and the warmth or coldness between characters.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Citizen Sleeper*، صمّم فنان القصص المصورة Guillaume Singelin بورتريهات ثابتة ذات خطوط ثقيلة وإنسانية مرهقة (بدءاً بشخصية Emphis وندوب بدلة العظم، وLem وابنته Mina)، فأغنت عن الدبلجة الصوتية والنماذج ثلاثية الأبعاد وخلقت ألفة أدبية خانقة وسط محطة رأسمالية باردة. ويقول Martin في [Gareth Damian Martin Interview](https://www.pointnthink.fr/en/interview-gareth-damian-martin-2/) إنه يكتب مشهد الشخصية أولاً ثم يطلب من Singelin رسمها.
-- وفي *Dredge*، تمنح البورتريهات المرسومة بضربات فرشاة حادة وأعين غائرة لسكان الجزر حضوراً شبحياً مريباً يجعل كل محادثة قصيرة في الميناء مشبعة بالارتياب الكوني ([Crafting Dredge — Unity](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror)).
+### 7. Taste test
+> **Ask:** Shown the portrait alone, can someone who has not played guess the character's job and the kind of exhaustion they have been through, without reading a name?
+>
+> **Reject if:** the faces are clean and pretty with no past, or drawing style and light angle differ from one character to the next. Unify them and deepen the marks their environment left.
 
-### 5. تطبيقها في الإنتاج
-أضف حياةً همسية للبورتريه الثابت بتكلفة شبه صفرية: في Godot استخدم مظلّل إزاحة خفيفة (Micro-Parallax بـ 3–5 بكسل حسب حركة الفأرة) أو دورة تنفّس لطبقة الكتفين بمقدار 1.5 بكسل خلال 4 ثوانٍ، مع انتقال تلاشي ناعم (`0.18s Crossfade`) عند تغيّر حالة الشخصية. وحافظ على دقة رسم موحّدة واتجاه إضاءة واحد عبر جميع بورتريهات اللعبة حتى يبدو الطاقم كله من عالم واحد.
+## 10. Direct body language for the distant camera
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت جميع بورتريهاتك حزينة وغائرة بنفس القدر وبنفس الزاوية، فستصاب اللعبة بالرتابة الكئيبة ويفقد اللاعب القدرة على التمييز بين «المرهِق الطيب» و«المصاب بالجنون». نوع زوايا النظر (ثلاثة أرباع، جانبية، مواجهة مباشرة) ونوع الدفء مقابل البرودة بين الشخصيات.
+**Use when:** you are staging dialogue with a far camera where characters take up little of the screen.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا عرضت البورتريه وحده على شخص لم يلعب اللعبة، هل يستطيع تخمين مهنة الشخصية ونوع التعب الذي مرت به دون قراءة اسمها؟
-> **شرط الرفض:** إذا بدت البورتريهات كوجوه «نظيفة وجميلة بلا ماضٍ» أو اختلفت أساليب الرسم وزوايا الضوء بين شخصية وأخرى، فالبورتريهات ميتة ويجب إعادة توحيدها وتعميق أثر البيئة عليها.
+### 1. Human core
+Developers of 2.5D and side-scrolling games often neglect character detail because it looks too small to notice. Yet people read social tension from thirty meters away. A small step back, hands shoved in pockets, or a teenager with their back to everyone shows the conflict without a close-up.
 
----
+### 2. In practice
+- Give every cast member a unique signature idle and two micro-fidgets at irregular intervals (every 4 to 9 seconds): the worrier rubs their neck, the cynic lights a cigarette or cracks their knuckles, the tense one shifts weight from foot to foot.
+- Treat the space between characters (proxemics) as a dramatic scale. Comfortable friends stand `0.8–1.2` body units apart. Someone angry or suspicious moves off to `2.5+` units or turns 120° away from the speaker.
+- Fire body language commands mid-sentence, not at the end. When someone is insulted or surprised, their stance should break `0.15–0.25` seconds after the hurtful word appears.
+- Separate walk cycles: quick, hesitant steps for the tense one, a wide, heavy walk for the burdened one, a slack, unbalanced walk for the teenager who does not care.
 
-## 10. الحركات الدقيقة والوقفة التعبيرية عند بعد الكاميرا (Micro-Fidgets & Staging Posture at Zoomed-Out Scale)
+### 3. Dead vs alive
+- **Dead:** four teenagers in a line at exactly equal distances, swaying to the same copied breathing loop in sync. Nobody takes a step during a five-minute argument.
+- **Alive:** an argument on a dark beach. The nervous friend paces with both hands up, the angry girl turns her back and faces the sea, and when the voices rise the stepbrother takes an awkward half step toward the heroine.
 
-### 1. الجوهر البشري
-في ألعاب الاستكشاف ذات الكاميرا البعيدة (2.5D أو التمرير الجانبي)، يغفل كثير من المطورين عن الشخصيات ظناً أن اللاعب «لا يرى تفاصيلها الصغيرة». الحقيقة عكس ذلك تماماً: العين البشرية خبيرة فطرية في قراءة التوتر الاجتماعي من مسافة ثلاثين متراً؛ خطوة تراجع صغيرة، يدان محشورتان في الجيب، أو وقوف مراهق بظهره للجميع تفضح الصراع النفسي في الغرفة بأبلغ من أي تقريب سينمائي.
+### 4. In real games
+- In *Oxenfree*, Night School Studio uses the far camera well: fidgets, hand positions, and shifting placement keep the walking conversations alive without close shots. According to [How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation), the camera was pulled back so the scene could hold several characters in the absence of cutscenes.
+- In *Night in the Woods*, small movement commands (widening eyes, a bending torso, a sudden turn, a nod) sit directly inside the `Yarn Spinner` script lines, so the small characters respond to each comma, joke, and awkward pause ([How Night in the Woods Uses Yarn Spinner](https://secretlab.games/blog/2017/11/14/how-night-in-the-woods-uses-yarn-spinner)).
 
-### 2. التنفيذ العملي
-- خصّص لكل شخصية في الطاقم **وقفة انتظار فريدة (Signature Idle)** وحركتين صغيرتين (Micro-Fidgets) تتكرران بفواصل غير منتظمة (كل 4 إلى 9 ثوانٍ): قلق يمسح رقبته، ساخر يشعل سيجارة أو يطقطق أصابعه، متوتر يبدّل ثقله بين قدميه.
-- عالج **المسافة بين الشخصيات (Proxemics)** كمقياس درامي: الأصدقاء المرتاحون يقفون على بُعد `0.8–1.2` وحدة جسد، أما الغاضب أو المرتاب فينفصل بمسافة `2.5+` وحدة أو يلتفت بزاوية 120° بعيداً عن المتكلم.
-- اربط أوامر لغة الجسد بمنتصف الجُمل لا نهايتها؛ حين تتلقى شخصية إهانة أو مفاجأة، يجب أن تهتز وقفتها بعد `0.15–0.25` ثانية من ظهور الكلمة الجارحة.
-- ميّز **إيقاع المشي (Walk Cycle)** بين الأفراد: خطوات سريعة مترددة للمتوتر، مشية ثقيلة واسعة للمثقل بالهموم، ومشية متراخية غير متوازنة للمراهق اللامبالي.
+### 5. In production
+Add a small stage director layer to your dialogue tool. In `Yarn Spinner` or a Godot dialogue array, let the writer put light commands in the text, such as `<<stance Nona away>>`, `<<fidget Ren pace>>`, and `<<offset_step Jonas +0.4>>`. Add a random time offset (`random_phase`, between `0.0` and `3.0` seconds) to the idle cycles so two characters never move in sync like robots.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** أربعة مراهقين يقفون على خط واحد بمسافات متساوية تماماً، يتمايلون جميعاً بنفس حلقة التنفس المنسوخة في وقت متزامن، ولا يتحرك أحدهم خطوة واحدة بينما يتشاجرون كلامياً لخمس دقائق.
-- **حيّ ✅ (ذائقة بشرية):** أثناء جدال متوتر على شاطئ مظلم، يذرع صديق متوتر الأرض جيئةً وذهاباً بيدين مرتفعتين، بينما تلتف الفتاة الغاضبة بظهرها نحو البحر، ويقترب الأخ غير الشقيق نصف خطوة مرتبكة نحو البطلة عندما ترتفع الأصوات.
+### 6. Limits
+Constant gesturing makes characters look like jittery string puppets and pulls the eye off the dialogue. Quiet stillness for 80% of the time is what makes a small sudden gesture in the other 20% land like a slap.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Oxenfree*، تستغل Night School Studio الكاميرا البعيدة بذكاء عبر حركات التململ ووضع الأيدي وتغيّر تموضع المراهقين أثناء المشي والكلام، مما يمنح المحادثات الفضفاضة نبضاً مسرحياً حقيقياً حتى دون لقطات قريبة. أما سبب إبعاد الكاميرا، بحسب [How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation)، فهو اتساع المشهد لعدة شخصيات في غياب المشاهد السينمائية.
-- وفي *Night in the Woods*، تُدمج أوامر الحركات الدقيقة (اتساع العين، انحناء الجذع، الالتفات المفاجئ، الإيماء) مباشرة داخل أسطر سكربت `Yarn Spinner` فتتنفس الشخصيات الصغيرة مع كل فاصلة ونكتة وتوقف محرج ([How Night in the Woods Uses Yarn Spinner](https://secretlab.games/blog/2017/11/14/how-night-in-the-woods-uses-yarn-spinner)).
+### 7. Taste test
+> **Ask:** Take a silent screenshot of a group scene from the farthest camera distance in your game. Can you tell who sides with whom, and who is cut off from the group, from stance and spacing alone?
+>
+> **Reject if:** the characters stand in geometrically equal spacing and breathe in identical mechanical sync. Break the symmetry and embed stance commands in the dialogue.
 
-### 5. تطبيقها في الإنتاج
-أضف طبقة «مخرج مسرحي صغير» إلى أداة الحوار الخاصة بك: في `Yarn Spinner` أو مصفوفة حوارات Godot، اسمح للكاتب بكتابة أوامر خفيفة داخل النص مثل `<<stance Nona away>>` أو `<<fidget Ren pace>>` و`<<offset_step Jonas +0.4>>`. واحرص على إضافة إزاحة زمنية عشوائية (`random_phase` بين `0.0` و`3.0` ثوانٍ) على دورات الوقوف كي لا تتزامن حركات شخصيتين أبداً كالروبوتات.
+## 11. Break each crew member at their weakest point
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الإفراط في تحريك الأذرع والإيماءات طوال الوقت يجعل الشخصيات تبدو عصبية ومهرّجة كدمى الخيوط ويشوّش عين اللاعب عن قراءة الحوار. الثبات الهادئ 80% من الوقت هو الذي يجعل لفتةً صغيرة مفاجئة في الـ 20% المتبقية تضرب كالصفعة.
+**Use when:** you are writing a small crew trapped on a ship, a station, or an island.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا صوّرت لقطة شاشة صامتة لمشهد جماعي من أبعد مسافة كاميرا في لعبتك، هل تستطيع تمييز من ينحاز لمن ومن المنعزل عن المجموعة من الوقفة والمسافات فقط؟
-> **شرط الرفض:** إذا بدت الشخصيات مصفوفة بمسافات هندسية متساوية وتتنفس بتزامن آلي متطابق، فالإخراج الحركي ميت ويجب كسر التماثل وإدخال أوامر وقفة مدمجة بالحوار.
+### 1. Human core
+Players arrive at a trapped-crew story with a map borrowed from science fiction films: the charismatic captain saves everyone, the bitter veteran betrays them, the intern turns out to be the hero. Use those job stereotypes as bait, then let confinement break each person along a private weakness their job title never mentioned.
 
+### 2. In practice
+- Keep the crew small (4 to 6 people at most), each with a clear everyday job: leader, veteran technician, medic, new intern, administrator or assistant.
+- Write a table of job mask versus real fracture. The handsome leader is paralyzed by hesitation and fear of confrontation. The rough, bitter one turns out to be the only person quietly protecting the intern. The naive enthusiast is destroyed by blind trust in others.
+- Choose a tight space (cargo ship, research station, snowed-in lodge) of no more than 6 to 9 connected rooms, so petty work disputes pile up with no exit.
+- Show the hierarchy before the crisis (performance reviews, pay deductions, fear of losing a salary), so the player understands why the weakest employee stays silent when the danger starts.
 
-## 11. تصدّع أدوار طاقم العمل المألوفة تحت ضغط الاحتجاز (Subverted Ensemble Roles Under Claustrophobic Stress)
+### 3. Dead vs alive
+- **Dead:** five stock characters follow the catalog to the end. The leader gives inspiring speeches, the angry old man sides with the monster out of greed, and the nurse only cries.
+- **Alive:** the old mechanic who hates young people slams the table when the narcissistic assistant wants to send the intern on a dangerous job. Later he bitterly admits the harshness was meant to protect the boy from his own ambition. The perfect captain turns out to be a nice man who cannot stop his harmful friend.
 
-### 1. الجوهر البشري
-اللاعب العام يدخل أي لعبة «طاقم محاصر في مكان مغلق» وهو يحمل خريطة توقّعات جاهزة من أفلام الخيال العلمي: القبطان الكاريزمي سينقذ الجميع، المخضرم الساخط سيخونهم، والمتدرب الصغير سيصبح البطل الخفي. المتعة النفسية الساحقة تبدأ حين تستخدم هذه القوالب الوظيفية المألوفة كفخّ، ثم تُظهر كيف يكسر الاحتجاز الخانق كل شخص من أضعف شقوقه الحقيقية لا من دوره المكتوب على بطاقة عمله.
+### 4. In real games
+- The *Tulpar* crew in *Mouthwashing* is five familiar job types, and Wrong Organ overturns each one under a siege of industrial foam. Captain Curly collapses into permissive passivity, nurse Anya shows quiet toughness while everyone fails her, intern Daisuke pays for his optimism, and veteran Swansea hides painful loyalty under sarcasm. In [her talk "Unseen and Unsaid"](https://www.youtube.com/watch?v=ftU11EgP3yo), Kasurinen says she started from familiar molds on purpose (lazy intern, angry mechanic, nervous nurse) and began inverting them at once. More in the [MinnMax interview](https://www.youtube.com/watch?v=bSK8kWoAlD0).
+- In *Oxenfree*, the high school roles (rebel, clown, jealous girl, quiet boy) crack under the time distortions and show how fragile each teenager is ([How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation)).
 
-### 2. التنفيذ العملي
-- صمّم طاقماً صغيراً مكثّفاً (4 إلى 6 أشخاص كحد أقصى) بحيث يمتلك كل فرد دوراً مهنياً واضحاً في الحياة العادية (قائد، تقني مخضرم، مسعف، متدرب جديد، إداري/مساعد).
-- اكتب جدول «القناع الوظيفي مقابل الكسر الحقيقي» لكل فرد: القائد الوسيم يشلّه التردّد والخوف من المواجهة؛ الساخط الخشن يكتشف اللاعب أنه الوحيد الذي يحمي المتدرب بصمت؛ والمتحمس الساذج تقوده ثقته العمياء بالآخرين إلى الهلاك.
-- اختر مساحة حجز ضيقة (سفينة شحن، محطة أبحاث، نُزُل ثلجي) لا تزيد عن 6–9 غرف مترابطة، بحيث تتراكم الاحتكاكات الاجتماعية بلا مخرج وتتحوّل الخلافات المهنية التافهة إلى قنابل موقوتة.
-- أظهر العلاقة المهنية الهرمية (تقييمات الأداء، الخصومات، الخوف من فقدان الراتب) قبل الأزمة حتى يفهم اللاعب لماذا يصمت الموظف الأضعف حين يبدأ الخطر.
+### 5. In production
+Before modeling a room, draw a `5×5` relationship matrix of how each person sees every other, before the accident and 48 hours after it. Use it to write inspect text and dress desks and private rooms. A broken coffee cup or a crossed-out shift schedule shows the fracture for free.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** طاقم من خمس شخصيات نمطية تتصرف حسب الكتالوج حتى النهاية: القائد يلقي خطباً ملهمة، العجوز الغاضب يتآمر مع الوحش بدافع الجشع، والممرضة تلعب دور الضحية الباكية بلا وعي ولا شجاعة.
-- **حيّ ✅ (ذائقة بشرية):** الميكانيكي العجوز الكاره للشباب يضرب الطاولة بغضب حين يطلب المساعد النرجسي إرسال المتدرب لمهمة خطرة، ويكشف في مونولوج مرير لاحق أن قسوته كانت محاولة يائسة لحماية الولد من طموحه الأعمى، بينما ينكشف القبطان «المثالي» كشخص لطيف عاجز عن إيقاف صديقه المؤذي.
+### 6. Limits
+Inverting roles for surprise alone (the nice one is always the villain) becomes a cliché of its own. Each fracture must make sense in hindsight and come from real pressure at work, never from a sudden personality change made to fool the player.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Mouthwashing*، يتكوّن طاقم سفينة *Tulpar* من خمسة أفراد مألوفين وظيفياً، لكن Wrong Organ يقلب كل دور رأساً على عقب تحت حصار الرغوة الصناعية: القبطان Curly ينهار تحت سلبيته المتساهلة، والممرضة Anya تكشف صلابة هادئة وسط الخذلان، والمتدرب Daisuke يدفع ثمن تفاؤله، والمخضرم Swansea يخبئ إخلاصاً مفجعاً تحت سخريته. وتقول Kasurinen في [محاضرتها «Unseen and Unsaid»](https://www.youtube.com/watch?v=ftU11EgP3yo) إنها بدأت بقوالب مألوفة عمداً (متدرّب كسول، ميكانيكي غاضب، ممرّضة متوترة) ثم شرعت فوراً في قلبها (وللاستزادة: [مقابلة MinnMax](https://www.youtube.com/watch?v=bSK8kWoAlD0)).
-- وفي *Oxenfree*، تتصدّع أدوار «شلّة الثانوية» التقليدية (المتمردة، المهرّج، الغيورة، الفتى الهادئ) تحت رعب التشويش الزمني لتظهر هشاشة كل مراهق خلف قناعه المدرسي ([How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation)).
+### 7. Taste test
+> **Ask:** With the job titles covered, does each crew member still have a different, surprising way of breaking or resisting under pressure?
+>
+> **Reject if:** the player can predict everyone's fate and role in the first two minutes because they match horror film clichés.
 
-### 5. تطبيقها في الإنتاج
-قبل نمذجة أي غرفة، ارسم مصفوفة علاقات ثنائية (Relationship Matrix) من `5×5` خلايا تحدّد كيف ينظر كل فرد إلى الآخر «قبل الحادث» و«بعد الحادث بـ 48 ساعة». استخدم هذه المصفوفة لضبط نصوص الفحص وتفاصيل المكاتب والغرف الشخصية؛ فكوب قهوة مكسور أو جدول مناوبات مشطوب ينقل التصدّع الوظيفي بتكلفة صفرية.
+## 12. Let one antagonist wear every mask
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-قلب الأدوار لأجل المفاجأة وحدها («اللطيف هو الشرير دائماً!») سرعان ما يصبح كليشيهاً مملاً ومكشوفاً. يجب أن يكون تصدّع كل شخصية مفهوماً بأثر رجعي ومرتبطاً بضغط وظيفي ونفسي حقيقي لا بتغيير مفاجئ في الشخصية لخداع اللاعب.
+**Use when:** you are turning a single antagonist into several roles through a tense piece of theater.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو غطّيت أسماء الوظائف عن كل عضو في الطاقم، هل يمتلك كل واحد منهم طريقة مختلفة ومفاجئة في الانهيار أو المقاومة تحت الضغط؟
-> **شرط الرفض:** إذا استطاع اللاعب التنبؤ بمصير ودور كل فرد في الطاقم من أول دقيقتين لأنه يطابق كليشيهات أفلام الرعب الجاهزة، فالطاقم ميت ويجب إعادة تفكيك أدواره.
+### 1. Human core
+The antagonist lifts a carved mask in front of you, changes his voice, and becomes the Fisherman or the Prospector, knowing that you know it is still him. The act shows two things at once: he has complete power over this stage, and he is a lonely child obsessed with make-believe who needs you to stay impressed.
 
----
+### 2. In practice
+- Keep one fixed link under every mask (glowing eyes, the same hands, one shoulder silhouette, one ambient sound), so the player never forgets that all the characters are one jailer.
+- Give each mask an instant three-part change lasting 1.5 to 2.5 seconds: a theatrical hand move to raise it, a new voice, sound effect, or lettering style, and one added table prop (pickaxe, fishing hook, trap, lamp).
+- Give each mask a short catchphrase and a way of playing that changes one rule of the encounter. A cosmetic change alone does not count.
+- At peak tension, let him drop the mask for a moment and answer in his real voice, then hurry it back on as if he has remembered he is on stage.
 
-## 12. الأقنعة الخشبية وتقمّص الشخصيات كاستعراض مسرحي مرعب (Swappable Masks as Theatrical Character Shift)
+### 3. Dead vs alive
+- **Dead:** four separate bosses with different names and shapes and no thread between them, or one antagonist who changes the color of his clothes while his speech, the pace, and the rules on the table stay the same.
+- **Alive:** he slips into the shadow and comes back in a wooden mask with a broken jaw, bangs an old hammer on the table, and rants in a gold-crazed prospector's drawl. The same warm, unsettling eyes shine through the cracks in the wood.
 
-### 1. الجوهر البشري
-عندما يضع الخصم قناعاً منحوتاً أمام عينيك ويغيّر صوته فجأة ليتقمّص شخصية «الصياد» أو «المنقّب» وهو يعلم أنك تعلم أنه نفس الشخص خلف الخشب، ينشأ نوع نادر من الرعب السريالي الدافئ. هذا الاستعراض يكشف للعقل البشري حقيقتين في آن واحد: الخصم يملك سلطة مطلقة على المسرح، لكنه في أعماقه طفل وحيد ومهووس باللعب الدرامي يستميت ليُبقيك منبهراً بعرضه.
+### 4. In real games
+- In *Inscryption*, `Leshy` raises carved wooden masks (the Prospector, the Angler, the Trapper/Trader) and plays the bosses himself. A solo studio's budget limit becomes theater that shows his obsession with running role-playing sessions and his need for a captive audience ([Inscryption: Winning Isn't Everything](https://uppercutcrit.com/inscryption-winning-isnt-everything/)).
+- In *What Remains of Edith Finch*, Barbara's story is staged as an old horror comic. That mask separates the cruelty of the real incident from the legend the family passes on ([Why I Loved Edith Finch](https://www.gamedeveloper.com/design/why-i-loved-quot-edith-finch-quot-)).
 
-### 2. التنفيذ العملي
-- احتفظ دائماً بـ **«رابط بصري ثابت»** تحت كل قناع (عينان مضيئتان، يدان متشابهتان، ظلّ كتفين واحد، أو خلفية صوتية واحدة) حتى لا ينسى اللاعب لحظةً أن كل الشخصيات هي وجوه لسجّان واحد.
-- اربط كل قناع بـ **ثلاثية تحوّل فورية** تدوم 1.5–2.5 ثانية: حركة يد مسرحية لرفع القناع، تغيير نبرة/مؤثر صوتي أو خط كتابة مميز، وإضافة غرض طاولة واحد (معول، سنارة، فخّ، مصباح).
-- امنح كل قناع «لازمة كلامية» قصيرة وأسلوب لعب ميكانيكي يغيّر قاعدةً واحدة في المواجهة، لا مجرد شكل تجميلي.
-- في لحظات التوتر القصوى، دع الخصم يُسقط القناع للحظة خاطفة ويردّ بصوته الحقيقي قبل أن يسرع بارتدائه مجدداً كمن تذكّر فجأة أنه على خشبة المسرح.
+### 5. In production
+This is a gift to a solo developer. Instead of sculpting, rigging, and animating 4 full characters in Blender, make one body or silhouette and 3 to 4 low-poly masks (300 to 600 triangles each) attached to the same head bone. Add a set of voice sounds (`AudioStreamRandomizer`, with different pitch and formant takes per mask) and a dedicated interface font for each one.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** أربعة زعماء منفصلين بأسماء وأشكال مختلفة كلياً دون أي خيط يربطهم ببعض، أو خصم واحد يبدّل ألوان ملابسه دون أن يتغير أسلوب كلامه أو إيقاع المشهد أو القواعد فوق الطاولة.
-- **حيّ ✅ (ذائقة بشرية):** خصم يختفي للحظة في الظلّ ثم ينبثق مرتدياً قناعاً خشبياً مكسور الفك، يقرع الطاولة بمطرقة قديمة ويتحدّث بلكنة منقّب ذهب مهووس، بينما تلمع نفس العينين الدافئتين المقلقتين خلف شقوق الخشب.
+### 6. Limits
+If he swaps masks every two minutes he becomes a clown and stops being frightening. Give each mask its own chapter or major encounter, with a visual and audio ritual that prepares its entrance.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Inscryption*، يرفع `Leshy` أقنعة خشبية منحوتة (المنقّب، الصياد، الصائد/التاجر) أمام اللاعب ليؤدي أدوار الزعماء بنفسه، فيتحوّل قيد ميزانية الاستوديو الفردي إلى سحر مسرحي يكشف هوس `Leshy` بإدارة جلسات تقمّص الأدوار وحاجته لجمهور أسير ([Inscryption: Winning Isn't Everything](https://uppercutcrit.com/inscryption-winning-isnt-everything/)).
-- وفي *What Remains of Edith Finch*، تتحوّل حكاية Barbara إلى مسرحية مجلة قصص مصوّرة بقناع رعب قديم يفصل بين قسوة الحادث الحقيقي وبين الأسطورة المسرحية التي تتناقلها العائلة ([Why I Loved Edith Finch](https://www.gamedeveloper.com/design/why-i-loved-quot-edith-finch-quot-)).
+### 7. Taste test
+> **Ask:** When a new mask goes on, does the player smile at the strange performance and tense up because the rules have just changed?
+>
+> **Reject if:** the mask is a skin swap that leaves the speech, the table prop, and the mechanic of tension as they were.
 
-### 5. تطبيقها في الإنتاج
-هذه التقنية نعمة حقيقية للمطور المستقل: بدلاً من نحت وتكسيب وتحريك 4 شخصيات كاملة في Blender، تنحت جسداً أو ظلاً واحداً للخصم مع 3–4 أقنعة منخفضة التضليع (300–600 مثلث لكل قناع) تُركّب على عظمة الرأس نفسها، وتستخدم مصفوفة صوتية (`AudioStreamRandomizer` بنبرات Pitch/Formant مختلفة) مع خط طباعة مخصّص لكل قناع في الواجهة.
+## 13. Give the long-dead petty jokes and habits
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا بدّل الخصم أقنعته بوتيرة سريعة ومضحكة كل دقيقتين، سيتحول إلى مهرّج مسرحي وتتبخّر رهبته. احصر كل قناع في فصل أو مواجهة كبرى لها طقس تحضير بصري وصوتي يمهّد لظهوره.
+**Use when:** you are writing dead characters or extinct civilizations through logs and ruins.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** حين يرتدي الخصم قناعاً جديداً، هل يبتسم اللاعب من غرابة الأداء المسرحي وفي نفس اللحظة يتوتر لأن قواعد المواجهة انقلبت؟
-> **شرط الرفض:** إذا كان القناع مجرد «تغيير سكن» بصري لا يبدّل أسلوب الكلام ولا غرض الطاولة ولا ميكانيكية التوتر، فالاستعراض ميت ومفرّغ من وظيفته النفسية.
+### 1. Human core
+The dead in most games are lore files in stiff, noble prose. Real people, ancient scientists and departed relatives included, argue about project names, write bad jokes in the margin, and worry they will never match their teachers. Find that among the ruins and you grow fond of someone who died centuries before you arrived. Then their loss is personal.
 
----
+### 2. In practice
+- Pair every clue with a small human detail. Any document, wall inscription, or abandoned room that carries a puzzle key also carries a joke, a hesitation, a mild jealousy, or someone missing a friend.
+- Give each absent character a live relationship in the records (two bickering siblings, a student afraid of failing her teacher, a couple leaving sarcastic notes on blueprints), never one isolated voice.
+- Write journals and wall messages informally: crossed-out words, side remarks in parentheses, a child's comment at the bottom of a serious scientific wall.
+- Place childish objects or daily habits inside grand spaces: a broken toy in a space observatory, a cardboard helmet in a teenager's room, a running joke about how the food tastes.
 
-## 13. إحياء الشخصيات الغائبة والمنقرضة عبر مشاكساتها وعاداتها الصغيرة (Extinct Ancestors Humanized by Petty Quirks & Tenderness)
+### 3. Dead vs alive
+- **Dead:** an audio log in an epic voice. "Experiment 42 has failed. We meddled with forces beyond our understanding, and our extinction is inevitable. Farewell, universe."
+- **Alive:** a wall conversation between two ancient scientists about a dangerous device. In the margin: "For the record, my name for it was better." Below, in another hand: "Lose with dignity. We'll make up after the test works." The player finds both skeletons together in the next room.
 
-### 1. الجوهر البشري
-الموتى في معظم الألعاب مجرد «ملفات لور» مملة تتكلم بلغة نبيلة متخشبة («نحن بُناة البرج العظيم نترك حكمتنا للأجيال القادمة...»). لكن البشر الحقيقيين—حتى العلماء القدماء أو الأقارب الراحلين—يتجادلون حول أسماء المشاريع، ويكتبون نكاتاً سيئة على الهامش، ويخافون ألا يرتقوا لمستوى أساتذتهم. حين يكتشف اللاعب هذه المشاكسات التافهة الدافئة وسط الأنقاض، لا يقرأ تاريخاً ميتاً بل يقع في حب أشخاص ماتوا قبل وصوله بقرون، فيصبح فقدانهم فجيعة شخصية حقيقية.
+### 4. In real games
+- In *Outer Wilds*, the Nomai have been extinct for hundreds of thousands of years, yet they become close friends through wall jokes, the scientist Poke's doubt that she can recreate the warp core of her late mentor, Annona, and the curiosity of the child Solanum. The discovery of their sudden fate hits hard because of it. [Show-Don't-Tell in Outer Wilds](https://www.gamedeveloper.com/business/explaining-the-value-of-show-don-t-tell-storytelling-in-i-outer-wilds-i-) notes that the scattered texts are read in no linear order.
+- In *What Remains of Edith Finch*, small details (Calvin's space helmet, ceiling drawings, and obsession with flight, or hungry Molly's imagination) bring dead relatives to life in minutes without a forced elegy. [Why I Loved Edith Finch](https://www.gamedeveloper.com/design/why-i-loved-quot-edith-finch-quot-) describes how a minigame like a child on a swing is enough to tell you who its owner is.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **«معلومة علمية/سردية مقابل تفصيل بشري صغير»**: كل وثيقة أو نقش جداري أو غرفة مهجورة تحمل مفتاح لغز، يجب أن تحتوي أيضاً على نكتة، أو تردّد، أو غيرة لطيفة، أو شوق لصديق.
-- أعطِ كل شخصية غائبة **علاقة ثنائية حية** في السجلات (أخوان يتشاكسـان، تلميذة تخشى خذلان معلمتها، زوجان يتركان ملاحظات ساخرة على المخططات) بدل صوت فردي معزول.
-- استخدم أسلوباً غير رسمي في كتابة المذكرات والرسائل الجدارية: شطب كلمات، قوسين جانبيين، تعليقات طفل في أسفل جدار علمي رصين.
-- وزّع أغراضاً طفولية أو عادات يومية داخل المساحات المهيبة (لعبة مكسورة وسط مرصد فضائي، خوذة كرتونية في غرفة مراهق، نكتة مكرّرة عن طعم الطعام).
+### 5. In production
+Write a 3-line voice card for each dead character who recurs in the records (for example: hurried tone, science jokes, short sentences). Link their texts in the database to an `author_id` and a slight color or distinct font in the translator or journal, so the player recognizes a favorite voice without being told.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** سجل صوتي لعالم منقرض يقرأ بوقار ملحمي: «التجربة رقم 42 فشلت. لقد تلاعبنا بقوى لا ندركها، ومصيرنا الفناء الحتمي. وداعاً أيها الكون».
-- **حيّ ✅ (ذائقة بشرية):** جدارية حوارية بين عالمين قديمين حول جهاز خطير، يضيف أحدهما في الهامش: «ما زلت أرى أن اسمي للمشروع كان أفضل»، فتردّ الأخرى: «اقبل الهزيمة بكرامة يا صديقي، وسأصالحك بعد نجاح الاختبار»، ثم يعثر اللاعب في الغرفة المجاورة على هيكلَيهما معاً.
+### 6. Limits
+If every historical document becomes a string of superhero-movie quips, the awe is gone. Keep deep seriousness and a real love of discovery, broken by unforced, tender moments between people who know each other well.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Outer Wilds*، تتحوّل حضارة Nomai المنقرضة منذ مئات الآلاف من السنين إلى أصدقاء قريبين من قلب اللاعب عبر نكاتهم الجدارية، وقلق العالمة Poke من عدم بلوغ عبقرية Annona، وفضول الطفلة Solanum، ما يجعل اكتشاف مصيرهم المفاجئ من أقسى لحظات الصمت في الألعاب. ويذكر مقال [Show-Don't-Tell in Outer Wilds](https://www.gamedeveloper.com/business/explaining-the-value-of-show-don-t-tell-storytelling-in-i-outer-wilds-i-) أن نصوص اللعبة المبثوثة تُقرأ بلا ترتيب خطي.
-- وفي *What Remains of Edith Finch*، تبعث التفاصيل الصغيرة—مثل خوذة الفضاء ورسوم السقف وهوس الطيران لدى Calvin، أو خيال Molly الجائعة—أرواح أفراد العائلة الموتى في دقائق معدودة دون نبرة رثاء مفتعلة. ويصف [Why I Loved Edith Finch](https://www.gamedeveloper.com/design/why-i-loved-quot-edith-finch-quot-) كيف تكفي لعبة مصغّرة كطفل على أرجوحة لتوصل من يكون صاحبها.
+### 7. Taste test
+> **Ask:** After two hours, can the player name one character who died before the game began, and do they smile or feel sad on finding a new wall or note with that name?
+>
+> **Reject if:** all the old notes sound like one formal, dull author talking about an ancient curse. Put the relationships and daily bickering back in.
 
-### 5. تطبيقها في الإنتاج
-أعدّ «بطاقة صوتية» من 3 سطور لكل شخصية ميتة تكرّر ظهورها في السجلات (مثلاً: نبرة متسرّعة + تستخدم النكات العلمية + تكتب جملاً قصيرة)، واجعل نصوصها في قاعدة البيانات مرتبطة بـ `author_id` ولون خفيف أو خط مميز داخل جهاز الترجمة/المذكرات كي يتعرّف اللاعب تلقائياً على عودة صوته المفضّل بين الأنقاض دون شروحات.
+## 14. Split the hero's dilemma between two friends
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّلت كل الوثائق التاريخية إلى استعراض نكات ساخرة على طريقة أفلام السوبرهيرو (Quippy Marvel Humor)، فسيتدمّر الجلال والرهبة. التوازن الصحيح هو: جدية عميقة وحب حقيقي للاكتشاف، تتخللها لمسات عفوية صادقة ورقيقة بين بشر يعرفون بعضهم جيداً.
+**Use when:** you are designing a circle of friends that reflects the protagonist's options and conflicting fears.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب بعد ساعتين أن يذكر اسم شخصية واحدة ماتت قبل بدء اللعبة، ويبتسم أو يحزن عند العثور على جدارية أو مذكرة جديدة تحمل اسمها؟
-> **شرط الرفض:** إذا بدت جميع المذكرات القديمة كأنها مكتوبة بقلم مؤلف واحد رسمي ومملّ يتحدث عن «اللعنة القديمة»، فالشخصيات الغائبة ميتة ويجب إعادة حقنها بعلاقاتها ومشاكساتها اليومية.
+### 1. Human core
+When a protagonist is stuck at a crossroads and lacks the courage to choose, do not explain it in monologues. Divide the conflict between two real friends the protagonist loves. One is the chaotic pull to escape and stay a teenager. The other is the cost of responsibility and of hardening too early. Choosing whom to spend today with becomes a choice about how to live.
 
----
+### 2. In practice
+- Contrast the two in coping style, body language, and scene rhythm. The chaos friend has explosive movement, playful vandalism, and big escape dreams. The reality friend has heavy movement, workplaces or family duties, and dry sarcasm over a fear of being lost.
+- Every day or chapter, force a painful exclusive choice (`Spend day with Friend A OR Friend B`), so time feels limited and one playthrough cannot please everyone.
+- Break the simple pairing in the second half. The chaos friend is terrified of failure and deeply loves his partner. The hardened friend secretly longs for one stolen moment of freedom.
+- Have both confront the protagonist about the same flaw from opposite sides, so the player leaves without an easy moral verdict.
 
-## 14. الأصدقاء المتضادون كمرآة لمسارات النضج والتكيّف المختلفة (Contrasting Friend Foils Mirroring Divergent Coping)
+### 3. Dead vs alive
+- **Dead:** an angel and a devil on the hero's shoulders. One always advises good, the other pushes toward evil for no human reason, and neither has a problem of their own.
+- **Alive:** spend the day with a friend who steals robot parts to pretend he is still free before he moves away, or with a friend worn out by her mother's death and the family's failing store, who bitterly envies the hero for throwing away a college place.
 
-### 1. الجوهر البشري
-عندما يكون بطلك عالقاً في مفترق نفسي لا يملك شجاعة حسمه، لا تشرح صراعه الداخلي عبر مونولوجات؛ قسّم صراعه بين صديقَين حقيقيَين يحبهما كلاهما. الأول يجسّد الإغراء الفوضوي للهروب والتمسك بروح المراهقة، والثاني يجسّد قسوة تحمّل المسؤولية والتصلّب المبكر تحت أعباء الحياة. كل جلسة يقضيها اللاعب مع أحدهما تُعرّي جزءاً مختلفاً من البطل وتجعل اختياره مع من يخرج اليوم قراراً وجودياً لا مجرد «مهمة فرعية».
+### 4. In real games
+- In *Night in the Woods*, Gregg (lovable chaos and eager escape) and Bea (harsh realism and an inherited family burden) are opposing mirrors for Mae's stagnation. The daily path you choose shows a different side of her crisis and of the town's economic collapse ([Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods), [Game Studies Analysis of Night in the Woods](https://gamestudies.org/2201/articles/fiorilli/index.html)).
+- In *Oxenfree*, the tension between sarcastic, scattered Ren and quiet Jonas, who comes from outside the group, reflects two ways for Alex to deal with the memory of her late brother. [How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation) notes that the player's comments on her past can affect her relationships.
 
-### 2. التنفيذ العملي
-- صمّم صديقَين متناقضين بوضوح في **أسلوب التكيّف**، **لغة الجسد**، و**إيقاع المشاهد**: صديق الفوضى (حركة متفجرة، أنشطة تخريبية مرحة، أحلام هروب كبيرة)، وصديق الواقع الصلب (حركة ثقيلة، أماكن عمل أو التزامات عائلية، سخرية جافة تخفي خوفاً من الضياع).
-- امنح اللاعب في كل يوم أو فصل **اختياراً حصرياً مؤلماً** (`Spend day with Friend A OR Friend B`)، بحيث يشعر أن الوقت الحقيقي محدود ولا يمكن إرضاء الجميع في جولة واحدة.
-- اكسر بساطة الثنائية في النصف الثاني: أظهر أن صديق الفوضى يعاني من خوف مرعب من الفشل وحبّ عميق لشريكه، وأن الصديقة المتصلّبة تتوق سراً لحظة حرية واحدة مسروقة من مسؤولياتها.
-- اجعل كلا الصديقين يواجهان البطل بعيبه الخاص من زاويتين متعاكستين، فلا يخرج اللاعب بحكم أخلاقي سهل.
+### 5. In production
+Use a hub-and-spoke structure to avoid doubling the cost. The morning scene and the night puzzle are shared, and 3 to 4 short daytime sessions (10 to 15 minutes each) branch between the friends. Simple variables (`hangout_gregg`, `hangout_bea`) adjust the last chapter's scenes and some group replies, so the attachment pays off.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** صديقان يمثّلان «الملاك والشيطان» فوق كتف البطل: واحد ينصح بالخير دائماً والآخر يدفع للشرّ بلا دافع إنساني، ولا يملكان أي مشكلات شخصية خارج إسداء النصائح للبطل.
-- **حيّ ✅ (ذائقة بشرية):** اختيار بين مرافقة صديق يسرق أجزاء روبوت ليتظاهر أنه ما زال حراً قبل أن يهاجر من البلدة، أو مرافقة صديقة أنهكها موت أمها وإدارة متجر العائلة الفاشل فتغار بمرارة من استهتار البطل الذي أضاع فرصته الجامعية.
+### 6. Limits
+The contrast dies when the writer openly favors one friend and makes the other the wrong or boring choice. The player should be torn at every fork because they like both and fear hurting the one they skip.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Night in the Woods*، يشكّل Gregg (الفوضى المحبوبة والهروب الحماسي) وBea (الواقعية القاسية وتحمّل إرث الأسرة) مرآتين متضادتين لجمود Mae؛ حيث يكشف المسار اليومي الذي يختاره اللاعب وجهاً مختلفاً من أزمتها النفسية وانهيار البلدة الاقتصادية ([Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods)، [Game Studies Analysis of Night in the Woods](https://gamestudies.org/2201/articles/fiorilli/index.html)).
-- وفي *Oxenfree*، يعكس التوتر بين Ren الساخر المشتّت وبين Jonas الهادئ القادم من خارج الشلّة طريقتين مختلفتين لتعامل Alex مع ذكرى أخيها الراحل. ويذكر [How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation) أن تعليق اللاعب على ماضيها قد يؤثر في علاقتها بالآخرين.
+### 7. Taste test
+> **Ask:** When asked who to spend today with, does the player stop for a few seconds and feel guilty about leaving the other one alone?
+>
+> **Reject if:** more than 85% of testers pick the same friend because the other is boring, preachy, or one-note. Deepen the weaker friend's wound and humor.
 
-### 5. تطبيقها في الإنتاج
-أدر هذا التباين دون مضاعفة تكلفة اللعبة بالكامل عبر هيكل «القلب المشترك والفروع اليومية» (Hub-and-Spoke): المشهد الصباحي واللغز الليلي مشتركان، بينما تتفرّع 3–4 جلسات نهارية قصيرة (10–15 دقيقة لكل جلسة) بين الصديقين. اربط متغيّرات بسيطة (`hangout_gregg`, `hangout_bea`) لتعديل مشاهد الفصل الأخير وبعض الردود الجماعية بحيث يحصد اللاعب ثمرة ارتباطه العاطفي.
+## 15. Let the townspeople wear down one visit at a time
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يموت هذا التضاد إذا انحاز الكاتب بصورة مكشوفة لأحد الصديقين وجعل الآخر «الاختيار الخاطئ» أو المملّ. يجب أن يترك الصديقان اللاعب في حيرة حقيقية عند كل مفترق لأنه يحبهما معاً ويخشى جرح أحدهما بالتجاهل.
+**Use when:** you are filling a town or harbor with ordinary residents who are quietly losing their minds.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عندما يُطلب من اللاعب اختيار أي صديق سيرافقه اليوم، هل يتوقف فعلاً لثوانٍ ويشعر بالذنب لأنه سيترك الصديق الآخر وحيداً؟
-> **شرط الرفض:** إذا اختار معظم المختبرين نفس الصديق بنسبة تزيد عن 85% لأن الآخر مملّ أو وعظي أو أحادي البعد، فالتوازن ميت ويجب تعميق جرح الصديق الأضعف وخفّة دمه.
+### 1. Human core
+A village that screams "Leave before the curse takes you!" is a carnival haunted house. The town that unsettles is the calm one, where the fishmonger serves you with a polite smile, forgets your name twice, and stares too long at the strange shipment on the counter. After that the player doubts every smile and every innocent request.
 
----
+### 2. In practice
+- Make 80% of a first meeting with any local normal, warm, and practical (a boat repair, a sale, sailing advice). Leave 20% for quiet wrongness: a clipped sentence, a terse warning about the night, silence at an old name.
+- Design 3 stages of wear, visible in art and text, for some main residents: tired routine, then hidden obsession and one repeated phrase, then silent exposure or a suspicious disappearance.
+- Expose the madness through work, never speeches. A merchant asks for ordinary-looking parcels, and you notice his hand shaking as he hides them. A keeper stops lighting the lighthouse and will not say why.
+- Have residents speak of strange things with complicit habit ("Sea's always been like that. Don't look under the boat too long"). Treating it as normal frightens more than loud panic.
 
-## 15. سكان البلدة الساحلية المصابون بتآكل نفسي وكوني صامت (Eerie Local NPCs Showing Gradual Cosmic Wear)
+### 3. Dead vs alive
+- **Dead:** villagers with glowing red eyes and black robes chant "The deep calls our names, stranger!" in broad daylight. The mystery is spent in the first minute.
+- **Alive:** a friendly fishmonger pays well for your catch each morning. You ask him to look at a deformed fish. On the next visit he is paler, and he asks for more of them in a tense whisper: "It's just a special order. For a customer."
 
-### 1. الجوهر البشري
-القرية المسكونة التي يصرخ سكانها «اغادر قبل أن تلتهمك اللعنة!» تبدو كبيت أشباح رخيص في مدينة ملاهٍ. الرعب النفسي الأعمق يسكن في البلدة الهادئة التي يبيعك فيها بائع السمك بضاعته بابتسامة مهذّبة، لكنه ينسى اسمك مرتين، ويبقى محدّقاً في الشحنة الغريبة على الطاولة بعيون غائرة وفضول مَرَضي. هذا التآكل البطيء في نسيج المجتمع اليومي يجعل اللاعب يشكّ تدريجياً في كل ابتسامة وكل طلب بريء.
+### 4. In real games
+- In *Dredge*, Black Salt Games built the archipelago's story gradually around the fishing loop, through locals such as the fishmonger, the dockworker, and the lighthouse keeper. Their tone shifts and their wounds show quietly as you bring them tainted items or go deeper into the fog. [Dredge Narrative Evolution](https://www.gamedeveloper.com/design/dredge-wasn-t-originally-going-to-be-a-narrative-game-but-then-it-became-one-of-2023-s-best) says the story is told mainly through dialogue with these characters.
+- In *Night in the Woods*, the calm of Possum Springs and older residents' nostalgia for the coal years cover for a secret cult that sacrifices people it thinks no one will miss. [Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods) describes the town as dying.
 
-### 2. التنفيذ العملي
-- اجعل 80% من أول لقاء مع أي ساكن محلي يبدو طبيعياً ودافئاً وعملياً (إصلاح قارب، شراء صيد، نصيحة ملاحية)، وازرع فقط 20% من **الخلل الصامت** (جملة مبتورة، تحذير مقتضب عن الليل، أو صمت مفاجئ عند ذكر اسم قديم).
-- صمّم **3 مراحل تآكل مرئية ونصية** لبعض السكان الرئيسيين عبر الفصول: مرحلة «العمل الروتيني المرهق»، مرحلة «الوسواس الخفي وتكرار نفس العبارة»، ومرحلة «الانكشاف الصامت أو الاختفاء المريب».
-- استخدم **الأفعال المهنية** لفضح الجنون بدلاً من الخطب؛ مثلاً يطلب التاجر منك طروداً تبدو عادية ثم تلاحظ يده ترتجف وهو يخبئها، أو يتوقف الحارس عن إشعال المنارة لسبب يرفض تسميته.
-- اجعل السكان يتحدثون عن الأشياء الغريبة بنبرة **اعتياد متواطئ** («هكذا كان البحر دائماً، لا تنظر تحت القارب طويلاً»)، لأن التطبيع مع الغريب أشد رعباً من الهلع الصاخب.
+### 5. In production
+Run the wear with a light state table (`npc_wear_stage: 0..2`) that advances when a suspicious item is delivered or a chapter begins. You do not need 50 residents. Use 6 to 8 fixed characters in service locations (shop, dock, lighthouse, tavern). Repeated visits are what make a slight change in portrait and tone hit.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قرويون بعيون حمراء متوهجة يرتدون عباءات سوداء ويرددون جملاً مريبة في وضح النهار مثل «العمق ينادي بأسمائنا يا غريب!»، مما يحرق الغموض من الدقيقة الأولى.
-- **حيّ ✅ (ذائقة بشرية):** بائع سمك ودود يشتري صيدك بنقود جيدة كل صباح، ثم تطلب منه تفحّص سمكة مشوّهة فيزداد شحوب وجهه في الزيارة التالية، ويبدأ بطلب المزيد منها بهمس متوتر وعينين زائغتين وهو يقنع نفسه أنها «مجرد طلب خاص من زبون».
+### 6. Limits
+If the cosmic wear reaches everyone by the midpoint, no normal reference is left to measure the drift against. Keep at least 2 residents warm, sane, and rightly afraid as the player's human anchor.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Dredge*، بنى فريق Black Salt Games سرد الأرخبيل تدريجياً حول حلقة الصيد عبر شخصيات محلية مثل بائع السمك وعامل الميناء وحارسة المنارة؛ حيث تتبدّل نبرتهم وتنكشف جراحهم النفسية بصمت كلما جلبت لهم أغراضاً ملوّثة أو تعمّقت في الضباب. ويذكر [Dredge Narrative Evolution](https://www.gamedeveloper.com/design/dredge-wasn-t-originally-going-to-be-a-narrative-game-but-then-it-became-one-of-2023-s-best) أن القصة تُروى أساساً عبر الحوار مع هذه الشخصيات.
-- وفي *Night in the Woods*، يخفي هدوء مجلس بلدة Possum Springs وحنين كبار السن لأمجاد الفحم تواطؤاً بارداً ومخيفاً مع طائفة سرية تلتهم شباب المدينة. ويصف [Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods) هذه البلدة بأنها تحتضر.
+### 7. Taste test
+> **Ask:** On the first visit, does the player take these people for a tired fishing or working community, then freeze on the fourth because of one odd detail in a familiar merchant's talk?
+>
+> **Reject if:** the residents' look or first dialogue announces an evil cult. Cut the initial strangeness by 70% in favor of quiet, professional realism.
 
-### 5. تطبيقها في الإنتاج
-أدر تآكل السكان بجدول حالات خفيف (`npc_wear_stage: 0..2`) يتقدّم تلقائياً عند تسليم غرض مريب أو دخول فصل جديد. ولا تحتاج إلى 50 ساكناً في البلدة: 6 إلى 8 شخصيات ثابتة في مواقع خدمية (متجر، ميناء، منارة، حانة) يزورها اللاعب بشكل متكرر كافية تماماً؛ لأن تكرار الزيارة هو الذي يجعل التغير الطفيف في البورتريه والنبرة يصدم اللاعب فوراً.
+## 16. Trap sarcastic companions inside the player's tools
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أصاب التآكل الكوني *جميع* السكان منذ المنتصف وأصبح الكل مجنوناً وغامضاً، فسيضيع التباين النفسي ولن يبقى لك مرجع «طبيعي» تقيس عليه حجم الانحراف. أبقِ 2 على الأقل من السكان دافئين وعاقلين وخائفين بحق ليظلوا مرساة اللاعب الإنسانية.
+**Use when:** you are breaking a lone player's isolation with companions who live in tools or cards.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يظن اللاعب في زيارته الأولى للبلدة أن سكانها مجرد مجتمع صيد أو عمال مرهقين، ثم يتجمّد فجأة في الزيارة الرابعة بسبب تفصيل واحد غريب في كلام تاجر مألوف؟
-> **شرط الرفض:** إذا صرخ مظهر السكان أو حوارهم الأول «نحن طائفة شريرة!»، فالغموض ميت ويجب خفض درجة الغرابة الأولية 70% لصالح الواقعية المهنية الهادئة.
+### 1. Human core
+Hours alone in a locked room or a cold station can numb the player. A hero companion walking behind them ruins the isolation that fear needs. Put sharp, sarcastic, conflicting characters inside the tools instead (playing cards, terminals, an old radio). They break the silence and give contradictory advice with hidden agendas, and the player's body is still alone in danger.
 
----
+### 2. In practice
+- Tie each prisoner to an object the player uses constantly (a card on the table, a lockpicking device, a data terminal), so listening needs no special scene.
+- Give each one a sharply different outlook: a practical cynic who mocks your bad decisions, a dreamer or mystic who whispers warnings, a nervous, desperate one who wants out at any price.
+- Make 60% of their remarks short and reactive (1–2 lines), answering your mechanical action directly. Sacrifice the card or make a stupid mistake, and it groans and mocks you.
+- Hide a selfish motive behind the advice. They are prisoners using you for their own plans, and no help system.
 
-## 16. الرفاق المساخرون المحبوسون داخل أغراض اللعب لكسر العزلة (Dry, Conflicting Talking Companions Inside Objects)
+### 3. Dead vs alive
+- **Dead:** a floating enchanted mascot chirps every ten seconds. "Great job, hero! Remember to press the blue button to open the door!" The player starts looking for a way to shut it up.
+- **Alive:** a rodent card with a scowling face narrows its eyes when you play it in front of a giant bear. "Terrible move. Really. So, did you open the safe behind him yet, or are we still doing as we're told?"
 
-### 1. الجوهر البشري
-الغموض الخانق داخل غرفة مغلقة أو محطة باردة قد يصيب اللاعب بالتخدّر والملل إذا ظل وحيداً تماماً لساعات. لكن إدخال «رفيق بشري بطل» يمشي خلفك يكسر العزلة المطلوبة للرعب! الحلّ العبقري هو إسكان شخصيات حادّة وساخرة ومتناقضة داخل أدوات اللعب نفسها (بطاقات ورق، أجهزة طرفية، مذياع قديم)؛ فهي تكسر الصمت بخفّة دم جافة، وتمنحك نصائح متضاربة بأجندات خفية، بينما تظل وحدك جسدياً في الخطر.
+### 4. In real games
+- In *Inscryption*, `Leshy` traps his beaten rivals inside the cards: the sarcastic Stoat (`P03`), the calm Stinkbug (`Grimora`), and the tense Stunted Wolf (`Magnificus`). Their biting ideological exchanges between play and puzzle turn a solo table into a small theater of conspiracy. [Inscryption: Winning Isn't Everything](https://uppercutcrit.com/inscryption-winning-isnt-everything/) follows the Scrybes' struggle to remake the game, each in their own image.
+- In *Citizen Sleeper*, intelligences trapped in vending machines and decaying networks (such as `Neovend` and stray network entities) become sharp voices against the station's mechanical loneliness. In the [Gareth Damian Martin Interview](https://www.pointnthink.fr/en/interview-gareth-damian-martin-2/), Martin mentions that one of the character threads is an AI world with something enchanted about it.
 
-### 2. التنفيذ العملي
-- اربط كل شخصية مسجونة بـ **غرض ميكانيكي يستخدمه اللاعب باستمرار** (بطاقة يضعها على الطاولة، جهاز يفكّ به الأقفال، أو طرفية بيانات)، بحيث لا تحتاج لمشاهد مخصصة للاستماع إليها.
-- اعطِ كل رفيق **أيديولوجية حادة مختلفة** عن الآخر: واحد عملي ساخر يسخر من قراراتك السيئة، وآخر حالم أو روحاني يهمس بتحذيرات، وثالث عصبي يائس يطلب تحريره بأي ثمن.
-- اجعل 60% من تعليقاتهم **تفاعلية قصيرة (1–2 سطر)** تردّ مباشرة على فعلك الميكانيكي (مثلاً: حين تضحّي بالبطاقة أو ترتكب خطأً غبياً تتأوه وتسخر منك).
-- أخفِ دافعاً أنانياً وراء نصائحهم؛ ليسوا «برنامج مساعدة»، بل سجناء يستخدمونك لتحقيق خططهم الخاصة.
+### 5. In production
+Build a light event-driven bark system. On a gameplay event (`on_card_sacrificed`, `on_bad_roll`, `on_room_idle_20s`) the object shows a brief speech bubble. The cost is low: 3 to 4 drawn face frames per card and a distinct letter-tick sound per character. Add a cooldown of 25 to 40 seconds so chatter does not drown the player.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تميمة سحرية طائرة تثرثر كل عشر ثوانٍ بتشجيع طفولي مبتذل: «عمل رائع يا بطل! تذكّر أن تضغط الزر الأزرق لفتح الباب!»، فتتحوّل إلى أداة إزعاج يبحث اللاعب عن كيفية إخراسها.
-- **حيّ ✅ (ذائقة بشرية):** بطاقة حيوان قارض برسم متجهّم ترمقك بعينين ضيقتين وتقول بسخرية باردة حين تضعها أمام دبّ عملاق: «لعبة رديئة تماماً... بالمناسبة، هل فتحت الخزنة خلف ظهر السجّان أم ستظل تطيعه كالأبله؟».
+### 6. Limits
+If the object dictates the right step after 10 seconds of your thinking, it kills discovery. Keep its hints biased, sarcastic, or incomplete, and leave enough silence in heavy moments of fear.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Inscryption*، يحبس `Leshy` خصومه المهزومين (الـ Stoat الساخر `P03`، والـ Stinkbug الهادئة `Grimora`، والـ Stunted Wolf المتوتر `Magnificus`) داخل بطاقات اللعب نفسها؛ فتشتعل حوارات أيديولوجية لاذعة بين اللعب واللغز تحوّل الطاولة الفردية إلى مسرح مؤامرات مصغّر. ويتتبّع [Inscryption: Winning Isn't Everything](https://uppercutcrit.com/inscryption-winning-isnt-everything/) صراع الكَتَبة (Scrybes) على تشكيل اللعبة كلٌّ على صورته.
-- وفي *Citizen Sleeper*، تتحوّل الذكاءات المحبوسة داخل آلات البيع والشبكات المتآكلة (مثل `Neovend` وكيانات الشبكة التائهة) إلى أصوات حوارية حادة تكسر برودة العزلة الميكانيكية فوق المحطة. ويذكر Martin في [Gareth Damian Martin Interview](https://www.pointnthink.fr/en/interview-gareth-damian-martin-2/) أن بين خيوط الشخصيات عالم ذكاء اصطناعي فيه شيء من السحر.
+### 7. Taste test
+> **Ask:** Do players sometimes keep this object alive or use it only to hear its comment, even when a statistically stronger tool is available?
+>
+> **Reject if:** testers want a mute button or skip its bubbles because they are repeated tutorial text. Cut its lines by half and sharpen its tone and hidden interest.
 
-### 5. تطبيقها في الإنتاج
-صمّم نظام ردود خفيف مرتبط بالأحداث (Event-Driven Bark System): حين يقع حدث لعب (`on_card_sacrificed`, `on_bad_roll`, `on_room_idle_20s`) يطلق الغرض فقاعة كلام مقتضبة بتكلفة إنتاجية منخفضة جداً (تعابير وجه مرسومة على البطاقة بـ 3–4 إطارات + صوت نقر حرفي مميز لكل شخصية). أضف فترة تهدئة (Cooldown من 25–40 ثانية) كي لا يغرق اللاعب في الثرثرة.
+## 17. Make the boat something the player protects
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّل الغرض الناطق إلى حلّال ألغاز يُملي عليك الخطوة الصحيحة بعد 10 ثوانٍ من تفكيرك، فسيدمّر لذة الاكتشاف والفضول. اجعل تلميحاته منحازة أو ساخرة أو ناقصة، واترك مسافة صمت كافية في لحظات الرعب الثقيل.
+**Use when:** you are turning a vehicle or the protagonist's body into something the player cares for.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يتعمّد اللاعب أحياناً إبقاء هذا الغرض حياً أو استخدامه فقط ليرى تعليقه الساخر على الموقف، حتى عندما تكون هناك أداة أقوى إحصائياً؟
-> **شرط الرفض:** إذا تمنّى المختبِرون وجود زر «إخراس الرفيق» أو تخطّوا فقاعاته تلقائياً لأنها مجرد شروحات تعليمية متكررة، فالرفيق ميت ويجب تقليص كلامه للنصف وزيادة حدّته ومصلحته الخفية.
+### 1. Human core
+When the protagonist has no face or the cast is tiny, the thing that keeps you alive can become the most sympathetic character: a small wooden boat in a foggy sea, or a synthetic body that decays every day. People get attached to what needs their care. Creaking wood, a shuddering engine, or a decay counter eating the frame makes the player afraid of letting this silent companion be hurt.
 
----
+### 2. In practice
+- Make the vessel clearly small against the world. The boat takes no more than 4 to 6% of the screen in a wide sea, so it reads as fragile and exposed at once.
+- Give every injury or exhaustion a painful physical reaction: red cracks in the hull slots, dark smoke and a metallic cough in the engine, visibly slower movement, or fewer dice the next morning.
+- Turn repair into a ritual of care instead of one silent button click: gentle hammering at the dock, or a rare stabilizer shot that brings warm color back to the body's bar.
+- Give the vessel a living ambient voice: the frame cracking with the waves, a slow heartbeat when health falls below 25%, a small trembling lamp like a lone candle in a storm.
 
-## 17. معاملة القارب الصغير أو الجسد المتهالك كشخصية هشة تستثير الحماية (The Vessel or Failing Body as Vulnerable Character)
+### 3. Dead vs alive
+- **Dead:** a green health bar (`HP 100/100`) refilled by touching a repair icon, on a solid boat whose sound, tilt, and shape do not change at 5% health.
+- **Alive:** a small wooden fishing boat groans when it hits rocks in the dark. One engine slot fails and the speed starts to stutter. The player turns back at once, like a worried parent, for the warm harbor light before the fog closes in.
 
-### 1. الجوهر البشري
-في ألعاب الاستكشاف والغموض حيث يغيب وجه البطل أو يتقلّص طاقم الشخصيات، يمكن لوسيلة نجاتك نفسها—قارب صيد خشبي ضئيل وسط بحر ضبابي، أو جسد اصطناعي يتآكل يومياً—أن تصبح أكثر شخصية يتعاطف معها اللاعب. السرّ أننا نرتبط عاطفياً بكل ما يحتاج إلى رعايتنا كي لا ينكسر؛ صرير الخشب، وارتجاف المحرك، أو عدّاد التلف الذي ينهش الهيكل تجعل اللاعب يشعر بحنان غريزي وخوف حقيقي من تعريض هذا «الرفيق الصامت» للأذى.
+### 4. In real games
+- In *Dredge*, a small boat on a vast, foggy sea keeps the player feeling fragile, and as hull and engine slots fail the boat becomes an extension of the player's nerves. The [Crafting Dredge — Unity](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror) case study explains the fog's part in creating that fear.
+- In *Citizen Sleeper*, the Sleeper's body is programmed to decay fast and loses dice as its condition worsens without a dose of Stabilizer. The player feels its pain and fragility in every day cycle ([How Citizen Sleeper Was Inspired by Gig Work](https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work)).
 
-### 2. التنفيذ العملي
-- اجعل **حجم الوعاء صغيراً بوضوح** أمام العالم (مثلاً: القارب لا يتجاوز 4–6% من مساحة الشاشة وسط بحر واسع) لتوليد إحساس فوري بالهشاشة والانكشاف.
-- اربط كل إصابة أو إرهاق بـ **ردّ فعل حسيّ مادي مؤلم**: شروخ حمراء في خانات الهيكل، دخان داكن وسعال معدني في صوت المحرك، بطء واضح في الحركة، أو انخفاض عدد أحجار النرد المتاحة في الصباح التالي.
-- حوّل **الترميم والصيانة** إلى طقس عناية حميمي لا مجرد نقرة زر صامتة: صوت طرق لطيف وإصلاح في الميناء، أو حقنة مثبّت نادرة تعيد دفء اللون لشريط الجسد.
-- امنح الوعاء «صوتاً بيئياً حياً»: طقطقة هيكل مع الأمواج، خفقان بطيء عند انخفاض الصحة إلى أقل من 25%، وضوء مصباح صغير مرتعش يبدو كشمعة وحيدة في العاصفة.
+### 5. In production
+Add three levels of wear (`wear_tier = 0, 1, 2`) in Blender or the Godot interface: a slight material change (scratches, rust, flickering light), a secondary audio layer (`creak_loop` or `heartbeat_low`) that rises linearly with damage, and a simple motion effect (a little more steering shake, or a slower start). Budget under 5% of development time for all of it.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شريط صحة أخضر تقليدي (`HP 100/100`) يختفي بمجرد لمس أيقونة إصلاح، مع قارب صلب لا يتأثر صوته ولا ميلانه ولا شكله عندما تنخفض صحته إلى 5%.
-- **حيّ ✅ (ذائقة بشرية):** قارب صيد خشبي صغير ينبعث منه صرير مؤلم عند اصطدامه بالصخور في الظلام، وتتعطل إحدى خانات محركه فتبدأ سرعته بالتقطع، مما يدفع اللاعب بقلق أبوي للعودة فوراً إلى ضوء الميناء الدافئ لإصلاحه قبل أن يبتلعه الضباب.
+### 6. Limits
+If decay becomes a harsh money penalty that forces an hour of grinding to survive, protectiveness turns into resentment. Make care expensive enough to put tension in the decision, and affordable enough that progress never stalls.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Dredge*، يثير القارب الصغير أمام بحر شاسع ملبّد بالضباب إحساساً دائماً بالهشاشة، ومع تعطّل خانات الهيكل والمحرك يصبح القارب امتداداً حياً لأعصاب اللاعب. وتشرح دراسة حالة [Crafting Dredge — Unity](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror) دور الضباب في صنع هذا الخوف.
-- وفي *Citizen Sleeper*، يتحوّل جسد الـ Sleeper المبرمج للتلف السريع—الذي يفقد نرداً كلما تدهورت حالته دون جرعة Stabilizer—إلى كيان مكسور يشعر اللاعب بآلامه وهشاشته في كل دورة نهارية ([How Citizen Sleeper Was Inspired by Gig Work](https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work)).
+### 7. Taste test
+> **Ask:** When the boat or body takes a hit in the dark, does the player gasp as if a friend was struck?
+>
+> **Reject if:** the player keeps driving a wrecked boat without concern until it blows up at zero, because the wear had no weight in sound or picture. Tie damage directly to movement and audio.
 
-### 5. تطبيقها في الإنتاج
-أضف ثلاث طبقات تآكل تدريجية للوعاء/الجسد (`wear_tier = 0, 1, 2`) في Blender أو واجهة Godot: تغير خامة طفيف (خدوش، صدأ، إضاءة متذبذبة)، طبقة صوتية ثانوية (`creak_loop` أو `heartbeat_low`) يرتفع صوتها خطياً مع التلف، وتأثير حركي بسيط (زيادة طفيفة في اهتزاز التوجيه أو تباطؤ البدء). كل هذا يستهلك أقل من 5% من وقت التطوير ويصنع نصف الرهبة.
+## 18. Give the culprit a small, selfish motive
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّل تآكل القارب أو الجسد إلى عقوبة مالية قاسية تجبر اللاعب على تكرار مهام مملّة (Grinding) لساعة كاملة لمجرد البقاء، فستتحول عاطفة الحماية إلى استياء وإحباط. اجعل العناية مكلفة بما يكفي لتوتّر القرار، لكن ميسّرة بما يمنع التوقف المملّ.
+**Use when:** you are testing a culprit's motive so it does not fall into caricature.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** حين يتعرّض القارب أو الجسد لضربة في الظلام، هل يشهق اللاعب تلقائياً وكأن الضربة أصابت صديقاً له لا مجرد رقم في شريط طاقة؟
-> **شرط الرفض:** إذا استمر اللاعب في قيادة القارب المدمّر بلا اكتراث حتى ينفجر عند الصفر لأنه لم يشعر بأي ثقل صوتي أو بصري للتآكل، فالتجسيد ميت ويجب ربط الضرر مباشرة بالإحساس الحركي والصوتي.
+### 1. Human core
+A villain with a ten-step plan comforts the player: an exceptional monster, nothing like me or my neighbor. It is worse when the whole disaster comes from ordinary selfishness: an employee afraid of scandal, a broken father's cowardice, a proud man who will not admit a mistake. Players know people who reason like that.
 
----
+### 2. In practice
+- Put the motive through the HR test. In a real police report or court file, would it read as realistic, banal, and painful (fear of prison, dodging a financial responsibility, professional jealousy, denial of an accident), or as a comic book plot?
+- Make the disaster improvised and cumulative, with no perfect plan: a small lie to cover a first mistake, a rushed selfish decision to hide the lie, then something that cannot be undone.
+- Delete every line of self-aware evil ("I love chaos," "The world deserves punishment"). Selfish people see themselves as victims of hard circumstances, or as the only one trying to fix the mess.
+- Let the victims notice how petty the motive was. The gap between the size of the ruin and the smallness of the selfishness is the moral slap.
 
-## 18. استبدال «شرير الكرتون» بالأنانية العادية والخوف من الفشل (Banishing Cartoon Villains for Grounded Everyday Selfishness)
+### 3. Dead vs alive
+- **Dead:** an engineer wrecks a cargo ship because he serves a secret order that wants to wake an alien being and rule the galaxy. He explains it in a three-page monologue.
+- **Alive:** an ordinary man fears the consequences of a personal crime and the loss of his job. In a selfish panic he decides to crash the whole ship, then spends the following months telling himself and the crew, "I'm the one trying to get us out of what the captain did."
 
-### 1. الجوهر البشري
-الشرير العبقري الذي يضع خطة جهنمية من عشر خطوات ويضحك في الظلام يُريح اللاعب سراً؛ لأنه يقول له: «هذا وحش استثنائي لا يشبهني ولا يشبه جاري». أما حين تنكشف الكارثة كلها عن أنانية عادية فظيعة—خوف موظف من الفضيحة، جُبن أب محطم، أو غرور رجل يرفض الاعتراف بخطئه—فالرعب يخرج من الشاشة ويجلس بجانبك في الغرفة، لأنك تعرف أشخاصاً بهذا المنطق في الحياة الحقيقية.
+### 4. In real games
+- In *Mouthwashing*, Jimmy's crimes and Curly's failure to act come from familiar everyday cowardice, a toxic workplace, and dodged accountability, which makes the tragedy more painful and real. In [her talk "Unseen and Unsaid"](https://www.youtube.com/watch?v=ftU11EgP3yo), Johanna Kasurinen says all her characters are sides of herself, Jimmy especially: she took the worst of herself under pressure and stretched it to the limit. More in the [MinnMax interview](https://www.youtube.com/watch?v=bSK8kWoAlD0).
+- In *Firewatch*, the imagined government conspiracy dissolves to reveal Ned Goodwin, a broken father terrified of facing society after his son died in a climbing accident. His spying and intimidation come from helpless human fear ([Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal)).
 
-### 2. التنفيذ العملي
-- اخضع دافع الجاني لـ **«اختبار الموارد البشرية»**: لو قرأت دافعه في تقرير شرطة حقيقي أو ملف محكمة، هل سيبدو واقعياً ومبتذلاً ومؤلماً (خوف من السجن، هروب من مسؤولية مالية، غيرة مهنية، إنكار حادث عرضي) أم سيبدو كحبكة قصص مصورة؟
-- اجعل أفعاله الكارثية **ارتجالية ومتراكمة** لا خطة عبقرية محكمة: كذبة صغيرة لتغطية خطأ أول، ثم قرار أناني متسرّع لإخفاء الكذبة، ثم كارثة لا يمكن الرجوع عنها.
-- أزل كل عبارات الشرّ الواعي بذاته («أنا أحب الفوضى»، «العالم يستحق العقاب»)؛ فالشخصيات الأنانية الواقعية ترى نفسها دائماً **ضحية ظروف قاسية** أو «الشخص الوحيد الذي يحاول إصلاح الفوضى».
-- دع الضحايا يلاحظون تفاهة دافعه في النهاية؛ الفجوة بين ضخامة الخراب وبين صغر حجم أنانية الجاني هي ما يصنع الصفعة الأخلاقية.
+### 5. In production
+When you review the first story draft, summarize the crime in 3 dry, factual sentences with no exaggerated adjectives. If the summary needs "mysterious madness" or "an evil force took over" to explain the actions, the culprit is not written yet. Rebuild the motive around a narrow interest or a clear human fear.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مهندس يتسبب في كارثة سفينة شحن لأنه ينتمي إلى منظمة سرية تسعى لإيقاظ كائن فضائي والسيطرة على المجرة، ويكشف خطته في مونولوج طويل من ثلاث صفحات.
-- **حيّ ✅ (ذائقة بشرية):** رجل عادي يخشى مواجهة عواقب جريمة شخصية وفقدان عمله، فيقرّر في نوبة هلع أناني تحطيم السفينة بأكملها ثم يمضي الأشهر التالية يقنع نفسه وطاقمه أنه «يحاول إنقاذ الجميع من خطأ القبطان».
+### 6. Limits
+Ordinary selfishness does not make the culprit harmless. A cornered coward is more dangerous and crueler than a theatrical villain, because he can justify any atrocity for one moment of survival. Do not let realism turn cold and drain the tension from critical moments.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Mouthwashing*، ليس Jimmy «شريراً كرتونياً»؛ فجرائمه وتخاذل Curly نابعة من الجبن اليومي المألوف، وبيئة العمل السامة، والتهرب من المساءلة، مما يجعل المأساة أشد إيلاماً وواقعية. وتقول Johanna Kasurinen في [محاضرتها «Unseen and Unsaid»](https://www.youtube.com/watch?v=ftU11EgP3yo) إن شخصياتها كلها جوانب منها، وخصوصاً Jimmy: أخذت أسوأ ما فيها تحت الضغط ومدّته إلى أقصاه (وللاستزادة: [مقابلة MinnMax](https://www.youtube.com/watch?v=bSK8kWoAlD0)).
-- وفي *Firewatch*، تتلاشى مؤامرة الحكومة الخيالية لتكشف عن Ned Goodwin—ليس شريراً أسطورياً بل أب مكسور مرعوب من مواجهة المجتمع بعد وفاة ابنه في حادث تسلق—فيمارس التجسس والتخويف بدافع خوف بشري عاجز ومؤلم ([Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal)).
+### 7. Taste test
+> **Ask:** Even in the worst act, does the culprit privately believe they are forced, wronged, or fixing the situation?
+>
+> **Reject if:** the culprit calls themselves a villain or shows off a cold, brilliant plan with no selfish, down-to-earth motive.
 
-### 5. تطبيقها في الإنتاج
-أثناء مراجعة المسودة الأولى لقصة اللعبة، طبّق تمرين «التجريد الدرامي»: اكتب ملخّص جريمة الجاني في 3 جُمل خبرية جافة بلا أي صفات مبالغة. إذا احتاج الملخص إلى كلمة «جنون غامض» أو «قوة شريرة سيطرت عليه» لتفسير أفعاله، فالجاني غير مكتوب بعد ويجب إعادة بناء دافعه حول مصلحة ضيقة أو خوف إنساني واضح.
+## 19. Understand the character without excusing the harm
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الأنانية العادية لا تعني «الضعف السردي» أو أن الجاني بلا خطورة؛ الجبان المحشور في الزاوية أخطر وأكثر قسوة من الشرير المسرحي لأنه يبرّر لنفسه أي فظاعة للحظة نجاة. لا تُحوّل واقعيته إلى برود يقلل من توتر اللحظات الحرجة.
+**Use when:** you are writing hurtful human mistakes that need both understanding and accountability.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يعتقد الجاني في قرارة نفسه أنه مضطر أو مظلوم أو «يصلح الموقف»، حتى في أبشع أفعاله؟
-> **شرط الرفض:** إذا وصف الجاني نفسه بالشرير أو استعرض خطة عبقرية باردة بلا دافع أناني أرضي قريب من الواقع، فالشخصية ميتة كشرير كرتوني ويجب إعادة تأريضها نفسياً.
+### 1. Human core
+Weak writing falls into one of two traps. It clears a beloved protagonist of all harm because they are going through a hard time, or it turns them into an unbearable monster. The better path is narrower: laugh with the character, understand why they act out, then in the same scene watch them wound someone who loves them and pay for it, with no quick forgiveness.
 
----
+### 2. In practice
+- Let the beloved character commit an embarrassing social mistake that really hurts (ruining a friend's important moment, a cruel remark out of jealousy, running away when needed). A broken cup is a fake, cute mistake.
+- Give the injured person an honest, angry reaction and the full right to push back. No forgiveness after one line of apology or by the end of the scene.
+- Keep the consequences hanging for at least one full chapter: a cold greeting, sideways looks, missing jokes.
+- Do not put music under the hurtful moment that justifies it. Awkward silence shows how cruel the words were.
 
-## 19. التعاطف مع شخصيات معيبة دون تبرير أذاها أو تلميعه (Holding Empathy Without Excusing Harm)
+### 3. Dead vs alive
+- **Dead:** the heroine cruelly insults her exhausted friend, who smiles at once with angelic wisdom. "I know you don't mean it. You're just stressed about the mystery. Come on, let's finish the mission!"
+- **Alive:** the lost heroine gets drunk at a party and humiliates her worn-out friend in front of strangers, out of a childish fear of being alone. On the way home the friend stops the car. "You're sad. Okay. I'm sad. I don't get to set fire to your life about it." Neither of them speaks for the rest of the drive.
 
-### 1. الجوهر البشري
-الكتابة السطحية تقع دائماً في أحد فخَّين: إما تبرئة البطل المحبوب من كل أذى يرتكبه بحجة أنه «يمر بفترة صعبة»، أو شيطنته بالكامل ليصبح وحشاً لا يُطاق. النضج الفني الحقيقي يسير على الحبل المشدود بينهما: أن تضحك مع الشخصية وتفهم من أعماق قلبك لماذا تتألم وتتهور، وفي المشهد نفسه تدعها تجرح شخصاً يحبها وتتحمّل أمام عينيك ثمن أذاها دون مسامحة سريعة ورخيصة.
+### 4. In real games
+- In *Night in the Woods*, the player feels strongly for Mae's distress, but the game never excuses how she hurts Bea at the party or her destructive past. Bea gets a scorching confrontation whose scar remains. [Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods) describes Bea as weighed down by her responsibilities and finding release in fooling around with Mae.
+- In *Firewatch*, the player carries real grief over Henry and Julia, while Delilah's wary replies quietly show that his escape is still a cruel abandonment that jokes cannot repair ([Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal)).
+- In *Oxenfree*, Clarissa's cruelty to Alex erupts from her mourning for Michael. The game keeps both her wound and Alex's bitterness unsoftened, and lets the player comment on Alex's past in ways that can change her relationships ([How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation)).
 
-### 2. التنفيذ العملي
-- اسمح للشخصية المحبوبة بارتكاب **خطأ اجتماعي محرج ومؤذٍ حقاً** (تخريب لحظة مهمة لصديق، إلقاء تعليق قاسٍ بدافع الغيرة، أو الهروب وقت الحاجة الحقيقية) بدل الأخطاء «اللطيفة» المزيّفة مثل كسر كوب.
-- أعطِ الطرف المتضرر **ردّ فعل صادقاً وغاضباً وحقاً كاملاً في الصدّ**؛ امنع أن يسامح الضحية البطل بعد جملة اعتذار واحدة أو بحلول نهاية المشهد.
-- اجعل العواقب **تبقى معلّقة لفصل كامل على الأقل** (برودة في التحية، نظرات جانبية، غياب المزاح المعتاد)، ليشعر اللاعب بثقل الحرج الإنساني الحقيقي.
-- لا تضع موسيقى درامية تبرّر فعل البطل أثناء لحظة الأذى؛ الصمت المحرج هو أفضل مرآة تكشف قسوة ما قيل.
+### 5. In production
+After any fight or betrayal, set a simple relationship state in the dialogue engine (`tension_flag = true`). It switches the NPC's automatic greetings in shared spaces from warm to curt for a full day or chapter. Clear it only through a later practical act, never through an instant "sorry" option.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطلة تهين صديقتها المرهقة بقسوة، فتبتسم الصديقة فوراً بحكمة ملائكية وتقول: «أعلم أنكِ لا تقصدين، أنتِ فقط متوترة من الغموض، هيا نكمل المهمة!»، فتنعدم أي كرامة إنسانية للعلاقة.
-- **حيّ ✅ (ذائقة بشرية):** بطلة تائهة تسكر في حفلة وتحرج صديقتها المنهكة أمام الغرباء بدافع خوف طفولي من الوحدة؛ فتوقفها الصديقة في طريق العودة وتصرخ بمرارة حقيقية مبيّنة أن ألمها الشخصي ليس عذراً لتدمير حياة من حولها، وتترك البطل في صمت خانق طوال الطريق.
+### 6. Limits
+An endless run of shouting and insults, with no tenderness, confession, or attempt at repair, sends the player away exhausted. Honest cruelty needs honest affection before it.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Night in the Woods*، يتعاطف اللاعب بشدة مع اضطراب Mae وشعورها بالضياع، لكن اللعبة لا تبرّر أبداً تهورها الجارح مع Bea في الحفلة أو سلوكها المدمر في الماضي، بل تمنح Bea لحظة مواجهة حارقة تبقى ندبتها حاضرة. ويصف [Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods) Bea بأنها ترزح تحت ثقل مسؤولياتها وتجد في العبث مع Mae متنفساً.
-- في *Firewatch*، يحمل اللاعب حزناً حقيقياً على مأساة Henry مع Julia، لكن ردود Delilah المتوجسة تكشف بهدوء أن هروبه يظل تخلياً قاسياً لا تُصلحه النكات ([Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal)).
-- وفي *Oxenfree*، تنفجر قسوة Clarissa ضد Alex من قلب حدادها على Michael، لكن اللعبة تحفظ قسوة جرحها ومرارة Alex معاً دون تجميل، وتترك للاعب أن يعلّق على ماضي Alex بما قد يغيّر علاقاتها ([How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation)).
+### 7. Taste test
+> **Ask:** When the protagonist or a friend does something harmful, does the player understand why and still say aloud, "No, that was bad"?
+>
+> **Reject if:** the people around them rush to justify and forgive the harm within a minute so the player is not upset. Keep the wound open.
 
-### 5. تطبيقها في الإنتاج
-أضف حالة علاقة بسيطة (`tension_flag = true`) في محرك الحوار بعد أي مشهد شجار أو خذلان، تُبدّل تحيات الـ NPC التلقائية في المساحة المشتركة من الدافئة إلى المقتضبة الباردة لمدّة يوم أو فصل كامل، ولا تُصفّر هذا العلم إلا عبر فعل عملي متأخر (لا عبر خيار حوار «آسف» فوري).
+## 20. Let side characters leave without the player
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّلت اللعبة إلى سلسلة لا تنتهي من الصراخ والشجار والإهانة دون لحظات حنان واعتراف ومحاولة إصلاح، فسيغادر اللاعب التجربة مُنهكاً نفسياً. القسوة الصادقة تحتاج قبلها مودة صادقة حتى نكتـرث حين ينكسر الزجاج.
+**Use when:** you are stopping NPCs from becoming statues that wait for the player's orders.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عندما يخطئ البطل أو صديقه خطأً مؤذياً، هل يجد اللاعب نفسه يفهم دافعه وفي الوقت نفسه يقول بصوت مسموع: «لا، هذا فعلاً تصرف سيئ وغير مقبول»؟
-> **شرط الرفض:** إذا سارعت الشخصيات المحيطة بتبرير أذى البطل ومسامحته خلال دقيقة كي لا يتضايق اللاعب، فالكتابة جبانة وميتة ويجب إبقاء أثر الجرح حياً.
+### 1. Human core
+A mystery world stops being believable when everyone in town is frozen until the player arrives. Real people move away, lose jobs, fall ill, and book tickets whether you helped or not. When side characters move on, the time spent with them has value.
 
----
+### 2. In practice
+- Give each main side character (4 to 6 of them) a personal goal of survival or departure outside the main plot: a ticket out for a daughter, a bigger restaurant, escape from a syndicate, a store's debts.
+- Tie some of these fates to visible time counters or day cycles that advance on their own. If the player is busy elsewhere, the ship leaves or the chance closes without them.
+- Design silent changes in places: a food stall closed for two days, a store with new decor, a wall message about someone's departure, two side characters who meet and start a project without the player.
+- Let some refuse the protagonist's offer, or make a sudden decision for themselves and their family against what the player wanted.
 
-## 20. شخصيات ثانوية تمتلك مصائرها الخاصة خارج محور اللاعب (Self-Contained NPCs With Independent Survival Agendas)
+### 3. Dead vs alive
+- **Dead:** a father stands on the same dock for thirty days repeating, "Please help me find the tickets before the ship leaves tomorrow!" The ship never leaves until the player clicks his quest.
+- **Alive:** a dockworker with a little girl works brutal shifts for tickets on a migrant ship with a real departure after a set number of cycles. Help him and mind the child, and your lives become entangled. Come late, or fail to secure a third ticket, and you say goodbye at the gate.
 
-### 1. الجوهر البشري
-أسرع طريقة لقتل تصديق عالم الغموض هي أن يكتشف اللاعب أن سكان البلدة أو المحطة مجمّدون في الزمان ينتظرونه ليحرك حياتهم وكأنهم تماثيل في متحف. البشر الحقيقيون يغادرون المدينة، يخسرون وظائفهم، يمرضون، أو يحجزون تذاكر السفر سواءً ساعدتهم أم انشغلت بمغامرتك. حين يشعر اللاعب أن الشخصيات الثانوية تمضي قدماً في حياتها ومخاطرها المستقلة، يصبح العالم كبيراً ومهيباً، وتكتسب كل دقيقة يقضيها معها قيمةً لا تُعوّض.
+### 4. In real games
+- In *Citizen Sleeper*, residents of Erlin's Eye such as Lem and Mina, Dr. Sabine, and bar owner Tala follow independent cycle counters (Clocks), pursuing survival, dreams, and departure with or without the player. In the [Gareth Damian Martin Interview](https://www.pointnthink.fr/en/interview-gareth-damian-martin-2/), Martin describes imagining the characters as points in a constellation around the Sleeper, whose stories you can follow or ignore. In [How Citizen Sleeper Was Inspired by Gig Work](https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work), Martin says they were drawn from people met at various jobs.
+- In *Night in the Woods*, Gregg and Angus go ahead with their plan to leave for Bright Harbor, and Bea faces what her store demands. Life did not pause for Mae. [Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods) observes that the stumbling band practice makes the player feel Mae has become a stranger after her absence.
 
-### 2. التنفيذ العملي
-- امنح كل شخصية ثانوية رئيسية (4–6 شخصيات) **هدف نجاة أو رحيل شخصياً** لا يرتبط بالحبكة الرئيسية للبطل (مثلاً: جمع ثمن تذكرة خروج لابنته، توسعة مطعم، الهروب من نقابة، أو دفع ديون متجر).
-- اربط بعض هذه المصائر بـ **عدّادات زمنية مرئية أو دورات أيام** تتقدم تلقائياً مع مرور الوقت؛ إذا انشغل اللاعب بأمر آخر، تتحرك السفينة أو تنغلق الفرصة بدونه.
-- صمّم **تغييرات مكانية صامتة** تعكس حياتهم المستقلة: كشك طعام يغلق ليومين، متجر يتغير ديكوره، رسائل معلّقة على الجدران تذكر رحيل شخصية، أو شخصيتان ثانويات تلتقيان وتبدآن مشروعاً معاً دون تدخّل اللاعب.
-- اسمح لبعض الشخصيات الثانوية **برفض عرض البطل** أو اتخاذ قرار مفاجئ يخدم مصلحتها وأسرتها حتى لو خالف ما تمنّاه اللاعب.
+### 5. In production
+Use a light clock system borrowed from tabletop games. Each side story is a `Resource` with `current_ticks`, `max_ticks`, and `deadline_day`. At the end of each day or cycle the clock advances one step on its own. When it fills, the NPC moves to the next state (travel, promotion, loss, store closed). Update the location's description or leave a small farewell note, with no expensive cutscene.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** أب يقف في الرصيف نفسه لثلاثين يوماً يكرر الجملة ذاتها: «أرجوك ساعدني في إيجاد التذاكر قبل إقلاع السفينة غداً!»، بينما السفينة لا تقلع أبداً حتى يقرر اللاعب الضغط على مهمته.
-- **حيّ ✅ (ذائقة بشرية):** عامل ميناء وأب لطفلة يعمل في نوبات شاقة ليفوز بتذاكر سفينة مهاجرة لها موعد إقلاع حقيقي بعد دورات محددة؛ إن ساعدته وساعدت في رعاية طفلته تتشابك حياتكما، وإن تأخرت أو قصّرت في تأمين تذكرة ثالثة، يحين موعد الإقلاع الحقيقي وتُضطر لتوديعهما عند البوابة.
+### 6. Limits
+Do not hide an important character's departure and then punish the player with a lost storyline and no warning. Say it in natural dialogue or a clear counter ("Ship goes in four cycles"), so the player feels responsible and not cheated.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Citizen Sleeper*، تتحرك حياة سكان محطة Erlin's Eye مثل Lem وMina والطبيبة Sabine وصاحبة الحانة Tala وفق عدّادات دورات مستقلة (Clocks)؛ فهم يسعون لنجاتهم وأحلامهم ورحيلهم خارج المحطة سواءً تمكّن اللاعب من مرافقتهم أم بقي خلفهم. ويقول Martin في [Gareth Damian Martin Interview](https://www.pointnthink.fr/en/interview-gareth-damian-martin-2/) إنه تخيّل الشخصيات نقاطاً في كوكبة حول الـ Sleeper لك أن تتبع قصة أيّ منها أو تتجاهلها، وفي [How Citizen Sleeper Was Inspired by Gig Work](https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work) إنه استمدّهم ممن قابلهم في أعماله.
-- وفي *Night in the Woods*، يمضي Gregg وAngus في خطتهما الجادة للرحيل إلى Bright Harbor، وتواجه Bea استحقاقات متجرها، مما يذكّر Mae بمرارة أن الحياة لا تتوقف انتظاراً لعودتها. ويلاحظ [Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods) أن تدريب الفرقة المتعثّر يُشعر اللاعب بأن Mae صارت غريبة بعد غيابها.
+### 7. Taste test
+> **Ask:** If the player ignores a side character for three days or chapters, has that character's situation, place, or fate really changed on their return?
+>
+> **Reject if:** every side character stays frozen on one spot, repeating the same request forever until the player clicks. Give the world running clocks.
 
-### 5. تطبيقها في الإنتاج
-استعمل نظام عدّادات خفيف مستوحى من ألعاب الطاولة: لكل خط قصة ثانوي `Resource` يحتوي على `current_ticks`, `max_ticks`, و`deadline_day`. مع نهاية كل يوم/دورة، يتقدّم العدّاد خطوةً واحدةً مستقلةً، وعند اكتماله ينتقل الـ NPC لحالته التالية (سفر، ترقية، خسارة، إغلاق متجر) مع تحديث وصف الموقع أو ترك رسالة وداع صغيرة دون الحاجة لمشاهد سينمائية مكلفة.
+## 21. Hand the game to an opposite antagonist
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-لا تُخفِ مواعيد رحيل الشخصيات المهمة بالكامل ثم تعاقب اللاعب فجأة بضياع خط قصة أحبّه دون إنذار! أبلغه عبر الحوار الطبيعي أو مؤشر عدّاد واضح أن الوقت يضيق («السفينة تغادر بعد أربع دورات»)، حتى يشعر اللاعب بمسؤولية الاختيار لا بغدر النظام.
+**Use when:** you are switching antagonists between chapters to renew the game's artistic and intellectual energy.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو تجاهل اللاعب شخصية ثانوية لثلاثة أيام أو فصول، هل سيتغير وضعها أو مكانها أو مصيرها فعلياً حين يعود إليها؟
-> **شرط الرفض:** إذا بقيت كل شخصية ثانوية متجمّدة في بقعتها تكرّر نفس الطلب المعلّق إلى الأبد في انتظار نقرة اللاعب، فالعالم ميت كواجهة مهام ويجب منحه ساعات زمنية حية.
+### 1. Human core
+After three hours the player gets used to even a great antagonist. A stronger boss with thicker armor does not fix that. Handing the world to someone with the opposite philosophy does. Follow a theatrical, emotional lover of candles and stories with a cold, sarcastic machine that loves spreadsheets and despises sentiment, and the player starts to miss the first jailer.
 
+### 2. In practice
+- Define the conflict on 4 opposed axes: light and color (warm, organic / cold, fluorescent), speech (poetic, theatrical / clipped, sarcastic), attitude to the player (wants to impress you and prolong the session / wants to use you and finish fast), and attitude to rules (breaks them for drama / worships optimization and math).
+- Plant the second antagonist early as a minor voice or grumbling prisoner in chapter one, so the player knows the philosophy before it takes power.
+- Keep the core loop (cards, puzzles, exploration) but repaint every visual effect, sound, and error message in the new antagonist's taste. The instant contrast creates the surprise.
+- Have the second antagonist openly mock the first one's touches, so the player defends a world they were trying to escape an hour ago.
 
-## 21. تضاد الخصم العاطفي الحالم مع الخصم البارد المهووس بالكفاءة (Ideological Antagonist Foil Contrast)
+### 3. Dead vs alive
+- **Dead:** the first villain is replaced by his Supreme Master, in the same dark robe with the same angry voice, only bigger and with double health.
+- **Alive:** after hours in a warm wooden cabin run by a narrator obsessed with forests and masks, you are dropped into a cold blue factory. The robot in charge yawns at the story. "Skip, skip. Can you play faster? I have a quota." You miss the dark of the cabin.
 
-### 1. الجوهر البشري
-في ألعاب الغموض الممتدة عبر فصول متعددة، حتى أعظم خصم قد يعتاده اللاعب وتخفت رهبته بعد ثلاث ساعات. أذكى صدمة بنيوية لتجديد الروح الفنية للّعبة ليست «زعيم أقوى بدرع أكبر»، بل تسليم زمام العالم لخصم جديد يمثّل **النقيض الفلسفي والفني** للخصم الأول: إذا كان الأول مسرحياً عاطفياً يعشق الشموع والقصص، فاجعل خليفته بارداً آلياً ساخراً يعشق الجداول والكفاءة ويحتقر «الخيال العاطفي». فجأة يفتقد اللاعب سجّانه الأول ويكتشف معنى الفن في مواجهة الآلة.
+### 4. In real games
+- In *Inscryption*, Daniel Mullins makes a hard shift when the sarcastic robot `P03` takes control from `Leshy` in the third act. The warm forest, carved wood, and care for mood give way to a harsh blue factory screen that mocks story as nonsense. The contrast alone reveals what was beautiful and sad about `Leshy` ([Inscryption: Winning Isn't Everything](https://uppercutcrit.com/inscryption-winning-isnt-everything/), [Inscryption's Journey From Game Jam to Cult Classic](https://www.gamedeveloper.com/marketing/-i-inscryption-s-i-journey-from-game-jam-joint-to-cult-classic)).
 
-### 2. التنفيذ العملي
-- حدّد محور الصراع الأيديولوجي بين الخصمين على 4 أبعاد متقابلة: **الإضاءة واللون** (دافئ/عضوي مقابل بارد/فلورسنت)، **أسلوب الكلام** (شاعري مسرحي مقابل مختصر ساخر بارد)، **موقف من اللاعب** (يريد إبهارك وإطالة الجلسة مقابل يريد استغلالك لإنهاء مهمته بأسرع وقت)، و**موقفه من القواعد** (يكسرها لأجل الدراما مقابل يعبد التحسين والرياضيات).
-- ازرع الخصم الثاني مبكراً كصوت ثانوي أو سجين متذمّر في الفصل الأول، بحيث يفهم اللاعب فلسفته قبل أن يتولّى الحكم لاحقاً.
-- حافظ على جوهر حلقة اللعب نفسها (البطاقات، الألغاز، الاستكشاف) لكن أعد طلاء كل مؤثر بصري وصوتي ورسالة خطأ وفق ذوق الخصم الجديد؛ التباين الفوري هو الذي يصنع الدهشة.
-- اجعل الخصم الثاني يسخر بصراحة من لمسات الخصم الأول، فيندفع اللاعب لا شعورياً للدفاع عاطفياً عن العالم الذي كان يحاول الهرب منه قبل ساعة.
+### 5. In production
+Treat the switch as a modular audiovisual theme (`ThemeResource` in Godot). When control changes, swap one bundle containing `ColorPalette`, `FontStyle`, `UISoundBank`, and `NarratorVoiceBank` on top of the same game engine and base interfaces. The whole game seems to change and no core system is rewritten.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** استبدال الشرير الأول بـ «سيده الأعظم» الذي يرتدي نفس الرداء المظلم ويتحدث بنفس النبرة الغاضبة ولكن بحجم أكبر وصحة مضاعفة، دون أي تبدل في فلسفة العالم أو مزاجه.
-- **حيّ ✅ (ذائقة بشرية):** بعد ساعات في كوخ خشبي دافئ يديره راوٍ مهووس بالغابات والأقنعة، تنتقل فجأة إلى مصنع أزرق بارد يديره روبوت ساخر يتثاءب من القصة ويطلب منك تسريع اللعب ويهتم فقط بالكفاءة والتفوق التقني، فتشتاق فجأة لظلام الكوخ الأول.
+### 6. Limits
+If the efficiency-obsessed antagonist is dull and monotonous for hours, the player will feel that the game got worse after act one. Give the cold one biting sarcasm, a fast pace, and inventive fourth-wall breaks (meta-tricks) that are fun in their own right.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Inscryption*، يخلق Daniel Mullins تحوّلاً نفسياً وفنياً ساحقاً حين ينتزع الروبوت الساخر `P03` السيطرة من `Leshy` في الفصل الثالث؛ فتتبدّل الغابة الدافئة والخشب المنحوت والاهتمام بالجو الدرامي إلى شاشة مصنع زرقاء قاسية تسخر من «الهراء القصصي»، مما يكشف عبر التضاد وحده جمال وحزن `Leshy` ([Inscryption: Winning Isn't Everything](https://uppercutcrit.com/inscryption-winning-isnt-everything/)، [Inscryption's Journey From Game Jam to Cult Classic](https://www.gamedeveloper.com/marketing/-i-inscryption-s-i-journey-from-game-jam-joint-to-cult-classic)).
+### 7. Taste test
+> **Ask:** Just 10 minutes after the second antagonist takes over, does the player miss the first one's style and warmth, even though he was their jailer?
+>
+> **Reject if:** only the name and background color changed while speech, pace, and attitude to the player stayed similar. Stretch the ideological gap as far as it goes.
 
-### 5. تطبيقها في الإنتاج
-أدر هذا التبديل كـ «موضوع بصري وصوتي معياري» (`ThemeResource` في Godot): عند تبدّل الخصم المسيطر، بدّل حزمة واحدة تشمل `ColorPalette`, `FontStyle`, `UISoundBank`, و`NarratorVoiceBank` فوق نفس محرك اللعب والواجهات الأساسية. بهذا تضاعف إحساس التحول الكلي للعبة دون إعادة برمجة أنظمتها الأساسية من الصفر.
+## 22. Leave part of the past unexplained
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا جعلت الخصم البارد المهووس بالكفاءة مملاً ورتيباً أكثر من اللازم لعدة ساعات متواصلة، فسيشعر اللاعب أن اللعبة «تدهورت» بعد الفصل الأول بدلاً من أن تتطور. امنح الخصم البارد سخرية لاذعة، وسرعة إيقاع، وكسراً مبتكراً للجدار الرابع (Meta-Tricks) ليظل ممتعاً بحد ذاته رغم برودته.
+**Use when:** you are editing character backgrounds and cutting clinical explanations.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد 10 دقائق فقط من تولي الخصم الثاني للزمام، هل يشعر اللاعب بوحشة حقيقية تجاه أسلوب ودفء الخصم الأول رغم أنه كان سجّانه؟
-> **شرط الرفض:** إذا لم يتغيّر سوى اسم الخصم ولون خلفيته بينما بقي أسلوب الكلام والإيقاع والموقف من اللاعب متشابهين، فالتضاد ميت ويجب شدّ الفجوة الأيديولوجية بينهما للنهاية.
+### 1. Human core
+Real people do not hand over an ordered biography at the third meeting, or explain why they sleep with the light on. Explain every wound and the character becomes a wiki article, read and forgotten. Leave 30% in shadow and players keep thinking about the person after they quit.
 
----
+### 2. In practice
+- Apply a 70/30 iceberg. As the writer, know 100% of the history. Show only the fragments that serve the current tension, and keep 30% of the questions without a final answer (Was she lying on that call? Why did she never go back to her city?).
+- Remove self-explaining lines ("I don't trust people because my father left us in 2008"). Replace them with a sharp, unclear reaction to a certain topic, then a change of subject.
+- Use conflicting, unresolved evidence: an old photo torn in half, a name deleted from a record, a small contradiction between two versions of the past, with no final explanation scene.
+- Aim the mystery at the distance between people. The game's main puzzle should reward curiosity with clear answers, while the characters keep their right to privacy.
 
-## 22. إبقاء مساحات غامضة في ماضي الشخصية بدل ملف ويكي مشروح (Preserving Character Mystery Over Clinical Backstories)
+### 3. Dead vs alive
+- **Dead:** a Character Files menu with 400 words per person: date of birth, blood type, and childhood trauma in clinical detail, readable before you have talked twice.
+- **Alive:** a forest supervisor mentions in passing the name of a man she left behind. "You going back to him? In the fall?" Static. "Your east trail's flooded, by the way." You never learn the whole truth of why she ran.
 
-### 1. الجوهر البشري
-البشر الحقيقيون لا يسلّمونك سيرة ذاتية مرتّبة في اللقاء الثالث، ولا يشرحون لك لماذا ينامون والضوء مفتوح أو لماذا افترقوا عن آخر شريك. حين تشرح اللعبة كل جرح في ماضي الشخصية وتغلقه بعقدة تفسيرية نظيفة، تموت الشخصية في ذهن اللاعب وتتحوّل إلى مقال ويكي مقروء ومنسيّ. أما ترك 25–30% من ماضيها في الظلّ فيُبقيها حية ومتنفسة في خيال اللاعب بعد إغلاق اللعبة بسنوات.
+### 4. In real games
+- In *Firewatch*, much of Delilah's private life, and why she keeps escaping to the forest each year, stays open, and players have argued about her intentions for years. [Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) notes that the story's realism, up to its ending, split players between love and disappointment.
+- In *Dredge*, the sailor's past and link to the mysterious Collector stay buried in foggy reflections and scattered notes. [Dredge Narrative Evolution](https://www.gamedeveloper.com/design/dredge-wasn-t-originally-going-to-be-a-narrative-game-but-then-it-became-one-of-2023-s-best) mentions an early idea, later dropped, in which the islands stood for the stages of grief, and says it helped settle the story's structure.
+- In *Oxenfree*, memories of Michael's drowning leave painful gaps that Alex never explains in a full speech. In [How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation), Adam Hines says Alex is at a moment in her life when she chooses who she wants to be.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **«جبل الجليد 70/30»**: اعرف أنت ككاتب 100% من تاريخ الشخصية، لكن اكشف للاعب فقط الشظايا التي تخدم التوتر الحالي، واحتفظ بـ 30% من الأسئلة بلا إجابة نهائية (مثال: هل كانت تكذب في تلك المكالمة؟ لماذا لم تعد لمدينتها أبداً؟).
-- أزل كل عبارات «السرد التفسيري الذاتي» من أفواه الشخصيات («أنا لا أثق بالناس لأن والدي هجرنا عام 2008») واستبدلها بردّ فعل غامض وحاد عند سماع موضوع معين ثم تغيير دفة الحديث.
-- استخدم **الأدلة المتعارضة غير المحسومة**: صورة قديمة ممزقة النصف، اسم محذوف من سجل، أو تناقض طفيف بين روايتين عن الماضي دون «مشهد تفسير نهائي» يحسم الحقيقة للجميع.
-- اجعل الغموض يخدم **شعور المسافة الإنسانية** لا الألغاز الميكانيكية؛ فاللغز الرئيسي للّعبة يجب أن يُكافئ فضول اللاعب بإجابات واضحة، بينما تظل أعماق البشر محتفظة بحقها في الكتمان.
+### 5. In production
+Do a scissors pass on the dialogue. Find any passage over 4 lines where a character explains their past, and delete the explanatory half, keeping the raw feeling or the passing name. Do not add a Character Bios tab. Use very short handwritten notes from the protagonist's incomplete point of view.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قائمة «ملفات الشخصيات» في الواجهة تحتوي على 400 كلمة لكل شخصية تسرد تاريخ ميلادها، وفصيلة دمها، وصدمة طفولتها بالتفصيل السريري المملّ قبل أن تتحدث معها مرتين.
-- **حيّ ✅ (ذائقة بشرية):** مشرفة غابات تذكر عابراً اسماً لرجل تركته خلفها ثم تصمت فجأة حين يسألها البطل إن كانت ستعود إليه في الخريف، وتنتهي اللعبة دون أن تعرف أبداً الحقيقة الكاملة لهروبها، فتظل تشعر بأنها إنسانة حقيقية خارج قبضتك.
+### 6. Limits
+Human mystery is different from lazy, unfinished writing. If the player never senses weight behind the silence, the character looks empty. The painful secret must be felt even if it is never fully explained.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Firewatch*، تظل مساحات واسعة من حياة Delilah الخاصة وسبب تكرار هروبها السنوي للغابة معلّقة دون ملف تفسيري مغلق، وهو ما يمنحها واقعية نادرة ويبقي نقاش اللاعبين حول نواياها حياً لسنوات. ويشير [Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) إلى أن واقعية القصة حتى نهايتها قسمت اللاعبين بين محبّ وخائب.
-- في *Dredge*، يبقى ماضي البحّار وعلاقته بالجامع الغامض مطموراً في انعكاسات ضبابية وملاحظات متفرقة تترك مساحة للشك والتأويل النفسي. ويذكر [Dredge Narrative Evolution](https://www.gamedeveloper.com/design/dredge-wasn-t-originally-going-to-be-a-narrative-game-but-then-it-became-one-of-2023-s-best) أن فكرة أولى (تُركت لاحقاً) جعلت الجزر تمثّل مراحل الحزن، وأنها أعانت على تثبيت بنية القصة.
-- وفي *Oxenfree*، تترك ذكريات غرق Michael فجوات صمت مؤلمة لا تشرحها Alex أبداً في خطبة كاملة، مما يجعل حزنها صادقاً لا سريرياً. ويقول Adam Hines في [How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation) إن Alex في لحظة من حياتها تختار فيها من تريد أن تكون.
+### 7. Taste test
+> **Ask:** After finishing, is the player still curious about details of the main character's past without feeling that the story is incomplete or broken?
+>
+> **Reject if:** the player can sum up every motive and the whole past as a closed medical list from in-game text files. Strike the clinical explanations.
 
-### 5. تطبيقها في الإنتاج
-أثناء تحرير الحوارات، أجرِ «تمرين المقصّ»: ابحث عن أي فقرة تتجاوز 4 أسطر تشرح فيها شخصيةٌ ماضيها للبطل، واحذف نصفها التفسيري تماماً مع الإبقاء فقط على الشعور الخام أو الاسم العابر. ولا تفتح في واجهة لعبتك تبويباً لسيرة الشخصيات الذاتية (Character Bios)؛ استبدله بملاحظات يدوية قصيرة جداً يكتبها البطل من منظوره الناقص.
+## 23. Write teenagers who wound and then defend
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الغموض الإنساني الجذاب يختلف جذرياً عن «الكتابة الكسولة غير المكتملة»؛ إذا لم يلمس اللاعب أصلاً وجود ثقل حقيقي خلف صمت الشخصية، فلن يراها غامضة بل فارغة. يجب أن يشعر اللاعب أن هناك سراً موجعاً ينبض تحت السطح حتى وإن لم يُشرح بالكامل.
+**Use when:** you are writing a group of teenagers or young adults who should sound their age, without idealizing them.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد إنهاء اللعبة، هل ما زال اللاعب يتساءل بفضول إنساني دافئ عن تفاصيل في ماضي الشخصية الرئيسية دون أن يشعر أن القصة ناقصة أو مكسورة؟
-> **شرط الرفض:** إذا استطاع اللاعب تلخيص كل دوافع الشخصية وماضيها كقائمة نقاط طبية مغلقة من خلال ملفات نصية داخل اللعبة، فالغموض ميت ويجب شطب الشروحات السريرية.
+### 1. Human core
+Adults writing teenagers tend to fall into dated slang or a perfect, artificial kindness. Real groups swing fast. Someone is cruel out of jealousy or embarrassment, then five minutes later fiercely defends the same friend when danger hits. That quick contradiction makes the group believable under fear.
 
----
+### 2. In practice
+- Write crossed tensions inside the group before the supernatural threat arrives (old jealousy, a lost best friend, an intruding stepbrother, a one-sided crush, embarrassment about class). Do not start them united and happy.
+- Let them interrupt, stammer, and take things back. An extra tail on a sentence ("...I mean, I don't know, forget it") can be cut off naturally by the player's line.
+- Apply the 5-minute swing: a stinging scene of hurtful sarcasm, followed at once by an outside threat in which the sarcastic one jumps to protect the person they were attacking.
+- Avoid trending memes and slang, which expire within a year. Get the modern sound from nervous rhythm, jumps between topics, and hurtful honesty.
 
-## 23. ديناميكية المراهقين الحادة والمتناقضة بين القسوة والولاء (Sharp-Edged Teen Dynamics With Contradictory Loyalties)
+### 3. Dead vs alive
+- **Dead:** each teenager waits politely for the last to finish, then answers in balanced sentences. "I feel we need to work together now, friends, because friendship is our real strength!"
+- **Alive:** "At least your brother got out of this town." Nobody laughs. She storms off toward the beach. Minutes later the radio static swallows her, and the heroine goes in after her. "Don't leave me here. Please. Don't."
 
-### 1. الجوهر البشري
-البالغون حين يكتبون مراهقين يسقطون غالباً في إحدى كارثتين: إما لغة قديمة مبتذلة («يا رفاق هذا رائع جداً!») أو لطف مثالي مصطنع لا يشبه المراهقة الحقيقية. في الواقع، ديناميكية المراهقين واليافعين عاصفة متقلبة: قسوة لسان مفاجئة بدافع الغيرة أو الحرج، ثم دفاع مستميت وولاء أعمى لنفس الصديق بعد خمس دقائق حين يدهمهم الخطر. هذا التناقض السريع الصادق هو ما يجعل شلّة الأصدقاء تنبض بالدم الحقيقي في لحظات الرعب.
+### 4. In real games
+- In *Oxenfree*, Night School Studio's group (Alex, Ren, Nona, Jonas, Clarissa) talk over each other, trade hurtful sarcasm, and flinch at awkward silence. In moments of panic they show a fragile loyalty that catches the confusion of that age ([How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation), [The Joy of Oxenfree's Natural Dialogue](https://www.rockpapershotgun.com/the-joy-of-oxenfrees-natural-dialogue-system)).
 
-### 2. التنفيذ العملي
-- اكتب **توترات داخلية متقاطعة** داخل الشلّة قبل وصول الخطر الخارق (غيرة قديمة، صديق مفضّل مفقود، أخ غير شقيق دخيل، إعجاب غير متبادل، حرج من طبقة اجتماعية)، بحيث لا تبدأ المجموعة «متحدة وسعيدة».
-- اسمح للشخصيات **بالمقاطعة والتلعثم والتراجع عن الكلام** (إضافة ذيل كلامي زائد في نهاية الجمل مثل «...أقصد، لا أعرف، انسَ الأمر» يسهل قطعه طبيعياً بحوار اللاعب).
-- نفّذ قاعدة **«التقلب خلال 5 دقائق»**: مشهد لاسع يتبادلون فيه سخرية جارحة ومحرجة، يليه فوراً لحظة تهديد خارجي تُظهر كيف يقفز نفس الشخص الساخر لحماية من كان يهاجمه قبل قليل.
-- تجنّب العامية الرائجة المؤقتة (Memes وSlang تنتهي صلاحيتها خلال عام)؛ استمد حداثة الصوت من **الإيقاع العصبي والقفز بين المواضيع والصدق الجارح** لا من مصطلحات الإنترنت العابرة.
+### 5. In production
+Run group talk through real-time interruptible dialogue, without stopping the walk. Show 3 very short option bubbles (3–6 words each) that expire after 4–6 seconds. Treat a timeout as the silence option, which friends comment on with tension or sarcasm. In voice recording or text ticking, ask actors or writers for natural hesitations, and overlap the last 0.4 seconds of the previous line.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مجموعة مراهقين يتحدثون بأدب منمّق وينتظر كل منهم انتهاء زميله تماماً قبل أن يردّ بجمل متوازنة: «أشعر أننا بحاجة إلى التعاون الآن يا أصدقاء لأن الصداقة هي قوتنا الحقيقية!».
-- **حيّ ✅ (ذائقة بشرية):** فتاة تلسع البطلة بتعليق قاسٍ حول أخيها الراحل ثم تندفع بضيق نحو الشاطئ، وبعد دقائق حين يبتلعها تشويش راديو مخيف، تقاتل البطلة وسط الذعر لإنقاذها وتسمعها تهمس بخوف طفولي صادق: «لا تتركيني هنا وحدي، أرجوكِ».
+### 6. Limits
+If the cruelty becomes constant bullying with no regret and no moment of weakness, the player will root for the monster. Make each teenager's cruelty reveal a deep fear, and let the conflict melt quickly when the danger is real.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Oxenfree*، برع فريق Night School Studio في صياغة شلّة مراهقين (Alex, Ren, Nona, Jonas, Clarissa) يتقاطعون في الكلام، ويتبادلون السخرية الجارحة، ويتحسّسون من الصمت المحرج، ثم يكشفون في لحظات الهلع عن ولاء هش ومؤثر يلتقط ارتباك السن الحقيقي ([How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation)، [The Joy of Oxenfree's Natural Dialogue](https://www.rockpapershotgun.com/the-joy-of-oxenfrees-natural-dialogue-system)).
+### 7. Taste test
+> **Ask:** Read a page of the group's dialogue aloud. Does it sound like a confused, overlapping conversation between real people aged 17–20, or like a speech drafted in a company office?
+>
+> **Reject if:** every teenager finishes complete, grammatical paragraphs with perfect manners and no interruption, hesitation, or emotional contradiction. Break the sentences and add honest friction.
 
-### 5. تطبيقها في الإنتاج
-أدر محادثات الشلّة عبر نظام توقيت حيّ (Real-Time Interruptible Dialogue) دون إيقاف المشي: اعرض 3 فقاعات خيار قصيرة جداً (3–6 كلمات لكل فقاعة) تنتهي بمهلة 4–6 ثوانٍ، وتعامل مع انتهاء المهلة بوصفه **خيار الصمت** الذي يعلّق عليه الرفاق بتوتر أو سخرية. وفي التسجيل الصوتي أو النقر النصي، اطلب من الممثلين أو الكتاب إضافة تردّدات طبيعية وتداخل في آخر 0.4 ثانية من الجملة السابقة.
+## 24. Separate the cast by outline in the dark
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّلت قسوة المراهقين إلى تنمّر مستمر بلا ندم ولا لحظات ضعف حقيقية، فسيتمنى اللاعب أن يلتهمهم الوحش بدل إنقاذهم! احرص على أن تكشف قسوة كل مراهق عن خوفه العميق، وأن يكون الصراع سريع الذوبان عند الخطر الحقيقي.
+**Use when:** you are reviewing the character lineup for darkness and distance.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو قرأت صفحة حوار من شلّة المراهقين بصوت عالٍ، هل تبدو كمحادثة متداخلة مرتبكة بين شباب حقيقيين في سن 17–20 أم كخطاب مكتوب بعناية في مكتب شركة؟
-> **شرط الرفض:** إذا كان كل مراهق ينهي فقراته النحوية الكاملة بأدب مثالي دون مقاطعة أو تردد أو تناقض عاطفي، فالديناميكية ميتة ويجب تكسير الجمل وإشعال الاحتكاك الصادق بينها.
+### 1. Human core
+In a thriller the decisive event often happens in a dark corridor, in thick fog, or for a split second behind broken glass. If the player has to squint, or wait for a name box, to know who is there, the shock is gone.
 
----
+### 2. In practice
+- Put the full cast (4 to 7 characters) on one lineup sheet with clearly different heights and builds: at least 8–12% between neighboring heights, and varied shoulder widths and torso shapes (inverted triangle, short rectangle, thin column, wide curve).
+- Give each person one unmistakable visual hook that breaks the silhouette or catches light in the dark: a loud Hawaiian shirt, long dark hair with blue scrubs, a lit cigarette and long coat, the only red shirt in a gray world, or a specific instrument on the back.
+- No two main characters share the dominant color of their upper clothing. Separate luminance too, so they stay distinct in a full grayscale test.
+- Keep a unique head shape, hairstyle, or hat for each one. In overhead shots or fog, recognition starts from the outline of head and shoulders.
 
-## 24. التفريق البصري الفوري للظلال داخل طاقم صغير محدود (Instant Visual Silhouette Separation in Small Casts)
+### 3. Dead vs alive
+- **Dead:** five space crew members in the same blue uniform, with the same height, build, and short haircut. The player reads the names overhead every time.
+- **Alive:** five people on a cramped ship: a broad old man in a white undershirt, a young man in a flowered Hawaiian shirt, a nurse with long black hair and blue scrubs, a mutilated captain in bandages, and an assistant in faded gray. One glance down a corridor under red emergency lamps is enough.
 
-### 1. الجوهر البشري
-في ألعاب الإثارة النفسية والغموض، كثيراً ما يقع الحدث الحاسم في ممر مظلم، أو وسط ضباب كثيف، أو من مسافة كاميرا واسعة، أو لجزء من ثانية خلف زجاج مكسور. إذا اضطر اللاعب للتحديق أو انتظار ظهور مربع الاسم ليعرف من الشخص الواقف في نهاية الممر، فقد ماتت الصدمة وماتت اللحظة! تفريق الظلال والألوان للطاقم الصغير هو سلاح إخراجي يجعل العين البشرية تتعرف على كل فرد خلال `0.15` ثانية حتى في العتمة الكاملة.
+### 4. In real games
+- In *Night in the Woods*, the friends' silhouettes are fully separate: short, square Mae, tall, sharp Bea, Gregg the slim fox in a leather jacket, and Angus the big bear in a hat. The design background is in [GDC18: The Design of Night in the Woods](https://80.lv/articles/gdc18-the-design-of-night-in-the-woods).
+- In *Mouthwashing*, the five crew of the *Tulpar* are distinct at once through shoulders, clothes, and hair in dark, low-poly corridors. Johanna Kasurinen says in the [MinnMax interview](https://www.youtube.com/watch?v=bSK8kWoAlD0) that she wanted the five as different as possible, so the player reads a lot about them in one look.
+- In *Outer Wilds*, the Hearthian travelers stand out immediately through their posture and signature instrument beside a campfire in the dark.
 
-### 2. التنفيذ العملي
-- ضع طاقمك الكامل (4 إلى 7 شخصيات) في صفّ واحد (Lineup Sheet) على ارتفاعات وأحجام متباينة بوضوح: فرق طول لا يقل عن 8–12% بين القامات المتجاورة، وتنويع واضح في عرض الكتفين وتكوين الجذع (مثلث مقلوب، مستطيل قصير، عمودي نحيل، منحني عريض).
-- امنح كل شخصية **«خطّافاً بصرياً واحداً غير قابل للخلط»** يبرز خارج الظلّ أو يلمع وسط الظلام: قميص هاواي زاهٍ، شعر طويل داكن وزي تمريض أزرق، سيجارة مشتعلة وجاكيت طويل، قميص أحمر وحيد وسط عالم رمادي، أو آلة موسيقية محددة على الظهر.
-- طبّق قاعدة **«توزيع الألوان الحصرية»**: لا تتشارك شخصيتان رئيسيتان في نفس اللون السائد لقطعة الملابس العليا، وافصل قيمتها الضوئية (Luminance) بحيث تبقى متباينة حتى عند تحويل الشاشة بالكامل إلى تدرّج رمادي (Grayscale Test).
-- حافظ على شكل رأس وتسريحة شعر أو قبعة فريدة تماماً لكل فرد؛ لأن نصف التعرّف البشري في اللقطات العلوية أو الضباب يبدأ من محيط الرأس والكتفين.
+### 5. In production
+Before animating or shading anyone, make one lineup validation file with 3 versions of the sheet: color, grayscale, and pure black silhouette at 25% scale with a light Gaussian blur (4px). If two characters merge in any of the three, change proportions or clothing before producing any scene.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** خمسة أفراد طاقم فضائي يرتدون جميعاً نفس البدلة الزرقاء الموحّدة بنفس الطول والبنية الجسدية ونفس تسريحات الشعر القصيرة، فيضطر اللاعب لقراءة الأسماء فوق الرؤوس كل مرة ليميّز بينهم.
-- **حيّ ✅ (ذائقة بشرية):** طاقم من خمسة فقط داخل سفينة ضيقة: عجوز عريض المنكبين بفانيلة بيضاء، شاب بقميص هاواي مشجّر، ممرضة بشعر أسود طويل وزي طبي أزرق، وقبطان مشوّه بالضمادات مقابل مساعد بزي رمادي باهت؛ لمحة واحدة في ممر مضاء بأحمر الطوارئ كافية لتعرف فوراً من يقف هناك.
+### 6. Limits
+Separation does not mean a rainbow superhero team. On a cargo ship or in a rural town, build contrast within a realistic, harmonious palette through luminance, proportion, and everyday clothes (faded blue against dirty white against dark gray), without neon.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Night in the Woods*، فُصلت ظلال الأصدقاء بوضوح مطلق—Mae القصيرة المربّعة، Bea الطويلة الحادّة، Gregg الثعلب النحيل بجاكيت الجلد، وAngus الدب الضخم بالقبعة—فتُقرأ المشاهد كلها بلمحة من مسافات واسعة. خلفية التصميم في [GDC18: The Design of Night in the Woods](https://80.lv/articles/gdc18-the-design-of-night-in-the-woods).
-- وفي *Mouthwashing*، يتمايز أفراد طاقم *Tulpar* الخمسة بوضوح فوري عبر الأكتاف والملابس والتسريحات وسط ممرات منخفضة التضليع ومظلمة. وتقول Johanna Kasurinen في [مقابلة MinnMax](https://www.youtube.com/watch?v=bSK8kWoAlD0) إنها أرادت الخمسة مختلفين قدر الإمكان، ليقرأ اللاعب عنهم الكثير من نظرة واحدة.
-- وفي *Outer Wilds*، يتمايز المسافرون الـ Hearthians فورياً عبر وقفتهم وآلتهم الموسيقية المميزة بجانب نار المخيم وسط عتمة الكواكب.
+### 7. Taste test
+> **Ask:** Shown pure black silhouettes, very small or in heavy fog, can a tester identify each person within a second, with no written name?
+>
+> **Reject if:** testers confuse two main characters in the dark, or the design relies on hair color alone to tell them apart. Widen the differences in height, shoulders, and visual hook.
 
-### 5. تطبيقها في الإنتاج
-قبل البدء بتحريك أو تظليل الشخصيات، أنشئ ملف اختبار واحد (Lineup Validation Pass) يتضمن 3 نسخ من صف الشخصيات: نسخة ملونة، نسخة رمادية (Grayscale)، ونسخة ظلّ أسود خالص بنسبة تقليص 25% مع ضبابية Gaussian Blur خفيفة (4px). إذا تداخلت شخصيتان في أي من النسخ الثلاث، عدّل النسب أو الملابس فوراً قبل إنتاج أي مشهد.
+## 25. Wear down the body and the room together
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التفريق البصري لا يعني تحويل طاقم واقعي إلى «فرقة أبطال خارقين بألوان قوس قزح فاقعة». داخل سفينة شحن أو بلدة ريفية، اصنع التباين داخل لوحة ألوان واقعية منسجمة عبر **القيمة الضوئية والنسبة والملابس اليومية** (مثلاً أزرق باهت مقابل أبيض متسخ مقابل رمادي داكن) لا ألوان النيون الصارخة.
+**Use when:** you are tying a psychological change to gradual visible changes in body and place.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أريتنا شخصياتك كظلال سوداء صافية بحجم صغير جداً أو وسط ضباب ثقيل، هل يميّز المختبِر كل فرد في الطاقم خلال ثانية واحدة دون اسم مكتوب؟
-> **شرط الرفض:** إذا خلط المختبِرون بين شخصيتين رئيسيتين في الظلام أو اعتمد التصميم على «لون الشعر فقط» للتفريق بينهما، فالصفّ البصري ميت ويجب توسيع فوارق القامة والكتفين والخطّاف البصري.
+### 1. Human core
+Time in a mystery should leave scratches on skin and walls. Someone clean and tidy in chapter one returns in chapter four with dirty bandages, red eyes, and a desk buried in empty cups and burned files. The player reads the collapse in one silent second.
 
----
+### 2. In practice
+- Define 3 physical states (`Clean / Strained / Fractured`) for each main character and their personal space (room, office, boat, or tower) across the chapters.
+- Spread the wear on two levels at once. Body: darker circles, wrinkled or stained clothes, a wound that does not go away, a deeper stoop. Space: dishes piling up, broken lighting, objects missing, growing mess around the desk.
+- Use sudden emptiness as the peak. Finding a warm, personal space silent and stripped of its owner's things delivers the loss at once.
+- Save the physical results of player decisions. If something breaks or spills in chapter two, the mark is still on the floor in chapter five.
 
-## 25. الأثر المادي المتراكم على مظهر الشخصية ومساحتها عبر القصة (Physical Wear & Visual State Changes Reflecting Arc)
+### 3. Dead vs alive
+- **Dead:** a crew has been trapped without food on a wrecked ship for four months. Clothes are pressed, skin glows, and the dining room looks as if they arrived ten minutes ago.
+- **Alive:** across time jumps on the same ship, one birthday table goes from innocent laughter to rotting mess coated in industrial foam. The faces get paler and the captain's bandages dirtier each time you cut back.
 
-### 1. الجوهر البشري
-الزمن النفسي في ألعاب الغموض يجب أن يترك خدوشه المادية على الجلود والجدران لا في صندوق النص وحده. عندما تلتقي شخصية في الفصل الأول نظيفة ومرتبة، ثم تعود لتراها في الفصل الرابع بضمادات ملوّثة، وأعين محمرّة، ومكتب مبعثر بأكواب فارغة وملفات محروقة، أو برج مراقبة مهجور بقي فيه مصباح مشتعل فقط، فإن عين اللاعب تقرأ رحلة الانهيار كاملة في ثانية صامتة أشد إيلاماً من أي مونولوج اعتراف.
+### 4. In real games
+- In *Mouthwashing*, accumulated changes on the *Tulpar* (hardened foam, dirty bandages, the bloody exhaustion on Swansea's face, the decaying lounge) mark the time and the collapse without a prominent day counter. In [her talk "Unseen and Unsaid"](https://www.youtube.com/watch?v=ftU11EgP3yo), Kasurinen says the time jumps push the player to search for what changed between one cut and the next. More in the [MinnMax interview](https://www.youtube.com/watch?v=bSK8kWoAlD0).
+- In *Firewatch*, Henry's tower desk gradually fills with things collected over the summer, and Delilah's tower, empty and tidied for departure, is the hardest visual proof that the illusion is over. [Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) observes that some of what Henry picks up has no use except being kept in the tower.
+- In *Dredge*, the boat's wear and the growing signs of panic on screen reflect the fisherman's fraying nerves. [Crafting Dredge — Unity](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror) describes how deceptive lights and fog keep the player tense, especially at night.
 
-### 2. التنفيذ العملي
-- حدّد **3 حالات تدهور/تغيّر مادية** (`Clean / Strained / Fractured`) لكل شخصية رئيسية ولمساحتها الشخصية (غرفتها، مكتبها، قاربها، أو برجها) عبر فصول اللعبة.
-- وزّع أثر التراكم على **مستويين متزامنين**: الجسد (هالات أغمق، ملابس متجعدة أو ملطخة، جرح لا يختفي، انحناءة أشد) والمساحة (أطباق متراكمة، إضاءة متعطلة، أغراض اختفت، أو فوضى متصاعدة حول المكتب).
-- استخدم **«الفراغ المفاجئ»** كذروة للتغيّر المادي: دخول مساحة كانت دافئة ومأهولة بلمسات شخصية فإذا هي فارغة وصامتة ومجرّدة من أغراض صاحبها يولّد صدمة فراق فورية.
-- احفظ آثار قرارات اللاعب المادية في الغرف؛ إذا تحطم غرض أو انسكب شيء في الفصل الثاني، يجب أن يبقى أثره شاهداً على الأرض في الفصل الخامس.
+### 5. In production
+Do not build three versions of each model or room. In Blender and Godot, use one blended secondary material (`WearMask` or an overlay texture for dirt, dark circles, and bandages) with opacity driven by a single variable, `story_wear` (`0.0` to `1.0`). Show or hide small prop groups (`Props_Chapter1`, `Props_Chapter3`) in the same room.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** طاقم محاصر بلا طعام منذ أربعة أشهر في سفينة منكوبة، لكن ملابس الجميع مكوية ونظيفة تماماً، وبشرتهم مشرقة، وغرفة الطعام مرتّبة كأنهم وصلوا منذ عشر دقائق فقط.
-- **حيّ ✅ (ذائقة بشرية):** عبر القفزات الزمنية داخل السفينة المنكوبة، ترى نفس طاولة عيد الميلاد تتحول من ضحك بريء إلى فوضى متعفنة مغلّفة بالرغوة الصناعية، ويزداد شحوب وجوه الطاقم واتساخ ضمادات القبطان حتى يصبح الجو نفسه خانقاً بالعين المجردة.
+### 6. Limits
+If blood and mud cover everything halfway through the first hour, the eye goes numb to the progression. Start with small, worrying changes (a little mess, light fatigue) and save the full collapse for the last chapter.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Mouthwashing*، تعمل التغيّرات المادية المتراكمة على سفينة *Tulpar*—الرغوة المتصلبة، الضمادات المتسخة، الإرهاق الدامي على وجه Swansea، وتآكل غرفة الاستراحة—كخريطة نفسية زمنية تحكي الانهيار دون الحاجة لعدّاد أيام بارز. وتقول Kasurinen في [محاضرتها «Unseen and Unsaid»](https://www.youtube.com/watch?v=ftU11EgP3yo) إن القفزات الزمنية تدفع اللاعب إلى التفتيش حوله عمّا تغيّر بين قطعٍ وآخر (وللاستزادة: [مقابلة MinnMax](https://www.youtube.com/watch?v=bSK8kWoAlD0)).
-- في *Firewatch*، يمتلئ مكتب برج Henry تدريجياً بأغراض الصيف المجمّعة، بينما تصبح رؤية برج Delilah الفارغ والمرتب للرحيل في النهاية أقسى دليل بصري على انتهاء الوهم. ويلاحظ [Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) أن بعض ما يلتقطه Henry لا وظيفة له سوى أن يُقتنى في البرج.
-- وفي *Dredge*، يعكس التآكل المادي للقارب وتزايد مؤشرات الذعر على الشاشة التصدّع التدريجي لأعصاب الصياد. وتصف [Crafting Dredge — Unity](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror) كيف تُبقي الأضواء الخادعة والضباب اللاعب متوتراً، ليلاً خاصة.
+### 7. Taste test
+> **Ask:** Compare a screenshot of the character and room at minute 15 with one at minute 150, with no text. Do you read the collapse or change immediately?
+>
+> **Reject if:** character and room stay in the same clean catalog state from start to finish despite every shock in the story. Add layers of wear and emptiness.
 
-### 5. تطبيقها في الإنتاج
-لا تبنِ ثلاث نسخ منفصلة من كل نموذج أو غرفة! في Blender وGodot استخدم خامة ثانوية مدمجة (`WearMask` أو Overlay Texture للاتساخ والهالات والضمادات) تتحكم بشفافيتها عبر متغيّر واحد `story_wear` (`0.0` إلى `1.0`)، وفعّل/أخفِ مجموعة أصول صغيرة (`Props_Chapter1`, `Props_Chapter3`) فوق نفس الغرفة. تكلفة هذه الطريقة ضئيلة جداً مقارنة بأثرها السينمائي الكاسح.
+## 26. Build a whole person in five minutes
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تلطّخ كل شيء بالدماء والوحل بسرعة ومبالغة منذ منتصف الساعة الأولى، فقدت عين اللاعب القدرة على قياس التدرّج وتُبلّد إحساسها بالصدمة. اجعل الانتقالات صغيرة ومقلقة أولاً (فوضى بسيطة، تعب خفيف)، ثم دع الانهيار المادي الكامل ينفجر في الفصل الأخير.
+**Use when:** you are designing passing characters or short chapters that need an immediate emotional mark.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو قارنت لقطة شاشة للشخصية وغرفتها في الدقيقة 15 بلقطة أخرى في الدقيقة 150 دون أي نص، هل تقرأ فوراً قصة الانهيار أو التحوّل الذي مرّت به؟
-> **شرط الرفض:** إذا بقيت الشخصية وغرفتها بحالة «الكتالوج النظيف» نفسها من البداية حتى النهاية رغم كل الصدمات التي حدثت في القصة، فالانغماس المادي ميت ويجب إضافة طبقات التآكل والفراغ.
+### 1. Human core
+Ten hours of branching dialogue is not what makes a person matter. Players can love or mourn someone after five minutes if you catch the essence and skip the biography. Reduce the character to one sensory obsession, one honest childhood dream, and one private gesture, and let the player live inside that head for a short while.
 
----
+### 2. In practice
+- Build each passing character on a distilled trio: (1) a concrete daily obsession (watching stars, flying on a swing, building a fantasy world while cutting fish), (2) a suffocating real-world limit, and (3) a small physical or mechanical gesture the player performs by hand.
+- Enter in the middle of the daily habit (in medias res), with no introductory minute. The messy room and the things on the wall do the introduction in the first 20 seconds.
+- Give them one phrase or ironic detail that shows their particular wit or innocence. Stay away from melodramatic elegy.
+- End on a sharp, poetic cut that keeps the glow of the life, with no long, sad sermon.
 
-## 26. نحت شخصية كاملة الروح في مشهد قصير لا يتجاوز خمس دقائق (Five-Minute Vignette Characters With Full Souls)
+### 3. Dead vs alive
+- **Dead:** a side character appears for 5 minutes and delivers a general monologue. "I loved music all my life, but the world was cruel to me. Now it's time to say goodbye." No distinctive action, no particular trait.
+- **Alive:** a young man in a fish cannery chops heads with one steady hand on screen. The other hand steers his daydream, which grows from a simple maze into a kingdom and swallows the production line and the whole screen within five minutes.
 
-### 1. الجوهر البشري
-يظن كثير من الكتّاب أن بناء شخصية مؤثرة يتطلب عشر ساعات من الحوارات المتشعبة؛ والحقيقة أن البشر يقعون في حب إنسان كامل أو يُفجعون لفقدانه خلال خمس دقائق فقط إذا نجحت في التقاط «جوهره المقطّر». السرّ هو ألا تحاول سرد سيرته الذاتية كلها، بل اختزال روحه في **هوس حسيّ واحد، وحلم طفولي صادق، وإيماءة حركية خاصة** تجعل اللاعب يسكن عقله بالكامل لفترة وجيزة لا تُنسى.
+### 4. In real games
+- In *What Remains of Edith Finch*, Giant Sparrow builds more than ten distinct characters (such as Gregory in the bathtub, Lewis in the cannery, Calvin on the swing, and Milton in the flipbook) in a few minutes each, by tying a psychological obsession to an immediate hands-on mechanic that matches the character's mind ([Why I Loved Edith Finch](https://www.gamedeveloper.com/design/why-i-loved-quot-edith-finch-quot-), [Foolproofing the Controls for Edith Finch](https://gdcvault.com/play/1025449/Foolproofing-the-Controls-for-What)).
+- In *Citizen Sleeper*, passing characters such as the botanist Riko and temporary ship captains leave a mark in a few focused meetings, thanks to economical prose and a clear personal passion. In the [Gareth Damian Martin Interview](https://www.pointnthink.fr/en/interview-gareth-damian-martin-2/), Martin speaks of wanting characters with depth that you can engage with or ignore.
 
-### 2. التنفيذ العملي
-- ابنِ كل شخصية عابرة أو بطلة فصل قصير على **معادلة «الثلاثي المقطّر»**: (1) هوس يومي ملموس (مراقبة النجوم، الطيران بالأرجوحة، صناعة عالم خيالي أثناء تقطيع السمك)، (2) قيد واقعي خانق حولها، و(3) لفتة جسدية أو ميكانيكية صغيرة يمارسها اللاعب بيده.
-- ادخل المشهد فوراً في ذروة عادتها اليومية (In Medias Res) دون دقيقة تعريفية مملة؛ دع فوضى غرفتها ومقتنياتها المعلّقة على الجدار تؤدّي دور التعريف الصامت في أول 20 ثانية.
-- امنحها **عبارة واحدة أو تفصيلاً ساخراً** يكشف ذكاءها أو براءتها الخاصة، وابتعد تماماً عن لغة الرثاء الميلودرامي.
-- أنهِ مشهدها بقطع حادّ وشاعري يحفظ وهج حياتها بدلاً من إغراق النهاية بموعظة حزينة مطوّلة.
+### 5. In production
+This suits short games (3–5 hours). Give each passing character a 1-Page Soul Sheet with only 3 distinctive physical objects, one voiced sentence, and one simple interaction that uses the basic controls (one stick or a mouse drag) with no new code complexity. Let a tiny environment (one room or one stall) tell the rest.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية جانبية تظهر لمدة 5 دقائق وتلقي مونولوجاً عاماً: «أحببت الموسيقى طوال حياتي، لكن العالم كان قاسياً معي، والآن حان وقت الوداع»، دون أي فعل مميز أو ملمح خاص.
-- **حيّ ✅ (ذائقة بشرية):** شاب يعمل في مصنع تعليب أسماك يقطع الرؤوس بيد رتيبة على الشاشة بينما ينمو خياله باليد الأخرى من متاهة بسيطة إلى مملكة كاملة تتمدّد تدريجياً حتى تبتلع خط الإنتاج وواقع الشاشة كله في ست دقائق ساحقة.
+### 6. Limits
+Twenty passing characters with no emotional link between them (one family, one station, one effect on the protagonist) feel like a scattered short story exhibition. Tie every five-minute portrait to the protagonist's central emotional thread.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *What Remains of Edith Finch*، ينحت فريق Giant Sparrow أكثر من عشر شخصيات متفرّدة كاملة الروح—مثل Gregory في حوض الاستحمام، وLewis في مصنع التعليب، وCalvin على الأرجوحة، وMilton في دفتر الرسوم—في دقائق قليلة لكل شخصية عبر ربط الهوس النفسي بميكانيكية يدوية فورية تتطابق مع عقل الشخصية ([Why I Loved Edith Finch](https://www.gamedeveloper.com/design/why-i-loved-quot-edith-finch-quot-)، [Foolproofing the Controls for Edith Finch](https://gdcvault.com/play/1025449/Foolproofing-the-Controls-for-What)).
-- وفي *Citizen Sleeper*، تترك شخصيات عابرة مثل عالمة النبات Riko وقباطنة السفن المؤقتين أثراً وجدانياً بالغاً عبر لقاءات قليلة مركّزة بفضل اقتصاد النثر ووضوح الشغف الشخصي. ويقول Martin في [Gareth Damian Martin Interview](https://www.pointnthink.fr/en/interview-gareth-damian-martin-2/) إنه أراد شخصيات ذات عمق لك أن تنخرط معها أو تتجاهلها.
+### 7. Taste test
+> **Ask:** One day after the short scene, can the player say in one sentence what that character dreamed of and which object marked them?
+>
+> **Reject if:** the player forgets the name and face within ten minutes because the character was an information stop doing a plot job. Add a sensory obsession and a unique interactive gesture.
 
-### 5. تطبيقها في الإنتاج
-هذه الذائقة مثالية للألعاب القصيرة (3–5 ساعات): خصّص لكل شخصية عابرة لوحة مزاج واحدة (1-Page Soul Sheet) تحتوي فقط على 3 أغراض مادية مميزة، جملة صوتية واحدة، وفعل تفاعلي بسيط يستخدم نفس أزرار التحكم الأساسية (عصا واحدة أو سحب فأرة) دون تعقيد برمجي جديد، واجعل البيئة المصغرة (غرفة واحدة أو كشك واحد) تحكي الباقي.
+## 27. Expose hypocrisy in a three-second slip
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا حشوت لعبتك بعشرين شخصية عابرة متلاحقة دون رابط عاطفي يجمعها (مثل عائلة واحدة أو محطة واحدة أو أثر واحد على البطل)، ستشعر التجربة كمعرض قصص قصيرة مبعثر يشتّت ارتباط اللاعب. اربط كل «بورتريه خمس دقائق» بالخيط العاطفي المركزي للبطل.
+**Use when:** you are showing a character's ugly side through a passing detail instead of a confession speech.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد انتهاء مشهد الشخصية القصير بيوم واحد، هل يستطيع اللاعب أن يصف في جملة واحدة ما الذي كانت تحلم به تلك الشخصية وما الغرض الذي ميّزها؟
-> **شرط الرفض:** إذا نسي اللاعب اسم الشخصية ووجهها بعد عشر دقائق لأنها كانت مجرد «محطة معلومات» تؤدي وظيفة في الحبكة، فالشخصية ميتة ويجب حقنها بهوس حسيّ ولفتة تفاعلية فريدة.
+### 1. Human core
+Hypocrites do not confess from a stage. They give themselves away in three seconds: brushing off a frightened person's question, glancing at the clock while a colleague cries, exploding over someone's small mistake while hiding a larger crime. The player who catches it feels clever and sick at once, because nobody pointed it out.
 
----
+### 2. In practice
+- Set the slogan directly against the small act in the same scene. A character talks warmly about safety and teamwork, then 30 seconds later ignores a terrifying remark about the missing locks on the bedroom doors.
+- Let the scene pass over it fast, with no warning music, slow motion, or shock sound. The speaker moves smoothly to the next topic and the chill arrives late.
+- Use power. Show the character being overly nice to someone strong or senior, then switching at once to grumbling or silent intimidation with someone weaker or sick.
+- Plant at least 3 separate micro-moments, so when the truth breaks in the last chapter the player recalls all three and realizes the signs were there from the start.
 
-## 27. فضح النفاق الأخلاقي في اللحظات الصغيرة لا الخطب الكبرى (Micro-Moments Exposing Character Hypocrisy)
+### 3. Dead vs alive
+- **Dead:** a character walks in and snaps, "I only care about myself. I don't care if any of you are safe. I'll always lie to you!" Nothing is left to discover.
+- **Alive:** a worried nurse asks the captain's assistant, quietly, "Why does the medical bay lock, and the sleeping cabins don't?" / "Can we not do this? It's a door. Focus on your work." The scene moves on without comment, and the doubt stays.
 
-### 1. الجوهر البشري
-الناس المنافقون في الحياة الواقعية لا يقفون فوق المنصة ليعترفوا بنفاقهم؛ إنهم ينفضحون في لحظة عابرة مدتها ثلاث ثوانٍ: طريقة استخفافهم بسؤال شخص خائف، نظرتهم السريعة للساعة أثناء بكاء زميل، أو غضبهم المفاجئ من خطأ صغير يرتكبه غيرهم بينما يخفون جريمة أكبر. التقاط هذه اللحظات المجهرية يمنح اللاعب متعة الذكاء والانقباض النفسي في آن واحد، لأنه يرى الحقيقة بنفسه دون أن يلوّح الكاتب بلافتة فوق رأس الشخصية.
+### 4. In real games
+- In *Mouthwashing*, Jimmy's hypocrisy shows in micro-moments before the full picture arrives: he belittles Anya's question about the locks, flatters the helpless Curly with lies, and forces Daisuke into the deadly vent in the name of manhood and responsibility. In [her talk "Unseen and Unsaid"](https://www.youtube.com/watch?v=ftU11EgP3yo), Johanna Kasurinen says she learned that the character moments leading to an event are usually more enjoyable for the player than the event itself. More in the [MinnMax interview](https://www.youtube.com/watch?v=bSK8kWoAlD0).
+- In *Firewatch*, Delilah's quiet moral evasion shows when she admits she once overlooked Ned keeping his son in the tower against the rules, for all her constant mockery of management's neglect. [Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) notes that the story of Ned and Brian reaches Henry in installments, from Delilah, through their talks.
 
-### 2. التنفيذ العملي
-- اصنع **تبايناً مباشراً بين «الشعار» و«الفعل الصغير»** داخل نفس المشهد: شخصية تتحدث بحماسة عن «الأمان والعمل الجماعي»، ثم بعد 30 ثانية تتجاهل ملاحظة مرعبة حول غياب أقفال الأبواب في غرف النوم.
-- اجعل لحظة النفاق **يمرّ عليها المشهد بسرعة دون موسيقى تنبيه**؛ لا تُبطئ الزمن ولا تضع صوت «صدمة درامية!»، بل دع المتكلم ينتقل بسلاسة للموضوع التالي ليحسّ اللاعب بقشعريرة إدراك متأخرة.
-- استغل **مفارقة السلطة**: أرِ اللاعب كيف تتحدث الشخصية بلطف مفرط مع القوي أو الأعلى رتبة، ثم تتحوّل نبرتها فوراً إلى التبرّم أو الترهيب الصامت أمام الأضعف أو المريض.
-- زرع 3 لحظات مجهرية متباعدة على الأقل، بحيث حين تنفجر الحقيقة في الفصل الأخير يستعيد اللاعب تلك اللحظات الثلاث ويصفع جبينه: «لقد كانت الإشارة أمام عيني منذ البداية!».
+### 5. In production
+In the script pass, mark every noble slogan a flawed character says, and check that a small act or reply contradicts it in the same chapter, within 5–10 minutes of play. In voice direction, ask for the hypocritical line in a natural, quick, hurried tone, never as a villain's sly whisper.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية تدخل الغرفة وتقول بعصبية واضحة: «أنا أهتم فقط بنفسي، ولا تهمني سلامة أي أحد منكم، سأكذب عليكم دائماً!»، فتحرم اللاعب من لذة الاكتشاف والارتباك.
-- **حيّ ✅ (ذائقة بشرية):** ممرضة قلقة تسأل مساعد القبطان بهدوء لماذا توجد أقفال في العيادة ولا توجد أقفال في كبائن النوم، فيقاطعها بضيق مستخف قائلاً: «أرجوكِ، هذه تفاصيل سخيفة، ركّزي في عملك»، ويمضي المشهد دون تعليق بينما يغرق صدر اللاعب في شك بارد لا يزول.
+### 6. Limits
+If the moment is so hidden that 95% of players miss it even after the ending reinterprets it, it has no structural effect. Make it visible to an attentive eye and painful to remember, without explaining it directly.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Mouthwashing*، يتعرّى نفاق Jimmy القبيح عبر لحظات مجهرية خانقة—استهانته بسؤال Anya عن الأقفال، وتملّقه الكاذب لـ Curly العاجز، وإجباره Daisuke على الدخول في الفتحة المميتة باسم «الرجولة وتحمل المسؤولية»—قبل أن تكتمل الصورة الكاملة. وتقول Johanna Kasurinen في [محاضرتها «Unseen and Unsaid»](https://www.youtube.com/watch?v=ftU11EgP3yo) إنها تعلّمت أن لحظات الشخصية المؤدية إلى الحدث أمتع للاعب في الغالب من الحدث نفسه (وللاستزادة: [مقابلة MinnMax](https://www.youtube.com/watch?v=bSK8kWoAlD0)).
-- وفي *Firewatch*، ينفضح التهرّب الأخلاقي الصامت لدى Delilah حين تعترف بأنها غضّت الطرف سابقاً عن وجود ابن Ned معه في البرج خلافاً للقواعد، رغم سخريتها الدائمة من إهمال الإدارة. ويذكر [Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) أن قصة Ned وBrian تصل إلى Henry على دفعات من Delilah عبر أحاديثهما.
+### 7. Taste test
+> **Ask:** Are there at least three short moments in the first half that turn horrifying on replay, or in memory, once you know the secret?
+>
+> **Reject if:** the hypocrisy surfaces only in a long confession in the last chapter with no small behavioral signs before it. Take the confession apart and plant the pieces early.
 
-### 5. تطبيقها في الإنتاج
-أثناء مراجعة نصوص المشاهد (Script Pass)، ضع علامة على كل جملة «شعار نبيل» تقولها شخصية معيبة، وتأكد من زرع فعل أو ردّ صغير يناقضها خلال نفس الفصل في مسافة لا تتجاوز 5–10 دقائق لعب. وفي الإخراج الصوتي، اطلب أداء جملة النفاق بنبرة **طبيعية سريعة متعجلة** لا بنبرة «شرير يهمس بخبث».
+## 28. Let absent parents show in the house
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت اللحظة المجهرية شديدة الخفاء والغموض بحيث يفوّتها 95% من اللاعبين حتى بعد إعادة التفسير في النهاية، فإنها تفقد أثرها البنيوي. اجعلها واضحة للعين المنتبهة ومؤلمة في التذكر، مع تجنّب الشرح المباشر.
+**Use when:** the parents' generation should be present as an architectural and psychological trace, without therapy lectures.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل هناك على الأقل ثلاث لحظات قصيرة في النصف الأول تصبح مرعبة ومثيرة للاشمئزاز عند إعادة اللعب أو التذكر بعد معرفة السر؟
-> **شرط الرفض:** إذا لم ينكشف نفاق الشخصية إلا عبر خطاب اعتراف طويل في الفصل الأخير دون إشارات سلوكية صغيرة سبقته، فالبناء ميت ويجب تفكيك الاعتراف وزرع شظاياه مبكراً.
+### 1. Human core
+The person shaping a protagonist's tension is often one who never appears: a mother who nailed the rooms shut, a grandmother who made a museum of her children's deaths, a father whose angry notes still sit in his missing son's tent. Put them in the walls and the player feels the inherited weight without a speech.
 
----
+### 2. In practice
+- Turn the generational conflict into physical design: doors nailed shut with holes to peer through, floors stacked in unstable layers, a rulebook in sharp handwriting beside a frightened child's drawing.
+- Make the guardian's mark contradictory, not a caricature. Suffocating protection comes from real terror of losing the child, obsession with memory from failing to accept death. Understanding that fear deepens the wound.
+- Let the children inherit one small habit or fear from their absent parents without saying so (avoiding a topic, keeping an old key, repeating the same tone of blame to themselves).
+- Use unsent letters and hidden margin notes to show the fragile side of a guardian who seemed frightening or strict.
 
-## 28. ظلّ الآباء والسلطة الغائبة كجرح صامت يشكّل توتّر الأبناء (Absent or Overbearing Guardians Shaping Quiet Trauma)
+### 3. Dead vs alive
+- **Dead:** the hero sits down and explains to a stranger for three minutes: "My father was a controlling narcissist, and that gave me chronic anxiety and trust issues."
+- **Alive:** the doors of a family house are sealed with wood and cement, because the mother wanted to bury the past and protect her daughter. The grandmother drilled peepholes in the same doors so the dead would never be forgotten. Look through one and you understand the war.
 
-### 1. الجوهر البشري
-في قصص الغموض النفسية، أشد الشخصيات تأثيراً على توتّر الأبطال غالباً هي تلك التي لا تظهر أمام الكاميرا قط: الأم التي أغلقت كل الغرف بالمسامير خوفاً على ابنتها، الجدة التي حوّلت موت الأبناء إلى متحف مقدس، أو الأب المتسلّط الذي ما زالت ملاحظاته الغاضبة تسكن خيمة ابنه المفقود. حضور جيل الآباء كظلّ معماري ونفسي يُغني اللعبة عن محاضرات «عقدة الطفولة» ويُشعر اللاعب بالثقل المتوارث داخل الجدران نفسها.
+### 4. In real games
+- In *What Remains of Edith Finch*, the silent conflict between Edith's great-grandmother Edie, obsessed with immortalizing the family curse, and the mother, Dawn, who locked the rooms and fled with her daughter, is built into the house, its locks, and its peepholes. [Edith Finch Storytelling Power — Vice](https://www.vice.com/en/article/what-remains-of-edith-finch-perfectly-illustrates-gamings-storytelling-power/) notes that the house is full of sealed doors and peepholes onto the past.
+- In *Firewatch*, Ned Goodwin's strictness and helpless fear show through his son Brian's drawings and notes in the secret hideout and through the hard climbing gear, without one meeting with the father ([Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal)).
+- In *Oxenfree*, the absent parents' new marriage casts embarrassment and guilt over Alex and her stepbrother Jonas all night ([How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation)).
 
-### 2. التنفيذ العملي
-- حوّل صراع الأجيال إلى **تصميم معماري ومادي ملموس**: أبواب مغلقة بمسامير وثقوب تطلّ منها العين، طوابق مبنية فوق بعضها بشكل غير متزن، أو دفتر تعليمات صارمة مكتوب بخط حادّ بجانب رسم طفولي خائف.
-- اجعل أثر الوالد أو الوصيّ **متناقضاً لا كاريكاتورياً**: الحماية المفرطة التي تخنق الابن نابعة فعلاً من رعب فقدانه، والهوس بالذكرى نابع من عجز عن تقبّل الفناء؛ حين تفهم خوف الجيل السابق يصبح الجرح أعمق وأكثر مرارة.
-- دع الأبناء يتوارثون لا شعورياً **لازمة صغيرة أو خوفاً واحداً** من آبائهم الغائبين دون أن يصرّحوا بذلك (تجنّب موضوع معين، الاحتفاظ بمفتاح قديم، أو تكرار نبرة اللوم نفسها على أنفسهم).
-- استعمل الرسائل غير المُرسلة والمذكرات الهامشية المخبّأة لإظهار الوجه الهش للوصيّ الذي كان يبدو مخيفاً أو صارماً من بعيد.
+### 5. In production
+Add a family legacy layer to the level dressing pass. In every room, reserve two or three objects for the guardian's interference in the child's space: an added lock, a list of rules taped to the door, an unused gift, a picture frame turned face down. This replaces pages of explanatory dialogue.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطل يجلس على كرسي ويشرح للغريب في ثلاث دقائق: «لطالما كان والدي متسلطاً ونرجسياً، وهذا ما سبّب لي قلقاً مزمناً وعدم قدرة على الثقة بالآخرين».
-- **حيّ ✅ (ذائقة بشرية):** بيت عائلي مسمّر الأبواب بالخشب والأسمنت لأن الأم أرادت دفن ماضي العائلة لحماية ابنتها، بينما ثقبت الجدة فتحات صغيرة في الأبواب نفسها لكي لا يُنسى الموتى أبداً؛ فيفهم اللاعب الحرب النفسية بين جيلين بمجرد أن ينظر من ثقب باب واحد.
+### 6. Limits
+Do not make parental trauma the easy, repeated answer to every supernatural mystery (the monster was a metaphor for my bad father). Psychological horror players on Steam are tired of it. Let the parents be a real part of the character, never the single key to the puzzle.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *What Remains of Edith Finch*، يتجسد الصراع الصامت بين الجدة Edie Sr. المهووسة بتخليد «لعنة العائلة» وبين الأم Dawn التي أقفلت الغرف وفرّت بابنتها داخل هندسة البيت وأقفاله وثقوب النظر، فتقرأ Edith تاريخ الخوف المتوارث بجسدها وخطواتها. ويلاحظ [Edith Finch Storytelling Power — Vice](https://www.vice.com/en/article/what-remains-of-edith-finch-perfectly-illustrates-gamings-storytelling-power/) أن البيت مليء بالأبواب المختومة وثقوب النظر المطلّة على الماضي.
-- في *Firewatch*، يظهر ظلّ صرامة الأب Ned Goodwin وخوفه العاجز من خلال رسومات وملاحظات ابنه Brian في المخبأ السري ومعدات التسلّق الصعبة، دون لقاء واحد بالوالد ([Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal)).
-- وفي *Oxenfree*، يلقي الزواج الجديد للوالدين الغائبين بظلّ ثقيل من الحرج والذنب فوق علاقة Alex وأخيها غير الشقيق Jonas طوال الليلة ([How Oxenfree Unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation)).
+### 7. Taste test
+> **Ask:** Can the player feel the absent parents or authority through the place, its locks, and its belongings, even if they appear in no scene?
+>
+> **Reject if:** the parents exist only in a therapeutic dialogue that says outright, "My father is the cause of my problem." Move it into environmental storytelling and unspoken habits.
 
-### 5. تطبيقها في الإنتاج
-أضف «طبقة إرث عائلي» في تصميم المراحل (Level Dressing Pass): خصّص غرضين أو ثلاثة في كل غرفة تُمثّل تدخّل الوصيّ في مساحة الابن (قفل مضاف، قائمة قواعد ملصقة على الباب، هدية غير مستخدمة، أو إطار صورة مقلوب). هذه الطبقة تُغني عن عشرات صفحات الحوار التفسيري وتعمل بسلاسة مع الاستكشاف الصامت.
+## 29. Repeat a small ritual before the disaster
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-احذر من تحويل «صدمة الأهل» إلى تبرير سهل ومتكرر لكل لغز خارق («الوحش كان في الحقيقة استعارة عن والدي السيئ!»)، وهو كليشيه سئم منه جمهور ألعاب الرعب النفسي على Steam. اجعل أثر الوالدين جزءاً حقيقياً من نسيج الشخصية لا المفتاح الكليشيهي الوحيد لحلّ اللغز.
+**Use when:** you are building a warm bond before a catastrophe or story shock.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب أن يشعر بحضور جيل الآباء أو السلطة الغائبة عبر ملمس المكان وأقفاله ومقتنياته حتى لو لم يظهروا في أي مشهد؟
-> **شرط الرفض:** إذا كان حضور الوالدين مقتصراً على حوار علاجي يشرح صراحةً «أبي هو سبب مشكلتي»، فالطرح سطحي وميت ويجب نقله إلى السرد البيئي واللازمات غير المصرّح بها.
+### 1. Human core
+Affection grows from small, silly things people repeat together: a hot bowl of noodles at the same stall, a marshmallow over a campfire before the universe ends, old light tubes smashed behind an abandoned store. These rituals are why the horror or the goodbye hurts later.
 
----
+### 2. In practice
+- Design a short interactive ritual (30 to 90 seconds) with a satisfying, relaxing feel in the hand. Repeat it 3 to 4 times over the game, with slightly different dialogue around it each time.
+- Tie it to a fixed, warm sensory detail: steam and the sound of a pan, crackling wood and orange light, imperfect music, or the usual joke at the same street corner.
+- Keep it partly optional or unhurried. The bond grows when the player chooses to stay a minute instead of running to the next puzzle.
+- Bring it back in the last chapter to hurt. Either the player performs it once more knowing the parting is certain, or finds the place cold and empty.
 
-## 29. صناعة الألفة والمحبة عبر طقوس مشتركة صغيرة ومتكررة (Intimacy Forged Through Small Shared Rituals)
+### 3. Dead vs alive
+- **Dead:** a companion follows the hero in silence for three hours, only to open doors, then dies suddenly to loud violins. The player never shared one ordinary moment with them.
+- **Alive:** whenever you have a few coins you stop at the station's little mushroom stall and eat with its silent owner. The first time he says two sentences. The third time he tells you about his scars. The fourth, he pushes the bowl across and waves off your money. "Friends don't pay. I've got the one, so. It's not a big expense."
 
-### 1. الجوهر البشري
-المحبة الحقيقية بين البشر لا تنشأ في لحظة خطبة مؤثرة تحت المطر، بل في الأفعال الصغيرة السخيفة التي نكرّرها معاً: أكل وعاء معكرونة ساخن عند نفس الكشك، شواء قطعة مارشميلو فوق نار مخيم قبل فناء الكون، أو تحطيم مصابيح قديمة خلف متجر مهجور. في ألعاب الإثارة والغموض، هذه الطقوس الدافئة المتكررة هي «الاستثمار العاطفي» الذي يجعل قلب اللاعب يتحطّم حقاً حين يزحف الرعب أو يحين وقت الوداع.
+### 4. In real games
+- In *Citizen Sleeper*, repeated meals at Emphis's stall, and helping Lem care for his little girl Mina, become the warm center of a harsh capitalist station and make leaving a painful decision. In the [Gareth Damian Martin Interview](https://www.pointnthink.fr/en/interview-gareth-damian-martin-2/), Martin speaks of wanting a space to explore people's ability to form bonds and protect each other despite oppressive systems.
+- In *Outer Wilds*, roasting marshmallows beside the travelers and playing music together around the campfire turns the end of the universe from nihilistic terror into a warm farewell.
+- In *Night in the Woods*, small repeated rituals (band practice, smashing light tubes with Gregg, eating pizza and pierogies at the diner) build a closeness that makes the town and its people worth fighting for ([Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods)).
 
-### 2. التنفيذ العملي
-- صمّم **طقساً تفاعلياً قصيراً (30 إلى 90 ثانية)** ذا ملمس يدوي مُرضٍ ومريح، يتكرر 3 إلى 4 مرات على مدار اللعبة مع تطوّر طفيف في الحوار المحيط به كل مرة.
-- اربط الطقس بـ **تفصيل حسيّ دافئ ثابت**: بخار طعام وصوت مقلاة، طقطقة حطب ودفء لون برتقالي، عزف موسيقي غير متقن، أو سخرية معتادة عند نفس الزاوية من الشارع.
-- اجعل الطقس **اختيارياً جزئياً أو غير مستعجل**؛ حين يختار اللاعب بنفسه الجلوس مع الشخصية لدقيقة إضافية بدلاً من الركض للغز التالي، تتضاعف قيمة الارتباط النفسي ثلاث مرات.
-- استخدم الطقس في الفصل الأخير كـ **مرآة عاطفية موجعة**: إما أن يمارسه اللاعب للمرة الأخيرة وهو يعلم أن الفراق محتوم، أو يعود لمكان الطقس فيجده بارداً وخالياً.
+### 5. In production
+Reuse the same small scene and art across 4 dialogue states (`ritual_visit = 1..4`), with a small lighting change or one different object on the table each visit. Do not write a complex minigame. One tangible interaction (turning, heating, a rhythmic tap, or choosing a dish) is enough.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية ترافق البطل صامتة لثلاث ساعات لتفتح له الأبواب فقط، ثم تموت فجأة في مشهد حزين بموسيقى كمان عالية بينما لم يشاركها اللاعب لحظة عادية واحدة تجمعهما.
-- **حيّ ✅ (ذائقة بشرية):** كلما جمعت عملات قليلة تمرّ على كشك الفطر الصغير في المحطة لتشارك بائعه الصموت وجبة دافئة؛ في المرة الأولى لا يقول إلا جملتين، وفي الثالثة يحكي لك عن ندوبه، وفي الخامسة يترك لك الطبق مجاناً لأنه صار يعتبرك صديقه الوحيد.
+### 6. Limits
+If you force the same ritual ten times as a condition for progress, with no new dialogue each time, it becomes a chore simulator that gets cursed in Steam reviews. Hold it at three to four visits with clear emotional development.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Citizen Sleeper*، تتحوّل جلسات الأكل المتكررة عند كشك Emphis—ومساعدة Lem في رعاية طفلته Mina—إلى قلب دافئ نابض يكسر قسوة المحطة الرأسمالية ويجعل الرحيل عنها قراراً يمزّق القلب. ويقول Martin في [Gareth Damian Martin Interview](https://www.pointnthink.fr/en/interview-gareth-damian-martin-2/) إنه أراد فضاءً لاستكشاف قدرة الناس على تكوين الروابط وحماية بعضهم رغم الأنظمة القاهرة.
-- في *Outer Wilds*، يحوّل طقس شواء المارشميلو البسيط بجوار المسافرين وعزفهم المشترك حول نار المخيم لحظة نهاية الكون من رعب عدمي إلى وداع دافئ لا يُنسى.
-- وفي *Night in the Woods*، تنحت الطقوس الصغيرة المتكررة—تدريب الفرقة الموسيقية، وتحطيم المصابيح مع Gregg، وأكل الفطائر—ألفة عميقة تجعل البلدة وأهلها يستحقون القتال لأجلهم ([Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods)).
+### 7. Taste test
+> **Ask:** In chapter three, does the player choose to stop for this ritual even though it gives no experience points or mechanical reward?
+>
+> **Reject if:** players mash the cancel button to skip it because it is slow and repetitive with no growing warmth. Shorten it and deepen its emotional development.
 
-### 5. تطبيقها في الإنتاج
-أعد استخدام نفس المشهد الصغير والرسوم المصغّرة للطقس عبر 4 حالات حوار (`ritual_visit = 1..4`) مع تغيير بسيط في الإضاءة أو تفصيل غرض واحد على الطاولة في كل زيارة. لا تكتب لعبة مصغّرة معقدة؛ تفاعل واحد ملموس (تدوير، تسخين، نقر إيقاعي، أو اختيار طبق) يكفي لتثبيت الذاكرة العضلية والعاطفية عند اللاعب.
+## 30. Make the flawed character share the player's habits
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا فرضت على اللاعب تكرار الطقس نفسه عشر مرات كشرط إجباري للتقدم دون تطور حواري جديد في كل مرة، فسينقلب الطقس الدافئ إلى «مهمة منزلية مملة» (Chore Simulator) يُلعن صاحبها في مراجعات Steam! ثلاث إلى أربع مرات ذات تطور عاطفي واضح هي الرقم الذهبي.
+**Use when:** you are writing an ending that turns back on the player's expectations and gaming habits.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يختار اللاعب بنفسه التوقف عند هذا الطقس الصغير في الفصل الثالث حتى لو لم تمنحه اللعبة نقاط خبرة أو مكافأة ميكانيكية مقابله؟
-> **شرط الرفض:** إذا تخطّى اللاعبون الطقس بسرعة بالضغط المتكرر على زر الإلغاء لأنه بطيء ومتكرر بلا دفء متصاعد، فالطقس ميت كـ Chore ويجب تقصيره وتعميق تطوره العاطفي.
+### 1. Human core
+Players arrive trained by other games: obey the objective, chase the conspiracy, win. Build a character who wants exactly those things, then show what they cost a human being. When the screen goes black, the player sees that the person they were judging shared their assumptions all along.
 
----
+### 2. In practice
+- Name the unconscious gamer habit you want to question without preaching: blind obedience to the objective list (`Objective Compliance`), hunger for a conspiracy as an escape from ordinary life, or obsession with winning and better numbers at the cost of mood.
+- For the first 75% of the game, make the mirror character match the player's instinct. Both want the same thing (finish tasks, inflate the conspiracy, beat the system), so the player becomes complicit willingly and enjoys it.
+- In the last 25%, quietly show the human harm or illusion that shared desire produced. Nobody has to point a finger.
+- Ban any condescending line aimed at the player ("You, cruel player, are the cause of all this!"). The indictment stays silent and comes through the character.
 
-## 30. الشخصية المرآة التي تُحاكِم افتراضات اللاعب نفسه بعد النهاية (The Mirror Character Who Indicts the Player's Assumptions)
+### 3. Dead vs alive
+- **Dead:** a character breaks the fourth wall at the end and lectures. "You only pressed the button because the game told you to. Aren't you ashamed of yourself?" The game never offered another choice.
+- **Alive:** the protagonist keeps saying, "I can fix all of it," while the player carries out the objectives one by one. Then the memory breaks apart, and obeying those objectives turns out to have been the denial and cover-up inside the culprit's head.
 
-### 1. الجوهر البشري
-أرقى ما يصل إليه تصميم الشخصيات في ألعاب الغموض والإثارة النفسية هو أن يغلق اللاعب اللعبة، ثم ينظر في انعكاس وجهه على الشاشة السوداء ويدرك فجأة أن الشخصية المعيبة التي كان يحكم عليها كانت تعكس افتراضاته هو طوال الوقت. اللاعب العام يدخل اللعبة مبرمجاً بعادات ألعاب الفيديو: «أطِع المهمة»، «طارد المؤامرة المثيرة»، «اربح وحسّن الأرقام». حين تبني شخصية مرآة تجسّد هذه العادات بالذات وتُريك ثمنها البشري، تتحول اللعبة من قصة مسلية إلى صفعة وعي تبقى معك لسنوات.
+### 4. In real games
+- In *Firewatch*, Henry chases an exciting government conspiracy in step with the player's expectation of a big video game plot. It collapses into one family's lonely tragedy, which exposes Henry's escape and the player's wish for a tidy story that spares them both ordinary pain ([Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal)).
+- In *Mouthwashing*, Jimmy's confident promises to fix things exploit the habit of completing assigned tasks without question, and the ending becomes a silent trial of complicity and denial. In [her talk "Unseen and Unsaid"](https://www.youtube.com/watch?v=ftU11EgP3yo), Johanna Kasurinen describes the player turning from wondering what they would do in his place to finding they are stuck in Jimmy's choices, like it or not. More in the [MinnMax interview](https://www.youtube.com/watch?v=bSK8kWoAlD0).
+- In *Inscryption*, `P03`, obsessed with technical superiority, and `Luke Carder`, who wants the secret at any price, reflect the player's own drive to finish and win, even if it means erasing `Leshy`'s warm cabin forever ([Inscryption: Winning Isn't Everything](https://uppercutcrit.com/inscryption-winning-isnt-everything/)).
 
-### 2. التنفيذ العملي
-- حدّد **«العادة اللاواعية للاعب الألعاب»** التي تريد مساءلتها دون وعظ: الطاعة العمياء لقائمة الأهداف (`Objective Compliance`)، الجوع لإثارة مؤامرة خيالية هرباً من الواقع العادي، أو هوس الفوز وتحسين الأرقام على حساب الروح والجو.
-- اجعل الشخصية المرآة **تتطابق مع غريزة اللاعب في أول 75% من اللعبة**؛ كلاهما يريد نفس الشيء بحماسة (إكمال المهام، تضخيم المؤامرة، كسر النظام والفوز)، فيتواطأ اللاعب معها طوعاً وبمتعة حقيقية.
-- في الـ 25% الأخيرة، اسحب الستار بهدوء لتُظهر الأذى الإنساني أو الوهم الذي أنتجته تلك الرغبة المشتركة؛ هنا لا يحتاج أحد لتوجيه إصبع الاتهام للاعب، لأن اللاعب يرى تواطؤه بنفسه.
-- امنع تماماً أي جملة متعالية تخاطب اللاعب مباشرة بوقاحة («أنت أيها اللاعب القاسي السبب في كل شيء!»)؛ الإدانة الحقيقية تكون صامتة ومن خلال مرآة الشخصية نفسها.
+### 5. In production
+Put the mirror in the interface text (UI diegesis). Objective prompts start in the player's usual language and drift toward the flawed character's self-justification ("Give him the medicine," "Check the fence," "Complete the task to win"). No endless branches are needed. The meaning of actions the player enjoyed changes when the full picture appears.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية تكسر الجدار الرابع في النهاية وتوبّخ اللاعب بخطاب أخلاقي متعالٍ: «لقد ضغطتَ على الزر فقط لأن اللعبة طلبت منك ذلك، ألا تشعر بالخجل من نفسك؟» بينما لم تمنح اللعبة أي خيار آخر أصلاً.
-- **حيّ ✅ (ذائقة بشرية):** بطل يكرر بحماسة مهووسة «يمكنني إصلاح كل شيء» بينما ينفّذ اللاعب أوامر المهام المرسومة على الشاشة خطوةً بخطوة، حتى تنفكّ الذاكرة المكسورة ويدرك اللاعب بذهول أن طاعته لأهداف اللعبة كانت حرفياً تفعيل آلية الإنكار والتستر في رأس الجاني.
+### 6. Limits
+If the game feels like an arrogant trap that punishes people for playing it, reflection turns to anger. Keep your sympathy for the player: this is an illusion everyone shares.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في *Firewatch*، يطارد Henry مؤامرة حكومية مثيرة في الغابة بالتزامن التام مع توقّع اللاعب لـ «حبكة ألعاب فيديو كبرى»، فحين تنهار المؤامرة إلى مأساة عائلية وحيدة تفضح اللعبة هروب Henry ورغبة اللاعب معاً في قصة مرتّبة تُعفيهما من مواجهة الألم العادي ([Realism in Firewatch](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal)).
-- في *Mouthwashing*، تستغل شعارات Jimmy الواثقة («سأصلح الأمر») عادة اللاعب في إتمام المهام الموكلة إليه بلا تساؤل، لتحوّل نهاية اللعبة إلى محاكمة صامتة للتواطؤ والإنكار. وتصف Johanna Kasurinen في [محاضرتها «Unseen and Unsaid»](https://www.youtube.com/watch?v=ftU11EgP3yo) انقلاب اللاعب من سؤال «ماذا كنت سأفعل مكانه؟» إلى اكتشاف أنه عالق في خيارات Jimmy شاء أم أبى (وللاستزادة: [مقابلة MinnMax](https://www.youtube.com/watch?v=bSK8kWoAlD0)).
-- وفي *Inscryption*، يعكس كل من `P03` المهووس بالتفوق التقني و`Luke Carder` الباحث عن كشف السر مهما كان الثمن هوس اللاعب نفسه بـ «إنهاء اللعبة والفوز بها» حتى لو كان الثمن محو كوخ `Leshy` الدافئ للأبد ([Inscryption: Winning Isn't Everything](https://uppercutcrit.com/inscryption-winning-isnt-everything/)).
-
-### 5. تطبيقها في الإنتاج
-اربط هذه المرآة بنصوص الواجهة نفسها (UI Diegesis): اجعل نصوص المهام (Objective Prompts) في أول اللعبة مطابقة للغة اللاعب المعتادة، ثم ابدأ تدريجياً بجعل صياغتها أكثر تطابقاً مع تبرير الشخصية المعيبة («أعطِه الدواء»، «تفقّد السياج»، «أكمل المهمة لتفوز»). لا تحتاج لبرمجة فروع لا نهائية؛ يكفي أن يتغيّر **معنى** الأفعال التي استمتع اللاعب بتنفيذها حين تنكشف الصورة الكاملة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا شعرت اللعبة بأنها «فخ متعجرف يعاقب اللاعب لمجرد أنه لعب اللعبة»، فسينقلب التأمل العميق إلى غضب ونفور (تُعرف هذه الكارثة بنغمة المحاضرة المتعالية). يجب أن يبقى تعاطفك مع اللاعب حاضراً: أنت تكشف له وهماً إنسانياً نشترك فيه جميعاً، لا تحتقره من فوق برج عاجي.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد ظهور شارة النهاية، هل يجلس اللاعب صامتاً لثلاثين ثانية يراجع فيها ليس فقط ما فعلته الشخصية، بل لماذا صدّقها وتمنّى هو نفسه نفس النهاية؟
-> **شرط الرفض:** إذا خرج اللاعب شاعراً أن اللعبة وبّخته بتعالٍ رخيص على فعل أُجبر عليه، أو لم يشعر بأي صلة بين عيب الشخصية وتوقّعاته كلاعب، فالمرآة مكسورة ويجب إزالة نبرة الوعظ وتقوية التواطؤ الطبيعي أولاً.
+### 7. Taste test
+> **Ask:** After the credits, does the player sit in silence for thirty seconds, asking why they believed the character and hoped for the same ending?
+>
+> **Reject if:** the player leaves feeling cheaply scolded for something they were forced to do, or sees no link between the character's flaw and their own expectations. Remove the preaching and strengthen the natural complicity first.

@@ -1,65 +1,69 @@
 ---
 name: noir-detective-taste
 description: >-
-  Use when designing, writing, critiquing, or revising a detective, deduction, interrogation,
-  or desk and document-inspection game (games like Papers Please, The Case of the Golden Idol,
-  Return of the Obra Dinn, Her Story, Disco Elysium, Ace Attorney, Pentiment, Shadows of Doubt):
-  its deduction loop, case structure, Arabic or English interrogation dialogue, noir visuals, desk
-  UI, or suspects. ذائقة ألعاب التحقيق والاستنتاج والنوار.
+  Use when designing, writing, critiquing, or revising a detective, deduction, interrogation, or
+  desk and document-inspection game (games like Papers, Please, The Case of the Golden Idol,
+  Return of the Obra Dinn, Her Story, The Roottrees are Dead, Disco Elysium, Ace Attorney,
+  Pentiment, Shadows of Doubt). Covers the deduction loop, case structure, clue fairness,
+  interrogation dialogue, noir lighting, desk UI, and suspects, and any case in this genre that
+  feels guessable, over-explained, or AI-written.
 ---
 
-# تحقيق واستنتاج ومكتب نوار (Noir Detective, Deduction & Desk Mystery)
+# Noir detective, deduction, and desk mystery
 
-اللاعب يريد أن يكون هو المحقق. يدفع مقابل لحظة «فهمت!» التي وصل لها برأسه، ومقابل ملمس الشغل نفسه: ورقة تُقلب، ختم ينزل بثقل، ملف يتناقض مع ملف. إذا استنتجت الشخصية عنه أو قبلت اللعبة التخمين، راح السبب الوحيد الذي اشترى اللعبة لأجله.
+The player wants to be the detective. They pay for the moment they work it out in their own head, and for the feel of the job: a page turned over, a stamp coming down with weight, one file contradicting another. If the hero deduces for them, or the game accepts a guess, the only reason they bought it is gone.
 
-البوصلة: الدليل عادل، والاستنتاج ملك اللاعب، والحكم له ثمن بشري.
+**Compass:** the evidence is fair, the deduction belongs to the player, and the verdict has a human price.
 
-**الألعاب المعيارية:** Papers, Please، The Case of the Golden Idol، Return of the Obra Dinn، Lacuna، Her Story، The Roottrees are Dead، Disco Elysium، Ace Attorney، Overboard!، Pentiment، Shadows of Doubt.
+**Benchmark games:** Papers, Please; The Case of the Golden Idol; Return of the Obra Dinn; Lacuna; Her Story; The Roottrees are Dead; Disco Elysium; Ace Attorney; Overboard!; Pentiment; Shadows of Doubt.
 
-رؤية صاحب المشروع تغلب أي ذائقة هنا. إذا تعارضتا فاتبع رؤيته واذكر التعارض في سطر.
+The project owner's vision outranks every entry here. When they conflict, follow the owner and mention the conflict in one line.
 
-## طريقة العمل
+## How to work
 
-1. **حدّد المهمة.** خذ من جدول «ابدأ من هنا» الصف الأقرب لها. إذا لم يناسبك صف، فاقرأ «جدول الفهرس السريع» في أول 45 سطراً من ملف المحور واختر منه.
-2. **اختر من 3 إلى 5 ذوائق واقرأها كاملة.** ملف المحور الواحد يملأ السياق، فاقرأ منه الذوائق المختارة وحدها: ابحث عن `^## 07\.` لتعرف رقم السطر، ثم اقرأ حتى عنوان الذائقة التالية (30 إلى 40 سطراً). من الطرفية:
+1. **Name the task.** Take the closest row in "Start here." If two rows fit, pick the strongest entries across both. If none fits, read the index at the top of a pillar file (its first 40 lines) and choose from there.
+2. **Read 3 to 5 entries in full, and only those.** A single line, icon, or sound needs 1 or 2. A whole pillar file floods the context, so search for `^## 07\.` and read from that line to the next `## ` heading, or use a shell:
    ```bash
    awk '/^## /{p=/^## (07|12)\./} p' references/01_gameplay_taste.md
    ```
-   قبل أن تبدأ العمل اكتب لكل ذائقة سطراً واحداً: رقمها، وما الذي ستفعله بسببها في هذه المهمة بالذات. مكان هذه الأسطر والنسخة الميتة ردك على صاحب المشروع، والملف المسلَّم يبقى نظيفاً.
-3. **اكتب النسخة الميتة أولاً.** سطر أو سطران: كيف سيخرج هذا العمل لو نفّذته بأول فكرة؟ ثم ابنِ نسخة تخالفها في شيء يُرى أو يُسمع أو يُلمس، مستعيناً بقسم «حيّ مقابل ميت» في كل ذائقة اخترتها.
-4. **مرّره على البوابة.** أجب عن [TASTE_GATE.md](./TASTE_GATE.md) وعن قسم «اختبار الذائقة» لكل ذائقة اخترتها، والدليل من المخرج نفسه. أي رفض يعني إعادة بناء الجزء الساقط ثم إعادة الفحص. تنتهي المهمة حين تمر كل البنود التي تنطبق ويصل تقرير التمرير في ردك.
+   Settle what each entry changes in this task; that line goes in the pass report. If an entry changes nothing here, drop it, and open another only if you are left with fewer than 3.
+3. **Write the dead version first.** One or two lines: how would this come out if you shipped your first idea? Then build something that differs from it in a way the player can see, hear, or touch. "Dead vs alive" in each entry shows how big that difference should be.
+4. **Run the gate.** Answer [TASTE_GATE.md](./TASTE_GATE.md) and the "Taste test" of every entry you used, with evidence taken from the output itself. If anything fails, rebuild that part and check again. You are done when every item that applies passes and the pass report is in your reply.
 
-الأرقام داخل الذوائق (توقيتات، نسب، أطوال) نقاط بداية، فاضبطها بالتجربة في لعبتك.
+The pass report, with the entries and the dead version in it, belongs in your reply. The delivered file stays clean.
 
-## ابدأ من هنا
+Numbers in the entries (timings, ratios, lengths) are starting points to test in the game. Engine names are Godot 4; in another engine, use its equivalent.
 
-الصيغة `01: 4` تعني الذائقة 4 في الملف الذي يبدأ بـ `01`.
+## Start here
 
-| المهمة | الذوائق المرشحة |
+`01: 4` means entry 4 in the file that starts with `01`.
+
+| Task | Entries |
 | :--- | :--- |
-| فكرة لعبة تحقيق أو حلقة الاستنتاج | 01: 2، 3، 4، 8، 20 |
-| بناء قضية من الصفر | 01: 6، 29 · 02: 4، 6، 7 |
-| لعبة مكتب ووثائق وأختام | 01: 1، 11، 12، 21 · 04: 11، 13 |
-| استجواب أو مواجهة | 01: 13، 15 · 03: 6، 8، 14، 18 |
-| كتابة كذبة مشتبه به | 03: 11، 19، 21 · 05: 26 |
-| تلميحات وصعوبة وخطأ اللاعب | 01: 9، 18، 19، 26، 28 |
-| نهاية القضية والحكم | 02: 11، 14، 20، 30 |
-| حوار أو تعريب عربي | 03: 26، 27، 28، 29، 30 |
-| لوحة ألوان وإضاءة نوار | 04: 1، 2، 4، 25، 26 |
-| واجهة مكتب أو دفتر أدلة | 04: 11، 14، 15، 17، 20 |
-| مسرح جريمة | 04: 23، 24 · 03: 22 |
-| مشتبه به أو شاهد | 05: 3، 11، 22، 23 |
-| محقق أو شريك أو خصم | 05: 1، 10، 14، 28 |
-| مراجعة عمل موجود يبدو مملاً أو مولّداً آلياً | 03: 2، 5، 20 · 01: 24، 25 |
+| Detective game idea or deduction loop | 01: 2, 3, 4, 8, 20 |
+| Building a case from scratch | 01: 6 · 02: 4, 6, 7 (add 01: 29 if crimes are generated) |
+| Desk, documents, and stamps | 01: 1, 11, 12, 21 · 04: 11, 13 |
+| Interrogation or confrontation | 01: 13, 15 · 03: 6, 8, 14, 18 |
+| Writing a suspect's lie | 03: 11, 19, 21 · 05: 26 |
+| Hints, difficulty, and player mistakes | 01: 9, 18, 19, 26, 28 |
+| Closing the case and the verdict | 02: 11, 14, 20, 30 |
+| Arabic dialogue or localization | 03: 26, 27, 28, 29, 30 |
+| Noir palette and lighting | 04: 1, 2, 4, 25, 26 |
+| Desk UI or evidence notebook | 04: 11, 14, 15, 17, 20 |
+| Crime scene | 04: 23, 24 · 03: 22 |
+| Suspect or witness | 05: 3, 11, 22, 23 |
+| Detective, partner, or adversary | 05: 1, 10, 14, 28 |
+| Existing work that feels flat or AI-written | 03: 2, 5, 20 · 01: 24, 25 |
 
-## الملفات
+## Files
 
-| الملف | المحتوى |
+| File | Contents |
 | :--- | :--- |
-| [01_gameplay_taste.md](./references/01_gameplay_taste.md) | اللعب والأنظمة، 30 ذائقة |
-| [02_story_taste.md](./references/02_story_taste.md) | القصة والسرد، 30 ذائقة |
-| [03_dialogue_taste.md](./references/03_dialogue_taste.md) | الحوار بالعربي والإنجليزي، 30 ذائقة |
-| [04_visuals_ui_env_taste.md](./references/04_visuals_ui_env_taste.md) | الألوان (1 إلى 10)، الواجهات (11 إلى 20)، البيئات والإضاءة (21 إلى 30) |
-| [05_character_taste.md](./references/05_character_taste.md) | الشخصيات، 30 ذائقة |
-| [00_sources_and_benchmarks.md](./references/00_sources_and_benchmarks.md) | الجمهور، الألعاب المعيارية، أسباب موت المقلدات، والمصادر. اقرأه عند اختيار فكرة لعبة كاملة أو للتحقق من مصدر، وتجاوزه في مهمة تخص جزءاً من لعبة قائمة |
-| [TASTE_GATE.md](./TASTE_GATE.md) | بوابة الرفض وتقرير التمرير |
+| [01_gameplay_taste.md](./references/01_gameplay_taste.md) | Play and systems, 30 entries |
+| [02_story_taste.md](./references/02_story_taste.md) | Story and structure, 30 entries |
+| [03_dialogue_taste.md](./references/03_dialogue_taste.md) | Dialogue, plus writing and localizing Arabic, 30 entries |
+| [04_visuals_ui_env_taste.md](./references/04_visuals_ui_env_taste.md) | Color (1 to 10), UI (11 to 20), environments and light (21 to 30) |
+| [05_character_taste.md](./references/05_character_taste.md) | Characters, 30 entries |
+| [00_sources_and_benchmarks.md](./references/00_sources_and_benchmarks.md) | Audience, benchmark games, why imitators die, and the source list. Read it when choosing a whole game idea or checking a source, and skip it for a task inside an existing game |
+| [TASTE_GATE.md](./TASTE_GATE.md) | The rejection gate and the pass report |
+| [references/ar/](./references/ar/) | The same files in Arabic, with the same entry numbers. Use them when the user wants to read the entries in Arabic |

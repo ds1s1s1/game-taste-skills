@@ -1,974 +1,998 @@
-# ذائقة اللعبة وطرق اللعب (Gameplay, Core Loop & Game Feel) — أكشن روقلايت / استكشاف بقصة وشخصيات قوية
-
-> **ملاحظة تحريرية للوكيل والمصمّم:** لا تقرأ هذا الدليل كقائمة ميزات تُحشر كلها في لعبة واحدة، بل كـ **عدسة ذائقة وتشخيص** ترجع إليها فور البدء ببناء حلقة اللعب أو مراجعة إحساس القتال والاستكشاف. اختر الذائقات التي تخدم عقيدة لعبتك القتالية والسردية، ثم طبّق **اختبار الذائقة (Taste Gate)** على كل مشهد وغرفة وسلاح قبل عرضه على اللاعب. إذا فشل العمل في شرط الرفض، فهذا يعني أن الميكانيكية ميتة وتحتاج إعادة ضبط لا مزيداً من المؤثرات السطحية.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-| :--- | :--- | :--- | :--- |
-| 01 | توقّف الضربة المحسوب كدليل مادي على الوزن | Calibrated Hit-Stop & Impact Freeze Frames | حين تبدو الضربات كأنها تقطع الهواء وتنقص أرقاماً بلا ثقل مادي |
-| 02 | التلغراف ثلاثي المراحل لعدالة القراءة القتالية | Three-Phase Telegraphing Clarity (Anticipation-Active-Recovery) | عند تصميم هجمات الأعداء والزعماء لضمان موت عادل لا غدر عشوائي |
-| 03 | نوافذ إلغاء الحركة دون كسر الالتزام القتالي | Intentional Cancel Windows & Animation Priority | حين يشعر اللاعب بتخشّب الحركة (*Animation Lock*) أو فوضى بلا التزام |
-| 04 | تخزين الإدخال وتسامح الحافة لخدمة نية اللاعب | Input Buffering, Coyote Time & Corner Correction | عند ضبط تحكم المنصّات والاندفاع لتتطابق الاستجابة مع نية الأصابع |
-| 05 | الدفاع الهجومي وتحويل الصدّ الإيقاعي إلى وقود هجوم | Assertive Parry-to-Offense Economy | حين تريد نظام صدّ يكافئ الجرأة ويصنع إيقاعاً قتالياً متصاعداً |
-| 06 | اقتصاد المورد المشترك بين الجرأة الهجومية والشفاء | Shared Risk-Reward Combat & Healing Resource | عند تصميم علاقة المانا/الروح/الشحن بين الهجوم والبقاء على قيد الحياة |
-| 07 | توحيد القتال والمنصّات عبر الارتداد السلاحي الهوائي | Combat-Traversal Unification via Aerial Pogoing | حين تريد إذابة الفجوة بين قتال الأعداء وتجاوز العقبات الهوائية |
-| 08 | إعادة المحاولة الفورية بلا احتكاك لكسر الإحباط | Zero-Friction Instant Retry Cadence | عند بناء دورة الموت والإعادة في غرف قاسية أو تحديات قتل بضربة |
-| 09 | تآزر البناء التحويلي ضد حشو الزيادات الرقمية الميتة | Transformative Build Synergies over Flat Stat Padding | عند تصميم شجرة البركات والترقيات والعتاد في جولات الروقلايت |
-| 10 | هندسة الغرفة الواحدة كلغز قتالي مجهرِي | Micro-Arena Encounter Choreography | عند توزيع الأعداء والعوائق في غرفة قتال أو تسلل خاطف |
-| 11 | فلسفة ضرر التلامس الواعية لخدمة عقيدة الدفاع | Intentional Contact-Damage Philosophy | عند حسم قرار: هل لمس جسد العدو يضر اللاعب أم الهجمات فقط؟ |
-| 12 | التزامن الصوتي-الحركي كمترونوم لتدفق المعركة | Audio-Kinetic Flow Synesthesia | عند ربط الموسيقى والمؤثرات الصوتية بإيقاع الاندفاع والقتل والتوتر |
-| 13 | القيود الذكية التي تمنح كل سلاح شخصية قتالية فريدة | Smart Constraints & Distinct Weapon Weight Archetypes | حين تتشابه الأسلحة رقمياً وتفقد هويتها التكتيكية داخل اليد |
-| 14 | تسليح هندسة الساحة والأفخاخ البيئية كسلاح ثالث | Weaponized Arena Geometry & Environmental Hazards | عند تصميم الجدران والأشواك والهاويات لتكون أداة في يد اللاعب أيضاً |
-| 15 | بوابات القدرات التي تعيد تعريف المساحات القديمة | Ability-Gated Backtracking Epiphany | عند تخطيط خريطة الميترويدفينيا والعودة للمناطق السابقة بمتعة |
-| 16 | معركة الزعيم كاختبار تخرّج للغة الميكانيكية | Boss Fight as Mechanical Final Exam | عند هندسة أطوار الزعماء وربطها بالمهارات التي تعلّمها اللاعب |
-| 17 | التلاعب المحدود بالزمن وعكس المقذوفات تحت الضغط | Tactical Time-Slow & Projectile Deflection | عند بناء ميكانيكية تبطيء زمن أو صدّ رصاص دون كسر التوتر |
-| 18 | اقتصاد المخاطرة الاختيارية والعقود الملعونة داخل الجولة | Opt-In Risk-Reward Escalation & Cursed Modifiers | عند إضافة غرف تحدٍ، صناديق ملعونة، أو عقود تصعيد صعوبة اختيارية |
-| 19 | التقدّم ببوابات المعرفة الذهنية لا المفاتيح المادية | Knowledge-Gated Metroidbrainia Discovery | عند إخفاء أسرار وميكانيكيات حقيقية تتفتح بالفهم لا بالعتاد |
-| 20 | ضبط إطارات الحصانة وثغرة الاستعادة في الاندفاع | I-Frame Dash Cadence & Recovery Vulnerability | عند موازنة زر الاندفاع أو التدحرج لمنع الضغط العشوائي المتواصل |
-| 21 | تذبذب إيقاع الجولة عبر غرف التنفّس والمكافأة | Combat Pacing Oscillations & Safe Breathers | عند ترتيب تسلسل الغرف والمحطات الهادئة داخل الجولة أو المنطقة |
-| 22 | ردّ فعل جسد العدو بالترنّح وكسر التوازن | Tactile Enemy Hit-Reaction, Stagger & Poise | حين يبدو الأعداء كإسفنجات نقاط صحة لا تتأثر جسدياً بالضرب |
-| 23 | مطاردات الهروب كذروة حركية تفاعلية بديلة | Escape Sequences as Kinetic Platforming Climaxes | عند تصميم ذروة فصل حركية تختبر رشاقة التنقل بدل قتال استنزاف |
-| 24 | تقدم دائم يوسّع التنوّع التكتيكي لا طحن القوة | Playstyle-Expanding Meta-Progression over Power Creep | عند تصميم الترقية الدائمة بين الجولات لتفادي فخ الطحن الفارغ |
-| 25 | الارتجال القتالي بالأدوات المرميّة وموجودات الغرفة | Improvised Throwables & Room-Object Lethality | عند إشراك مقتنيات الغرفة في خلق حلول قتل خاطفة ومرتجلة |
-| 26 | استقطاب الفعل المضاد للهجمات الخارقة وغير القابلة للصدّ | Counter-Verb Polarity for Unblockable Attacks | عند كسر رتابة الصدّ أو التدحرج بهجمات تتطلب فعلاً مضاداً مغايراً |
-| 27 | التوليد الإجرائي المُنقّح فوق غرف مصممة يدوياً | Curated Proceduralism Over Hand-Crafted Rooms | عند تصميم مولّد مستويات روقلايت يجمع التنوع مع جودة الهندسة |
-| 28 | تنظيم الشفاء كقرار تكتيكي محفوف بالمخاطرة تحت النار | Vulnerable Tactical Healing Windows | عند ضبط زمن الشفاء ومخاطره حتى لا يصبح زراً مجانياً يقتل التوتر |
-| 29 | مكافأة الزخم المتواصل وسلاسل القتل النظيف | Momentum Chains & Hitless Streak Tension | عند إضافة أنظمة تحفيز اختيارية للمهارة النظيفة واللعب العدواني |
-| 30 | خيارات الرحمة والإتاحة المصممة بكرامة دون إذلال | Dignified Assist & Adaptive Difficulty Modes | عند بناء إعدادات مساعدة وصعوبة تحفظ القصة وكرامة اللاعبين |
-
----
-
-## 01. توقّف الضربة المحسوب كدليل مادي على الوزن (Calibrated Hit-Stop & Impact Freeze Frames)
-
-### 1. الجوهر البشري
-اللاعب لا "يصدّق" أن سيفه ضرب جسماً صلباً لمجرد أن شريط الصحة نقص بـ 15 نقطة؛ الدماغ البشري يحتاج مقاومة فيزيائية زمنية تحاكي انغراس النصل في درع أو لحم. توقّف الضربة (*Hit-Stop*) هو تلك الومضة المتجمدة القصيرة التي تسرق جزءاً من الثانية لتقول للأصابع: «نعم، لقد اخترقت الهدف للتو»، فتتحول الضربة من مجرد ملامسة رقمية إلى صدمة محسوسة في المفاصل. في ألعاب الأكشن روقلايت والميترويدفينيا السريعة، يمنح هذا التجميد الجزئي أيضاً نافذة إدراك عصبية مجانية يقرأ فيها اللاعب موقعه ويقرّر خطوته التالية دون أن يتباطأ إيقاع المعركة.
-
-### 2. التنفيذ العملي
-- **التدرّج الزمني حسب ثقل السلاح:** اضبط التجميد عند 60 إطاراً/ثانية بحيث تأخذ الضربة الخفيفة السريعة `30–50 ms` (2–3 إطارات)، والضربة الثقيلة أو الحرجة `65–100 ms` (4–6 إطارات)، وضربة القتل الأخيرة أو تفجير التعويذة `110–150 ms` (7–9 إطارات) لتأكيد الحسم.
-- **عزل التجميد عن الإدخال:** جمّد أنيميشن المهاجم والمُصاب (أو خفّض `Engine.time_scale` لحظياً إلى `0.05` بدل الصفر التام)، مع إبقاء مخزن الإدخال (*Input Buffer*) مفتوحاً ومستقبلاً لأمر الاندفاع أو القفز القادم فور فك التجميد.
-- **الاقتران الثلاثي عند نقطة الصفر:** اربط كل توقّف ضربة بثلاث إشارات متزامنة في نفس الإطار: ومضة بيضاء أحادية الإطار (*1-Frame Hit Flash*) على العدو، اهتزاز كاميرا اتجاهي (*Directional Micro-Shake*) بقوة `2–6 px` عكس اتجاه الضربة، وشرر صدمة موجه لا يغطي سلويت العدو.
-- **استثناء الضربات المتلاحقة (Multi-Hit Decay):** في الأسلحة السريعة أو ضربات النزيف المتتابعة، قسّم التجميد على الضربة الأولى والأخيرة فقط كي لا تتحول المعركة إلى عرض شرائح متقطع.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** سيف يعبر مجسم العدو بسلاسة متواصلة بلا أي مقاومة زمنية بينما تنبثق أرقام ضرر عائمة وتهتز الكاميرا عشوائياً في كل الاتجاهات؛ فيشعر اللاعب كأنه يلوّح بعصا رغوية داخل ضباب.
-- **حيّ ✅ (ذائقة بشرية):** عند انغراس ضربة المسمار أو تفجير تعويذة *Talisman*، يتجمد الفاعل والمفعول به لخمسة إطارات بالضبط مع نبضة كاميرا دقيقة للخلف وصوت تمزّق معدني حاد، ثم ينفجر العدو بالارتداد بمجرد تحرّر الزمن.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** عند إصابة العدو بضربة المسمار (*Nail*) أو تلقّي البطل ضرراً، توقف اللعبة الحركة لبرهة محسوبة بدقة تمنح الضربة وزنها القاطع وترتد بالبطل خطوة فيزيائية للخلف؛ هذا التوقف القصير يخلق إيقاعاً تنويمياً يربط الضربة بالتموضع كما يشرح تحليل [The Hypnotizing Simplicity of Hollow Knight's Combat](https://medium.com/@roryhoeschen/the-hypnotizing-simplicity-of-hollow-knights-combat-a60f820fd433).
-- **Nine Sols:** تفصل اللعبة بوضوح بين توقّف الضربة الخفيف للضربات العادية، والوقفة الخاطفة التي ترافق لصق وتفجير الـ *Talisman* بعد تراكم شحنات *Qi*، مما يجعل كل إنهاء للصدّ المتتالي ذروة عضلية لا تُنسى. ويرى تحليل [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690) أن اللعبة تضع الإتقان على عاتق اللاعب نفسه.
-
-### 5. تطبيقها في الإنتاج
-في Godot 4، أنشئ دالة مركزية وحيدة `HitStop.pulse(duration_sec: float, scale := 0.05)` داخل Autoload مستقل تتعامل مع الطلبات المتداخلة بأخذ المدة الأطول (`max`) بدل تكديسها، واضبط `Node.PROCESS_MODE_ALWAYS` فقط على مخزّن الإدخال والصوت غير المتأثر بالبطء. في حالات القتال الجماعي (*Swarm*)، جمّد `AnimationPlayer` والفيزياء الخاصة بالبطل والعدو المصاب فقط بدل تجميد العالم كله حتى تظل الجزيئات والخلفية تتنفس بحيوية.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الإفراط في *Hit-Stop* فوق `120 ms` على الضربات العادية أو تطبيقه على كل نقطة ضرر سمّي متكرر يدمّر التدفق ويقنع اللاعب أن معدل الإطارات (*FPS*) يقطّع على جهازه. كذلك فإن تجميد العالم كله في ألعاب متعددة الأعداء السريعة دون تعطيل التجميد على الإصابات الثانوية يفسد توقيت الصدّ الإيقاعي لهجمات الأعداء الآخرين.
+# Action roguelite with story: gameplay
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Freeze a few frames on every solid hit](#01-freeze-a-few-frames-on-every-solid-hit) | Hits seem to pass through air and subtract numbers without any weight. |
+| 02 | [Split every attack into three readable phases](#02-split-every-attack-into-three-readable-phases) | You are designing enemy or boss attacks and every death has to feel fair. |
+| 03 | [Open cancel windows only after the strike](#03-open-cancel-windows-only-after-the-strike) | Movement feels locked in animations, or combat has turned into spam without commitment. |
+| 04 | [Forgive input that is a few frames off](#04-forgive-input-that-is-a-few-frames-off) | You are tuning platforming and dash controls so the response matches what the fingers meant. |
+| 05 | [Make the parry pay for the attack](#05-make-the-parry-pay-for-the-attack) | You want a parry system that rewards nerve and builds a rising combat rhythm. |
+| 06 | [Pay for healing and spells from one pool](#06-pay-for-healing-and-spells-from-one-pool) | You are designing how mana, soul or charge connects attacking to staying alive. |
+| 07 | [Let the weapon keep the player airborne](#07-let-the-weapon-keep-the-player-airborne) | You want to close the gap between fighting enemies and crossing obstacles. |
+| 08 | [Get the player back in under a second](#08-get-the-player-back-in-under-a-second) | You are building the death and retry loop for harsh rooms or one-hit-kill challenges. |
+| 09 | [Make upgrades change verbs before numbers](#09-make-upgrades-change-verbs-before-numbers) | You are designing boons, upgrades and gear for roguelite runs. |
+| 10 | [Design each combat room as a small puzzle](#10-design-each-combat-room-as-a-small-puzzle) | You are placing enemies and obstacles in a fast combat or stealth room. |
+| 11 | [Decide what touching an enemy costs](#11-decide-what-touching-an-enemy-costs) | You are deciding whether an enemy's body hurts the player or only its attacks do. |
+| 12 | [Let sound keep time for the fight](#12-let-sound-keep-time-for-the-fight) | You are tying music and effects to dashing, killing and rising danger. |
+| 13 | [Define each weapon by what it forbids](#13-define-each-weapon-by-what-it-forbids) | Your weapons differ in numbers but feel the same in the hand. |
+| 14 | [Let the player use the room as a weapon](#14-let-the-player-use-the-room-as-a-weapon) | You are placing walls, spikes and pits and want them to serve the player too. |
+| 15 | [Gate the map with abilities, not colored keys](#15-gate-the-map-with-abilities-not-colored-keys) | You are planning a metroidvania map and want returning to old areas to be a pleasure. |
+| 16 | [Make the boss examine what the area taught](#16-make-the-boss-examine-what-the-area-taught) | You are building boss phases and tying them to skills the player has learned. |
+| 17 | [Keep slow motion short and deflections deadly](#17-keep-slow-motion-short-and-deflections-deadly) | You are building time slow or bullet deflection and want to keep the tension. |
+| 18 | [Let players sign for extra danger](#18-let-players-sign-for-extra-danger) | You are adding challenge rooms, cursed chests or optional difficulty contracts. |
+| 19 | [Gate secrets with knowledge the player earns](#19-gate-secrets-with-knowledge-the-player-earns) | You are hiding secrets or mechanics that open through understanding instead of equipment. |
+| 20 | [Protect the dash early, expose it afterward](#20-protect-the-dash-early-expose-it-afterward) | You are balancing a dash or dodge roll against constant mashing. |
+| 21 | [Schedule quiet rooms between fights](#21-schedule-quiet-rooms-between-fights) | You are ordering combat rooms and quiet stops within a run or an area. |
+| 22 | [Make enemy bodies answer every hit](#22-make-enemy-bodies-answer-every-hit) | Enemies feel like health sponges that your weapons never move. |
+| 23 | [End some chapters with a chase](#23-end-some-chapters-with-a-chase) | You are designing a climax that tests movement instead of a battle of attrition. |
+| 24 | [Unlock options between runs, not raw power](#24-unlock-options-between-runs-not-raw-power) | You are designing permanent upgrades between runs and want to avoid empty grinding. |
+| 25 | [Let players throw what the room contains](#25-let-players-throw-what-the-room-contains) | You want objects in the room to create fast, improvised kills. |
+| 26 | [Demand a different answer to unblockable attacks](#26-demand-a-different-answer-to-unblockable-attacks) | Parrying or rolling has become automatic and you want attacks that need another response. |
+| 27 | [Shuffle handmade rooms instead of generating tiles](#27-shuffle-handmade-rooms-instead-of-generating-tiles) | You are designing a roguelite level generator that needs both variety and well-built rooms. |
+| 28 | [Make healing a risk the player times](#28-make-healing-a-risk-the-player-times) | You are setting heal time and danger so healing does not become a free button. |
+| 29 | [Reward clean streaks without requiring them](#29-reward-clean-streaks-without-requiring-them) | You are adding optional incentives for clean, aggressive play. |
+| 30 | [Offer assist options without shame](#30-offer-assist-options-without-shame) | You are building assist and difficulty settings. |
+
+## 01. Freeze a few frames on every solid hit
+
+**Use when:** hits seem to pass through air and subtract numbers without any weight.
+
+### 1. Human core
+A health bar that drops by 15 does not convince anyone that a sword met armor. The hand expects resistance, and a very short freeze supplies it: the blade stops, so something stopped it. In a fast game it also gives the player a moment to read their position and pick the next move.
+
+### 2. In practice
+- **Scale by weight (at 60 fps):** light hits freeze for 30-50 ms (2-3 frames), heavy or critical hits for 65-100 ms (4-6 frames), killing blows and spell detonations for 110-150 ms (7-9 frames).
+- **Keep input alive:** freeze the attacker's and the victim's animation, or drop `Engine.time_scale` to `0.05` instead of zero. Leave the input buffer open so a dash or jump pressed during the freeze fires as it ends.
+- **Fire three signals on the same frame:** a 1-frame white flash on the enemy, a directional camera shake of 2-6 px against the direction of the hit, and aimed sparks that do not cover the enemy's silhouette.
+- **Thin out multi-hits:** for fast weapons and bleed ticks, freeze only on the first and last hit, or the fight turns into a slideshow.
+
+### 3. Dead vs alive
+- **Dead:** the sword slides through the enemy at constant speed while damage numbers pop up and the camera shakes in every direction. It feels like swinging a foam bat in fog.
+- **Alive:** a heavy nail strike lands. Attacker and enemy lock for exactly five frames, the camera kicks back slightly, metal tears. Then the enemy flies backward.
+
+### 4. In real games
+- *Hollow Knight* pauses briefly when the nail connects or the hero takes damage, and pushes the hero back a step. [The Hypnotizing Simplicity of Hollow Knight's Combat](https://medium.com/@roryhoeschen/the-hypnotizing-simplicity-of-hollow-knights-combat-a60f820fd433) explains how that rhythm ties hitting to positioning.
+- *Nine Sols* separates the light stop on normal hits from the sharper pause when a *Talisman* is attached and detonated with stored *Qi*. [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690) argues that the game puts mastery on the player.
+
+### 5. In production
+In Godot 4, write one central function, `HitStop.pulse(duration_sec: float, scale := 0.05)`, in its own Autoload. When requests overlap, take the longest (`max`) instead of adding them up. Set `Node.PROCESS_MODE_ALWAYS` only on the input buffer and on audio that must survive a pause. That mode ignores pause but not `Engine.time_scale`, so time the buffer in real milliseconds. Audio playback speed does not follow `Engine.time_scale` at all. In swarm fights, freeze only the `AnimationPlayer` and physics of the hero and the enemy that was hit, so particles and background keep moving.
+
+### 6. Limits
+Above 120 ms on normal hits, or on every poison tick, players assume their frame rate is dropping. Freezing the whole world in a crowded fight, with secondary hits included, also ruins the parry timing of every other enemy's attack.
+
+### 7. Taste test
+> **Ask:** With health bars and damage numbers off, can you tell a light hit from a killing blow by hand and eye alone?
+>
+> **Reject if:** the weapon passes through without a noticeable stop, all weapons weigh the same, or hitting three enemies at once looks like a performance drop.
+
+## 02. Split every attack into three readable phases
+
+**Use when:** you are designing enemy or boss attacks and every death has to feel fair.
+
+### 1. Human core
+Players accept dying. They get angry when they are hit by something they had no chance to read. An attack in three phases (anticipation, active, recovery) is a contract: the enemy announces, strikes, then stands exposed. A player who loses thinks "I saw it, I was late" and presses retry.
+
+### 2. In practice
+- **Anticipation, 250-550 ms:** exaggerate the wind-up, change the whole silhouette, and add a distinct sound or a color flash whose meaning never changes. Average visual reaction time is about 200-250 ms, so never strike faster than that without warning.
+- **Active, 50-150 ms:** open the hitbox for as few frames as possible and match it exactly to the drawn arc. Fill the path with a smear frame so the strike is fast and still readable.
+- **Recovery, 200-600 ms:** leave the enemy visibly off balance or with its weapon stuck, so the punish window needs no explanation.
+- **Lead with sound:** play the charge sound when anticipation begins and the whoosh 80-120 ms before the active frames. Among particles, players react to sound sooner than to motion.
+
+### 3. Dead vs alive
+- **Dead:** an enemy walks up in silence, then within two frames its spear extends 30% past the drawing. No wind-up. The player is hit before knowing an attack had started.
+- **Alive:** a warrior bends the back knee and draws the blade until one point of light glints on it, with a scrape of sharpened metal, for three tenths of a second. One fast cut. The blade sticks in the ground for half a second, open to a reply.
+
+### 4. In real games
+- *Hollow Knight* bosses such as the *Mantis Lords* and *Grimm* open each attack with a unique silhouette and a fixed screen position. The fight speeds up and stays predictable, as described in [The Hypnotizing Simplicity of Hollow Knight's Combat](https://medium.com/@roryhoeschen/the-hypnotizing-simplicity-of-hollow-knights-combat-a60f820fd433).
+- *Nine Sols* marks its *Crimson Attacks* with a red spark and a different ring, unlike normal parryable hits. [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690) puts the player's confidence in their ability to learn at the center of the design.
+
+### 5. In production
+In Godot 4, build each attack in an `AnimationPlayer` with three named zones or `Call Method` keys. `enter_anticipation()` starts the flash and sound, and stops the enemy turning toward the player 100 ms before release. Enable the hitbox's `CollisionShape2D` for the active frames only, then call `enter_recovery()`. In Blender or 2D art, never blend anticipation into the strike. Draw a clear hold pose at the peak of the wind-up.
+
+### 6. Limits
+A full second of anticipation with tracking until the last frame is a trap: it punishes the player who read the move early. Two attacks with one wind-up pose and different timing also make players guess.
+
+### 7. Taste test
+> **Ask:** Can a player who watches the fight muted, then listens to it with eyes closed, name the moment each attack starts and the moment its danger ends?
+>
+> **Reject if:** the hitbox appears before the wind-up finishes, the enemy tracks the player until the last frame, or three different attacks share one anticipation pose.
+
+## 03. Open cancel windows only after the strike
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أطفأت أشرطة الصحة وأرقام الضرر تماماً، هل تستطيع تمييز الفرق بين الضربة الخفيفة والضربة القاضية بإحساس اليد والعين وحدهما؟
-> **شرط الرفض:** يمر السلاح عبر العدو بلا توقّف ملموس أو ينزلق الإحساس بنفس الوزن لكل الأسلحة، أو تتجمد اللعبة بشكل متقطع يشبه هبوط الأداء عند ضرب ثلاثة أعداء معاً.
+**Use when:** movement feels locked in animations, or combat has turned into spam without commitment.
 
----
+### 1. Human core
+The player sees the attack coming and presses dash at the right moment, but the hero is still finishing an old swing and takes the hit. Allow cancels on every frame, though, and weapons lose their weight. Commit firmly during the strike, then open the door during recovery.
 
-## 02. التلغراف ثلاثي المراحل لعدالة القراءة القتالية (Three-Phase Telegraphing Clarity (Anticipation-Active-Recovery))
+### 2. In practice
+- **Give each attack three unequal windows:** anticipation can be canceled only in its first 50-80 ms, as an emergency exit. Active frames cannot be canceled. Recovery opens to dash or parry.
+- **Set the delay by weapon class:** daggers and short swords open 0-1 frame after the active phase. Hammers and axes demand another 100-180 ms after impact, so the player feels the decision.
+- **Reward contact:** those are the values on a hit. After a whiff, open the dash cancel 50-80 ms later, so accuracy pays and blind swinging costs.
+- **Cut, do not blend:** on a cancel, jump straight to the first frame of the defensive move (`blend = 0.0`). A slow blend hides the response.
 
-### 1. الجوهر البشري
-في ألعاب الأكشن القاسية، لا يغضب اللاعب البشري من الموت؛ بل يغضب من **الشعور بالغدر** حين يتلقى ضربة لم يملك فرصة إنسانية لقراءتها. التلغراف ثلاثي المراحل (التمهيد ← النشاط ← الاستعادة) هو العقد الأخلاقي بين المصمّم واللاعب: العدو يعلن نيته بوضعية جسد وصوت واضحين، ثم يطلق الضربة بوضوح قاطع، ثم ينكشف للحظة تكافئ شجاعة من صمد أو راوغ. حين يحترم التصميم هذا الثلاثي، يتحول كل إخفاق إلى همسة داخلية من اللاعب لنفسه: «لقد رأيتها وتأخرتُ بنصف ثانية — أعدني الآن!».
+### 3. Dead vs alive
+- **Dead:** the hero is stuck in a `0.7s` swing and ignores every button until the wrist finishes its last flourish. Or a huge hammer blow can be canceled mid-strike at no risk, so the heaviest button is the safest.
+- **Alive:** your sword commits in the air. The moment it touches the enemy, a dash window opens and you slip behind their back in time to avoid the counter.
 
-### 2. التنفيذ العملي
-- **مرحلة التمهيد (Anticipation — 250 إلى 550 ms):** اجعل العدو يبالغ في السحب العكسي (*Overshoot Wind-up*) ويغيّر سلويته بالكامل مع إشارة صوتية مميزة أو ومضة لونية ثابتة المعنى، مع مراعاة أن متوسط زمن الاستجابة البشري البصري `~200–250 ms` فلا تهجم أبداً بأسرع من ذلك بلا تحذير.
-- **مرحلة النشاط (Active — 50 إلى 150 ms):** افتح الـ *Hitbox* لأقل عدد إطارات ممكن يتطابق حرفياً مع قوس النصل أو موجة الضربة المرسومة، مع أثر حركي (*Smear Frame*) يملأ مسار الضربة لحظياً فيمنحها سرعة خاطفة وقابلية قراءة فورية.
-- **مرحلة الاستعادة (Recovery — 200 إلى 600 ms):** اترك العدو في وضعية اختلال أو انغراس سلاح واضحة بصرياً، بحيث يفهم اللاعب دون شروحات أن هذه نافذة العقاب الآمنة (*Punish Window*).
-- **فصل التوقيت الصوتي عن البصري بذكاء:** أطلق صوت الشحن عند بدء التمهيد وصوت التصفير/القطع قبل الإطار النشط بـ `80–120 ms` لأن الأذن البشرية أسرع استجابة من العين وسط فوضى الجزيئات.
+### 4. In real games
+- *Dead Cells* lets roll, jump and shield cut the tail of most attacks, while heavy weapons leave less room to cancel. The summary of the team's talk, [The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3), says they focused hard on tight controls and on tuning the amount of challenge.
+- *Hades* lets *Zagreus* flow from an attack into a *Dash-Strike* and cancel attack tails with a double dash, so moving and attacking stay connected. The author of [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling) describes that fast, fun play as the story's partner in keeping the player.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عدو يمشي بسكون ثم في إطارين فجأة يمد رمحه بمدى أكبر من الرسم بـ 30% وبلا صوت تمهيدي ولا حركة سحب للخلف، فيتلقى اللاعب الضربة قبل أن يفهم أن الهجوم قد بدأ.
-- **حيّ ✅ (ذائقة بشرية):** محارب يثني ركبته للخلف ويسحب نصلته حتى تلمع بنقطة ضوء حادة وصوت شحذ معدن واضح لثلاثة أعشار الثانية، ثم يشق الهواء بخط قاطع خاطف، ويثبت نصلته في الأرض لنصف ثانية مفتوحة للرد.
+### 5. In production
+Declare `@export var can_cancel_defense := false` and `can_cancel_attack := false`, and key them with property tracks in each weapon's `AnimationPlayer`. Designers can then move cancel frames on the timeline without touching the state machine. Never let a cancel reset the cooldown automatically, or players will use it to break your damage per second.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** يشتهر زعماء مثل *Mantis Lords* و*Grimm* بتمهيد مسرحي مبالغ فيه — كل هجمة تبدأ بوقفة سلويت فريدة وموقع ثابت في الشاشة قبل الانقضاض، ما يحول المعركة إلى رقصة قراءة خالصة تتسارع تدريجياً دون أن تفقد عدالة التوقع وفق [The Hypnotizing Simplicity of Hollow Knight's Combat](https://medium.com/@roryhoeschen/the-hypnotizing-simplicity-of-hollow-knights-combat-a60f820fd433).
-- **Nine Sols:** تعتمد اللعبة على فصل لوني وإيقاعي حاسم في مرحلة التمهيد بين الضربات العادية القابلة للصدّ والضربات القرمزية (*Crimson Attacks*) التي تُطلق شرارة حمراء ورنيناً مختلفاً، مما يبني ثقة كاملة لدى اللاعب وسط أسرع سلاسل الهجمات. وثقة اللاعب بقدرته على التعلّم هي ما يضعه [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690) في قلب تصميمها.
+### 6. Limits
+If every strike can be canceled for free before its active frames, the best strategy becomes nervous tapping, and heavy weapons win at no cost. If windows are too narrow in a fast game with many enemies, players will call the controls heavy and broken.
 
-### 5. تطبيقها في الإنتاج
-في Godot 4، نظّم كل هجمة عدو داخل `AnimationPlayer` بمسار إشارات واضح يقسّم الإطارات صراحةً إلى ثلاث مناطق مسمّاة (أو علامات `Call Method`): `enter_anticipation()` لتشغيل الومضة والصوت وإيقاف الالتفاف نحو اللاعب قبل الإطلاق بـ `100 ms` (لمنع التتبّع الغادر *Tracking*)، ثم تفعيل `CollisionShape2D` في *Hitbox* لإطارات النشاط فقط، ثم `enter_recovery()`. في Blender أو رسوم 2D، لا تدمج إطارات التمهيد بالنشاط، بل اصنع إطار توقّف واضح (*Hold Pose*) في ذروة السحب الخلفي قبل الانفجار للأمام.
+### 7. Taste test
+> **Ask:** When a player hits an enemy, sees a counter coming in the same second and presses dash or parry, does the hero do it as soon as the strike completes?
+>
+> **Reject if:** the game swallows a dash or parry during the attack tail and the player is hit while pressing the right button, or heavy attacks can be repeated at double rate by breaking the animation.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا طالت مرحلة التمهيد لثانية كاملة مع استمرار العدو في الدوران وتتبع اللاعب حتى آخر إطار (*Late Tracking*)، فسيختلط الأمر بين التلغراف العادل والمصيدة المستفزة التي تعاقب من قرأ الحركة مبكراً. كما أن تشابه وقفات التمهيد بين هجمتين بتوقيتين مختلفين يخرق العقد العادل ويدفع اللاعب للتخمين العشوائي بدل القراءة الواعية.
+## 04. Forgive input that is a few frames off
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب يشاهد تسجيل المعركة بلا صوت — ثم يسمعها مغمض العينين — أن يحدّد بدقة لحظة بدء كل هجمة ولحظة انتهاء خطرها؟
-> **شرط الرفض:** يظهر *Hitbox* قبل اكتمال حركة السحب التمهيدية، أو يتتبع العدو موقع اللاعب حتى آخر إطار من الهجوم، أو تبدو ثلاث هجمات مختلفة بنفس وضعية التمهيد.
+**Use when:** you are tuning platforming and dash controls so the response matches what the fingers meant.
 
----
+### 1. Human core
+Hands run slightly early or late. Nobody wants to die over 3 pixels of ledge or a jump pressed two frames before landing. Hidden forgiveness acts on intent: the room stays as hard as it was, and the controls become trustworthy.
 
-## 03. نوافذ إلغاء الحركة دون كسر الالتزام القتالي (Intentional Cancel Windows & Animation Priority)
+### 2. In practice
+- **Input buffer, 100-150 ms:** when jump, attack or dash is pressed while the hero is busy or about to land, queue it for 6-9 frames at 60 FPS and run it on the first valid frame. Drop it after the limit so no late move fires.
+- **Coyote time, 80-120 ms:** after the hero walks off a ledge without jumping, allow a full ground jump for another 5-7 frames.
+- **Corner correction, 4-8 px:** when the edge of the head clips a ceiling corner or platform lip by a few pixels, slide the hero sideways around it so the jump continues.
+- **Apex hang and asymmetric gravity:** cut gravity by 30-40% near the top of the jump (while `abs(velocity.y) < threshold`), multiply falling gravity by `1.3x–1.6x`, and clip vertical speed when the button is released.
 
-### 1. الجوهر البشري
-أشدّ ما يختبر صبر لاعب الأكشن هو أن يرى هجمة العدو قادمة، يضغط زر الاندفاع أو الصدّ في اللحظة المثالية، لكن البطل يظل عالقاً في ذيل حركة ضربة قديمة ويتلقى الضرر وهو يصرخ على يد التحكم. في المقابل، إذا سمحت بإلغاء كل شيء في أي إطار، يفقد السلاح وزنه ويتحول القتال إلى فوضى بلا عواقب. الذائقة البشرية الحقيقية تعيش في المنطقة الذهبية بين الاثنين: التزام حازم أثناء الإطلاق، ونافذة إلغاء ذكية (*Cancel Window*) في مرحلة الاستعادة تفتح الباب للاندفاع أو الصدّ فتجمع الرشاقة مع المسؤوليّة.
+### 3. Dead vs alive
+- **Dead:** a raw `if is_on_floor() and Input.is_action_just_pressed("jump"):`. The player falls into the pit whenever they press one frame past the edge, or bumps a two-pixel lip and drops onto the spikes.
+- **Alive:** the hero runs at a deadly gap and jumps 4 frames after leaving the ledge. The helmet slides 5 pixels around the ceiling corner, and the dash pressed early fires as the feet touch down.
 
-### 2. التنفيذ العملي
-- **هرم أولويات الحركة (Animation Priority Hierarchy):** قسّم كل حركة هجومية إلى ثلاث نوافذ غير متساوية: التمهيد (قابل للإلغاء فقط في أول `50–80 ms` كطوارئ)، النشاط (غير قابل للإلغاء لضمان الالتزام بضربتك)، والاستعادة (مفتوحة لإلغاء فوري نحو الاندفاع أو الصدّ منذ أول إطار بعد الضربة *Recovery Cancel*).
-- **تخصيص نوافذ الإلغاء حسب فئة السلاح:** امنح الأسلحة الخفيفة (الخناجر والسيوف القصيرة) نافذة إلغاء فورية بعد النشاط مباشرة (`0–1 frame` تأخير)، بينما تفرض الأسلحة الثقيلة (المطارق والفؤوس) التزاماً إضافياً بـ `100–180 ms` بعد الإصابة قبل السماح بالإلغاء، ليشعر اللاعب بثقل قراره.
-- **مكافأة الإلغاء عند الإصابة (Hit-Confirm Cancel):** في الروقلايت السريع، افتح نافذة إلغاء الاندفاع أبكر بـ `50–80 ms` إذا أصابت الضربة عدواً مقارنةً بالضرب في الهواء (*Whiff*)، فتكافئ الدقة وتعاقب التلويح الأعمى.
-- **الانتقال الفوري بلا مزج مطاطي:** عند حدوث الإلغاء نحو اندفاع أو صدّ، اقطع أنيميشن الضربة إلى الإطار الأول من الحركة الدفاعية فوراً (`blend = 0.0`) بدل التدرج البطيء الذي يسرق استجابة العين.
+### 4. In real games
+- *Celeste* built its reputation on a whole set of these: coyote time, jump buffering, corner correction, and wall jumps that work a few pixels away from the wall. For how *Maddy Thorson* approaches the hard levels themselves, see [Video: The Level Design of Celeste](https://www.gamedeveloper.com/design/video-the-level-design-of-i-celeste-i-).
+- *Hollow Knight* pairs immediate jump control, with no sliding acceleration, with disciplined terrain. It has no platforms you can pass through from below, so every surface is solid and predictable ([The Hidden Genius Behind Hollow Knight's Terrain Design](https://ludonauta.itch.io/platformer-essentials/devlog/1084669/the-hidden-genius-behind-hollow-knights-terrain-design)).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطل محبوس داخل أنيميشن ضربة طوله `0.7s` لا يستجيب لأي زر حتى تنتهي آخر حركة لمعصمه، أو على النقيض بطل يلغي ضربة مطرقة ضخمة في منتصف الإطار النشط بلا أي مخاطرة فيصبح الزر الأثقل هو الأسهل.
-- **حيّ ✅ (ذائقة بشرية):** تضرب بسيفك فتثبت الضربة بوضوح في الهواء، وبمجرد أن تلامس العدو تفتح نافذة اندفاع خاطفة تنسحب بها عبر ظهره في الوقت المناسب لتفادي ضربته المرتدة.
+### 5. In production
+In a Godot 4 `CharacterBody2D`, keep two light timers, `coyote_timer: float` and `jump_buffer_timer: float`, and subtract `delta` in `_physics_process` instead of adding `Timer` nodes. Put two upward `RayCast2D` nodes at the sides of the head. If only one hits and the center is clear, shift `global_position.x` one pixel at a time, up to your corner allowance, before the rise continues. Store every value in a `MovementConfig` `Resource` so you can tune it while playing.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dead Cells:** التدحرج (*Roll*) والقفز والصدّ بالدرع تقطع ذيل أغلب الضربات سريعاً لحفظ الإحساس الكهربائي، بينما تحتفظ الأسلحة الثقيلة بنوافذ التزام أضيق. ويذكر ملخص محاضرة الفريق في [The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3) أنه ركّز بشدة على إحكام التحكم وضبط مقدار التحدي.
-- **Hades:** يسمح تصميم قتال *Zagreus* بدمج الضربات مباشرة في *Dash-Strike* وإلغاء ذيول الهجمات بالاندفاع المزدوج، ما يجعل التنقل والهجوم نبضاً متصلاً لا يتقطع بالجمود. ويصف كاتب [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling) هذا الأسلوب السريع الممتع بأنه شريك السرد في إبقاء اللاعب.
+### 6. Limits
+A buffer above `200 ms` stores panic presses and runs them after the situation has changed, sending the hero off a cliff. Coyote time above `150 ms` looks like walking on air, and platforms stop feeling solid.
 
-### 5. تطبيقها في الإنتاج
-استخدم متغير علم (`@export var can_cancel_defense := false` و`can_cancel_attack := false`) يتم التحكم به عبر مسارات القيم (*Property Tracks*) داخل `AnimationPlayer` لكل سلاح، بحيث يستطيع المصمم ضبط إطارات الإلغاء بصرياً على خط الزمن دون لمس كود آلة الحالات (*State Machine*). لا تجعل الإلغاء يعيد تصفير عدّاد التبريد (*Cooldown*) تلقائياً حتى لا يُستغل في كسر معدل الضرر بالثانية (*Animation-Cancel Exploit*).
+### 7. Taste test
+> **Ask:** In five minutes in a medium-speed platforming room, did the player fall even once while convinced they had pressed jump in time?
+>
+> **Reject if:** the hero refuses a jump pressed two frames before landing or two frames after the ledge, or bounces down because 4 pixels of head touched a corner.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا استطاع اللاعب إلغاء كل ضربة قبل وصولها إلى الإطار النشط دون تكلفة، ستتحول أفضل استراتيجية قتالية إلى النقر العصبي السريع الذي يقتل إيقاع اللعبة ويجعل الأسلحة الثقيلة متفوقة بلا مقابل. وعلى الجهة الأخرى، إذا ضيّقت نوافذ الإلغاء داخل لعبة سريعة ذات أعداء كُثر كالروقلايت، سيحكم اللاعبون فوراً أن التحكم "ثقيل ومكسور".
+## 05. Make the parry pay for the attack
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عندما يضرب اللاعب عدواً ثم يرى هجمة مضادة في نفس الثانية ويضغط زر الاندفاع أو الصدّ، هل ينفذها البطل بسلاسة بمجرد اكتمال الضربة؟
-> **شرط الرفض:** يبتلع النظام أمر الاندفاع/الصدّ أثناء ذيل الهجمة فيُضرب اللاعب وهو يضغط الزر الصحيح، أو يتمكن اللاعب من تكرار ضربات ثقيلة بمعدل مضاعف عبر كسر الأنيميشن بلا قيد.
+**Use when:** you want a parry system that rewards nerve and builds a rising combat rhythm.
 
----
+### 1. Human core
+Defense that only blocks damage and waits for a turn makes combat slow and timid. When a well-timed parry is the fastest route to offense, fear flips: the player stops hoping the boss will pause and starts wanting its longest combo, because every hit in it is fuel.
 
-## 04. تخزين الإدخال وتسامح الحافة لخدمة نية اللاعب (Input Buffering, Coyote Time & Corner Correction)
+### 2. In practice
+- **Two tiers of parry:** a perfect window of 130-180 ms (8-11 frames) cancels all damage and grants a full charge. A late window of another 80-100 ms turns the damage into recoverable internal damage, so learners are not killed outright.
+- **Feed an offensive resource:** every successful parry immediately adds to something lethal (*Qi* points, a counter charge, posture break). Remove the parry cooldown on success, so chains of 4-5 hits can be parried in rhythm.
+- **Make it sound like winning:** a metallic ring that rises in pitch with each consecutive parry, a high-contrast spark, and a 50-70 ms hit-stop.
+- **Add a payoff move:** it spends the stored charges, cashes in the enemy's temporary damage as one large hit, and breaks its armor.
 
-### 1. الجوهر البشري
-الواقع الفيزيائي البارد ليس عادلاً في ألعاب المنصّات والأكشن؛ لأن يد الإنسان تتأخر أو تستبق الحافة بجزء ضئيل من الثانية لا تدركه العين. اللاعب لا يريد من اللعبة أن تحاسبه بحرفية هندسية قاسية على 3 بكسلات من طرف منصة أو ضغطة قفز سبقت ملامسة الأرض بإطارين؛ بل يريد لعبة تفهم **نيته** وتترجمها إلى حركة حريرية دقيقة. هذه الخدع الخفية لا تجعل اللعبة «سهلة» — بل تجعلها **موثوقة** حتى في أصعب الغرف القاتلة.
+### 3. Dead vs alive
+- **Dead:** a parry with a narrow `30 ms` window that prevents damage and drains stamina. Players soon learn that rolling back and poking from range is safer, and never press it again.
+- **Alive:** you parry three hits, each ring higher than the last, and your charges fill. You lunge, slap an explosive talisman on the boss's chest, and its own aggression becomes the moment it collapses.
 
-### 2. التنفيذ العملي
-- **تخزين الإدخال (Input Buffering — 100 إلى 150 ms):** عند ضغط القفز أو الهجوم أو الاندفاع أثناء انشغال البطل بحركة سابقة أو قبل ملامسة الأرض بقليل، خزّن الأمر في طابور مؤقت (6–9 إطارات عند 60 FPS) ونفّذه تلقائياً في أول إطار صالح، وألغه إن تجاوز المهلة كي لا تنفجر حركة متأخرة غير مرغوبة.
-- **وقت ذئب الحافة (Coyote Time — 80 إلى 120 ms):** بعد مغادرة البطل حافة منصة مشياً دون قفز، امنحه 5–7 إطارات إضافية يظل فيها قادراً على تنفيذ قفزته الأرضية الكاملة بدل السقوط المخجل في الهاوية.
-- **تصحيح الزوايا (Corner Correction — 4 إلى 8 px):** إذا قفز البطل واصطدمت حافة رأسه الطرفية بزاوية سقف أو حافة منصة بمقدار بضعة بكسلات، ازحفه أفقياً تلقائياً حول الزاوية ليستكمل صعوده بدل الارتداد السخيف للأسفل.
-- **ذروة القفز المعلّقة والجاذبية غير المتماثلة (Apex Hang & Fall Gravity):** خفّض الجاذبية بنسبة `30–40%` عند ذروة القفزة (عندما `abs(velocity.y) < threshold`) وزد جاذبية الهبوط بنسبة `1.3x–1.6x` مع قصّ السرعة الرأسية عند إفلات زر القفز لتحكم قفز حاد ودقيق.
+### 4. In real games
+- In *Nine Sols*, parrying gives *Yi* instant *Qi* and builds internal damage, and the charges are spent by attaching and detonating the *Talisman*. Parrying drives the offense. [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690) puts mastery on the player, and [Nine Sols Review: A No-Compromise Action-Platformer](https://indiegamesdevel.com/nine-sols-review-a-no-compromise-action-platformer-of-art-and-discipline/) describes an offensive philosophy that pushes you to face danger and read enemy patterns.
+- In *Dead Cells*, a shield parry returns projectiles, stuns enemies, opens a critical opportunity, and triggers bleed or freeze depending on the shield. The talk summary says the team removed small annoyances to create more strategic encounters ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** كود `if is_on_floor() and Input.is_action_just_pressed("jump"):` خام؛ فيسقط اللاعب في الحفرة كلما ضغط القفز بعد الحافة بإطار واحد، أو يرتطم برأسه بحافة بكسلين فوقه ويهوي إلى الأشواك.
-- **حيّ ✅ (ذائقة بشرية):** يركض البطل نحو فجوة قاتلة، يضغط القفز بعد مغادرة الحافة بـ 4 إطارات فينطلق بسلاسة، وتزحف خوذته حول زاوية السقف بـ 5 بكسلات تلقائياً، بينما تُنفذ ضغطة الاندفاع المسبقة فور ملامسة قدمه للأرض.
+### 5. In production
+Keep `damage_amount`, `can_be_parried` and `parry_tier` as separate fields in the attack resource. Reset the window (`parry_cooldown = 0.0`) only on `on_parry_success`. A missed parry leaves the hero exposed for 250-350 ms. Use an `AudioStreamPlayer` and add `+0.08` to `pitch_scale` for each consecutive parry within two seconds.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Celeste:** بنت اللعبة سمعتها الأسطورية على ترسانة كاملة من هذه التسامحات الخفية (*Coyote Time*، *Jump Buffering*، *Corner Correction*، و*Wall-Jump Forgiveness* بمسافة بكسلات إضافية عن الجدار)، مما جعل أصعب غرف المنصّات تبدو عادلة واستجابتها خارقة. وللاطلاع على منهج *Maddy Thorson* في تصميم المراحل الصعبة نفسها انظر [Video: The Level Design of Celeste](https://www.gamedeveloper.com/design/video-the-level-design-of-i-celeste-i-).
-- **Hollow Knight:** يتناغم التحكم القفزي الفوري بلا تسارع انزلاقي مع تسامح الحواف وانضباط تضاريس الغرف، ما يتيح سلاسل منصّات وقتال هوائي دقيقة دون صراع مع الفيزياء. ويعين على ذلك خلوّها من المنصات التي تُعبر من الأسفل، فكل سطح صلب ومتوقع ([The Hidden Genius Behind Hollow Knight's Terrain Design](https://ludonauta.itch.io/platformer-essentials/devlog/1084669/the-hidden-genius-behind-hollow-knights-terrain-design)).
+### 6. Limits
+Without the whiff penalty, players mash the button and block everything without skill. If boss patterns are not built around a clear, readable rhythm that suits consecutive parries, the system feels random and puts people off.
 
-### 5. تطبيقها في الإنتاج
-في `CharacterBody2D` بمحرك Godot 4، عرّف مؤقتين خفيفين (`coyote_timer: float` و`jump_buffer_timer: float`) يتناقصان بـ `delta` في `_physics_process` بدل إنشاء عُقد `Timer` كثيرة، وأضف شعاعي `RayCast2D` علويين على طرفي رأس البطل للتحقق من تصحيح الزاوية: إذا اصطدم الطرف الخارجي فقط وبقي المنتصف فارغاً، أزح `global_position.x` بـ `1–6 px` قبل استكمال الصعود. احفظ كل هذه القيم داخل `MovementConfig` من نوع `Resource` لضبطها حياً أثناء الاختبار.
+### 7. Taste test
+> **Ask:** Do skilled players look for attacks to parry, or run from all of them because the parry is not worth the risk?
+>
+> **Reject if:** testers keep running because a parry pays less than two normal hits, or fast mashing parries most attacks.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تجاوز *Input Buffer* حاجز `200 ms` فسيخزّن اللعبة ضغطات ذعر قديمة وينفذها بعد تغيّر الموقف، فيندفع البطل نحو الهاوية رغماً عنه. وبالمثل، فإن *Coyote Time* أطول من `150 ms` يظهر بصرياً كأن البطل يمشي على الهواء ويكسر الإحساس الفيزيائي بصلابة المنصّات.
+## 06. Pay for healing and spells from one pool
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** حين تلعب غرفة منصّات متوسطة السرعة لخمس دقائق، هل سقط اللاعب ولو مرة واحدة وهو مقتنع تماماً أنه ضغط زر القفز في الوقت الصحيح؟
-> **شرط الرفض:** يرفض البطل القفز عند الضغط قبل الهبوط بإطارين أو بعد الحافة بإطارين، أو يرتد للأسفل لأن 4 بكسلات من طرف رأسه لامست زاوية منصة.
+**Use when:** you are designing how mana, soul or charge connects attacking to staying alive.
 
----
+### 1. Human core
+With a mana bar that refills and potions bought at a shop, players are reckless at full health and run away when it drops. Tie both healing and spells to one resource that is earned only by hitting enemies, and one point of health becomes a real problem: do you go back in to earn a charge, and then spend it on yourself or on the blow that might end the boss?
 
-## 05. الدفاع الهجومي وتحويل الصدّ الإيقاعي إلى وقود هجوم (Assertive Parry-to-Offense Economy)
+### 2. In practice
+- **Earn it only through aggression:** the pool fills by hitting or parrying enemies (for example 11% per weapon hit, so 3 hits make one charge). No passive regeneration, or you pay players to wait in a corner.
+- **Charge the same price for both:** one heal and one spell cost exactly the same (for example `33%` of the vessel), so every heal gives up visible firepower.
+- **Cap storage at 3 uses,** plus a small reserve through upgrades. Players keep cycling the resource instead of hoarding it for the end.
+- **Signal the threshold:** the vessel pulses and plays a soft crystal tone the moment it holds enough for a heal or a spell. Nobody should have to read a number.
 
-### 1. الجوهر البشري
-الدفاع السلبي الذي يقتصر على «امنع الضرر وانتظر دورك» يحوّل القتال إلى استنزاف جبان وممل. السحر الحقيقي يشتعل حين تجعل الوقوف بثبات أمام سيف قاتل والصدّ في اللحظة المثالية **أسرع طريق للهجوم والسيطرة**. نفسياً، هذه الآلية تقلب الخوف إلى شهوة اشتباك: اللاعب لا يعود يتمنى أن يتوقف الزعيم عن الهجوم، بل يتمنى أن يهاجمه الزعيم بأسرع سلسلة ضربات ممكنة كي يحصد منها الطاقة ويقلب الطاولة بانفجار مضاد.
+### 3. Dead vs alive
+- **Dead:** mana that refills every second and 99 healing herbs in the bag. The player waits in a corner or eats herbs, and no risk mattered.
+- **Alive:** you have two health left. Three hits on the boss fill the vessel. Within a second you choose: back off and heal, or fire the wave that ends its first phase.
 
-### 2. التنفيذ العملي
-- **نافذة صدّ عادلة متدرّجة (Tiered Parry Window):** امنح نافذة صدّ مثالي (*Perfect Parry*) بين `130–180 ms` (8–11 إطاراً) تلغي الضرر كلياً وتمنح شحنة هجومية كاملة، ونافذة صدّ جزئي متأخر (`80–100 ms` إضافية) تحوّل الضرر إلى ضرر داخلي مؤقت قابل للاسترداد (*Internal/Recoverable Damage*) بدل الموت الفوري، لتشجيع التعلم بدل العقاب الكاسر.
-- **ربط الصدّ بمورد هجومي حصري:** كل صدّ ناجح يجب أن يضخّ فوراً قيمة واضحة في مورد هجومي قاتل (مثل نقاط *Qi*، شحن ضربة مضادة، أو تراكم كسر توازن *Posture*) مع إزالة التبريد الفوري لزر الصدّ عند النجاح حتى يتمكن اللاعب من صدّ سلاسل من 4–5 ضربات متتالية بإيقاع موسيقي.
-- **تأكيد حسي يشعر بالانتصار:** خصّص للصدّ المثالي صوت رنين معدني متصاعد النغمة مع كل صدّ متتالٍ (*Pitch Escalation*)، مع شرارة عالية التباين وتوقّف ضربة خاطف `50–70 ms` يعلن السيطرة على إيقاع الخصم.
-- **مكافأة الهجوم المضاد الحاسم:** اصنع مهارة تفريغ (*Payoff Move*) تستهلك طاقة الصدّ المجمّعة لتُحدث ضرراً كبيراً يزيل الضرر المؤقت للعدو ويكسر درعه.
+### 4. In real games
+- In *Hollow Knight*, hitting enemies with the nail is the main way to gather *Soul*. Each third of the vessel buys either one mask of healing (*Focus*) or a damaging spell (*Vengeful Spirit / Descending Dark*). [The Hypnotizing Simplicity of Hollow Knight's Combat](https://medium.com/@roryhoeschen/the-hypnotizing-simplicity-of-hollow-knights-combat-a60f820fd433) details the tension between greed and survival.
+- In *Nine Sols*, *Yi* has a healing pipe with limited uses, but the internal damage left by partial parries keeps the player in the fight, using the *Talisman* and decisive hits to release the pressure. [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690) describes a game that leans on player mastery rather than forgiving mechanics.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** زر صدّ بنافذة عشوائية ضيقة `30 ms` لا يفعل شيئاً سوى منع الضرر وتقليل شريط التحمّل، فيكتشف اللاعب سريعاً أن التدحرج للخلف والضرب من بعيد أكثر أماناً وفعالية ويهجر الصدّ للأبد.
-- **حيّ ✅ (ذائقة بشرية):** تصدّ ثلاث ضربات متتالية برنين متصاعد يملأ شحناتك، فتندفع ملصقاً تعويذة متفجرة على صدر الزعيم تحوّل عدوانيته نفسها إلى لحظة انهياره.
+### 5. In production
+Build one `SharedResourceComponent` with `current`, `max`, `action_cost` and the signal `threshold_crossed(charges_available: int)`. It feeds `HealAbility`, `SpellAbility` and the vessel UI. Connect gain to `hit_landed` on living enemies only. Corpses and furniture give nothing (barring a rare, deliberate exception), or players will heal by smashing crates.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Nine Sols:** تجسّد اللعبة قمة هذه الفلسفة؛ فصدّ هجمات الزعماء يمنح *Yi* شحنات *Qi* فورية ويبني ضرراً داخلياً، ثم تُفرَّغ هذه الشحنات عبر إلصاق وتفجير الـ *Talisman*، مما يحول الصدّ إلى محرّك الهجوم الأساسي ويجعل أشرس سلاسل الزعماء فرصاً ذهبية للانقضاض. ويضع تحليل [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690) الإتقان على عاتق اللاعب، وتصف مراجعة [Nine Sols Review: A No-Compromise Action-Platformer](https://indiegamesdevel.com/nine-sols-review-a-no-compromise-action-platformer-of-art-and-discipline/) فلسفة هجومية تدفعك إلى مواجهة الخطر وقراءة أنماط العدو.
-- **Dead Cells:** لا يكتفي صدّ الدرع بإلغاء الضرر، بل يردّ المقذوفات ويصعق الأعداء ويفتح ثغرة حرجة، ويفعّل تأثيرات نزيف وتجميد بحسب الدرع. ويذكر ملخص محاضرة الفريق أنه أزاح المنغصات الصغيرة حتى يصنع مواجهات أكثر استراتيجية ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
+### 6. Limits
+Long exploration rooms or spike corridors without enemies strand a player with an empty vessel and critical health. Provide fair rest points or limited charging statues. If spells are much weaker than weapon hits, everyone spends the pool on healing.
 
-### 5. تطبيقها في الإنتاج
-افصل في منطق العدو بين `damage_amount` و`can_be_parried` و`parry_tier` في مورد الهجمة، واجعل آلة حالة البطل تعيد تصفير نافذة الصدّ فوراً (`parry_cooldown = 0.0`) عند تحقق `on_parry_success` فقط، بينما تفرض نافذة انكشاف `250–350 ms` عند فشل الصدّ (*Whiff Penalty*) لمنع الضغط المتكرر العشوائي على الزر. استخدم `AudioStreamPlayer` مع زيادة `pitch_scale` بمقدار `+0.08` لكل صدّ متتالٍ ضمن نافذة ثانيتين لصناعة نشوة إيقاعية ملموسة.
+### 7. Taste test
+> **Ask:** Did players hesitate at the height of a fight between spending the resource on a heal and spending it on a decisive attack?
+>
+> **Reject if:** the pool fills by waiting in a corner, or players finish 90% of fights without offensive abilities because only healing is worth the cost (or the reverse).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا لم تفرض عقوبة انكشاف على الصدّ الفاشل في الهواء، سيهتز اللاعب ضاغطاً زر الصدّ بشكل عشوائي ويصدّ كل شيء بلا مهارة. وعلى العكس، إذا لم تُبنَ أنماط الزعماء خصيصاً حول إيقاع واضح قابل للقراءة والصدّ المتتابع، سيبدو النظام عشوائياً ومُنفّراً.
+## 07. Let the weapon keep the player airborne
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يبحث اللاعب المتقن بنشاط عن هجمات العدو ليصدّها ويحصد وقودها، أم يتفاداها كلها بالهرب لأن الصدّ لا يستحق المخاطرة؟
-> **شرط الرفض:** يفضّل المختبِرون الهروب الدائم لأن مكافأة الصدّ أقل من مجرد توجيه ضربتين عاديتين، أو ينجح الضغط العشوائي السريع على زر الصدّ في صدّ معظم الهجمات.
+**Use when:** you want to close the gap between fighting enemies and crossing obstacles.
 
----
+### 1. Human core
+There is a moment when the player finds out that the sword can also hold them above the spikes. Once a downward strike on a thorn, a head or a projectile bounces the hero up and restores the air dash, "platforming room" and "combat room" stop being separate places. An enemy's back becomes a moving platform.
 
-## 06. اقتصاد المورد المشترك بين الجرأة الهجومية والشفاء (Shared Risk-Reward Combat & Healing Resource)
+### 2. In practice
+- **Reset air tools on every bounce:** a successful down-strike gives an immediate, fixed upward push (for example 80-90% of a normal jump) and restores the air dash and double jump, so chains can continue without touching the ground.
+- **Be generous with the hitbox:** make the down-strike hitbox 15-25% wider and longer than the hurtbox of the hero's feet. Reasonable timing should bounce, never land on the spike.
+- **Apply it across the world:** metal spikes, springy mushrooms, parryable projectiles, heavy enemy armor. A sound and a metallic spark confirm that a surface bounces, even when it takes no damage.
+- **Build hybrid rooms:** put flying enemies over spike pits so they are the bridge, and hide shortcuts that open only to someone who bounces off a passing enemy toward a high ledge.
 
-### 1. الجوهر البشري
-عندما يملك اللاعب خزاناً منفصلاً للسحر وقنينات شفاء مجانية تعبئ نفسها أو تُشترى من المتجر، ينفصل القتال إلى سلوكين متبلّدين: التهور حين تكون صحتك كاملة، والهروب السلبي حين تنخفض. أما حين تربط **الشفاء والقدرات الهجومية بمورد واحد لا يُكتسب إلا بالاقتراب وضرب العدو**، تولد أعظم معضلة تكتيكية في الأكشن: أنت تنزف عند نقطة حياة واحدة، فهل تخاطر بالاشتباك لجمع الطاقة، وإذا جمعتها هل تصرفها على الشفاء الآمن أم على ضربة سحرية تنهي الزعيم الآن؟ هذا الشدّ العاطفي المستمر يبقي قلب اللاعب متيقظاً في كل ثانية.
+### 3. Dead vs alive
+- **Dead:** two separate systems. Combat rooms have a flat floor and forward swings. Platforming rooms have spikes that ignore the weapon completely.
+- **Alive:** you jump over a river of spikes, bounce off an armored beetle, then off two spikes, air dash into a flying enemy, and reach a secret passage before your feet touch the ground.
 
-### 2. التنفيذ العملي
-- **قاعدة المنبع الهجومي الوحيد (Aggression-Only Generation):** اجعل المورد المشترك يُشحن حصرياً عبر ضرب الأعداء أو صدّهم بنجاح (مثلاً 11% لكل ضربة سلاح، تكفي 3 ضربات لشحنة واحدة)، ولا تجعله يتجدد تلقائياً مع الوقت (*No Passive Regen*) كي لا تكافئ الانتظار الجبان في زاوية الغرفة.
-- **تكافؤ التكلفة لخلق صراع قرار حقيقي:** اضبط تكلفة شحنة الشفاء وتكلفة القدرة الهجومية بنفس الكلفة الرقمية بالضبط (مثلاً `33%` من الوعاء لكل منهما)، فيكون كل قرار شفاء تضحية مباشرة بقوة نارية ملموسة.
-- **سقف تخزين يمنع التكديس الميت:** حدّد سعة الخزان بـ 3 استخدامات فقط (مع احتياطي ثانوي محدود عبر الترقية)، ما يدفع اللاعب إلى تدوير المورد باستمرار (*Spend-to-Earn Loop*) بدل ادخاره حتى نهاية المعركة.
-- **مؤشر بصري فوري للعتبة القابلة للاستخدام:** اجعل وعاء المورد ينبض ويصدر نغمة بلورية ناعمة فور وصوله للحد الأدنى الكافي للشفاء أو السحر، حتى يعرف اللاعب بقراره دون التحديق في أرقام.
+### 4. In real games
+- *Hollow Knight*'s *Nail Pogo* joins terrain to combat, from the *White Palace* to climbing early ledges off enemies and disrupting ground-based bosses. It relies on solid, predictable ground with deliberately designed vertical routes ([The Hidden Genius Behind Hollow Knight's Terrain Design](https://ludonauta.itch.io/platformer-essentials/devlog/1084669/the-hidden-genius-behind-hollow-knights-terrain-design)).
+- *Ori and the Will of the Wisps* extends the idea with *Bash*, which grabs projectiles, enemies and lanterns to launch you in any direction and throw the danger away, as the interview [Designing the Gorgeous Metroidvania Ori and the Will of the Wisps](https://www.gamedeveloper.com/design/q-a-designing-the-gorgeous-metroidvania-i-ori-and-the-will-of-the-wisps-i-) explains.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نظام يملك شريط مانا يتجدد تلقائياً كل ثانية مع 99 عشبة شفاء في الحقيبة؛ فيتراجع اللاعب لزاوية الغرفة لانتظار المانا أو يبتلع الأعشاب بلا أي توتر ولا ارتباط بمخاطرته القتالية.
-- **حيّ ✅ (ذائقة بشرية):** تتبقى لك نقطتا حياة، تندفع نحو الزعيم لتنتزع منه ثلاث ضربات متتالية تملأ وعاء الروح، ثم تختار في جزء من الثانية: هل تتراجع لتشفي نفسك أم تطلق موجة طاقة تنهي طوره الأول قبل أن يتعافى؟
+### 5. In production
+Put metal spikes, enemies and projectiles in one collision layer or group, `pogoable`. When `DownAttackHitbox` touches a member, replace the falling speed at once (`velocity.y = -pogo_impulse`), set `can_air_dash = true`, freeze for `35 ms` and play a distinct metallic ring. Never let a required bounce depend on one pixel: leave a height margin of at least 20% of the bounce.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** وعاء الـ *Soul* هو قلب فلسفة اللعبة؛ فضرب الأعداء بالمسمار هو طريقك الأساسي لجمع الروح، وكل ثلث من الوعاء يساوي إما شفاء قناع واحد (*Focus*) أو إطلاق تعويذة عالية الضرر (*Vengeful Spirit / Descending Dark*)، ما يفرض توتراً دائماً بين الطمع والنجاة كما يفصّل [The Hypnotizing Simplicity of Hollow Knight's Combat](https://medium.com/@roryhoeschen/the-hypnotizing-simplicity-of-hollow-knights-combat-a60f820fd433).
-- **Nine Sols:** رغم امتلاك *Yi* غليون شفاء محدود الاستخدامات، فإن علاقة الضرر الداخلي (*Internal Damage*) الذي يسببه الصدّ الجزئي تُوازنها الحاجة إلى البقاء في قلب القتال وتنفيذ الـ *Talisman* والضربات الحاسمة لتفريغ الضغط ومنع تراكم الموت، ما يبقي الجرأة هي خط الدفاع الحقيقي، في لعبة يصفها [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690) بأنها لا تتكئ على آليات متسامحة بل على إتقان اللاعب.
+### 6. Limits
+Fifteen bounces in a row over lethal spikes on the main story path, without a nearby checkpoint, turns into frustration. Keep the harsh acrobatics for optional routes and secrets. If the player can bounce on a boss that has no anti-air move, they will stay on its head forever.
 
-### 5. تطبيقها في الإنتاج
-ابنِ عقدة أو مكوّناً واحداً `SharedResourceComponent` يملك `current`, `max`, `action_cost` وإشارة `threshold_crossed(charges_available: int)` تغذّي كلّاً من `HealAbility` و`SpellAbility` وواجهة الوعاء. اربط شحن المورد بإشارة `hit_landed` على أعداء أحياء فقط (وليس الجثث أو الأثاث المحطّم إلا بتصميم واعٍ نادر) حتى لا يستغل اللاعب تكسير الصناديق لتعبئة صحته بلا خطر.
+### 7. Taste test
+> **Ask:** Can the player use the basic combat tool to stay in the air longer, cross a terrain obstacle, or use an enemy as a platform?
+>
+> **Reject if:** the player dies mid-bounce because the feet's hurtbox touched the spike before the weapon's hitbox became active, or the weapon never interacts with the terrain.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت غرف الاستكشاف أو منصّات الأشواك طويلة وبلا أعداء، سيعلق اللاعب بوعاء فارغ وصحة حرجة ويشعر بعجز محبط ما لم توفر له نقاط استراحة عادلة أو تماثيل شحن محدودة. كما أن جعل التعويذات أضعف بكثير من ضربات السلاح العادية يقتل المعضلة؛ إذ سيصرف الجميع المورد على الشفاء فقط.
+## 08. Get the player back in under a second
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل وجد اللاعبون أنفسهم فعلاً يترددون في ذروة المعركة بين صرف المورد على الشفاء أم على ضربة هجومية حاسمة؟
-> **شرط الرفض:** يمتلئ المورد بالانتظار السلبي في الزاوية، أو ينهي اللاعبون 90% من المعارك دون استخدام القدرات الهجومية لأن الشفاء وحده يستحق المورد (أو العكس).
+**Use when:** you are building the death and retry loop for harsh rooms or one-hit-kill challenges.
 
----
+### 1. Human core
+Dying rarely makes people quit a hard game. The dead time between dying and the next first swing does. Three seconds of a death screen, a load, then thirty seconds of empty corridor give anger time to settle. Return them in a blink with the music playing, and failure becomes a rhythm problem.
 
-## 07. توحيد القتال والمنصّات عبر الارتداد السلاحي الهوائي (Combat-Traversal Unification via Aerial Pogoing)
+### 2. In practice
+- **Cap the gap at 0.5-0.8 seconds** (`< 800 ms`) from death to full control in short rooms and hard platforming. No "Retry?" prompt, no loading screen.
+- **Never cut the music:** let the track run through death and retry, with a quick low-pass filter for `300 ms` or a tape rewind sound. Silence announces failure.
+- **Reset inside the scene:** put enemies, projectiles and the hero back in code instead of calling `reload_current_scene()`, which rebuilds everything and can hitch.
+- **Roguelites and metroidvanias:** put the restart point right outside the boss gate, or a walk back of at most 5-8 seconds without annoying enemies. In a roguelite, death leads straight to a short story reward, then the next run in two presses.
 
-### 1. الجوهر البشري
-الفرق بين لعبة ميترويدفينيا عادية ولعبة خالدة يكمن في لحظة الاكتشاف التي يدرك فيها اللاعب أن **السيف ليس فقط للقتل، بل للبقاء في الهواء والطيران فوق الخطر**. عندما يسمح لك ضرب الأشواك أو رؤوس الأعداء والمقذوفات للأسفل بالارتداد للأعلى وإعادة ضبط الاندفاع الهوائي، تذوب الحدود الاصطناعية بين "غرفة منصّات" و"غرفة قتال". يصبح جسد العدو نفسه منصة متحركة، ويتحول المشهد إلى أكروبات قتالية حرة تكافئ الإبداع والجرأة العضلية.
+### 3. Dead vs alive
+- **Dead:** the player dies to a hard boss. "YOU DIED" fades in for 4 seconds, then a menu with 3 buttons, a loading screen, a full minute through two rooms of pests, and an unskippable dialogue scene.
+- **Alive:** a killing blow lands. The tape rewinds with a short pulse in half a second, the music never stops, and you are at the room's threshold with your thumb still on the button.
 
-### 2. التنفيذ العملي
-- **إعادة ضبط الأدوات الهوائية عند الارتداد (Air-Reset Loop):** كل ضربة سفلية ناجحة (*Down-Strike Pogo*) تمنح دفعاً رأسياً فورياً ثابت القيمة (مثلاً `80–90%` من ارتفاع القفزة العادية)، وتُعيد تفعيل الاندفاع الهوائي (*Air-Dash*) والقفزة المزدوجة لتمكين سلاسل بهلوانية متصلة بلا لمس الأرض.
-- **صندوق إصابة سخي ولطيف للاعب:** اجعل *Hitbox* الضربة السفلية أوسع وأطول قليلاً من *Hurtbox* قدمي البطل بمقدار `15–25%`، بحيث إذا أصاب اللاعب التوقيت بتقريب معقول تنجح الضربة ويرتد بدل أن يبتلع شوكة ظالمة.
-- **تعميم القابلية للتفاعل عبر العالم:** اسمح بالارتداد فوق طيف متسق من الأسطح — الأشواك المعدنية، الفطر النابض، المقذوفات القابلة للصدّ، دروع الأعداء الثقيلة — مع إشارة صوتية وشرارة معدنية تؤكد للعين أن هذا السطح "قابل للارتداد" حتى لو لم يتضرر.
-- **تصميم غرف هجينة تمتحن اللغة الواحدة:** ضع أعداء طائرين فوق حفر أشواك لتجبر اللاعب على استخدام الأعداء كجسر قتالي للعبور، وافتح اختصارات سرية لا يصلها إلا من يرتدّ على عدو عابر نحو حافة مرتفعة.
+### 4. In real games
+- *Celeste* treats every screen as an instant checkpoint. When *Madeline* dies, a quick transition closes and reopens the screen in under a second over unbroken music, so players accept hundreds of deaths per chapter in levels the talk's announcement describes as very hard ([Video: The Level Design of Celeste](https://www.gamedeveloper.com/design/video-the-level-design-of-i-celeste-i-)).
+- In *Katana ZERO*, *Justin Stander* built instant retry into the story through the drug *Chronos*: a death is a plan that did not work, rewound like a VHS tape. This protects a fast killing rhythm inspired by *Hotline Miami* ([Katana ZERO Developer Justin Stander Interview](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نظام قتال منفصل تماماً عن نظام المنصّات؛ في الغرف القتالية تقف على أرض مسطحة وتضرب للأمام فقط، وفي غرف المنصّات تقفز فوق أشواك صمّاء لا تتفاعل مع سلاحك بأي شكل.
-- **حيّ ✅ (ذائقة بشرية):** تقفز فوق نهر من الأشواك، ترتدّ بنصلك فوق ظهر خنفساء مدرّعة ثم فوق شوكتين متتاليتين، ثم تندفع هوائياً لتصطاد عدواً طائراً وتصل إلى ممر سري قبل أن تلمس قدماك الأرض.
+### 5. In production
+Give every room, boss and enemy in Godot 4 a `reset_encounter()` function that restores positions and health and clears projectiles (`get_tree().call_group("projectiles", "queue_free")`) in one frame. Cover the switch with a fast curtain (`0.25s`). For metroidvania bosses, store `boss_intro_seen = true` so the second attempt begins at the start signal.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** ارتداد المسمار السفلي (*Nail Pogo*) هو العمود الفقري الذي يوحّد التضاريس بالمعارك؛ فمن قصر الألم (*White Palace*) إلى تسلق حواف مبكرة بالارتداد على الأعداء أو كسر أسلوب زعماء أرضيين، تحوّل الضربة السفلية التضاريس إلى ملعب مفتوح. ويقوم ذلك على أرض صلبة متوقعة صُمّمت مساراتها الرأسية بقصد ([The Hidden Genius Behind Hollow Knight's Terrain Design](https://ludonauta.itch.io/platformer-essentials/devlog/1084669/the-hidden-genius-behind-hollow-knights-terrain-design)).
-- **Ori and the Will of the Wisps:** توسّع اللعبة الفلسفة ذاتها عبر قدرة الـ *Bash* التي تمسك بمقذوفات الأعداء وأجسادهم وفوانيس البيئة لقذف نفسك في أي اتجاه وقذف الخطر بعيداً، فتتحول الطلقات القاتلة إلى وقود طيران كما توضح مقابلة [Designing the Gorgeous Metroidvania Ori and the Will of the Wisps](https://www.gamedeveloper.com/design/q-a-designing-the-gorgeous-metroidvania-i-ori-and-the-will-of-the-wisps-i-).
+### 6. Limits
+If a press left over from the last attempt fires on the first frame of the new one, the hero runs straight to death. Lock input for 100-150 ms, or wait for the held button to be released. Also hold for `250 ms` at the moment of death, or the player never sees what killed them.
 
-### 5. تطبيقها في الإنتاج
-أضف طبقة تصادم أو مجموعة موحّدة (`pogoable`) للأشواك المعدنية والأعداء والمقذوفات، وعندما يصيب `DownAttackHitbox` أي جسم في هذه المجموعة، صفّر السرعة السفلية فوراً (`velocity.y = -pogo_impulse`) وأعد ضبط `can_air_dash = true` مع تجميد خفيف `35 ms` ورنين معدني مميز. في تصميم المراحل، احرص على ألا تجعل مسافة الارتداد المطلوبة تعتمد على بكسل واحد؛ اترك هامش خطأ ارتفاعي لا يقل عن 20% من قفزة الارتداد.
+### 7. Taste test
+> **Ask:** Time it with a stopwatch, from death to the first swing or jump. Is it under one second in retry rooms, or free of repeated dialogue and walking at bosses?
+>
+> **Reject if:** the player waits more than 3 seconds on repeated death and loading screens, or sits through the same boss dialogue and corridor on every attempt.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا طُلب من اللاعب تنفيذ 15 ارتداداً متتالياً فوق أشواك تقتله أو تعيده من بعيد في المسار الرئيسي للقصة دون نقطة حفظ قريبة، سينهار المزاج نحو الإحباط؛ اجعل الاختبارات البهلوانية القاسية للمسارات الاختيارية والأسرار. كما أن السماح بالارتداد فوق كل زعيم دون أن يملك الزعيم حركة مضادة جوية (*Anti-Air*) يتيح للاعب "غش" المعركة بالبقاء فوق رأسه للأبد.
+## 09. Make upgrades change verbs before numbers
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب استخدام أداة قتاله الأساسية لتمديد حركته في الهواء وتجاوز عقبة تضاريسية أو استغلال عدو كمنصة؟
-> **شرط الرفض:** يموت اللاعب أثناء محاولة الارتداد لأن *Hurtbox* قدميه لامس الشوكة قبل أن يفعّل *Hitbox* السلاح، أو لا يوجد أي تفاعل بين السلاح وتضاريس الغرف.
+**Use when:** you are designing boons, upgrades and gear for roguelite runs.
 
----
+### 1. Human core
+Nobody stays up until three in the morning to take damage from 100 to 115. They stay for two upgrades combining into something that did not exist two minutes ago, and they tell a friend: "My dash throws lightning that bounces off the traps." Nobody tells a friend about +10%.
 
-## 08. إعادة المحاولة الفورية بلا احتكاك لكسر الإحباط (Zero-Friction Instant Retry Cadence)
+### 2. In practice
+- **Verb before number:** at least 70% of upgrades must change how the weapon, the movement or the enemy behaves (ricochet, pull, delayed blast, swapped status, a new critical condition).
+- **Cross the statuses:** design 4 to 6 distinct effects (bleed, shock, weaken, freeze, burn), then write explicit multipliers between them. Hitting an enemy that is bleeding and weakened causes an explosion. Burning an oiled enemy doubles critical damage.
+- **Rare duo upgrades:** owning powers from two families unlocks a top-tier upgrade that merges their behavior, so players plan rooms and doors instead of clicking at random.
+- **Show it in icon and color:** each family has its own look (yellow lightning, blue frost, green poison), so players see their build going off on screen.
 
-### 1. الجوهر البشري
-الإحباط في الألعاب الصعبة لا يولد من الموت نفسه، بل من **المسافة الزمنية الميتة بين الموت والضربة الأولى في المحاولة التالية**. حين تجبر اللاعب على مشاهدة شاشة «لقد متّ» لثلاث ثوانٍ، ثم شاشة تحميل، ثم المشي ثلاثين ثانية في ممر فارغ قبل العودة للغرفة أو الزعيم، فإنك تمنح غضبه وقتاً ليتخثّر فيقفل اللعبة. أما حين تختصر العودة إلى رمشة عين أو ضغطة زر واحدة مع إبقاء الموسيقى نابضة، يظل دماغ اللاعب داخل حالة التدفق (*Flow State*) ويتحوّل الفشل المتكرر إلى لغز إيقاعي يهمس له: «المرة القادمة أسرع!».
+### 3. Dead vs alive
+- **Dead:** after a hard room, three cards: "+8% sword damage," "+10% max health," "+6% move speed." Run twenty-five plays exactly like run one.
+- **Alive:** you pick a dash that sends out a shockwave and slams enemies into walls. Next, a boon that drops lightning whenever an enemy hits a wall. Then a duo boon that makes the lightning spread weaken. You are now playing electric bumper cars.
 
-### 2. التنفيذ العملي
-- **سقف الزمن الذهبي (< 800 ms):** في ألعاب الغرف القصيرة والمنصّات القاسية، يجب ألا يتجاوز الفاصل الكلي من لحظة الموت حتى استعادة التحكم الكامل `0.5–0.8` ثانية، بلا قوائم تأكيد («هل تريد الإعادة؟») وبلا شاشات تحميل.
-- **عدم قطع الموسيقى (Seamless Audio Continuity):** أبقِ المقطوعة الموسيقية مستمرة عبر الموت والإعادة (مع تطبيق مرشّح تردد منخفض *Low-Pass Filter* خاطف لـ `300 ms` أو صوت شريط يُعاد لفه عند الموت)، لأن انقطاع الموسيقى يصفّر الأدرينالين ويفضح الفشل.
-- **استبقاء حالة الغرفة في الذاكرة (Soft-Reset Architecture):** أعد تهيئة الأعداء والمقذوفات وموضع البطل برمجياً داخل المشهد نفسه بدل استدعاء `reload_current_scene()` الثقيل الذي يعيد تحميل الأصول والـ Shaders ويخلق تعليقاً مزعجاً.
-- **في الروقلايت والميترويدفينيا:** ضع نقطة استئناف مباشرة خارج بوابة الزعيم (أو مسار عودة لا يتجاوز 5–8 ثوانٍ بلا أعداء مزعجين)، وفي الروقلايت اجعل الموت يُدخلك فوراً في مكافأة سردية سريعة ثم العودة للجولة التالية بضغطتين.
+### 4. In real games
+- *Hades* does this with *Duo Boons* and *Privileged Status*, which gives a large bonus for combining two different curses, so the same weapon changes identity between attempts. A run opens with a boon from a god who talks to you about your situation, which teaches you that listening pays, as [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling) notes.
+- *Dead Cells* uses affixes such as +80% damage against poisoned targets or spreading flammable oil, which push the player to match four weapons and skills as one machine. The talk summary describes runs that end in death and restart quickly, so trying a new combination is cheap ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يموت اللاعب أمام زعيم صعب، فتظهر شاشة سوداء بطيئة "YOU DIED" لـ 4 ثوانٍ، ثم قائمة من 3 أزرار، ثم شاشة تحميل، ثم يمشي دقيقة كاملة عبر غرفتين مليئتين بأعداء مزعجين ومشهد حواري غير قابل للتخطي قبل إعادة المحاولة.
-- **حيّ ✅ (ذائقة بشرية):** تسقط بضربة قاتلة، يلفّ الشريط للخلف بنبضة صوتية خاطفة خلال نصف ثانية بينما الموسيقى لا تتوقف، وتجد نفسك على عتبة الغرفة جاهزاً للاندفاع ويدك لم تفارق الزر بعد.
+### 5. In production
+In Godot 4, make each upgrade a `ModifierResource` built on event hooks (`on_attack_start`, `on_hit_landed`, `on_dash`, `on_status_applied`, `on_enemy_wall_slam`) instead of a dictionary of numbers (`stats["dmg"] += 0.1`). Keep status crossings in one small grid (5×5 for five statuses) read by a single function, `StatusSystem.evaluate_combos(target)`. Dozens of synergies then fit in little code.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Celeste:** صمّمت اللعبة كل شاشة كنقطة حفظ فورية؛ حين تموت *Madeline*، تُغلق الشاشة وتُفتح بانتقال رسومي خاطف في أقل من ثانية دون توقف الموسيقى، ما سمح لآلاف اللاعبين بالاستمتاع بموتهم مئات المرات في فصل واحد دون تذمر. وهذا ما يجعل مراحل يصفها خبر المحاضرة بشديدة الصعوبة مقبولة ([Video: The Level Design of Celeste](https://www.gamedeveloper.com/design/video-the-level-design-of-i-celeste-i-)).
-- **Katana ZERO:** دمج *Justin Stander* الإعادة الفورية في صلب القصة نفسها عبر عقار *Chronos* والتخطيط الذهني المسبق؛ فالموت مجرد "سيناريو لم ينجح" يُعاد لفه كشريط VHS في أجزاء من الثانية بمجرد الضغط، ما يحافظ على إيقاع القتل الخاطف المستلهم من *Hotline Miami* وفق [Katana ZERO Developer Justin Stander Interview](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview).
+### 6. Limits
+When one press clears the screen and kills the boss, the fight is gone. Cap chained effects with an internal cooldown of `0.15s`. Keep each card's effect to one sharp line, without stacked terms.
 
-### 5. تطبيقها في الإنتاج
-طبّق واجهة دالة `reset_encounter()` في كل غرفة وزعيم وعدو في Godot 4 تعيد الأوضاع ونقاط الصحة وتنظّف مجموعة المقذوفات (`get_tree().call_group("projectiles", "queue_free")`) في إطار واحد دون تفكيك المشهد، ثم شغّل انتقال ستارة سريع (`0.25s`) لإخفاء التبديل بصرياً. لزعماء الميترويدفينيا، احفظ حوار ما قبل المعركة بعلامة `boss_intro_seen = true` فيحضر اللاعب في المحاولة الثانية مباشرة أمام إشارة البدء الخاطفة.
+### 7. Taste test
+> **Ask:** Put clips of two runs with the same base weapon side by side. Are the look of the fight, the player's movement and their priorities radically different?
+>
+> **Reject if:** the player presses the same buttons in the same rhythm every run, and a strong build differs from a weak one only in how fast the health bar drops.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت الإعادة فورية لدرجة تنفذ فيها ضغطة زر من المحاولة السابقة في أول إطار من المحاولة الجديدة فيندفع اللاعب فوراً نحو الهلاك، فستتحول السرعة إلى فوضى؛ أضف قفل إدخال قصير `100–150 ms` أو انتظر إفلات الزر المعلق قبل قبول الحركة. كما أن غياب أي لحظة توقف خاطفة (`250 ms`) عند لحظة الموت يمنع دماغ اللاعب من رؤية **ما الذي قتله تحديداً** كي يتعلّم منه.
+## 10. Design each combat room as a small puzzle
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** احسب بساعة توقيت الزمن من لحظة موت البطل حتى أول ضربة أو قفزة في المحاولة الجديدة — هل هو تحت ثانية واحدة (في غرف الإعادة) أو خالٍ تماماً من حوارات وطرق مكرّرة (في الزعماء)؟
-> **شرط الرفض:** يضطر اللاعب للانتظار أكثر من 3 ثوانٍ في شاشات موت وتحميل متكررة، أو يعيد سماع نفس حوار الزعيم ومشي ممر ممل في كل محاولة.
+**Use when:** you are placing enemies and obstacles in a fast combat or stealth room.
 
----
+### 1. Human core
+Four identical enemies in an empty rectangle are a chore. A good room works like a small chessboard: each enemy presses from a different angle, and doors, cover and height make you choose whom to kill first and where to enter. The player makes a plan in about three seconds, then improvises when it breaks.
 
-## 09. تآزر البناء التحويلي ضد حشو الزيادات الرقمية الميتة (Transformative Build Synergies over Flat Stat Padding)
+### 2. In practice
+- **Combine three roles, never random enemies:** a close chaser who forces you to move, a distant sniper or caster who stops you from standing still, and a heavy guard or area controller who divides the space.
+- **Allow 1.5 to 3 seconds to read the board:** on entry, let the camera or line of sight show enemies and obstacles before the chaos, so the opening move is a decision.
+- **Measure the arena in hero moves:** set widths and gaps as multiples of the dash (two pillars `1.5x` a dash apart, two platforms one jump apart in height), so all cover is usable.
+- **Escalate waves by count:** mark the next spawn points on the floor `1.0s` before they appear, and keep at most 4-6 active threats on screen.
 
-### 1. الجوهر البشري
-السبب الذي يجعل لاعب الروقلايت يسهر حتى الثالثة فجراً قائلاً «جولة واحدة أخيرة فقط» ليس رغبته في رفع ضرره من `100` إلى `115`، بل شغفه بلحظة **الخيمياء الميكانيكية** حين تتفاعل ترقيتان فتولّدان سلوكاً لم يكن موجوداً قبل دقيقتين. الزيادات الرقمية الصماء (`+10% ضرر`) طعام بلاستيكي يشبع جداول البيانات ويجوّع الخيال؛ أما التآزر التحويلي (*Transformative Synergy*) فيحوّل كل جولة إلى قصة تكتيكية فريدة يرويها اللاعب لأصدقائه بحماس: «انظر كيف جعلت اندفاعي ينثر صواعق ترتد على الفخاخ المتفجرة!».
+### 3. Dead vs alive
+- **Dead:** an empty square room spawns 8 enemies of the same type around the hero on entry. You back into a corner and repeat one attack until they die.
+- **Alive:** a floor split by a glass partition and a staircase. A rifleman watches the lower corridor, a shield guard blocks the stairs, a fast swordsman circles above. You throw a bottle through the glass to stun the rifleman, vault the shield, and reach the swordsman before he comes down. Six seconds.
 
-### 2. التنفيذ العملي
-- **قاعدة الفعل الجديد قبل الرقم (Verb-Change Rule):** يجب أن يغيّر ما لا يقل عن `70%` من الترقيات طريقة تصرف السلاح أو الحركة أو العدو (ارتداد، سحب، تفجير متأخر، استبدال حالة، شرط حرج جديد) لا مجرد رفع معامل حسابي صامت.
-- **مصفوفة الحالات المتقاطعة (Status Cross-Pollination):** صمّم 4 إلى 6 حالات عناصر/تأثيرات مميزة (مثل: نزيف، صعق، إضعاف، تجميد، احتراق)، ثم ابنِ شروط مضاعفة صريحة بينها (مثلاً: «ضرب عدو نازف ومُضعَف يفعّل انفجاراً» أو «حرق عدو مبلّل بالزيت يضاعف الضرر الحرج»).
-- **ترقيات ثنائية نادرة كمكافأة للاكتشاف (Duo/Apex Modifiers):** اربط الجمع بين عائلتين من القدرات بظهور ترقية عليا تدمج سلوكهما معاً، مما يدفع اللاعب إلى التخطيط الواعي لاختيار الغرف والأبواب بدل النقر العشوائي.
-- **توضيح شروط التفاعل بصرياً في الأيقونة واللون:** اجعل لكل عائلة بناء لغة بصرية فورية (برق أصفر، صقيع أزرق، سمّ أخضر) حتى يرى اللاعب شرارات تآزر بنائه تنفجر على الشاشة كل ثانية.
+### 4. In real games
+- Every room in *Katana ZERO* is a timing puzzle. Kickable doors, elevators, glass, patrols and camera positions set a sequence measured in fractions of a second, with more than one clean solution. *Justin Stander* says the game's central structure was inspired by *Hotline Miami* ([Katana ZERO Developer Justin Stander Interview](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)).
+- *Hades* builds rooms in *Tartarus*, *Asphodel* and *Elysium* from lava pits, breakable pillars and arrow traps, and mixes slow-projectile enemies with fast chargers, so priorities keep shifting. The author of [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling) sees these quick fights blending with the story to keep the player.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بعد إنهاء غرفة قتالية شاقة، تعرض اللعبة ثلاث بطاقات: «+8% ضرر سيف»، «+10% صحة قصوى»، «+6% سرعة حركة»؛ فيشعر اللاعب أن الجولة الخامسة والعشرين مطابقة تماماً للجولة الأولى.
-- **حيّ ✅ (ذائقة بشرية):** تختار قدرة تجعل اندفاعك يطلق موجة دفع ترتطم بالجدران، ثم تضيف بركة تُطلق صاعقة كلما ارتطم عدو بجدار، ثم بركة ثنائية تجعل الصواعق تنقل حالة الضعف — فينقلب أسلوب قتالك كلياً إلى "مصادم حلبات كهربائي".
+### 5. In production
+While greyboxing, write a one-line intent card for each room in a scene comment, such as "force the player to remove the upper sniper by jumping over the heavy shield." Before placing any enemy or pillar, run the room with the hero alone for a minute and confirm at least two routes in and out, to avoid corner traps.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** حوّلت *Supergiant Games* بركات الأولمب إلى نظام خيمياء مذهل عبر بركات الـ *Duo Boons* ونظام *Privileged Status* الذي يكافئ الجمع بين لعنتين مختلفتين بزيادة هائلة، مما يبدّل هوية السلاح ذاته في كل محاولة. وأول ما يحدث لك في الجولة بركةٌ من إله يكلّمك عن حالك، فتتعلم أن الإصغاء ينفعك كما يلاحظ [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling).
-- **Dead Cells:** تعتمد اللعبة على مضاعفات التآزر (*Affix Synergies*) مثل «+80% ضرر ضد الأهداف المسمومة» أو «ينشر زيتاً قابلاً للاشتعال»، فتجبر اللاعب على مطابقة أسلحته ومهاراته الأربعة كآلة واحدة متكاملة. ولأن الجولة تنتهي بالموت وتبدأ أخرى سريعاً، كما يصف ملخص المحاضرة، يصبح تجريب تركيبة جديدة رخيصاً ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
+### 6. Limits
+Too many enemy types and obstacles in a tiny room make a soup of projectiles with no safe angle. In a roguelite with varied builds, a room with one strict solution makes certain weapons feel unfair.
 
-### 5. تطبيقها في الإنتاج
-صمّم نظام الترقيات في Godot 4 كموارد `ModifierResource` قائمة على **خطافات أحداث** (`on_attack_start`, `on_hit_landed`, `on_dash`, `on_status_applied`, `on_enemy_wall_slam`) بدل قاموس أرقام ثابتة (`stats["dmg"] += 0.1`). أنشئ مصفوفة بسيطة (5×5) لتقاطعات الحالات تتحقق منها دالة واحدة `StatusSystem.evaluate_combos(target)`؛ بهذا تبني عشرات التآزرات العميقة بكود نظيف صغير دون تعقيد متشابك.
+### 7. Taste test
+> **Ask:** Can the designer say in one sentence why each enemy and pillar stands where it does, and must the player choose a first target within two seconds?
+>
+> **Reject if:** you delete the obstacles or shuffle the enemies at random and the way the player fights does not change at all.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أصبحت التآزرات قوية لدرجة تذيب الشاشة وتقتل الزعيم بضغطة زر دون أي مهارة أو قراءة (*Screen-Clearing Auto-Win*)، ستختفي لذة القتال ويُصاب اللاعب بالملل؛ ضع سقفاً لتسلسل التفاعلات اللانهائية (*Internal Cooldown `0.15s`* على المؤثرات المتسلسلة). وكذلك فإن حشو عشرات المصطلحات المعقدة على بطاقة واحدة يرهق اللاعب؛ يجب أن يُفهم أثر الترقية في سطر واحد حاد.
+## 11. Decide what touching an enemy costs
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أخذت لقطتين من جولتَين مختلفتين بنفس السلاح الأساسي، هل يتغير شكل القتال وحركة اللاعب وأولوياته جذرياً بين الجولتين؟
-> **شرط الرفض:** يضغط اللاعب نفس الأزرار بنفس الإيقاع في كل جولة، والفرق الوحيد بين "بناء قوي" و"بناء ضعيف" هو سرعة نزول شريط الصحة.
+**Use when:** you are deciding whether an enemy's body hurts the player or only its attacks do.
 
----
+### 1. Human core
+Contact damage decides where the player dares to stand. Many developers leave it on out of a habit inherited from the eighties, then wonder why nobody uses the close-range parry they built. Choose on purpose, either way, and the player learns the rules in the first minute.
 
-## 10. هندسة الغرفة الواحدة كلغز قتالي مجهرِي (Micro-Arena Encounter Choreography)
+### 2. In practice
+- **Parry and close-range games: turn it off.** If combat depends on parrying, dashing through enemies or fighting very close, damage comes only from active attack frames, or from obvious states such as fire or spikes on the enemy's back.
+- **Spacing and bounce games: keep it, and shrink it.** If every body is meant to be an obstacle, make the contact hitbox 20-30% smaller than the drawing, so nobody is hurt by a feather or the hem of a cloak.
+- **Switch it off during stagger and death:** never punish a player for rushing in to collect their reward.
+- **Mark exceptions loudly:** in a game without contact damage, spiked armor or a fire aura needs a high-contrast danger glow and a constant hiss that the player reads before getting close.
 
-### 1. الجوهر البشري
-القتال في ممر فارغ مستطيل ضد أربعة أعداء متشابهين ليس تصميم لعب، بل طحن مملّ. المتعة الذهنية العالية في الأكشن السريع تولد حين تُعامَل كل غرفة كـ **رقعة شطرنج دموية مصغّرة**: لكل عدو دور واضح يضغط عليك من زاوية مختلفة، وللعوائق والأبواب والارتفاعات غرض معماري يفرض عليك اختيار «من أقتل أولاً؟ ومن أين أدخل؟». في ثلاث ثوانٍ من النظرة الأولى، يضع اللاعب خطة إعدام، ثم يرتجل حين تنحرف الخطة؛ هذا التوتر الذكي بين التخطيط والارتجال هو جوهر الإدمان.
+### 3. Dead vs alive
+- **Dead:** a fast close-parry game where the boss takes two ordinary steps, its shoulder brushes the hero, and a third of the health bar is gone. No telegraph, nothing to parry.
+- **Alive:** in a parry game, the hero stands centimeters from the boss's chest to catch the rhythm of the blade, unafraid of shoulders. In a spacing game, each enemy is a spiky mass with a clear edge, and you measure your jump to bounce off its back.
 
-### 2. التنفيذ العملي
-- **قاعدة الأدوار المتكاملة (3-Role Triangle):** لا ترمِ أعداء عشوائيين في غرفة واحدة؛ اجمع دائماً بين أدوار تتكامل في إرباك تموضع اللاعب — مثل: **مُلاحِق قريب** يجبرك على التحرك + **قنّاص/ساحر بعيد** يمنعك من التوقف + **حارس ثقيل أو مسيطر مساحة** يقسّم الساحة.
-- **منح 1.5 إلى 3 ثوانٍ لقراءة الرقعة:** عند دخول الغرفة أو كشفها، اسمح للكاميرا أو خط الرؤية بإظهار توزيع الأعداء والعوائق للحظة قبل اشتعال الفوضى، كي يشعر اللاعب أن قراره الافتتاحي كان واعياً لا رد فعل ذعر أعمى.
-- **مقياس الساحة المرتبط بحركة البطل:** صمّم عرض الغرفة ومسافات العوائق بمضاعفات طول اندفاع البطل (مثلاً عمودان يفصل بينهما `1.5x` مسافة الاندفاع، ومنصتان بارتفاع قفزة واحدة) حتى يصبح كل غطاء وممر أداة تكتيكية مضبوطة على قياسه.
-- **تصعيد الموجات بحساب لا بالزحمة:** في الغرف متعددة الموجات، أظهر نقاط ظهور الموجة التالية بإشارة أرضية قبل `1.0s` من تجسّدها، ولا تضع أكثر من `4–6` تهديدات نشطة متزامنة في نفس الإطار حتى تبقى القراءة ممكنة.
+### 4. In real games
+- *Nine Sols*: *Red Candle Games* removed body contact damage from enemies and bosses, so the player can concentrate on reading attacks, parrying and attaching *Talisman* charges at zero distance. This fits the commitment to precision and economy described in [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690).
+- *Hollow Knight* goes the other way and builds spacing on contact damage. Every enemy occupies dangerous space, and an opening such as a staggered *False Knight* with its head exposed reads as part of the positioning rhythm, per [The Hypnotizing Simplicity of Hollow Knight's Combat](https://medium.com/@roryhoeschen/the-hypnotizing-simplicity-of-hollow-knights-combat-a60f820fd433).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة مربعة فارغة بلا تضاريس، تُفرِخ 8 أعداء من نفس النوع دفعة واحدة حول البطل عند الدخول، فينحصر الحل في التراجع للزاوية وتكرار نفس الضربة حتى يموتوا.
-- **حيّ ✅ (ذائقة بشرية):** تدخل طابقاً منقسماً بحاجز زجاجي ودرج؛ حارس ببندقية يراقب الممر السفلي بينما سيّاف سريع يدور في الأعلى؛ تكسر الزجاج بزجاجة مرمية لتصعق القناص، تندفع للسياف قبل أن ينزل، وتنهي الغرفة في 6 ثوانٍ كمشهد سينمائي محبوك.
+### 5. In production
+In the Godot 4 enemy scene, keep two separate nodes. `AttackHitbox` is enabled only by attack frames in the `AnimationPlayer`. `ContactHazardBox` exists only if your game uses contact damage, and is active while `is_staggered == false and is_dying == false`. Never merge them: kept apart, both rules can be tested in a minute and the contact size tuned safely.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Katana ZERO:** كل غرفة هي لغز توقيت دقيق مستلهم من *Hotline Miami*؛ توزيع الأبواب القابلة للركل والمصاعد والزجاج ودوريات الحراس ومواقع الكاميرات يفرض تسلسلاً قتالياً يُقاس بأجزاء الثانية، ويمنح اللاعب حرية اكتشاف أكثر من حل أنيق للغرفة نفسها. ويذكر *Justin Stander* أنه استلهم بنية اللعبة المركزية من *Hotline Miami* ([Katana ZERO Developer Justin Stander Interview](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)).
-- **Hades:** غرف *Tartarus* و*Asphodel* و*Elysium* مصممة بحُفر حمم وأعمدة قابلة للتحطيم وفخاخ أسهم متعمدة تُزاوج بين أعداء يطلقون مقذوفات بطيئة وآخرين يندفعون بسرعة، مما يحول كل مواجهة إلى رقصة أولويات مستمرة. وهي المعارك السريعة التي يرى كاتب [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling) أنها تمتزج بالقصة فتُبقي اللاعب.
+### 6. Limits
+Without contact damage, enemies need quick close attacks or get-off-me moves, or the player will stand inside them in safety. With it, enemies that jump on the player at random without a telegraph cause deaths that look like bugs.
 
-### 5. تطبيقها في الإنتاج
-أثناء تصميم المراحل (*Greyboxing*)، ضع لكل غرفة "بطاقة نية" من سطر واحد في تعليق المشهد (مثلاً: «إجبار اللاعب على التخلص من القناص العلوي عبر القفز فوق الدرع الثقيل»). لا تضع أي عدو أو عمود قبل اختبار الغرفة بالبطل فقط لمدة دقيقة والتأكد من وجود مسارين على الأقل للدخول والهروب حتى لا يعلق اللاعب في زاوية ميتة (*Corner Trap*).
+### 7. Taste test
+> **Ask:** Does your contact damage rule serve your main defensive idea, and is the contact box small enough to match what the player sees up close?
+>
+> **Reject if:** the player keeps dying from brushing a standing or staggered enemy while using the mechanic you designed for them, such as a parry or a close dash.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في تكديس أنواع الأعداء والعوائق في غرفة صغيرة جداً، يتحول اللغز الذكي إلى "حساء مقذوفات" يستحيل فيه إيجاد زاوية هروب آمنة ويجبر اللاعب على تلقّي ضرر حتمي. كذلك فإن قصر الغرفة على **حل واحد صارم فقط** (*Single-Solution Rigidity*) في لعبة روقلايت متنوعة البناءات سيخنق أسلحة معينة ويجعلها تشعر بالظلم.
+## 12. Let sound keep time for the fight
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع المصمّم أن يشرح في جملة واحدة لماذا وُضِع كل عدو وكل عمود في هذه الغرفة تحديداً، وهل يضطر اللاعب لتحديد "هدف أولوية أولى" خلال أول ثانيتين؟
-> **شرط الرفض:** إذا حذفت العوائق أو بدّلت مواقع الأعداء عشوائياً ولم يتغير أسلوب قتال اللاعب داخل الغرفة مطلقاً، فالهندسة ميتة.
+**Use when:** you are tying music and effects to dashing, killing and rising danger.
 
+### 1. Human core
+In a crowded fight the eyes are already busy with the hero, enemies, platforms and projectiles. The ears are free and good at rhythm. If kills, charges and danger all have a sound that follows the beat, the player can time the next strike by listening.
 
----
+### 2. In practice
+- **Vary repeated sounds:** never play the same hit or dash file twice at the same pitch. Randomize `pitch_scale` between `0.94–1.06`, rotate 3-4 similar samples per action, and raise the pitch on purpose (`+0.05` per hit) during combos and kill chains.
+- **Split each area's track into 3 synced stems:** calm exploration, combat percussion and bass that enters within `0.4s` of the fight starting, and a sharp peak layer for a boss's second phase or player health below `25%`.
+- **Give critical events their own signature:** skill charged, dash ready and armor broken each get a short ring at 2-4 kHz, clear of the drums, so nobody has to look at the HUD.
+- **Duck the music on big hits:** on a killing blow or perfect parry, a sidechain drops it by `-4 dB` for `80 ms`.
 
-## 11. فلسفة ضرر التلامس الواعية لخدمة عقيدة الدفاع (Intentional Contact-Damage Philosophy)
+### 3. Dead vs alive
+- **Dead:** one MP3 loops whether you cross an empty room or fight the chapter boss, and the same sword file plays 200 times a minute like a broken typewriter.
+- **Alive:** you kick the door in and synth and drums break over the track. Each consecutive hit climbs about a semitone. On the last kill the music takes a breath under one closing ring, and you know the room is clear.
 
-### 1. الجوهر البشري
-سؤال «هل يضرّني لمس جسد العدو الساكن أم هجماته فقط؟» ليس تفصيلاً برمجياً ثانوياً، بل **دستور فلسفي يغيّر شكل المساحة النفسية للقتال بأكمله**. الكثير من المطورين المقلّدين يتركون ضرر التلامس (*Contact Damage*) مفعّلاً بالعادة الموروثة من ألعاب الثمانينيات، فيدمّرون نظام صدّ أو التحام قريب بنوه بعناية. عندما يحسم المصمّم هذا القانون بوعي — إما بحذفه تماماً لتشجيع الوقوف في وجه السيف بلا خوف من خطوة زائدة، أو بفرضه كقانون احترام مسافة صارم — يفهم جسد اللاعب قواعد الحلبة منذ الدقيقة الأولى دون إحساس بالعبث.
+### 4. In real games
+- *Hades*: *Darren Korb* wove combat sound into reactive music. Percussion and electric guitar intensify with enemy waves and settle when you choose a boon, while charged skills and boss attacks carry a warning tone. The noise alternates with a relatively quiet moment when a god speaks to you, as [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling) describes.
+- *Celeste*: *Lena Raine*'s layers build with new rooms and with the chapter's emotional progress, and dash refills, crystals and wall jumps sound in key with the background. For how each area was made mechanically different, see the talk summary [Video: The Level Design of Celeste](https://www.gamedeveloper.com/design/video-the-level-design-of-i-celeste-i-).
 
-### 2. التنفيذ العملي
-- **قاعدة الإلغاء لألعاب الصدّ والالتحام (No Contact Damage):** إذا كانت عقيدتك القتالية قائمة على الصدّ الإيقاعي (*Parry*) أو الاندفاع عبر الأعداء أو الاشتباك القريب جداً، عطّل ضرر التلامس الجسدي تماماً واجعل الضرر ينتج حصرياً عن إطارات الهجوم النشطة (أو حالات واضحة كالاشتعال والأشواك البارزة على ظهر العدو).
-- **قاعدة الإبقاء لألعاب المساحة والارتداد (Intentional Spacing Law):** إذا أبقيت ضرر التلامس لتجعل جسد كل عدو عائقاً مكانياً يهدد القفز والتموضع، قلّص *Contact Hitbox* العدو بنسبة `20–30%` أصغر من رسمه البصري (*Generous Inner Box*) حتى لا يتلقى اللاعب ضرراً من لمس ريشة أو طرف عباءة.
-- **تعطيل ضرر التلامس أثناء الترنّح والهزيمة:** حتى في الألعاب التي تعتمد ضرر التلامس، أوقفه فوراً خلال حالة ترنّح العدو (*Staggered*) أو انقلابه أو شروعه في الموت، لأن معاقبة لاعب اندفع ليحصد ثمرة إتقانه هي أسرع خيانة لعقد العدالة.
-- **تمييز الاستثناءات بصرياً بوقاحة واضحة:** إذا كان عدو معيّن يملك درعاً شائكاً أو هالة نار تضرّ باللمس داخل لعبة بلا ضرر تلامس، اجعل الأشواك أو اللهب تلمع بتباين خطر عالٍ وصوت أزيز مستمر يقرؤه اللاعب قبل الاقتراب.
+### 5. In production
+Use `AudioStreamSynchronized` (built into Godot 4.3+) to play the 3 layers without drift, and fade each one with a `Tween` on `set_sync_stream_volume()`. In the `AudioBusLayout`, separate `Music`, `SFX_Combat` and `SFX_UI`. Put an `AudioEffectLowPassFilter` on `Music` that switches on for the pause menu or a hard hit.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة تعتمد الصدّ القريب السريع، لكن بمجرد أن يتقدم الزعيم خطوتين أثناء مشيه العادي يصطدم كتفه بالبطل فيخصم ثلث صحته بلا أي تلغراف ولا إمكانية صدّ.
-- **حيّ ✅ (ذائقة بشرية):** في لعبة صدّ إيقاعي، يقف البطل على بُعد سنتيمترات من صدر الزعيم ليلتقط إيقاع نصله بلا خوف من احتكاك الأكتاف؛ أو في لعبة تموضع، يكون كل عدو كتلة شائكة واضحة المدى تدفعك للقفز فوقه والارتداد على ظهره بحساب مساحي دقيق.
+### 6. Limits
+Five high-pitched effects from five enemies hit in the same second will clip and hurt. Set `max_polyphony = 3` and block the same sound for `30 ms`, so it cannot stack in one frame. Do not start loud combat music for every trivial enemy in an exploration corridor.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Nine Sols:** اتخذت *Red Candle Games* قراراً جريئاً بإزالة ضرر التلامس الجسدي من الأعداء والزعماء تماماً، ما حرّر اللاعب من القلق المساحي وجعل تركيزه الكامل منصباً على قراءة الهجمات وتنفيذ الصدّ ولصق تعويذات *Talisman* من مسافة صفر. وهو انضباط يتسق مع ما يسميه [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690) التزاماً بالدقة والاقتصاد.
-- **Hollow Knight:** على النقيض الواعي، تُبقي اللعبة ضرر التلامس كعمود فقري لعقيدة المساحة؛ فكل عدو يشغل حيزاً خطراً يجب احترامه بالمسمار والارتداد السريع، لكن بمجرد ترنّح زعيم مثل *False Knight* أو انكشاف رأسه يصبح التعامل معه مفهوماً ضمنياً في إيقاع التموضع وفق [The Hypnotizing Simplicity of Hollow Knight's Combat](https://medium.com/@roryhoeschen/the-hypnotizing-simplicity-of-hollow-knights-combat-a60f820fd433).
+### 7. Taste test
+> **Ask:** Can someone who knows the game tell by ear alone when a fight started, when their skill charged, and when the last enemy in the room fell?
+>
+> **Reject if:** fast attacks produce a machine-gun repeat, or the music has no connection to the tension of the fight.
 
-### 5. تطبيقها في الإنتاج
-افصل في شجرة عُقد العدو بـ Godot 4 بين عقدتين مستقلتين تماماً: `AttackHitbox` (تُفعّلها إطارات الهجوم في `AnimationPlayer` فقط) و`ContactHazardBox` (موجودة اختيارياً فقط إذا كانت عقيدة اللعبة تعتمد ضرر التلامس، ومربوطة بحالة `is_staggered == false and is_dying == false`). لا تدمج ضرر الهجوم واللمس في منطقة تصادم واحدة أبداً؛ الفصل البرمجي يمكّنك من اختبار كلا القرارين في دقيقة واحدة وتعديل أبعاد اللمس بأمان.
+## 13. Define each weapon by what it forbids
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أزلت ضرر التلامس تماماً ولم تمنح الأعداء هجمات قريبة خاطفة أو دفعات إبعاد (*Get-Off-Me Moves*)، سيلتصق اللاعب داخل جسم العدو ويضرب ظهره بأمان تام فيكسر ذكاء المواجهة. وبالمقابل، تفعيل ضرر التلامس على أعداء يقفزون بعشوائية فوق اللاعب دون تلغراف واضح يصنع موتاً مستفزاً يبدو كخلل برمجي.
+**Use when:** your weapons differ in numbers but feel the same in the hand.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يخدم وجود (أو غياب) ضرر التلامس عقيدتك الدفاعية الأساسية، وهل صغّرْت صندوق اللمس ليحترم بصر اللاعب عند التلاصق؟
-> **شرط الرفض:** يموت اللاعب مراراً بسبب احتكاك عابر مع عدو واقف أو مترنّح أثناء محاولته تنفيذ الميكانيكية التي صممتها له اللعبة (كالصدّ أو الاندفاع القريب).
+### 1. Human core
+Give an expert 50 weapons and in ten minutes they will report that 45 are the same swing in another color with `+12` damage. A weapon gets its character from its restriction. A sword that crits only from behind, a spear that needs distance and a hammer that waits for the enemy to stop each make you play as a different person.
 
----
+### 2. In practice
+- **One signature crit condition per weapon,** stated in one line: from behind, at the spear's maximum range, right after a parry, or on the last bullet in the magazine.
+- **Compare three axes:** reach and arc, cadence (a fast `3-hit` chain or a charged `1-hit`), and how the weapon moves the hero's body (step forward, rooted, recoil). A new weapon must clearly differ on at least two.
+- **Few and deep:** 5 to 8 base weapons with radically different techniques (a balanced sword, a spacing spear, a bow recharged by melee hits, a throwable shield, twin claws) are worth more than 40 with similar moves.
+- **Close the resource loop:** a ranged weapon must earn its ammunition back through close hits, or recall its arrows with a button press. This stops permanent hiding.
 
-## 12. التزامن الصوتي-الحركي كمترونوم لتدفق المعركة (Audio-Kinetic Flow Synesthesia)
+### 3. Dead vs alive
+- **Dead:** Iron Sword (`10 dmg`), Silver Sword (`14 dmg`), Fire Sword (`18 dmg`), Legendary Sword (`25 dmg`). All share one three-swing animation and one range. You wear the highest number.
+- **Alive:** the Snatcher's Whip crits only with its tip, so you hover at the edge of its range. The Traitor's Dagger tempts you to roll behind guards. The Enchanted Sword deals enormous damage only while you stay above `50%` of your top speed.
 
-### 1. الجوهر البشري
-العين في ألعاب الأكشن المزدحمة مثقلة بمراقبة البطل والأعداء والمنصات والمقذوفات في آنٍ واحد؛ أما الأذن البشرية فتتمتع بمسار معالجة عصبي أسرع وأدق في التقاط الإيقاع. حين يتحول الصوت والموسيقى من مجرد "خلفية جميلة" إلى **مترونوم تفاعلي ينبض مع كل قتلة، شحنة سلاح، وارتفاع خطر**، يدخل اللاعب في حالة نشوة حسية (*Synesthetic Flow*) يشعر فيها أن المعركة تعزف نفسها تحت أصابعه. أنت لا تسمع اللعبة فحسب — بل تقودك الأذن لتوقيت الضربة التالية قبل أن تدركها العين.
+### 4. In real games
+- *Dead Cells* gives almost every weapon a critical condition or a price: *Assassin's Dagger* from behind, *Valmont's Whip* at the tip, *Cursed Sword* with huge damage while any hit kills you. The constraint lesson in the talk summary is about production: limited art resources pushed the team to permadeath, which became the heart of the game ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
+- *Hades* has only six weapons (*Infernal Arms*), and each redefines combat: a shield that blocks, charges and ricochets, or gauntlets that demand constant contact. *Aspects* change a weapon's rhythm again. Each death opens new interactions with the gods, as [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling) notes, so trying another weapon next run is tempting.
 
-### 2. التنفيذ العملي
-- **التنويع المجهري لمنع إرهاق الأذن (Micro-Pitch & Layer Randomization):** لا تُعد تشغيل نفس ملف صوت الضربة أو الاندفاع أبداً بنفس الدرجة؛ نوّع `pitch_scale` بين `0.94–1.06` واستخدم مصفوفة من 3–4 عينات صوتية متقاربة لكل فعل متكرر، مع تدرج تصاعدي متعمّد في النغمة (`+0.05` لكل ضربة) أثناء الكومبو أو سلاسل القتل.
-- **موسيقى متعددة الطبقات تستجيب للزخم (Adaptive Music Stems):** قسّم مقطوعة كل منطقة إلى 3 مسارات متزامنة (*Stems*): طبقة استكشاف هادئة، طبقة إيقاع قتالي (*Percussion/Bass*) تدخل فور بدء الاشتباك خلال `0.4s`، وطبقة ذروة حادة تشتعل عند وصول الزعيم لطورته الثانية أو انخفاض صحة اللاعب تحت `25%`.
-- **توقيع صوتي فريد للأفعال الحرجة دون الحاجة للنظر للـ HUD:** اجعل اكتمال شحنة المهارة، جاهزية الاندفاع، وكسر درع العدو تصدر رنيناً قصيراً حاداً في ترددات عالية واضحة (`2–4 kHz`) تفصلها عن ضجيج الطبول، حتى يظل نظر اللاعب مسمّراً على ساحة القتال.
-- **تخفيف الترددات المنخفضة عند الموت والخطر (Dynamic Audio Ducking):** طبّق *Sidechain Ducking* خاطف لـ `80 ms` يخفض الموسيقى بـ `-4 dB` لحظة تفجير ضربة قاضية أو صدّ مثالي، فتبرز صدمة الصوت القتالي بوضوح سينمائي مذهل.
+### 5. In production
+Make a `WeaponData` `Resource` that holds damage, range, a swappable `CritCondition` (`BackstabCondition`, `TipSweetspotCondition`, `PostParryCondition`, `LowAmmoCondition`) and its own hitbox and swing-arc scene. Before accepting a weapon, write one sentence: what can it not do, and what new physical behavior does it force? If you cannot answer, delete it.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ملف MP3 واحد يتكرر بلا تغيير سواء كنت تمشي في غرفة فارغة أو تصارع زعيم الفصل، بينما صوت السيف هو نفس الملف الصوتي الممل يُعاد تشغيله 200 مرة في الدقيقة كآلة طابعة مكسورة.
-- **حيّ ✅ (ذائقة بشرية):** بمجرد كسر باب الغرفة، تنفجر طبقة السينث والطبول الإيقاعية فوق المقطوعة؛ كل ضربة متتالية تصعد نصف درجة موسيقية، وعند القتل الأخير تتنفس الموسيقى للحظة مع رنين حسم يؤكد انتهاء التهديد.
+### 6. Limits
+A backstab weapon is useless against a boss fixed to a wall, and the player feels cheated. Every weapon must handle basic combat reasonably well without its crit. The condition is what makes it shine.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** نسج *Darren Korb* صوتيات المعارك مع الموسيقى المتفاعلة بحيث تشتد طبقات الإيقاع والغيتار الكهربائي مع موجات الأعداء وتهدأ عند اختيار البركات، بينما تحمل كل مهارة مشحونة أو هجمة زعيم نغمة إنذار لا تخطئها الأذن وسط فوضى الألوان. ويتناوب هذا الصخب مع لحظة هادئة نسبياً يكلّمك فيها الإله عند البركة، كما يصف [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling).
-- **Celeste:** صعدت *Lena Raine* طبقات الموسيقى آلياً مع كل غرفة جديدة وتقدّم نفسي في الفصل، بينما يحمل شحن الاندفاع، البلورات، والقفز على الجدران نغمات متناغمة مع المقام الموسيقي للخلفية فتتحول حركات *Madeline* إلى جزء من اللحن نفسه. وعلى مستوى المراحل، يتناول ملخص المحاضرة كيف جُعلت كل منطقة مختلفة ميكانيكياً ([Video: The Level Design of Celeste](https://www.gamedeveloper.com/design/video-the-level-design-of-i-celeste-i-)).
+### 7. Taste test
+> **Ask:** Must the player change distance, finger movement and position in the room when switching weapons?
+>
+> **Reject if:** they fight at the same rhythm and distance with everything, and choose only by the highest damage number in the menu.
 
-### 5. تطبيقها في الإنتاج
-في Godot 4، استخدم `AudioStreamSynchronized` (متاح أصلياً في Godot 4.3+) لتشغيل 3 طبقات موسيقية متزامنة تماماً وتبديل شدة كل طبقة عبر `Tween` على `set_sync_stream_volume()` دون أي انحراف زمني (*Drift*). أنشئ حافلات صوت (`AudioBusLayout`) مفصولة: `Music` و`SFX_Combat` و`SFX_UI`، واضبط مرشح `AudioEffectLowPassFilter` على `Music` يتفعّل لحظياً عند فتح قائمة مؤقتة أو تلقي ضربة قاسية.
+## 14. Let the player use the room as a weapon
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أطلقت خمسة مؤثرات صوتية عالية التردد في نفس الثانية عند ضرب خمسة أعداء دفعة واحدة (*Audio Clipping*)، ستنهار القراءة الصوتية وتؤذي أذن اللاعب؛ حدّد سقف التعددية (`max_polyphony = 3`) وفرض مهلة `30 ms` لمنع تكدّس نفس الصوت في الإطار الواحد. كذلك لا تُدخل موسيقى صاخبة فجأة عند كل عدو عابر تافه في ممر استكشاف فتُتعب أعصاب اللاعب وتقتله سمعياً.
+**Use when:** you are placing walls, spikes and pits and want them to serve the player too.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب يعرف اللعبة أن يميز — بأذنه فقط دون النظر إلى الشاشة — متى دخل الاشتباك، متى شُحنت مهارته، ومتى سقط آخر عدو في الغرفة؟
-> **شرط الرفض:** يظهر تكرار صوتي آلي مزعج (*Machine-Gun Effect*) عند الضرب السريع، أو تظل الموسيقى صماء منفصلة تماماً عن وتيرة التوتر القتالي.
+### 1. Human core
+In many action games the room is against the player only: pits kill them, spikes cut them, and enemies stroll through both like ghosts. The first time you kick a heavy enemy into a pit, or lure one under an arrow trap, you stop feeling trapped and start hunting. The room becomes a free third weapon.
 
----
+### 2. In practice
+- **Hazards hurt everyone:** spikes, lava, pressure plates, explosive barrels and wall arrows also damage enemies, ideally at `2x–3x` the damage they do to the player.
+- **Wall-slam bonus:** when strong knockback sends an enemy into a wall or pillar above a set speed, add impact damage (for example `+30%`), a `0.5s` stagger, stone chips and a heavy thud.
+- **Pits as a skill shortcut:** let light and medium enemies be thrown off high platforms to their death, and give the player their full loot automatically, so nobody fears losing resources.
+- **Usable props:** cracked pillars that fall on whoever stands below when hit, and floor switches that a ranged hit can trigger against a whole wave.
 
-## 13. القيود الذكية التي تمنح كل سلاح شخصية قتالية فريدة (Smart Constraints & Distinct Weapon Weight Archetypes)
+### 3. Dead vs alive
+- **Dead:** enemies walk calmly over lava and spikes without losing a point, while the player loses half their health by touching them. Pushed toward a ledge, an enemy bounces off an invisible wall.
+- **Alive:** you knock an armored warrior into a spiked wall and his armor shatters. You dash across an arrow plate and are clear when it fires. It drops the two snipers who were chasing you.
 
-### 1. الجوهر البشري
-المطور المبتدئ يظن أن إهداء اللاعب 50 سلاحاً يصنع تنوعاً؛ لكن اللاعب الخبير يكتشف في عشر دقائق أن 45 منها هي نفس الضربة مع اختلاف في اللون و`+12` ضرر. الشخصية الحقيقية لأي سلاح لا تُولد مما **يستطيع** فعله، بل مما **يمنعك** من فعله — القيد الذكي هو الذي يشكّل أسلوب اللعب. حين يشترط سيفٌ أن تضرب من الخلف للحرج، ويشترط رمحٌ أن تحافظ على مسافة بعيدة، وتجبرك مطرقةٌ على انتظار توقف العدو، يصبح تبديل السلاح أشبه بتبديل عقل البطل وجسده بالكامل.
+### 4. In real games
+- *Hades* makes the arena part of the damage: *Poseidon*'s boons throw enemies into walls for *Wall Slam* damage, and you can drag enemies over arrow plates and spikes or break pillars on their heads in *Tartarus*. The boons come from gods whose temperament reflects their domain, as described in [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling).
+- *Dead Cells* rewards reading space: a *Spartan Sandals* kick into a wall multiplies the harm, oil pools burn, and water conducts electricity to whoever stands in it. The talk summary shows that combat is the core and platforming is a means of positioning ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
 
-### 2. التنفيذ العملي
-- **شرط حرج مدمج في هوية كل سلاح (Signature Crit Condition):** امنح كل سلاح قاعدة مكافأة واضحة في سطر واحد تفرض سلوكاً مختلفاً في الساحة — مثل: «ضربة حرجة إذا أصبت العدو من الخلف»، «ضربة حرجة عند ضرب عدو عند أقصى مدى للرمح»، «ضربة حرجة بعد صدّ فوري»، أو «ضربة حرجة عند آخر رصاصة في المخزن».
-- **تفريق مثلث الإحساس الثلاثي (Reach × Cadence × Movement Coupling):** لا تضف سلاحاً جديداً ما لم يختلف بشكل ملموس في اثنين على الأقل من هذه المحاور: المدى الهندسي للقوس، إيقاع السلسلة (`3-hit` سريعة مقابل `1-hit` مشحونة)، وكيف يحرّك السلاح جسد البطل (خطوة اندفاع للأمام أم تثبيت في الأرض أم ارتداد للخلف).
-- **عدد قليل عميق يهزم العدد الضخم المسطّح:** 5 إلى 8 أسلحة أولية بتقنيات قتالية مختلفة جذرياً (سيف متوازن، رمح مسافات، قوس بحاجة لإعادة شحن عبر الضرب القريب، درع قاذف، مخالب مزدوجة) أفضل بمئة مرة من 40 سلاحاً متشابه الحركات.
-- **قيد المورد الذاتي (Closed Loop Weapon Economy):** اربط سلاحاً بعيد المدى بضرورة استرجاع الذخيرة عبر ضرب العدو قريباً أو استدعاء السهام بضغطة زر؛ هذا القيد الذكي يمنع الجبن المستمر ويحفظ حرارة الاشتباك.
+### 5. In production
+On the Godot 4 enemy `CharacterBody2D`, set `is_launched: bool` during strong knockback. In `_physics_process`, check `is_on_wall()`, or the collision normals when `get_slide_collision_count() > 0`. If the speed before impact passed the threshold, call `apply_wall_slam(normal)` with a `45 ms` freeze and a puff of rock dust. Add an `EnvironmentalHazard` class that targets the `player_hurtbox` and `enemy_hurtbox` layers, with `enemy_damage_multiplier = 2.5`.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** سيف حديدي (`10 dmg`)، سيف فضي (`14 dmg`)، سيف ناري (`18 dmg`)، وسيف أسطوري (`25 dmg`) — جميعها بنفس حركة التأرجح الثلاثية ونفس المدى، فلا تفعل شيئاً سوى رمي القديم وارتداء الرقم الأعلى.
-- **حيّ ✅ (ذائقة بشرية):** «سوط الخاطف» يجبرك على الوقوف عند الحافة القصوى للمدى كي تلسع طرفه بالضربة الحرجة، بينما «خنجر الغدر» يغريك بالتدحرج خلف ظهور الحراس، و«السيف المسحور» يمنحك ضرراً خارقاً فقط إن بقيت فوق `50%` من سرعتك الحركية.
+### 6. Limits
+If deadly traps cover the room without enough safe ground, or floor traps fire without a sound and a `0.4s` delay after the step, the player is fighting the floor. A pit must never swallow a key or loot needed for progress: move it automatically to the nearest safe ground.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dead Cells:** كل سلاح تقريباً يفرض شرطاً تكتيكياً للضربة الحرجة أو ثمناً لها (*Assassin's Dagger* من الخلف، *Valmont's Whip* من الطرف، و*Cursed Sword* التي تجعل أي ضربة تصيبك قاتلة مقابل ضرر أسطوري)، ما يجعل كل جولة مدرسة قتالية مختلفة. أما درس القيود الذي يستخلصه ملخص المحاضرة فإنتاجي: قلة الموارد الفنية دفعت الفريق إلى الموت الدائم فصار قلب اللعبة ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
-- **Hades:** اكتفت اللعبة بستة أسلحة فقط (*Infernal Arms*) لكن كل سلاح يعيد تعريف القتال جذرياً (كالدرع الذي يجمع الصدّ والاندفاع والرمي المرتد، أو القفازات التي تفرض الالتصاق الدائم)، مع جوانب (*Aspects*) تبدّل إيقاع السلاح ذاته. ولأن كل موت يفتح تفاعلات جديدة مع الآلهة كما يلاحظ [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling)، يصير تجريب سلاح آخر في الجولة التالية مغرياً.
+### 7. Taste test
+> **Ask:** In every area, can the player finish at least one enemy with a trap, a pit or a wall impact instead of a direct weapon hit?
+>
+> **Reject if:** enemies walk through spikes and lava unharmed, or invisible walls stop them from being thrown off ledges.
 
-### 5. تطبيقها في الإنتاج
-صمّم بنية الأسلحة في Godot 4 عبر `WeaponData` (نوع `Resource`) يحتوي ليس فقط على الضرر والمدى، بل على عقدة `CritCondition` قابلة للتبديل (`BackstabCondition`, `TipSweetspotCondition`, `PostParryCondition`, `LowAmmoCondition`) ومشهد خاص بـ *Hitbox* وقوس التأرجح. قبل قبول أي سلاح جديد في خط الإنتاج، اكتب جملة: «ما الذي **لا يستطيع** هذا السلاح فعله، وما السلوك الجسدي الجديد الذي يجبر اللاعب عليه؟» — إذا عجزت عن الإجابة، احذف السلاح فوراً.
+## 15. Gate the map with abilities, not colored keys
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كان القيد خانقاً لدرجة يصبح فيها السلاح عديم الفائدة ضد نوع كامل من الزعماء (مثلاً سلاح يشترط الضرب من الخلف أمام زعيم ثابت ملتصق بالجدار بلا ظهر مكشوف)، سيشعر اللاعب أن اللعبة خدعته. اجعل كل سلاح قادراً على القتال الأساسي بكفاءة معقولة حتى دون شرطه الحرج، واجعل الشرط هو الذي يرفعه إلى مستوى التألق.
+**Use when:** you are planning a metroidvania map and want returning to old areas to be a pleasure.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يضطر اللاعب إلى تغيير مسافته وحركة أصابعه وموقعه في الغرفة حين يبدّل من سلاح إلى آخر في لعبتك؟
-> **شرط الرفض:** يظل اللاعب يقاتل بنفس الإيقاع والمسافة مع كل الأسلحة، ولا يتخذ قرار اختيار السلاح إلا بالنظر إلى رقم الضرر الأعلى في القائمة.
+### 1. Human core
+The gate decides whether backtracking is a joy or a chore. A red key for a red door is paperwork: your body in the world has not changed. With a grapple or an air dash, you look again at the impossible ledge and realize you can cross the whole place in three seconds.
 
----
+### 2. In practice
+- **Plant before you harvest:** show an eye-catching obstacle (a cracked wall, a high lantern, an impossible gap) 20-45 minutes before the ability that solves it, so getting the ability makes the player want to go back.
+- **Every ability serves combat, travel and speed:** a bomb that only breaks blue rocks fails. A good ability makes old areas 30-50% faster to cross and adds a real option in fights.
+- **Reward the return with a shortcut:** most gates in old areas should open a permanent link (an elevator, a lowered bridge, a broken wall) between two distant regions, instead of ending at a chest.
+- **Let the player feel their growth:** back in an early room with late abilities combined, they kill once-frightening enemies in one hit and cross the corridor in a third of the time.
 
-## 14. تسليح هندسة الساحة والأفخاخ البيئية كسلاح ثالث (Weaponized Arena Geometry & Environmental Hazards)
+### 3. Dead vs alive
+- **Dead:** you find the Ice Torch. Its only use is pressing `E` at 6 frozen doors on the edges of the map, a 10-minute walk through the same slow corridors.
+- **Alive:** you gain *Bash*. Outside the temple, lanterns and enemies you once avoided are now a ladder in the air, up to a hidden balcony above the first area and an elevator straight to the center.
 
-### 1. الجوهر البشري
-في معظم ألعاب الأكشن المقلّدة، تنحاز البيئة ضد اللاعب وحده: الحفر تقتله، الأشواك تجرحه، والجدران تحبسه بينما يتجاهلها الأعداء وكأنهم أشباح. اللحظة التي تدرك فيها أنك تستطيع **ركل عدو ثقيل في الهاوية، أو قذفه بعنف نحو جدار حجري فيتحطم درعه، أو استدراجه تحت فخ سهام ينفجر به**، يتغير إحساسك بالعالم من ضحية محاصرة إلى مفترس يملك المكان. البيئة لا تعود مجرد ديكور أو عقاب، بل تتحول إلى سلاح ثالث مجاني يكافئ ذكاء العين بقدر مكافأته لسرعة اليد.
+### 4. In real games
+- In *Ori and the Will of the Wisps*, new abilities (*Grapple*, *Burrow*, *Bash*, *Launch*) turn a forest you once crossed carefully into an acrobatic course. *Thomas Mahler* describes the genre as one huge puzzle, where a change at one end of the world can spoil a spot at the other ([Designing the Gorgeous Metroidvania Ori and the Will of the Wisps](https://www.gamedeveloper.com/design/q-a-designing-the-gorgeous-metroidvania-i-ori-and-the-will-of-the-wisps-i-)).
+- *Hollow Knight* places high gaps, smooth walls and black barriers in *Forgotten Crossroads* and *Greenpath*. With *Mantis Claw* or *Crystal Heart*, long corridors become quick flight paths across the kingdom, per [The Hidden Genius Behind Hollow Knight's Terrain Design](https://ludonauta.itch.io/platformer-essentials/devlog/1084669/the-hidden-genius-behind-hollow-knights-terrain-design).
 
-### 2. التنفيذ العملي
-- **قاعدة تماثل الخطر (Hazard Symmetry):** أي فخ بيئي (أشواك، حمم، صفائح ضغط، براميل متفجرة، أسهم جدارية) يجب أن يؤذي الأعداء أيضاً — بل ويُنصح بمضاعفة ضرره ضد الأعداء بنسبة `2x–3x` مقارنة بضرره على اللاعب حتى يصبح استغلاله مغرياً تكتيكياً لا مجرد تفصيل منسي.
-- **فيزياء الاصطدام بالجدار (Wall-Slam Bonus):** عند تطبيق دفع قوي (*Knockback*) على عدو وارتطامه بجدار صلب أو عمود بسرعة تتجاوز عتبة معينة، أضف ضرر صدمة إضافي (`+30%` مثلاً) مع ترنّح `0.5s` وشظايا حجرية وصوت ارتطام ثقيل يؤكد للاعب أن دفع العدو للجدار حركة مقصودة.
-- **الدفع نحو الهاوية كاختصار مهاري (Ring-Out Mastery):** اسمح بقذف الأعداء الخفيفين والمتوسطين عن حواف المنصات العالية ليسقطوا ويموتوا بالارتطام أو يُهشَموا (مع منح كامل غنائمهم تلقائياً للاعب حتى لا يخشى خسارة الموارد حين يرميهم).
-- **أعمدة وعوائق قابلة للتوظيف التفاعلي:** ضع أعمدة متصدعة تسقط على من يقف تحتها إذا ضُربت، أو أزراراً أرضية يمكن تفعيلها بضربة سلاح عن بُعد لإطلاق فخ على موجة أعداء كاملة.
+### 5. In production
+On the world graph, approve an ability only when it has 3 jobs: (1) it opens a new main route, (2) it speeds up at least one old route, (3) it works directly against an enemy or boss. Mark early gates with one consistent visual language (the same rings, stone cracks or glowing plants), so players recognize them without a lock icon on the map.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** أعداء يمشون بكل هدوء فوق حفر الحمم والأشواك دون أن ينقص شريط صحتهم بنقطة واحدة، بينما يفقد اللاعب نصف حياته إن لامسها، ويقفز العدو مرتداً من جدار غير مرئي يمنع سقوطه من الحافة.
-- **حيّ ✅ (ذائقة بشرية):** تستخدم ضربة الدفع لقذف محارب مدرّع نحو جدار مسنّن فينكسر درعه فوراً، ثم تندفع فوق صفيحة فخ أسهم قبل انطلاقها بنصف ثانية فتُردي الصفيحة قناصَين كانا يلاحقانك.
+### 6. Limits
+If going back means 15 empty rooms with no fast travel or shortcut, curiosity turns into a commute. Holding basic movement such as the dash or wall jump for more than 3 hours makes the opening dry.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** حوّلت اللعبة ساحة المعركة إلى جزء أساسي من معادلة الضرر؛ فبركات *Poseidon* تقذف الأعداء في الجدران لتحقيق ضرر *Wall Slam* مضاعف، وتتيح لك الحلبة جرّ الأعداء فوق صفائح فخاخ السهام والأشواك وحتى تحطيم الأعمدة فوق رؤوسهم في *Tartarus*. وتأتي هذه البركات نفسها على ألسنة آلهة لكل منها طبع يعكس جانبها، كما يصف [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling).
-- **Dead Cells:** ركل العدو بـ *Spartan Sandals* نحو جدار يضاعف الأذى، كما يمكن إشعال برك الزيت أو كهربة المياه التي يقف فيها الأعداء، مما يكافئ القراءة المكانية. ويبيّن ملخص المحاضرة أن القتال هو محور اللعبة وأن الحركة على المنصات وسيلة للتموضع فيه ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
+### 7. Taste test
+> **Ask:** Did the last movement ability you unlocked make old rooms faster and more fun to cross, or is it a disguised key for one kind of door?
+>
+> **Reject if:** the ability is used only at its own gates, and crossing old rooms has exactly the same speed and rhythm as before.
 
-### 5. تطبيقها في الإنتاج
-في `CharacterBody2D` للعدو بـ Godot 4، فعّل متغير `is_launched: bool` أثناء تلقي *Knockback* قوي، وتحقق في `_physics_process` من `is_on_wall()` أو `get_slide_collision_count() > 0`؛ إذا تجاوزت سرعة الارتطام العتبة المطلوبة، أطلق دالة `apply_wall_slam(normal)` مع تجميد خفيف `45 ms` ورشّة غبار صخري. وأضف فئة `EnvironmentalHazard` تستهدف طبقتي `player_hurtbox` و`enemy_hurtbox` مع معامل مضاعفة `enemy_damage_multiplier = 2.5`.
+## 16. Make the boss examine what the area taught
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت الغرفة مغطاة بالأفخاخ القاتلة بلا مساحات آمنة كافية أو كانت مصائد الأرض تشتغل دون إشارة صوتية ومهلة `0.4s` بعد الدوس عليها، سيشعر اللاعب أنه يقاتل الأرضية أكثر مما يقاتل الأعداء. كذلك تأكد أن رمي عدو في الهاوية لا يُضيع مفتاحاً أو غنيمة ضرورية للتقدم — انقل أي غنيمة مهمة تلقائياً إلى أقرب أرض آمنة.
+**Use when:** you are building boss phases and tying them to skills the player has learned.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب قتل عدو واحد على الأقل في كل منطقة بالاعتماد على فخ بيئي أو هاوية أو اصطدام جداري دون إكمال قتله بسلاحه المباشر؟
-> **شرط الرفض:** يمشي الأعداء عبر الأشواك والحمم دون أي ضرر، أو تصدّهم جدران غير مرئية تمنع قذفهم عن الحواف.
+### 1. Human core
+A boss that is a normal enemy at three times the size and ten times the health teaches nothing. A good one is the final exam for its area. If the forest taught grappling, the boss makes you grapple over its attacks. If the castle taught consecutive parries, it tests them at rising speed. Winning then feels like fluency.
 
----
+### 2. In practice
+- **Escalate by changing rhythm:** use two or three phases (at `100%`, `60%` and `30%` health). Phase one introduces the boss's moves one at a time. Phase two combines two attacks or shortens recovery by 15-20%, and adds one pivotal move in the same language.
+- **No filler minions:** random small enemies are no substitute for designed attacks, and they break the duel.
+- **Size it to the hero:** ground attacks reach 70-80% of the hero's jump height, which rewards jumping and pogoing. Its charge can be crossed with one dash or a measured triple parry.
+- **Mark the phase change:** give it `1.5–2.5s` of visual and sound break (new arena light, a new music layer, broken armor, a new stance) so the player can breathe.
 
-## 15. بوابات القدرات التي تعيد تعريف المساحات القديمة (Ability-Gated Backtracking Epiphany)
+### 3. Dead vs alive
+- **Dead:** a giant in the middle of the screen repeats three unrelated attacks behind a health bar that lasts 8 minutes. At half health it summons 6 minions and fills the screen with random fireballs.
+- **Alive:** the boss first tests a triple parry and an aerial grapple. In phase two it hides a crimson attack at the end of the chain and collapses half the floor, so you fight in the air with the tools you used all chapter.
 
-### 1. الجوهر البشري
-العودة في خريطة الميترويدفينيا (*Backtracking*) إما أن تكون أسمى متع الاستكشاف أو أشد مصادر الملل، والفرق كله يصنعه **نوع البوابة**. «المفتاح الأحمر للباب الأحمر» ليس بوابة ميترويدفينيا — إنه مجرد عمل إداري مملّ لا يغيّر كيف تشعر بجسدك داخل العالم. الإلهام الحقيقي ينفجر حين تكتسب قدرة حركية جديدة (خطّاف، اندفاع هوائي، تسلق جدران، قفزة فائقة) فتعود إلى غرفة زرتها قبل ساعتين وتشهق: «يا إلهي، تلك الحافة المستحيلة فوق السقف لم تكن ديكوراً — أستطيع طيران الغرفة كلها الآن في ثلاث ثوانٍ!».
+### 4. In real games
+- *Ori and the Will of the Wisps*: *Moon Studios* reworked its bosses so that each one (*Kwolok*, *Mora*) uses new movement and combat abilities in a changing arena. *Thomas Mahler* says every enemy's behavior was tuned to work with all of *Ori*'s moves ([Designing the Gorgeous Metroidvania Ori and the Will of the Wisps](https://www.gamedeveloper.com/design/q-a-designing-the-gorgeous-metroidvania-i-ori-and-the-will-of-the-wisps-i-)). *van Leeuwen* describes the *Mora* fight and escape as all the elements coming together in one scene ([Ori and the Will of the Wisps Interview](https://www.inverse.com/gaming/ori-will-of-the-wisps-interview)).
+- *Nine Sols* bosses, up to *Eigong*, train you on parry rhythm, the *Unbounded Counter* and jumping crimson attacks, then test them together at speed. [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690) describes the boss fights as both skill tests and thematic stops.
 
-### 2. التنفيذ العملي
-- **قاعدة الزرع المبكر قبل الحصاد (Foreshadow & Payoff):** اعرض للاعب عائقاً لافتاً للعين (جداراً متصدعاً، فانوساً عالياً، فجوة مستحيلة) قبل حصوله على القدرة المطلوبة بـ `20–45` دقيقة، بحيث يختزنه في ذاكرته المكانية وتتحول لحظة اكتساب القدرة فوراً إلى شوق للعودة لا شعور بالواجب.
-- **كل قدرة جديدة يجب أن تكون أداة قتال وتنقل وسرعة معاً:** لا تبتكر قدرة تفتح نوعاً واحداً من الأبواب فقط (كقنبلة لا تفعل شيئاً سوى تفجير الصخور الزرقاء)؛ اجعلها تسرّع العبور عبر المناطق القديمة بنسبة `30–50%` وتضيف خياراً قتالياً حقيقياً في المعارك.
-- **مكافأة العودة باختصار معماري فوري:** صمّم أغلب بوابات القدرات في المناطق القديمة بحيث لا تؤدي فقط إلى صندوق ميت، بل تفتح **مفتاح اختصار دائم** (مصعد، جسر نازل، جدار مكسور) يربط منطقتين بعيدتين ويعيد تشكيل الخريطة الذهنية للعالم.
-- **ترقية العبور بلا إهانة للمبتدئ:** عند عودتك لغرفة مبكرة بقدرات متأخرة، يجب أن تشعر بنمو قوتك ورشاقتك — تقفز فوق أعداء كانوا يرعبونك سابقاً بضربة واحدة وتقطع الممر في ثلث الوقت.
+### 5. In production
+In Godot 4, use a weighted state selector that never plays one attack more than twice in a row and picks by distance (`close_range_pool` or `far_range_pool`), so the boss does not swing at air. Before adding a move, name the hero button it tests.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تجد «شعلة الجليد» التي لا تملك أي استخدام حركي أو قتالي سوى الضغط على `E` أمام 6 أبواب متجمدة موزعة في أطراف الخريطة، فتضطر للمشي 10 دقائق مملة عبر نفس الممرات البطئية فقط لفتحها.
-- **حيّ ✅ (ذائقة بشرية):** تكتسب قدرة الانقضاض الجوي أو الـ *Bash*؛ فور خروجك من المعبد، تكتشف أنك تستطيع تحويل الفوانيس والأعداء الذين تجنبتهم قبل ساعة إلى سلّم هوائي يرفعك لشرفة سرية تطل على المنطقة الأولى وتفتح مصعداً مباشراً نحو القلب.
+### 6. Limits
+A successful attempt that lasts longer than 4-5 minutes because of a swollen health bar tests patience, and dying at `5%` boss health becomes needlessly cruel. A one-hit kill without enough wind-up, saved for the last phase, feels like betrayal.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Ori and the Will of the Wisps:** ترفض اللعبة الأبواب الصمّاء؛ كل قدرة جديدة (*Grapple*, *Burrow*, *Bash*, *Launch*) تعيد كتابة فيزياء التنقل في المناطق القديمة فتحول الغابة التي كنت تمشي فيها بحذر إلى مضمار بهلواني ساحر. ويصف *Thomas Mahler* هذا النوع بأنه لغز ضخم واحد، قد يفسد فيه تغييرٌ في طرف العالم بقعةً في طرفه الآخر ([Designing the Gorgeous Metroidvania Ori and the Will of the Wisps](https://www.gamedeveloper.com/design/q-a-designing-the-gorgeous-metroidvania-i-ori-and-the-will-of-the-wisps-i-)).
-- **Hollow Knight:** توظّف التضاريس المبكرة في *Forgotten Crossroads* و*Greenpath* شقوقاً عالية وجدراناً ملساء وحواجز سوداء تظل صامتة أمام عينك، وحين تكتسب *Mantis Claw* أو *Crystal Heart* تتحول الممرات الطويلة إلى مسارات طيران خاطفة تربط المملكة ببعضها وفق [The Hidden Genius Behind Hollow Knight's Terrain Design](https://ludonauta.itch.io/platformer-essentials/devlog/1084669/the-hidden-genius-behind-hollow-knights-terrain-design).
+### 7. Taste test
+> **Ask:** After winning, can the player name the two or three skills this fight taught them, and beat it a second time taking half the damage?
+>
+> **Reject if:** victory depends on lucky attack order, or on stacking heals and facetanking instead of reading the boss.
 
-### 5. تطبيقها في الإنتاج
-أثناء رسم مخطط الخريطة الكلي (*World Graph*)، اربط كل عقدة قدرة جديدة بـ **3 وظائف إلزامية** قبل الموافقة عليها: (1) فتح مسار رئيسي جديد، (2) تسريع اجتياز مسار قديم واحد على الأقل، (3) استخدام قتالي مباشر ضد عدو أو زعيم. وعلّم كل بوابة مبكرة بلغة بصرية متسقة في التضاريس (نفس الحلقات، نفس شقوق الحجر، نفس النباتات اللامعة) حتى يتعرف عليها دماغ اللاعب فور اكتساب الأداة دون أي علامة قفل فجّة على الخريطة.
+## 17. Keep slow motion short and deflections deadly
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تطلبت العودة للمناطق القديمة عبور 15 غرفة فارغة بلا محطات انتقال سريع (*Fast Travel*) أو اختصارات، يتحول الشغف بالاكتشاف إلى رحلة شاقة مملة. كما أن تأخير القدرات الحركية الأساسية (مثل الاندفاع أو قفزة الجدار) لأكثر من 3 ساعات في بداية اللعبة يجعل الساعات الأولى ثقيلة وجافة.
+**Use when:** you are building time slow or bullet deflection and want to keep the tension.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أخذنا آخر قدرة حركية فتحتَها، هل غيّرت طريقة تنقل اللاعب عبر الغرف القديمة وجعلت العبور أسرع وأمتع، أم أنها مجرد «مفتاح متخفٍ» يفتح نوعاً واحداً من الأبواب؟
-> **شرط الرفض:** تكتشف أن القدرة لا تُستخدم إلا أمام بواباتها المخصصة، وتظل سرعة وإيقاع عبور الغرف القديمة مطابقين تماماً لما قبل الحصول عليها.
+### 1. Human core
+Players love the second when the world slows, a bullet hangs in front of the hero's face and the blade sends it back to the shooter. Cheap, long slow motion kills that feeling. As a scarce resource that buys one short reading window under threat, it lets the player direct the scene.
 
----
+### 2. In practice
+- **Tight budget:** at most `2.5–4.0` seconds of real time. Set `time_scale` to `0.25–0.35`, never a boring `0.05`, so bullets keep moving at a tense, readable speed. Tint the screen edges and muffle the sound as if underwater.
+- **Lethal deflection:** a well-timed swing returns the bullet or arrow at `1.4x–1.6x` speed toward the shooter or targeted enemy, with generous aim correction (`±20°`), a `45 ms` hit-stop and a bright metallic spark.
+- **Recharge through action:** energy returns slowly at rest and faster on kills and clean parries, so nobody stands around waiting.
+- **Add counters later:** shotgun spreads and lasers that cannot be deflected stop the slow-and-deflect routine from solving every room.
 
-## 16. معركة الزعيم كاختبار تخرّج للغة الميكانيكية (Boss Fight as Mechanical Final Exam)
+### 3. Dead vs alive
+- **Dead:** slow motion without a meter, or one that refills in a second. The player spends the whole game at half speed, and sword hits erase bullets without a rebound.
+- **Alive:** two guards open fire in a narrow corridor. You slow time for one second, send the first bullet into the far guard, dash through the second and cut down the near one. Time snaps back and both fall on the same beat.
 
-### 1. الجوهر البشري
-الزعيم العظيم ليس مجرد «عدو عادي كُبّر حجمه ثلاث مرات وضُربت صحته في عشرة». في الألعاب التي تبقى في الذاكرة لعشر سنوات، يعمل كل زعيم كـ **امتحان تخرّج مهيب** لكل ما علّمته المنطقة للاعب: إذا علّمتك الغابة الخطّاف والقفز الهوائي، فالزعيم يجبرك على ربط الخطّاف فوق هجماته؛ وإذا علّمتك القلعة إيقاع الصدّ المتتابع، فالزعيم يصبح أستاذاً صارماً يمتحن صدّك عبر طورَين متصاعدَين. وحين تنتصر عليه أخيراً، لا تشعر أنك "نفدت بجلدك بالحظ"، بل تشعر أنك **أتقنت لغة جديدة بالكامل**.
+### 4. In real games
+- *Katana ZERO* makes time slow (*Chronos*) and katana deflection its signature in play and story. With a tight meter and one-hit kills, returning a single bullet is a peak. *Stander* says he wanted the time power to feel real in the game's world, so he showed its harm as well as its benefits ([Katana ZERO Developer Justin Stander Interview](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)). [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e) also covers the theme.
+- In *Dead Cells*, projectiles and bombs deflected by a shield do multiplied damage and can clear a room fast. The talk summary says the team's hidden leniency let it raise the difficulty of encounters ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
 
-### 2. التنفيذ العملي
-- **تصعيد الأطوار بتغيير الإيقاع لا بحشو القمامة (Phase Escalation Craft):** صمّم المعركة على طورين أو ثلاثة أطوار (عند `100%` و`60%` و`30%` صحة): الطور الأول يقدّم مفردات الزعيم واحدةً تلو الأخرى بوضوح تام؛ الطور الثاني يمزج هجمتين معاً أو يسرّع وتيرة التعافي بنسبة `15–20%` ويضيف حركة مفصلية جديدة مستندة على نفس اللغة.
-- **ممنوع استدعاء حشود عشوائية لإطالة المعركة (No Cheap Add-Spam):** لا تلجأ لإلقاء أعداء صغار عشوائيين داخل ساحة زعيم إيقاعي كبديل عن تصميم هجمات ذكية؛ كلما تشتت تركيز اللاعب بين زعيم وحشرات عشوائية، انكسر الحوار القتالي النبيل.
-- **مقياس الزعيم المرسوم حول قدرات البطل:** اجعل ارتفاع هجمات الزعيم الأرضية مساوياً لـ `70–80%` من ارتفاع قفزة البطل (لتكافئ القفز والـ *Pogo*)، وعرض اندفاعه قابلاً للتجاوز باندفاعة واحدة أو صدّ ثلاثي محسوب.
-- **لحظة تحوّل درامية واضحة بين الأطوار:** امنح انتقال الطور فاصلاً بصرياً وصوتياً مدته `1.5–2.5s` (تغيّر إضاءة الساحة، دخول طبقة موسيقية جديدة، انكسار درع أو تغيّر وقفة الزعيم) يعطي اللاعب نَفَساً سريعاً ويشعره أن المعركة ارتقت درامياً.
+### 5. In production
+In Godot 4, do not slow the hero as much as the world. Set `Engine.time_scale` to `0.30` and multiply the hero's local `delta` by `player_time_factor = 1.4`, so they feel quick instead of stuck in mud. In `Projectile.gd`, `deflect(new_dir, owner_team)` switches `collision_mask` from the player layer to the enemy layer, raises speed by `1.5x`, and recolors the trail to the hero's color, so friendly bullets stand out.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** زعيم ضخم يقف في منتصف الشاشة، يكرر ثلاث هجمات غير مترابطة مع شريط صحة عملاق يستغرق 8 دقائق من الضرب المتكرر، وعند نصف صحته يستدعي 6 أعداء صغار ويطلق كرات نار عشوائية تملأ الشاشة.
-- **حيّ ✅ (ذائقة بشرية):** زعيم يمتحنك أولاً بإيقاع صدّ ثلاثي وخطّاف هوائي؛ في الطور الثاني يدمج الهجمة القرمزية في آخر السلسلة ويهدم نصف الأرضية فيجبرك على القتال معلقاً في الهواء باستخدام نفس الأدوات التي تعلّمتها طوال الفصل.
+### 6. Limits
+If slowing time also delays button response, or muffles the music unpleasantly for long, players avoid it however strong it is. Rooms that are impossible without it take the fun from players who like to test themselves at full speed.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Ori and the Will of the Wisps:** أعادت *Moon Studios* بناء فلسفة الزعماء بحيث يوظّف كل زعيم (مثل *Kwolok* و*Mora*) القدرات الحركية والقتالية الجديدة داخل ساحة ديناميكية متغيرة، فيصبح الانتصار اختباراً لإتقان الطيران والـ *Bash* والـ *Grapple* معاً. ويقول *Thomas Mahler* إن سلوك كل عدو ضُبط ليعمل مع حركات *Ori* كلها ([Designing the Gorgeous Metroidvania Ori and the Will of the Wisps](https://www.gamedeveloper.com/design/q-a-designing-the-gorgeous-metroidvania-i-ori-and-the-will-of-the-wisps-i-))، ويصف *van Leeuwen* مواجهة *Mora* والهروب منها بأنها اجتماع كل العناصر في مشهد واحد ([Ori and the Will of the Wisps Interview](https://www.inverse.com/gaming/ori-will-of-the-wisps-interview)).
-- **Nine Sols:** تُعد معارك الـ *Sols* — وصولاً إلى الاختبار النهائي مع *Eigong* — ذروة مدرسة الامتحان الميكانيكي؛ إذ يبدأ الزعيم بتدريبك عملياً على إيقاع الصدّ والصدّ غير المحدود (*Unbounded Counter*) والقفز القرمزي، ثم يمتحن تراكمها كلها بسرعة مذهلة لكن عادلة تماماً. ويصف [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690) معارك الزعماء بأنها اختبارات مهارة ومحطات ثيمية معاً.
+### 7. Taste test
+> **Ask:** Does deflecting one projectile in a short slow-down give a clear, physical moment of satisfaction, and can the room still be beaten (with more difficulty) at normal speed?
+>
+> **Reject if:** slow motion feels like walking through honey, or deflected bullets fly off at random and hit nobody.
 
-### 5. تطبيقها في الإنتاج
-ابنِ ذكاء الزعيم في Godot 4 باستخدام جدول أوزان ديناميكي (*Weighted State Selector*) يمنع تكرار نفس الهجمة أكثر من مرتين متتاليتين ويأخذ المسافة الحالية عن البطل بالحسبان (`close_range_pool` مقابل `far_range_pool`) حتى لا يضرب الزعيم الهواء في طرف الساحة. وقبل إضافة أي حركة جديدة للزعيم، اسأل: «أي زر من أزرار البطل صُمّمت هذه الهجمة لاختباره؟».
+## 18. Let players sign for extra danger
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا طالت معركة الزعيم لأكثر من `4–5` دقائق في المحاولة الناجحة الواحدة بسبب شريط صحة منتفخ، يتحول الامتحان المشوّق إلى اختبار صبر ممل ويجعل الموت عند `5%` من صحة الزعيم قاسياً بلا داعٍ. وكذلك فإن إضافة هجمة "تقتل بضربة واحدة بلا تمهيد كافٍ" في الطور الأخير فقط تُشعر اللاعب بالغدر بعد كل تعبه.
+**Use when:** you are adding challenge rooms, cursed chests or optional difficulty contracts.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد انتصار اللاعب على الزعيم، هل يستطيع أن يسمّي بوضوح المهارتين أو الثلاث التي أتقنها بفضل هذه المعركة، وهل ينجح في هزيمته في المرة الثانية بنصف الضرر الذي تلقاه أول مرة؟
-> **شرط الرفض:** يعتمد الانتصار على الحظ العشوائي في ترتيب الهجمات أو على تكديس الشفاء وتحمّل الضربات (*Facetanking*) بدل قراءة لغة الزعيم.
+### 1. Human core
+Danger forced on players makes them complain. Danger they accepted out of greed makes them laugh when it kills them. A cursed chest that says "take this weapon now, but one hit kills you until you have slain ten enemies" starts an argument between greed and fear.
 
----
+### 2. In practice
+- **No fine print:** show the deal in two plain lines, the exact reward and the exact price. Example: a chaos gate takes 25% of your health and penalizes you for 3 rooms, for a boon beyond normal build limits.
+- **Use three distinct forms in a run:** (1) a double-challenge room, where choosing one reward angers another party who sends doubled reinforcements; (2) a cursed chest or contract, where one hit kills until `N` clean kills lift it; (3) a voluntary scale after the first win, with stackable difficulty contracts that pay rare resources.
+- **Pay enough:** the reward is a jump that transforms the build, or a rare resource safe play cannot buy. Ordinary coins get ignored after the first try.
+- **Leave an honest exit:** a visible side door, a chest opened by an explicit choice. Never spring it on the main path at a player with one point of health.
 
-## 17. التلاعب المحدود بالزمن وعكس المقذوفات تحت الضغط (Tactical Time-Slow & Projectile Deflection)
+### 3. Dead vs alive
+- **Dead:** "You have been cursed! -50% health!" in the middle of a room, with no choice and no reward. Or a chest that threatens one-hit death for 20 gold.
+- **Alive:** a dark gate glows in a side passage. You jump in, give up part of your health and fight three rooms in fog or without your double dash. You come out with an upgrade that turns the run around.
 
-### 1. الجوهر البشري
-لا شيء يشعل خيال القاتل السينمائي داخل اللاعب مثل تلك الثانية المستحيلة التي يبطؤ فيها العالم، فيرى رصاصة تشتعل أمام وجهه، يشقّها بنصله ليردّها إلى صدر مطلقها، ثم يعود الزمن لسرعته الكاملة فينهار ثلاثة حراس في لحظة واحدة. لكن التلاعب بالزمن سيف ذو حدين: إن جعلته رخيصاً وطويلاً، قتلت التوتر؛ وإن ضبطته كـ **مورد شحيح خاطف للأنفاس** يشتري لك نافذة قراءة بطولية تحت ضغط الموت، تحوّل كل ممر مسلّح إلى مشهد سينمائي يكتبه اللاعب بيده.
+### 4. In real games
+- *Dead Cells* offers *Cursed Chests*, which give a power scroll and a colorless weapon in exchange for one-hit death until ten enemies are killed, along with secret challenge rooms. The very short return after death, per the talk summary, makes the gamble easier to accept ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
+- *Hades* trades inside the run through *Chaos* gates and *Trial of the Gods*, and between runs through the *Pact of Punishment*, where players design their own challenge for rewards and new story interactions. [How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death) reports *Kasavin*'s view that players must feel their time was not wasted.
 
-### 2. التنفيذ العملي
-- **سقف الزمن والمقياس البصري-الصوتي (Tight Slow-Mo Budget):** امنح إبطاء الزمن سعة قصوى لا تتجاوز `2.5–4.0` ثوانٍ من الزمن الحقيقي، وخفّض `time_scale` إلى `0.25–0.35` (وليس `0.05` المملّ) حتى تظل الرصاصات والأعداء تتحرك بإيقاع مقروء متوتر، مع تلوين طرفي الشاشة وفلترة الصوت بعمق (*Muffled Underwater Reverb*) تشعرك بالانغماس داخل الثانية.
-- **عكس المقذوفات كسلاح قاتل ذكي (Lethal Deflection):** عند ضرب رصاصة أو سهم بتوقيت السيف الصحيح، لا تكتفِ بتدميرها؛ اعكس اتجاهها بسرعة `1.4x–1.6x` نحو أقرب عدو في زاوية تصويب سخية (`±20°` تصحيح تلقائي نحو مطلقها أو العدو المستهدف) مع *Hit-Stop* خاطف `45 ms` وشرارة معدنية لامعة.
-- **تضييق السخاء كلما زاد التكرار:** اجعل استعادة طاقة تبطيء الزمن بطيئة في السكون ومتسارعة عند القتل أو الصدّ النظيف، كي تشجّع الاستخدام في ذروة الاشتباك بدل الوقوف انتظاراً للشحن.
-- **مواجهة المضادات (Counter-Play):** أضف لاحقاً أعداء يطلقون وابلاً منتشراً (بندقية رش) أو أشعة ليزر غير قابلة للعكس حتى لا يصبح تبطيء الزمن والعكس حلاً سحرياً أعمى لكل غرفة.
+### 5. In production
+Make `RunModifierContract` a data object with `cost_type`, `duration_rooms_or_kills`, `reward_tier` and a hook into gameplay. Show the curse counter (for example a skull with the number `10`, dropping with each kill) above the hero's head or in a corner, in clear crimson, so nobody dies because they forgot.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** زر تبطيء زمن يعمل بلا عدّاد أو يُشحن في ثانية واحدة، فيلعب اللاعب اللعبة كلها بالحركة البطيئة المملة بينما تدمّر ضربات السيف الرصاصات بضوضاء باهتة بلا أي ارتداد.
-- **حيّ ✅ (ذائقة بشرية):** يفتح حارسان النار عليك في ممر ضيق؛ تبطئ الزمن لثانية واحدة، تعكس الرصاصة الأولى نحو الحارس الخلفي، تندفع عبر الرصاصة الثانية لتشطر القريب، ومع عودة الزمن لسرعته الطبيعية يسقط الاثنان في نفس النبضة.
+### 6. Limits
+A curse that lasts the whole run with no cleansing, or takes away basic control (such as reversed directions), is a cheap annoyance. Do not make a curse gate the only exit from a room. A forced choice is not a voluntary risk.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Katana ZERO:** حوّلت اللعبة إبطاء الزمن (*Chronos*) وعكس الرصاص بالكاتانا إلى توقيعها الحسي والسردي معاً؛ فالمقياس الضيق والتصميم القاتل من ضربة واحدة يجعلان عكس رصاصة واحدة نحو قاتل آخر ذروة تكتيكية وموضوعية. ويقول *Stander* إنه أراد لقدرة الزمن أن تبدو حقيقية داخل عالم اللعبة فأظهر أضرارها لا منافعها فقط ([Katana ZERO Developer Justin Stander Interview](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview))، ويتناول الثيمة أيضاً مقال [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e).
-- **Dead Cells:** عكس المقذوفات والقنابل بالدرع في *Dead Cells* يضاعف ضررها ويحوّل طلقات الأعداء الخطيرة إلى أسرع أداة تنظيف للغرفة: مخاطرة عادلة تُكافَأ. ويذكر ملخص المحاضرة أن تساهلات الفريق الخفية أتاحت له رفع صعوبة المواجهات ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
+### 7. Taste test
+> **Ask:** Do testers stop for a few seconds in front of the chest or gate, weighing risk against safety, and celebrate when they survive it?
+>
+> **Reject if:** everyone always skips the contract because the reward is too small, or always takes it without thinking because the curse changes nothing.
 
-### 5. تطبيقها في الإنتاج
-في Godot 4، لا تطبّق `Engine.time_scale` على البطل والأعداء بنفس النسبة بالضبط؛ خفّض العالم إلى `0.30` لكن أبقِ سرعة حركة واستجابة البطل أسرع قليلاً نسبياً (`player_time_factor = 1.4` مضروبة في `delta` المحلي) كي يشعر اللاعب بالرشاقة الخارقة لا بالسباحة في الوحل! وفي مشهد المقذوف (`Projectile.gd`)، اجعل دالة `deflect(new_dir, owner_team)` تبدّل `collision_mask` من طبقة اللاعب إلى طبقة الأعداء، وتزيد السرعة `1.5x` وتبدّل لون أثر الرصاصة فوراً إلى لون البطل كي تفرق العين بين الرصاصة الخطرة والرصاصة الصديقة.
+## 19. Gate secrets with knowledge the player earns
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تسبّب إبطاء الزمن في إبطاء زمن استجابة أزرار البطل أو جعل الموسيقى تشوّش بدرجة مزعجة طويلة، سيتجنب اللاعب استخدامه رغم قوته. وفي المقابل، إذا صمّمت غرفاً يستحيل اجتيازها بدون إبطاء الزمن، ستغتال متعة اللاعبين الذين يحبون تحدّي أنفسهم بالسرعة الحقيقية الخالصة.
+**Use when:** you are hiding secrets or mechanics that open through understanding instead of equipment.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يصنع عكس مقذوف واحد تحت إبطاء زمن قصير لحظة شهقة ورضا عضلي واضحة، وهل تظل الغرفة قابلة للتجاوز (بصعوبة أعلى) لمن يلعب بالسرعة الطبيعية؟
-> **شرط الرفض:** يشعر اللاعب أنه يمشي داخل عسل ثقيل عند تبطيء الزمن، أو تتجه الرصاصة المعكوسة بعشوائية في الفضاء الفارغ ولا تصيب أحداً.
+### 1. Human core
+The strongest discovery in an exploration game is realizing, in front of an old symbol, that this move has worked since the first minute and only the rule was missing. The key is in their head and never in `save.json`. A second playthrough, or a secret told to a friend, gains real power.
 
----
+### 2. In practice
+- **Hide a working rule from the first second:** keep 2 to 4 interactions live in a new save. Kneel silently for three seconds at altars to start travel gates, enter a sequence of directions to open hidden doors, find a passage behind the camera's perspective. Never lock them behind `has_unlocked_item`.
+- **Teach through the world:** torn picture pages, silent temple murals, sketches in the map margin. The player assembles the rule from two or three pieces and tests it.
+- **Answer the first correct try at once:** stone shakes, a passage that was always in plain sight opens, floor carvings light up.
+- **Separate the story path from deep secrets:** rules needed to finish the story must be readable enough. Save layered secrets for the true ending and exceptional areas.
 
-## 18. اقتصاد المخاطرة الاختيارية والعقود الملعونة داخل الجولة (Opt-In Risk-Reward Escalation & Cursed Modifiers)
+### 3. Dead vs alive
+- **Dead:** a secret wall identical to a thousand others, with no hint, so the player hits every wall on the map. Or a side character explains the great secret in a paragraph before anyone can find it.
+- **Alive:** for 4 hours you pass broken obelisks and silent flower carvings. In a collapsed library you find a drawing of a child kneeling before an obelisk as light rises from it. You go back to the first area and kneel. The very first obelisk wakes and opens a whole underworld.
 
-### 1. الجوهر البشري
-الألم المفروض على اللاعب من الخارج يولّد التذمر؛ أما **الخطر الذي يوقّع عليه اللاعب بيده طمعاً في مجد أكبر** فيولّد أصفى أشكال التوتر اللذيذ. حين يرى اللاعب صندوقاً ملعوناً يهمس له: «خُذ هذا السلاح الأسطوري الآن، لكن ستموت بضربة واحدة حتى تقتل عشرة أعداء»، يتسارع نبضه ويبدأ حساباً نفسياً حاداً بين طمعه وخوفه. وإذا مات بعد فتحه، فإنه يضحك ممسكاً برأسه قائلاً: «أنا من جلبتها لنفسي!» — وهذا الفارق النفسي هو ما يبني قصصاً حية داخل كل جولة روقلايت.
+### 4. In real games
+- *Tunic* scatters the pages of a manual in an unreadable language. They slowly reveal that whole abilities were in the fox's hands from the first frame: praying at obelisks, and using the Holy Cross, entered on the directional buttons, to read patterns in the architecture and call up secrets.
+- *Hollow Knight* lets a player who understands *Hallownest* and the nail bounce break the usual sequence and reach places the game never explained. [Hollow Knight, Metroidvanias, and Storytelling (Mechanics of Magic)](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) notes that the story is hidden behind the breadth of the map, and [The Hidden Genius Behind Hollow Knight's Terrain Design](https://ludonauta.itch.io/platformer-essentials/devlog/1084669/the-hidden-genius-behind-hollow-knights-terrain-design) shows that each movement ability opens places that were fully closed.
 
-### 2. التنفيذ العملي
-- **عقود بوضوح قاطع بلا حروف صغيرة مخفية:** اعرض المقايضة فوراً في سطرين واضحين: «المكافأة بالضبط» مقابل «اللعنة أو الثمن بالضبط» (مثلاً: بوابة الفوضى تخصم 25% من صحتك وتضعك في عقاب لـ 3 غرف مقابل بركة تتجاوز حدود البناء المعتاد).
-- **تنوّع أشكال المخاطرة الاختيارية في الجولة:** وزّع 3 أنماط متميزة لا تتكرر بشكل ممل: (1) **غرفة التحدي المزدوج** (تختار مكافأة وتغضب طرفاً آخر يرسل تعزيزات مضاعفة)، (2) **الصندوق/العقد الملعون** (شبح موت فوري مؤقت يُفكّ بعد `N` قتلى نظيفين)، (3) **مقياس التصعيد الطوعي بعد الفوز الأول** (عقود حرارة/صعوبة قابلة للتركيب تفصّل بها صعوبتك بنفسك مقابل موارد نادرة).
-- **مكافأة تستحق المجازفة فعلاً:** يجب أن تكون الجائزة من المخاطرة الاختيارية إما قفزة تحويلية في البناء أو مورداً نادراً لا يُشترى باللعب الآمن — إذا كانت المكافأة مجرد عملات عادية، فلن يلمسها أحد بعد التجربة الأولى.
-- **مخرج شريف دائماً:** كل مخاطرة اختيارية يجب أن تكون اختيارية **حقاً** (باب جانبي واضح، صندوق يُفتح بقرار صريح)، ولا تُفرض فجأة على المسار الرئيسي للاعب ينزف على آخر نقطة حياة.
+### 5. In production
+Separate `ability_flags` (needs a real tool) from `universal_world_verbs`, the rules always available in `PlayerController`, such as `meditate_hold` or `directional_sequence_buffer`. Keep the last 8 directions in a small ring buffer and emit a signal when they match a nearby carving.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حدث عشوائي يضرب اللاعب فجأة وسط الغرفة («لقد لُعِنتَ بـ -50% صحة!» بلا اختيار ولا مكافأة مقابلة)، أو صندوق ملعون يهددك بالموت بضربة واحدة مقابل 20 عملة ذهبية تافهة.
-- **حيّ ✅ (ذائقة بشرية):** تجد في الممر الجانبي بوابة مظلمة متوهجة؛ تقفز فيها مختاراً، تضحّي بجزء من صحتك وتقاتل ثلاث غرف بضبابية أو دون اندفاع مزدوج، ثم تخرج منها بترقية استثنائية تقلب موازين الجولة كلها.
+### 6. Limits
+If only the designer can follow the hints (moon logic), players will search Google and lose the discovery. Watch 3 new players in silence with each knowledge puzzle. If none picks up the thread after seeing its two dedicated hints, the hints are weaker than you think.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dead Cells:** الصناديق الملعونة (*Cursed Chests*) التي تمنح لفيفة قوة وسلاحاً عديم اللون مقابل لعنة الموت بضربة واحدة لعشرة أعداء، وكذلك غرف التحدي السرية، تصنع أعلى لحظات التوتر المحسوب في الجولة. ويساعد على قبول هذه المقامرة أن العودة بعد الموت قصيرة جداً بحسب ملخص محاضرة الفريق ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
-- **Hades:** أتقنت اللعبة فن المقايضة الاختيارية على مستويين: داخل الجولة عبر بوابات *Chaos* وغرف «محاكمة الآلهة» (*Trial of the Gods*)، وبين الجولات عبر *Pact of Punishment* الذي يجعل اللاعب يصمم تحديه الخاص ليحصد مكافآت وتفاعلات سردية جديدة. وينقل تقرير [How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death) عن *Kasavin* أن على اللاعب أن يشعر بأن وقته لم يضع.
+### 7. Taste test
+> **Ask:** Is there at least one secret or mechanic that a returning player can use in the first ten minutes of a new game, only because they know the rule?
+>
+> **Reject if:** every door and secret is locked by a `has_key_N` variable, and understanding the world never becomes actual power.
 
-### 5. تطبيقها في الإنتاج
-صمّم نظام `RunModifierContract` ككائن بيانات يحمل `cost_type`, `duration_rooms_or_kills`, `reward_tier` وخطاف ربط بنظام اللعب، واعرض عدّاد فك اللعنة (مثلاً أيقونة جمجمة مع الرقم `10` يتناقص مع كل قتلة) فوق رأس البطل أو في زاوية الشاشة بلون قرمزي واضح حتى لا ينسى اللاعب أنه ملعون ويموت غفلةً.
+## 20. Protect the dash early, expose it afterward
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت اللعنة تستمر طوال الجولة دون سبيل للتطهير منها، أو تجعلك تفقد التحكم الأساسي بشخصيتك (مثل عكس أزرار الاتجاهات)، يتحول التوتر الشريف إلى إزعاج رخيص. وتجنّب وضع بوابات اللعنة الاختيارية كخيار وحيد أمام اللاعب في نهاية الغرفة، لأن «الخيار الإجباري» ليس مخاطرة طوعية.
+**Use when:** you are balancing a dash or dodge roll against constant mashing.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يقف المختبِرون فعلاً لثوانٍ مترددين أمام الصندوق أو البوابة الاختيارية يحسبون هل يغامرون أم يمضون بأمان، ويفرحون بشدة عند النجاة منها؟
-> **شرط الرفض:** يتجاهل جميع اللاعبين العقد دائماً لأن مكافأته لا تستحق الخطر، أو يأخذونه دائماً بلا تفكير لأن اللعنة تافهة ولا تغير سلوكهم.
+### 1. Human core
+Players press dash more than any other button, so bad timing here spoils everything. Long protection without a gap turns the hero into an untouchable ghost. Protection that starts late makes the button feel broken. A good dash bursts, then commits: safe from the first frame, exposed for a moment at the end.
 
----
+### 2. In practice
+- **Protect from frame 1:** i-frames start on the first frame after the press, with zero startup, and last 150-250 ms (9-15 frames at 60 FPS), enough to cover a normal attack or a fast projectile.
+- **Leave a real gap, 100-180 ms:** after the i-frames, the hero is vulnerable and cannot chain another dash, except through an upgrade with limited charges. A panic dash gets caught by the tail of the boss's swing. A patient one passes through the blade.
+- **Show the exact window:** a blue ghost or afterimage trail for the i-frames only, then solid color the moment they end.
+- **Pass through enemies, never walls:** turn off the enemy collision layer during the dash so nobody is trapped in a corner. You can reward a last-moment dash with a flash of slow time or bonus damage.
 
-## 19. التقدّم ببوابات المعرفة الذهنية لا المفاتيح المادية (Knowledge-Gated Metroidbrainia Discovery)
+### 3. Dead vs alive
+- **Dead:** a roll with `0.6s` of invulnerability and a `0.05s` cooldown. The player rolls through the whole game and learns no enemy pattern. Or a roll that protects only after `120 ms`, so they are hit while escaping.
+- **Alive:** you dash through a laser wave at the last moment as a clear ghost, and land behind the enemy just as the protection ends. If you panic and press twice, you drop into the gap and pay for it.
 
-### 1. الجوهر البشري
-أعمق قشعريرة يمكن أن تمنحها لعبة استكشاف لإنسان ليست حين تخبره الشاشة «لقد فتحت القدرة الجديدة X»، بل حين يحدّق اللاعب في لغز معماري أو رمز قديم ثم يهمس بصدمة: **«انتظر... هذه القدرة كانت تعمل منذ الدقيقة الأولى في اللعبة، وأنا فقط لم أكن أعرف القاعدة!»**. التقدّم ببوابات المعرفة (*Metroidbrainia*) يحوّل دماغ اللاعب نفسه إلى خريطة الترقية: المفتاح لا يُحفظ في ملف `save.json`، بل يُحفر في وعي الإنسان. وفي الجولات الثانية أو عند مشاركة الأسرار، يمنح هذا النهج للعبة هالة أسطورية لا تذبل أبداً.
+### 4. In real games
+- *Hades* has a quick dash with a brief protected moment that still makes you read enemy waves, and *Dash-Strike* turns it straight into an attack. Safety and aggression trade places inside the fast rhythm praised in [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling).
+- *Dead Cells* gives its roll clear invulnerability through enemies and projectiles, with a strict cooldown that prevents endless rolling and makes you mix rolls, jumps and parries. The talk summary says the team focused hard on tight controls and measured challenge ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
 
-### 2. التنفيذ العملي
-- **إخفاء قاعدة قابلة للتنفيذ منذ الثانية الأولى:** ضمّن في لعبتك 2 إلى 4 تفاعلات حقيقية نشطة في الكود منذ بداية ملف الحفظ الجديد (مثل: ركعة صامتة لثلاث ثوانٍ أمام المذابح تشغّل بوابات التنقل، أو تسلسل اتجاهات يفتح أبواباً خفية في الجدران، أو ممر سري يختبئ خلف منظور الكاميرا)، دون قفلها خلف متغير `has_unlocked_item`.
-- **التعليم عبر آثار العالم لا نوافذ الشرح (Diegetic Breadcrumbs):** اكشف هذه القواعد تدريجياً عبر صفحات ممزقة مصوّرة، جداريات صامتة في المعابد، أو ملاحظات مرسومة باليد على هامش الخريطة، فتجمع العين القاعدة من قطعتين أو ثلاث وتختبرها بنفسها.
-- **مكافأة التجريب الفضولي برد فعل فوري:** عندما يجرّب اللاعب القاعدة الذهنية في مكان مناسب لأول مرة، كافئه بتحول معماري أو صوتي مهيب (اهتزاز حجر، فتح ممر كان أمام عينه طوال الوقت، إضاءة نقوش على الأرضية) يثبت له أن العالم أعمق مما ظن.
-- **فصل المسار الرئيسي عن أسرار المعرفة العميقة:** اجعل القواعد المعرفية الجوهرية مقروءة بوضوح يكفي لإنهاء القصة، بينما تحتفظ بالأسرار المتداخلة والطبقات العليا للنهاية الحقيقية (*True Ending*) ومناطق الاستكشاف الاستثنائية.
+### 5. In production
+In the Godot 4 state machine, give `DashState` three explicit durations: `dash_duration` for the fast movement, `iframe_duration` (usually 80-90% of the dash, so protection ends slightly before the stop), and `dash_cooldown`, counted from the end of the dash. Set `Hurtbox.monitoring = false` and disable the enemy collision layer only during `iframe_duration`. Move with `move_and_slide()` and check on the last frame that the hero is not stuck inside a solid wall.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** جدار سري لا يختلف بيكسل واحد عن ألف جدار آخر بلا أي تلميح بصري أو قاعدة منطقية، فيضطر اللاعب لضرب كل جدار في الخريطة بعشوائية؛ أو سرّ عظيم تشرحه شخصية جانبية في فقرة نصية فاضحة قبل أن يكتشفه اللاعب.
-- **حيّ ✅ (ذائقة بشرية):** طوال 4 ساعات تمر بجانب مسلّات مكسورة ونقوش زهرية صامتة، ثم تعثر في مكتبة منهارة على رسمة طفل يضغط زر التأمل أمام مسلّة فيتصاعد منها ضوء؛ تعود للمنطقة الأولى فتكتشف أن المسلّة الأولى ذاتها تنشط وتفتح عالماً تحتياً كاملاً!
+### 6. Limits
+A long freeze at the end makes dashing feel like a punishment. A missing signal for the end of the cooldown causes rhythm errors, especially with several dash charges, as in *Hyper Light Drifter*.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Tunic:** هي التاج الحديث لهذه الذائقة؛ فكتيّب الإرشادات المبعثر والمكتوب بلغة غير مفهومة يكشف تدريجياً أن قدرات كاملة (مثل الصلاة أمام المسلات، استخدام «الصليب المقدّس» عبر أزرار الاتجاهات لقراءة النقوش المعمارية، واستدعاء الأسرار) كانت متاحة في يد الثعلب منذ الإطار الأول للعبة، ما يصنع لحظات وحي معرفي لا تُنسى (مرجع أساسي موثّق في ملف المعايير).
-- **Hollow Knight:** توظّف اللعبة طبقات الجغرافيا والنقوش والاختصارات؛ إذ يستطيع اللاعب الذي يفهم لغة *Hallownest* وارتداد المسمار كسر تسلسل التقدّم التقليدي (*Sequence Breaking*) والوصول لمناطق وأسرار لم تشرحها اللعبة بحرف واحد. وتلاحظ تدوينة [Hollow Knight, Metroidvanias, and Storytelling](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) أن القصة مخبأة خلف اتساع الخريطة، ويبيّن [The Hidden Genius Behind Hollow Knight's Terrain Design](https://ludonauta.itch.io/platformer-essentials/devlog/1084669/the-hidden-genius-behind-hollow-knights-terrain-design) أن كل قدرة حركية تفتح أماكن كانت مغلقة تماماً.
+### 7. Taste test
+> **Ask:** Does a player who mashes dash fail against the first boss, while one who presses it once at the moment of attack survives?
+>
+> **Reject if:** constant tapping avoids 80% of boss attacks without reading them, or the player presses dash in time and is still hurt because the i-frames start late.
 
-### 5. تطبيقها في الإنتاج
-افصل في منطق اللعب بين `ability_flags` (ما يحتاج أداة حقيقية) و`universal_world_verbs` (القواعد المعرفية المتاحة دائماً في `PlayerController` مثل `meditate_hold` أو `directional_sequence_buffer`). راقب سجل آخر 8 اتجاهات مضغوطة في مخزّن حلقي صغير (*Ring Buffer*) يفعّل إشارة عند تطابق نقش معماري قريب؛ بهذه العشر أسطر من الكود تفتح باباً لطبقة كاملة من الأسرار التي تبهر اللاعبين والباحثين.
+## 21. Schedule quiet rooms between fights
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت التلميحات غامضة بدرجة مبهمة لا يفهمها إلا مصمّم اللعبة نفسه (*Moon Logic*)، فسيتجه اللاعبون إلى البحث في Google ويفقدون سحر الاكتشاف الشخصي. اختبر كل لغز معرفي على 3 لاعبين جدد بصمت: إذا لم يلتقط أي منهم الخيط بعد رؤية التلميحين المخصصين، فالتلميح أضعف مما تظن.
+**Use when:** you are ordering combat rooms and quiet stops within a run or an area.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد في لعبتك سرّ واحد أو ميكانيكية واحدة على الأقل يستطيع لاعب عائد في جولة جديدة تنفيذها في الدقائق العشر الأولى لمجرد أنه أصبح "يعرف القاعدة"؟
-> **شرط الرفض:** كل أبواب وأسرار اللعبة مقفولة حصراً بمتغيرات `has_key_N` رقمية، ولا توجد أي لحظة اكتشاف تحوّل فهم اللاعب للعالم إلى قوة فعلية.
+### 1. Human core
+Thirty minutes of constant pressure goes numb, and the peak no longer registers. Players need a warm seat, a fountain or a friend to take in what they have built and get ready for the next push. In a story-driven roguelite, these rooms are also where characters can talk without interrupting the action.
 
----
+### 2. In practice
+- **Use a 3:1 or 4:1 rhythm:** at most 3-4 intense combat rooms in a row, then a guaranteed breather (shop, fountain, side character, or a quiet puzzle or reward choice).
+- **Bracket the boss:** a calm stop before the gate for gear, shopping and a low note of anticipation, and a decompression room right after the kill, where players collect rewards and look over their build.
+- **Put something alive in it:** a mysterious merchant, a friend with a perk and one short piece of news, or a silent trace in the environment. The player should leave wanting the next run even if they lose this one.
+- **Signal safety at the door:** warmer light and a quieter percussion layer on entry, so the player relaxes before reading any icon.
 
-## 20. ضبط إطارات الحصانة وثغرة الاستعادة في الاندفاع (I-Frame Dash Cadence & Recovery Vulnerability)
+### 3. Dead vs alive
+- **Dead:** twelve equally loud combat rooms up to the boss gate. The boss dies and you are dropped straight into the first wave of the next area.
+- **Alive:** after three brutal rooms, the door opens on soft light. A stranger is playing a sad tune and offers a partial heal or a weapon upgrade. You leave with a clear head.
 
-### 1. الجوهر البشري
-الاندفاع (*Dash / Dodge Roll*) هو الزر الذي يضغطه لاعب الأكشن آلاف المرات أكثر من أي زر آخر؛ وإذا فسد توقيته، فسدت اللعبة كلها. إذا منحته حصانة طويلة بلا ثغرة استعادة، تحوّل اللاعب إلى شبح لا يُمسّ يضغط زر الاندفاع بلا انقطاع ويفرّغ المعارك من أي توتر. وإذا جعلت حصانته ضيقة جداً أو متأخرة عن لحظة الضغط، ظنّ اللاعب أن الزر لا يستجيب. الذائقة الحرفية تكمن في **إيقاع الانفجار ثم الالتزام**: حصانة فورية منذ الإطار الأول للضغط تحمي التوقيت الذكي، تتبعها نافذة استعادة قصيرة وحازمة تعاقب الهلع والتكرار العشوائي.
+### 4. In real games
+- *Hades* puts *Charon*'s shops, fountains and character rooms (*Sisyphus*, *Eurydice*, *Patroclus*) between the fights of *Tartarus*, *Asphodel* and *Elysium*, and much of the story's best material happens there. [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling) notes that the gods' interactions keep teasing the player over many runs, and [How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death) reports that meeting a character can depend on your circumstances at that moment.
+- *Hollow Knight* uses benches, quiet corridors and a silent seat beside *Quirrel* at the *Blue Lake*. *Dead Cells* places a *Passage* between areas as a regular stop for maintenance.
 
-### 2. التنفيذ العملي
-- **حصانة فورية عند الإطار الأول (Frame-1 Invulnerability):** يجب أن تبدأ إطارات الحصانة (*I-Frames*) في الإطار الأول بالضبط بعد ضغط الزر (صفر تأخير تمهيدي)، وتستمر لـ `150–250 ms` (9–15 إطاراً عند 60 FPS) بما يغطي جسم هجمة عادية أو مقذوفاً سريعاً.
-- **ثغرة الاستعادة الحقيقية (Recovery Vulnerability — 100 إلى 180 ms):** بعد انتهاء الـ *I-Frames*، اترك نافذة قصيرة لا يملك فيها البطل حصانة ولا يستطيع بدء اندفاعة جديدة متصلة (إلا عبر ترقية محدودة الشحنات)، فمَن يندفع مبكراً بدافع الذعر يلتقطه ذيل ضربة الزعيم، ومَن ينتظر اللحظة الصحيحة يعبر عبر النصل سالماً.
-- **إشارة بصرية فورية لبداية ونهاية الحصانة:** غيّر شفافية أو ظلّ البطل (شبح أزرق أو ومضة شريطية *Afterimage Trail*) طوال إطارات الحصانة بالضبط، وأعده لصلابته اللونية فور انتهاء الـ *I-Frames* لتربط العين والعضلة التوقيت بصدق تام.
-- **اختراق الأعداء دون اختراق الجدران + مكافأة الاندفاع المثالي:** اسمح للاندفاع بعبور أجساد الأعداء والمقذوفات (عبر إطفاء طبقة تصادم الأعداء مؤقتاً) لتفادي الحصر في الزوايا، ويمكنك مكافأة الاندفاع المتأخر في اللحظة الأخيرة (*Near-Miss Dash*) بومضة زمنية أو شحنة ضرر إضافية.
+### 5. In production
+In the `RunDirector`, keep a `rooms_since_breather: int` that raises the chance of a rest or character room to `100%` after `4` combat rooms in a row. Give each area 2-3 distinct breather layouts, with a warm `PointLight2D` and calm ambience such as running water or a crackling fire. Never hide a trap in a room marked safe.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** زر تدحرج يمتلك `0.6s` حصانة مع `0.05s` تبريد فقط؛ فيعبر اللاعب اللعبة كلها متدحرجاً بلا توقف ولا يتعلم نمطاً واحداً لعدو، أو العكس: تدحرج تبدأ حصانته بعد `120 ms` فيتلقى اللاعب الضربة أثناء قفزه للهرب.
-- **حيّ ✅ (ذائقة بشرية):** تندفع عبر موجة ليزر في اللحظة الأخيرة بومضة شبحية واضحة، وتصل خلف ظهر العدو تماماً مع انتهاء حصانتك، فإن تسرّعت واندفعت مرتين عشوائياً سقطت في فجوة الاستعادة وتلقّيت عقابك العادل.
+### 6. Limits
+One fight followed by two rooms of shopping and dialogue cools an action game down. A 40-second conversation that cannot be skipped ruins the tenth run. Make deep dialogue optional: the player walks up and interacts.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** تضبط اللعبة إيقاع الاندفاع بدقة بالغة: اندفاعة سريعة بحصانة خاطفة تفرض عليك قراءة موجات الأعداء، و*Dash-Strike* يحوّلها مباشرة إلى هجوم، ما يخلق مقايضة تكتيكية فورية بين الأمان والعدوان داخل الإيقاع السريع الذي يمدحه [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling).
-- **Dead Cells:** يمنح التدحرج حصانة واضحة تخترق الأعداء والمقذوفات، لكنه يفرض تبريداً زمنياً صارماً يمنع التدحرج اللانهائي ويجبرك على الدمج بين التدحرج والقفز والصدّ. ويذكر ملخص المحاضرة أن الفريق ركّز بشدة على تحكم محكم وتحدٍّ مضبوط المقدار ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
+### 7. Taste test
+> **Ask:** If you drew the player's pulse over a 15-minute run, would you see peaks and valleys, or one flat line of noise?
+>
+> **Reject if:** testers report visual and mental fatigue after 10 minutes, or go through 6 combat rooms in a row without a calm break or change of rhythm.
 
-### 5. تطبيقها في الإنتاج
-في آلة حالة البطل بـ Godot 4، افصل بين ثلاث مدد صريحة داخل حالة `DashState`: `dash_duration` (زمن الحركة السريعة)، `iframe_duration` (غالباً `80–90%` من مدة الاندفاع لتنتهي الحصانة قبل التوقف بقليل)، و`dash_cooldown` (يبدأ العدّ بعد انتهاء الاندفاع). عطّل `Hurtbox.monitoring = false` وطبقة تصادم الأعداء خلال `iframe_duration` فقط، وتأكد في الإطار الأخير من الاندفاع أنك لا تترك البطل عالقاً داخل جدار صلب باستخدام `move_and_slide()`.
+## 22. Make enemy bodies answer every hit
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا جعلت الاندفاع ينتهي بوقفة تجمد طويلة تجعل البطل يزحف بعد التدحرج، ستقتل خفّة الأكشن وتجعل الاندفاع يبدو كعقاب. كذلك فإن غياب إشارة مرئية واضحة لانتهاء تبريد الاندفاع (خاصة في الألعاب التي تعتمد شحنات اندفاع متعددة كـ *Hyper Light Drifter*) يوقع اللاعب في أخطاء إيقاع مربكة.
+**Use when:** enemies feel like health sponges that your weapons never move.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يفشل اللاعب الذي يضغط زر الاندفاع بعشوائية مستمرة في النجاة أمام أول زعيم، بينما ينجو من يضغطه مرة واحدة في لحظة هجمة العدو؟
-> **شرط الرفض:** ينجح النقر المستمر على الاندفاع في تفادي 80% من هجمات الزعيم دون قراءة، أو يتلقى اللاعب ضرراً بعد ضغط الاندفاع في الوقت الصحيح بسبب تأخر بداية الـ *I-Frames*.
+### 1. Human core
+Hit an enemy with a heavy sword, watch it finish its attack without a blink, and the fight feels cheap. A fight is an exchange between bodies. A light enemy recoils and loses its attack. An armored one holds on the first hit, cracks on the third and staggers open. That is how a number becomes a creature with mass.
 
+### 2. In practice
+- **Sort enemies into 3 poise tiers:**
+  1. **Low poise:** every weapon hit interrupts the attack and pushes them back `30–60 px`.
+  2. **Threshold poise (armored):** a hidden or visible meter takes `3–4` hits or one heavy hit, then breaks into a `0.8–1.2s` stagger.
+  3. **Hyper-armor windows (heavies and bosses):** they hold during big attacks, but sustained hits or consecutive parries fill a stagger threshold and drop them to their knees for `2.0s`, enough for a finisher or a quick heal.
+- **Flinch even without a break:** when hyper-armor holds, jiggle the sprite `3–5 px` for `80 ms`, flash it, squash and stretch slightly, and spray blood or sparks along the hit.
+- **Announce the break:** a clear shatter sound, a jump backward, and dizziness or a bow that nobody confuses with the fighting stance.
 
----
+### 3. Dead vs alive
+- **Dead:** every enemy walks at you slowly and swings. A red bar over its head shrinks, its body shows nothing, and at zero it disappears.
+- **Alive:** your first hit shoves the quick enemy back and cancels its swing. The armored guard takes the first hit in a burst of sparks. On the third his knee gives way, his armor cracks aloud, and you have a moment to execute him.
 
-## 21. تذبذب إيقاع الجولة عبر غرف التنفّس والمكافأة (Combat Pacing Oscillations & Safe Breathers)
+### 4. In real games
+- *Dead Cells* uses *Breach*, a hidden poise meter, with physical recoil: heavy hits and kicks interrupt, stun and pin enemies to walls, while armored ones hold until their balance breaks. The talk summary describes combat as the game's first focus ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
+- *Hollow Knight* knocks light enemies back a set distance with each nail hit, and pushes the hero back too. After sustained hits, bosses stagger and bow with a short groan, which opens a window for *Focus* or a spell, per [The Hypnotizing Simplicity of Hollow Knight's Combat](https://medium.com/@roryhoeschen/the-hypnotizing-simplicity-of-hollow-knights-combat-a60f820fd433).
 
-### 1. الجوهر البشري
-الشدّ العصبي المتواصل لثلاثين دقيقة دون استراحة لا يصنع إثارة أكبر — بل يصنع **خَدَراً حسياً** (*Sensory Numbness*) يطفئ إحساس اللاعب بالذروة تماماً. الدماغ البشري يحتاج الهدوء ليقدّر الصخب، ويحتاج مقعداً دافئاً أو نافورة ماء أو لقاء عابراً مع صديق كي يستوعب ما بناه في جولته ويستعد للقفزة التالية. في ألعاب الأكشن روقلايت والاستكشاف القصصية بالذات، هذه الغرف الهادئة هي الرئة التي تتنفس منها القصة والشخصيات دون أن تقاطع نبض الأكشن أو تفرض مشاهد شرح ثقيلة.
+### 5. In production
+Add `poise_max: float` and `poise_current: float` to the `HealthComponent`. Poise recovers slowly after `3s` without a hit. Give each attack a `poise_damage` separate from `hp_damage`, with higher values for hammers and parries. At `poise_current <= 0`, emit `staggered`, enter `StaggerState`, disable contact damage for its duration and apply `1.25x` damage to the next hit.
 
-### 2. التنفيذ العملي
-- **إيقاع الموجة الجيبية (3:1 / 4:1 Intensity Cadence):** في بنية جولة الروقلايت، لا تضع أكثر من `3–4` غرف قتال عالية الكثافة متتالية دون فاصل تنفّس مضمون (متجر، غرفة نافورة، لقاء شخصية جانبية، أو غرفة لغز/اختيار مكافأة هادئة).
-- **توقيت غرفة الهدوء مباشرة قبل الزعيم وبعده:** ضع دائماً محطة تهدئة قبل بوابة الزعيم (لإعادة توزيع العتاد، الشراء، وتبديل الموسيقى لنغمة ترقّب منخفضة) وغرفة فك ضغط مباشرة بعد هزيمة الزعيم (حيث يحصد اللاعب مكافآته ويقرأ تطوّر بنائه ونبضه يهدأ ببطء).
-- **تحويل محطة التنفّس إلى مسرح سردي اختياري:** اجعل غرفة الاستراحة تحتوي على عنصر حي — بائع غامض، صديق يقدّم لك فائدة ومعلومة قصيرة، أو أثر بيئي صامت — بحيث يغادر اللاعب الغرفة وهو يحمل دفئاً قصصياً وشوقاً للجولة التالية حتى لو خسر بعد قليل.
-- **مكافأة ملموسة في المقعد الآمن (Safe-Room Signal):** غيّر الإضاءة لدرجة أكثر دفئاً وخفّض طبقة الإيقاع الموسيقي فور دخول غرفة التنفّس، فيستشعر الجسد تلقائياً «أنا بأمان الآن» قبل قراءة أي أيقونة.
+### 6. Limits
+If fast weapons can break bosses on every hit, the player stands close and taps until the enemy dies without attacking once. Grant `2–4s` of stagger immunity after each recovery.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** اثنتا عشرة غرفة قتالية متشابهة الصخب خلف بعضها بلا انقطاع حتى بوابة الزعيم، وبعد موت الزعيم تُرمى مباشرةً داخل أول موجة أعداء في المنطقة التالية قبل أن تلتقط أنفاسك.
-- **حيّ ✅ (ذائقة بشرية):** بعد ثلاث غرف اشتباك حارقة، تفتح الباب فتجد غرفة ناعمة الإضاءة تعزف فيها شخصية عابرة لحناً شجياً وتمنحك خياراً بين شفاء جزئي أو ترقية سلاحك، فتمشي للغرفة التالية بذهن صافٍ ومشاعر متقدة.
+### 7. Taste test
+> **Ask:** When a strong hit lands on a medium enemy, or a chain ends on a boss, does its body change stance or position enough to give the player space or safety?
+>
+> **Reject if:** enemies and bosses finish their moves as if they feel nothing until they vanish at `0 HP`, or a boss can be locked in endless stagger.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** صُمم هيكل كل منطقة (*Tartarus*, *Asphodel*, *Elysium*) بدقة موسيقية بحيث تفصل غرف *Charon* ومتاجره وغرف لقاء الشخصيات (*Sisyphus*, *Eurydice*, *Patroclus*) وغرف النافورة بين موجات القتال العنيفة، فتحوّل فترات الراحة إلى أبرز ذكريات القصة وبناء العلاقات. ويلاحظ [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling) أن تفاعلات الآلهة لا تنتهي من مرة واحدة بل تظل تناوش اللاعب، وينقل [How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death) أن لقاء شخصية قد يتوقف على ظرفك لحظتها.
-- **Hollow Knight:** تعمل المقاعد (*Benches*) وممرات الانتقال الهادئة والجلوس الصامت بجوار *Quirrel* مطلاً على بحيرة المطر كمحطات تنفّس نفسية تعمّق هيبة المأساة وتجعل الغرف القتالية التالية أشد وقعاً، بينما تعتمد *Dead Cells* غرف الممر بين المناطق (*Passage*) كمحطة صيانة وتنفس ثابتة الإيقاع.
+## 23. End some chapters with a chase
 
-### 5. تطبيقها في الإنتاج
-أضف في مولّد مسار الجولة (`RunDirector`) عدّاد `rooms_since_breather: int` يرفع احتمال ظهور غرفة استراحة/شخصية إلى `100%` عند الوصول إلى `4` غرف قتال متتالية، وامنح كل منطقة 2–3 تخطيطات غرف تنفس مميزة بصرياً (إضاءة `PointLight2D` دافئة + صوت بيئي هادئ كخرير ماء أو طقطقة نار). لا تضع أبداً فخاً غادراً داخل غرفة تنفّس مصنّفة كـ "آمنة" حتى لا تكسر الثقة النفسية للمكان.
+**Use when:** you are designing a climax that tests movement instead of a battle of attrition.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في غرف التنفّس والمحلات المتلاحقة (غرفة قتال ثم غرفتا تسوّق وحوار)، سيبرد الإيقاع ويتكاسل الزخم في لعبة أكشن. كذلك فإن إجبار اللاعب على حوار غير قابل للتجاوز مدته 40 ثانية داخل غرفة التنفّس يفسد الجولة عند الإعادة العاشرة — اجعل الحوار العميق اختيارياً عبر الاقتراب والتفاعل.
+### 1. Human core
+A boss in a locked room at the end of every chapter becomes predictable. A flood, collapsing sand or a giant beast tearing up the ground behind you is a different climax. For two minutes, every movement skill you learned has one job, and the music climbs with you.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا رسمنا منحنى نبض اللاعب خلال جولة طولها 15 دقيقة، هل نرى قمماً وودياناً واضحة للراحة والتأمل أم خطاً مستوياً من الضجيج المتواصل؟
-> **شرط الرفض:** يشتكي المختبِرون من الإرهاق البصري والذهني بعد 10 دقائق، أو يعبرون 6 غرف قتالية متتالية بلا أي فاصل تهدئة أو تنوع إيقاعي.
+### 2. In practice
+- **Sightlines first:** nobody weighs a branch at full speed. Light, glowing objects and the slope of the ground must show the route, with no dead ends anywhere.
+- **Subtle rubber-banding:** keep the threat near the screen edge, `1.5–2.5s` behind. One tiny mistake is survivable, and a perfect run does not leave the danger behind.
+- **Split it with merciful checkpoints:** an error at second `115` must never restart a two-minute chase. Cut it into `2–3` parts of `30–45s`, divided by clear turning points (a wall of water breaks, a leap through a gate) that act as silent, instant restart points.
+- **Celebrate the new ability:** use the power the player just unlocked in this temple every 5 seconds (lanterns for *Bash*, diggable walls, grapple rings) until their hands know it.
 
----
+### 3. Dead vs alive
+- **Dead:** a lava wall follows at random speed down a dark, narrow corridor with wrong turns and blind jumps outside the camera. Touch a thorn in the last second and you lose 3 minutes.
+- **Alive:** the sand temple collapses behind you and the strings rise. You dive into the sand, leap out like a fish across a burning gap, bounce off a falling stone and break into sunlight with the collapse at your heels.
 
-## 22. ردّ فعل جسد العدو بالترنّح وكسر التوازن (Tactile Enemy Hit-Reaction, Stagger & Poise)
+### 4. In real games
+- *Ori and the Will of the Wisps*: *Moon Studios* gives escapes, such as the sandworm in *Windswept Wastes* and the flood, the weight of boss fights, mixing *Burrow*, *Grapple* and *Bash* with camera and music. *Mahler* says platforming is one of *Ori*'s core pillars and received a huge amount of repeated polish ([Designing the Gorgeous Metroidvania Ori and the Will of the Wisps](https://www.gamedeveloper.com/design/q-a-designing-the-gorgeous-metroidvania-i-ori-and-the-will-of-the-wisps-i-)).
+- *Celeste* uses the *Badeline* chase and falling rooms in later chapters with instant route reading, steady escalation and immediate retry, and the escape expresses a struggle with panic. It is one example of weaving story into levels, which the talk covers ([Video: The Level Design of Celeste](https://www.gamedeveloper.com/design/video-the-level-design-of-i-celeste-i-)).
 
-### 1. الجوهر البشري
-أسرع طريقة لجعل قتال لعبتك يبدو رخيصاً وميتاً هي أن تضرب عدواً بسيف ثقيل فلا يرمش، بل يكمل هجمته وكأن سيفك ريشة تدغدغ تمثالاً من إسمنت. في القتال الحقيقي، كل ضربة هي **حوار جسدي**: العدو الخفيف يرتدّ وينقطع هجومه؛ العدو المدرّع يمتص الضربة الأولى بثبات (*Poise*) لكنه يتصدّع في الثالثة ويترنّح مكشوفاً. عندما ترى جسد العدو يستجيب لعنفك بالانحناء والارتداد وانكسار التوازن، تشعر أنك تصارع مخلوقاً ذا لحم وكتلة، لا متغيراً رقمياً يمشي على قدمين.
+### 5. In production
+Give the Godot 4 camera a look-ahead offset of `120–180 px` in the running direction, so the player sees each obstacle at least one full second early. Drive the pursuer along a `PathFollow2D` with an elastic speed: `clamp(base_speed + (dist_to_player - target_gap) * k, min_s, max_s)`.
 
-### 2. التنفيذ العملي
-- **تصنيف الأعداء إلى 3 طبقات توازن (Poise Tiers):**
-  1. **خفيف (Low Poise):** ينقطع هجومه ويرتدّ `30–60 px` مع كل ضربة سلاح، ما يكافئ اللعب العدواني السريع.
-  2. **متوسط/مدرّع (Threshold Poise):** يملك مقياس توازن خفياً أو مرئياً (مثلاً يتحمل `3–4` ضربات أو ضربة ثقيلة واحدة قبل أن ينكسر توازنه ويترنّح لـ `0.8–1.2s`).
-  3. **ثقيل/زعيم (Hyper-Armor Windows):** يمتلك صلابة أثناء هجماته الكبرى، لكن تجميع ضربات متواصلة أو صدّ متتالي يملأ عدّاد كسر التوازن (*Stagger Threshold*) فيسقط على ركبتيه مفتوحاً لـ `2.0s` أمام ضربة قاضية أو شفاء سريع.
-- **حركة ارتداد جسدية صريحة حتى بدون كسر توازن (Micro-Flinch):** حتى عندما يكون للزعيم صلابة (*Hyper-Armor*) ولا ينقطع هجومه، أضف اهتزازاً موضعياً لجسمه (*Sprite Jiggle* بـ `3–5 px` لـ `80 ms`) ووميضاً وإمالة خفيفة (*Squash/Stretch*) ورشّة جزيئات دم أو شرار في اتجاه الضربة، لتظل الضربة مقروءة حسياً.
-- **مؤشر كسر التوازن الصوتي والبصري:** حين ينكسر درع العدو أو توازنه، أطلق صوت تهشّم واضح (*Shield Shatter*)، قفزة جسد للخلف، وهالة دوّار أو انحناء مميز يفرّقه عن وضعية القتال العادية في لمحة عين.
+### 6. Limits
+A chase at the end of every chapter becomes a template. Use it at `2–3` turning points in the whole game. Avoid leaps of faith and sudden camera angle changes during a fast run.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** كل الأعداء يملكون نفس السلوك: يتحركون نحوك ببطء ويضربون دون أي رد فعل جسدي للضربات سوى شريط أحمر ينقص فوق رؤوسهم، حتى يختفوا فجأة عند الصفر.
-- **حيّ ✅ (ذائقة بشرية):** ضربتك الأولى للعدو السريع تدفعه للخلف وتقطع تلويحته، بينما الحارس المدرّع يصمد للضربة الأولى بشرار معدني ثم تنهار ركبته عند الضربة الثقيلة الثالثة بصوت تحطّم درع يفتح لك ثغرة إعدام خاطفة.
+### 7. Taste test
+> **Ask:** Can a capable player read the route on the first or second try without dying to an off-screen trap or an unclear fork?
+>
+> **Reject if:** players die at the same spot because they cannot see where to jump next, or must replay 90 seconds of easy running before the one hard obstacle.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dead Cells:** تبرع اللعبة في لغة *Breach* (مقياس كسر التوازن المخفي) والارتداد الملموس؛ فالضربات الثقيلة والركلات تقطع هجمات الأعداء وتصعقهم وتلصقهم بالجدران، بينما الأعداء ذوو الدروع يفرضون احترام صلابتهم حتى ينكسر توازنهم. وهو قتال يصفه ملخص المحاضرة بأنه محور اللعبة الأول ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
-- **Hollow Knight:** يرتدّ كل عدو خفيف للخلف مسافة مدروسة مع كل ضربة مسمار (وتنحني معه ضربة البطل للخلف أيضاً)، بينما يدخل الزعماء بعد سلسلة ضربات متواصلة في حالة ترنّح واضحة (*Boss Stagger*) ينحنون فيها بصوت أنين قصير، مما يمنح اللاعب نافذة ذهبية إما لتنفيذ *Focus* والشفاء أو توجيه تعويذة قاضية وفق [The Hypnotizing Simplicity of Hollow Knight's Combat](https://medium.com/@roryhoeschen/the-hypnotizing-simplicity-of-hollow-knights-combat-a60f820fd433).
+## 24. Unlock options between runs, not raw power
 
-### 5. تطبيقها في الإنتاج
-أضف إلى مكوّن `HealthComponent` في Godot 4 متغيرين بسيطين: `poise_max: float` و`poise_current: float` (يتجدد ببطء بعد `3s` بلا إصابة)، وأضف لكل هجمة سلاح قيمة `poise_damage` مستقلة عن `hp_damage` (بحيث تملك المطرقة أو الصدّ ضرر توازن مضاعفاً). اربط وصول `poise_current <= 0` بإشارة `staggered` تدخل آلة حالة العدو في `StaggerState` وتعطّل مؤقتاً ضرر التلامس وتفتح مضاعف ضرر `1.25x` للضربة التالية.
+**Use when:** you are designing permanent upgrades between runs and want to avoid empty grinding.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا سمحت لكل سلاح سريع بكسر توازن الزعماء والأعداء الكبار في كل ضربة (*Stunlock Loop*)، فسيلتصق اللاعب بالعدو ويضغط زر الهجوم حتى يموت الخصم دون أن ينفذ هجمة واحدة. امنح الأعداء مناعة ترنّح مؤقتة (*Stagger Immunity* لـ `2–4s`) بعد تعافيهم من الترنّح حتى يستعيدوا إيقاع المعركة بشرف.
+### 1. Human core
+Making a player lose 20 runs to buy +5% attack and +10% health, until the boss becomes mathematically beatable, insults their skill. Spend the permanent currency on new weapons, movement abilities, alternate routes and boon rerolls instead. Each run then has more choices, and a skilled player could still win early.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند توجيه ضربة قوية لعدو متوسط أو إنهاء سلسلة ضد زعيم، هل يغيّر جسد الخصم وضعيته أو موقعه بشكل ملموس يكافئ اللاعب بمساحة أو نافذة أمان؟
-> **شرط الرفض:** يكمل كل الأعداء والزعماء حركاتهم كأنهم لا يشعرون بأي ضربة حتى لحظة اختفائهم عند `0 HP`، أو يُحبس الزعيم في ترنّح لا نهائي يفقده هيبته.
+### 2. In practice
+- **Split permanent unlocks 80/20:** `80%` widen the game (weapons, tools, trading and recycling, shortcuts, weapon aspects). At most `20%` add vertical power, with a low cap, such as one revive or one extra flask.
+- **Fresh-file test:** tune bosses so an expert can finish the first run on a new save with no permanent upgrades. That shows the game measures skill.
+- **Pay for defeat:** even an 8-minute loss should unlock an option, improve the hub visibly or advance a story thread. The player should think "let me try that new weapon," never "I still need 400 crystals."
+- **Let players curate the loot pool:** as unlocks grow, provide limited locks, bans or rerolls, so new content does not dilute the chance of a favorite build.
 
----
+### 3. Dead vs alive
+- **Dead:** a permanent tree of 40 boxes like "+3% critical damage (Level 1/10)" and "+5 max health (Level 1/10)," in front of a first boss with `10,000 HP` that nobody can kill before 12 hours of grinding.
+- **Alive:** you lose, go home and unlock a bow whose arrows bounce between walls. The hub shop now recycles boons, and tubes at the start of each run offer a random weapon.
 
-## 23. مطاردات الهروب كذروة حركية تفاعلية بديلة (Escape Sequences as Kinetic Platforming Climaxes)
+### 4. In real games
+- Most permanent progress in *Dead Cells* goes through *Cells*, which unlock weapon and skill blueprints, *Mutations* and conveniences such as recycling tubes and shop changes. Vertical growth is limited to the first few healing flasks. The talk summary says cells are spent at the *Collector*, following the principle that every run should count ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
+- In *Hades*, each talent in the *Mirror of Night* flips between two sides that change how you play, alongside weapon aspects, the house contractor's projects and character scenes. [How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death) reports that the team wanted death to push you to explore more, instead of quitting angry.
 
-### 1. الجوهر البشري
-ليس كل فصل في لعبة استكشاف وميترويدفينيا يجب أن يُختم بمعركة زعيم تقليدية داخل غرفة مغلقة؛ فالتكرار يقتل الدهشة. أحياناً، يكون أشدّ المشاهد القابضة للأنفاس هو **مطاردة هروب مستعرة** يلاحقك فيها طوفان ماء، انهيار رمال، أو وحش عملاق يمزّق التضاريس خلفك بينما تقفز وتندفع وتتعلق بالخطّاف دون توقف. في هذه الدقيقتين، تتحول كل مهارة حركية تعلّمتها إلى سيمفونية بقاء خاطفة، ويتسارع نبضك مع الموسيقى الأوركسترالية المتصاعدة فتعيش لحظة سينمائية لا تستطيع أي معركة استنزاف تقليدية محاكاتها.
+### 5. In production
+In `MetaSaveData`, separate `unlocked_content_ids` (weapons, rooms, mechanics) from `base_stat_caps`, with a strict cap of `25–30%` total difference between a new file and a complete one. Test boss balance twice: on an empty save, to prove skill can win, and on a full one, to prove progress has not killed the challenge.
 
-### 2. التنفيذ العملي
-- **تصميم المسار بقراءة بصرية عند السرعة القصوى (Sightline-First Flow):** أثناء الهروب، لا يملك اللاعب وقتاً للتفكير في التفرّعات؛ يجب أن يكون المسار الصحيح مقروءاً تلقائياً بفضل خطوط الضوء والأجسام المتوهجة وزاوية انحدار التضاريس، مع عدم وضع أي مفترق مسدود (*Dead End*) أبداً.
-- **مطاردة مطاطية ذكية (Subtle Rubber-Banding):** اضبط سرعة الخطر الملاحق ليبقى دائماً قريباً من حافة الشاشة (`1.5–2.5s` خلف البطل)؛ إذا أخطأ اللاعب قليلاً لا يموت فوراً من خطأ مجهري واحد بل يشعر بأنفاس الخطر على عنقه، وإذا أتقن المسار لا يبتعد الخطر فيختفي التوتر.
-- **التقسيم إلى 3 مقاطع متصاعدة بنقاط حفظ رحيمة:** لا تجعل مطاردة مدتها دقيقتان تعيد اللاعب إلى بدايتها من خطأ عند الثانية `115`؛ قسّمها إلى `2–3` مقاطع طبيعية (`30–45s` لكل مقطع) تفصلها نقاط تحول واضحة (مثل كسر جدار مائي أو قفزة بوابة) تعمل كنقاط استئناف فورية صامتة.
-- **دمج القدرة الجديدة في كل 5 ثوانٍ:** ابنِ المطاردة كاحتفال عضلي بالقدرة التي فتحها اللاعب للتو في هذا المعبد (فوانيس *Bash* متتابعة، جدران قابلة للحفر، حلقات خطّاف متتالية) حتى تترسّخ في ذاكرته العضلية للأبد.
+### 6. Limits
+With no tangible help at all, less skilled players may stay stuck at the first boss and abandon the story. Add a few measured cushions, such as one limited revive or a small capped boost.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** جدار حمم يلاحقك بسرعة عشوائية في ممر ضيق مظلم مليء بقفزات عمياء خارج مجال الكاميرا ومفترقات خاطئة، وإذا لمست شوكة في الثانية الأخيرة يعيدك 3 دقائق للوراء بلا نقطة حفظ.
-- **حيّ ✅ (ذائقة بشرية):** ينهار المعبد الرملي خلفك وموسيقى الوتر ترتفع بضراوة؛ تنغمس في الرمل، تقفز منه كسمكة عبر فجوة مشتعلة، ترتدّ فوق حجر متساقط، وتقتحم ضوء الشمس عند المخرج بفارق نصف ثانية عن الانهيار.
+### 7. Taste test
+> **Ask:** Can an expert finish a run on a new save without permanent damage upgrades, and do most unlocks add actions and tools instead of numbers?
+>
+> **Reject if:** more than 50% of the permanent tree is percentages (`+5%`), or the second boss is mathematically impossible before 10 hours of collecting currency.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Ori and the Will of the Wisps:** جعلت *Moon Studios* مطاردات الهروب (مثل الهروب من دودة الرمل في *Windswept Wastes* وطوفان المياه) معادلاً عاطفياً وميكانيكياً لمعارك الزعماء، حيث تتشابك قدرات *Burrow* و*Grapple* و*Bash* مع الكاميرا المتحركة والموسيقى في ذروة حركية خاطفة. ويقول *Mahler* إن الحركة على المنصات من ركائز *Ori* الأساسية وقد أنفقوا عليها صقلاً متكرراً هائلاً ([Designing the Gorgeous Metroidvania Ori and the Will of the Wisps](https://www.gamedeveloper.com/design/q-a-designing-the-gorgeous-metroidvania-i-ori-and-the-will-of-the-wisps-i-)).
-- **Celeste:** توظّف مطاردات الظلّ (*Badeline Chase*) والغرف المتساقطة في الفصول المتقدمة فلسفة قراءة المسار الفوري والتصعيد المتواصل وإعادة المحاولة الصفرية، فتجعل الهروب نفسه تعبيراً نفسياً عن الصراع مع الذعر. وهو من صور غزل القصة داخل عالم المراحل الذي تتناوله محاضرة [Video: The Level Design of Celeste](https://www.gamedeveloper.com/design/video-the-level-design-of-i-celeste-i-).
+## 25. Let players throw what the room contains
 
-### 5. تطبيقها في الإنتاج
-أتح للكاميرا في Godot 4 إزاحة أمامية (*Look-Ahead Offset* بمقدار `120–180 px` في اتجاه الركض) طوال المطاردة كي يرى اللاعب العقبة القادمة قبل وصوله إليها بثانية كاملة على الأقل. تحكّم بسرعة المطارِد عبر `PathFollow2D` بدالة سرعة مرنة (`clamp(base_speed + (dist_to_player - target_gap) * k, min_s, max_s)`) تضمن توتراً سينمائياً دائماً دون ظلم حسابي.
+**Use when:** you want objects in the room to create fast, improvised kills.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تكررت مطاردة الهروب في نهاية كل فصل بلا استثناء، ستفقد سحر المفاجأة وتتحول إلى قالب محفوظ؛ استخدمها في `2–3` لحظات مفصلية فقط في اللعبة كلها. وتجنّب تماماً القفزات العمياء (*Leap of Faith*) أو التغييرات المفاجئة في زاوية الكاميرا أثناء الركض السريع.
+### 1. Human core
+Players look at a table and see a weapon: a broken bottle, a dropped knife, a vase to throw in a guard's face before he pulls the trigger. When one button makes that work, they fight like Jackie Chan or John Wick, and afterward they tell someone how they finished a sniper with a figurine from the shelf.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب متمكن قراءة المسار الصحيح أثناء الهروب من المحاولة الأولى أو الثانية دون أن يموت بسبب فخ أعمى خارج الشاشة أو مفترق غامض؟
-> **شرط الرفض:** يموت اللاعبون في نفس النقطة لأنهم لا يرون أين يجب أن يقفزوا تالياً قبل أن يبتلعهم الخطر، أو يُجبرون على إعادة 90 ثانية كاملة من مسار سهل قبل العقبة الصعبة الوحيدة.
+### 2. In practice
+- **One button to pick up and hurl:** use a generous pickup circle (`48–64 px`) with no slow bending animation. Throw instantly toward the cursor or movement direction, with soft aim assist of `±12°` toward the nearest enemy in the path.
+- **Make the effect worth it:** a throw kills instantly (knives, bombs and sharp glass in one-hit games), or reliably stuns and breaks armor (bottles and lamps that open an execution and interrupt a sniper's aim).
+- **Use 3 clear classes:** cutting (kills at range, breaks glass), stunning (disarms the enemy and makes noise that lures guards), and explosive or burning (ignites oil, or blasts a group behind a closed door).
+- **Mark what can be used:** a subtle rim highlight or a small dot when the hero is near, so props stand apart from background.
 
----
+### 3. Dead vs alive
+- **Dead:** crates, lamps and dropped weapons everywhere, all painted background. Or one throwable that deals `5` damage and takes a full second to pick up, so the player dies bending down.
+- **Alive:** you kick the door into the first guard, catch his cleaver in the air and send it through the glass at the machine gunner next door. Then you grab the Molotov from the table and seal the stairs behind you.
 
-## 24. تقدم دائم يوسّع التنوّع التكتيكي لا طحن القوة (Playstyle-Expanding Meta-Progression over Power Creep)
+### 4. In real games
+- *Katana ZERO* fills rooms with busts, cleavers, smoke bombs and Molotovs that can be thrown across the room in half a second to break guard patterns. *Stander* took the structure of his game from *Hotline Miami* ([Katana ZERO Developer Justin Stander Interview](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)), and [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e) discusses its violence.
+- *Hotline Miami* set the standard: throw an empty gun at a charging enemy, he goes down and drops his weapon, you pick it up and continue the chain.
 
-### 1. الجوهر البشري
-الفرق الأخلاقي والفني بين روقلايت عظيم ولعبة مجانية رخيصة هو **ماذا تفعل العملة الدائمة التي تجمعها بين الجولات**. حين تجبر اللعبة اللاعب على خسارة 20 جولة فقط ليرفع «الهجوم +5%» و«الصحة +10%» حتى يصبح قادراً حسابياً على هزيمة الزعيم، فإنك تهين مهارته وتستبدل الإتقان بطحن مملّ (*Treadmill Grind*). أما حين تفتح العملة الدائمة **أسلحة جديدة، قدرات حركة، مسارات بديلة، إعادة سحب للبركات، وتغييرات في العالم**، فكل جولة تصبح أثرى خياراتاً دون أن تحرم اللاعب الماهر من الفوز بمهارته منذ محاولاته الأولى.
+### 5. In production
+Build one base scene, `ThrowableProp.tscn` (a `RigidBody2D` or light `Area2D`), with a `PropSpec` resource (`damage`, `stuns`, `breaks_glass`, `noise_radius`, `explosion_scene`) and an `InteractHighlight` component. Keep a single `held_prop` slot in `Player`, with no inventory UI. Picking up a new object replaces the old one in one frame.
 
-### 2. التنفيذ العملي
-- **قاعدة الـ 80/20 في الترقيات الدائمة:** خصّص `80%` من الفتوحات الدائمة لتوسيع "عرض اللعبة" (*Horizontal Progression*: أسلحة جديدة، أدوات مساعدة، قدرات تجارة وإعادة تدوير، اختصارات بيئية، جوانب أسلحة جديدة)، واقتصر على `20%` كحد أقصى للترقيات الرأسية المحدودة السقف (مثل شحنة إحياء واحدة أو قنينة شفاء إضافية لا تتضخم للأبد).
-- **قابليّة الفوز بملف حفظ جديد (Fresh-File Winnability Test):** صمّم أرقام الزعماء بحيث يستطيع لاعب خبير أن ينهي الجولة الأولى بملف حفظ جديد بلا أي ترقيات دائمة؛ هذا يثبت رياضياً أن لعبتك تقيس المهارة وليست بوابة طحن إحصائية.
-- **مكافأة الهزيمة بتحول ملموس قبل الجولة التالية:** تأكد أن اللاعب يخرج من كل محاولة خاسرة — حتى لو استمرت 8 دقائق — بما يكفي لفتح خيار جديد أو تطوير ملموس في المقر أو دفع خيط قصصي، كي يبدأ الجولة القادمة بفضول «دعني أجرّب هذا السلاح الجديد!» لا بضجر «لا زلت أحتاج 400 بلورة أخرى».
-- **إتاحة التحكم في بركة الغنائم (Pool Curation):** عند توسّع عدد الأسلحة والمخططات المفتوحة، امنح اللاعب أداة إقفال/حظر محدودة أو إعادة سحب (*Reroll*) حتى لا يؤدي فتح المزيد من المحتوى إلى تخفيف فرصة ظهور بنائه المفضل (*Dilution Penalty*).
+### 6. Limits
+If every table offers safe ranged kills, players stop using their main close weapon and the fight cools down. Place only `1–3` objects per room, each to solve a specific problem such as a distant sniper or a tight group.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شجرة مهارات دائمة تحتوي على 40 مربعاً كلها من نوع: «+3% ضرر حرج (المستوى 1/10)»، «+5 صحة قصوى (المستوى 1/10)»، وزعيم أول يملك `10,000 HP` يستحيل قتله قبل 12 ساعة من الطحن المتكرر.
-- **حيّ ✅ (ذائقة بشرية):** تعود من جولة خاسرة فتفتح مخطط قوس يرتدّ بين الجدران، وترقّي متجر المقر ليعرض لك «إعادة تدوير البركات» ويضيف أنابيب اختيار سلاح عشوائي في بداية الجولة، فتدخل المحاولة التالية بحماسة مجرّب جديد.
+### 7. Taste test
+> **Ask:** Do testers grab and throw objects by reflex in fast combat because it solves real situations?
+>
+> **Reject if:** players ignore throwables because pickup is slow or the effect is weaker than a normal sword hit, or they confuse them with background decoration.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dead Cells:** الغالبية الساحقة من تقدمها الدائم عبر الخلايا (*Cells*) تفتح مخططات أسلحة ومهارات وطفرات (*Mutations*) وأدوات جودة حياة (كأنابيب إعادة التدوير وتعديل المتاجر) تغيّر نكهة الجولات، مع قفل التقدم العمودي على قنينات الشفاء القليلة الأولى. ويذكر ملخص المحاضرة أن الخلايا عملة تُصرف عند *Collector* فيتقدم اللاعب عبر الجولات، تحقيقاً لمبدأ أن تُحتسب كل جولة ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
-- **Hades:** حتى مرآة الليل (*Mirror of Night*) تقدّم خيارات مزدوجة تكتيكية (قلب كل مهارة بين وجهين يغيّران أسلوب اللعب)، وتكملها جوانب الأسلحة ومشاريع مقاول البيت وتفاعلات الشخصيات بحيث تبدو كل عودة توسعة لعالمك وقصتك لا طحناً حسابياً. وينقل تقرير [How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death) أن الفريق أراد للموت أن يدفعك إلى استكشاف المزيد لا إلى ترك اللعبة غاضباً.
+## 26. Demand a different answer to unblockable attacks
 
-### 5. تطبيقها في الإنتاج
-افصل في ملف الحفظ (`MetaSaveData`) بين `unlocked_content_ids` (الأسلحة والغرف والميكانيكيات الجديدة) و`base_stat_caps` (ضع عليها سقفاً صارماً وقصيراً لا يتعدى `25–30%` فرقاً كلياً بين البداية والاكتمال). اختبر توازن الزعماء داخلياً مرتين: مرة بملف حفظ فارغ تماماً (للتأكد من إمكانية الفوز بالمهارة)، ومرة بملف مفتوح بالكامل (للتأكد من أن التقدم لا يقتل التحدي).
+**Use when:** parrying or rolling has become automatic and you want attacks that need another response.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا لم يوجد أي تحسن ملموس يساعد اللاعبين الأقل مهارة عبر الجولات، قد يعلق بعضهم عند الزعيم الأول للأبد ويهجروا القصة؛ لذا يظل الجمع بين التوسع التكتيكي وقليل من «وسائد الأمان» المدروسة (مثل إحياء واحد محدود أو زيادة طفيفة مقفولة السقف) هو التوازن الإنساني الأمثل.
+### 1. Human core
+Even a great parry goes stale when it answers everything, because the thumb presses it without the player looking. Then a sweep comes that must be jumped, or a crimson strike that must be dashed through, and they have to look again.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب محترف إنهاء جولتك بملف حفظ جديد دون شراء ترقيات ضرر دائمة، وهل تفتح معظم الترقيات الدائمة أفعالاً وأدوات جديدة بدل أرقام خام؟
-> **شرط الرفض:** أكثر من 50% من شجرة التقدم الدائم عبارة عن نسب مئوية رقمية (`+5%`)، أو يتعذر قتل الزعيم الثاني حسابياً قبل 10 ساعات من تجميع العملة.
+### 2. In practice
+- **Code the attack in several channels:** never rely on color alone, because of color blindness and speed. Combine a danger color (fiery crimson or burning gold), a clear shape (a star spark or widening ring) and a unique alarm tone far from the normal wind-up sound.
+- **Add `150–250 ms` of anticipation over normal attacks:** the player needs that time to stop the habitual press and choose the other action.
+- **Pay more for the right counter:** it should do more than save the hero. Let it break balance heavily, recharge abilities or attach a charge to the enemy, so the boss's most dangerous attack becomes the one players wait for.
+- **Stop at 2 to 3 counter verbs:** the normal parry, a kick or bounce jump (for ground sweeps or aerial crimson attacks), and a dash or charged heavy parry. Six color-coded answers make a memory test.
 
----
+### 3. Dead vs alive
+- **Dead:** the unblockable attack has the same motion, color and sound as the normal one, plus a faint glow. The player parries by instinct, dies and never learns why.
+- **Alive:** you parry two strikes with a white metallic ring. The boss's blade flares crimson with a low alarm. You stop your thumb in time, jump, and kick off his head. His armor cracks and your charges fill.
 
-## 25. الارتجال القتالي بالأدوات المرميّة وموجودات الغرفة (Improvised Throwables & Room-Object Lethality)
+### 4. In real games
+- *Nine Sols* parries normal attacks and asks for other tools against *Crimson Attacks*. The aerial *Tai-Chi Kick* works when the enemy's body glows green, and earns a *Qi* charge for the *Talisman*. Later the *Unbounded Counter* blocks nearly all of them, with a charge and its own release timing. [Nine Sols Review: A No-Compromise Action-Platformer](https://indiegamesdevel.com/nine-sols-review-a-no-compromise-action-platformer-of-art-and-discipline/) stresses visual and audio clarity in this kind of combat. [Nine Sols: Precision, Purpose, and Player Trust](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690) sees the bet as the player's confidence that they can learn.
+- *Hollow Knight* fights such as *Nightmare King Grimm* and *Radiance* force quick switches between the pogo and *Shade Cloak*, which passes through deadly pillars.
 
-### 1. الجوهر البشري
-عندما تتصرف كل الأشياء داخل الغرفة كخلفيات مرسومة جامدة، يموت جزء كبير من خيال الأكشن الفوضوي. أما حين يسمح لك زر واحد بالتقاط زجاجة مكسورة، سكين ساقط، مصباح متفجر، أو مزهرية على طاولة وقذفها في وجه حارس مسلّح قبل أن يضغط الزناد، يشتعل داخل اللاعب **حسّ جاكي شان وجون ويك المرتجِل**. الارتجال بموجودات الغرفة يحوّل كل متر مربع من الديكور إلى فرصة عبقرية غير مخطط لها، ويصنع قصصاً خاطفة يضحك منها اللاعب وهو يقول: «هل رأيت كيف أنهيت ذلك القناص بتمثال صغير من على الرف؟».
+### 5. In production
+Add `enum AttackPolarity { NORMAL, UNBLOCKABLE_SWEEP, UNBLOCKABLE_HEAVY }` to enemy attacks in Godot 4 and link each value to its own telegraph scene (such as `TelegraphNormal.tscn` and `TelegraphCrimson.tscn`) with its own tone and shape. Test with a grayscale filter: symbol, motion and sound must still separate the attacks.
 
-### 2. التنفيذ العملي
-- **التقاط ورمي فوري بلا احتكاك (One-Button Pick & Hurl):** اجعل التقاط الغرض يتم بضغطة زر واحدة ضمن دائرة التقاط سخية (`48–64 px`) دون أي أنيميشن انحناء بطيء، والرمي فورياً نحو مؤشر التصويب أو اتجاه الحركة مع تصحيح زاوية ذكي (`±12°` *Soft Aim-Assist* نحو أقرب عدو في المسار).
-- **أثر قتالي فوري يستحق التغيير (High-Impact Payoff):** الغرض المرمي يجب أن يغيّر توازن الغرفة في لحظة — إما **قتل فوري** (كالسكاكين والقنابل والزجاج الحاد في ألعاب الضربة الواحدة) أو **صعق وكسر درع مؤكد** (كالزجاجات والمصابيح التي تفتح ثغرة إعدام وتقطع تصويب القناصين).
-- **تفاعل متعدد الخواص مع العالم:** صمّم 3 فئات واضحة من الأدوات القابلة للرمي: **خاطفة قاطعة** (تقتل عن بُعد وتكسر الزجاج)، **مُربِكة/مُصعِقة** (تُسقط سلاح العدو وتحدث ضجيجاً يستدرج الحراس)، و**متفجرة/حارقة** (تشعل برك الزيت أو تنسف مجموعة أعداء خلف باب مغلق).
-- **تألق بصري هادئ يميّز التفاعلي عن الديكور:** امنح كل غرض قابل للالتقاط حافة إضاءة خفيفة (*Subtle Rim Highlight*) أو أيقونة نقطة صغيرة عند الاقتراب، حتى تعرف العين بلمحة ما الذي يُلتقط وما هو مجرد خلفية.
+### 6. Limits
+An unblockable attack with `< 300 ms` of anticipation in the middle of a fast chain is an unfair trap, because nobody can change their decision in time. Do not introduce a new counter in a decisive boss fight. Teach it on a simple enemy in a safe room, then test it on the boss.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة مليئة بالصناديق والمصابيح والأسلحة الملقاة على الأرض، لكنها كلها صور خلفية صمّاء لا تتفاعل مع البطل، أو يوجد غرض قابل للرمي يسبب `5` نقاط ضرر تافهة ويحتاج ثانية كاملة لالتقاطه فيموت اللاعب وهو ينحني.
-- **حيّ ✅ (ذائقة بشرية):** تركل الباب فيسقط الحارس الأول، تلتقط ساطوره الطائر في الهواء بضغطة خاطفة وتقذفه عبر الزجاج نحو رامي الرشاش في الغرفة المجاورة، ثم تلتقط قنينة مولوتوف من الطاولة لتسدّ بها الدرج خلفك.
+### 7. Taste test
+> **Ask:** Does your combat make the player switch deliberately between at least two defensive actions, in response to clear sounds and visuals?
+>
+> **Reject if:** players die asking why their shield did not stop that hit, or one defensive button cancels 100% of the attacks in the game.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Katana ZERO:** تمتلئ غرفها بمقتنيات قاتلة مرتجلة — تماثيل برونزية، ساطور، قنابل دخان ومولوتوف، ومفاتيح ليزر — يمكن التقاطها ورميها عبر الغرفة في نصف ثانية لكسر أنماط الحراس وصناعة حلول خاطفة مبتكرة، وهو عنف مباشر يذكّر بأن *Stander* استلهم بنية لعبته من *Hotline Miami* ([Katana ZERO Developer Justin Stander Interview](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview))، ويتناوله مقال [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e).
-- **Hotline Miami:** أسّست المعيار الذهبي لهذه اللذة؛ فرمْي سلاح فارغ الرصاص في وجه عدو مسرع ليترنّح ويسقط سلاحه ثم التقاط سلاحه وإكمال السلسلة حوّل الفوضى إلى رقصة ارتجال دموية متواصلة (مرجع أساسي موثّق في ملف المعايير).
+## 27. Shuffle handmade rooms instead of generating tiles
 
-### 5. تطبيقها في الإنتاج
-أنشئ مشهداً قاعدياً واحداً `ThrowableProp.tscn` (`RigidBody2D` أو `Area2D` خفيف) يحمل موارد البيانات `PropSpec` (`damage`, `stuns`, `breaks_glass`, `noise_radius`, `explosion_scene`) ومكوّن `InteractHighlight`. احتفظ في `Player` بخانة `held_prop` واحدة بسيطة — بدون قائمة حقيبة (*Inventory UI*) إطلاقاً! التقاط غرض جديد يستبدل القديم تلقائياً في إطار واحد للحفاظ على سرعة الأكشن.
+**Use when:** you are designing a roguelite level generator that needs both variety and well-built rooms.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت الأغراض المرميّة وفيرة لدرجة تملأ كل طاولة وتقتل كل الأعداء عن بُعد بأمان تام، سيتوقف اللاعب عن استخدام سلاحه الأساسي القريب وتبرد حرارة القتال. قصر وجودها على `1–3` أغراض موضوعة بذكاء استراتيجي داخل الغرفة لحل عقدة محددة (كقناص بعيد أو مجموعة متجمعة).
+### 1. Human core
+Rooms built tile by tile by an algorithm end up as empty corridors, and players soon recognize the pattern. A fixed map kills the reason to start another run. The answer in between: people build and test each arena by hand, and the generator controls order, links, waves and rewards under strict pacing rules.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يلتقط المختبِرون موجودات الغرفة ويرمونها تلقائياً وسط القتال السريع لأنها تحل مواقف حقيقية بأناقة وسرعة؟
-> **شرط الرفض:** يتجاهل اللاعبون الأدوات المرميّة تماماً لأن التقاطها بطيء أو تأثيرها أضعف من ضربة سيف عادية، أو يخلطون بينها وبين ديكور الخلفية الصامت.
+### 2. In practice
+- **Handmade rooms on a generated graph:** build `15–25` rooms per biome in defined types (small combat, wide arena, vertical, breather, event or treasure). Lay them out by fixed rules, for example: start, 3 combat, shop or challenge, 3 combat, pre-boss, boss.
+- **Vary the inside:** put `2–3` sockets in each room: a trap or a pillar, enemy set `A` or `B`, a secret door that opens in `30%` of runs.
+- **Guard against bad output:** draw from a shuffle bag so no room repeats in two consecutive runs, and always verify a connected path that fits the hero's jump and dash.
+- **Pin the landmarks:** story rooms and big set pieces sit at guaranteed points in the graph, so the world has a geography.
 
----
+### 3. Dead vs alive
+- **Dead:** a tunnel-digging algorithm produces long empty corridors, stairs into a blank wall, platforms spaced too easily or impossibly, and enemies scattered with no relation to the terrain.
+- **Alive:** you enter the prisons. Terrain, traps and lighting were clearly placed by a person, but the links have changed since the last run, a treasure room hides in a new place, and the guards stand in another formation.
 
-## 26. استقطاب الفعل المضاد للهجمات الخارقة وغير القابلة للصدّ (Counter-Verb Polarity for Unblockable Attacks)
+### 4. In real games
+- *Dead Cells*: *Motion Twin* combined a clear biome graph with handmade rooms full of variable slots (*Combats, Traps, Secrets*), so jumps stay fair while the castle's layout changes. The talk summary says the small team could not make content on the scale of a classic *Castlevania*, so it relied on permadeath ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
+- *Hades* builds and lights every arena by hand, while a procedural director chooses room order, doors, rewards, enemy sets and story rooms. That is the blend of storytelling and player progress praised in [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling).
 
-### 1. الجوهر البشري
-حتى أعظم ميكانيكية دفاعية في العالم (الصدّ أو التدحرج) تصبح آليةً خاملة بمرور الساعات إذا كانت الإجابة الوحيدة على كل هجمات الأعداء؛ إذ يدخل عقل اللاعب في وضع الطيار الآلي ويضغط نفس الزر تلقائياً. اللحظة التي تقحم فيها **هجمة خارقة غير قابلة للدفاع المعتاد تتطلب فعلاً مضاداً مغايراً تماماً** (قفزة ركل فوق الكنس الأرضي، اندفاع عابر خلف الهجمة القرمزية، أو صدّ مشحون بوقفة ثابتة)، يستيقظ العقل فوراً. هذا الاستقطاب بين فعلين متضادين يصنع أعلى درجات التوتر الإدراكي ويحوّل القتال إلى حوار بديهة حاد لا مجرد اختبار توقيت لزر واحد.
+### 5. In production
+In Godot 4, save each room as its own `PackedScene` with a `RoomMeta` data file (`tags`, `difficulty_weight`, `exit_directions`, `spawn_sets`) and draw from a shuffle bag. Write a small automated test that generates 200 maps in a second and fails on an isolated room, a missing breather or a difficulty above the limit.
 
-### 2. التنفيذ العملي
-- **قاعدة القناتين الحسيّتين غير القابلتين للالتباس (Dual-Channel Coding):** لا تعتمد على اللون وحده لتمييز الهجمة غير القابلة للصدّ (احتراماً لعمى الألوان وسرعة المعركة)؛ اجمع دائماً بين **لون خطر قاطع** (قرمزي ناري أو ذهبي مشتعل)، **شكل رمزي واضح** (شرارة نجمية أو هالة دائرية متسعة)، و**نغمة إنذار صوتية فريدة** تختلف جذرياً عن صوت التمهيد العادي.
-- **منح نافذة تمهيد أطول بـ `150–250 ms` عن الهجمات العادية:** لأن دماغ اللاعب يحتاج وقتاً إضافياً لتثبيط رد فعله التلقائي المعتاد واستدعاء الفعل المضاد الجديد (*Response Inhibition Time*)، يجب أن يكون تمهيد الهجمة غير القابلة للصدّ أوضح وأطول قليلاً ليكون عادلاً تماماً.
-- **مكافأة مضاعفة عند تنفيذ الفعل المضاد الصحيح:** لا تجعل القفز أو الاندفاع أو الصدّ المشحون مجرد "نجاة" — اجعله يُحدث كسر توازن ضخماً، أو يعيد شحن قدراتك، أو يلصق تلقائياً شحنة هجومية في العدو، فتتحول أخطر هجمة للزعيم إلى أكبر فرصة يترقبها اللاعب.
-- **تقييد عدد الأفعال المضادة بـ 2 إلى 3 أقصى حد:** الصدّ العادي + قفزة الركل/الارتداد (للضربات الأرضية أو القرمزية الهوائية) + الاندفاع أو الصدّ الثقيل المشحون؛ إضافة 6 أفعال مضادة مختلفة الألوان تُغرق اللاعب في اختبار ذاكرة بدل المتعة العضلية.
+### 6. Limits
+With `< 8` rooms per area and no variation in waves and traps, players know every room by heart after 3 runs. In the other direction, 100 mediocre rooms are much worse than 20 polished ones with swappable traps and waves.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** زعيم يطلق هجمة غير قابلة للصدّ تشبه تماماً هجمته العادية في الحركة واللون والصوت باستثناء توهج باهت غير ملحوظ، فيصدّها اللاعب بغريزته ويموت مذهولاً وهو لا يفهم لماذا فشل صده.
-- **حيّ ✅ (ذائقة بشرية):** تصدّ ضربتين متتاليتين برنين معدني أبيض، وفجأة تشتعل نصلة الزعيم بهالة قرمزية وصوت إنذار غليظ مميز؛ تكبح إصبع الصدّ في جزء من الثانية وتقفز بركلة ارتدادية فوق رأسه تسحق درعه وتملأ شحناتك بالكامل.
+### 7. Taste test
+> **Ask:** Does every room look as if a level designer set its jumps, obstacles and traps to the pixel, while order and threats still feel new after 15 runs?
+>
+> **Reject if:** the algorithm produces meaningless empty corridors or broken jump distances, or the player sees the same room with the same enemies twice in a row.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Nine Sols:** تقدّم اللعبة نموذجاً مدرسياً مذهلاً لاستقطاب الأفعال المضادة: الهجمات البيضاء تُصدّ بالصدّ العادي، والهجمات القرمزية (*Crimson Attacks*) إما تُقابل بالركلة الهوائية التاي-تشي (*Tai-Chi Kick*) التي تحوّل الخطر لفرصة لصق *Talisman*، أو لاحقاً بالصدّ غير المحدود (*Unbounded Counter*) الذي يتطلب شحناً وتوقيت إفلات مغايراً تماماً. وفي قتال كهذا يكون الوضوح البصري والسمعي أساساً كما تشدد مراجعة [Nine Sols Review: A No-Compromise Action-Platformer](https://medium.com/@imdadur2003rahman/nine-sols-precision-purpose-and-player-trust-0371b3e8d690)، وتكون ثقة اللاعب بقدرته على التعلّم هي الرهان كما يرى [Nine Sols: Precision, Purpose, and Player Trust](https://indiegamesdevel.com/nine-sols-review-a-no-compromise-action-platformer-of-art-and-discipline/).
-- **Hollow Knight:** تفرض الهجمات السوداء/القرمزية المتسعة أو موجات الأرض والأسقف في معارك مثل *Nightmare King Grimm* و*Radiance* تبديلاً خاطفاً بين القفز الارتدادي (*Pogo*) والاندفاع المظلم (*Shade Cloak*) الذي يمر عبر الأعمدة القاتلة، ما يمنع الركون إلى حركة دفاعية واحدة.
+## 28. Make healing a risk the player times
 
-### 5. تطبيقها في الإنتاج
-أضف `enum AttackPolarity { NORMAL, UNBLOCKABLE_SWEEP, UNBLOCKABLE_HEAVY }` داخل تعريف هجمات الأعداء في Godot 4، واربط كل قيمة بمشهد إشارة تلغراف مستقل (`TelegraphNormal.tscn`, `TelegraphCrimson.tscn` بنغمة صوتية ومؤثر هندسي مميز). اختبر الهجمات في وضع "التدرج الرمادي" (*Grayscale Filter*) لتتأكد أن التمييز بين الهجمة العادية والخارقة يظل واضحاً بالرمز والحركة والصوت حتى دون ألوان.
+**Use when:** you are setting heal time and danger so healing does not become a free button.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أطلقت هجمة خارقة سريعة جداً (`< 300 ms` تمهيد) في منتصف سلسلة سريعة بحيث يستحيل على العقل البشري تبديل قراره العضلي، ستشعر الهجمة كفخ ظالم. وتجنّب إدخال الفعل المضاد الجديد لأول مرة وسط معركة زعيم حاسمة — علّمه أولاً على عدو بسيط في غرفة آمنة ثم اختبره عند الزعيم.
+### 1. Human core
+Pausing to eat 14 apples while the boss hangs in the air turns life and death into bookkeeping. Give healing a body: a still pose, a full second, exposed. Now the player watches for the end of an attack and steals the time, and the heal itself becomes the tensest moment of the fight.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يجبر قتالك اللاعب على التبديل الواعي بين فعلين دفاعيين مختلفين على الأقل استجابةً لإشارات سمعية وبصرية واضحة لا تخطئها العين؟
-> **شرط الرفض:** يموت اللاعبون متسائلين «لماذا لم يصدّ درعي هذه الضربة؟»، أو يكفي زر دفاع واحد لإبطال 100% من هجمات اللعبة كلها.
+### 2. In practice
+- **Fit the cast to boss recovery:** set healing between `0.75s` and `1.15s`, matched to major recovery windows or staggers. It should be impossible during continuous attacks and possible for someone who reads the gap.
+- **Interrupt fairly:** a hit stops the heal at once, with part of the resource lost or no health gained. You can also let the player dash out at the last moment and give up the heal.
+- **Limit it:** `2–5` flasks refilled at save points, or a combat resource charged only by attacking.
+- **Confirm completion:** a halo wraps around the hero and closes with a bright flash and a clean tone, so nobody leaves `50 ms` early and wastes the attempt.
 
----
+### 3. Dead vs alive
+- **Dead:** an instant heal that works while running, jumping and swinging. Or a bag screen that stops time so the player can swallow 30 potions in front of the last boss.
+- **Alive:** the hero kneels to focus for a full second while the boss comes out of recovery. Light pulses, the heal lands, and the player dashes aside two frames before the axe falls.
 
-## 27. التوليد الإجرائي المُنقّح فوق غرف مصممة يدوياً (Curated Proceduralism Over Hand-Crafted Rooms)
+### 4. In real games
+- *Hollow Knight*: *Focus* holds the hero still for almost a full second and spends a third of the soul on one mask, so finding the safe gap is part of learning each boss, as [The Hypnotizing Simplicity of Hollow Knight's Combat](https://medium.com/@roryhoeschen/the-hypnotizing-simplicity-of-hollow-knights-combat-a60f820fd433) explains.
+- *Blasphemous*: with *Bile Flasks*, *The Penitent One* stops to smash the glass on his face, a measured second of weakness inside fights such as *Esdras*. [Boss Design ft. Blasphemous](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/) shows that *Esdras* recovers quickly from some attacks and leaves no follow-up, so choosing the moment is the skill.
 
-### 1. الجوهر البشري
-التوليد الإجرائي الخام (*Pure Algorithmic Noise*) الذي يبني الغرف بلاطاً تلو بلاط ينتج في النهاية ممرات فارغة صمّاء بلا روح معمارية ولا إيقاع قتالي — سرعان ما يميز دماغ اللاعب نمطها الرياضي البارد ويفقد فضوله. لكن في المقابل، الخريطة الثابتة 100% تقتل سحر إعادة الجولات في الروقلايت. السر الذي تتقنه استوديوهات القمة هو **التوليد الإجرائي المُنقّح**: كل غرفة قتالية تُصمم وتُختبر يدوياً بحب معماري كحلبة متقنة، ثم يتولى المولّد الذكي خلط ترتيبها وربطها وتبديل موجاتها ومكافآتها وقيودها ضمن قواعد إيقاع صارمة، فتحصد جودة التصميم اليدوي وتجدّد الروقلايت في وقت واحد.
+### 5. In production
+Add an explicit `HealState` that sets speed to `0`, or to a very slow walk if your game allows it, as *Nine Sols* does. Apply the `hp` gain on a set frame in the `AnimationPlayer`, at `75–85%` of the animation and never on the first frame. For every boss, test that at least one heal can be completed after two distinct major attacks.
 
-### 2. التنفيذ العملي
-- **بنية الطبقات الهجينة (Hand-Crafted Rooms + Algorithmic Graph):** صمّم مكتبة من `15–25` غرفة مصممة يدوياً لكل منطقة (*Biome*) بأنواع محددة (قتال صغير، حلبة واسعة، غرفة عمودية، غرفة تنفّس، غرفة حدث/كنز)، واجعل المولّد يبني المخطط الهيكلي للمنطقة (*Graph Grammar*) وفق قواعد ثابتة (مثلاً: غرفة بداية ← 3 قتال ← متجر/تحدٍ ← 3 قتال ← غرفة ما قبل الزعيم ← الزعيم).
-- **تنويع داخلي ذكي داخل الغرفة المصممة يدوياً (Micro-Variations):** ضع داخل كل غرفة يدوية `2–3` نقاط تبديل اختيارية (*Sockets*): إما فخ أو عمود، إما تشكيلة أعداء `A` أو `B`، وإما باب سرّي قد ينفتح في `30%` من الجولات، فتضاعف الإحساس بالجدة دون فقدان دقة الهندسة.
-- **حماية خط السير من التناقضات القاتلة (Automated Connectivity & Anti-Repeat Rules):** امنع المولّد برمجياً من تكرار نفس الغرفة خلال جولتين متتاليتين (*Deck-Shuffle Bag* بدل العشوائية الصرفة)، وتحقق دائماً من وجود مسار متصل يراعي قياس قفزة واندفاع البطل حتى لا يظهر جدار مستحيل العبور.
-- **دمج المعالم السردية الثابتة داخل الشبكة المتغيرة:** ثبّت غرف القصة والمعالم المعمارية الكبرى (*Set-Piece Landmarks*) في نقاط مضمونة من الرسم البياني، ليشعر اللاعب أن العالم يمتلك جغرافية وهوية حقيقية لا فوضى تتبعثر عشوائياً.
+### 6. Limits
+If a boss's last phase never offers a recovery window of `0.9s`, the heal button is a deadly trap and the system looks broken. Every boss needs deliberate healing gaps. A heal that takes a full `2.5s` is too slow for fast action.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** خوارزمية حفر أنفاق عشوائية تُنتج ممرات طويلة فارغة، سلالم تؤدي إلى جدار مسدود، ومنصّات متباعدة بعشوائية إما مملة أو مستحيلة، وأعداء متناثرين بلا أي علاقة بتضاريس المكان.
-- **حيّ ✅ (ذائقة بشرية):** تدخل منطقة السجون فتستقبلك غرف مرسومة بحرفة يدوية متقنة التضاريس والفخاخ والإضاءة، مترابطة بشبكة تتبدل في كل جولة مع غرف كنوز وتحديات مخفية وتغييرات في تشكيلات الأعداء تحفظ عنصر المفاجأة.
+### 7. Taste test
+> **Ask:** Must the player wait for a calm moment in the boss's rhythm to heal, and does every boss have at least two clear windows to finish safely?
+>
+> **Reject if:** players heal at any second while running, without risk, or everyone who tries to heal in front of the boss dies because no window is long enough.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dead Cells:** صمّمت *Motion Twin* نظام توليد هجين مدهشاً يجمع بين مخطط بياني واضح للمنطقة (*Biome Graph*) وغرف/قطع مصممة يدوياً ومملوءة بفتحات متغيرة (*Combats, Traps, Secrets*) لضمان أن تكون كل قفزة ومنصّة عادلة ومصقولة يدوياً بينما يتغير تخطيط القلعة كل مرة. ويذكر ملخص المحاضرة أن صغر الفريق منعه من صنع محتوى ضخم على طريقة *Castlevania* الكلاسيكية فاعتمد الموت الدائم ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
-- **Hades:** كل غرفة في العالم السفلي هي حلبة مرسومة ومضاءة وموزونة يدوياً بعناية قصوى، بينما يدير "المُخرج الإجرائي" تسلسل الغرف، واختيار الأبواب والمكافآت، وتشكيلات الأعداء، وإدخال الغرف السردية ليحفظ الإيقاع الحي في كل محاولة. وهو المزج بين السرد وتقدّم اللاعب الذي يمدحه [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling).
+## 29. Reward clean streaks without requiring them
 
-### 5. تطبيقها في الإنتاج
-في Godot 4، احفظ كل غرفة كـ `PackedScene` مستقل يحمل ملف بيانات مرافق `RoomMeta` (`tags`, `difficulty_weight`, `exit_directions`, `spawn_sets`)، واستخدم سحب الكيس العشوائي (*Shuffle Bag*) لتجنب التكرار المزعج. اكتب سكربت اختبار آلي بسيط يولّد 200 خريطة في ثانية ويتحقق من عدم وجود غرفة معزولة أو غياب غرفة تنفّس أو تجاوز حد الصعوبة المسموح.
+**Use when:** you are adding optional incentives for clean, aggressive play.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت مكتبة الغرف اليدوية صغيرة جداً (`< 8` غرف لكل منطقة دون تنويع موجات وفخاخ)، سيحفظ اللاعب كل غرفة عن ظهر قلب بعد 3 جولات ويختفي سحر الروقلايت. وعلى الجانب الآخر، تشتيت جهدك في بناء 100 غرفة متوسطة الجودة أسوأ بكثير من بناء 20 غرفة متقنة قابلة لتبديل الفخاخ والموجات.
+### 1. Human core
+A new player asks how to survive the room. One who is getting good asks how to cross it untouched. A streak counter gives that second player something to lose: at the fiftieth clean kill, a single mistake will not kill them, but it will break what they built. That tension costs the first player nothing.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تبدو كل غرفة في الجولة وكأن مصمّم مراحل بشرياً ضبط مسافات قفزها وعوائقها وفخاخها بالبكسل، بينما يظل تسلسل الجولات وتشكيلات المخاطر متجدداً بعد 15 جولة؟
-> **شرط الرفض:** يولّد الخوارزم ممرات فارغة لا معنى لها أو مسافات قفز مكسورة، أو يرى اللاعب نفس الغرفة بنفس الأعداء مرتين متتاليتين.
+### 2. In practice
+- **Hitless streak with a real prize:** a small counter in a corner tracks kills without damage. Set thresholds (for example `30` in the first area, `60` in later ones) that open an optional treasure door at the end of the area, with a better weapon and rare resources.
+- **Momentum inside the room:** two kills within `3–4` seconds give a light speed boost (`+15%` for `4s`), an automatic weapon charge, or `0.5s` off cooldowns, so the player rushes from one enemy to the next.
+- **Notice a flawless boss:** a clear visual flourish, a special weapon or outfit, and an impressed comment from characters at the hub.
+- **Break it quietly:** when a hit ends a streak of `>= 20`, play a soft glass crack and a small red flash on the counter only. No scolding.
 
----
+### 3. Dead vs alive
+- **Dead:** a score in the corner climbs to `1,450,800`. It opens nothing, changes nothing, and nobody looks at it.
+- **Alive:** you are at 57 clean kills and the door opens at 60. You slow down for a second in front of the last three guards, then take them with surgical care. In the passage, the door opens to festive music and a legendary weapon.
 
-## 28. تنظيم الشفاء كقرار تكتيكي محفوف بالمخاطرة تحت النار (Vulnerable Tactical Healing Windows)
+### 4. In real games
+- *Dead Cells* puts two optional doors in the passage between areas, a timed door for fast players and a door for 30 or 60 consecutive kills without a hit, which raises tension even in familiar areas. This matches the talk summary's point about rewarding play instead of punishing failure ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
+- *Hotline Miami* links kill chains to score, grades and aggressive music. *Katana ZERO* rewards a clean room by replaying it as security footage at real speed. *Justin Stander* acknowledges that *Hotline Miami* inspired his game's central structure ([Katana ZERO Developer Justin Stander Interview](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)).
 
-### 1. الجوهر البشري
-الشفاء الفوري الصامت بضغطة زر وسط الفوضى — أو فتح قائمة الإيقاف المؤقت لابتلاع 14 تفاحة بينما الزعيم متجمد في الهواء — يقتل الدراما في مهدها؛ لأنه يحوّل الحياة والموت إلى مسألة حسابية باردة. حين تفرض على الشفاء **زمن التزام جسدي ووقفة مكشوفة داخل إيقاع المعركة** (كالتوقف للتركيز لثانية أو شرب قنينة ببطء)، تتحول لحظة استعادة الحياة نفسها إلى أشد لحظات المعركة توتراً! يراقب اللاعب نهاية هجمة الزعيم، يسرق ثانية خطرة ليشفي نفسه، ويشعر بنشوة نجاة حقيقية حين يكتمل الشفاء قبل أن يضرب سيف الخصم مكانه بنصف ثانية.
+### 5. In production
+Add two variables to `RunStats`: `hitless_kill_streak: int`, reset by the `player_damaged` signal, and `momentum_timer: float`, refreshed to `4.0s` on each kill to drive the speed boost. Keep the reward optional. Someone who never opens a clean-kill door must still be able to finish the game and enjoy the whole story.
 
-### 2. التنفيذ العملي
-- **التزام زمني مقاس على نوافذ استعادة الزعماء (Calibrated Heal Cast Time):** اضبط زمن تنفيذ الشفاء بين `0.75s` و`1.15s` بحيث يتطابق بدقة مع نوافذ الاستعادة الكبرى أو حالة ترنّح الزعماء؛ فيكون مستحيلاً أثناء الهجوم المتصل وممكناً بذكاء حين تقرأ الفجوة الآمنة.
-- **مقاطعة عادلة بلا غش (Interruptible Commitment):** إذا ضُرب البطل أثناء تنفيذ الشفاء، ينقطع الشفاء فوراً (مع تضحية جزئية بالمورد أو عدم إتمام الشفاء)، ويمكنك منح اللاعب خيار إلغاء الشفاء يدوياً بالاندفاع في آخر لحظة لإنقاذ نفسه على حساب عدم إكمال الشفاء.
-- **سقف شحنات أو ارتباط بالمورد يمنع الاستنزاف اللانهائي:** لا تجعل الشفاء بلا حدود داخل نفس المعركة؛ إما أن تحصره في عدد قنينات محدود يُعاد ملؤه عند نقاط الحفظ (`2–5` قنينات) أو تربطه بمورد قتالي لا يُشحن إلا بالهجوم المباشر.
-- **إشارة اكتمال ملموسة للصوت والبصر:** اجعل الشفاء يتصاعد بصرياً بهالة تلتف حول جسد البطل وتنغلق عند تمام الاستعادة بومضة مشرقة ونغمة نقية، حتى لا ينهي اللاعب وقفته قبل اكتمال الشفاء بـ `50 ms` ويهدر محاولته.
+### 6. Limits
+If streak rewards are needed to keep up with the difficulty curve, you punish the players who need help most and widen the gap. Loud countdown timers across the screen turn a game of exploration and story into a cheap race.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** زر شفاء فوري يعمل أثناء الجري والقفز والضرب دون أي حركة التزام، أو شاشة حقيبة توقف الزمن وتسمح للاعب بابتلاع 30 جرعة طعام في ثانية واحدة أمام الزعيم الأخير.
-- **حيّ ✅ (ذائقة بشرية):** ينحني البطل ثابتاً لتركيز روحه أو رفع القنينة لثانية كاملة بينما ينقض الزعيم بعد ثغرة الاستعادة؛ ينجح الشفاء بنبضة نور خاطفة ويلحق البطل بالاندفاع جانباً بفارق إطارين عن سقوط الفأس.
+### 7. Taste test
+> **Ask:** Is there a tangible, optional reason for a skilled player to try a whole area or boss without being hit, with no penalty for a careful one?
+>
+> **Reject if:** the UI shows a combo or score tied to no reward or movement benefit, or new players feel they must play fast and recklessly to stay alive.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** يتطلب التركيز (*Focus*) ثبات البطل الكامل في مكانه لقرابة ثانية كاملة لاستهلاك ثلث الروح وشفاء قناع واحد، ما يجعل إيجاد «ثغرة الشفاء الآمنة» جزءاً لا يتجزأ من تعلم رقصات الزعماء كما يشرح [The Hypnotizing Simplicity of Hollow Knight's Combat](https://medium.com/@roryhoeschen/the-hypnotizing-simplicity-of-hollow-knights-combat-a60f820fd433).
-- **Blasphemous:** تفرض قنينات الصفراء (*Bile Flasks*) توقفاً درامياً لتحطيم القنينة الزجاجية على وجه *The Penitent One*، مما يخلق ثانية ضعف جسدي محسوبة داخل إيقاع الزعماء مثل *Esdras* ويحول كل شفاء إلى مخاطرة واعية. ويبيّن تحليل [Boss Design ft. Blasphemous](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/) أن *Esdras* يتعافى سريعاً من بعض هجماته فلا يترك لك متابعة، فاختيار اللحظة هو المهارة.
+## 30. Offer assist options without shame
 
-### 5. تطبيقها في الإنتاج
-ضع حالة `HealState` صريحة داخل آلة حالة البطل في Godot 4 تخفض سرعته إلى `0` (أو حركة بطيئة جداً إن كانت فلسفة لعبتك تسمح بالمشي البطيء أثناء الشرب كـ *Nine Sols*)، ولا تطبق زيادة `hp` إلا في إطار محدد داخل `AnimationPlayer` عند `75–85%` من مدة الحركة — ليس في الإطار الأول! واحرص عند تصميم كل زعيم على اختبار إمكانية إتمام شفاء واحد ناجح على الأقل بعد هجمتين مميزتين من هجماته الكبرى.
+**Use when:** you are building assist and difficulty settings.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت وتيرة زعيم ما متواصلة بلا أي نافذة استعادة تبلغ `0.9s` في طوره الأخير، يصبح زر الشفاء فخاً قاتلاً يقتل من يستخدمه ويبدو النظام مكسوراً؛ كل زعيم **يجب** أن يملك ثغرات شفاء مقصودة وموزونة. كذلك إذا استغرق الشفاء `2.5s` كاملة، سيبدو بطيئاً ومحبطاً في ألعاب الأكشن السريعة.
+### 1. Human core
+Many people will love your world and characters and still be stopped by a motor impairment, too little time or one boss. "Learn or leave" shuts them out. An easy mode with a chicken hat and a hidden ending mocks them. Keep the original difficulty fierce and honest, then hand over controls that let them reach the last chapter.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يضطر اللاعب إلى انتظار لحظة هدوء محسوبة داخل إيقاع الزعيم ليشفي نفسه، وهل يملك كل زعيم نافذتين واضحتين على الأقل تسمحان بإتمام الشفاء بسلام؟
-> **شرط الرفض:** يضغط اللاعب زر الشفاء في أي ثانية وهو يركض بلا أي مخاطرة، أو يموت كل من يحاول الشفاء أمام الزعيم لأنه لا توجد أي نافذة زمنية تكفي لإتمامه.
+### 2. In practice
+- **Granular controls instead of easy, medium, hard:** let players change exactly what they need, such as game speed (`10%–30%` slower), damage taken (`-20%` to `-80%`), a wider parry window (`+50 ms`), or optional invincibility for players with a motor impairment.
+- **Mercy that grows, by choice:** in roguelites, offer damage resistance that starts at `20%` and rises by `+2%` with each death, up to `80%`.
+- **No story penalty and no jokes:** never withhold the true ending, dialogue or core achievements, and never mark the save file. Write a sincere note in the menu that explains the designer's intent and welcomes changes to it.
+- **Include visual and haptic comfort:** separate controls for screen shake (0-100%) and flash intensity, full button remapping, and high contrast for combat signals.
 
----
+### 3. Dead vs alive
+- **Dead:** one Story mode turns every enemy into a harmless doll, then locks the ending: "Replay on Standard difficulty to see the conclusion!" An insulting icon sits next to the save name.
+- **Alive:** the *Assist Mode* menu says: "This game was designed to be hard. If the difficulty is keeping you from enjoying it, these tools are yours." You turn on the growing *God Mode* or slow time by `15%`, and lose not one line of the story.
 
-## 29. مكافأة الزخم المتواصل وسلاسل القتل النظيف (Momentum Chains & Hitless Streak Tension)
+### 4. In real games
+- *Celeste*: *Maddy Makes Games* offers a detailed *Assist Mode* (game speed, dash count, climbing stamina, invincibility) with a sincere message that respects the game's vision and the player, and keeps *Madeline*'s story open. It matters more in a game whose levels the announcement of [Video: The Level Design of Celeste](https://www.gamedeveloper.com/design/video-the-level-design-of-i-celeste-i-) describes as very hard.
+- *Hades*: *Supergiant Games*' *God Mode* gives `20%` damage resistance plus `2%` per death, so anyone can follow *Zagreus* and his family past the combat wall without losing dialogue or an ending. This fits the philosophy in [How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death).
 
-### 1. الجوهر البشري
-اللاعب العادي يسأل: «كيف أنجو من هذه الغرفة؟»؛ أما اللاعب الذي بدأ يتقن لعبتك فيسأل: «كيف أعبر هذه الغرفة كلها كعاصفة دون أن يلمسني خدش واحد؟». مكافأة الزخم المتواصل وسلاسل القتل النظيف (*Hitless Streaks & Momentum Chains*) تزرع طبقة توتر اختيارية شديدة الإدمان فوق اللعب العادي: كلما وصلتَ للعدو الثلاثين أو الخمسين بلا إصابة، أو عبرت المنطقة بسرعة خاطفة، تسارعت نبضات قلبك لأن غلطة واحدة لا تقتلك فحسب — بل **تكسر تاج الإتقان** الذي بنيته بعرَقك. إنها الجسر السحري الذي يحول اللاعبين العاديين إلى فنانين يتباهون بإعادة اللعب.
+### 5. In production
+Make one `AccessibilityConfig` resource, read in only three places: (1) a damage multiplier in `PlayerHealth.take_damage()`, (2) an optional `Engine.time_scale` multiplier, which leaves audio speed and music pitch untouched, (3) shake and flash multipliers in `CameraRig` and `HitFlash`. Every setting can be switched at any moment from the pause menu, without a new save.
 
-### 2. التنفيذ العملي
-- **عداد السلسلة النظيفة بمكافأة ملموسة (Hitless Streak Gate):** اعرض عدّاداً صغيراً أنيقاً في زاوية الشاشة يحسب القتلى المتتاليين بلا تلقي أي ضرر، واربط عتبات محددة (مثلاً `30` قتيلاً في المنطقة الأولى، `60` في المناطق المتقدمة) بفتح باب كنز اختياري في نهاية المنطقة يحمل سلاحاً أعلى جودة وموارد نادرة.
-- **مكافآت الزخم السريع داخل الغرفة (In-Combat Momentum Boosts):** اربط قتل عدوين متتاليين خلال `3–4` ثوانٍ بدفعة سرعة حركة خفيفة (`+15%` لـ `4s`)، أو شحن تلقائي للسلاح، أو تقليص تبريد المهارات بـ `0.5s`؛ فتشجع اللاعب على الاندفاع من خصم لآخر بدل التوقف والحذر الزائد.
-- **مضاعف الأداء النظيف أمام الزعماء (Flawless Boss Recognition):** إذا هزم اللاعب زعيماً دون تلقّي ضربة واحدة، كافئه ببريق بصري واضح، وسلاح أو زي أسطوري خاص، وتعليق حواري منبهر من الشخصيات في المقر؛ فالشعور بأن العالم لاحظ إتقانك المستحيل لا يُقدّر بثمن.
-- **الانهيار الصوتي البسيط عند كسر السلسلة:** عند تلقّي ضربة تكسر سلسلة عالية (`>= 20`)، أطلق صوت انكسار زجاج ناعم ووميضاً أحمر صغيراً على العدّاد فقط دون توبيخ صاخب — الصمت الصغير يكفي ليشعل رغبته في استعادتها.
+### 6. Limits
+Turning assists on without asking after two deaths can insult a skilled player and make the later win feel fake. Activation is always the player's explicit choice. Assist options are also no excuse for poor balance: the default game must be polished and fair by itself.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نظام "نقاط رقمية" عشوائي في الزاوية يصعد إلى `1,450,800` دون أن يعني أي شيء في اللعب ولا يفتح مكافأة ولا يغيّر سرعة البطل ولا ينتبه إليه أحد.
-- **حيّ ✅ (ذائقة بشرية):** أنت عند القتيل السابع والخمسين بلا خدش، وباب الكنز الموعود يفتح عند الستين؛ تبطئ نفسك لثانية أمام الحارس الأخير، تندفع بحذر جراحي وتنهي الثلاثة الباقين، فينفتح باب القتل النظيف في الممر الفاصل بموسيقى احتفالية وسلاح أسطوري.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dead Cells:** تضع اللعبة في الممر بين كل منطقتين بابَين اختياريين عبقريين: **باب التوقيت** (لمن اندفع بسرعة خاطفة) و**باب القتل النظيف** (لمن قتل 30 أو 60 عدواً متتالياً دون إصابة)، ما خلق سباقاً نفسياً اختيارياً يرفع التوتر للأعلى حتى في المناطق المألوفة. ويلتقي هذا مع ما يصفه ملخص المحاضرة من مكافأة اللعب بدل معاقبة الإخفاق ([The Secrets of Dead Cells' Smart Constraints](https://www.gamedeveloper.com/design/the-secrets-of-dead-cells-smart-constraints-unlocking-the-vault-3)).
-- **Hotline Miami وKatana ZERO:** تربط *Hotline Miami* إيقاع سلاسل القتل المتواصل بتصاعد النقاط والتقييم والموسيقى العدوانية التي تدفعك للاقتحام بلا توقف، بينما تكافئ *Katana ZERO* السلاسل النظيفة بإعادة عرض شريط كاميرا المراقبة الكامل بالسرعة الحقيقية في نهاية الغرفة فتتحول مهارتك إلى مشهد أكشن خاطف. ويقرّ *Justin Stander* بأنه استلهم البنية المركزية للعبته من *Hotline Miami* ([Katana ZERO Developer Justin Stander Interview](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)).
-
-### 5. تطبيقها في الإنتاج
-أضف إلى `RunStats` متغيرين خفيفين: `hitless_kill_streak: int` (يُصفّر فور إطلاق إشارة `player_damaged`) و`momentum_timer: float` (يتجدد إلى `4.0s` مع كل قتلة ليفعّل دفعة السرعة الخفيفة). أبقِ المكافأة اختيارية تماماً بحيث يظل إنهاء اللعبة والاستمتاع بقصتها كاملَين لمن لم يفتح باباً واحداً من أبواب القتل النظيف.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا جعلت مكافآت السلسلة النظيفة ضرورية لمواكبة منحنى صعوبة الأعداء (*Mandatory Win-More*), فستعاقب اللاعبين الذين يحتاجون الدعم أكثر من غيرهم وتزيد الفجوة بظلم. وكذلك فإن عرض مؤقتات عدّ تنازلي صاخبة تملأ الشاشة يحول لعبة استكشاف وتأمل قصصي إلى سباق توتر رخيص.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوفّر تصميمك حافزاً اختيارياً ملموساً يدفع اللاعب المتقن لمحاولة عبور منطقة كاملة أو زعيم دون إصابة، دون أن يُعاقب اللاعب العادي الذي يتقدم بحذر؟
-> **شرط الرفض:** يوجد عدّاد كومبو أو نقاط في الواجهة لا يرتبط بأي مكافأة ولا ميزة حركية، أو يشعر اللاعب الجديد أن اللعبة تجبره على اللعب السريع المتهور ليبقى على قيد الحياة.
-
----
-
-## 30. خيارات الرحمة والإتاحة المصممة بكرامة دون إذلال (Dignified Assist & Adaptive Difficulty Modes)
-
-### 1. الجوهر البشري
-في ألعاب الأكشن روقلايت والاستكشاف ذات **القصة القوية والشخصيات الحية**، يوجد جمهور واسع يقع في حب عالمك وموسيقاك وأبطالك لكنه يواجه عائقاً حركياً، أو ضيق وقت، أو جدار صعوبة قاسٍ يمنعه من رؤية الفصل الأخير. المصمّم المغرور يغلق الباب في وجههم قائلاً «تعلّم أو ارحل»، أو يضع وضعاً سهلاً يستهزئ بهم بقبعة دجاجة وحجب النهاية الحقيقية. أما المخرج الكبير ذو الذائقة الإنسانية، فيصمّم **أدوات مساعدة دقيقة ومُصانة الكرامة**: يحافظ على صعوبة اللعبة الأصلية شرسة وصادقة، ثم يسلّم اللاعب مفاتيح ضبط مخصصة تتيح له عيش الملحمة بكامل احترامه لذاته.
-
-### 2. التنفيذ العملي
-- **مقاييس ضبط دقيقة بدل مجرد "سهل/متوسط/صعب" (Granular Assist Sliders):** قدّم قائمة مساعدة شفافة تسمح للاعب بتعديل ما يحتاجه بالضبط دون هدم بقية التجربة — مثل: خفض سرعة اللعب بنسبة `10%–30%` (للإيقاع السريع)، رفع مقاومة الضرر تلقائياً أو يدوياً (`-20%` إلى `-80%`)، توسيع نافذة الصدّ بـ `+50 ms`، أو تفعيل حصانة اختيارية لمن يعاني عائقاً حركياً.
-- **الرحمة التصاعدية التلقائية (Adaptive God Mode Option):** في الروقلايت تحديداً، وفّر خياراً اختيارياً يمنح مقاومة ضرر تبدأ بـ `20%` وتزيد تلقائياً بمقدار `+2%` مع كل موت حتى سقف `80%`؛ بهذه العبقرية يظل اللاعب يشعر بلذة التحدي والتقدم في كل جولة دون أن يضطر لإيقاف الإثارة بضربة واحدة.
-- **صفر عقوبات سردية أو سخرية (Zero Shame Policy):** لا تحرم مستخدم وضع المساعدة أبداً من النهاية الحقيقية أو الحوارات أو الإنجازات الأساسية، ولا تضع علامة خزي أو نكتة ساخرة على ملف الحفظ؛ بل اكتب رسالة صادقة دافئة في القائمة تشرح نية المصمّم الأصلية وترحب بتعديلها لتناسب احتياج كل لاعب.
-- **تضمين خيارات الإتاحة البصرية والاهتزازية بالضرورة:** أضف مفاتيح منفصلة لتقليل اهتزاز الشاشة (*Screen Shake 0–100%*)، تقليل الومضات الساطعة (*Flash Intensity*)، إعادة توزيع كل الأزرار، ووضع تباين عالٍ للإشارات القتالية، لأن الإتاحة الحقيقية تبدأ من راحة العين واليد.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** وضع "قصة" واحد يحوّل كل الأعداء إلى دمى بلا ضرر، ويقفل النهاية الحقيقية برسالة جافة («أعد اللعبة على الصعوبة القياسية لرؤية الخاتمة!»)، ويزيد الطين بلة برمز مهين بجانب اسم ملف الحفظ.
-- **حيّ ✅ (ذائقة بشرية):** قائمة *Assist Mode* محترمة تشرح لك بهدوء: «صُممت اللعبة لتكون قاسية، لكن إن أصبحت الصعوبة عائقاً أمام متعتك فهذه الأدوات لك»، وتتيح لك تفعيل *God Mode* التصاعدي أو إبطاء الزمن بـ `15%` دون خسارة سطر واحد من القصة أو كرامتك كلاعب.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Celeste:** وضعت *Maddy Makes Games* المعيار الأخلاقي والتصميمي الأعلى عبر *Assist Mode* المفصّل (سرعة اللعبة، شحنات الاندفاع، قدرة التمسك، المناعة) المرفق برسالة إنسانية صادقة تحترم رؤية اللعبة ولا تسخر من اللاعب ولا تحرمه من قصة *Madeline*. وتزداد قيمته في لعبة مراحلها شديدة الصعوبة بطبيعتها كما يصفها خبر محاضرة [Video: The Level Design of Celeste](https://www.gamedeveloper.com/design/video-the-level-design-of-i-celeste-i-).
-- **Hades:** ابتكرت *Supergiant Games* خيار *God Mode* التصاعدي (`20%` مقاومة ضرر تزداد `2%` مع كل موت) ليمكّن أي لاعب يريد عيش حكاية *Zagreus* وعائلته من التغلب على الجدار القتالي تدريجياً مع بقاء نبض التوتر قائماً ودون حجب أي حوار أو نهاية كما يتسق مع فلسفة [How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death).
-
-### 5. تطبيقها في الإنتاج
-أنشئ مورداً مركزياً `AccessibilityConfig` يُقرأ في ثلاث نقاط محددة فقط لا تُضخّم الكود: (1) مضاعف ضرر متلقى داخل `PlayerHealth.take_damage()`، (2) مضاعف `Engine.time_scale` الاختياري (مع إبقاء نغمة الموسيقى سليمة عبر `AudioEffectPitchShift` إن أمكن)، (3) مضاعف شدة الاهتزاز والومضات في `CameraRig` و`HitFlash`. اجعل جميع الإعدادات قابلة للتشغيل والإطفاء في أي لحظة من قائمة الإيقاف المؤقت دون الحاجة لبدء ملف حفظ جديد.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا فعّلت خيارات المساعدة تلقائياً دون استئذان اللاعب بعد موتين متتاليين (*Patronizing Dynamic Difficulty*)، قد يشعر اللاعب المحترف بالإهانة وأن انتصاره اللاحق مُزوّر؛ اترك تفعيلها دائماً بقرار طوعي صريح وواضح من اللاعب. وبالمثل، لا تستخدم خيارات المساعدة كذريعة لإهمال موازنة الصعوبة الأساسية — التجربة الافتراضية يجب أن تظل مصقولة وعادلة بذاتها.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب يواجه صعوبة حركية أو عالقاً عند زعيم صعب أن يعدّل شدة التحدي بحرية في منتصف رحلته ويختم القصة بالكامل دون سخرية أو حرمان من المحتوى؟
-> **شرط الرفض:** تُغلق النهاية الحقيقية أمام مستخدمي خيارات المساعدة، أو يقتصر التعديل على خيارين متطرفين فقط («مستحيل» مقابل «مناعة تامة مملة»)، أو لا يوجد خيار لإطفاء اهتزاز الشاشة والومضات.
+### 7. Taste test
+> **Ask:** Can a player with a motor difficulty, or stuck on a hard boss, adjust the challenge mid-journey and finish the whole story without mockery or missing content?
+>
+> **Reject if:** the true ending is closed to assist users, the only choices are two extremes ("impossible" or "boring total immunity"), or there is no option to turn off screen shake and flashes.

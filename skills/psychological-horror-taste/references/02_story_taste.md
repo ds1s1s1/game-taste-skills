@@ -1,986 +1,1059 @@
-# ذائقة القصة والسرد (Story, Worldbuilding & Emotional Arc) — رعب نفسي وبقاء سردي
-
-> **ملاحظة تحريرية للوكيل:** ابدأ من السؤال الذي تطرحه القصة (01)، ثم اختر من 4 إلى 6 ذائقات تخدمه. تكديس الثلاثين في لعبة واحدة ينتج فوضى، وبعضها يتعارض عمداً: الرتابة (06) لا تأتي بعد كشف كبير (08) مباشرة، والنهاية الخادعة (07) تُستعمل مرة واحدة.
-> الأرقام والمدد في «التنفيذ العملي» نقاط بداية للاختبار، وليست قواعد منسوبة لأي لعبة. وفي قسم الأمثلة، ما يُنسب إلى شخص أو مقال أو دراسة مصدره الرابط المجاور، وما عدا ذلك ملاحظة من اللعب نفسه.
-> قبل اعتماد أي مشهد أجب عن سؤال الفحص بنعم أو لا وأنت تنظر إلى المخرج الفعلي. إن تحقق شرط الرفض فأعد البناء، ولا تعالجه بسطر حوار يشرح ما لم يصل.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-| :--- | :--- | :--- | :--- |
-| 01 | البدء بالسؤال الوجودي قبل الوحش | Starting With the Existential Premise Before the Monster | في أول أسبوع من المشروع، أو حين يوجد تصميم وحش جاهز ولا أحد يعرف ماذا يعني. |
-| 02 | الراوي غير الموثوق المدمج في اللعب | Playable Unreliable Narrator | عند كتابة أوصاف الأغراض والمفكرة لبطل يخفي عن نفسه شيئاً تراه الشاشة. |
-| 03 | بنية الطبقات الأربع للسرد التفاعلي | The 4-Layer Interactive Narrative Architecture | عندما تُروى القصة في مشاهد فاصلة ويحل اللاعب ألغازاً لا يعرف سببها. |
-| 04 | عالم الهروب الدفاعي قبل صدمة الحقيقة | The Defense-Mechanism Fantasy Before Trauma | عند بناء عالم لطيف أو ذكرى دافئة تنوي هدمها لاحقاً. |
-| 05 | الهبوط العمودي كاستعارة للغوص في اللاوعي | Vertical & Inward Descent as Subconscious Pacing | عند ترتيب المراحل أو الطوابق وتريد أن يحمل كل نزول خسارة محددة. |
-| 06 | توظيف الرتابة السردية كمرآة للإنكار | Weaponized Narrative Stagnation | عند تصميم روتين يومي متكرر، أو حين يقول المختبرون إن المنتصف بطيء. |
-| 07 | النهاية الخادعة التي تكسر جدار الأمان | The False Climax & Second Descent | عند التخطيط للانتقال من الفصل الثاني إلى الثالث، قرب 60–70% من اللعبة. |
-| 08 | الكشف الذي يعيد تأويل كل ما سبقه | Retroactive Reinterpretation Reveal | قبل كتابة مشهد الحقيقة، لتجهيز الأدلة ذات القراءتين في الساعة الأولى. |
-| 09 | اللولب السردي المتصاعد لا الدائرة المغلقة | The Escalating Spiral Over Flat Time Loops | عندما يعود اللاعب إلى المكان أو اليوم نفسه أكثر من مرة. |
-| 10 | الازدواج السردي بين الواقعي والسريالي | Dual-Reality Narrative Counterpoint | عند إدارة بطلين أو عالمين متوازيين، أو حين يفضّل اللاعبون أحدهما بوضوح. |
-| 11 | تعدد النهايات كتجسيد للحالة النفسية لا للخير والشر | Psychological-State Endings Over Binary Morality | عند تحديد ما الذي يحسم النهاية، وقبل برمجة أي عداد أو خيار ختامي. |
-| 12 | السرد الصامت عبر الفراغات المتعمدة | Strategic Narrative Gaps & Player Projection | عند تحديد ما لن تشرحه، أو حين تجد وثيقة تجيب عن كل شيء. |
-| 13 | الذنب البشري الصغير كبذرة لكارثة كونية | Intimate Human Guilt Fueling Cosmic Dread | عندما تكون الكارثة ضخمة ولا يشعر أحد تجاهها بشيء شخصي. |
-| 14 | الوثائق الميدانية كقصص مصغّرة لا كتل شرح | Diegetic Documents as Micro-Tragedies | قبل كتابة أي مذكرة أو تسجيل أو رسالة يلتقطها اللاعب. |
-| 15 | القصة التي تستمر في رأس اللاعب بعد التتر | Post-Credits Cognitive Aftershock | عند كتابة المشهد الأخير وإخراج أول دقيقة من أسماء الفريق. |
-| 16 | المقارنة الوحشية بين النسخة والأصل | Ontological Identity Fracture | عند استعمال استنساخ أو نقل وعي أو بطل قد لا يكون هو الأصل. |
-| 17 | سرد القواعد الكاسرة للذات في الميتا-رعب | Meta-Fictional Rule Trap | عندما تعرف الشخصيات أنها داخل قصة رعب، أو تبدأ بالمزاح عن الكليشيهات. |
-| 18 | تحويل الذاكرة الجريحة إلى أحجية مكسورة | Fragmented Memory Assembly | عند توزيع ذكريات البطل على المراحل وتحديد ترتيب ظهورها. |
-| 19 | مأساة العالم الموازية لمأساة البطل | Parallel World-Decay & Personal Trauma | عند تصميم مراحل تدهور المكان، وتريد لها أثراً على جسد البطل أو أدواته. |
-| 20 | اللاعودة الأخلاقية في قرارات بلا إجابة صحيحة | No-Win Existential Dilemmas | عند تصميم قرار كبير، أو حين يختار كل المختبرين الجهة نفسها. |
-| 21 | السرد الخالي من الكلمات عبر براءة مشوّهة | Wordless Fairy-Tale Horror Storytelling | عند بناء لعبة أو فصل بلا حوار، أو بطل طفل في عالم أكبر منه. |
-| 22 | الوعد الملعون كمحرّك تراجيدي | The Cursed Promise as Tragic Engine | عند اختيار دافع البطل، وحين يبدو الدافع الحالي مجرد مهمة. |
-| 23 | إيقاع الحزن المتناوب مع الذعر | Melancholy-Dread Emotional Oscillation | عند رسم منحنى التوتر، أو حين يتبلد المختبرون بعد نصف ساعة. |
-| 24 | فضح الرعب المؤسسي والرأسمالي تحت القناع المبهج | Corporate & Institutional Rot Beneath Nostalgia | عندما يكون الخصم شركة أو مختبراً أو دولة، وقبل كتابة مذكرات الإدارة. |
-| 25 | توظيف الإيمان والشك في الرعب الميتافيزيقي | Faith, Doubt & Guilt in Occult Horror | عند تصميم مواجهة مع كيان أو طقس، خصوصاً أمام جمهور متدين. |
-| 26 | الانتقال المتدرّج من الغرابة العادية إلى الكابوس | The Mundane-to-Surreal Escalation Curve | عند كتابة أول 60 دقيقة وترتيب الأشياء الغريبة من الأصغر إلى الأكبر. |
-| 27 | إسقاط تويست 'كل شيء كان في خياله' الرخيص | Earning Psychological Reality Over Cheap Hallucination Twists | كلما ظهرت في المسودة مصحة أو حلم أو تشخيص يفسر الأحداث. |
-| 28 | تداخل الوسائط لإرباك الإحساس بالواقع | Mixed-Media Reality Bleed | عند إدخال فيديو حي أو روتوسكوب أو رسوم داخل أسلوب فني مختلف. |
-| 29 | القصص الجانبية للشخصيات العابرة كإنذارات مبكرة | Side-Character Foils as Psychological Warnings | عند كتابة شخصيات ثانوية يقابلها البطل مرتين أو ثلاثاً. |
-| 30 | التمهيد الرمزي المتكرر الذي ينضج ببطء | Slow-Burn Motif Payoff | عند اختيار غرض أو لحن يتكرر، وقبل بناء مشهد الذروة الذي يعتمد عليه. |
-
----
-
-## 01. البدء بالسؤال الوجودي قبل الوحش (Starting With the Existential Premise Before the Monster)
-
-### 1. الجوهر البشري
-في أول اجتماع يرسم أحدهم وحشاً على اللوح ويتحمس الجميع. بعد ثلاثة أشهر يسأل كاتب الفريق: «طيب، وش يبي هذا الوحش؟» فلا يجيب أحد. الوحش الذي وُلد من رسمة يخيف ما دام على الشاشة، ثم ينتهي أثره مع زر الخروج. أما السؤال الذي يمس اللاعب نفسه، مثل «لو نُسخ عقلي وبقيت النسختان، أيّهما أنا؟»، فيخرج معه إلى سريره. حين يسبق السؤالُ المخلوقَ يصير كل مخلوق صيغة منه، ويخاف اللاعب من الفكرة التي يحملها الشيء الواقف في آخر الممر أكثر من أسنانه.
-
-### 2. التنفيذ العملي
-- اكتب السؤال في سطر واحد يفهمه شخص لا يلعب، بلا اسم مكان ولا اسم مخلوق. إذا احتجت كلمة «مختبر» أو «لعنة» لشرحه فأنت تكتب إعداداً ولم تصل إلى السؤال بعد.
-- اشتق أربعة أسطر متتابعة، في كل سطر كلمة «لأن»: حالة العالم التي تجعل السؤال يومياً، ثم المكان، ثم المخلوق، ثم ما يفعله اللاعب بيديه.
-- وزّع السؤال على ما لا يقل عن **خمسة مواضع** في اللعبة. ابدأ بـ: موضع في أول 20 دقيقة يُطرح بفعل صغير، وثلاثة في الوسط يدفع فيها أحدهم ثمن إجابة، وموضع أخير يدفع فيه البطل.
-- جرّب نسخة بلا أي تهديد لمدة 20 دقيقة. إذا لم يبق فيها ما يقلق، فالسؤال غائب والوحش يغطي غيابه.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مطبخ دار رعاية ليلاً. يخرج من غرفة التبريد مخلوق بثلاثة أفواه، وعلى الطاولة تقرير: «فشلت التجربة 7 وخرج الكائن عن السيطرة». تركض، ثم تنسى شكله عند الدرج.
-- **حيّ ✅ (ذائقة بشرية):** المطبخ نفسه، والسؤال المكتوب على اللوح هو: «من يعتني بغيره حتى ينسى نفسه، هل بقي منه أحد؟». المخلوق يلبس مئزر ممرضة، يسحب لك كرسياً، ويضع أمامك صحناً، وينتظر. لا يهاجم إلا إذا رفضت الأكل. تعرف أنه كان إنساناً طيباً، وهذا أسوأ ما في المشهد.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **SOMA:** يروي توماس غريب أن العمل بدأ بتحديد المنطلق: شخص يمسح دماغه فيجد نفسه في مكان آخر. ويقول إن اللعبة لم تُقصد في البداية كلعبة رعب، وإن الرعب ظهر إطاراً يجعل اللاعب يأخذ الموضوع بجدية: [How SOMA Creates Existential Dread](https://www.gamedeveloper.com/design/how-i-soma-i-creates-existential-dread). وفي ركائز التصميم يشترط الفريق أن تخرج الثيمات من اللعب نفسه، بلا مشاهد مطولة تلقّنها: [The Five Foundational Design Pillars of SOMA](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/).
-
-### 5. تطبيقها في الإنتاج
-ضع كل الأعداء في Godot ضمن مجموعة `threats`، واكتب زر تصحيح (Debug) يمر عليها ويضبط `process_mode` على `Node.PROCESS_MODE_DISABLED` و`visible` على `false`. هذه نسخة «بلا وحوش» جاهزة في دقيقة، شغّلها أمام مختبِر كل أسبوعين واسأله: «عن ماذا هذه اللعبة؟». وفي جدول المراحل أضف عموداً اسمه «أين السؤال هنا؟». الخانة الفارغة تعني غرفة تنتظر الحذف أو إعادة الكتابة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تخرب حين يتحول السؤال إلى محاضرة: شخصية توقفك ثلاث دقائق لتناقش معنى الوعي بينما البطارية في يدك. ولا تصلح أصلاً لكل مشروع؛ فريق Amnesia: The Bunker نفسه يقول إن لعبته بدأت من طريقة اللعب ثم أُضيفت الحكاية فوقها، بعكس SOMA التي سبقت فيها القصة، ويرى الجمع بين النواتين صعباً جداً: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/). إن كانت متعتك في إدارة الوقود والرصاص فلا تلصق بها سؤالاً فلسفياً في الشهر الأخير.
+# Psychological horror: story
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Write the question before you draw the monster](#01-write-the-question-before-you-draw-the-monster) | The project is in its first week, or nobody can say what your monster means. |
+| 02 | [Let the protagonist lie about what the screen shows](#02-let-the-protagonist-lie-about-what-the-screen-shows) | You are writing item descriptions or a journal for a protagonist in denial. |
+| 03 | [Give every key scene four answers](#03-give-every-key-scene-four-answers) | The story happens in cutscenes and the player solves puzzles without knowing why. |
+| 04 | [Build a refuge the player will defend](#04-build-a-refuge-the-player-will-defend) | You are building a sweet world or a warm memory that you plan to tear down later. |
+| 05 | [Take something away on every floor down](#05-take-something-away-on-every-floor-down) | You are ordering levels or floors and want each descent to carry a specific loss. |
+| 06 | [Make the routine show what it postpones](#06-make-the-routine-show-what-it-postpones) | You are designing a repeated daily routine, or testers say the middle of the game is slow. |
+| 07 | [End the game once before it ends](#07-end-the-game-once-before-it-ends) | You are planning the move from act two to act three, around 60 to 70% of the game. |
+| 08 | [Plant ten clues that read two ways](#08-plant-ten-clues-that-read-two-ways) | You are about to write the truth scene and need evidence with two readings in the first hour. |
+| 09 | [Make every loop leave a scar](#09-make-every-loop-leave-a-scar) | The player returns to the same place or the same day more than once. |
+| 10 | [Make two worlds change each other](#10-make-two-worlds-change-each-other) | You are running two protagonists or two parallel worlds, or players clearly prefer one of them. |
+| 11 | [Let small habits decide the ending](#11-let-small-habits-decide-the-ending) | You are choosing what decides the ending, before you code any counter or final choice. |
+| 12 | [Keep a register of what you leave unexplained](#12-keep-a-register-of-what-you-leave-unexplained) | You are deciding what not to explain, or you find a document that answers everything. |
+| 13 | [Shrink the guilt behind the catastrophe](#13-shrink-the-guilt-behind-the-catastrophe) | The disaster is enormous and nobody feels anything personal about it. |
+| 14 | [Act out every note before you approve it](#14-act-out-every-note-before-you-approve-it) | You are about to write any note, recording, or letter the player picks up. |
+| 15 | [End on a rule the player already knows](#15-end-on-a-rule-the-player-already-knows) | You are writing the last scene and directing the first minute of credits. |
+| 16 | [Put the copy and the original in one room](#16-put-the-copy-and-the-original-in-one-room) | You are using cloning, mind transfer, or a protagonist who may not be the original. |
+| 17 | [Write three laws the story must obey](#17-write-three-laws-the-story-must-obey) | Characters know they are in a horror story, or start joking about clichés. |
+| 18 | [Break the memory into sensory fragments](#18-break-the-memory-into-sensory-fragments) | You are spreading the protagonist's memories across levels and setting the order they appear in. |
+| 19 | [Rot the place and the body together](#19-rot-the-place-and-the-body-together) | You are designing stages of decay for a place and want them to mark the protagonist's body or tools. |
+| 20 | [Design choices two sane people would split on](#20-design-choices-two-sane-people-would-split-on) | You are designing a big decision, or every tester picks the same side. |
+| 21 | [Tell the story in twelve verbs](#21-tell-the-story-in-twelve-verbs) | You are building a game or chapter without dialogue, or a child protagonist in an oversized world. |
+| 22 | [Drive the hero with a broken promise](#22-drive-the-hero-with-a-broken-promise) | You are choosing the protagonist's motive, or the current one feels like a quest. |
+| 23 | [Alternate dread with short windows of grief](#23-alternate-dread-with-short-windows-of-grief) | You are drawing the tension curve, or testers go numb after half an hour. |
+| 24 | [Convict the company with its own paperwork](#24-convict-the-company-with-its-own-paperwork) | The antagonist is a company, lab, or state, and before you write any management memos. |
+| 25 | [Make faith an action that can fail](#25-make-faith-an-action-that-can-fail) | You are designing a confrontation with an entity or a ritual, especially for a religious audience. |
+| 26 | [Rank your strange events from one to ten](#26-rank-your-strange-events-from-one-to-ten) | You are writing the first 60 minutes and ordering the strange things from smallest to largest. |
+| 27 | [Leave something broken after the reveal](#27-leave-something-broken-after-the-reveal) | An asylum, a dream, or a diagnosis that explains the events appears in the draft. |
+| 28 | [Let one thing be made of other material](#28-let-one-thing-be-made-of-other-material) | You are bringing live video, rotoscoping, or drawings into a different art style. |
+| 29 | [Give side characters the hero's wound](#29-give-side-characters-the-heros-wound) | You are writing secondary characters the protagonist meets two or three times. |
+| 30 | [Let one object change over five appearances](#30-let-one-object-change-over-five-appearances) | You are choosing a recurring object or tune, before you build its climax. |
+
+## 01. Write the question before you draw the monster
+
+**Use when:** the project is in its first week, or nobody can say what your monster means.
+
+### 1. Human core
+Someone sketches a monster and the room gets excited. Three months later the writer asks what it wants, and nobody can answer. That monster stops at the quit button. A question that touches the player ("if my mind is copied and both copies live, which one am I?") follows them to bed.
+
+### 2. In practice
+- Write the question in one line that a non-player understands, naming no place and no creature. If it needs "lab" or "curse," you have a setting and still no question.
+- Derive four lines from it in order, each containing "because": the state of the world that makes the question daily, the place, the creature, and what the player does with their hands.
+- Ask it in at least **five places**: one small action in the first 20 minutes, three in the middle where someone pays for an answer, and a last one where the protagonist pays.
+- Play for 20 minutes with no threat at all. If nothing is troubling, the question is missing and the monster is covering for it.
+
+### 3. Dead vs alive
+- **Dead:** a care home kitchen at night. A creature with three mouths comes out of the cold room. A report on the table reads: "Experiment 7 failed. The entity has breached containment."
+- **Alive:** the same kitchen, designed from this question: "If you look after others until you forget yourself, is anyone left?" The creature wears a nurse's apron, pulls out a chair for you, sets down a plate, and waits. It attacks only if you refuse to eat. You can tell it used to be kind.
+
+### 4. In real games
+- *SOMA*: Thomas Grip says the work began with the premise: a person has their brain scanned and finds themselves somewhere else. He says it was not first meant as a horror game, and horror emerged as a frame that makes the player take the subject seriously: [How SOMA Creates Existential Dread](https://www.gamedeveloper.com/design/how-i-soma-i-creates-existential-dread).
+- The team's design pillars require themes to come from play, without long cutscenes that spell them out: [The Five Foundational Design Pillars of SOMA](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/).
+
+### 5. In production
+- In Godot, put every enemy in a `threats` group, and add a no-monster debug button that sets each one's `process_mode` to `Node.PROCESS_MODE_DISABLED` and `visible` to `false`.
+- Run that build with a tester every two weeks and ask: "What is this game about?"
+- Add a level sheet column, "Where is the question here?" Cut or rewrite any room with an empty cell.
+
+### 6. Limits
+It fails when a character stops you for three minutes to lecture on consciousness. It also does not suit every project. The *Amnesia: The Bunker* team says its game started from gameplay with the story added on top, the reverse of *SOMA*, and finds combining the two cores very hard: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/). If your fun is managing fuel and bullets, do not glue on philosophy in the last month.
+
+### 7. Taste test
+> **Ask:** Can you write the game's question in one line that never mentions the monster, then point to five places where a player action asks it?
+>
+> **Reject if:** another game's creature could replace yours without changing a line of the story.
+
+## 02. Let the protagonist lie about what the screen shows
+
+**Use when:** you are writing item descriptions or a journal for a protagonist in denial.
+
+### 1. Human core
+The player inspects a door, the protagonist says "old storage," and they walk on without wondering whether the speaker is afraid of that door. They move by the protagonist's eyes, map, and notes, so they inherit the blind spots. When the truth comes out, you want them to think: I walked past this three times and never asked.
+
+### 2. In practice
+- List **three things the protagonist refuses to see**. Each has a real, visible trace in the world and a denial line of six words at most.
+- Choose **one channel that lies**: item descriptions, the journal, or the map. The others are always honest, so the player has something to compare against.
+- Spread five contradictions across the game, roughly one every 20 to 25 minutes. Tune them in testing: one player in ten notices the first, seven in ten notice the last.
+- After the reveal, send the player back to one object they have already inspected, and this time let the line be true.
+
+### 3. Dead vs alive
+- **Dead:** an upstairs door, locked all game. At the end the protagonist cries: "I was lying to myself all along! This is my daughter's room!" Nothing before it left a trace.
+- **Alive:** the same door. First inspection: "Storage. Empty." At knee height there is a star sticker, half scraped off. Third inspection: "I said it's storage." The protagonist is answering a question nobody asked. After the reveal you inspect the door again and read only a name.
+
+### 4. In real games
+- *Silent Hill 2*: James enters the town with a letter from his dead wife, and we accept his logic because we are holding him. This article compares the controller, at its strongest moments, to an agreement you may regret signing: [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f). From play: reopen the letter late in the game and the writing is disappearing.
+- *Signalis*: a peer-reviewed study notes that the game ties your playstyle to Elster's emotional state instead of your own personality, and never tells you how it worked that out: [Playstyles in Signalis](https://gamestudies.org/2502/articles/kalmanlehto/).
+
+### 5. In production
+- In Godot, make a `Resource` called `DeniedItem` with two `@export_multiline` fields, `line_denied` and `line_true`, and a number, `truth_needed`. The interaction script compares the number with a global variable in an Autoload and picks the line.
+- Write a small review script that prints every pair in one table, and read it aloud. Each denial line must make sense in two ways.
+- Eight objects like this are enough for a first project. The rest get ordinary descriptions, which keep the lie from standing out.
+
+### 6. Limits
+If the journal lies about the objective and sends the player to an empty building for fifteen minutes, the review will say the game is broken. Keep lies away from objectives, controls, and saving. It also fails when every channel lies at once.
+
+### 7. Taste test
+> **Ask:** Are there at least three objects where the protagonist says one thing while the screen contradicts it in the same moment?
+>
+> **Reject if:** someone replaying the game finds no trace of the truth before the scene that announces it. The narrator was not lying. The writer withheld the information.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمكن كتابة سؤال اللعبة في سطر واحد لا يذكر الوحش، ثم الإشارة إلى خمسة مواضع يُطرح فيها بفعل من اللاعب؟
-> **شرط الرفض:** إذا أمكن استبدال المخلوق الرئيسي بمخلوق من لعبة أخرى دون أن يتغير سطر واحد في القصة، فالمنطلق غير موجود.
+## 03. Give every key scene four answers
 
----
+**Use when:** the story happens in cutscenes and the player solves puzzles without knowing why.
 
-## 02. الراوي غير الموثوق المدمج في اللعب (Playable Unreliable Narrator)
+### 1. Human core
+Stop a tester mid-puzzle and ask why. "So the door opens" means they saw a lock. "So the man inside can breathe" means they are in the story. Four stacked layers make the difference: effort, a near goal the player agrees with, a bigger picture the effort uncovers, and a mental filter (they scan the room because they know something is standing in it).
 
-### 1. الجوهر البشري
-يصدّق اللاعب يديه قبل أن يصدّق أي حوار. حين يضغط زر الفحص على باب ويكتب البطل «مخزن قديم»، يمشي ويكمل، ولا يخطر له أن صاحب الجملة خائف من هذا الباب. هنا يختلف الراوي الكاذب في اللعبة عنه في الرواية: القارئ يشك في صوت غيره، واللاعب يستعمل عيني البطل وخريطته وملاحظاته ليتحرك، فيرث نقاطه العمياء كما يرث سرعته. وعندما ينكشف الأمر لا يقول «كذب عليّ»، يقول «أنا مررت من هنا ثلاث مرات ولم أسأل». هذا الخجل الصغير هو ما تبحث عنه.
+### 2. In practice
+- Write a four-line card per important scene: **What am I doing? Why now? What did I learn? What fear was I looking through?** A scene with two empty lines gets merged.
+- Check agreement on its own: can the player see a simpler solution the game forbids? A hammer in the bag and a lock to pick means the second layer is broken.
+- Make every puzzle change a guess. Start with a maximum of **four minutes** between the player's action and the information it reveals.
+- Keep interaction rules fixed. If one drawer opens, every drawer that looks like it opens, or you change its shape.
 
-### 2. التنفيذ العملي
-- اكتب قائمة من **ثلاثة أشياء يرفض البطل رؤيتها**. لكل شيء أثر مرئي حقيقي في العالم، وجملة إنكار قصيرة لا تتجاوز ست كلمات.
-- اختر **قناة واحدة تكذب**: وصف الأغراض، أو المفكرة، أو الخريطة. القنوات الأخرى صادقة دائماً، حتى يجد اللاعب شيئاً يقارن به.
-- وزّع خمسة تناقضات على اللعبة، واحداً كل 20–25 دقيقة تقريباً. اضبطها بالاختبار: الأول يلاحظه لاعب من عشرة، والأخير يلاحظه سبعة.
-- بعد الكشف، أعد اللاعب إلى غرض واحد سبق أن فحصه، واجعل الجملة نفسها تظهر صحيحة هذه المرة.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** باب في الطابق العلوي، مقفل طوال اللعبة. في النهاية يصرخ البطل: «كنت أكذب على نفسي طوال الوقت! هذه غرفة ابنتي!» ولم يسبق ذلك أي أثر.
-- **حيّ ✅ (ذائقة بشرية):** الباب نفسه. عند الفحص الأول: «مخزن. فاضي». على مستوى الركبة ملصق نجمة نصفه مكشوط. عند الفحص الثالث: «قلت مخزن.» (EN: "I said it's storage.") البطل يرد على سؤال لم يسأله أحد. بعد الكشف تعود وتفحص الباب فتقرأ اسماً فقط.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Silent Hill 2:** يدخل جيمس البلدة برسالة من زوجته المتوفاة ونقبل منطقه لأننا نمسك به. ويشبّه هذا المقال يد التحكم في أقوى لحظاتها باتفاق قد تندم على توقيعه: [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f). ومن اللعب: افتح الرسالة في الحقيبة في مراحل متأخرة وستجد أن الكتابة تختفي.
-- **Signalis:** تلاحظ دراسة محكّمة أن اللعبة لا تربط أسلوبك بشخصيتك أنت، وتربطه بالحالة العاطفية لإلستر، ثم لا تخبرك كيف حسبت ذلك. يداك كتبتا اعترافاً لم تقرأه: [Playstyles in Signalis](https://gamestudies.org/2502/articles/kalmanlehto/).
+### 3. Dead vs alive
+- **Dead:** an isolation ward with a fuse box that needs three identical fuses scattered across rooms. You fit them, and a cutscene explains that the patient was your wife.
+- **Alive:** the same ward, with enough power for two of three things: a groaning patient's ventilator, the corridor lamp, and the door lock. You pull the lamp's fuse to keep the ventilator running, read your family name on the patient's tag, and walk out into the darkness you made.
 
-### 5. تطبيقها في الإنتاج
-في Godot اصنع `Resource` باسم `DeniedItem` فيه حقلان بـ `@export_multiline`: `line_denied` و`line_true`، ورقم `truth_needed`. سكربت التفاعل يقارن الرقم بمتغير عام في Autoload ويختار السطر. اكتب سكربت مراجعة صغيراً يطبع كل الأزواج في جدول واحد، واقرأه بصوت عالٍ: يجب أن يُفهم سطر الإنكار بمعنيين. يكفي مشروعَك الأول ثمانية أغراض بهذا الشكل، والباقي أوصاف عادية تحمي الكذبة من الانكشاف.
+### 4. In real games
+- *SOMA*: Adrian Chmielarz summarizes the framework he developed with Thomas Grip and notes that mashing buttons at random fits the story, because that is what a desperate man would do in a place he does not understand: [SOMA and the Lost Layer of Narrative Design](https://www.theastronauts.com/2015/09/soma-and-the-lost-layer-of-narrative-design/). The team's blog says their locked doors always have a near story reason and a story reward: [The Five Foundational Design Pillars of SOMA](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/).
+- *Alan Wake 2*: when you write a scene as Alan, the place changes in front of you, so action, goal, and bigger picture meet in one press: [PCWorld review](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كذبت المفكرة بشأن الهدف نفسه، فأرسلت اللاعب ربع ساعة إلى مبنى لا شيء فيه، سيكتب في المراجعة أن اللعبة معطوبة ولن يفكر في نفسية البطل. أبقِ الكذب بعيداً عن الأهداف والتحكم والحفظ. وتفشل كذلك إذا كذبت كل القنوات معاً، لأن اللاعب يفقد نقطة المقارنة ويتوقف عن محاولة الفهم.
+### 5. In production
+- Keep the card in the scene's root node, in Godot's `editor_description` property, which shows in the editor and never in play.
+- Before each test build, run a `@tool` script over the scene folder and print every root whose description is empty.
+- During a session, stop the tester three times and compare their answers with line two of the card. If they differ, fix the scene. Do not add on-screen goal text.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل توجد ثلاثة أغراض على الأقل يقول فيها البطل شيئاً وتُظهر الشاشة في اللحظة ذاتها شيئاً يناقضه؟
-> **شرط الرفض:** إذا لم يجد من يعيد اللعبة أي أثر سابق للكشف قبل المشهد الذي يعلنه، فالراوي لم يكن كاذباً، والكاتب هو من أخفى المعلومة.
+### 6. Limits
+Chmielarz himself calls applying the framework to a whole game unbearably hard, and admits that *SOMA* and his own game broke it repeatedly. A team of three doing this for every drawer will spend two years on chapter one. Apply it to five or six pivotal scenes and let corridors be corridors.
 
----
+### 7. Taste test
+> **Ask:** Stopped in any pivotal scene, can the player give a reason from inside the story for what they are doing?
+>
+> **Reject if:** the usual answer is "because the game wants me to," or the information always arrives in a scene that starts after the puzzle ends.
 
-## 03. بنية الطبقات الأربع للسرد التفاعلي (The 4-Layer Interactive Narrative Architecture)
+## 04. Build a refuge the player will defend
 
-### 1. الجوهر البشري
-أوقف مختبِراً في منتصف لغز واسأله: «ليش تسوي هذا الحين؟». إن قال «عشان الباب يفتح» فقد رأى قفلاً ومصمماً خلفه. وإن قال «عشان الرجّال اللي داخل يتنفس» فهو داخل القصة ولم يلاحظ أنه يحل لغزاً. الفرق بين الجوابين يصنعه ترتيب أربع طبقات فوق بعضها: جهد يبذله اللاعب بعقله ويده، وهدف قريب يفهمه ويوافق عليه، وصورة كبرى يكشفها جهده قطعة قطعة، ومرشّح ذهني يلوّن كل ما يراه، كأن يمسح الغرفة بعينيه لأنه يعرف أن شيئاً يقف فيها.
+**Use when:** you are building a sweet world or a warm memory that you plan to tear down later.
 
-### 2. التنفيذ العملي
-- لكل مشهد مهم اكتب بطاقة من أربعة أسطر: **ماذا أفعل؟ لماذا الآن؟ ماذا عرفت؟ بأي خوف كنت أنظر؟** المشهد الذي يفرغ فيه سطران يُدمج مع غيره.
-- افحص «الموافقة» وحدها: هل يرى اللاعب حلاً أبسط لا تسمح به اللعبة؟ إن كان في حقيبته مطرقة وأنت تطلب منه فك قفل، فالطبقة الثانية مكسورة.
-- اجعل كل لغز يغيّر تخميناً. ابدأ بحد أقصى **أربع دقائق** بين فعل اللاعب والمعلومة التي يكشفها.
-- ثبّت قواعد التفاعل: إذا انفتح درج واحد من هذا الشكل فكل الأدراج التي تشبهه تنفتح، أو غيّر شكلها.
+### 1. Human core
+After bad news, some people tidy the kitchen, wash clean dishes, and say nothing. A horror game's escape world is that kitchen, grown into a map with friends, picnics, and light errands. A player who has lived there for real hours defends the denial from inside. At the first crack they want to go back in and shut the door.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عنبر عزل، وصندوق كهرباء يحتاج ثلاثة فيوزات متطابقة موزعة في غرف. تركبها، تشتغل موسيقى نجاح، ثم يبدأ مشهد سينمائي يشرح أن المريض كان زوجتك.
-- **حيّ ✅ (ذائقة بشرية):** العنبر نفسه، والكهرباء تكفي جهازين من ثلاثة: جهاز تنفّس مريض يئن، ومصباح الممر، وقفل الباب. تسحب الفيوز بيدك من المصباح لتبقي الجهاز شغالاً، فتقرأ على بطاقة المريض اسم عائلتك، ثم تمشي في الظلام الذي صنعته.
+### 2. In practice
+- Build the refuge from **five or six things** taken from the real incident and cleaned up: a staircase becomes a slide, a musical instrument becomes a cute creature. Keep the list as your map for the reveal.
+- Teach a habit the player repeats at least twenty times in the refuge, then carry it into reality once and see what it means there.
+- Start with blocks of 30 to 45 minutes in each world. After the first visit to reality, something in the refuge changes every 10 to 15 minutes.
+- Make the refuge fun on its own: jokes, rewards, a spot the player likes to stand in.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **SOMA:** يلخص أدريان خميلارز الإطار الذي طوّره مع توماس غريب، ويضرب مثالاً لافتاً: ضغطك العشوائي على الأزرار في اللعبة يوافق القصة، لأن هذا ما يفعله رجل يائس في مكان لا يفهمه: [SOMA and the Lost Layer of Narrative Design](https://www.theastronauts.com/2015/09/soma-and-the-lost-layer-of-narrative-design/). وتشرح مدونة الفريق أن الباب المغلق عندهم له دائماً سبب قصصي قريب ومكافأة قصصية: [The Five Foundational Design Pillars of SOMA](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/).
-- **Alan Wake 2:** حين تكتب مشهداً بصفتك آلان يتبدّل المكان أمامك، فيلتقي الفعل والهدف والصورة الكبرى في ضغطة واحدة: [مراجعة PCWorld](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html).
+### 3. Dead vs alive
+- **Dead:** a pink treehouse. The friends smile with too many teeth from the first minute, the music box is warped, and someone whispers: "Never leave."
+- **Alive:** the same treehouse after the first night in reality. Same card game, same juice, but four chairs where there were five. You ask your friend, who keeps dealing: "It's always been four. Come on, your turn."
 
-### 5. تطبيقها في الإنتاج
-اكتب بطاقة الأسطر الأربعة داخل المشهد نفسه: العقدة الجذر في Godot لها خاصية `editor_description` تظهر في المحرر ولا تُرى في اللعب. قبل كل نسخة اختبار، يمر سكربت `@tool` على مشاهد المجلد ويطبع أي جذر وصفه فارغ. أثناء الجلسة أوقف المختبِر ثلاث مرات وقارن جوابه بالسطر الثاني في البطاقة. إذا اختلفا فأصلح المشهد، ولا تضف سطراً يشرح الهدف على الشاشة.
+### 4. In real games
+- *OMORI*: after hours of ordinary knife fights in the pastel world, Sunny uses the knife in a real fight with Aubrey and she recoils in terror. This analyst says the game won them over completely here, by training us in combat and then showing how frightening it is outside the fantasy: [OMORI's Fantastical Pacing Problem](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/).
+- *Silent Hill 2*: Maria is a refuge in human shape, the wife in bolder clothes, and the comfort she gives James is part of his lie to himself. [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) places her among people who can barely reach one another.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-كاتب المقال نفسه يصف تطبيق الإطار على لعبة كاملة بأنه شاق إلى حد لا يُحتمل، ويعترف بأن SOMA ولعبته خرقتاه مراراً. فريق من ثلاثة أشخاص يحاول تمرير كل درج وكل ممر عبر أربع طبقات سيقضي سنتين في الفصل الأول. طبّقه على خمسة أو ستة مشاهد مفصلية، ودع الممرات تكون ممرات.
+### 5. In production
+- Make a `Resource` called `MirrorProp` that holds two scenes, `dream_scene` and `real_scene`. Put a `Marker3D` at the same spot in both worlds to preserve distances.
+- Play the same tune in `AudioStreamPlayer` with `pitch_scale` at 1.0 in the refuge and 0.94 in reality.
+- Swap the `Environment` file in `WorldEnvironment` for color and fog, and leave the room geometry alone. The match lets the player recognize the staircase.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أُوقف اللاعب في أي مشهد مفصلي، هل يذكر سبباً من داخل القصة لما تفعله يداه الآن؟
-> **شرط الرفض:** إذا كان الجواب المتكرر «لأن اللعبة تطلب ذلك»، أو كانت المعلومة تصل دائماً في مشهد يبدأ بعد انتهاء اللغز، فالطبقات منفصلة.
+### 6. Limits
+If the store page promises horror and the first two hours are picnics without one sign, part of your audience will refund. Put one unexplained thing in the first fifteen minutes. *OMORI* opens with a white room and a sketchbook of disturbing drawings before the friends' world. The refuge also fails if the player loses nothing they love in it.
 
----
+### 7. Taste test
+> **Ask:** Does every main landmark in the refuge have a recorded origin in the real incident that the player can recognize later?
+>
+> **Reject if:** after the first visit to reality a tester finds the refuge too boring to return to, or predicts the trick before forming any habit. Rebuild the refuge.
 
-## 04. عالم الهروب الدفاعي قبل صدمة الحقيقة (The Defense-Mechanism Fantasy Before Trauma)
+## 05. Take something away on every floor down
 
-### 1. الجوهر البشري
-بعد خبر سيئ يرتّب بعض الناس المطبخ. يغسلون الصحون النظيفة ويعيدون طي المناشف، ولا يقولون شيئاً. عالم الهروب في لعبة الرعب هو ذلك المطبخ وقد كبر حتى صار خريطة فيها أصدقاء ونزهات ومهمات خفيفة. إذا عاش فيه اللاعب ساعات حقيقية، وكسب فيه عادات وأصدقاء، فإنه لن يشاهد الإنكار من الخارج. سيدافع عنه. وعند أول شق يشعر برغبة صادقة في أن يعود إلى الداخل ويغلق الباب، وهي الرغبة نفسها التي بنت المكان في رأس البطل.
+**Use when:** you are ordering levels or floors and want each descent to carry a specific loss.
 
-### 2. التنفيذ العملي
-- ابنِ الملجأ من **خمسة أو ستة أشياء** مأخوذة من الحادثة الحقيقية بعد تنظيفها: سلّم صار زحليقة، آلة موسيقية صارت مخلوقاً لطيفاً. احتفظ بالقائمة، فهي خريطة الكشف لاحقاً.
-- علّم اللاعب عادة داخل الملجأ يكررها عشرين مرة على الأقل، ثم انقلها مرة واحدة إلى الواقع وانظر ماذا تعني هناك.
-- ابدأ بكتل زمنية بين 30 و45 دقيقة في كل عالم. بعد أول زيارة للواقع يجب أن يتغير شيء في الملجأ كل 10–15 دقيقة.
-- دع الملجأ ممتعاً بذاته: له نكت ومكافآت ومكان يحب اللاعب الوقوف فيه.
+### 1. Human core
+In *Silent Hill 2* you stand at a hole with no visible bottom and the game asks whether you want to jump. Nothing is behind you, and you choose yes, again and again. A corridor promises an exit at its end. A descent withdraws that promise, so the player believes what waits below is personal.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بيت شجرة وردي. الأصدقاء يبتسمون بأسنان كثيرة من الدقيقة الأولى، وموسيقى الصندوق مشوّهة، وأحدهم يهمس: «لا تغادر أبداً». اللاعب ينتظر الالتواء منذ شاشة البداية.
-- **حيّ ✅ (ذائقة بشرية):** بيت الشجرة نفسه بعد أول ليلة في الواقع. اللعبة هي اللعبة، والعصير في مكانه، لكن الكراسي أربعة بدل خمسة. تسأل صديقك فيقول وهو يوزع الورق: «دايماً أربعة. يلا، دورك». (EN: "It's always been four. Come on, your turn.")
+### 2. In practice
+- Plan **four to six descents** for the whole game, each one-way. After a landing, the way up stays closed until the end.
+- Remove one thing per floor: daylight, then the clear sound of the rain, then the map, then the protagonist's name in other people's mouths.
+- Tie each floor to a layer of guilt: what he tells people, what he tells himself, what happened, what he wanted when it happened.
+- Make the descent an action the player performs for 8 to 20 seconds. Keep at least ten level minutes between two descents.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **OMORI:** تقضي ساعات تقاتل بسكين داخل العالم الباستيلي حتى تصير حركة عادية، ثم يستعملها ساني في شجار حقيقي مع أوبري فتتراجع مذعورة. يقول كاتب هذا التحليل إن اللعبة أسرته تماماً هنا، لأنها عوّدتنا على نظام قتال ثم أرتنا كم هو مخيف خارج الخيال: [OMORI's Fantastical Pacing Problem](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/).
-- **Silent Hill 2:** ماريا ملجأ على هيئة شخص: تشبه الزوجة بملابس أجرأ ومزاج أخف. الراحة التي تعطيها لجيمس جزء من كذبه على نفسه. ويضعها مقال [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) بين أناس لا يكاد أحدهم يصل إلى الآخر.
+### 3. Dead vs alive
+- **Dead:** the ground collapses in a cutscene. The protagonist wakes on "Basement Level 3," a copy of the last floor with bloodier walls, then takes an elevator up to go shopping.
+- **Alive:** a maintenance hatch in a laundry room floor. You climb down by hand while the television in the apartment above fades rung by rung. Halfway, it stops. You can still climb up, and the button works, but from below you hear the same song.
 
-### 5. تطبيقها في الإنتاج
-اصنع `Resource` باسم `MirrorProp` يحمل مشهدين: `dream_scene` و`real_scene`، وضع عقدة `Marker3D` في المكان ذاته من العالمين لتحافظ على المسافات. استعمل اللحن نفسه في `AudioStreamPlayer` بقيمة `pitch_scale` تساوي 1.0 في الملجأ و0.94 في الواقع. بدّل ملف `Environment` في `WorldEnvironment` لتغيير اللون والضباب، واترك هندسة الغرفة كما هي؛ التطابق هو ما سيجعل اللاعب يتعرف على السلّم.
+### 4. In real games
+- *Silent Hill 2*: a chain of holes and stairs under the historical building takes James from a foggy town to places geography cannot explain, each closer to what he hides. [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) notes that knowing the place improves your route without making you trust the world more.
+- *SOMA*: Thomas Grip describes a small game that is all walking down stairs, where the anticipation grew until he doubted he could go on. It inspired a level in *SOMA* built on the same principle, with walking forward in place of going down: [The Tricky Design Problem of SOMA's Memorable Monsters](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-صفحة متجر تعد برعب، وأول ساعتين كلها ألوان ونزهات بلا إشارة واحدة: يطلب جزء من جمهورك الاسترداد قبل أن يصل إلى الباب. ضع خلال أول ربع ساعة شيئاً واحداً لا يفسَّر، كما تبدأ OMORI بغرفة بيضاء ودفتر رسومه مقلقة قبل عالم الأصدقاء. ويخرب الملجأ أيضاً إذا لم يخسر فيه اللاعب شيئاً يحبه، فالهدم يحتاج إلى بيت قبله.
+### 5. In production
+- Route all surface sounds through a bus called `Surface` with an `AudioEffectLowPassFilter`, and lower `cutoff_hz` per floor: 12000, 5000, 1800, then full mute. Lower `ambient_light_energy` in the `Environment` resource in the same steps.
+- Load the next scene during the climb down with `ResourceLoader.load_threaded_request`, so the loading screen disappears into the movement.
+- One carefully made ladder in Blender serves every descent if you swap its materials.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يحمل كل معلم رئيسي في عالم الهروب أصلاً مسجلاً في الحادثة الحقيقية يستطيع اللاعب التعرف عليه لاحقاً؟
-> **شرط الرفض:** إذا قال المختبِر بعد أول زيارة للواقع إنه لا يريد العودة لأن الملجأ ممل، أو إذا توقّع الخدعة قبل أن يكوّن أي عادة، فأعد بناء الملجأ.
+### 6. Limits
+The metaphor breaks when the player has to go back. If a key on floor two opens a door on floor one, they spend half an hour climbing and "the bottom" is only a label. If your game relies on looping shortcuts and one revisited area, use one final descent. Avoid floors that look alike. A descent that takes nothing new is a long loading screen.
 
----
+### 7. Taste test
+> **Ask:** At each descent, does the player lose something specific that you can name and that climbing back would not return?
+>
+> **Reject if:** two floors could swap places without disturbing the story's meaning or the sound of the place. The descent is decoration. Tie it back to the story.
 
-## 05. الهبوط العمودي كاستعارة للغوص في اللاوعي (Vertical & Inward Descent as Subconscious Pacing)
+## 06. Make the routine show what it postpones
 
-### 1. الجوهر البشري
-في Silent Hill 2 تقف عند حفرة لا يظهر قاعها، وتسألك اللعبة إن كنت تريد أن تقفز. لا وحش خلفك ولا عدّاد. أنت من يختار «نعم»، مرة بعد مرة. الممر الأفقي يعدك بمخرج في آخره، والنزول يسحب هذا الوعد: كل طابق يبعدك عن الباب الذي دخلت منه، والعودة تصير أصعب من الإكمال. والجسد يفهم ذلك قبل العقل، لأننا نقول «انهار» و«غرق في الموضوع» و«وصل القاع» دون أن نفكر. لهذا يصدّق اللاعب أن ما ينتظره تحت شخصيّ.
+**Use when:** you are designing a repeated daily routine, or testers say the middle of the game is slow.
 
-### 2. التنفيذ العملي
-- خطّط من **أربع إلى ست نزلات** في اللعبة كلها، وكل واحدة منها باتجاه واحد. بعد الهبوط لا يُفتح الطريق إلى أعلى حتى النهاية.
-- اسحب من اللاعب شيئاً واحداً في كل طابق: ضوء النهار، ثم صوت المطر، ثم الخريطة، ثم اسمه على ألسنة الآخرين.
-- اربط كل طابق بطبقة من الذنب: ما يقوله للناس، ما يقوله لنفسه، ما حدث، ما أراده حين حدث.
-- اجعل النزول نفسه حركة يؤديها اللاعب بين 8 و20 ثانية، ولا تضع نزلتين متتاليتين دون عشر دقائق أفقية بينهما حتى يبقى للحافة وزنها.
+### 1. Human core
+The first time, you water the plant because the game asked. The fourth time, you water it because the alternative is the door at the end of the hall. Routine starts as rest and turns into a polite way of not answering the phone. It works only if the player half knows what they are putting off.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تنهار الأرض تحت البطل في مشهد سينمائي، فيصرخ ويفيق في «الطابق السفلي 3»، وهو نسخة من الطابق السابق بجدران أكثر دماً، ثم يجد مصعداً يعيده إلى السطح للتسوق.
-- **حيّ ✅ (ذائقة بشرية):** فتحة صيانة في أرضية غرفة الغسيل. تنزل السلّم بيدك، وصوت التلفزيون من الشقة فوق يخفت درجة درجة. عند منتصفه يتوقف الصوت. تستطيع أن تصعد، والزر يعمل، لكنك تسمع من تحت الأغنية نفسها.
+### 2. In practice
+- Design a routine of **three actions** that takes 60 to 90 seconds in total: turn off the alarm, water the plant, wipe the table. Repeat it four times, no more.
+- Change one detail each time, tied to the postponed thing: a new envelope under the door, then two, then the sound of a key in the lock.
+- Cap the quiet. Start with a maximum of **four minutes** without a new question or a leak of the truth.
+- Break the routine once by removing a step without comment. The plant is dead, and the water prompt still appears.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Silent Hill 2:** سلسلة حفر وسلالم تحت المبنى التاريخي تنقل جيمس من بلدة ضبابية إلى أماكن لا تعقلها الجغرافيا، وكل نزلة أقرب إلى ما يخفيه. ويلاحظ مقال [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) أن معرفة المكان تحسّن طريقك ولا تزيدك ثقة بالعالم.
-- **SOMA:** يحكي توماس غريب عن لعبة صغيرة كل ما فيها نزول درج، وكيف ظل التوقع يكبر حتى شك في قدرته على المتابعة. ألهمته هذه التجربة مستوى في SOMA مبنياً على المبدأ ذاته، مع المشي إلى الأمام بدل النزول: [The Tricky Design Problem of SOMA's Memorable Monsters](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters).
+### 3. Dead vs alive
+- **Dead:** morning of day four. You brush teeth, make the bed, and cook eggs for six full minutes, identical to day one. Then text appears: "Every day is like the last. A prison of routine."
+- **Alive:** morning of day four, same routine. The protagonist puts two cups on the table as usual, then returns one to the shelf. You pressed that button on the last three days and never noticed the count. The scene takes thirty seconds.
 
-### 5. تطبيقها في الإنتاج
-مرّر أصوات السطح كلها عبر ناقل اسمه `Surface` عليه مؤثر `AudioEffectLowPassFilter`، وانزل بقيمة `cutoff_hz` مع كل طابق: ابدأ بـ 12000 ثم 5000 ثم 1800 ثم كتم كامل. خفّض `ambient_light_energy` في مورد `Environment` بالتدريج نفسه. أثناء نزول السلّم حمّل المشهد التالي بـ `ResourceLoader.load_threaded_request` فتختفي شاشة التحميل داخل الحركة. سلّم واحد مصنوع بعناية في Blender يخدم النزلات كلها إذا بدّلت خاماته.
+### 4. In real games
+- *OMORI* is useful because it shows the limit. One analyst charts about 23 hours of play and argues that the long Sweetheart chapter stops the game dead, because it follows a major reveal and loses sight of the reality being escaped. The route where you ignore the knock and do chores is better paced, since the fantasy does not come straight after the reveal: [OMORI's Fantastical Pacing Problem](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/).
+- Molly Maloney of Remedy says repetition does not usually build tension unless it is used in a specific and clever way: [Alan Wake 2: The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الاستعارة تنكسر عملياً حين يحتاج اللاعب إلى الرجوع. مفتاح في الطابق الثاني يفتح باباً في الأول، فيقضي نصف ساعة في الصعود، ويصبح «القاع» مجرد عنوان. إن كانت لعبتك مبنية على اختصارات دائرية ومنطقة واحدة تُعاد زيارتها، فاكتف بنزلة أخيرة واحدة. واحذر من طوابق تتشابه في التصميم؛ النزول دون تغيّر في الحرمان مجرد شاشة تحميل طويلة.
+### 5. In production
+- Build the house as one Godot scene. Put each day's differences in a `Resource` called `DayState`: a list of nodes to show, a list to hide, and one changed line.
+- Make each routine action an animation in `AnimationPlayer`, and raise `speed_scale` slightly each day from 1.0 to 1.25, so the protagonist seems to hurry.
+- The real work is four small data files on top of one room, which suits a team of two.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يفقد اللاعب عند كل نزلة شيئاً محدداً يمكن تسميته، ولا يستعيده بالصعود؟
-> **شرط الرفض:** إذا أمكن تبديل ترتيب طابقين دون أن يختل معنى القصة أو صوت المكان، فالهبوط ديكور ويجب إعادة ربطه.
+### 6. Limits
+The worst place for repetition is the minutes after a big reveal. The player has a burning question, and an hour of gentle chores evaporates it. It also fails when it punishes people who understood. If the player gets the meaning on the second pass, let them skip steps, and make the skip itself mean something in the story.
 
----
+### 7. Taste test
+> **Ask:** In every repeat of the routine, can you point to one new detail that hints at what the protagonist is avoiding?
+>
+> **Reject if:** two passes are identical, or more than four quiet minutes go by after which a tester cannot say what is being postponed. Cut it.
 
-## 06. توظيف الرتابة السردية كمرآة للإنكار (Weaponized Narrative Stagnation)
+## 07. End the game once before it ends
 
-### 1. الجوهر البشري
-في المرة الأولى تسقي النبتة لأن اللعبة طلبت منك ذلك. في الرابعة تسقيها لأن البديل هو الباب الذي في آخر الممر. من عاش أسبوعاً ثقيلاً يعرف هذا التحول: الروتين يبدأ راحة، ثم يصير طريقة مهذبة لعدم الرد على الهاتف. حين تعطي اللاعب أفعالاً صغيرة آمنة وتعيدها عليه، يحس بالجمود في إبهامه قبل أن يفهمه. الشرط الوحيد أن يعرف، ولو بطرف عينه، ما الذي يؤجله. الرتابة التي لا تخفي شيئاً اسمها ملل.
+**Use when:** you are planning the move from act two to act three, around 60 to 70% of the game.
 
-### 2. التنفيذ العملي
-- صمّم روتيناً من **ثلاثة أفعال** مجموعها بين 60 و90 ثانية: إطفاء المنبه، سقي النبتة، مسح الطاولة. أعده أربع مرات في اللعبة، ولا تزد.
-- في كل إعادة يتغير تفصيل واحد يخص الشيء المؤجل: ظرف جديد تحت الباب، ثم اثنان، ثم صوت المفتاح في القفل.
-- ضع سقفاً للهدوء: ابدأ بـ **أربع دقائق** كحد أقصى دون سؤال جديد أو تسرّب من الحقيقة.
-- اكسر الروتين مرة واحدة بحذف خطوة منه دون تعليق. النبتة ماتت، وزر السقي ما زال يظهر.
+### 1. Human core
+Watch a player's hands at an ending screen. The controller drops to the lap and the shoulders loosen. You cannot get that inside the nightmare, because a tense player expects the blow. A false ending gives earned rest, then hurts: they accepted leaving these people there, and now they are asked whether they will go back.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** صباح اليوم الرابع. تنظف الأسنان وترتب السرير وتطبخ البيض في ست دقائق كاملة مطابقة لليوم الأول، ثم يكتب النص: «كل يوم مثل سابقه، سجن من الرتابة».
-- **حيّ ✅ (ذائقة بشرية):** صباح اليوم الرابع. الروتين نفسه، والبطل يضع كوبين على الطاولة كعادته، ثم يعيد أحدهما إلى الرف. أنت من ضغط الزر في الأيام الثلاثة الماضية ولم تنتبه للعدد. استغرق المشهد ثلاثين ثانية.
+### 2. In practice
+- Place the false ending at **60 to 70%** of playtime, after a confrontation that looks final and costs the player their ammunition.
+- Give it every sign of an ending: a stable shot, silence, the title. Start with 40 to 90 seconds and never cut it off with a scream.
+- Leave **one thread** unresolved and visible: a name nobody has spoken, or a door the player saw but never opened.
+- After the return, play follows a different law: take away a tool, change the perspective, or hide the interface. If the same rules come back, you only added a chapter.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **OMORI** مثال نافع لأنه يُري الحدّ. يرسم أحد المحللين خطاً زمنياً لنحو 23 ساعة لعب، ويرى أن فصل سويتهارت الطويل أوقف اللعبة تماماً لأنه جاء بعد كشف كبير واختفت منه حدود الواقع المهروب منه. ويلاحظ أن المسار الذي تتجاهل فيه طرق الباب وتؤدي أعمال البيت أفضل إيقاعاً، لأن الخيال لا يأتي فيه مباشرة بعد الكشف: [OMORI's Fantastical Pacing Problem](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/).
-- تقول مولي مالوني من **Remedy** إن التكرار لا يبني التوتر عادة، إلا إذا استُعمل بطريقة محددة وذكية: [Alan Wake 2: The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
+### 3. Dead vs alive
+- **Dead:** the tunnel door opens on a sunrise and hopeful music. Two seconds later the monster's face fills the screen: "Did you think it was over?" A chase begins in the same tunnel.
+- **Alive:** the same door and the same sunrise. The protagonist walks to a bus stop and sits. The full credits roll, then the main menu, with the bus stop behind it. The figure is still waiting, and "Continue" never went away.
 
-### 5. تطبيقها في الإنتاج
-ابنِ البيت مشهداً واحداً في Godot، وضع اختلافات الأيام في `Resource` باسم `DayState`: قائمة عقد تظهر، وقائمة تختفي، وسطر واحد مختلف. سجّل كل فعل روتيني كحركة في `AnimationPlayer`، وزد `speed_scale` قليلاً كل يوم، من 1.0 إلى 1.25، فيبدو البطل كأنه يستعجل إنهاء أفعاله. المجهود الفعلي أربعة ملفات بيانات صغيرة فوق غرفة واحدة، وهذا يناسب فريقاً من شخصين.
+### 4. In real games
+- *Signalis*: Elster reaches what looks like an ending, then finds another layer ahead. [Signalis: A Love Letter to Silent Hill 2](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) describes the next cycle as the point where the story really starts. A real ending is marked by a results screen with its name and your play statistics, as described in [Playstyles in Signalis](https://gamestudies.org/2502/articles/kalmanlehto/).
+- *Amnesia: The Bunker* has a small version. The player comes out into the pillbox, sees the sky, and thinks they made it, then realizes the sniper is waiting and they must go back down. Asked for a narrative beat he was proud of, the team lead chose this one: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-أسوأ موضع للرتابة هو الدقائق التي تلي كشفاً كبيراً. اللاعب خرج للتو بسؤال ملتهب، فإذا أعدته إلى ساعة من المهام اللطيفة تبخر السؤال ومعه اهتمامه. وتخرب أيضاً حين تعاقب من فهم: إن أدرك اللاعب معنى الروتين في المرة الثانية فاسمح له بتخطي خطواته، واجعل التخطي نفسه يعني شيئاً في القصة.
+### 5. In production
+- Store a `false_end_seen` flag in a `ConfigFile`. The main menu scene reads it in `_ready()`, swaps the background, and keeps Continue as the first selected option.
+- Save just before the false ending, so a player who quits loses nothing.
+- If time is short, the cheapest convincing version is one polished still shot and a menu with a changed picture and the sound of wind.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمكن أن تشير في كل إعادة للروتين إلى تفصيل واحد جديد يلمّح إلى ما يتجنبه البطل؟
-> **شرط الرفض:** إذا وُجد مقطعان متطابقان تماماً، أو مرّت أكثر من أربع دقائق هادئة لا يستطيع المختبِر أن يقول بعدها ما الذي يؤجَّل، فاحذف المقطع.
+### 6. Limits
+The danger is that it works too well: a player believes it, uninstalls, and writes that the game is short and cut off. If more than one tester in eight quits and does not return, strengthen the menu sign. Do it once. A second fake teaches the player not to believe the real ending.
 
----
+### 7. Taste test
+> **Ask:** If the game stopped at the false ending, would it feel like a complete story, even a sad and unfinished one?
+>
+> **Reject if:** the rest is interrupted before forty seconds pass, or the player returns to the same tools and rules without a loss. That is a late jump scare.
 
-## 07. النهاية الخادعة التي تكسر جدار الأمان (The False Climax & Second Descent)
+## 08. Plant ten clues that read two ways
 
-### 1. الجوهر البشري
-راقب يدي اللاعب عند شاشة الختام: ينزل ذراع التحكم إلى حجره ويرتخي كتفاه. هذه اللحظة من الاسترخاء لا تحصل عليها داخل الكابوس مهما فعلت، لأن المتوتر يتوقع الضربة. النهاية الخادعة تمنحه راحة كاملة يستحقها، ثم تتركه يكتشف أن اللعبة لم تكن قد انتهت. والأذى هنا موجّه لشيء أعمق من الخوف: لقد قَبِل هذه النهاية. رضي بأن يترك الأبطال هناك، وها هو يُسأل إن كان سيرجع إليهم.
+**Use when:** you are about to write the truth scene and need evidence with two readings in the first hour.
 
-### 2. التنفيذ العملي
-- ضع الختام الزائف عند **60–70%** من زمن اللعب، بعد مواجهة تبدو أخيرة ويصرف فيها اللاعب ذخيرته فعلاً.
-- أعطه كل علامات النهاية: لقطة أخيرة مستقرة، صمت، عنوان اللعبة. ابدأ بمدة بين 40 و90 ثانية، ولا تقطعها بصرخة.
-- اترك **خيطاً واحداً** غير محلول وظاهراً: اسم لم يُنطق، أو باب رآه اللاعب ولم يفتحه.
-- ما بعد العودة يجب أن يلعب بقانون مختلف. اسحب أداة، أو غيّر المنظور، أو أخفِ الواجهة. لو عادت القواعد نفسها فقد أضفت فصلاً ولم تكسر شيئاً.
+### 1. Human core
+There is a cheap test for any reveal. After the ending, hand the player the first note they found and ask them to read it aloud. If they read it in the old tone, the reveal only added information. If they stop halfway through the line, something turned over.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** باب النفق ينفتح على شروق الشمس وموسيقى أمل. بعد ثانيتين يظهر وجه الوحش بصوت مدوٍّ: «هل ظننت أن الأمر انتهى؟» وتبدأ مطاردة في النفق نفسه.
-- **حيّ ✅ (ذائقة بشرية):** باب النفق نفسه والشروق نفسه. يمشي البطل حتى موقف الحافلات ويجلس. تظهر أسماء الفريق كاملة، ثم القائمة الرئيسية، وخلفيتها موقف الحافلات. بعد قليل تنتبه أن الجالس في الخلفية ما زال ينتظر، وأن زر «متابعة» لم يختف.
+### 2. In practice
+- Before writing the reveal, list **ten early elements** in two columns: how it reads now, how it reads later. Anything with one reading leaves the table.
+- Reduce the truth to a sentence of **twelve words** at most. If you need more, you are explaining.
+- Reveal through something the player has already seen: a watch, a handwriting, a ringtone. A new object reinterprets nothing.
+- After the reveal, give three to five minutes of walking through an old place with no threat and no commentary.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Signalis:** تبلغ إلستر ما يبدو ختاماً، ثم تكتشف أن أمامها طبقة أخرى. ويصف [Signalis: A Love Letter to Silent Hill 2](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) الدورة التالية بأنها الموضع الذي تبدأ فيه القصة فعلاً. والختام الحقيقي له علامته؛ شاشة نتائج تحمل اسم النهاية وإحصاءات لعبك، كما تصفها دراسة [Playstyles in Signalis](https://gamestudies.org/2502/articles/kalmanlehto/).
-- **Amnesia: The Bunker:** نسخة مصغرة من الحيلة نفسها. يخرج اللاعب إلى الدشمة ويرى السماء فيظن أنه نجا، ثم يفهم أن القناص ينتظره وأن عليه النزول ثانية. حين سُئل قائد الفريق عن نقطة سردية يفخر بها اختار هذه: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
+### 3. Dead vs alive
+- **Dead:** a note on the fridge: "Don't forget the oven. Love you." At the end, a montage replays twenty earlier shots while an inner voice says: "She was dead all along, and I wrote every one of those notes!"
+- **Alive:** the same note on the same fridge. Near the end the protagonist signs a receipt at the morgue with the camera close to his hand. The f with the long tail is the same f. You go back to the kitchen alone, and there are fourteen notes on the fridge.
 
-### 5. تطبيقها في الإنتاج
-احفظ في `ConfigFile` علامة `false_end_seen`، ودع مشهد القائمة الرئيسية يقرأها عند `_ready()` ليبدّل الخلفية ويبقي زر المتابعة أول خيار محدد. احفظ تقدم اللاعب قبل الختام الزائف بلحظة، حتى لا يفقد شيئاً إذا أغلق اللعبة. ولو كان وقتك ضيقاً، فإن أرخص نسخة مقنعة هي لقطة ثابتة واحدة مصقولة وقائمة تغيّرت فيها صورة وصوت ريح.
+### 4. In real games
+- *Silent Hill 2*: the videotape in the hotel room shows what James did, and the letter, Maria, the creatures, and his strange patience at the start all change meaning. This article warns that discussion makes the ending the destination of every earlier scene, when play is less tidy: [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f).
+- *SOMA*: the question this article aims at you is what if you found out you were the copy. After that, the chair in the Toronto clinic becomes a different scene: [How SOMA Creates Existential Dread](https://www.gamedeveloper.com/design/how-i-soma-i-creates-existential-dread).
+- *Crow Country*, from play: the identity the heroine introduces herself with is part of the trick, with hints placed long before the reveal.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الخطر الحقيقي أن ينجح الختام أكثر من اللازم: لاعب يصدّقه، يحذف اللعبة، ويكتب أنها قصيرة ومبتورة. قِس ذلك في الاختبار؛ إن أغلق أكثر من واحد من كل ثمانية ولم يعد، فقوِّ العلامة في القائمة. وتخرب الحيلة تماماً إذا كررتها. خدعة ثانية تعلّم اللاعب ألا يصدق الثالثة، حتى حين تكون هي النهاية فعلاً.
+### 5. In production
+- Set a team rule that no asset changes after the reveal. The note keeps the same texture file in `albedo_texture`, and the signature is drawn in Blender or scanned from paper in the same person's handwriting.
+- Go through the table with a tester who finished the game and ask of each: "When did you get this?" Elements nobody mentions need clearer light or a spot on the player's path.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو توقفت اللعبة عند الختام الزائف، هل تبدو قصة مكتملة وإن كانت حزينة وناقصة؟
-> **شرط الرفض:** إذا انقطعت الراحة قبل مرور أربعين ثانية، أو عاد اللاعب إلى الأدوات والقواعد نفسها دون خسارة، فالنهاية الخادعة مجرد فزعة متأخرة.
+### 6. Limits
+A reveal that overturns everything leaves the player with no ground. If the wife, the house, and the town are all illusions, no clue they gathered means anything. Fix three facts that stay the same before and after. It also fails when the mechanics contradict it: a creature that killed someone in front of witnesses cannot become imaginary for free.
 
----
+### 7. Taste test
+> **Ask:** Can someone who finished the game name, unaided, five things from the first hour whose meaning changed?
+>
+> **Reject if:** the reveal needs a flashback montage or a character who explains the links. The early evidence is missing or invisible.
 
-## 08. الكشف الذي يعيد تأويل كل ما سبقه (Retroactive Reinterpretation Reveal)
+## 09. Make every loop leave a scar
 
-### 1. الجوهر البشري
-هناك اختبار رخيص لأي كشف: أعطِ اللاعب بعد النهاية أول ورقة وجدها في اللعبة، واطلب منه أن يقرأها بصوت عالٍ. إن قرأها بالنبرة القديمة فالكشف أضاف معلومة وحسب. وإن توقف في منتصف السطر فقد انقلب شيء. المتعة المؤلمة هنا تأتي من أن الحقيقة كانت في يده منذ البداية، وأنه نظر إليها ومرّ. لا أحد يحب أن يُخدع، لكننا نحترم من خدعنا وهو يضع الدليل أمامنا.
+**Use when:** the player returns to the same place or the same day more than once.
 
-### 2. التنفيذ العملي
-- قبل كتابة الكشف، جهّز جدولاً من **عشرة عناصر مبكرة** بعمودين: كيف تُفهم الآن، وكيف تُفهم لاحقاً. العنصر الذي يحمل قراءة واحدة يخرج من الجدول.
-- اختصر الحقيقة في جملة لا تتجاوز **اثنتي عشرة كلمة**. إن احتجت أكثر فأنت تشرح.
-- اكشف عبر شيء رآه اللاعب من قبل: ساعة، خط يد، نغمة رنين. الشيء الجديد لا يعيد تأويل شيء.
-- بعد الكشف امنح ثلاث إلى خمس دقائق من المشي في مكان قديم بلا تهديد ولا تعليق. اللاعب يحتاج وقتاً ليعيد الترتيب وحده.
+### 1. Human core
+*Alan Wake 2* closes on the idea that its story is a spiral and not a loop. Someone who has the same fight with their father every holiday comes back with a louder voice, less patience, and the next sentence already known. A closed loop tells the player nothing matters. A spiral tells them everything is counted, the repeat included.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ورقة على الثلاجة: «لا تنسَ الفرن. أحبك». في النهاية يعرض مشهد سريع عشرين لقطة سابقة، ويقول صوت داخلي: «كانت ميتة منذ البداية، وكل الأوراق كنت أكتبها أنا!»
-- **حيّ ✅ (ذائقة بشرية):** الورقة نفسها على الثلاجة. قرب النهاية يوقّع البطل على إيصال في المشرحة، والكاميرا قريبة من يده. حرف الفاء بذيله الطويل هو الحرف نفسه. تعود إلى المطبخ وحدك، وعلى الثلاجة أربع عشرة ورقة. (EN on the note: "Don't forget the oven. Love you.")
+### 2. In practice
+- Start with **four loops** that shrink: 20 minutes, 14, 9, then 4. The acceleration alone makes the player feel the slide.
+- Keep a scar ledger. Every loop leaves one mark on the body, one mark on the place, and one changed sentence.
+- Put something irreversible in the second loop specifically. Until then the player assumes repetition is a safety net.
+- Raise the protagonist's awareness one step each time: puzzled, then remembering, then ahead of the event, then trying not to reach it.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Silent Hill 2:** شريط الفيديو في غرفة الفندق يكشف ما فعله جيمس، فتتغير دفعة واحدة دلالة الرسالة وماريا والمخلوقات وصبره الغريب في أول اللعبة. ويحذّر هذا المقال من أن النقاش يجعل النهاية وجهة كل مشهد قبلها، واللعب نفسه أقل ترتيباً من ذلك: [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f).
-- **SOMA:** السؤال الذي يقلب الموازين في هذه المقالة موجّه إليك أنت: ماذا لو اكتشفت أنك النسخة؟ بعدها يصير مشهد الكرسي في عيادة تورنتو شيئاً آخر: [How SOMA Creates Existential Dread](https://www.gamedeveloper.com/design/how-i-soma-i-creates-existential-dread).
-- **Crow Country:** ملاحظة من اللعب: هوية البطلة التي تعرّف بها نفسها جزء من الخدعة، والتلميحات إليها موزعة قبل الكشف بوقت طويل.
+### 3. Dead vs alive
+- **Dead:** the phone rings at 3:07 for the fourth time. The call is word for word the same. The protagonist says: "No! I'm trapped in a time loop!" Then you solve the same clock puzzle with the same numbers.
+- **Alive:** the phone rings at 3:07 for the fourth time. The protagonist picks up before the second ring and speaks first: "I know. Don't say it." A long silence on the other end, then: "I wasn't going to, this time."
 
-### 5. تطبيقها في الإنتاج
-ضع قاعدة للفريق: ممنوع تغيير أي أصل بعد الكشف. الورقة تستعمل ملف الخامة ذاته في `albedo_texture` قبله وبعده، والتوقيع مرسوم في Blender أو على ورق ممسوح بخط الشخص نفسه. راجع جدول العناصر العشرة مع مختبِر أنهى اللعبة، واسأله عن كل عنصر: «متى فهمته؟». العناصر التي لم يذكرها أحد تحتاج إضاءة أوضح أو موضعاً في طريق اللاعب.
+### 4. In real games
+- *Alan Wake 2*: Alan has been stuck for years rewriting the same story, and the repetition is played through writing on the board as well as replaying the level. Sam Lake's interview explains how writing and investigation became tangible mechanics: [GamesBeat interview](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/).
+- *OMORI*: on one return to the dream world, Mari remembers that she is dead and disappears, and a cheerful new Mari who remembers nothing takes her place. Then the friends forget Basil's face, his name, and finally that he existed. The analyst praises this stretch because the fantasy is now fighting itself: [OMORI's Fantastical Pacing Problem](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-كشف يقلب كل شيء معاً يترك اللاعب بلا أرض. إن كانت الزوجة وهماً والبيت وهماً والمدينة وهماً، فلا معنى لأي دليل جمعه. ثبّت ثلاث حقائق تبقى كما هي قبل الكشف وبعده. ويفشل أيضاً حين تناقضه الآليات: مخلوق قتل شخصية أمام شهود لا يمكن أن يصبح فجأة خيالاً دون ثمن.
+### 5. In production
+- Build one scene and a global `loop_count`. Sort nodes into groups `loop_1` to `loop_4` and enable the right ones in `_ready()`.
+- Mark the place with `Decal` nodes that accumulate and are never replaced, so players see their old scratches under the new ones.
+- Save the ledger in a `Resource` with `ResourceSaver.save` so scars survive closing the game. Each later loop costs a small part of the first.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع من أنهى اللعبة أن يذكر، بلا مساعدة، خمسة أشياء من الساعة الأولى تغيّر معناها؟
-> **شرط الرفض:** إذا احتاج الكشف إلى مونتاج استرجاعي أو شخصية تشرح الروابط، فالأدلة المبكرة غير موجودة أو غير مرئية.
+### 6. Limits
+The spiral dies at the first puzzle that must be solved again unchanged. Knowledge must shorten the way, so a lock whose code the player knows opens at once. Watch how death overlaps with the loop. The director of *Alan Wake 2* says replaying a section after dying makes the surprise predictable, so a player who dies three times in loop three has lived six loops instead of three: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
 
----
+### 7. Taste test
+> **Ask:** If you shuffled one screenshot from each loop, could someone who has never played sort them from oldest to newest?
+>
+> **Reject if:** a whole loop can be deleted and the scar ledger loses nothing. That is a circle, not a turn of the spiral.
 
-## 09. اللولب السردي المتصاعد لا الدائرة المغلقة (The Escalating Spiral Over Flat Time Loops)
+## 10. Make two worlds change each other
 
-### 1. الجوهر البشري
-«إنها ليست حلقة، إنها لولب.» بهذا المعنى تختم Alan Wake 2 حكايتها، وهي أدق وصف لما يفعله التكرار بالإنسان. من يعود إلى الشجار ذاته مع أبيه كل عيد لا يعود الشخص نفسه: صوته أعلى قليلاً، وصبره أقصر، ويعرف الجملة التي ستأتي. في اللولب يمر اللاعب بالمكان ذاته وهو يحمل ما أخذه منه المكان في المرة السابقة. الدائرة المغلقة تقول له إن شيئاً لا يهم. اللولب يقول إن كل شيء يُحسب، حتى الإعادة.
+**Use when:** you are running two protagonists or two parallel worlds, or players clearly prefer one of them.
 
-### 2. التنفيذ العملي
-- ابدأ بـ **أربع دورات** تقصر تدريجياً: 20 دقيقة، ثم 14، ثم 9، ثم 4. التسارع وحده يشعر اللاعب بالانحدار.
-- افتح «دفتر ندوب»: في كل دورة يبقى أثر على الجسد، وأثر في المكان، وجملة واحدة تغيّرت.
-- اجعل شيئاً لا رجعة فيه يحدث في الدورة الثانية تحديداً. قبلها يظن اللاعب أن الإعادة شبكة أمان.
-- ارفع وعي البطل درجة كل مرة: يستغرب، ثم يتذكر، ثم يسبق الحدث، ثم يحاول ألا يصل إليه.
+### 1. Human core
+A cup of coffee in a roadside diner, in ordinary light. Open the game with it and nobody looks up. Put it after an hour in a city where the sun never rises and it becomes precious. The real world gives the nightmare something to threaten, and the nightmare leaves a suspicion behind: why did the waitress pause before answering?
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يرن الهاتف عند 3:07 للمرة الرابعة. المكالمة مطابقة حرفياً، والبطل يقول: «لا! أنا عالق في حلقة زمنية!» ثم تعيد حل لغز الساعة نفسه بالأرقام نفسها.
-- **حيّ ✅ (ذائقة بشرية):** يرن الهاتف عند 3:07 للمرة الرابعة. يرفع البطل السماعة قبل الرنة الثانية ويقول قبل أن يتكلم أحد: «أدري. لا تقولينها.» وعلى الطرف الآخر صمت طويل، ثم: «هالمرة ما كنت بقولها.» (EN: "I know. Don't say it." / "I wasn't going to, this time.")
+### 2. In practice
+- Separate the worlds by **three concrete laws**: the light source, the core verb (question people here, rearrange the place there), and the logic of distance.
+- Link them in every chapter with one object that appears on both sides and one consequence: what you did there changes a line or a door here.
+- Start at 60% real to 40% surreal, then flip it near the climax. Never stay in one for more than 40 minutes.
+- Cut when the question appears and hold its answer for the other side. A cut after the answer gives the player a comfortable place to quit.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Alan Wake 2:** آلان عالق سنوات يعيد كتابة القصة نفسها، والتكرار يُلعب عبر الكتابة على اللوح لا عبر إعادة المرحلة فقط. حوار سام ليك يشرح تحويل الكتابة والتحقيق إلى آليات ملموسة: [مقابلة GamesBeat](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/).
-- **OMORI:** في إحدى العودات إلى عالم الحلم تتذكر ماري أنها ميتة وتختفي، فتحل محلها ماري جديدة مرحة لا تذكر شيئاً، ثم ينسى الأصدقاء وجه باسل فاسمه فوجوده كله. يمدح المحلل هذا المقطع لأن الخيال صار فيه يحارب نفسه: [OMORI's Fantastical Pacing Problem](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/).
+### 3. Dead vs alive
+- **Dead:** the detective questions a gas station clerk. The screen flickers and the clerk is a monster for two seconds, then normal again. She thinks: "I must be tired." It happens in every interview.
+- **Alive:** the interview is entirely ordinary, and the clerk answers while counting change: "Twenty-three. There you go." Half an hour later, on the other side, you find a gas station with no pumps and a ledger with nothing in it but 23. When you return, you count the change yourself.
 
-### 5. تطبيقها في الإنتاج
-ابنِ مشهداً واحداً، وأضف عداداً عاماً `loop_count`. وزّع العقد على مجموعات `loop_1` إلى `loop_4`، وفعّل ما يناسب الدورة عند `_ready()`. آثار المكان تُصنع بعقد `Decal` تتراكم ولا تُستبدل، فيرى اللاعب خدوشه القديمة تحت الجديدة. احفظ الدفتر في `Resource` بواسطة `ResourceSaver.save` حتى تبقى الندوب بعد إغلاق اللعبة. كل دورة لاحقة تكلف جزءاً صغيراً من تكلفة الأولى.
+### 4. In real games
+- *Alan Wake 2*: director Kyle Rowley says two playable characters pushed the team to set the stories apart, one leaning toward paranoia and the other entering a supernatural world entirely foreign to her: [Alan Wake 2: The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/). Sam Lake discusses the design of the two protagonists in the [GamesBeat interview](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/).
+- One visual analysis describes how the town speaks through honey-warm lamps, while the other world gives itself away in cold reflections and restrained neon: [From Neon to Candlelight](https://designooor.com/alan-wake-2/).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يموت اللولب عند أول لغز يُطلب حله مرة ثانية كما هو. المعرفة التي كسبها اللاعب يجب أن تختصر الطريق: القفل الذي عرف رقمه يُفتح مباشرة. وانتبه إلى تداخل الموت مع الدورة؛ يذكر مخرج Alan Wake 2 أن إعادة المقطع بعد الموت تجعل المفاجئ متوقعاً، فإذا مات اللاعب ثلاث مرات في الدورة الثالثة فقد عاش ست دورات لا ثلاثاً: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
+### 5. In production
+- Give each world its own `Environment` file and its own audio bus layout, swapped with `AudioServer.set_bus_layout`.
+- Write a four-column table for the chapters: the shared object, what the player sees here, what they see there, and what changed on return. Fill all four before building a chapter.
+- To save work, reuse one building on both sides, with some of its rooms rotated 90 degrees in Blender and their doors removed.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو عرضت لقطة شاشة من كل دورة بلا ترتيب، هل يستطيع شخص لم يلعب أن يرتبها من الأقدم إلى الأحدث؟
-> **شرط الرفض:** إذا أمكن حذف دورة كاملة دون أن ينقص دفتر الندوب شيئاً، فهي دائرة وليست لفة من اللولب.
+### 6. Limits
+It fails when players love one world and put up with the other. After chapter two, ask testers: "If you could skip one side, which would it be?" If seven in ten choose the same side, you have a game and an ad for it. Usually all the important questions sit on one side, so move one across. Repeated flickering between worlds inside a scene uses up the difference you built.
 
----
+### 7. Taste test
+> **Ask:** Can you point on screen to at least one consequence per chapter that crossed from one world to the other?
+>
+> **Reject if:** you could play one path in full and then the other without any scene losing its meaning. Those are two separate stories.
 
-## 10. الازدواج السردي بين الواقعي والسريالي (Dual-Reality Narrative Counterpoint)
+## 11. Let small habits decide the ending
 
-### 1. الجوهر البشري
-فنجان قهوة في مطعم على الطريق، ونادلة تسأل محققة عن حالها، وضوء صباح عادي على الطاولة. لو بدأت اللعبة بهذا المشهد لما التفت إليه أحد. لو جاء بعد ساعة في مدينة لا تطلع عليها الشمس، يصير أغلى ما في اللعبة. العالم الواقعي يعطي الكابوس شيئاً يهدده، والكابوس يعطي الواقع ارتياباً لا يزول: لماذا توقفت النادلة قبل أن تجيب؟ كل طرف يقرض الآخر ما ينقصه، ومن يكتب أحدهما فقط يبقى بلا قياس.
+**Use when:** you are choosing what decides the ending, before you code any counter or final choice.
 
-### 2. التنفيذ العملي
-- افصل العالمين في **ثلاثة قوانين ملموسة**: مصدر الضوء، والفعل الأساسي (تسأل الناس هنا، وتعيد ترتيب المكان هناك)، ومنطق المسافة.
-- اربطهما في كل فصل بغرض واحد يظهر في الجهتين، وبأثر واحد: ما فعلته هناك يغيّر سطراً أو باباً هنا.
-- ابدأ بنسبة 60% واقعي إلى 40% سريالي، ثم اعكسها قرب الذروة. لا تترك أحدهما أكثر من 40 دقيقة.
-- انتقل عند ظهور السؤال، وأجّل جوابه إلى الجهة الأخرى. القطع بعد الجواب يعطي اللاعب نقطة خروج مريحة.
+### 1. Human core
+Show a good and evil meter and the player starts managing a reputation. Loss does not work that way. One opens the dead person's photo twenty times a day, one changes the subject, one works to exhaustion. An ending that reads small habits tells you something you never said aloud.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** المحققة تستجوب بائع محطة الوقود، فتومض الشاشة ويصير البائع مسخاً لثانيتين ثم يعود. تقول لنفسها: «لا بد أنني متعبة». يتكرر الوميض في كل استجواب.
-- **حيّ ✅ (ذائقة بشرية):** الاستجواب عادي تماماً، والبائع يرد وهو يعد الباقي: «ثلاثة وعشرين ريال. تفضلي». (EN: "Twenty-three. There you go.") بعد نصف ساعة، في الجهة الأخرى، تجد محطة وقود بلا مضخات، ودفتراً لا يحوي إلا الرقم 23. حين ترجع، تعد الباقي بنفسك.
+### 2. In practice
+- Define **three postures** toward the same wound, such as clings, flees, lets go. Never rank them from best to worst in any document.
+- Pick four to six natural behaviors per posture: time spent in front of an object, number of heals, leaving a dialogue early. Start with one point per behavior and no weights.
+- Close the count at the last 15% of the game, and decide in advance what happens on a tie.
+- Hide the system completely. At the end show only the ending's name and let curiosity work.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Alan Wake 2:** يذكر المخرج كايل رولي أن وجود شخصيتين قابلتين للعب دفع الفريق إلى تمييز القصتين: واحدة تميل إلى الارتياب، وأخرى تدخل عالماً خارقاً غريباً عليها تماماً: [Alan Wake 2: The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/). ويتناول سام ليك هندسة البطلين المزدوجين في [مقابلة GamesBeat](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/).
-- يصف تحليل بصري كيف تتكلم البلدة بمصابيح دافئة كالعسل، ويعترف العالم الآخر بنفسه في انعكاسات باردة ونيون منضبط: [From Neon to Candlelight](https://designooor.com/alan-wake-2/).
+### 3. Dead vs alive
+- **Dead:** the last hospital room. Two choices appear: "Forgive yourself" in blue and "Punish yourself" in red. The first makes the sun rise.
+- **Alive:** the same room with no choices. Because you went back to your sister's photo eleven times, the protagonist sits on the edge of the bed and stays. Had you opened it once, he would have hung up his coat, then taken it and left before the doctor came.
 
-### 5. تطبيقها في الإنتاج
-لكل عالم ملف `Environment` مستقل، ومخطط ناقلات صوتية خاص تبدّله بـ `AudioServer.set_bus_layout`. اكتب للفصول جدولاً من أربعة أعمدة: الغرض المشترك، ما يراه اللاعب هنا، ما يراه هناك، ما الذي تغيّر بعد العودة. لا تبدأ بناء الفصل قبل امتلاء الأعمدة الأربعة. ولتوفير الجهد أعد استعمال مبنى واحد في الجهتين، مع تدوير بعض غرفه في Blender 90 درجة وحذف أبوابه.
+### 4. In real games
+- *Signalis*: a peer-reviewed study details how hidden statistics settle three endings after the last fight, with no moral choice. Violent combat and taking damage push toward Promise, high health and lingering with characters and memory scenes toward Leave, cold speed toward Memory. It cautions that the list of factors comes from player sites: [Playstyles in Signalis](https://gamestudies.org/2502/articles/kalmanlehto/).
+- *Silent Hill 2*: the same study says most of its points come from narrative acts such as reading letters and listening to dialogue, with some effect from average health. [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) says you sit through its conversations without knowing which detail will matter.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يفشل الازدواج حين يحب اللاعبون عالماً ويتحملون الآخر. اسأل المختبرين بعد الفصل الثاني: «لو خيّرناك أن تتخطى جهة، أيّهما تختار؟». إن اختار سبعة من عشرة الجهة نفسها فعندك لعبة وإعلان عنها. السبب غالباً أن الأسئلة المهمة كلها في جهة واحدة، فانقل واحداً منها. والوميض المتكرر بين العالمين داخل المشهد يستهلك الفارق الذي بنيته.
+### 5. In production
+- Write an Autoload called `Posture` with a dictionary of three numbers and an `add(kind)` function. Measure time in front of objects with `Area3D`, its `body_entered` and `body_exited` signals, and `Time.get_ticks_msec()`.
+- Add a debug screen with live numbers, and record three sessions by different players, one per posture. If two give the same ending, pick other behaviors.
+- Three short final scenes in one room cost less than three branching chapters.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد في كل فصل أثر واحد على الأقل انتقل من عالم إلى الآخر وتستطيع الإشارة إليه على الشاشة؟
-> **شرط الرفض:** إذا أمكن لعب أحد المسارين كاملاً ثم الآخر كاملاً دون أن يفقد أي مشهد معناه، فهما قصتان متجاورتان.
+### 6. Limits
+The worst mistake is confusing low skill with a state of mind. A new player dies often because of the camera, and the game rules that they do not want to live. Pick behaviors anyone can do or skip with equal ease, and never make self-harm a result that unlocks like an achievement. The study notes that the game's label may contradict how players see their own style, so avoid closing text that describes them.
 
----
+### 7. Taste test
+> **Ask:** Can every ending be defended as an understandable response to the same loss, with none of them as the prize?
+>
+> **Reject if:** a tester asks how to get the good ending and your document has an answer ready. That is a morality meter in disguise.
 
-## 11. تعدد النهايات كتجسيد للحالة النفسية لا للخير والشر (Psychological-State Endings Over Binary Morality)
+## 12. Keep a register of what you leave unexplained
 
-### 1. الجوهر البشري
-حين يظهر عدّاد الخير والشر على الشاشة يبدأ اللاعب بالحساب: أنقذ هذا، أسرق ذاك، وأبقى في المنطقة البيضاء. يتوقف عن التصرف ويبدأ بإدارة سمعته. لكن الناس لا يعيشون الفقد كاختيار بين الفضيلة والرذيلة. واحد يفتح صورة المتوفى عشرين مرة في اليوم، وآخر يغيّر الموضوع كلما ذُكر اسمه، وثالث يرمي نفسه في العمل حتى الإنهاك. هذه وضعيات، وكلها مفهومة. النهاية التي تقرأ وضعيتك من عاداتك الصغيرة تخبرك بشيء عنك لم تقله بصوت عالٍ.
+**Use when:** you are deciding what not to explain, or you find a document that answers everything.
 
-### 2. التنفيذ العملي
-- عرّف **ثلاث وضعيات** تجاه الجرح نفسه، مثل: يتشبث، يهرب، يترك. ولا ترتّبها من الأفضل إلى الأسوأ في أي وثيقة.
-- اختر لكل وضعية من أربعة إلى ستة سلوكيات طبيعية: مدة الوقوف أمام غرض، عدد مرات العلاج، ترك حوار قبل نهايته. ابدأ بنقطة واحدة لكل سلوك دون أوزان معقدة.
-- أغلق الحساب عند آخر 15% من اللعبة، وحدد مسبقاً ما يحدث عند التعادل.
-- أخفِ النظام تماماً. اعرض في الختام اسم النهاية فقط، ودع الفضول يعمل.
+### 1. Human core
+In *Little Nightmares*, Six crawls between two walls while a pair of arms feels around for her. You do not see their owner. Shown in full, it would be one model by one artist. Hidden, it becomes whatever suits each player, such as an uncle they feared or the stairs of an old house.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة المستشفى الأخيرة. يظهر خياران: «سامح نفسك» و«عاقب نفسك». الأول أزرق والثاني أحمر، وبعد الأول تشرق الشمس من النافذة.
-- **حيّ ✅ (ذائقة بشرية):** الغرفة نفسها بلا خيارات. لأنك رجعت طوال اللعبة إلى صورة أختك إحدى عشرة مرة، يجلس البطل على حافة السرير ويبقى. ولو كنت لم تفتحها إلا مرة، لعلّق معطفه، ثم أخذه وخرج قبل أن يصل الطبيب.
+### 2. In practice
+- Allow **five gaps at most** in the whole game. Write the answer to each in a closed file only the writer sees. A gap whose answer you do not know is negligence.
+- Give each gap three true clues and remove the fourth. Start by removing the one that answers "why."
+- Show the trace at body scale: the number of plates, the height of a scratch, the direction of a chair. Measurements give imagination something to hold.
+- Do not announce the gap. "You will never understand" turns it into an ad for a sequel.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Signalis:** تفصّل دراسة محكّمة كيف تُحسم ثلاث نهايات بإحصاءات خفية بعد آخر قتال، دون أي خيار أخلاقي. القتال العنيف وتلقي الضرر يدفعان نحو Promise، والصحة العالية والتأني مع الشخصيات ومشاهد الذاكرة يدفعان نحو Leave، والسرعة الباردة نحو Memory. وتنبّه الدراسة إلى أن قائمة العوامل مأخوذة من مواقع اللاعبين: [Playstyles in Signalis](https://gamestudies.org/2502/articles/kalmanlehto/).
-- **Silent Hill 2:** تذكر الدراسة نفسها أن أغلب نقاطها تأتي من أفعال سردية كقراءة الرسائل والاستماع للحوارات، مع أثر لمتوسط الصحة. ويقول مقال [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) إنك تحتمل المحادثة فيها دون أن تعرف أي تفصيلة ستهم.
+### 3. Dead vs alive
+- **Dead:** an orphanage bedroom with "HE COMES AT NIGHT" in blood on the wall. A diary beside it explains that the director was summoning an ancient entity, with a drawing.
+- **Alive:** the same bedroom. Six small beds, neatly made. A seventh has been taken apart and wedged behind the door from the inside. The door frame carries the children's heights in pencil. Above them all, near the ceiling, is one more mark in the same pencil with no name.
 
-### 5. تطبيقها في الإنتاج
-اكتب Autoload باسم `Posture` فيه قاموس من ثلاثة أرقام ودالة `add(kind)`. قِس الوقوف أمام الأغراض بـ `Area3D` مع الإشارتين `body_entered` و`body_exited` و`Time.get_ticks_msec()`. أضف شاشة تصحيح تعرض الأرقام مباشرة، وثلاث جلسات مسجلة للاعبين مختلفين تمثل الوضعيات؛ إذا أعطت جلستان النهاية نفسها فالسلوكيات المختارة لا تفرّق. ثلاثة مشاهد ختامية قصيرة في غرفة واحدة أوفر من ثلاثة فصول متفرعة.
+### 4. In real games
+- *Little Nightmares*: a development report explains that the team wanted the player's imagination to make the place and its residents more disturbing than drawing could. Its examples are the arms and the chefs' masks, which they scratch their faces beneath: [Crafting the Bizarre, Off-Kilter Gameworld of Little Nightmares](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
+- *Alan Wake 2*: Molly Maloney describes the rule as revealing without explaining, and says the player's interpretation is often scarier than the actual one: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
+- *Darkwood*: Artur Kordas discusses provoking the player's imagination as an alternative to quick scares in the [Culture.pl interview](https://culture.pl/en/article/bringing-out-the-fear-in-players-imaginations-a-chat-with-artur-kordas-co-creator-of-video-game).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-أخطر خطأ أن تخلط ضعف المهارة بالحالة النفسية. لاعب جديد يموت كثيراً لأن الكاميرا أربكته، فتحكم عليه اللعبة بأنه لا يريد النجاة. اختر سلوكيات يستطيع الجميع فعلها أو تركها بالسهولة نفسها، ولا تحوّل إيذاء النفس إلى «نتيجة» تُفتح كإنجاز. وتلاحظ الدراسة المذكورة أن تصنيف اللعبة قد يخالف فهم اللاعب لأسلوبه، فتجنّب أي نص ختامي يصفه مباشرة.
+### 5. In production
+- Make that closed file a "gap register" with these columns: the question, the writer's answer, the three clues and where they sit, the removed clue.
+- In the room, use a `SpotLight3D` with a narrow `spot_angle` to light two clues and leave the third at the edge of the light.
+- After each session, ask the tester to write their theory in two lines. Ten sessions should give at least three different theories, all compatible with the clues.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمكن الدفاع عن كل نهاية بوصفها رداً مفهوماً على الفقد نفسه، دون أن تكون واحدة منها «الجائزة»؟
-> **شرط الرفض:** إذا سأل المختبِر «كيف أحصل على النهاية الجيدة؟» وكان في وثيقتك جواب جاهز، فأنت تملك عداد أخلاق مقنّعاً.
+### 6. Limits
+If the usual answer is "no idea, I didn't get it," the gap is wider than the clues and has become fog. Gaps also hurt when they fall on the rules of play, because nobody enjoys guessing why they died. Do not explain everything in a store post after release. One line from the developer erases hundreds of theories that kept people talking about the game.
 
----
+### 7. Taste test
+> **Ask:** Does every gap in the register have a written answer and three clues the player can see without help?
+>
+> **Reject if:** all testers agree on one interpretation, or none of them offers any. Adjust the clues before adding text.
 
-## 12. السرد الصامت عبر الفراغات المتعمدة (Strategic Narrative Gaps & Player Projection)
+## 13. Shrink the guilt behind the catastrophe
 
-### 1. الجوهر البشري
-في Little Nightmares تزحف سيكس داخل فراغ بين جدارين، فتمتد ذراعان وتتحسسان المكان بحثاً عنها. لا ترى صاحبهما. لو أظهرته اللعبة لرأيت مجسّماً واحداً رسمه فنان واحد. لأنها لم تفعل، رأى كل لاعب الشيء الذي يناسبه. الفراغ المتعمد يوظّف ذاكرة اللاعب مصمماً ثانياً: يملأ البقعة بعمّ كان يخافه، أو بدرج بيت قديم. وهذه مادة لا تستطيع أن تكتبها له، ولا تعرف أصلاً أنها عنده.
+**Use when:** the disaster is enormous and nobody feels anything personal about it.
 
-### 2. التنفيذ العملي
-- حدّد **خمسة فراغات كحد أقصى** في اللعبة كلها، واكتب جواب كل منها في ملف مغلق لا يراه إلا الكاتب. الفراغ الذي لا تعرف جوابه إهمال.
-- امنح كل فراغ ثلاث قرائن صحيحة واحذف الرابعة. ابدأ بحذف القرينة التي تجيب عن «لماذا».
-- اعرض الأثر بحجم الجسد: عدد الصحون، ارتفاع الخدش عن الأرض، اتجاه الكرسي. القياس يعطي الخيال شيئاً يمسكه.
-- لا تعلن عن الفراغ. الشخصية التي تقول «لن تفهم أبداً» تحوّله إلى إعلان ترويجي لجزء ثانٍ.
+### 1. Human core
+All he did was see the call and not answer. Most guilt is that size, and because it is small there is nobody to confess it to. Then the sky opens over the city, and some foolish corner of his head decides it is his fault. Nobody fears for a galaxy, but everybody knows a phone screen that says "Missed call."
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة نوم في ملجأ أيتام، وعلى الجدار بالدم: «هو يأتي في الليل». بجانبها يوميات تشرح أن المدير كان يستدعي كياناً قديماً، مع رسم للكيان وتاريخ ظهوره.
-- **حيّ ✅ (ذائقة بشرية):** غرفة النوم نفسها. ستة أسرّة صغيرة مرتبة، وسابع مفكوك ومسنود خلف الباب من الداخل. على إطار الباب علامات طول الأطفال بالقلم، وفوقها كلها، قرب السقف، علامة بالقلم نفسه دون اسم.
+### 2. In practice
+- Write the guilt as an everyday past action in under ten words: "I promised her and forgot," "I pushed him when I was angry." If yours needs a ritual or a secret weapon, find something smaller.
+- Mention it at least five minutes **before the first supernatural event**, with no music.
+- Build a scale of three steps: the small object, the place, the sky. Each step carries a sound or shape from the one before.
+- Every 15 to 20 minutes, bring the disaster back to hand size: a key, a coat, a room number.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Little Nightmares:** يشرح تقرير تطوير اللعبة أن الفريق أراد لخيال اللاعب أن يجعل المكان وسكانه أكثر إزعاجاً مما يقدر عليه الرسم، ويضرب مثالاً بالذراعين وبأقنعة الطباخين التي يحكّون وجوههم من تحتها: [Crafting the Bizarre, Off-Kilter Gameworld of Little Nightmares](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
-- **Alan Wake 2:** تصف مولي مالوني القاعدة بأنها كشف دون شرح، وتقول إن تفسير اللاعب كثيراً ما يكون أشد رعباً من التفسير الفعلي: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
-- **Darkwood:** يتناول أرتور كورداس استثارة خيال اللاعب بديلاً عن الفزع السريع في [حوار Culture.pl](https://culture.pl/en/article/bringing-out-the-fear-in-players-imaginations-a-chat-with-artur-kordas-co-creator-of-video-game).
+### 3. Dead vs alive
+- **Dead:** the sky splits over the town and tentacles come down. A news anchor screams that the Children of the Void have opened the gate, and only the protagonist's pure blood can close it.
+- **Alive:** the sky splits over the same town and a low sound rattles the windows. After a minute the player recognizes the rhythm. It is a phone vibrating on a wooden table, slowed until it fills the sky. The protagonist does not look up. He looks at his pocket.
 
-### 5. تطبيقها في الإنتاج
-أنشئ جدولاً باسم «سجل الفراغات»: السؤال، جواب الكاتب، القرائن الثلاث ومواضعها، والقرينة المحذوفة. في الغرفة، استعمل `SpotLight3D` بقيمة `spot_angle` ضيقة لتضيء قرينتين وتترك الثالثة على حافة الضوء. بعد كل جلسة اطلب من المختبِر أن يكتب نظريته في سطرين. عشر جلسات يجب أن تعطي ثلاث نظريات مختلفة على الأقل، وكلها متوافقة مع القرائن.
+### 4. In real games
+- *FAITH*: all the later horror starts from the aftermath of a failed exorcism, a man who did not finish what he came to do: [FAITH: The Unholy Trinity](https://www.gamedeveloper.com/design/faith-the-unholy-trinity).
+- *Amnesia: The Bunker*: the team lead says the story of the friend and the stalker was added later on top of the gameplay. From play we learn that the thing in the walls is connected to Lambert, the protagonist's companion: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
+- *Signalis*: its short, broken sentences carry personal pain more than lore. [A Love Letter to Silent Hill 2](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) finds under the blood and glitches a sincere love story that became a tragedy for everyone in it.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كان الجواب الغالب «مدري، ما فهمت» فالفراغ أوسع من القرائن، وصار ضباباً. ويضرّ الفراغ حين يقع على قوانين اللعب: لا أحد يستمتع بتخمين سبب موته. واحذر أيضاً من تفسير كل شيء في منشور على المتجر بعد الإصدار. سطر واحد من المطور يمحو مئات النظريات التي كانت تُبقي اللعبة حية بين الناس.
+### 5. In production
+- Record the small sound first, such as the phone buzzing on wood, and make the rest of the scale from it.
+- For the place, play it in Godot at `pitch_scale` 0.25 with `AudioEffectReverb` on its own bus. For the sky, prepare a slower version in an audio editor. Keep the original file untreated in the first and last scenes.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل لكل فراغ في السجل جواب مكتوب، وثلاث قرائن يستطيع اللاعب رؤيتها دون مساعدة؟
-> **شرط الرفض:** إذا اتفق المختبرون كلهم على تفسير واحد، أو لم يقدّم أي منهم تفسيراً، فأعد ضبط القرائن قبل إضافة أي نص.
+### 6. Limits
+If thousands die because a boy lied to his mother, the player laughs or resents the harshness. Leave causality hanging: the protagonist is convinced he caused it, and no document confirms it. It also fails when the wronged person is a tool with no name or temperament. Give them at least one scene unrelated to the guilt, in which they are annoying or funny.
 
----
+### 7. Taste test
+> **Ask:** Can the player describe the protagonist's mistake in a sentence that could be said about someone they know?
+>
+> **Reject if:** the disaster stays clear and complete after you delete the personal mistake from the script. The guilt is stuck on.
 
-## 13. الذنب البشري الصغير كبذرة لكارثة كونية (Intimate Human Guilt Fueling Cosmic Dread)
+## 14. Act out every note before you approve it
 
-### 1. الجوهر البشري
-كل ما فعله أنه رأى المكالمة ولم يرد. كان متعباً، وقال سأتصل غداً. بهذا الحجم يبدأ الذنب عند أغلب الناس، ولأنه صغير لا يجد أحداً يعترف له به. ثم تأتي لعبة وتفتح السماء فوق المدينة، فيشعر البطل في مكان سخيف من رأسه أن هذا بسببه. الكون المتهدم حجمه مجرد، ولا يخاف أحد على مجرّة. لكن اللاعب يعرف تماماً كيف تبدو شاشة هاتف مكتوب عليها «مكالمة فائتة»، ومن هذه الشاشة يدخل الرعب كله.
+**Use when:** you are about to write any note, recording, or letter the player picks up.
 
-### 2. التنفيذ العملي
-- اكتب الذنب بفعل يومي ماضٍ في أقل من عشر كلمات: «وعدتها ونسيت»، «دفعته وأنا غاضب». إن احتاج فعلك إلى طقس أو سلاح سري فابحث عن أصغر منه.
-- اذكره **قبل أول حدث خارق** بخمس دقائق على الأقل، وبلا موسيقى.
-- ابنِ سلّم تكبير من ثلاث درجات: الغرض الصغير، ثم المكان، ثم السماء. كل درجة تحمل صوتاً أو شكلاً من التي قبلها.
-- كل 15–20 دقيقة أعد الكارثة الكبيرة إلى مقاس اليد: مفتاح، معطف، رقم غرفة.
+### 1. Human core
+Before you approve a note, act it out: where the writer stood, what they leaned the paper on, what interrupted them. Nobody writes the history of the facility while someone pounds on the door. They write "batteries in the second drawer," cross it out, then write "tell Ahmed I'm not angry." What hurts is the order of their priorities in that minute.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تنشق السماء فوق البلدة وتنزل منها مجسات. تصرخ مذيعة الأخبار أن طائفة «أبناء العدم» فتحت البوابة، والبطل هو المختار لأن دمه نقي.
-- **حيّ ✅ (ذائقة بشرية):** تنشق السماء فوق البلدة نفسها، ويخرج منها صوت منخفض يهز الزجاج. بعد دقيقة يميّز اللاعب الإيقاع: نغمة اهتزاز هاتف على طاولة خشب، أبطأ ألف مرة. البطل لا ينظر إلى فوق. ينظر إلى جيبه.
+### 2. In practice
+- Set the length at **40 to 90 words**, and keep half of all documents under 30. One long document in the whole game, for a reason.
+- Every page carries one practical fact the player can use and one thing the writer avoids saying.
+- Place it where it could have been written: the back of a medicine box by the bed, a board by the generator. Place and tool are half the story.
+- Start with 25 documents for a five-hour game, at least six minutes apart, then cut five after the first test.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **FAITH: The Unholy Trinity:** كل ما ينفتح لاحقاً من رعب يبدأ من تبعات جلسة طرد أرواح فاشلة، أي من رجل لم يُكمل ما جاء لأجله: [FAITH: The Unholy Trinity](https://www.gamedeveloper.com/design/faith-the-unholy-trinity).
-- **Amnesia: The Bunker:** يذكر قائد الفريق أن حكاية الصديق والمطارد أُضيفت فوق أساس اللعب لاحقاً. ومن اللعب نعرف أن الشيء الساكن في الجدران له علاقة بلامبير، رفيق البطل، فيتغير طعم كل طلقة: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
-- **Signalis:** تحمل الجمل القصيرة المكسورة فيها وجعاً شخصياً يفوق شرح العالم. ويرى كاتب [A Love Letter to Silent Hill 2](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) أن تحت الدم والخلل قصة حب صادقة صارت مأساة لكل من فيها.
+### 3. Dead vs alive
+- **Dead:** a maintenance log: "Day 47. The facility was founded in 1962 for energy research. I fear we have awakened something that should not be awakened."
+- **Alive:** the same log, notes column: "Pump 3 keeps shutting off. I start it, it shuts off. Salem says someone's doing it. They transferred Salem yesterday." Below, in smaller writing: "Pump 3 is running. I didn't turn it on."
 
-### 5. تطبيقها في الإنتاج
-سجّل الصوت الصغير أولاً، مثل اهتزاز الهاتف على الخشب، ثم اصنع منه بقية السلّم. شغّله في Godot بقيمة `pitch_scale` تساوي 0.25 مع `AudioEffectReverb` على ناقل خاص للمكان، ونسخة أبطأ مجهزة في محرر صوت للسماء. احتفظ بالملف الأصل في المشهد الأول والمشهد الأخير دون معالجة. ملف واحد يعطيك ثلاث درجات مترابطة، ولن تحتاج إلى مكتبة أصوات وحوش.
+### 4. In real games
+- *SOMA*: the Frictional team says one level began with scratches on the walls, until they realized the character had a whiteboard marker and changed the drawings. They also say the location of an audio log should tell you something by itself: [The Five Foundational Design Pillars of SOMA](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/).
+- *Amnesia: The Bunker*: the blind soldier encounter came out of the many notes the team wrote about people losing their minds below: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
+- *Crow Country* ties its puzzles to reading the environment and scattered documents, so a page is also a tool. Its developer's rule for a good puzzle is to deliver the visual information and prompt thought without misleading: [Patch Magazine interview](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا مات آلاف الناس لأن صبياً كذب على أمه، فإن اللاعب يضحك أو يغضب من قسوة الحساب. اترك السببية معلّقة: البطل مقتنع أنه السبب، واللعبة لا تؤكد ذلك في أي وثيقة. وتخرب كذلك حين يصبح الطرف المجني عليه أداة لا اسم لها ولا طبع. امنحه مشهداً واحداً على الأقل لا علاقة له بالذنب، يكون فيه مزعجاً أو مضحكاً.
+### 5. In production
+- Write the texts by hand on real paper and scan them. Three friends give you three handwritings.
+- In Godot, show the image with a button that swaps it for a `RichTextLabel` with clear text, for anyone who cannot read it.
+- Store each document in a `Resource` with the image, text, location, writer's name, and what the writer was doing. If that last field is empty, the document has not been written yet.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب أن يصف خطأ البطل بجملة يمكن أن تُقال عن أي شخص يعرفه؟
-> **شرط الرفض:** إذا بقيت الكارثة مفهومة وكاملة بعد حذف الخطأ الشخصي من السيناريو، فالذنب ملصق على ظهرها.
+### 6. Limits
+Nobody reads a moving document in a room where something is chasing them. Put weighty texts in relatively safe places and keep corridor notes to one line. The effect is also lost when some papers can be read and identical ones are decoration, a complaint Chmielarz makes about *SOMA* itself: [The Lost Layer of Narrative Design](https://www.theastronauts.com/2015/09/soma-and-the-lost-layer-of-narrative-design/).
 
----
+### 7. Taste test
+> **Ask:** From the text and its location alone, can you tell what the writer was doing and what they did not want to say?
+>
+> **Reject if:** the document could move to any other room and lose nothing, or it contains a founding year the player never uses.
 
-## 14. الوثائق الميدانية كقصص مصغّرة لا كتل شرح (Diegetic Documents as Micro-Tragedies)
+## 15. End on a rule the player already knows
 
-### 1. الجوهر البشري
-قبل أن تعتمد أي مذكرة، مثّلها. أين كان كاتبها واقفاً؟ على ماذا أسند الورقة؟ ماذا قاطعه؟ لا أحد يكتب تاريخ المنشأة والباب يُطرق عليه. يكتب «البطاريات في الدرج الثاني»، ثم يشطب، ثم يكتب «قولي لأحمد إني ما زعلت». الورقة التي يجدها اللاعب هي آخر شيء فعله إنسان قرر، من بين كل ما يمكن قوله، أن يقول هذا. وما يؤلم هو ترتيب أولوياته في تلك الدقيقة.
+**Use when:** you are writing the last scene and directing the first minute of credits.
 
-### 2. التنفيذ العملي
-- حدد الطول: **40 إلى 90 كلمة**، ونصف الوثائق أقل من 30. وثيقة واحدة طويلة في اللعبة كلها، ولها سبب.
-- كل ورقة تحمل معلومة عملية واحدة يستفيد منها اللاعب، وشيئاً واحداً يتجنب الكاتب قوله.
-- ضعها حيث يمكن أن تُكتب: ظهر علبة دواء قرب السرير، لوح قرب المولد. المكان والأداة نصف القصة.
-- ابدأ بـ 25 وثيقة للعبة من خمس ساعات، بفاصل ست دقائق على الأقل، ثم احذف خمساً بعد أول اختبار.
+### 1. Human core
+A week after finishing the game, you are waiting for an elevator and the last scene comes back. Endings that follow people around are rarely surprising. Usually the game had already shown the law twice, so the player knew what was coming and hoped to be the exception.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** سجل صيانة: «اليوم 47. تأسست المنشأة عام 1962 لأبحاث الطاقة. لاحظنا سلوكاً شاذاً في العينات. أخشى أننا أيقظنا شيئاً لا ينبغي إيقاظه.»
-- **حيّ ✅ (ذائقة بشرية):** سجل الصيانة نفسه، خانة الملاحظات: «المضخة 3 تطفي لحالها. أشغّلها ترجع تطفي. سالم يقول فيه أحد يطفيها. سالم نقلوه أمس.» وتحتها بخط أصغر: «المضخة 3 شغالة. ما شغّلتها أنا.» (EN: "Pump 3 is running. I didn't turn it on.")
+### 2. In practice
+- Build the ending on **a rule the player has seen work twice** on others. The third time, it works on them.
+- Write a closing question with two answers that both hurt. Try it on two people. If they disagree and are both upset, it works.
+- Hold the last shot for 10 to 20 seconds without dialogue, then start the credits with six seconds of silence before any music.
+- Write the last scene, then delete its last sentence. In most drafts that is the one explaining the feeling.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **SOMA:** يحكي فريق Frictional أن أحد المستويات بدأ بخدوش على الجدران، ثم انتبهوا إلى أن الشخصية كانت تملك قلم سبورة فغيّروا الرسوم. ويقولون إن موضع التسجيل الصوتي وحده يجب أن يخبرك بشيء: [The Five Foundational Design Pillars of SOMA](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/).
-- **Amnesia: The Bunker:** كتب الفريق ملاحظات كثيرة عن أناس يفقدون عقولهم في الأسفل، ومن هذه الملاحظات خرجت فكرة الجندي الأعمى كمواجهة فعلية: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
-- **Crow Country:** ترتبط ألغازها بقراءة البيئة والوثائق المتناثرة، فتصبح الورقة أداة لعب أيضاً. وقاعدة اللغز الجيد عند مطورها في [مقابلة Patch Magazine](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country) أن توصل المعلومة البصرية وتدفع إلى التفكير دون تضليل.
+### 3. Dead vs alive
+- **Dead:** a dock and a boat with room for one. The protagonist pushes his brother aboard and says: "Live for both of us. Sacrifice is what makes us human." The orchestra swells and the screen goes white.
+- **Alive:** the same dock. The boat pulls away with the "Board" prompt still floating above it, shrinking along with it. You press the button and nothing happens. The prompt disappears when the boat is very far off. After that you can walk the dock as long as you like.
 
-### 5. تطبيقها في الإنتاج
-اكتب النصوص بخط اليد على ورق حقيقي وامسحها ضوئياً؛ ثلاثة أصدقاء يكفون لثلاثة خطوط مختلفة. في Godot اعرض الصورة، ومعها زر يبدّلها إلى `RichTextLabel` بنص واضح لمن لا يستطيع قراءة الخط. خزّن كل وثيقة في `Resource` فيه الصورة والنص والمكان واسم الكاتب وما كان يفعله. الخانة الأخيرة هي أهمها، فإن بقيت فارغة فالوثيقة لم تُكتب بعد.
+### 4. In real games
+- *SOMA*: Simon stays at the bottom while a copy of him wakes somewhere sunny, by a rule we had already watched work. Thomas Grip says a monster is a fantasy you forget, while the disturbing sides of what existence means stay with you once you begin to understand them: [How SOMA Creates Existential Dread](https://www.gamedeveloper.com/design/how-i-soma-i-creates-existential-dread). One of the team's pillars is that the discussion should arise inside the player instead of being dictated by the game: [Five Pillars of SOMA](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/).
+- *Little Nightmares*, from play: Six finally walks out toward the light after we have seen her eat. Nobody says whether she survived or inherited the place.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-وثيقة مؤثرة في غرفة يطاردك فيها شيء لن يقرأها أحد. ضع النصوص ذات الوزن في أماكن آمنة نسبياً، ودع أوراق الممرات من سطر واحد. ويضيع أثرها أيضاً حين تكون بعض الأوراق مقروءة وأخرى مطابقة لها مجرد زينة؛ هذا مأخذ سجّله خميلارز على SOMA نفسها: [The Lost Layer of Narrative Design](https://www.theastronauts.com/2015/09/soma-and-the-lost-layer-of-narrative-design/).
+### 5. In production
+- In Godot, fade the sound with a `Tween` on `volume_db` to −60 over eight seconds, and leave one sound from the place, such as water or a fan. Let the player control the last shot if you can.
+- Test with a delay. Seven days later, ask every tester: "What's the first thing that comes to mind from the game?" If six in ten mention the ending, it works.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تعرف من نص الورقة وموضعها وحدهما ما الذي كان كاتبها يفعله، وما الذي لم يرد قوله؟
-> **شرط الرفض:** إذا أمكن نقل الوثيقة إلى أي غرفة أخرى دون أن تخسر شيئاً، أو احتوت سنة تأسيس لا يستعملها اللاعب، فاحذفها.
+### 6. Limits
+Cruelty without a prior rule reads as punishment. If a ceiling falls on the survivor in the final second, the writer killed her. What comes next can also spoil it: a "Buy the soundtrack" button over the credits, or an extra scene hinting at a sequel. Keep the main menu quiet after the ending, and leave every sales pitch for the next launch.
 
----
+### 7. Taste test
+> **Ask:** After the ending, can the player point to two earlier moments that told them it would happen?
+>
+> **Reject if:** talk about it stops at "I didn't see that coming" with no question after it, or the last sentence of the game sums up its meaning. Rewrite the ending.
 
-## 15. القصة التي تستمر في رأس اللاعب بعد التتر (Post-Credits Cognitive Aftershock)
+## 16. Put the copy and the original in one room
 
-### 1. الجوهر البشري
-بعد أسبوع من إنهاء اللعبة، وأنت تنتظر المصعد، يرجع إليك المشهد الأخير دون سبب. هذا هو المقياس. النهاية التي تلاحق الناس نادراً ما تكون مفاجئة، وغالباً كانت تتبع قانوناً شرحته اللعبة مرتين من قبل، فعرف اللاعب ما سيحدث وتمنى أن يُستثنى. المفاجأة تُحكى للأصدقاء ثم تنتهي. الحتمية التي رفضنا تصديقها تبقى مفتوحة، لأن الدماغ يعود يفتش عن الدقيقة التي كان يمكن أن يسير فيها كل شيء بشكل آخر، ولا يجدها.
+**Use when:** you are using cloning, mind transfer, or a protagonist who may not be the original.
 
-### 2. التنفيذ العملي
-- ابنِ النهاية على **قاعدة شاهدها اللاعب تعمل مرتين** على غيره. في المرة الثالثة تعمل عليه.
-- صغ سؤالاً ختامياً له جوابان، وكلاهما يوجع. جرّبه على شخصين: إن اختلفا وتضايقا معاً فهو صالح.
-- ثبّت اللقطة الأخيرة بين 10 و20 ثانية بلا حوار، ثم ابدأ أسماء الفريق بست ثوانٍ من الصمت قبل أي موسيقى.
-- اكتب المشهد الأخير، ثم احذف آخر جملة فيه. في أغلب المسودات تكون هي التي تشرح الشعور.
+### 1. Human core
+Most of us hated our own voice the first time we heard it recorded. The horror of the copy stretches that second until it fills a room. After three hours of moving a body, the player treats it as themselves. Then a door opens and that body is sitting there, asking when the procedure starts.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** رصيف ميناء، وقارب يتسع لواحد. يدفع البطل أخاه إلى القارب ويقول: «عش من أجلنا نحن الاثنين. التضحية هي ما يجعلنا بشراً». تعلو الأوركسترا وتبيضّ الشاشة.
-- **حيّ ✅ (ذائقة بشرية):** الرصيف نفسه. القارب يبتعد وعبارة «اصعد» ما زالت ظاهرة فوقه، تصغر معه. تضغط الزر ولا يحدث شيء. تختفي العبارة عندما يصير بعيداً جداً. بعدها تستطيع أن تمشي على الرصيف كما تشاء، ولا يوجد ما تفعله.
+### 2. In practice
+- Introduce copying in **three steps**: a useful tool the player uses on others, then a procedure they undergo without seeing its full result, then both sides in one room.
+- Make the two equal in everything except one memory less than an hour old. A tiny difference hits harder than an evil copy with a red eye.
+- Do not cut control at the transfer. Start with a fade of 1.5 seconds at most and give the hands back at once, so the player feels continuity before thinking about it.
+- Give the one left behind 20 to 30 seconds to talk, in ordinary practical sentences, before they understand.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **SOMA:** يبقى سايمون في القاع بينما تستيقظ نسخة منه في مكان مشمس، والقاعدة التي أنتجت ذلك رأيناها تعمل قبلها. يقول توماس غريب إن الوحش خيال تنساه، أما الجوانب المقلقة من معنى الوجود فتبقى معك حين تبدأ بفهمها: [How SOMA Creates Existential Dread](https://www.gamedeveloper.com/design/how-i-soma-i-creates-existential-dread). ومن ركائز الفريق أن ينشأ النقاش داخل اللاعب نفسه بدل أن تلقّنه اللعبة: [Five Pillars of SOMA](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/).
-- **Little Nightmares:** ملاحظة من اللعب: تخرج سيكس أخيراً نحو الضوء، بعد أن رأيناها تأكل. لا أحد يقول إن كانت قد نجت أم ورثت المكان.
+### 3. Dead vs alive
+- **Dead:** the transfer room, two chairs. The other body stands up and laughs: "There's no room for both of us!" A boss fight starts.
+- **Alive:** the same room. The one in the first chair says: "Didn't feel a thing. Did it work?" Then, after a silence: "Hello? The straps don't open from this side." The release button is in front of you, and the battery gauge has enough for one person.
 
-### 5. تطبيقها في الإنتاج
-اخفض الأصوات في Godot بـ `Tween` على خاصية `volume_db` حتى −60 خلال ثماني ثوانٍ، واترك صوتاً واحداً من المكان: ماء، أو مروحة. دع اللاعب يتحكم في اللقطة الأخيرة إن أمكن. ثم اختبر بالتأجيل: راسل كل مختبِر بعد سبعة أيام بسؤال واحد، «وش أول شيء يجيك من اللعبة؟». إن ذكر ستة من عشرة النهاية فهي تعمل.
+### 4. In real games
+- *SOMA*: this article asks what you end up playing: if you move your character into a new body, what happens to the one left behind? [How SOMA Creates Existential Dread](https://www.gamedeveloper.com/design/how-i-soma-i-creates-existential-dread). From play: after Simon moves to the second suit, you hear his voice still talking from the chair, and you must decide about him. In another interview Grip says the team wanted players to ask themselves whether they would care that this robot is screaming: [The Tricky Design Problem of SOMA's Memorable Monsters](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters).
+- *Signalis*: Elster is a model name before it is a person's name. Many units wear the same face, and the love she remembers belongs to only one of them.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-القسوة دون قاعدة سابقة تُقرأ عقاباً. لو سقط سقف على الناجية في الثانية الأخيرة، فالكاتب هو من قتلها. وتفسد الهزة أيضاً بما يليها: زر «اشترِ الموسيقى التصويرية» فوق أسماء الفريق، أو مشهد إضافي يلمّح إلى جزء ثانٍ. أبقِ القائمة الرئيسية بعد الختام هادئة، وأجّل كل دعوة تجارية إلى التشغيل التالي.
+### 5. In production
+- The protagonist is one `PackedScene`, so instance it twice. Move control by switching `Camera3D.current` and turning off `set_physics_process` on the one left behind.
+- Record the last 30 seconds of the player's movement as an array of `Transform3D` and replay it on the abandoned body. A player who spins in place while waiting will see the other one do it.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب بعد النهاية أن يشير إلى لحظتين سابقتين أخبرتاه بأنها ستحدث؟
-> **شرط الرفض:** إذا انتهى الحديث عنها بعبارة «ما توقعتها» ولم يتبعها سؤال، أو كانت آخر جملة في اللعبة تلخص معناها، فأعد كتابة الختام.
+### 6. Limits
+The effect collapses if the law of copying stays vague. A player who asks "did he move or get copied?" is after information and has not reached fear. Show the law clearly in the first step. It also fades when the characters debate the Ship of Theseus. One question in the middle of a job is enough, then both go on working.
 
----
+### 7. Taste test
+> **Ask:** Did the player feel, even for a moment, that the abandoned body had an equal right to be them?
+>
+> **Reject if:** you need a color, a scar, or hostile behavior to show the audience who is real. You answered the question for the player.
 
-## 16. المقارنة الوحشية بين النسخة والأصل (Ontological Identity Fracture)
+## 17. Write three laws the story must obey
 
-### 1. الجوهر البشري
-أغلبنا كره صوته أول مرة سمعه في تسجيل. الصوت صحيح، والكلمات كلماتي، وشيء في الداخل يقول: هذا ليس أنا. رعب النسخة يكبّر هذه الثانية حتى تملأ غرفة. اللاعب الذي يحرّك جسداً منذ ثلاث ساعات يعتبره نفسه دون نقاش، ثم يُفتح باب فيرى الجسد جالساً هناك، يحرك رأسه، ويسأل متى يبدأ الإجراء. من كان يمسك الذراع كل هذا الوقت؟ والسؤال الأسوأ يأتي بعده بقليل: أيّ الاثنين سأترك هنا؟
+**Use when:** characters know they are in a horror story, or start joking about clichés.
 
-### 2. التنفيذ العملي
-- قدّم النسخ على **ثلاث درجات**: أداة مفيدة يستعملها اللاعب على غيره، ثم إجراء يمر به هو ولا يرى كامل نتيجته، ثم الطرفان في غرفة واحدة.
-- ساوِ بينهما في كل شيء إلا ذكرى واحدة عمرها أقل من ساعة. الفارق الضئيل أشد من نسخة شريرة بعين حمراء.
-- لا تقطع التحكم عند الانتقال. ابدأ بتعتيم لا يزيد على ثانية ونصف، ثم أعد اليدين فوراً، فيشعر اللاعب بالاستمرار قبل أن يفكر فيه.
-- أعطِ المتروك وقتاً ليتكلم: بين 20 و30 ثانية، بجمل عملية عادية، قبل أن يفهم.
+### 1. Human core
+"First one down to the basement dies. So why are you all holding the door for me?" The line is funny until the speaker notices they are already two steps down and their foot will not obey. We like to feel that a hundred films protect us. Meta-horror turns that experience into an exact description of what will happen.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة النقل، كرسيان. ينهض الجسد الآخر ويضحك: «أنا النسخة الأفضل منك. لا مكان لنا نحن الاثنين!» وتبدأ معركة زعيم.
-- **حيّ ✅ (ذائقة بشرية):** غرفة النقل نفسها. الجالس على الكرسي الأول يقول: «ما حسيت بشي. اشتغل؟» ثم بعد صمت: «ألو؟ ترى أحزمة الكرسي ما تنفتح من عندي.» (EN: "Didn't feel a thing. Did it work?" / "Hello? The straps don't open from this side.") زر فك الأحزمة أمامك، وعدّاد البطارية يكفي شخصاً واحداً.
+### 2. In practice
+- Write only **three laws**, worded like legal clauses: "Whoever says I'll be back does not come back." Each has a clear price when broken.
+- The player learns the first through someone else's loss and the second through their own, then uses the third to their advantage.
+- Hide **one loophole** in the wording of a law from its first appearance. The final solution comes from a literal reading and needs no new power.
+- Start with a maximum of two genre jokes in the first hour, then stop. After that, everyone talks about the laws as they would about a bill.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **SOMA:** يطرح هذا المقال السؤال كما تلعبه: إذا نقلت شخصيتك إلى جسد جديد، ماذا يحدث لمن بقي في القديم: [How SOMA Creates Existential Dread](https://www.gamedeveloper.com/design/how-i-soma-i-creates-existential-dread). ومن اللعب: بعد انتقال سايمون إلى البدلة الثانية تسمع صوته ما زال يتكلم من الكرسي، وعليك أن تقرر بشأنه. ويقول غريب في حوار آخر إن الفريق أراد أن يسأل اللاعب نفسه: هذا الروبوت يصرخ، فهل سأهتم؟ [The Tricky Design Problem of SOMA's Memorable Monsters](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters).
-- **Signalis:** إلستر اسم طراز قبل أن يكون اسم شخص. وحدات كثيرة تحمل الوجه ذاته، والحب الذي تتذكره يخص واحدة منها فقط.
+### 3. Dead vs alive
+- **Dead:** the basement door. The heroine turns to the camera: "Cliché, right? Fine, let's get the mandatory scary scene over with." Then it happens as is.
+- **Alive:** the same door. The heroine puts a chair in front of it and sits: "I'm not going down. Let it come to me." A minute passes. The stairs up to her room now lead down. She looks at them and says quietly: "Okay. I get it."
 
-### 5. تطبيقها في الإنتاج
-البطل مشهد `PackedScene` واحد، فأنشئ منه نسختين وانقل التحكم بتبديل `Camera3D.current` وإيقاف `set_physics_process` عن المتروك. ثم أضف التفصيل الذي يجعل اللاعب يتعرف على نفسه: سجّل آخر 30 ثانية من حركته كمصفوفة `Transform3D`، وأعد تشغيلها على الجسد المتروك. إن كان اللاعب معتاداً على الدوران في مكانه وهو ينتظر، سيرى الآخر يفعلها.
+### 4. In real games
+- *Alan Wake 2*: Alan writes characters into his story to help him escape it, including the detective we play for a large part of the game, who finds herself bound by a text she did not choose: [PCWorld review](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html). From play: Saga discovers that the story is rewriting her daughter's past, and the whole town remembers the new version.
+- Sam Lake explains the background of this meta-narrative in the [GamesBeat interview](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/). Narrative designer Molly Maloney notes that games train players to have expectations, which can then be turned against them: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-ينهار الأثر إذا بقي قانون النسخ غامضاً. اللاعب الذي يسأل «هو انتقل ولا انتسخ؟» يبحث عن معلومة، ولم يصل إلى الخوف. اعرض القانون بوضوح في الدرجة الأولى. ويبهت أيضاً حين تتحول الشخصيات إلى مناظرة عن سفينة ثيسيوس؛ يكفي سؤال واحد في منتصف عمل، ثم يواصل كلاهما العمل.
+### 5. In production
+- Make the laws real code. An Autoload called `StoryLaw` emits `law_broken(id)`, and the dialogue file tags lines that touch a law, such as `promise_return`. When the line is spoken the debt is recorded, then collected later at the nearest suitable spot.
+- This applies the law to every character without exception, and testers will start avoiding certain phrases on their own.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل شعر اللاعب، ولو للحظة واحدة، بأن الجسد المتروك يملك حقاً مساوياً في أن يكون «هو»؟
-> **شرط الرفض:** إذا احتجت إلى لون أو ندبة أو سلوك عدائي ليعرف الجمهور من «الحقيقي»، فقد أجبت عن السؤال بدل اللاعب.
+### 6. Limits
+Constant irony kills fear. If the characters are always smarter than their predicament, nobody worries about them. The idea also fails as an excuse: bad dialogue stays bad even if the story says its author is bad. Never set a law and then break it because a scene needs it. One violation by the author brings down the whole game.
 
----
+### 7. Taste test
+> **Ask:** After two hours, can the player write down the three laws and use them to predict at least one event before it happens?
+>
+> **Reject if:** you can delete every mention of "the story" and "the genre" and the events stay the same. The meta layer is jokes on top of an ordinary game.
 
-## 17. سرد القواعد الكاسرة للذات في الميتا-رعب (Meta-Fictional Rule Trap)
+## 18. Break the memory into sensory fragments
 
-### 1. الجوهر البشري
-«أول واحد ينزل القبو يموت. فليش ماسكين لي الباب؟» الجملة مضحكة إلى أن ينتبه قائلها أنه نزل درجتين فعلاً، وأن قدمه لا تطيعه. الميتا-رعب يبدأ حين تعرف الشخصية قوانين النوع كما يعرفها اللاعب، ولا تنفعها المعرفة. نحن نحب الشعور بأن خبرتنا تحمينا، وقد شاهدنا مئة فيلم. فإذا صارت الخبرة نفسها وصفاً دقيقاً لما سيحدث لنا، فقدنا آخر ما كنا نحتمي به.
+**Use when:** you are spreading the protagonist's memories across levels and setting the order they appear in.
 
-### 2. التنفيذ العملي
-- اكتب **ثلاثة قوانين** فقط بصيغة مادة قانونية: «من يقول سأرجع لا يرجع». لكل قانون ثمن واضح عند كسره.
-- دع اللاعب يكتشف الأول بخسارة غيره، والثاني بخسارته، ويستعمل الثالث لمصلحته.
-- أخفِ **ثغرة واحدة** في صياغة أحد القوانين من أول ظهور له. الحل النهائي يأتي من قراءة حرفية، ولا يحتاج إلى قوة جديدة.
-- ابدأ بنكتتين كحد أقصى عن النوع في الساعة الأولى، ثم توقف. بعدها يتكلم الجميع عن القوانين كما يتكلمون عن فاتورة.
+### 1. Human core
+Ask someone about the worst day of their life and they will not start with the morning. They will say the towel was green and the fridge was humming, jump to the evening, go quiet, and return to the towel. A wounded memory keeps the edges and hides the middle. A player who collects the edges by hand hopes the missing piece will not fit.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** باب القبو. تلتفت البطلة إلى الكاميرا وتقول: «كليشيه، أليس كذلك؟ حسناً، لننزل ونرَ المشهد المخيف الإجباري.» ثم يحدث المشهد المخيف الإجباري كما هو.
-- **حيّ ✅ (ذائقة بشرية):** باب القبو نفسه. تضع البطلة كرسياً أمامه وتجلس: «ما أنزل. خلّه يجي هو.» تمر دقيقة. الدرج الصاعد إلى غرفتها صار ينزل. تنظر إليه وتقول بهدوء: «طيب. فهمت.» (EN: "I'm not going down. Let it come to me." / "Okay. I get it.")
+### 2. In practice
+- Write the full event in order on a page nobody outside the team sees, then cut it into **seven or nine fragments**, each under 25 seconds.
+- Start every fragment with a sense: a sound, a texture, a color. The event arrives late or is cut before it comes.
+- Order their appearance from furthest from the wound to closest, ignoring chronology.
+- Repeat one fragment three times with **one correction** each time: the door is closed, then ajar, then the protagonist's hand is on the handle.
+- Allow a wrong and convincing arrangement. The comfortable story the player builds first is the protagonist's own lie.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Alan Wake 2:** آلان يكتب شخصيات داخل قصته كي تساعده على الخروج منها، ومنها المحققة التي نلعب بها جزءاً كبيراً، فتجد نفسها محكومة بنص لم تختره: [مراجعة PCWorld](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html). ومن اللعب: ساغا تكتشف أن القصة تعيد كتابة ماضي ابنتها، والبلدة كلها تتذكر النسخة الجديدة.
-- يشرح سام ليك خلفية هذا الميتا-سرد في [مقابلة GamesBeat](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/). وتذكر مصممة السرد مولي مالوني أن الألعاب تدرّب اللاعب على توقعات، ويمكن بعدها قلب هذه التوقعات عليه: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
+### 3. Dead vs alive
+- **Dead:** five glowing blue orbs around the house labeled "Memory 1/5." Each plays a narrated film in chronological order, and the fifth opens the door.
+- **Alive:** the same house. You turn on the kitchen tap and hear children laughing along with it. It stops when you close the tap. The second time, you notice the laughter cuts out half a second before you touch the tap. You turn it on a third time, counting.
 
-### 5. تطبيقها في الإنتاج
-اجعل القوانين كوداً حقيقياً. Autoload باسم `StoryLaw` يطلق الإشارة `law_broken(id)`، وملف الحوار يحمل وسوماً على الجمل التي تلمس قانوناً، مثل `promise_return`. عندما تُقال الجملة يُسجَّل الدَّين، ويُنفَّذ لاحقاً في أقرب موضع مناسب. الفائدة مزدوجة: القانون يعمل على كل الشخصيات بلا استثناء، ومختبِرو اللعبة سيبدأون بتجنب عبارات معينة من تلقاء أنفسهم.
+### 4. In real games
+- *OMORI* opens the matter with a strange photo falling from Basil's album. He mutters something about Mari and a black shape swallows him, so we get the fragment before any context: [OMORI's Fantastical Pacing Problem](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/). From play: near the end you gather the photos yourself and return them to an album, and the meaning completes as you arrange them.
+- *Signalis*: a peer-reviewed study mentions first-person story passages inside a game seen from above, and memory scenes without enemies where staying more than five minutes counts among the ending factors. Slowing down at a memory is an act with weight: [Playstyles in Signalis](https://gamestudies.org/2502/articles/kalmanlehto/).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-السخرية المستمرة مضاد حيوي للخوف. إذا كانت الشخصيات أذكى من مأزقها طوال الوقت فلن يقلق عليها أحد. وتخرب الفكرة أيضاً عندما تُستعمل عذراً: الحوار الرديء يبقى رديئاً حتى لو قالت القصة إن كاتبها رديء. ولا تطرح قانوناً ثم تكسره لأن المشهد يحتاج ذلك؛ خرق واحد من جهة المؤلف يسقط اللعبة كلها.
+### 5. In production
+- For the arranging board, use `Control` nodes with `_get_drag_data`, `_can_drop_data`, and `_drop_data`, and put the pictures in a `GridContainer`. Play no error sound for a wrong order. Change only the caption under the board.
+- Cut audio fragments from a single recording with `play(from_position)` on `AudioStreamPlayer`. Nine still pictures and a four-minute recording are enough for the whole thread.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب بعد ساعتين أن يكتب القوانين الثلاثة، وأن يتوقع بها حدثاً واحداً على الأقل قبل وقوعه؟
-> **شرط الرفض:** إذا أمكن حذف كل إشارة إلى «القصة» و«النوع» وبقيت الأحداث كما هي، فالميتا طبقة نكت فوق لعبة عادية.
+### 6. Limits
+If only one order is accepted and nothing hints at it, the board is a guessing game. Leave a mark in each picture: the angle of a shadow, the level in a cup. Trauma is also real for some players. Put a content warning before the start, offer an option to soften harsh passages, and do not show the abuse itself.
 
----
+### 7. Taste test
+> **Ask:** Halfway through the fragments, had the player formed a coherent wrong story, and did they later correct it themselves?
+>
+> **Reject if:** the fragments carry numbers or dates that order them for the player, or need a narrator to connect them. You handed over a summary.
 
-## 18. تحويل الذاكرة الجريحة إلى أحجية مكسورة (Fragmented Memory Assembly)
+## 19. Rot the place and the body together
 
-### 1. الجوهر البشري
-اسأل شخصاً عن أسوأ يوم في حياته ولن يبدأ من الصباح. سيقول إن المنشفة كانت خضراء، وإن الثلاجة كانت تطن. ثم يقفز إلى المساء، ويسكت، ويعود إلى المنشفة. الذاكرة الجريحة تحتفظ بالحواف وتخفي الوسط، والوسط هو الشيء الوحيد المهم. عندما يجمع اللاعب هذه الحواف بيده يمر بما يمر به صاحبها: يقترب، ويرى الشكل يتكوّن حول فراغ، ويتمنى لو أن القطعة الناقصة لا تُطابق.
+**Use when:** you are designing stages of decay for a place and want them to mark the protagonist's body or tools.
 
-### 2. التنفيذ العملي
-- اكتب الحدث كاملاً بترتيبه في صفحة لا يراها أحد خارج الفريق، ثم قصّه إلى **سبع أو تسع شظايا**، كل منها أقصر من 25 ثانية.
-- تبدأ كل شظية بحاسة: صوت، ملمس، لون. الحدث يأتي متأخراً أو يُقطع قبله.
-- رتّب ظهورها من الأبعد عن الجرح إلى الأقرب، وليس من الأقدم إلى الأحدث.
-- كرر شظية واحدة ثلاث مرات مع **تصحيح واحد** كل مرة: في الأولى الباب مغلق، وفي الثانية موارب، وفي الثالثة يد البطل على المقبض.
-- اسمح بترتيب خاطئ ومقنع. القصة المريحة التي يركّبها اللاعب أولاً هي نفسها كذبة البطل.
+### 1. Human core
+In *Darkwood* the trees have swallowed the roads and nobody leaves the forest. You learn it from what people say, and from your own face, which is no longer a face. When place and protagonist rot at the same pace, nobody has to say "I'm falling apart." Players know this from a house neglected after a death, and the burned-out bulb nobody replaced.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** خمس كرات زرقاء مضيئة موزعة في البيت عنوانها «ذكرى 1/5». كل كرة تشغّل فيلماً مرتباً زمنياً بصوت راوٍ، وعند الخامسة تفتح الباب.
-- **حيّ ✅ (ذائقة بشرية):** البيت نفسه. تفتح صنبور المطبخ فيُسمع معه ضحك أطفال، ويتوقف حين تغلقه. في المرة الثانية تلاحظ أن الضحك ينقطع قبل أن تلمس الصنبور بنصف ثانية. تفتحه للمرة الثالثة وأنت تعد.
+### 2. In practice
+- Choose **one process of decay** for both world and protagonist: freezing, rust, rot, or drowning. Mixing two muddies the reading.
+- Divide it into five stages, each with a mark on the place and a mark on the hand, the voice, or the bag.
+- Let the world run about ten minutes ahead. The player sees frost on the door handle, and later on their own fingers.
+- Start with a place that is at least 70% intact. Starting at the bottom leaves nowhere to fall.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **OMORI:** يفتتح الأمر بصورة غريبة تسقط من ألبوم باسل، فيتمتم بشيء عن ماري ثم يبتلعه شكل أسود. نحصل على الشظية قبل أي سياق: [OMORI's Fantastical Pacing Problem](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/). ومن اللعب: قرب النهاية تجمع الصور بيدك وتعيدها إلى ألبوم، فيكتمل المعنى وأنت ترتب.
-- **Signalis:** تذكر دراسة محكّمة مقاطع قصصية بمنظور الشخص الأول داخل لعبة تُرى من أعلى، ومشاهد ذاكرة بلا أعداء يُحتسب البقاء فيها أكثر من خمس دقائق ضمن عوامل النهاية. التباطؤ عند الذكرى فعل له وزن: [Playstyles in Signalis](https://gamestudies.org/2502/articles/kalmanlehto/).
+### 3. Dead vs alive
+- **Dead:** an apartment stairwell. The protagonist remembers his wife and it instantly rains, the walls crack, and he says: "This place is as broken as my heart." On the next floor the weather is normal.
+- **Alive:** the same stairwell on day three. The frost has reached the second floor, and yesterday it was in the basement. The neighbor is wrapping her door in a blanket: "I called maintenance." The protagonist's bag now takes two presses to unzip. He does not comment.
 
-### 5. تطبيقها في الإنتاج
-للوح الترتيب استعمل عقد `Control` مع الدوال `_get_drag_data` و`_can_drop_data` و`_drop_data`، وضع الصور في `GridContainer`. لا تُصدر صوت خطأ عند ترتيب مغلوط؛ غيّر جملة التعليق أسفل اللوح فقط. الشظايا الصوتية يمكن قطعها من تسجيل واحد عبر `play(from_position)` في `AudioStreamPlayer`. تسع صور ثابتة مع تسجيل مدته أربع دقائق تكفي لبناء المحور كله.
+### 4. In real games
+- *Darkwood*: one of its makers mentions Lem's influence on the story and *Twin Peaks* on the tone, and says the distant camera preserved a lot of uncertainty: [Culture.pl interview with Artur Kordas](https://culture.pl/en/article/bringing-out-the-fear-in-players-imaginations-a-chat-with-artur-kordas-co-creator-of-video-game).
+- *Amnesia: The Bunker*: the team lead describes a Shepard tone that plays in the background while the generator runs, suggests an endless descent and fuel running out, and vanishes the moment it dies: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
+- *Silent Hill 2*: the town and the fog extend what James hides. [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) notes that the fog commits you to a path you cannot check before you walk it.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كان للشظايا ترتيب واحد مقبول ولم يعطِ اللاعب أي دليل عليه، صار اللوح لعبة تخمين. اترك علامة داخل كل صورة: زاوية ظل، أو مستوى كوب. والصدمة موضوع حقيقي عند بعض اللاعبين؛ ضع تنبيه محتوى قبل البداية، وخياراً لتخفيف المقاطع القاسية، ولا تعرض تفاصيل الإيذاء ذاته. الفراغ في الوسط أصدق وأرحم.
+### 5. In production
+- Define a global shader variable called `decay` in Godot's project settings and change it from one script with `RenderingServer.global_shader_parameter_set`. Every material reads it and blends frost or rust over the base color, with the mask painted in Blender's Vertex Paint in corners and edges.
+- Let the same value lengthen the bag's opening time and change the breathing sound. One number moves building and body.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل كوّن اللاعب عند منتصف الشظايا قصة متماسكة وخاطئة، ثم صحّحها بنفسه؟
-> **شرط الرفض:** إذا حملت الشظايا أرقاماً أو تواريخ ترتبها عنه، أو احتاجت إلى راوٍ يربط بينها، فقد سلّمته ملخصاً.
+### 6. Limits
+The match becomes a caricature when the weather answers every emotion. Give the world's decay its own cause, such as a burst heating pipe, so the parallel stays something the player discovers. If decay slows the protagonist until the controls annoy, people will blame the buttons. Make the physical effect visible and audible, and keep its effect on movement under 10%.
 
----
+### 7. Taste test
+> **Ask:** Given five shots of the place and five of the protagonist's hand, could a stranger match them up?
+>
+> **Reject if:** someone states the comparison out loud, or the place changes from area to area without one process of decay connecting it.
 
-## 19. مأساة العالم الموازية لمأساة البطل (Parallel World-Decay & Personal Trauma)
+## 20. Design choices two sane people would split on
 
-### 1. الجوهر البشري
-في Darkwood ابتلعت الأشجار الطرق، ولم يعد أحد يخرج من الغابة. تعرف ذلك من كلام الناس، وتعرفه أيضاً من وجهك أنت الذي لم يعد وجهاً. حين يتعفن المكان والبطل بالإيقاع نفسه، يصبح المشهد الخارجي طريقة محترمة للحديث عن الداخل: لا يحتاج أحد إلى أن يقول «أنا أنهار»، فالسقف يقولها. واللاعب يفهم ذلك من حياته، من بيت أُهمل بعد وفاة، حيث كانت اللمبة المحترقة التي لم يبدلها أحد أبلغ من كل كلام.
+**Use when:** you are designing a big decision, or every tester picks the same side.
 
-### 2. التنفيذ العملي
-- اختر **عملية تلف واحدة** للعالم وللبطل معاً: تجمّد، أو صدأ، أو تعفن، أو غرق. الخلط بين اثنتين يضيع القراءة.
-- قسّمها إلى خمس مراحل، ولكل مرحلة أثر في المكان وأثر على اليد أو الصوت أو الحقيبة.
-- اجعل العالم يسبق البطل بعشر دقائق تقريباً. يرى اللاعب الصقيع على مقبض الباب، ثم يراه لاحقاً على أصابعه.
-- ابدأ بمكان سليم بنسبة 70% على الأقل. من يبدأ من القاع لا يجد مكاناً يسقط إليه.
+### 1. Human core
+Watch a player at a real decision. They take their hand off the mouse, look around the room for a third button, and ask the person next to them, "What would you do?" That silence happens when they understand that nobody will tell them whether they were right. They did it, even if the other option was worse.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** درج عمارة. يتذكر البطل زوجته فتمطر فوراً، وتتشقق الجدران، ويقول: «هذا المكان محطم مثل قلبي». في الطابق التالي الطقس عادي.
-- **حيّ ✅ (ذائقة بشرية):** درج العمارة نفسه في اليوم الثالث. الصقيع وصل إلى الطابق الثاني، وكان أمس في القبو. الجارة تلف باب شقتها ببطانية وتقول: «كلمت الصيانة». في الحقيبة، صار البطل يحتاج ضغطتين ليفتح السحّاب. لا يعلق على ذلك.
+### 2. In practice
+- **Two to four decisions** are enough for a game. More becomes a survey.
+- Assign two people on the team to defend the two options in writing. If one cannot, that option is weak and needs rebuilding.
+- Ask for a physical act: a 4-second hold the player can release halfway. No countdown, no music to guide them.
+- Bring the consequence back after 30 to 40 minutes as a neutral detail, such as an empty chair or a silent radio frequency. Nobody thanks or blames them.
+- Test the split. A balanced decision falls between 3 and 7 out of ten in either direction.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Darkwood:** يذكر أحد صانعيها أثر ليم في الحكاية وأثر Twin Peaks في النبرة، وأن الكاميرا البعيدة أبقت كثيراً من عدم اليقين: [حوار Culture.pl مع أرتور كورداس](https://culture.pl/en/article/bringing-out-the-fear-in-players-imaginations-a-chat-with-artur-kordas-co-creator-of-video-game).
-- **Amnesia: The Bunker:** يصف قائد الفريق نغمة شيبارد تعمل في الخلفية ما دام المولد يعمل، فتوحي بهبوط لا ينتهي وبأن الوقود ينفد، ثم تختفي لحظة انطفائه. المخبأ يستنزف نفسه وأنت معه: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
-- **Silent Hill 2:** البلدة والضباب امتداد لما يخفيه جيمس. ويلاحظ مقال [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) أن الضباب يلزمك بطريق لا تستطيع تفقّده قبل المشي فيه.
+### 3. Dead vs alive
+- **Dead:** the radio tower room. "Save the village" or "Save yourself." You pick the first, "+10 Humanity" appears, and an old woman thanks you in tears.
+- **Alive:** the same room. The tower's signal draws things toward the shelter, and it is also what guides anyone still outside. The logbook lists four names that answered last night and two that answered tonight. You put your hand on the breaker and the radio says: "We hear you. We're close."
 
-### 5. تطبيقها في الإنتاج
-عرّف متغير تظليل عاماً في إعدادات مشروع Godot باسم `decay`، وغيّره من سكربت واحد بـ `RenderingServer.global_shader_parameter_set`. كل خامة تقرأه وتمزج طبقة الصقيع أو الصدأ فوق اللون الأصلي، والقناع يُرسم في Blender بـ Vertex Paint في الزوايا والحواف. القيمة نفسها تزيد زمن فتح الحقيبة وتغيّر صوت التنفس. رقم واحد يحرّك المبنى والجسد معاً، ويمكن ضبط المراحل الخمس في ساعة.
+### 4. In real games
+- *SOMA*: you must pull a part out of a happily chattering robot that holds a copy of a human mind. No points, no verdict. Thomas Grip explains that these choices are there to make players stop at what we all tend to skip past, and are not meant to branch the story: [How SOMA Creates Existential Dread](https://www.gamedeveloper.com/design/how-i-soma-i-creates-existential-dread). The team's pillars say they trust the player and leave them in full control of their actions: [Five Pillars of SOMA](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/).
+- *Darkwood*, from play: you side with one group of forest dwellers against another on incomplete information, and see the result when it is too late to take it back.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تصبح المطابقة كاريكاتوراً حين يستجيب الطقس لكل انفعال. أعطِ تلف العالم سبباً يخصه، مثل خط تدفئة انفجر، فيبقى التوازي ملاحظة يكتشفها اللاعب. وانتبه للعب أيضاً: لو زاد التلف بطء البطل حتى صار التحكم مزعجاً، فسيلوم الناس الأزرار. اجعل الأثر الجسدي مرئياً ومسموعاً، وأبقِ أثره على الحركة أقل من 10%.
+### 5. In production
+- In Godot, accumulate the hold in `_process` while `Input.is_action_pressed` is true, and reset it to zero on release.
+- Log how many times the player started and stopped. That number is more honest about a decision's weight than any survey.
+- Autosave right after the act so reloading cannot undo it, and tie neither side to a Steam achievement.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو عرضت خمس لقطات للمكان وخمساً ليد البطل، هل يستطيع شخص غريب أن يطابق كل لقطة بنظيرتها؟
-> **شرط الرفض:** إذا نطق أحد بالتشبيه صراحة، أو تغيّر المكان من منطقة إلى أخرى دون عملية تلف واحدة تربطه، فالتوازي غير مبني.
+### 6. Limits
+The fastest way to wreck a dilemma is an obvious third solution the game forbids: "Why can't I just turn the signal down?" Sit with three testers, collect their suggestions, and close each door with a visible reason in the room. It also fails when every path is equally harsh, because an exhausted player picks at random to move on.
 
----
+### 7. Taste test
+> **Ask:** Could two reasonable people choose differently and each defend the choice after seeing the result?
+>
+> **Reject if:** nine in ten choose the same side, or the game rewards one side with gear, praise, or color. That is an exam with an answer.
 
-## 20. اللاعودة الأخلاقية في قرارات بلا إجابة صحيحة (No-Win Existential Dilemmas)
+## 21. Tell the story in twelve verbs
 
-### 1. الجوهر البشري
-راقب اللاعب عند قرار حقيقي: يرفع يده عن الفأرة. ينظر إلى الغرفة مرة أخرى، ويبحث عن زر ثالث، ويسأل من يجلس بجانبه «انت وش تسوي؟». هذا الصمت لا يحدث حين يعرف أن اللعبة ستكافئه على أحد الجوابين. يحدث حين يفهم أن أحداً لن يخبره إن كان قد أصاب. نحن معتادون على أن نتجاوز ما يزعجنا بسرعة ولا نفكر فيه، والقرار الذي يحتاج يدك لا يسمح بذلك. بعدها ستكون أنت من فعلها، ولو كان الآخر أسوأ.
+**Use when:** you are building a game or chapter without dialogue, or a child protagonist in an oversized world.
 
-### 2. التنفيذ العملي
-- يكفي **قراران إلى أربعة** في اللعبة. أكثر من ذلك يصير استبياناً.
-- كلّف شخصين من الفريق بالدفاع عن الخيارين كتابةً. إن عجز أحدهما فالخيار ضعيف ويحتاج إلى إعادة بناء.
-- اطلب فعلاً جسدياً: ضغطة مستمرة 4 ثوانٍ يستطيع اللاعب أن يتركها في منتصفها. لا عدّاد، ولا موسيقى ترشده.
-- أعد الأثر بعد 30–40 دقيقة في تفصيل محايد: كرسي فارغ، أو تردد صامت على الجهاز. لا أحد يشكره ولا أحد يلومه.
-- اختبر التوزيع: القرار المتوازن ينقسم بين 3 و7 من عشرة في أي اتجاه.
+### 1. Human core
+A tiny Nome holds out a sausage to Six. She is doubled over with hunger, and we relax because someone is finally being kind. Then she does not eat the sausage. No caption or music explains it. Silence takes us back to the age when we read adults' faces because they told us nothing.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة برج اللاسلكي. «أنقذ القرية» أو «أنقذ نفسك». تختار الأول فيظهر «+10 إنسانية» ويشكرك العجوز بالدموع.
-- **حيّ ✅ (ذائقة بشرية):** الغرفة نفسها. إشارة البرج تجذب الأشياء إلى الملجأ، وهي أيضاً ما يهتدي به من بقي في الخارج. على الدفتر أربعة أسماء ردّت الليلة الماضية، واثنان ردّا الليلة. تضع يدك على القاطع، والجهاز يقول: «سامعينك. قربنا.» (EN: "We hear you. We're close.")
+### 2. In practice
+- Write the whole story in **twelve verbs** with no adjectives: hides, starves, takes, is fed, eats. If the verbs do not make sense alone, lighting will not save them.
+- Repeat one central verb four times and change what it acts on each time. Players read the escalation by comparing.
+- Set the scale in numbers: door handles at 2.5 times the child's height, chairs at 1.5, corridors four times wider than the child needs.
+- Fix a dictionary of six gestures and always use them with the same meaning: reaches out a hand, turns away, covers the ears.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **SOMA:** عليك أن تنتزع قطعة من روبوت يثرثر بسعادة، وفيه نسخة من عقل إنسان. لا نقاط ولا حكم. يشرح توماس غريب أن هذه الخيارات لا تهدف إلى تفريع القصة، وإنما تجبر اللاعب على التوقف عند ما نميل كلنا إلى تجاوزه: [How SOMA Creates Existential Dread](https://www.gamedeveloper.com/design/how-i-soma-i-creates-existential-dread). وتقول ركائز الفريق إنهم يثقون باللاعب ويتركون له التحكم الكامل في أفعاله: [Five Pillars of SOMA](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/).
-- **Darkwood:** ملاحظة من اللعب: تنحاز إلى طرف من سكان الغابة ضد آخر بمعلومات ناقصة، ثم ترى النتيجة وقد فات وقت التراجع.
+### 3. Dead vs alive
+- **Dead:** a children's dormitory. A pale boy writes "HELP US" on the wall and points to a door with a monster drawn on it while a music box plays.
+- **Alive:** the same dormitory. A child lifts the edge of his blanket to hide you as the matron passes. The next night his bed is empty and made, and his blanket is on the bed beside it. The matron is coming. The blanket is within your reach, and a smaller child is standing in the middle of the aisle.
 
-### 5. تطبيقها في الإنتاج
-الضغطة المستمرة في Godot تُجمع داخل `_process` ما دام `Input.is_action_pressed` صحيحاً، وتعود إلى الصفر عند الترك. سجّل عدد المرات التي بدأ فيها اللاعب ثم توقف؛ هذا الرقم أصدق من أي استبيان عن ثقل القرار. احفظ النتيجة تلقائياً بعد الفعل مباشرة حتى لا يُلغى بإعادة التحميل، ولا تربط أياً من الجهتين بإنجاز على Steam.
+### 4. In real games
+- *Little Nightmares*: narrative designer Dave Mervik says words tend to cheapen feelings, and that the team agreed early to do without dialogue. He explains that the world was built to make you feel in your bones that it was made for someone else: [Crafting the Bizarre, Off-Kilter Gameworld of Little Nightmares](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
+- *Little Nightmares II*: Mervik says the team was drawn to escapism and what comes out of a world it has turned upside down, and that Six and Mono's journey explores its forms: [How Little Nightmares II Plumbs the Depths of Adolescent Angst](https://www.unrealengine.com/developer-interviews/how-little-nightmares-ii-plumbs-the-depths-of-adolescent-angst).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-أسرع ما يهدم المعضلة هو حل ثالث واضح لا تسمح به اللعبة: «ليش ما أخفض قوة الإشارة وبس؟». اجلس مع ثلاثة مختبرين واجمع اقتراحاتهم، ثم أغلق كل باب بسبب مرئي في الغرفة. ويفسد القرار أيضاً حين تجعل كل طرق اللعبة قاسية بالدرجة نفسها؛ اللاعب المنهك يختار عشوائياً ليمضي.
+### 5. In production
+- Start in Blender with pure silhouettes: one flat black material on the characters, a gray background. Redo any shot that does not read as a shadow within three seconds before you add detail.
+- Animate the six gestures on one skeleton and blend them in `AnimationTree`. In Godot, keep `Camera3D.fov` between 35 and 45 so proportions stay crushing without edge distortion.
+- Show the scene muted to an outsider and ask them to tell it back.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع شخصان عاقلان أن يختارا اختيارين مختلفين، ويدافع كل منهما عن قراره بعد رؤية النتيجة؟
-> **شرط الرفض:** إذا اختار تسعة من عشرة الجهة نفسها، أو كافأت اللعبة إحداهما بعتاد أو مديح أو لون، فالقرار امتحان له جواب.
+### 6. Limits
+A silent story does not excuse unclear play. A player stuck for ten minutes because they did not realize the crate can be pushed is lost to the tale. Keep interaction cues visual and constant, such as one color for handles. It also fails when a scene depends on sound alone. Players without headphones or hearing need a visible equivalent for every cue.
 
----
+### 7. Taste test
+> **Ask:** After one muted viewing, can someone who has not played tell the scene in three correct sentences?
+>
+> **Reject if:** writing on a wall or a drawing explains what a gesture should say. The scene has not been directed yet.
 
-## 21. السرد الخالي من الكلمات عبر براءة مشوّهة (Wordless Fairy-Tale Horror Storytelling)
+## 22. Drive the hero with a broken promise
 
-### 1. الجوهر البشري
-قزم صغير يمد لسيكس قطعة نقانق. هي جائعة ومنحنية من الألم، ونحن نتنفس بارتياح لأن أحداً أخيراً كان لطيفاً. ثم لا تأكل النقانق. لا يوجد تعليق ولا عنوان ولا موسيقى تشرح، واللاعب يجلس أمام ما رآه بلا كلمة يختبئ خلفها. الحكايات الخرافية كانت دائماً هكذا: أشكال بسيطة وأفعال قاسية وطفل يفهم أكثر مما نظن. الصمت يعيدنا إلى ذلك العمر، حين كنا نقرأ وجوه الكبار لأنهم لا يخبروننا بشيء.
+**Use when:** you are choosing the protagonist's motive, or the current one feels like a quest.
 
-### 2. التنفيذ العملي
-- اكتب القصة كلها في **اثني عشر فعلاً** بلا صفات: تختبئ، تجوع، تأخذ، تُطعَم، تأكل. إن لم تُفهم من الأفعال فلن تنقذها الإضاءة.
-- كرر فعلاً محورياً أربع مرات، وغيّر في كل مرة ما يقع عليه الفعل. التصعيد يُقرأ من المقارنة.
-- اضبط المقياس بالأرقام: مقبض الباب عند 2.5 من طول الطفل، والكرسي عند 1.5، والممر أعرض من حاجته بأربع مرات.
-- حدد قاموس إيماءات من ست حركات، واستعملها بالمعنى نفسه دائماً: يمد يده، يدير ظهره، يغطي أذنيه.
+### 1. Human core
+Mary's letter in *Silent Hill 2* reminds James that he promised to take her back there, and that is enough to lead a man into an abandoned town. A quest ends if the person who gave it dies. A promise gets heavier. It was made lightly by two people who thought they had time, and keeping it became the cruelest thing someone who loves could do.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عنبر نوم الأطفال. طفل شاحب يكتب على الحائط «ساعدونا»، ثم يشير إلى باب عليه صورة وحش، وتعزف علبة موسيقى لحناً حزيناً.
-- **حيّ ✅ (ذائقة بشرية):** عنبر النوم نفسه. يرفع طفل طرف بطانيته ليخبئك حين تمر المربية. في الليلة التالية يكون سريره فارغاً ومرتباً، ويحمل السرير المجاور بطانيته. تمر المربية. البطانية بجانبك، وطفل أصغر يقف في وسط الممر.
+### 2. In practice
+- Write the promise in **seven words or fewer**, in everyday speech, in a scene with laughter and no music under it.
+- Repeat it five times in the game, word for word. What changes is the place, the speaker, and the cost of keeping it.
+- Plan three pressure points: an easy promise, then a costly one, then one that hurts the protagonist whether they keep it or abandon it.
+- Bring in one person who sincerely tells the protagonist they are not bound by it. Refusing that open door is the moment the promise becomes a curse.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Little Nightmares:** يقول مصمم السرد ديف ميرفيك إن الكلمات تميل إلى التقليل من قيمة المشاعر، وإن قرار الاستغناء عن الحوار اتُّخذ مبكراً باتفاق الفريق. ويشرح أن العالم بُني ليشعرك في عظامك بأنه صُنع لغيرك: [Crafting the Bizarre, Off-Kilter Gameworld of Little Nightmares](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
-- **Little Nightmares II:** يقول مدير السرد ديف ميرفيك إن الفريق تعلّق في هذا الجزء بموضوع الهروب من الواقع وما يخرج من عالم قلبه هذا الهروب، وإن رحلة Six وMono تستكشف أشكاله: [How Little Nightmares II Plumbs the Depths of Adolescent Angst](https://www.unrealengine.com/developer-interviews/how-little-nightmares-ii-plumbs-the-depths-of-adolescent-angst).
+### 3. Dead vs alive
+- **Dead:** the porch. He says: "I promise our love will defy time and death." Two scenes later she dies, and he repeats the line before every fight.
+- **Alive:** the same porch. She calls from the steps: "Leave the light on till I'm back." He answers: "You're paying the bill." Years later the house has no furniture. Every piece of wood went to the generator that feeds one porch bulb. Beneath it, in the dark, something has learned to come to the light.
 
-### 5. تطبيقها في الإنتاج
-ابدأ في Blender بلقطات سوداء بالكامل: خامة مسطحة واحدة على الشخصيات وخلفية رمادية. أي لقطة لا تُفهم كظل خلال ثلاث ثوانٍ تُعاد قبل الدخول في التفاصيل. اصنع حركات القاموس الست على هيكل واحد، ثم اخلطها في `AnimationTree`. في Godot ثبّت `Camera3D.fov` بين 35 و45 لتبقى النسب ساحقة دون تشويه عند الأطراف. واعرض المشهد صامتاً على شخص لا يعرف المشروع، واطلب منه أن يحكيه لك.
+### 4. In real games
+- *Signalis*: its three endings, Leave, Memory, and Promise, all turn on a promise Elster is trying to keep. In the first she finally does not carry it out, in the second the other person does not remember it, and in the third it is done, as [Playstyles in Signalis](https://gamestudies.org/2502/articles/kalmanlehto/) summarizes. The harshest part of the third is that success is not good news. [Signalis: A Love Letter to Silent Hill 2](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) says Elster is driven to get back to Ariane's arms despite the horror.
+- *Silent Hill 2*, from play: at the start the letter sounds like an invitation. Heard in full near the end, it is something else.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الصمت السردي لا يبرر الغموض في اللعب. إن وقف اللاعب عشر دقائق لأنه لم يفهم أن الصندوق يُدفع، فقد خسرت الحكاية معه. اجعل إشارات التفاعل بصرية وثابتة، مثل لون واحد للمقابض. وتخرب أيضاً حين يعتمد فهم المشهد على صوت فقط؛ من يلعب بلا سماعة أو لا يسمع يحتاج إلى مقابل مرئي لكل إشارة.
+### 5. In production
+- Record the line once per speaker, in a single session, and reuse that file with different bus processing: close and dry first, then through a phone, then from a distant room.
+- Give it one translation key, such as `PROMISE_LINE`, called with `tr()`, so no translator rewords it in chapter four.
+- Keep a small table in the story document: appearance number, speaker, cost.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع شخص لم يلعب أن يروي المشهد في ثلاث جمل صحيحة بعد مشاهدته مرة واحدة بلا صوت؟
-> **شرط الرفض:** إذا ظهرت كتابة على جدار أو رسمة تشرح ما يفترض أن تقوله الإيماءة، فالمشهد لم يُخرج بعد.
+### 6. Limits
+The protagonist looks like a fool if the obvious solution is to talk to the person they promised. Close that door early with a convincing reason: that person cannot answer, or no longer knows them. The promise also loses its curse as an item in the quest log. "Keep your promise 0/1" turns the heaviest thing in the story into admin.
 
----
+### 7. Taste test
+> **Ask:** Did the line change meaning at least three times without a single word changing?
+>
+> **Reject if:** testers cannot recall the promise word for word after the game, or keeping it at the end costs nothing.
 
-## 22. الوعد الملعون كمحرّك تراجيدي (The Cursed Promise as Tragic Engine)
+## 23. Alternate dread with short windows of grief
 
-### 1. الجوهر البشري
-«وعدتني تاخذني هناك مرة ثانية.» في رسالة ماري لا يوجد تهديد ولا لغز، يوجد وعد بسيط لم يُنفَّذ، وهو يكفي ليقود رجلاً إلى بلدة مهجورة. الوعد أخطر من المهمة، لأن المهمة تنتهي إذا مات من كلّفك بها، والوعد يثقل. قيل في لحظة خفيفة بين شخصين يظنان أن الوقت كثير. ثم جاء المرض أو المسافة أو النسيان، وبقيت الكلمات على حالها بينما تغيّر كل ما حولها، حتى صار الوفاء بها أقسى شيء يمكن أن يفعله من يحب.
+**Use when:** you are drawing the tension curve, or testers go numb after half an hour.
 
-### 2. التنفيذ العملي
-- صغ الوعد في **سبع كلمات أو أقل**، بكلام يومي، في مشهد فيه ضحك. لا تضع تحته موسيقى.
-- أعده خمس مرات في اللعبة بالنص الحرفي نفسه. ما يتغيّر هو المكان ومن يقوله وما يكلّف تنفيذه.
-- خطط لثلاث نقاط ضغط: وعد سهل، ثم وعد مكلف، ثم وعد يؤذي صاحبه إن نُفِّذ ويؤذيه إن تُرك.
-- أدخل شخصاً واحداً يقول للبطل بصدق إنه غير ملزم. رفض البطل لهذا الباب المفتوح هو لحظة تحوّل الوعد إلى لعنة.
+### 1. Human core
+After forty minutes of unbroken fear, players stop being afraid and start working: opening doors, counting bullets. What opens them up again is often something sad, such as a window over a lake or an old song on a radio. They remember that someone here loved someone, and they have something to lose again.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شرفة البيت. يمسك يديها ويقول: «أعدك أن حبنا سيتحدى الزمن والموت». بعد مشهدين تموت، ويردد البطل العبارة قبل كل قتال.
-- **حيّ ✅ (ذائقة بشرية):** الشرفة نفسها. وهي تنزل الدرج: «لا تطفي النور لين أرجع.» (EN: "Leave the light on till I'm back.") فيرد: «الفاتورة عليك.» بعد سنوات، البيت بلا أثاث، وكل ما يُحرق من خشب يذهب إلى مولد يغذي لمبة شرفة واحدة. وتحتها، في الظلام، شيء تعلّم أن يأتي إلى الضوء.
+### 2. In practice
+- Draw the wave on paper: **12 to 15 minutes of tension, then 2 to 4 minutes of melancholy**. Adjust after watching your first three testers.
+- Tie each grief window to one specific lost thing, and let the player do something by hand in it: sit, turn a radio dial, straighten a picture frame.
+- Do not betray the first three windows. If something jumps out of a quiet window early, the player will never settle again and you have burned the tool.
+- Keep melody inside these windows. Between them, use only the sounds of the place.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Signalis:** أسماء النهايات الثلاث Leave وMemory وPromise تدور كلها حول وعد تحاول إلستر الوفاء به. في الأولى تمتنع في النهاية عن تنفيذه، وفي الثانية لا يتذكره الطرف الآخر، وفي الثالثة يتم. هكذا تلخصها دراسة [Playstyles in Signalis](https://gamestudies.org/2502/articles/kalmanlehto/)، وأقسى ما في الثالثة أن النجاح ليس خبراً سعيداً. ويلخص مقال [Signalis: A Love Letter to Silent Hill 2](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) ما يدفع إلستر: أن تعود إلى أحضان Ariane رغم الرعب.
-- **Silent Hill 2:** ملاحظة من اللعب: يسمع اللاعب نص الرسالة في البداية كدعوة، ويسمعه كاملاً قرب النهاية كشيء مختلف تماماً.
+### 3. Dead vs alive
+- **Dead:** the roof after a chase. A sad piano swells, the camera circles the protagonist in the rain, and he says: "Sometimes I wonder if pain ever ends."
+- **Alive:** the same roof after the same chase. A school shirt hangs on the clothesline, frozen stiff. You can take it down, fold it, and put it in the basket. Twelve seconds, a distant street. Then you see from here that you left the door you came through open.
 
-### 5. تطبيقها في الإنتاج
-سجّل الجملة مرة واحدة فقط، في جلسة واحدة، واستعمل الملف نفسه في كل ظهور مع معالجة مختلفة على الناقل: قريبة وجافة أولاً، ثم عبر هاتف، ثم من غرفة بعيدة. في ملفات الترجمة ضع لها مفتاحاً واحداً مثل `PROMISE_LINE` يُستدعى بالدالة `tr()`، حتى لا يعيد مترجم صياغتها في الفصل الرابع. وضع في وثيقة القصة جدولاً صغيراً: رقم الظهور، القائل، التكلفة.
+### 4. In real games
+- *Silent Hill 2*: the quiet lakeside walkway where James meets Maria is an example, from play, of a beautiful calm that does not reassure. This article traces how grief lives in the game's structure from the first long walk: [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f).
+- *Alan Wake 2*: PCWorld's critic mentions diner scenes in daylight and sunrise over the lake as breaks between the horror sections where we are alone: [PCWorld review](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html).
+- *Little Nightmares*: Dave Mervik says the team balanced stealth, puzzles, and chases so you never settle in one state for long: [Crafting the Gameworld of Little Nightmares](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يتحول البطل إلى أحمق إذا كان الحل الواضح هو أن يتكلم مع صاحب الوعد. أغلق هذا الباب مبكراً بسبب مقنع: لا يستطيع الرد، أو لم يعد يعرفه. ويفقد الوعد لعنته إذا ظهر كهدف في قائمة المهام. عبارة «أوفِ بوعدك 0/1» على الشاشة تجعل أثقل ما في القصة بنداً إدارياً.
+### 5. In production
+- Make the window a reusable subscene: an `Area3D` that stops enemy spawning on entry, a `Tween` that lowers `fog_density` in `Environment` from 0.05 to 0.02 over six seconds, and one audio player.
+- Draw a two-color line on the level sheet, red for tension and blue for melancholy, and hang it where the team can see it. A red block longer than twenty minutes shows where the next window goes.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تغيّر معنى الجملة ثلاث مرات على الأقل دون أن تتغير فيها كلمة واحدة؟
-> **شرط الرفض:** إذا لم يتذكر المختبِر نص الوعد حرفياً بعد اللعبة، أو كان الوفاء به في النهاية بلا ثمن، فهو دافع عادي.
+### 6. Limits
+Grief repeated by one recipe (piano, photo, sigh) becomes a commercial break. Change the sense each time and make one window slightly funny. Watch placement too. If a window sits between the player and the save point they respawn at, they will fold that shirt five times and hate it by the fifth. Always put the save after the window.
 
----
+### 7. Taste test
+> **Ask:** Does every chapter have at least two minutes without threat in which the player touches something that belonged to the person who was lost?
+>
+> **Reject if:** more than half the testers pass the window without stopping, or the music is the only sad thing in it. Rebuild it around an object.
 
-## 23. إيقاع الحزن المتناوب مع الذعر (Melancholy-Dread Emotional Oscillation)
+## 24. Convict the company with its own paperwork
 
-### 1. الجوهر البشري
-بعد أربعين دقيقة من الخوف المتصل يتوقف اللاعب عن الخوف ويبدأ بالعمل: يفتح الأبواب، يعد الرصاص، ينفذ. الأعصاب تتعب وتقفل. ما يعيد فتحها غالباً شيء حزين. نافذة على بحيرة، وأغنية قديمة من راديو يعمل لسبب ما، وكرسيان. هناك يتذكر أن في هذا المكان من كان يحب شخصاً ما، فيصبح لديه شيء يخسره من جديد. الذعر يسأل «هل سأنجو؟»، والشجن يسأل «ولأجل ماذا؟»، ولا يعمل أحدهما طويلاً دون الآخر.
+**Use when:** the antagonist is a company, lab, or state, and before you write any management memos.
 
-### 2. التنفيذ العملي
-- ارسم الموجة على ورق: **12–15 دقيقة توتر، ثم 2–4 دقائق شجن**. ابدأ بها وعدّلها بعد مراقبة أول ثلاثة مختبرين.
-- كل نافذة حزن تخص شيئاً مفقوداً محدداً، ويفعل فيها اللاعب شيئاً بيده: يجلس، يدير مفتاح الراديو، يعدّل إطار صورة.
-- لا تخن أول ثلاث نوافذ. إن قفز شيء من نافذة هادئة مبكراً فلن يهدأ اللاعب بعدها أبداً، وتكون قد أحرقت الأداة.
-- احصر اللحن في هذه النوافذ. ما بينها أصوات مكان فقط.
+### 1. Human core
+The mascot at the park entrance is still waving, and the motor in its shoulder squeaks every four seconds. Nobody turned it off because that is nobody's job. Institutional horror has no villain in the room. It has neatly filled forms, a signature, and a child in first aid. "We apologize for any inconvenience" over something unforgivable is frightening because it is well written.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** سطح المبنى بعد مطاردة. بيانو حزين يعلو، والكاميرا تدور حول البطل تحت المطر، وصوته يقول: «أحياناً أتساءل إن كان للألم نهاية».
-- **حيّ ✅ (ذائقة بشرية):** السطح نفسه بعد المطاردة نفسها. حبل غسيل عليه قميص مدرسي متجمد من البرد. يمكنك أن تنزله وتطويه وتضعه في السلة. اثنتا عشرة ثانية، وصوت شارع بعيد. ثم ترى من هنا أن الباب الذي خرجت منه تركته مفتوحاً.
+### 2. In practice
+- Tell the crime through **three layers of paper**: a poster for visitors, a memo for staff, a financial table for management. Each layer is more honest and colder than the one above.
+- Write a dictionary of eight euphemisms before any document ("uncooperative guest," "cosmetic closure") and use them in every text.
+- Keep the mask running. Three cheerful things still work after the disaster: a song, a fountain, a mascot.
+- Name one beneficiary and one amount. Greed without a number is a slogan.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Silent Hill 2:** ممشى البحيرة الهادئ حيث يلتقي جيمس ماريا مثال من اللعب على سكون جميل لا يُطمئن. ويتتبع هذا المقال كيف يسكن الحزن بنية اللعبة منذ المشي الأول الطويل: [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f).
-- **Alan Wake 2:** يذكر ناقد PCWorld جلسات المطعم في ضوء النهار وشروق الشمس على البحيرة كفواصل بين مقاطع الرعب التي نكون فيها وحدنا: [مراجعة PCWorld](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html).
-- **Little Nightmares:** يقول ديف ميرفيك إن الفريق وازن بين التسلل والألغاز والمطاردة حتى لا تستقر طويلاً في حالة واحدة: [Crafting the Gameworld of Little Nightmares](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
+### 3. Dead vs alive
+- **Dead:** the park's first aid room. A memo from the director: "Profits matter more than lives! Continue the experiments on the children and tell no one!" There is blood on the mascot's logo.
+- **Alive:** the same room. A printed form: "Reason for visit: [ ] Fever [ ] Dizziness [x] Other." Under Action taken: "Two ice-cream vouchers issued to guardian. Ride closure not required." The drawer holds 41 forms, each with the two vouchers.
 
-### 5. تطبيقها في الإنتاج
-اجعل النافذة مشهداً فرعياً قابلاً لإعادة الاستعمال: `Area3D` توقف توليد الأعداء عند الدخول، و`Tween` ينزل `fog_density` في `Environment` من 0.05 إلى 0.02 خلال ست ثوانٍ، ومشغّل صوت واحد. ارسم على جدول المراحل خطاً بلونين، أحمر للتوتر وأزرق للشجن، وعلّقه أمام الفريق. إذا رأيت كتلة حمراء أطول من عشرين دقيقة فأنت تعرف أين تضع الكرسيين.
+### 4. In real games
+- *Crow Country*: an amusement park closed for two years, its owner missing, and staff papers that contradict its signs. In the [Patch Magazine interview](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country) the developer says the enemies come out of the place's story and cannot be explained without spoilers. In the [Source Gaming interview](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/) he describes opening the park's doors one after another.
+- Before *Little Nightmares*, Tarsier worked on a prototype called *The City of Metronome*, about a city where an institution kidnaps children to keep industrial machines running: [Crafting the Gameworld of Little Nightmares](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
+- *Signalis*, from play: state posters are clean and confident, and the Replika manuals explain how to handle a unit's temperament the way you would explain servicing a device.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الشجن المتكرر بالوصفة نفسها يصير فاصلاً إعلانياً: بيانو، صورة، تنهيدة. غيّر الحاسة كل مرة، واجعل إحدى النوافذ مضحكة قليلاً. وانتبه للموضع؛ وضع نافذة حزينة بين اللاعب ونقطة حفظ يعيد منها عند الموت سيجبره على طي القميص خمس مرات، وفي الخامسة سيكرهه. ضع الحفظ بعد النافذة دائماً.
+### 5. In production
+- Start with a brand identity, as if the institution were a real client: three colors, one font, a mascot, a slogan. Build a form template on it and fill in twelve forms in different staff handwriting.
+- In Godot, place posters with `Decal` nodes and put the entrance song in an `AudioStreamPlayer3D` with `max_distance` near 18 meters, so players in the back corridors hear it muffled and cheerful.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد في كل فصل دقيقتان على الأقل بلا تهديد، يلمس فيهما اللاعب شيئاً يخص من فُقد؟
-> **شرط الرفض:** إذا تخطى أكثر من نصف المختبرين النافذة دون توقف، أو كانت الموسيقى هي الشيء الوحيد الحزين فيها، فأعد بناءها حول غرض.
+### 6. Limits
+A director who laughs wickedly relieves the player, because the problem shrinks to one man. Make the employee who signed understandable, with a car loan and a rejected transfer request. Do not let nostalgia be all that remains. Nineties decor with monsters and no incriminating paper is a pretty park. Avoid copying a known real disaster with names close to its victims'.
 
----
+### 7. Taste test
+> **Ask:** Can the player say who benefited, by how much, and who signed, from what they found themselves?
+>
+> **Reject if:** any document admits that what is happening is evil, or the verdict needs a speech from the protagonist. The institution is speaking in the writer's voice.
 
-## 24. فضح الرعب المؤسسي والرأسمالي تحت القناع المبهج (Corporate & Institutional Rot Beneath Nostalgia)
+## 25. Make faith an action that can fail
 
-### 1. الجوهر البشري
-الدمية عند مدخل الملاهي ما زالت تلوّح، والمحرك في كتفها يصرّ كل أربع ثوانٍ. لم يطفئها أحد لأن إطفاءها ليس من مهام أحد. هذا هو رعب المؤسسة: لا يوجد شخص شرير في الغرفة، توجد نماذج معبأة بخط مرتب، وتوقيع، وختم، وطفل في قسم الإسعافات. نحن نعرف هذه اللغة من رسائل البنك والمستشفى. حين يقرأ اللاعب عبارة «نعتذر عن أي إزعاج» فوق شيء لا يُعتذر عنه، يخاف لأنها مكتوبة جيداً.
+**Use when:** you are designing a confrontation with an entity or a ritual, especially for a religious audience.
 
-### 2. التنفيذ العملي
-- اروِ الجريمة عبر **ثلاث طبقات ورق**: ملصق للزوار، ومذكرة للموظفين، وجدول مالي للإدارة. كل طبقة أصدق من التي فوقها وأبرد.
-- اكتب قاموساً من ثمانية تعابير ملطّفة قبل كتابة أي وثيقة: «ضيف غير متعاون»، «إغلاق تجميلي». التزم بها في كل النصوص.
-- أبقِ القناع شغالاً. ثلاثة أشياء مبهجة ما زالت تعمل بعد الكارثة: أغنية، نافورة، دمية.
-- سمِّ مستفيداً واحداً ومبلغاً واحداً. الجشع بلا رقم يبقى شعاراً.
+### 1. Human core
+A priest returns to the house he left a year ago, knowing who he left inside. What waits there is supernatural, and what scares him is simpler: he may raise the same symbol with the same words, and nothing will happen, like last time. Evil only has to ask, in a familiar voice: "Are you sure?"
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة الإسعافات في الملاهي. مذكرة من المدير: «الأرباح أهم من الأرواح! واصلوا التجارب على الأطفال ولا تخبروا أحداً!» وعلى الجدار دم على شعار الدمية.
-- **حيّ ✅ (ذائقة بشرية):** غرفة الإسعافات نفسها. نموذج مطبوع: «سبب الزيارة: ☐ حرارة ☐ دوار ☒ أخرى». وتحت خانة الإجراء: «صُرفت للمرافق قسيمتا آيس كريم. لا حاجة لإغلاق اللعبة». في الدرج 41 نموذجاً، والقسيمتان في كل منها. (EN: "Two ice-cream vouchers issued to guardian. Ride closure not required.")
+### 2. In practice
+- Make the ritual an exposed act. Start with **three seconds of standing still** while the danger closes in. Holding still is the faith the player practices.
+- Plan three attempts. The first works, the second works late with no explanation, and the third does not work in the place where the old mistake happened.
+- Limit the entity's speech by a rule: it says only sentences the protagonist has said or heard.
+- Do not show a faith meter. Show doubt in the hand: a slight tremor, or a word that changes in the personal phrase he prays with.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Crow Country:** حديقة ملاهٍ مغلقة منذ عامين، وصاحبها مختفٍ، وأوراق الموظفين تحكي عكس ما تقوله اللافتات. ويقول المطور في [مقابلة Patch Magazine](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country) إن أعداء المكان من صنع قصته ولا يستطيع شرحهم دون حرق، ويصف في [مقابلة Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/) فتح أبواب الحديقة واحداً بعد آخر.
-- قبل Little Nightmares عمل **Tarsier** على نموذج The City of Metronome، عن مدينة يُخطف فيها الأطفال ليُبقوا الآلات الصناعية دائرة، ومؤسسة تدير ذلك كله: [Crafting the Gameworld of Little Nightmares](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
-- **Signalis:** ملاحظة من اللعب: ملصقات الدولة نظيفة وواثقة، وكتيّبات وحدات الريبليكا تشرح التعامل مع طباعها كما تُشرح صيانة جهاز.
+### 3. Dead vs alive
+- **Dead:** the girl's room. The entity roars: "Your faith is weak, priest! Her soul is mine!" He raises the symbol, a white beam shoots out, and the demon loses health.
+- **Alive:** the same room. The girl sits on the bed with her back to you. You raise the symbol and hold still. One second, two. She speaks in your voice, in the tired tone of the note you recorded last year: "We did what we could. Let's go."
 
-### 5. تطبيقها في الإنتاج
-ابدأ بهوية بصرية للمؤسسة كأنها زبون حقيقي: ثلاثة ألوان، وخط واحد، ودمية، وجملة دعائية. صمم عليها قالباً للنماذج ثم املأ اثني عشر نموذجاً بخطوط موظفين مختلفين. في Godot وزّع الملصقات بعقد `Decal`، وضع أغنية المدخل في `AudioStreamPlayer3D` بقيمة `max_distance` قريبة من 18 متراً، فيسمعها اللاعب من الممرات الخلفية مشوشة ومرحة. قالب واحد جيد يوفر عليك عشرات الأصول.
+### 4. In real games
+- *FAITH*: the series starts from the aftermath of a failed exorcism. Creator Airdorf says players ask for a translation of the demon voices and that he prefers to keep them vague, since thinking you heard a word is disturbing. He made John's house blue because John himself is blue, so color follows the character and not reality: [FAITH: The Unholy Trinity](https://www.gamedeveloper.com/design/faith-the-unholy-trinity).
+- *Silent Hill 2*: Pyramid Head is close to this idea without a religious frame. [Spilled's article on Masahiro Ito](https://spilled.gg/how-masahiro-ito-created-silent-hill-2s-most-iconic-monsters/) describes him as an embodiment of the protagonist's psyche, nearer to a tormentor than a constant threat, whose look suggests both executioner and victim.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المدير الذي يضحك بشر يريح اللاعب، لأنه يحصر المشكلة في رجل واحد. اجعل الموظف الذي وقّع إنساناً مفهوماً: عنده قسط سيارة وطلب نقل مرفوض. واحذر من ألا يبقى من الفكرة إلا الحنين؛ ديكور التسعينات مع وحوش ودون ورقة واحدة تدين أحداً مجرد حديقة لطيفة الشكل. وتجنب استنساخ كارثة حقيقية معروفة بأسماء قريبة من أسماء ضحاياها.
+### 5. In production
+- Record the protagonist's voice notes at the start of the project with one actor, then cut all the entity's speech from them. Run the clips through a bus with `AudioEffectPitchShift` at a `pitch_scale` between 0.8 and 0.9, and leave the first appearance unprocessed.
+- For players who cannot hear, caption a description without the literal text: "a voice like yours."
+- For a quick prototype, `DisplayServer.tts_speak` will do before you book an actor.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب أن يذكر من استفاد، وبكم، ومن وقّع، اعتماداً على ما وجده بنفسه؟
-> **شرط الرفض:** إذا اعترفت أي وثيقة بأن ما يحدث شر، أو احتاجت الإدانة إلى خطاب من البطل، فالمؤسسة تتكلم بلسان الكاتب.
+### 6. Limits
+Do not treat religion as decor. With Arabic-speaking audiences especially, do not make sacred text an attack button or put it, distorted, in an entity's mouth. Invent a personal phrase for the protagonist, or use silence and an action. Show the scenes to a believer before approving them. The idea also fails if the game mocks faith everywhere, because doubt needs a certainty to threaten.
 
----
+### 7. Taste test
+> **Ask:** Is everything the entity says taken from speech or a memory the player has already met?
+>
+> **Reject if:** the confrontation stays the same after you replace the religious symbol with a pistol, or the entity announces that the protagonist's faith is weak.
 
-## 25. توظيف الإيمان والشك في الرعب الميتافيزيقي (Faith, Doubt & Guilt in Occult Horror)
+## 26. Rank your strange events from one to ten
 
-### 1. الجوهر البشري
-يعود الكاهن إلى البيت الذي خرج منه قبل عام وهو يعرف أن فيه من تركه خلفه. الشيء الذي ينتظره في الداخل خارق، وما يخيفه أبسط: قد يرفع الرمز نفسه بالكلمات نفسها، ولا يحدث شيء، كما في المرة الماضية. الإيمان في هذا النوع من القصص أداة تعمل بقدر ما يصدقها حاملها، وحاملها يتذكر فشله. لذلك لا يحتاج الشر إلى قوة كبيرة. يكفيه أن يسأل بصوت مألوف: «متأكد؟»
+**Use when:** you are writing the first 60 minutes and ordering the strange things from smallest to largest.
 
-### 2. التنفيذ العملي
-- اجعل الطقس فعلاً مكشوفاً: ابدأ بـ **ثلاث ثوانٍ من الثبات** يقترب خلالها الخطر. الثبات نفسه هو الإيمان الذي يمارسه اللاعب.
-- خطط لثلاث محاولات: الأولى تنجح، والثانية تنجح متأخرة دون تفسير، والثالثة لا تنجح في المكان الذي وقع فيه الخطأ القديم.
-- قيّد كلام الكيان بقاعدة: لا يقول إلا جملاً قالها البطل أو سمعها. كل ما يعرفه عنه جاء منه.
-- لا تعرض «مقياس إيمان». أظهر الشك في اليد: ارتجاف خفيف، أو كلمة تتبدل في الدعاء.
+### 1. Human core
+Ask five players when things started to go wrong. Five different answers mean the curve worked. We are good at explaining small wrong things: tiredness, plumbing, a misunderstanding. Each explanation is a step we stand on to accept the next, and when the ceiling turns to water the player does not know which of the last ten to object to.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة الطفلة. الكيان يزأر بصوت عميق: «إيمانك ضعيف أيها الكاهن! روحها ملكي!» يرفع البطل الرمز فيخرج شعاع أبيض وينقص شريط حياة الشيطان.
-- **حيّ ✅ (ذائقة بشرية):** الغرفة نفسها. الطفلة جالسة على السرير وظهرها إليك. ترفع الرمز وتثبت. ثانية، ثانيتان. تقول بصوتك أنت، بالنبرة المتعبة التي سجّلتَ بها ملاحظة السنة الماضية: «سوينا اللي نقدر عليه. خلونا نمشي.» (EN: "We did what we could. Let's go.")
+### 2. In practice
+- Write **twelve cracks** and rank them from 1 to 10 by distance from the plausible. A rank may repeat, but never jump more than two.
+- Cracks up to rank 4 have an ordinary explanation at hand. Ranks 5 to 7 have none, and the people around you still act as if they were normal.
+- Start with one crack every 4 to 6 minutes, after **ten really ordinary minutes** in which the player learns what the healthy place looks like.
+- Change one sense per crack. Sound and light together are an announcement. Either one alone is a doubt.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **FAITH: The Unholy Trinity:** تنطلق السلسلة من آثار جلسة طرد أرواح فاشلة. ويذكر مبتكرها أيردورف أن بعض اللاعبين يطلبون ترجمة لأصوات الشياطين وأنه يفضّل إبقاءها غامضة، فمجرد ظنك بأنك سمعت كلمة أمر مزعج. ويقول إنه جعل بيت جون أزرق لأن جون نفسه أزرق، أي أن اللون يتبع الشخصية لا الواقع: [FAITH: The Unholy Trinity](https://www.gamedeveloper.com/design/faith-the-unholy-trinity).
-- **Silent Hill 2:** الجلاد قريب من هذه الفكرة دون إطار ديني. يصفه مقال عن ماساهيرو إيتو بأنه تجسيد لنفس البطل، أقرب إلى معذِّب منه إلى تهديد دائم، ومظهره يوحي بالجلاد والضحية معاً: [How Masahiro Ito Created Silent Hill 2's Most Iconic Monsters](https://spilled.gg/how-masahiro-ito-created-silent-hill-2s-most-iconic-monsters/).
+### 3. Dead vs alive
+- **Dead:** the apartment intercom buzzes in minute three and a distorted voice whispers: "They are coming for you." The lights flicker and the protagonist says: "What was that? Must be a malfunction."
+- **Alive:** the same intercom buzzes: "Delivery. Seventh floor." The building has five. You tell him so and he apologizes. Twenty minutes later it buzzes again: "I'm on seven. Which door?" You hear footsteps above the ceiling.
 
-### 5. تطبيقها في الإنتاج
-سجّل ملاحظات البطل الصوتية في بداية المشروع بصوت ممثل واحد، ثم قصّ منها كل كلام الكيان. مرّر المقاطع على ناقل فيه `AudioEffectPitchShift` بقيمة `pitch_scale` بين 0.8 و0.9، واترك أول ظهور بلا أي معالجة. لغير السامعين اكتب وصفاً دون نص حرفي: «صوت يشبه صوتك». وللنموذج الأول السريع تكفي `DisplayServer.tts_speak` قبل حجز ممثل.
+### 4. In real games
+- *Alan Wake 2*: PCWorld's critic notes that the game develops very slowly and enjoys keeping us uncertain, while Saga keeps telling herself there is nothing supernatural about it: [PCWorld review](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html). Molly Maloney sums up the team's questions as three: what to tell the player, how much, and when: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
+- *Silent Hill 2*: the long walk through the woods is the ordinary baseline for everything strange that follows. [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) argues that it unsettles you before anything attacks.
+- *SOMA*, from play: you start in an ordinary apartment with a call about a medical appointment, and the next jump breaks everything.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تخرب بسرعة إذا عومل الدين كديكور. في بيئة عربية خصوصاً، لا تجعل نصاً مقدساً زر هجوم ولا تضعه مشوهاً على لسان كيان؛ ابتكر عبارة شخصية للبطل، أو استعمل صمتاً وفعلاً. اعرض المشاهد على شخص مؤمن فعلاً قبل اعتمادها. وتفشل الفكرة أيضاً إذا سخرت اللعبة من الإيمان في كل موضع، فالشك يحتاج إلى يقين يهدده.
+### 5. In production
+- Store the cracks in a `Resource` with rank, minute, sense, and available explanation. Plot them on paper, time across and rank up. A line of even stairs is dull. A line that drops needs an item moved.
+- To swap things out of sight, use `VisibleOnScreenNotifier3D` with its `screen_exited` signal. The apartment number changes only after the player turns away, so they cannot tell if they misread it.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل كل ما يقوله الكيان مأخوذ من كلام أو ذكرى سبق أن صادفها اللاعب؟
-> **شرط الرفض:** إذا بقيت المواجهة كما هي بعد استبدال الرمز الديني بمسدس، أو أعلن الكيان ضعف إيمان البطل صراحةً، فالشك غير ملعوب.
+### 6. Limits
+An ordinary opening does not excuse an empty one. Ten minutes without a goal the player understands will close the game before the first crack, so give them a household task with real worry in it: an appointment, a bill, a late guest. The other enemy is your trailer. If it shows the water ceiling, every buyer knows rank ten and waits for it.
 
----
+### 7. Taste test
+> **Ask:** Do testers disagree about the moment the place stopped being normal?
+>
+> **Reject if:** eight in ten point to the same event, or the protagonist says something strange is happening before rank five. You built a door where you needed a slope.
 
-## 26. الانتقال المتدرّج من الغرابة العادية إلى الكابوس (The Mundane-to-Surreal Escalation Curve)
+## 27. Leave something broken after the reveal
 
-### 1. الجوهر البشري
-اسأل خمسة لاعبين: «متى بدأت الأمور تخرب؟» إذا أعطوك خمس إجابات مختلفة فقد نجح المنحنى. واحد يقول عند المصعد، وآخر يقسم أن الجار كان غريباً من أول مشهد. نحن بارعون في تفسير الشيء الصغير الخاطئ: التعب، والسباكة، وسوء الفهم. كل تفسير نقدمه يصير درجة نقف عليها لنقبل الذي بعده. وحين يصبح السقف ماءً يكون اللاعب قد وافق على عشرة أشياء قبله، ولا يعرف على أي واحد منها كان يجب أن يعترض.
+**Use when:** an asylum, a dream, or a diagnosis that explains the events appears in the draft.
 
-### 2. التنفيذ العملي
-- اكتب **اثني عشر شرخاً** ورتّبها من 1 إلى 10 حسب بعدها عن المعقول. قد يتكرر الرقم، لكن لا تقفز أكثر من درجتين.
-- الشروخ حتى الدرجة 4 لها تفسير عادي جاهز. من 5 إلى 7 لا تفسير لها، ومع ذلك يتصرف من حولك كأنها طبيعية.
-- ابدأ بشرخ كل 4–6 دقائق بعد **عشر دقائق عادية حقاً** يتعلم فيها اللاعب كيف يبدو المكان السليم.
-- غيّر حاسة واحدة في كل شرخ. الصوت والضوء معاً إعلان، وكل منهما وحده شك.
+### 1. Human core
+A friend tells you a story for an hour, then says: "And then I woke up." A player who managed fuel, lost a companion, and chose who lives minds being told that none of it left a mark. If the door is still broken in the morning, it hardly matters where the monster came from.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** جهاز الاتصال الداخلي في الشقة يرن في الدقيقة الثالثة، وصوت مشوّه يهمس: «إنهم قادمون إليك». الأضواء ترمش، والبطل يقول: «ما هذا؟ لا بد أنه عطل».
-- **حيّ ✅ (ذائقة بشرية):** يرن الجهاز نفسه: «التوصيل. الدور السابع.» والعمارة خمسة أدوار. تقول له غلطان فيعتذر. بعد عشرين دقيقة يرن: «أنا في السابع، وين الباب؟» وتسمع خطوات فوق السقف. (EN: "Delivery. Seventh floor." / "I'm on seven. Which door?")
+### 2. In practice
+- Before the reveal, fill **three fields** that may not stay empty: a mark on the protagonist's body, a mark on another person, a mark on a place. All three remain after the illusion is gone.
+- Apply the two-witness rule. Someone else sees every big symbolic event from their own angle, even if they saw something different.
+- Never use the name of a diagnosis as a twist. If you mention an illness, do it early, with medication, appointments, and good days.
+- Leave at least twenty minutes of play after the reveal, in which the protagonist deals with what broke.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Alan Wake 2:** يلاحظ ناقد PCWorld أن اللعبة تتطور ببطء شديد وتستمتع بإبقائنا بلا يقين زمناً طويلاً، وأن ساغا تكرر لنفسها أن لا سحر في الأمر: [مراجعة PCWorld](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html). وتلخص مولي مالوني أسئلة الفريق بثلاثة: ماذا نخبر اللاعب؟ وكم؟ ومتى؟ [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
-- **Silent Hill 2:** المشي الطويل في الغابة قبل البلدة هو المقياس العادي الذي تُقاس عليه كل غرابة لاحقة. ويرى مقال [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) أنه يقلقك قبل أن يهاجمك أي شيء.
-- **SOMA:** ملاحظة من اللعب: تبدأ في شقة عادية ومكالمة عن موعد طبي، والقفزة التالية تكسر كل شيء.
+### 3. Dead vs alive
+- **Dead:** after killing the monster in the basement, the protagonist wakes in an asylum. A doctor says: "There was no basement. It was all in your head." Credits.
+- **Alive:** after killing the monster, he goes up and turns on the light. The thing on the wet basement floor is his mother's wardrobe, split with an axe. At the top of the stairs his sister stands with her bag: "How long have you been going down there?" The next chapter is the answer.
 
-### 5. تطبيقها في الإنتاج
-خزّن الشروخ في `Resource` فيه الدرجة والدقيقة والحاسة والتفسير المتاح، وارسمها على ورقة: الزمن أفقياً والدرجة عمودياً. الخط الذي يصعد كدرج منتظم ممل، والخط الذي يهبط يحتاج إلى نقل عنصر. لتبديل الأشياء بعيداً عن العين استعمل `VisibleOnScreenNotifier3D` مع الإشارة `screen_exited`: يتغير رقم الشقة فقط بعد أن يستدير اللاعب، فلا يعرف إن كان قد قرأه خطأ.
+### 4. In real games
+- One analyst of *OMORI* calls the all-a-dream ending worn out in the other arts, and names the exception: a fantasy that runs parallel to reality and pushes its owner somewhere new. The praise includes the dream knife reaching a real garden and frightening a real friend: [OMORI's Fantastical Pacing Problem](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/).
+- *Silent Hill 2*: whatever the town is, what is on the videotape happened. [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) says Pyramid Head makes his impact before the story lets you understand his link to James.
+- *Alan Wake 2*: the team likes to reveal without explaining, yet Molly Maloney confirms there is an actual explanation and that it is frightening: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-البداية العادية ليست عذراً لبداية فارغة. عشر دقائق بلا هدف يفهمه اللاعب ستُغلق اللعبة قبل الشرخ الأول، فأعطه مهمة منزلية فيها قلق حقيقي: موعد، أو فاتورة، أو ضيف متأخر. والعدو الثاني هو الإعلان الترويجي. إن عرض مقطعك الدعائي السقف المائي، فكل من يشتري يعرف الدرجة العاشرة وينتظرها.
+### 5. In production
+- Make a twin scene for each symbolic room with the suffix `_after`: the same geometry and the remains of exactly what the player did. Store actions in an event array (what they broke, where they fired) and use it to place the broken pieces. Even three recorded actions are enough.
+- Review the script with someone who has real experience of the condition before recording voices.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يختلف المختبرون في تحديد اللحظة التي خرج فيها المكان عن الطبيعي؟
-> **شرط الرفض:** إذا أشار ثمانية من عشرة إلى الحدث نفسه، أو نطق البطل بأن شيئاً غريباً يحدث قبل الدرجة الخامسة، فالعبور باب وليس منحدراً.
+### 6. Limits
+Consequences can slide into decoding every symbol: the monster is the father, the water is the debt. Leave a third of the symbols without a match. It also fails if you prove the supernatural and deny it in two consecutive scenes to please both camps. Settle in your document what really happened, and write every scene knowing it.
 
----
+### 7. Taste test
+> **Ask:** Can you name three broken things that are still broken after the psychological side is revealed?
+>
+> **Reject if:** after the reveal everyone could go back to life as it was in minute one. Delete the reveal.
 
-## 27. إسقاط تويست 'كل شيء كان في خياله' الرخيص (Earning Psychological Reality Over Cheap Hallucination Twists)
+## 28. Let one thing be made of other material
 
-### 1. الجوهر البشري
-يحكي لك صديق قصة لمدة ساعة، وأنت تسأل وتقلق، ثم يقول: «وبعدين صحيت». تشعر بأنه أخذ منك شيئاً. اللاعب الذي أدار وقوداً وخسر رفيقاً واختار من يعيش لا يغضب لأن الأحداث رمزية. يغضب لأن أحداً قال له إن ما فعله لم يترك أثراً. العقل المريض أو الحزين ينتج أشياء حقيقية تماماً: وظيفة ضاعت، وطفل خاف، وباب كُسر. إن بقي الباب مكسوراً في الصباح، فلا يهم كثيراً من أين جاء الوحش.
+**Use when:** you are bringing live video, rotoscoping, or drawings into a different art style.
 
-### 2. التنفيذ العملي
-- قبل الكشف املأ **ثلاث خانات** لا يجوز أن تبقى فارغة: أثر على جسد البطل، وأثر على شخص آخر، وأثر على مكان. الثلاثة موجودة بعد زوال الوهم.
-- طبّق قاعدة الشاهدين: كل حدث رمزي كبير يراه طرف آخر من زاويته، ولو كان ما رآه مختلفاً.
-- لا تستعمل اسم تشخيص طبي كمفاجأة. إن ذكرت المرض فليكن مبكراً، ومعه دواء ومواعيد وأيام جيدة.
-- اترك بعد الكشف عشرين دقيقة على الأقل من اللعب، يتعامل فيها البطل مع ما انكسر.
+### 1. Human core
+Within ten minutes the player signs a contract with the game's look: people are made of eight colors, trees are three squares. They relax inside it because it limits what can happen. Then something moves with the smoothness of a real body, and their trust that the machine knows its own limits breaks.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بعد قتل الوحش في القبو يستيقظ البطل في مصحة. طبيب بمعطف أبيض: «لم يكن هناك قبو. لم يكن هناك أحد. كل ذلك في رأسك». تظهر أسماء الفريق.
-- **حيّ ✅ (ذائقة بشرية):** بعد قتل الوحش في القبو يصعد البطل ويفتح النور. القبو مبلل ومقلوب، والشيء على الأرض هو خزانة ملابس أمه، مكسورة بفأس. في أعلى الدرج أخته بحقيبتها: «من متى وأنت تنزل هنا؟» (EN: "How long have you been going down there?") الفصل التالي هو الإجابة.
+### 2. In practice
+- Write a strict law for the base medium: number of colors, frames per second, resolution. No exception outside the breach.
+- Allow the foreign medium **three to five times**, 4 to 12 seconds each.
+- Reserve it for one entity or one memory. After the second time, the player knows who is coming from the texture of the image alone.
+- Enter it with no lead-in and no loading screen. Start with a clear gap in frame rate: your world at 60, the intruder at 10 or 12.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يسأل محلل OMORI متى رأيت آخر فيلم ينتهي بأن كل شيء كان حلماً، ويعدّ الحيلة مستهلكة في بقية الفنون. ثم يحدد استثناءها: خيال يجري بموازاة الواقع ويدفع صاحبه فيه إلى مكان جديد. ومما يمدحه في **OMORI** أن سكين الحلم تصل فعلاً إلى حديقة حقيقية وتخيف صديقة حقيقية: [OMORI's Fantastical Pacing Problem](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/).
-- **Silent Hill 2:** مهما كانت طبيعة البلدة، فإن ما على شريط الفيديو قد حدث. الرمز يحيط بفعل لا يمكن محوه. ويذكر مقال [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) أن Pyramid Head يفرض أثره قبل أن تسمح لك القصة بفهم صلته بجيمس.
-- **Alan Wake 2:** مع أن فريقها يحب الكشف دون شرح، تؤكد مولي مالوني أن وراء ذلك تفسيراً فعلياً، وأنه مخيف: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
+### 3. Dead vs alive
+- **Dead:** a living room television. An old-tape filter covers the whole screen, with static, stock shots of a doll, a forest, and an eye, and the text "DO YOU REMEMBER?" The same clip plays on every television.
+- **Alive:** the same television, in a low-poly game. It shows real footage of an ordinary living room. The couch cushions are arranged the way you left yours a minute ago. A real human arm reaches in from the edge and straightens one. Behind you, the sound of fabric.
 
-### 5. تطبيقها في الإنتاج
-اصنع لكل غرفة رمزية مشهداً توأماً باسم `_after`: الهندسة نفسها، وبقايا ما فعله اللاعب بالضبط. خزّن أفعاله في مصفوفة أحداث (ماذا كسر، وأين أطلق) واستعملها لوضع القطع المكسورة في مواضعها. حتى ثلاثة أفعال مسجلة تكفي ليعرف اللاعب أن هذا القبو قبوه. راجع النص مع شخص لديه خبرة فعلية بالحالة النفسية التي تكتب عنها قبل تسجيل الصوت.
+### 4. In real games
+- *FAITH*: Airdorf says the scene of Amy looking out from under the bed was not scary enough with still images, so he tried rotoscoping. His principle for these clips is that they should look like something that should not be possible on a machine that old: [FAITH: The Unholy Trinity](https://www.gamedeveloper.com/design/faith-the-unholy-trinity).
+- *Alan Wake 2*: you turn on televisions in the world and see Alan as a confused guest on a late-night show filmed with real actors, interviewed about his new book. PCWorld's critic calls the result a mix of game, novel, and late-night TV: [PCWorld review](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html).
+- *OMORI* opens with a sketchbook of disturbing drawings in a white room, and the hand-drawn line is more honest than the colorful world after it: [OMORI pacing analysis](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الإصرار على الأثر قد ينزلق إلى تفسير كل رمز على حدة: الوحش هو الأب، والماء هو الدَّين، والمفتاح هو الطفولة. اترك ثلث الرموز دون مقابل. وتخرب أيضاً إذا أثبتّ الخارق ونفيته في مشهدين متتاليين لإرضاء الفريقين. حدد في وثيقتك ما الذي حدث فعلاً، واكتب كل مشهد وأنت تعرفه.
+### 5. In production
+- One person can rotoscope. Film six seconds on your phone, extract ten frames per second, draw over them in two colors, and play them in `AnimatedSprite2D`.
+- For the television, put a `VideoStreamPlayer` inside a `SubViewport` and show its `ViewportTexture` on the model's screen. Godot 4 supports Ogg Theora files directly.
+- Play the file once, hidden, when the room loads. A stutter when it appears gives the trick away.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمكن أن تسمي ثلاثة أشياء مكسورة لا تزال كذلك بعد انكشاف الجانب النفسي؟
-> **شرط الرفض:** إذا أمكن بعد الكشف أن يعود كل شخص إلى حياته كما كانت في الدقيقة الأولى، فاحذف الكشف.
+### 6. Limits
+Live footage exposes weak acting. With no actor, film a hand, a back, or an empty room. A foreign medium in every chapter becomes the art style and loses its effect. Avoid fast flashing and switching images several times a second. It is a real danger to people with photosensitive epilepsy and needs a warning and an off switch.
 
----
+### 7. Taste test
+> **Ask:** Can you say in one sentence why this particular thing is made of a different material?
+>
+> **Reject if:** the answer is "because it looks scary," or the medium is used for more than one purpose. That is a filter.
 
-## 28. تداخل الوسائط لإرباك الإحساس بالواقع (Mixed-Media Reality Bleed)
+## 29. Give side characters the hero's wound
 
-### 1. الجوهر البشري
-خلال عشر دقائق يوقّع اللاعب عقداً مع شكل اللعبة: هنا الناس من ثمانية ألوان، والأشجار ثلاثة مربعات. يرتاح داخل هذا الاتفاق لأنه يحدد ما يمكن أن يحدث. ثم يتحرك شيء على الشاشة بنعومة جسد حقيقي. لم يقفز ولم يصرخ، لكنه من مادة أخرى. الخوف هنا يشبه أن ترى ظلاً ثلاثي الأبعاد في لوحة معلقة. ما انكسر هو ثقتك بأن الجهاز نفسه يعرف حدوده، وهذه ثقة لم تكن تعلم أنك منحتها.
+**Use when:** you are writing secondary characters the protagonist meets two or three times.
 
-### 2. التنفيذ العملي
-- ضع قانوناً صارماً للوسيط الأساسي واكتبه: عدد الألوان، وعدد الإطارات في الثانية، والدقة. لا استثناء واحد خارج الاختراق.
-- اسمح بالوسيط الغريب **ثلاث إلى خمس مرات**، من 4 إلى 12 ثانية لكل منها.
-- خصّصه لكيان واحد أو ذكرى واحدة. بعد المرة الثانية يعرف اللاعب من القادم من ملمس الصورة وحده.
-- ادخل إليه دون تمهيد أو شاشة تحميل. ابدأ بفارق إطارات واضح: عالمك بـ 60 والدخيل بـ 10 أو 12.
+### 1. Human core
+A staircase is on fire, and Angela stands on it as if it were any staircase. James complains about the heat. She asks whether he sees it too, says it is always like this for her, and walks up. We meet her only a few times in *Silent Hill 2*, and each time leaves a question about James.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تلفاز في غرفة الجلوس. فلتر أشرطة قديمة على الشاشة كلها، وتشويش، ولقطة مخزنة لدمية وغابة وعين، مع نص «هل تتذكر؟». يتكرر المقطع نفسه عند كل تلفاز.
-- **حيّ ✅ (ذائقة بشرية):** التلفاز نفسه، في لعبة من مضلعات قليلة. على الشاشة تصوير حقيقي لغرفة جلوس عادية فيها كنبة خالية. الكنبة بترتيب الوسائد الذي تركته أنت قبل دقيقة. يمتد من طرف الصورة ذراع إنسان حقيقي ويعدّل وسادة. خلفك صوت قماش.
+### 2. In practice
+- Give every mirror character **the same wound and one different decision**. If the protagonist denies, one is angry, one has given up, and one cares for others until they disappear.
+- Two or three mirrors are enough, each with three meetings of 60 to 90 seconds: strangers, midway, the result.
+- Each has a goal of their own that they pursue before you enter the room and after you leave.
+- Link them to the protagonist by a gesture or an object. Never state the resemblance.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **FAITH: The Unholy Trinity:** يحكي أيردورف أن مشهد إيمي وهي تطل من تحت السرير لم يكن مخيفاً كفاية بالصور الثابتة، فجرّب الروتوسكوب. ومبدؤه في هذه المقاطع أن تبدو كشيء لا يُفترض أن يكون ممكناً على جهاز بهذا القدم: [FAITH: The Unholy Trinity](https://www.gamedeveloper.com/design/faith-the-unholy-trinity).
-- **Alan Wake 2:** نشغّل تلفازات داخل العالم فنرى آلان ضيفاً في برنامج ليلي مصوّر بممثلين حقيقيين، ونجيب نحن عن أسئلة المذيع فتؤثر إجاباتنا في اللعبة: [مراجعة PCWorld](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html).
-- **OMORI:** تبدأ بدفتر رسوم مقلقة في غرفة بيضاء، وخط اليد فيه أصدق من العالم الملون بعده: [تحليل إيقاع OMORI](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/).
+### 3. Dead vs alive
+- **Dead:** the hotel kitchen. An old man says: "I lost my daughter too, and I never forgave myself. Don't end up like me." Next time, he is a monster.
+- **Alive:** the same kitchen. A man preparing a tray for two asks if your daughter likes her eggs boiled. You never mentioned a daughter. The second time he has six trays, all cold. The third time he apologizes: "We're out of eggs. Can you wait a bit?" On his wrist is a child's watch like the one in your pocket.
 
-### 5. تطبيقها في الإنتاج
-الروتوسكوب متاح لشخص واحد: صوّر بهاتفك ست ثوانٍ، واستخرج عشرة إطارات لكل ثانية، وارسم فوقها بلونين، وشغّلها في `AnimatedSprite2D`. للتلفاز ضع `VideoStreamPlayer` داخل `SubViewport`، واعرض `ViewportTexture` على شاشة المجسّم؛ يدعم Godot 4 ملفات Ogg Theora مباشرة. شغّل الملف مرة خفية عند تحميل الغرفة حتى لا تتعثر اللعبة لحظة ظهوره، فالتقطيع يفضح الحيلة.
+### 4. In real games
+- *Silent Hill 2*: Angela and Eddie carry two other forms of guilt, and each sees their own town. This article notes that their suffering does not simply become evidence in James's case, since part of it stays beyond him: [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f).
+- *Signalis*: Isa searches for her sister as Elster searches for her companion, and we meet her weakening. Listening counts too. A peer-reviewed study says that exhausting characters' dialogue pushes toward one ending and ignoring them is part of the route to another: [Playstyles in Signalis](https://gamestudies.org/2502/articles/kalmanlehto/).
+- *Darkwood*, from play: every forest dweller has their own way of living with it, and none looks like full survival.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التصوير الحي يكشف التمثيل الضعيف بلا رحمة. إن لم يكن عندك ممثل فصوّر يداً أو ظهراً أو غرفة فارغة. وإذا ظهر الوسيط الغريب في كل فصل صار أسلوباً فنياً وفقد أثره. وتجنب الوميض السريع والتبديل بين الصور عدة مرات في الثانية؛ هو خطر حقيقي على من لديه صرع حساس للضوء، ويحتاج إلى تنبيه وخيار إيقاف.
+### 5. In production
+- Give the mirror an idle animation taken from the protagonist. In Godot both characters can share one `AnimationLibrary`, so they rub their wrists the same way.
+- Write a three-column table for the three meetings, with a line under each: "Where were they before the player came in?"
+- Two characters, six short scenes, and two reused rooms suit a small team.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمكن أن تقول في جملة واحدة لماذا هذا الشيء تحديداً مصنوع من مادة مختلفة؟
-> **شرط الرفض:** إذا كان الجواب «لأن شكله مخيف»، أو ظهر الوسيط نفسه لأكثر من غرض، فأنت أمام فلتر.
+### 6. Limits
+The worst version is a victim who dies so the protagonist can learn. If the character's story involves abuse or assault, give them a scene where they decide something for themselves, and do not show what was done to them. Beyond three mirrors, the player starts filling in a table of similarities. If all are weaker than the protagonist, the story accidentally makes him the best of them.
 
----
+### 7. Taste test
+> **Ask:** Without the protagonist, would this character still have a beginning, a want, and an end?
+>
+> **Reject if:** they say they are like the protagonist or warn of sharing their fate, or a tester cannot say what they wanted. Rewrite them.
 
-## 29. القصص الجانبية للشخصيات العابرة كإنذارات مبكرة (Side-Character Foils as Psychological Warnings)
+## 30. Let one object change over five appearances
 
-### 1. الجوهر البشري
-درج يحترق، وأنجيلا تقف عليه كأنه درج عادي. يشتكي جيمس من الحر، فتسأله إن كان يراه هو أيضاً، وتقول إن الأمر بالنسبة إليها هكذا دائماً. ثم تصعد. نلتقيها في Silent Hill 2 مرات قليلة، وكل مرة تترك فينا سؤالاً عن جيمس لا عنها. نحن نرى أخطاء الآخرين بوضوح لا نطبقه على أنفسنا، والشخصية العابرة تستغل ذلك: تفهم مشكلتها فوراً، وتتساءل لماذا لا تتوقف، وتكمل طريقك وأنت لا تتوقف.
+**Use when:** you are choosing a recurring object or tune, before you build its climax.
 
-### 2. التنفيذ العملي
-- أعطِ كل شخصية مرآة **الجرح نفسه وقراراً واحداً مختلفاً**. إن كان البطل ينكر، فواحدة تغضب، وأخرى استسلمت، وثالثة تعتني بغيرها حتى الاختفاء.
-- يكفي من اثنين إلى ثلاثة مرايا، ولكل منها ثلاثة لقاءات بين 60 و90 ثانية: غريبان، ثم منتصف الطريق، ثم النتيجة.
-- لكل شخصية هدف خاص تسعى إليه قبل دخولك الغرفة وبعد خروجك منها.
-- اربطها بالبطل بحركة أو غرض، ولا تنطق بالشبه أبداً.
+### 1. Human core
+Every home has a sound that means someone is here: a kettle's whistle, a key turning twice, a cough on the stairs. We do not think about it until it is missing, or heard where it should not be. A motif works the same way if you give it time. The last scene presses on a meaning that is already there.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مطبخ الفندق. رجل عجوز يقول: «أنا أيضاً فقدت ابنتي ولم أسامح نفسي. احذر أن تصبح مثلي». في اللقاء التالي يكون قد تحول إلى وحش.
-- **حيّ ✅ (ذائقة بشرية):** مطبخ الفندق نفسه. رجل يجهّز صينية لشخصين ويسألك إن كانت ابنتك تحب البيض مسلوقاً. لم تخبره أن لك ابنة. في اللقاء الثاني عنده ست صوانٍ، كلها باردة. في الثالث يعتذر: «خلص البيض. تنتظر شوي؟» (EN: "We're out of eggs. Can you wait a bit?") وعلى يده ساعة أطفال، مثل التي في جيبك.
+### 2. In practice
+- Choose **one** main motif with an image, a sound, and a use. Allow a second only if it meets the first at the climax.
+- Plan five appearances: ordinary, loved, out of place, harmful, climax. Widen the gap each time, starting with 10, then 25, then 45 minutes, and save the longest gap for the climax.
+- Change only one property per appearance: its owner, its condition, or its place.
+- Make the second appearance useful to the player. We get attached to what has served us.
+- Make the climax an action the player performs on the motif itself, without dialogue.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Silent Hill 2:** أنجيلا وإدي يحملان صيغتين أخريين من الذنب، ويرى كل منهما بلدة تخصه. ويلاحظ هذا المقال أن معاناتهما لا تصير ببساطة دليلاً في قضية جيمس، ففيها ما لا يصل إليه: [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f).
-- **Signalis:** إيزا تبحث عن أختها كما تبحث إلستر عن رفيقتها، ونلتقيها وهي تضعف. والأهم أن الإصغاء محسوب: تذكر دراسة محكّمة أن استنفاد كلام الشخصيات يدفع نحو نهاية، وأن تجاهلها جزء من الطريق إلى أخرى: [Playstyles in Signalis](https://gamestudies.org/2502/articles/kalmanlehto/).
-- **Darkwood:** ملاحظة من اللعب: لكل ساكن في الغابة طريقته في التعايش معها، ولا تبدو أي منها نجاة كاملة.
+### 3. Dead vs alive
+- **Dead:** a teakettle on the stove. In every chapter the camera pushes in over a sad note. At the end the protagonist says: "This was all I had left of my mother."
+- **Alive:** the same kettle. At first its whistle means tea is ready. Then it warms your hands and restores health. Then you hear it from an apartment with no stove. Then you learn that something comes with the whistle, and you take it off early. At the climax the water boils, and you have to let it whistle to the end.
 
-### 5. تطبيقها في الإنتاج
-أعطِ المرآة حركة انتظار مأخوذة من البطل. في Godot يمكن مشاركة `AnimationLibrary` نفسها بين الشخصيتين، فيفركان المعصم بالطريقة ذاتها. اكتب جدولاً من ثلاثة أعمدة للقاءات الثلاثة، وأسفل كل عمود سطر «أين كان قبل دخول اللاعب؟». شخصيتان بتسعة مشاهد قصيرة وغرفتين يعاد استعمالهما ميزانية معقولة لفريق صغير، وأثرها أكبر من فصل إضافي.
+### 4. In real games
+- *OMORI*: one analysis points out that the name we call him throughout the dream is the maker's name on the piano at home. It is there from the title screen and gains weight only when we learn the story of music in that family: [OMORI's Fantastical Pacing Problem](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/).
+- *Alan Wake 2*: director Kyle Rowley describes dark water, reflections, and the broken image as one visual theme running from enemy design to cinematography and worldbuilding: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
+- *Signalis* repeats short phrases until their weight changes. [Signalis: A Love Letter to Silent Hill 2](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) reads the repeating cycles as persistence, another attempt to fix what failed.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-أسوأ صيغة هي ضحية تموت كي يتعلم البطل. إن كانت قصة الشخصية عن إيذاء أو اعتداء، فامنحها مشهداً تقرر فيه شيئاً لنفسها، ولا تعرض ما حدث لها. وتضعف المرايا حين تزيد على ثلاث؛ يبدأ اللاعب بملء جدول تشابهات. وكذلك إن كانت كلها أضعف من البطل، فستقول القصة دون قصد إنه الأفضل بينهم.
+### 5. In production
+- Give this object the best model in the game. Build it in Blender in five states from one file, and record its sound from a real object at five distances.
+- In Godot, add every copy to a `motif` group and write a script that opens the scenes and prints where the group appears and how often. Stray decorative copies weaken the third appearance. Delete them before you tune the climax.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو حُذف البطل من القصة، هل تبقى لهذه الشخصية بداية ورغبة ونهاية؟
-> **شرط الرفض:** إذا قالت الشخصية للبطل إنه يشبهها أو حذرته من مصيرها، أو لم يستطع المختبِر أن يذكر ما كانت تريده، فأعد كتابتها.
+### 6. Limits
+A motif dies when you point at it. A camera push, a glow, or a comment makes the player analyze it. It is also weaker when borrowed from the common shelf: a scratched doll, a red balloon, a music box. Find an object from a house you know.
 
----
-
-## 30. التمهيد الرمزي المتكرر الذي ينضج ببطء (Slow-Burn Motif Payoff)
-
-### 1. الجوهر البشري
-في كل بيت صوت يعني أن أحداً هنا: صفير إبريق، مفتاح يدور مرتين، نحنحة على الدرج. لا نفكر في معناه حتى يغيب، أو حتى نسمعه في مكان لا ينبغي أن يكون فيه. الرمز في اللعبة يعمل بالطريقة نفسها إذا أُعطي وقتاً. يدخل كشيء عادي، ويتعلق به اللاعب دون قرار، ثم يعود وقد حمل ما حدث بينهما. وعندما يأتي الانفجار لا يشرحه أحد، لأن المعنى تراكم في اللاعب خلال ساعات، والمشهد الأخير يضغط عليه فقط.
-
-### 2. التنفيذ العملي
-- اختر رمزاً رئيسياً **واحداً**، له صورة وصوت واستعمال. الثاني مسموح فقط إذا كان يلتقي بالأول في الذروة.
-- خطط لخمسة ظهورات: عادي، ثم محبوب، ثم في غير مكانه، ثم مؤذٍ، ثم الذروة. وسّع المسافة بينها كل مرة، وابدأ بـ 10 ثم 25 ثم 45 دقيقة.
-- في كل ظهور غيّر خاصية واحدة فقط: صاحبه، أو حالته، أو مكانه.
-- اجعل الظهور الثاني مفيداً للاعب فعلاً. نحن نتعلق بما خدمنا.
-- الذروة فعل بيد اللاعب على الرمز نفسه، بلا حوار.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** إبريق الشاي على الموقد. الكاميرا تقترب منه ببطء في كل فصل مع نغمة حزينة. في النهاية يمسكه البطل ويقول: «كان هذا كل ما تبقى من أمي».
-- **حيّ ✅ (ذائقة بشرية):** الإبريق نفسه. في البداية يعلن صفيره أن الشاي جاهز. ثم تستعمله لتدفئة يديك وإعادة الصحة. ثم تسمعه من شقة لا موقد فيها. ثم تتعلم أن شيئاً يأتي مع الصفير، فتبدأ بإطفائه مبكراً. في الذروة تقف أمامه والماء يغلي، وعليك أن تتركه يصفر حتى النهاية.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **OMORI:** يشير أحد التحليلات إلى أن الاسم الذي نناديه به طوال الحلم هو اسم الشركة المصنّعة لبيانو البيت. الاسم أمامنا منذ شاشة العنوان، ولا يثقل إلا حين نعرف قصة الموسيقى في تلك العائلة: [OMORI's Fantastical Pacing Problem](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/).
-- **Alan Wake 2:** يذكر المخرج كايل رولي الماء الداكن والانعكاسات والصورة المكسورة كثيمة بصرية واحدة تمتد من تصميم الأعداء إلى التصوير وبناء العالم: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
-- **Signalis:** تتكرر فيها عبارات قصيرة حتى يتغير وزنها. ويقرأ [Signalis: A Love Letter to Silent Hill 2](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) تكرار الدورات نفسه إصراراً: محاولة أخرى لإصلاح ما فشل.
-
-### 5. تطبيقها في الإنتاج
-هذا الغرض يستحق أفضل مجسّم في اللعبة. اصنعه في Blender بخمس حالات من الملف نفسه، وسجّل صوته من غرض حقيقي بخمس مسافات. في Godot أضف كل نسخة إلى مجموعة `motif`، واكتب سكربتاً يفتح المشاهد ويطبع أين تظهر المجموعة وكم مرة؛ ستكتشف نسخاً نسيها أحدهم كديكور، وكل نسخة زائدة تُضعف الظهور الثالث. احذفها قبل أن تضبط الذروة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يموت الرمز إذا أشرت إليه. اقتراب الكاميرا، والتوهج، وتعليق البطل، كلها تقول للاعب «انتبه، هذا رمز»، فيحلله بدل أن يعيشه. ويضعف كذلك إذا كان مستعاراً من الرف العام: دمية مخدوشة، بالون أحمر، صندوق موسيقى. هذه تصل محملة بألعاب غيرك. ابحث عن غرض من بيت تعرفه أنت.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع المختبِر أن يصف كيف كان شعوره تجاه الغرض في الساعة الأولى، وكيف صار في الأخيرة؟
-> **شرط الرفض:** إذا بقيت الذروة مفهومة لمن لم يرَ الظهورات السابقة، أو لم يلاحظ أحد الغرض قبل المشهد الذي يشرحه، فالتمهيد لم يحدث.
+### 7. Taste test
+> **Ask:** Can a tester say how they felt about the object in the first hour and in the last?
+>
+> **Reject if:** the climax makes sense to someone who missed the earlier appearances, or nobody noticed the object before the scene that explains it.

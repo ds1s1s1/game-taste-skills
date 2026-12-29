@@ -1,975 +1,1019 @@
-# ذائقة اللعبة وطرق اللعب (Gameplay, Core Loop & Game Feel) — مغامرة سردية وغموض / إثارة نفسية للاعب العام
-
-> **ملاحظة تحريرية للوكيل (How to Use This Pillar):** هذا الدليل ليس قائمة قواعد نظرية، بل بوصلة ذائقة بشرية لحماية لعبة الغموض والإثارة النفسية من السقوط في فخ «محاكيات المشي الخاملة» أو «مقلّدات المهام المنزلية المملّة». ارجع إلى الذائقة المطابقة لمرحلة عملك الحالية قبل تصميم أي حلقة لعب أو لغز أو مشهد تفاعلي، ثم مرّر الناتج على **اختبار الذائقة (Taste Gate)** في نهايتها؛ إن ظهر عرض الرفض فالتنفيذ ميّت ويجب إعادة بنائه قبل أن يلمسه اللاعب.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-| :--- | :--- | :--- | :--- |
-| 01 | المعرفة كعملة التقدّم الوحيدة بدل الترقيات | Knowledge as the Sole Progression Currency | عند تصميم نظام التقدّم وفتح المناطق المغلقة في عالم غامض |
-| 02 | الميكانيكية كاستعارة مباشرة للحالة النفسية | Mechanics as Psychological Metaphor | عند تحويل صدمة أو هوس أو حزن شخصية إلى تفاعل محسوس باليد |
-| 03 | تروجان الجينرا المألوف لإدخال اللاعب العام | Familiar Genre Trojan Horse | عند تصميم أول 20 دقيقة لجذب اللاعب العام قبل كشف الغرابة |
-| 04 | الزمن المشروط بحركة اللاعب كإيقاع توتّر | Action-Driven Time as Tension Metronome | عند ربط الاستكشاف والفضول بكلفة زمنية تضغط على قرارات اللاعب |
-| 05 | المقايضة المكانية في المخزون تحت إغراء الجشع | Spatial Inventory Greed vs. Safety | عند تصميم مخزون يولّد صراعاً نفسياً بين الطمع والنجاة |
-| 06 | كسر قواعد اللعب نفسها كصدمة سردية | Rule-Breaking Mechanics as Narrative Twist | عند التحضير لانقلاب منتصف اللعبة الذي يعيد تعريف ماهية التجربة |
-| 07 | النهوض من الطاولة لتغيير قواعد اللعبة داخل الغرفة | Table-to-Room Diegetic Escape Loop | عند كسر الشاشة الرئيسية وإتاحة ألغاز مكانية تعيد برمجة اللعبة |
-| 08 | تبسيط التحكّم لصفر احتكاك معرفي في المقاطع الفريدة | Zero-Friction Onboarding for Bespoke Mechanics | عند إدخال ميكانيكية مشهد واحد دون إخراج اللاعب بشاشات شرح |
-| 09 | تخصيص النرد المحدود كمحاكاة للهشاشة اليومية | Scarce Dice Allocation as Precarity Simulation | عند تصميم إدارة موارد يومية تشعرك بثقل البقاء وضيق الهامش |
-| 10 | العدّادات المرئية كمحرّك قلق ناعم بلا قتال | Visible Clocks as Systemic Anxiety Engine | عند توليد مطاردة أو تدهور نفسي مرئي دون إدخال قتال تقليدي |
-| 11 | صمام التحكم الطوعي بين النهار الآمن والليل المختلّ | Cozy-Day / Uncanny-Night Pacing Valve | عند تصميم إيقاع نهار/ليل يختار فيه اللاعب بنفسه دخول الخطر |
-| 12 | التكرار الزمني كمساحة تجريب فضولي بلا عقاب | Punishment-Free Time Loop Experimentation | عند بناء حلقة زمنية تحوّل الموت إلى فضول علمي لا عقوبة مكرّرة |
-| 13 | تقييد قدرات البطل لتغليب الهشاشة على فانتازيا القوة | Constraint Over Power Fantasy | عند تحديد أفعال البطل في عالم قمعي أو رعب نفسي خانق |
-| 14 | تقسيم الانتباه بمدخلين متزامنين لمحاكاة الانفصال العقلي | Dual-Input Split Attention as Dissociation | عند تجسيد الشرود الذهني والهروب من الروتين عبر يدَي اللاعب |
-| 15 | الطقوس اليومية الصغيرة لبناء الألفة قبل الصدمة | Grounding Daily Routine Micro-Loops | عند تأسيس دفء الحياة اليومية قبل تسرب الخطر إلى عالم مألوف |
-| 16 | استمرار الحركة والتفاعل أثناء الحوار بلا تجميد للّعب | Walk-and-Talk Continuous Agency | عند دمج السرد والحوار مع الاستكشاف دون إيقاف تحكّم اللاعب |
-| 17 | التواطؤ الميكانيكي القسري لتعميق الشعور بالذنب | Forced Mechanical Complicity | عند جعل اللاعب شريكاً جسدياً في فعل قاسٍ عبر ضغط الزر بيده |
-| 18 | تحوّل التحكّم من فرد متسلّل إلى توجيه قطيع وكتلة واحدة | Hive-Mind Crowd & Puppet Physics | عند تصعيد فيزياء التحكّم لتشرح ثيمة الذوبان وفقدان الفردية |
-| 19 | موالفة الترددات والأدوات التناظرية ككاشف للغموض الخفي | Tactile Tuning Tools for Unseen Worlds | عند منح اللاعب أداة تناظرية ملموسة تكشف الطبقات المخفية |
-| 20 | الفيزياء الحية كدليل تحقيق لا مجرد ألغاز مفصولة | Live Systemic Physics as Mystery Clues | عند استبدال الألغاز المعلّبة بظواهر فيزيائية يكتشف اللاعب قانونها |
-| 21 | مقياس الذعر كمُحرّف تدريجي للواقع لا شريط موت مفاجئ | Escalating Panic Meter as Reality Warper | عند تحويل التوتر النفسي إلى هلاوس بصرية ومكانية تتصاعد تدريجياً |
-| 22 | سلاسل الفضول المفتوحة بدل قوائم الأيقونات المزدحمة | Curiosity-Chained Open Exploration | عند تصميم خريطة استكشاف تُقاد بالأسئلة البصرية لا علامات الاستفهام |
-| 23 | المهام العادية المشحونة بالتوتر ضد فخ محاكي الأعمال المنزلية | Tension-Charged Tasks vs. Chore Padding | عند فحص المهام الروتينية حتى لا تتحوّل إلى حشو يطرد اللاعب |
-| 24 | التوجيه الجغرافي الذكي لمنع الضياع في ألعاب المشي السردية | Architectural Funneling Without Invisible Walls | عند ضبط مسار التنقل وإيقاع القصة بالعمارة والضوء لا الجدران الخفية |
-| 25 | تقدّم السرد عبر الفشل الجزئي بدل إجبار الإعادة المثالية | Fail-Forward Narrative Consequences | عند التعامل مع الفشل أو الصمت أو سوء الحظ دون دفع اللاعب للـ Save Scumming |
-| 26 | ألغاز بيئية سياقية بلا قوائم دمج أدوات غير منطقية | Inventory-Free Contextual World Puzzles | عند تصميم ألغاز يقرأ اللاعب حلّها داخل الفضاء المرئي مباشرة |
-| 27 | التأرجح الإيقاعي بين الرهبة والانبهار لمنع التبلّد | Dread-to-Wonder Emotional Oscillation | عند موازنة القلق النفسي بفسحات جمال ودفء تعيد شحن حساسية اللاعب |
-| 28 | القرار التكتيكي المدفوع بالتضحية الملموسة المؤلمة | Sacrifice-Driven Decision Mechanics | عند بناء اختيارات ميكانيكية تتطلب التخلّي عن شيء ملموس وعزيز |
-| 29 | كثافة العمر القصير المركّز بلا مطّ مصطنع للساعات | Tight 3–10 Hour Runtime Integrity | عند ضبط إيقاع الكشف وحذف الحشو لضمان تجربة مشدودة ومحترمة |
-| 30 | ذروة ميكانيكية تجمع كل ما تعلّمته في طقس وداع واحد | Climactic Mechanical Synthesis Finale | عند تصميم الفصل الأخير ليجمع مهارات اللاعب في لحظة ختام تفاعلية |
-
----
-
-## 01. المعرفة كعملة التقدّم الوحيدة بدل الترقيات (Knowledge as the Sole Progression Currency)
-
-### 1. الجوهر البشري
-أعظم نشوة في ألعاب الغموض ليست فتح قفل بمفتاح فضي التقطته من الأرض، بل لحظة الصعقة الصامتة حين تدرك أن الباب كان مفتوحاً أمامك منذ الدقيقة الأولى، وأن الشيء الوحيد الذي تغيّر هو ما بات في رأسك. حين تلغي نقاط الخبرة والترقيات القتالية وتجعل الفهم وحده هو المفتاح، ينتقل الإنجاز من «شخصية داخل الشاشة أصبحت أقوى» إلى «أنا الإنسان خلف الشاشة أصبحت أذكى». هذا الشعور يصنع ملكية عاطفية نادرة؛ فاللاعب العام لا يكرر أوامر اللعبة، بل يشعر أنه عالم آثار أو محقق فكّ شيفرة واقعٍ حقيقي بحدسه وملاحظته.
-
-### 2. التنفيذ العملي
-- اجعل **90% من أدوات التفاعل الأساسية** متاحة للاعب منذ أول 10 دقائق، ثم أغلق الأسرار خلف «قواعد سلوكية» لا خلف أبواب رقمية (مثلاً: ممر لا يظهر إلا إذا أطفأت مصباحك، أو آلية لا تعمل إلا في الدقيقة السابعة من الدورة).
-- وزّع كل قانون سرّي على **3 إشارات متباعدة** في العالم: إشارة بصرية عابرة في البداية لا يفهمها اللاعب، ومختبر صغير يشرح المبدأ بالتجربة، ثم تحدٍّ حقيقي يطلب تطبيقه تحت الضغط.
-- استبدل «سجل المهام» بـ **خريطة علاقات وفرضيات** تربط الأدلة ببعضها دون أن تكتب الحل الصريح (أقصى طول للملخص 25 كلمة تصف ما رآه اللاعب لا ما يجب أن يفعله).
-- صمّم اختبار «إعادة اللعب من الصفر»: يجب أن يستطيع لاعب يعرف الحقيقة إنهاء اللعبة خلال 15–25 دقيقة من ملف حفظ جديد تماماً دون طحن موارد.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تجد بوابة حديدية في المختبر، فيظهر نص يقول «تحتاج بطاقة مرور المستوى 3»، فتضطر للبحث في ثلاث غرف جانبية عن مفتاح متوهّج ثم تعود لفتح الباب دون أن تتعلّم شيئاً عن طبيعة المكان.
-- **حيّ ✅ (ذائقة بشرية):** تصطدم بحاجز ليزري يقتلك فوراً؛ لاحقاً تقرأ ملاحظة صيانة مهملة تذكر أن النظام يُعيد المعايرة ثلاث ثوانٍ كلما انقطع مولّد المصعد، فتعود وتستدعي المصعد بنفسك لتعبر الحاجز دون أن تلتقط غرضاً واحداً.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Outer Wilds**، يملك اللاعب بدلة الفضاء وجهاز الترجمة والـ Signalscope منذ الإقلاع الأول؛ ومع ذلك لا يستطيع دخول «القمر الكمّي» أو تجاوز الأسماك العمياء في Dark Bramble إلا بعد أن يكتشف بالتحقيق الميداني قانون «تصوير الجسم الكمّي يثبّته في مكانه» وقانون «الأسماك عمياء وتسمع المحركات فقط»، وهو لبّ [Outer Wilds GDC Talk](https://www.youtube.com/watch?v=QaGu9tGCNbI): المعرفة هي المكافأة تقريباً، وبها وحدها تتقدّم. ويضرب مقال [Show-Don't-Tell Storytelling in Outer Wilds](https://www.gamedeveloper.com/business/explaining-the-value-of-show-don-t-tell-storytelling-in-i-outer-wilds-i-) مثالاً من الصنف نفسه: لا تتعلّم الملاحة في Giant's Deep غالباً إلا بعد أن يقذفك الإعصار إلى الفضاء.
-- في **Inscryption**، كثير من رموز الألغاز داخل كوخ Leshy وقواعد التفاعل السرّية مع البطاقات الناطقة موجودة منذ الجلسة الأولى، لكن اللاعب لا يدرك معناها إلا بعد تجارب موت متعددة تكشف بنية الكوخ والرموز المخفية في كتاب القواعد. وتذكر شرائح [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf) أن دمج استكشاف الغرفة بلعبة الطاولة قُصد به تقدّم يتراكم عبر الجولات وقناة إضافية لإيصال الغموض.
-
-### 5. تطبيقها في الإنتاج
-ابنِ في Godot أو محرّكك جدولاً صغيراً من `KnowledgeNode` (المعلومة، مكان اكتشافها، أين تُطبّق، وهل هي قابلة للاكتشاف بالصدفة أم بالتجربة)، واجعل كل «قفل» في العالم يتفاعل مع **فعل فيزيائي أو توقيت** لا مع متغيّر `has_key_card == true`. احتفظ بـ «خريطة شائعات» واحدة كـ Resource مركزي تُحدَّث تلقائياً عند فحص الدليل، واختبرها عبر منح المختبرين نسخة مبكرة بلا أي نص إرشادي لقياس متى تلمع لحظة الإدراك.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تطلّبت الحقيقة قفزة منطقية غامضة لا توجد لها تلميحات مكرّرة في أكثر من مكان، سيشعر اللاعب العام بالغباء ويغادر إلى يوتيوب، وبذلك يموت السحر كله لأن المعرفة المسروقة من دليل حلول لا تمنح نشوة الاكتشاف. كذلك تفشل هذه الذائقة إذا لم يكن في العالم تفاعل لمسي ممتع أثناء رحلة البحث نفسها.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو بدأ لاعب متمرّس ملف حفظ جديداً تماماً، هل يستطيع الوصول إلى السر الكبير باستعمال ما يعرفه في رأسه فقط دون تجميع ترقيات رقمية؟
-> **شرط الرفض:** إذا كانت الأبواب الرئيسية في لعبتك مغلقة بمفاتيح رقمية أو شروط `Level >= X` أو أدوات لا وظيفة لها سوى فتح باب واحد باسمها، فالنظام ميت ويجب استبداله بقانون عالم قابل للاكتشاف.
+# Narrative mystery: gameplay
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Make knowledge the only key](#01-make-knowledge-the-only-key) | You are designing progression and locked areas in a mystery world. |
+| 02 | [Turn the feeling into one hand movement](#02-turn-the-feeling-into-one-hand-movement) | You are turning a character's trauma, obsession, or grief into something the player does by hand. |
+| 03 | [Hide the mystery inside a familiar genre](#03-hide-the-mystery-inside-a-familiar-genre) | You are designing the first 20 minutes and need a general audience in before the strangeness shows. |
+| 04 | [Let time move only when the player does](#04-let-time-move-only-when-the-player-does) | You want exploration and curiosity to cost time and press on the player's decisions. |
+| 05 | [Make gear and loot share one grid](#05-make-gear-and-loot-share-one-grid) | You are designing an inventory that should set greed against survival. |
+| 06 | [Break your own rules at the midpoint](#06-break-your-own-rules-at-the-midpoint) | You are preparing a mid-game reversal that redefines what the experience is. |
+| 07 | [Let the player stand up from the table](#07-let-the-player-stand-up-from-the-table) | You want to break out of the main screen and let spatial puzzles rewrite the game. |
+| 08 | [Teach one-scene mechanics without a tutorial](#08-teach-one-scene-mechanics-without-a-tutorial) | You are introducing a mechanic that lasts one scene and do not want instruction screens to break it. |
+| 09 | [Hand out fewer dice than the day needs](#09-hand-out-fewer-dice-than-the-day-needs) | You are designing daily resource management that should make survival feel tight. |
+| 10 | [Put the threat on a visible clock](#10-put-the-threat-on-a-visible-clock) | You need a pursuit or a mental decline the player can see, without conventional combat. |
+| 11 | [Let the player choose when night begins](#11-let-the-player-choose-when-night-begins) | You are pacing a day and night cycle in which the player walks into danger by choice. |
+| 12 | [Make death in a loop cost nothing](#12-make-death-in-a-loop-cost-nothing) | You are building a time loop and want death to raise questions instead of repeating a penalty. |
+| 13 | [Take away the hero's power](#13-take-away-the-heros-power) | You are deciding what the hero can do in an oppressive world or a suffocating psychological thriller. |
+| 14 | [Split the player's hands to show dissociation](#14-split-the-players-hands-to-show-dissociation) | You want the player's two hands to act out daydreaming and escape from routine. |
+| 15 | [Build a daily routine before you break it](#15-build-a-daily-routine-before-you-break-it) | You are establishing the warmth of everyday life before danger seeps into a familiar place. |
+| 16 | [Keep the player moving while people talk](#16-keep-the-player-moving-while-people-talk) | You are combining dialogue with exploration and do not want to take control away. |
+| 17 | [Make the player's own hand do harm](#17-make-the-players-own-hand-do-harm) | You want the player to be a physical partner in a cruel act by pressing the button themselves. |
+| 18 | [Let the controls grow from one body to many](#18-let-the-controls-grow-from-one-body-to-many) | You are escalating the control physics to carry a theme of absorption and lost individuality. |
+| 19 | [Give the player a dial to tune](#19-give-the-player-a-dial-to-tune) | You are giving the player a tactile analog tool that uncovers hidden layers. |
+| 20 | [Replace canned puzzles with a law of physics](#20-replace-canned-puzzles-with-a-law-of-physics) | You want physical phenomena, whose law the player discovers, in place of packaged puzzles. |
+| 21 | [Make panic bend what the player sees](#21-make-panic-bend-what-the-player-sees) | You are turning psychological tension into visual and spatial hallucinations that build gradually. |
+| 22 | [Lead exploration with questions instead of icons](#22-lead-exploration-with-questions-instead-of-icons) | You are designing an exploration map driven by visual questions. |
+| 23 | [Give every chore a story beat](#23-give-every-chore-a-story-beat) | You are checking that routine tasks have not become padding that drives players away. |
+| 24 | [Guide the player with terrain and light](#24-guide-the-player-with-terrain-and-light) | You are controlling the route and the story's rhythm through architecture instead of invisible walls. |
+| 25 | [Let failure move the story forward](#25-let-failure-move-the-story-forward) | You are handling failure, silence or bad luck and do not want players to reload. |
+| 26 | [Keep every puzzle piece in plain sight](#26-keep-every-puzzle-piece-in-plain-sight) | You are designing puzzles whose solution the player can read directly in the visible space. |
+| 27 | [Alternate dread with wonder and warmth](#27-alternate-dread-with-wonder-and-warmth) | You are balancing anxiety with stretches of beauty and warmth so the player stays sensitive to it. |
+| 28 | [Make power cost something the player loves](#28-make-power-cost-something-the-player-loves) | You are building mechanical choices that require giving up something concrete and dear. |
+| 29 | [Set a runtime budget and cut the padding](#29-set-a-runtime-budget-and-cut-the-padding) | You are tuning the rhythm of reveals and cutting filler from the whole game. |
+| 30 | [End with a farewell the player performs](#30-end-with-a-farewell-the-player-performs) | You are designing a final chapter that gathers the player's skills into one interactive ending. |
+
+## 01. Make knowledge the only key
+
+**Use when:** you are designing progression and locked areas in a mystery world.
+
+### 1. Human core
+The best moment in a mystery is realizing a door was open from the first minute and only your knowledge changed. Cut experience points and combat upgrades, and progress moves from the character to the player.
+
+### 2. In practice
+- Give the player 90% of the core interaction tools in the first 10 minutes. Lock secrets behind rules of behavior: a passage that appears only with your lamp off, a machine that runs only in the seventh minute of the loop.
+- Spread each secret rule over 3 clues placed far apart: an early visual hint, a small space that teaches it by trial, then a real challenge under pressure.
+- Replace the quest log with a map of links and hypotheses. Cap each summary at 25 words on what the player saw, never the solution or what to do next.
+- Test from zero: someone who knows the truth must finish on a fresh save in 15 to 25 minutes with no resource grind.
+
+### 3. Dead vs alive
+- **Dead:** an iron gate reads "Level 3 keycard required." You search three side rooms for a glowing card and learn nothing about the place.
+- **Alive:** a laser barrier kills you on contact. Later a maintenance note says the system recalibrates for three seconds whenever the elevator generator cuts out. You go back, call the elevator, and walk through.
+
+### 4. In real games
+- In *Outer Wilds* you have the suit, translator and Signalscope from the first launch. You still cannot enter the Quantum Moon or pass the fish in Dark Bramble until you learn that a photograph pins a quantum object in place, and that the fish are blind and hear only engines. The heart of the [Outer Wilds GDC Talk](https://www.youtube.com/watch?v=QaGu9tGCNbI): knowledge is nearly the whole reward and the only way forward. [Show-Don't-Tell Storytelling in Outer Wilds](https://www.gamedeveloper.com/business/explaining-the-value-of-show-don-t-tell-storytelling-in-i-outer-wilds-i-) adds that you usually learn to navigate Giant's Deep only after a cyclone throws you into space.
+- In *Inscryption*, many cabin puzzle symbols and hidden rules of the talking cards are there from the first session, but make sense only after several deaths. The [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf) slides say room exploration was joined to the tabletop game to give progress across runs and one more channel for the mystery.
+
+### 5. In production
+Build a small table of `KnowledgeNode` entries: the fact, where it is found, where it applies, and whether accident or experiment reveals it. Make every lock respond to a physical action or a timing, never to `has_key_card == true`. Keep one rumor map as a central Resource that updates when a clue is examined. Test without guidance text and time when the realization lands.
+
+### 6. Limits
+If the truth needs a leap that no repeated clue supports, players feel stupid and go to YouTube. The approach also fails when the search itself is no fun to play.
+
+### 7. Taste test
+> **Ask:** Could an experienced player on a new save reach the big secret using only what they know?
+>
+> **Reject if:** your main doors are locked by keycards, `Level >= X` conditions, or tools whose only job is to open one door. Replace that lock with a discoverable law of the world.
+
+## 02. Turn the feeling into one hand movement
+
+**Use when:** you are turning a character's trauma, obsession, or grief into something the player does by hand.
+
+### 1. Human core
+Grief, obsession and suffocation go cold the moment a character announces them in a long speech. Make the player's hand perform the feeling instead: the camera lurches each time they try to balance, or their range of movement shrinks as fear rises.
+
+### 2. In practice
+- Before designing a key scene, write the mental state as one physical verb, never a literary adjective. Replace "he feels lonely" with "he reaches for a hand that pulls away each time you press approach."
+- Keep a metaphor mechanic to 3 to 8 minutes per scene and escalate in 3 steps: a safe setup (30 seconds), a twist in meaning (two minutes), then a climax where the action itself is the shock.
+- Tie input response (stick weight, slow turning, a shaking hand, a narrowing field of view) to the inner state. Do not move it into a cutscene.
+- Never follow the scene with text that explains it. If the metaphor needs a sentence, the mechanic failed.
+
+### 3. Dead vs alive
+- **Dead:** the character walks slowly down a gray corridor while a voice-over reads three paragraphs: "My past weighs on me. I feel myself getting lost in my own daydreams."
+- **Alive:** during a dull shift, your right hand has to keep up a mechanical rhythm that never stops. Your left hand starts steering a tiny daydream. It grows until it fills the screen and walks the character toward their end.
+
+### 4. In real games
+- In *What Remains of Edith Finch*, each family story has its own small mechanic that acts out its owner's mind. You push Calvin's swing faster with the stick until he flies over the cliff. You move a plastic frog as the infant Gregory while the water rises. The talk [Foolproofing the Controls for What Remains of Edith Finch](https://gdcvault.com/play/1025449/Foolproofing-the-Controls-for-What) and the article [Why I Loved Edith Finch](https://www.gamedeveloper.com/design/why-i-loved-quot-edith-finch-quot-) take these scenes apart.
+- In *Inside*, the boy stands in a line of obedient bodies, and you copy their steps, turns and jumps on the same second so the scanners do not catch him. You perform institutional control yourself, as the [GDC Narrative Review on Playdead's INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf) analyzes.
+
+### 5. In production
+Do not build a new engine for each scene. Make one Input Context State Machine in Godot that swaps only the button mapping, the response `Curve` and the camera rig on top of the same structure. Keep each metaphor in its own short Scene with one script of no more than 250 lines, so you are not maintaining 15 tangled systems.
+
+### 6. Limits
+The metaphor collapses when broken or annoying controls make the player curse the code. Emotional weight is no excuse for input lag, or for unclear fail conditions that replay the scene five times until tragedy turns to boredom.
+
+### 7. Taste test
+> **Ask:** With sound and text removed, would the player still feel the same mental state from what their hands do?
+>
+> **Reject if:** the whole scene is holding `W` while a monologue explains the emotion. Redesign it as a physical interaction that carries the conflict.
+
+## 03. Hide the mystery inside a familiar genre
 
----
+**Use when:** you are designing the first 20 minutes and need a general audience in before the strangeness shows.
 
-## 02. الميكانيكية كاستعارة مباشرة للحالة النفسية (Mechanics as Psychological Metaphor)
+### 1. Human core
+Many Steam players back away from a game that declares itself a strange art piece in the first minute. Give them a door they already enjoy: fishing, building a deck, chatting on a radio in a forest, walking around an autumn town. Once they feel at home, open the first crack.
 
-### 1. الجوهر البشري
-الحزن، الوسواس، الاختناق، أو التفكّك النفسي كلمات تفقد حرارتها فور أن تنطقها الشخصية بصوت عالٍ في حوار طويل. لكن حين تجبر يد اللاعب على تنفيذ حركة تعكس ذلك الشعور حرفياً—كأن تميل الكاميرا بعنف كلما حاول التوازن، أو ينكمش نطاق حركته مع اشتداد الخوف—تقفز المشاعر من الدماغ التحليلي إلى العضلات والأعصاب مباشرة. في ألعاب الغموض السردي، أعظم كتابة ليست ما يُقال على الشاشة، بل ما تضغطه أصابع اللاعب وهي تتصبّب عرقاً أو ترتجف دون أن تنتبه.
-
-### 2. التنفيذ العملي
-- قبل تصميم أي مشهد محوري، اكتب الحالة النفسية في **فعل حركي واحد** لا صفة أدبية: بدل «يشعر بالوحدة» اكتب «يحاول الإمساك بيدٍ تبتعد كلما ضغط زر الاقتراب».
-- قيّد عمر الميكانيكية الاستعارية بـ **3 إلى 8 دقائق** للمشهد الواحد، مع تصاعد من 3 درجات: تأسيس آمن (30 ثانية)، التواء المعنى (دقيقتان)، ثم ذروة يصبح فيها الفعل نفسه هو الصدمة.
-- اربط **استجابة المدخلات** (ثقل العصا، بطء الالتفات، اهتزاز اليد، ضيق زاوية الرؤية) بالحالة الداخلية للشخصية بدلاً من فصلها في مشهد سينمائي سلبي.
-- امنع وضع «شرح المعنى» نصياً بعد المشهد؛ إذا احتجت جملة تفسّر الاستعارة للاعب فالميكانيكية لم تؤدِّ دورها.
+### 2. In practice
+- Pick a Trojan-horse loop a general player can enjoy in under 90 seconds: casting a line, playing a card, arranging cargo, choosing a friend to walk with.
+- Take the surface genre seriously for the first 25 to 35% of the game. It must be fun with the mystery removed.
+- Plant one small anomaly in the loop every 8 to 12 minutes before the big turn: a fish with two extra eyes, a card that whispers to you, a worrying line in the town newsletter.
+- Keep the marketing and the Steam page honest. Hint in the trailer at the shadow behind the cozy face, so you get the right audience and no angry refunds.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تمشي الشخصية ببطء في ممر رمادي بينما يروي الصوت الداخلي ثلاث فقرات عن «كم يثقلني ماضيَّ وأشعر أنني أضيع في أحلام اليقظة».
-- **حيّ ✅ (ذائقة بشرية):** أثناء عمل روتيني ممل، تفرض اليد اليمنى إيقاعاً آلياً لا يتوقّف بينما تبدأ اليد اليسرى بقيادة خيال مصغّر يتوسّع تدريجياً حتى يبتلع الشاشة كلها ويقود الشخصية بقدميها نحو نهايتها.
+### 3. Dead vs alive
+- **Dead:** the game opens in a black void with unexplained symbols and dissonant music, no clear loop, and no reason to care what happens next.
+- **Alive:** a small fishing boat on a sunny morning, and a friendly harbor that shows you how to sell fish to pay off the boat. After ten minutes, your net brings up a deformed fish with too many eyes. It whispers something the mayor does not want you asking about.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **What Remains of Edith Finch**، كل حكاية عائلية تبتكر ميكانيكية مصغّرة تُجسّد عقل صاحبها: التأرجح المتسارع لدى كالفن بعصا التحكّم حتى يطير فوق الهاوية، أو تحريك ضفدع البلاستيك بيد الطفل غريغوري بينما يرتفع الماء بصمت، وهو ما تفكّكه محاضرة [Foolproofing the Controls for What Remains of Edith Finch](https://gdcvault.com/play/1025449/Foolproofing-the-Controls-for-What) ومقال [Why I Loved Edith Finch](https://www.gamedeveloper.com/design/why-i-loved-quot-edith-finch-quot-).
-- في **Inside**، يختبر اللاعب القمع المؤسسي حرفياً عندما يقف الصبي وسط طابور خاضعين ويضطر اللاعب لتقليد إيقاع خطواتهم ولفّاته وقفزاته بالثانية نفسها كي لا تكشفه أجهزة الفحص، كما تحلّل ورقة [GDC Narrative Review on Playdead's INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf).
+### 4. In real games
+- *Inscryption* drew a wide audience in with a compulsive roguelike deckbuilder loop in the cabin, then revealed a layered meta puzzle, as the [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf) shows.
+- *Dredge* presents itself by day as a relaxed fishing game with a tactile inventory and clear boat upgrades, so people who avoid horror could settle in before the night's cosmic panic. Its developers say in [Trawling in the Deep](https://www.gamedeveloper.com/design/trawling-in-the-deep-how-black-salt-games-made-spooky-fishing-rpg-i-dredge-i-) that they did not set out to make a hard game and fishing should not frustrate.
+- *Night in the Woods* looks like a friendly 2D platformer about small-town routine before depression, economic collapse and a cult seep in. [Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods) shows its minigames expressing Mae's mental state.
 
-### 5. تطبيقها في الإنتاج
-لا تبنِ محركاً مختلفاً لكل مشهد؛ اصنع «مُبدِّل سلوك مدخلات» (Input Context State Machine) في Godot يبدّل تعيين الأزرار ومنحنى الاستجابة (`Curve`) والـ Camera Rig فقط فوق البنية نفسها. افصل منطق المشهد الاستعاري في Scene مستقل بمدة قصيرة وملف سكريبت واحد لا يتجاوز 250 سطراً حتى لا يغرق النطاق الإنتاجي في صيانة 15 نظاماً متشابكاً.
+### 5. In production
+Build the vertical slice as the Trojan-horse game alone. Test it for 15 minutes with players who know nothing about the story. Once the loop is fun, add an `AnomalyDirector` layer that injects deviations gradually through the same systems, so you never build a second game.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الميكانيكية الاستعارية تنهار فوراً إذا تحوّلت إلى تحكّم معطوب أو محبط يجعل اللاعب يسبّ البرمجة بدلاً من أن يعيش الشعور. «الثقل العاطفي» لا يعني تأخيراً مكسوراً في الاستجابة (Input Lag) ولا شروط فشل غامضة تعيد المشهد خمس مرات فتقتل المأساة بالملل.
+### 6. Limits
+If the first anomaly comes later than 30 to 40 minutes, the mystery audience takes the game for a fishing simulator. If the disguise is dull ("the game isn't really about the cards, it's about the story"), players leave before the turn.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو كتمت الصوت وأزلت كل النص من هذا المشهد، هل ما يزال اللاعب يشعر بالحالة النفسية نفسها من خلال حركة يديه على الأزرار فقط؟
-> **شرط الرفض:** إذا كان المشهد كله مجرد ضغط `W` للأمام للاستماع إلى مونولوج يشرح العاطفة، فالمشهد ميت ويجب إعادة تصميمه كتفاعل جسدي يعكس الصراع.
+### 7. Taste test
+> **Ask:** Without the mysterious text, are the first 15 minutes fun and obvious enough to make a general player want another round?
+>
+> **Reject if:** the opening loop is slow and relies on "the story gets better in hour three," or strangeness hits before the player is at home in the mechanics.
 
----
+## 04. Let time move only when the player does
 
-## 03. تروجان الجينرا المألوف لإدخال اللاعب العام (Familiar Genre Trojan Horse)
+**Use when:** you want exploration and curiosity to cost time and press on the player's decisions.
 
-### 1. الجوهر البشري
-اللاعب العام على Steam متشكّك بفطرته تجاه الألعاب التي تصرخ من الدقيقة الأولى: «أنا تجربة فنية نفسية غريبة!». حين تقدّم له باب دخول مألوفاً ومُرضياً فوراً—صيد سمك، بناء مجموعة بطاقات، دردشة لاسلكي في غابة، أو تجوال في بلدة خريفية—تستسلم دفاعاته العقلية وتنشط لديه لذة الإتقان السريع. وعندما يصبح مرتاحاً ومستثمراً في هذا الروتين المحبوب، تفتح الشقّ الأول في الجدار وتُدخل الغموض النفسي، فتكون الصدمة مضاعفة لأن الغرابة غزت بيتاً دافئاً كان يظنه له.
+### 1. Human core
+A clock that always runs makes players skim the details or hit pause every three seconds. If time stops whenever they stop to think, and moves only when they sail, fish or take one more step, the clock measures their own ambition. They are selling the last of the daylight for one more look.
 
-### 2. التنفيذ العملي
-- اختر حلقة لعب «تروجان» يمكن للاعب العام فهمها وتذوّق متعتها خلال **أقل من 90 ثانية** (رمي صنارة، لعب ورقة، ترتيب حمولة، اختيار صديق للمشي).
-- احترم «قواعد الجينرا الظاهر» بجدية تامة خلال **أول 25–35% من اللعبة**؛ يجب أن تكون لعبة الصيد أو الورق ممتعة بحد ذاتها حتى لو أزلت الغموض.
-- ازرع **شذوذاً واحداً صغيراً كل 8–12 دقيقة** داخل الحلقة المألوفة (سمكة بعينين زائدتين، ورقة تهمس لك، عبارة مقلقة في نشرة البلدة) قبل الانقلاب الأكبر.
-- حافظ على تطابق التسويق وصفحة Steam مع الوعد الحقيقي دون خداع رخيص: ألمِح في العرض الترويجي للظل المختبئ خلف الوجه المريح كي تجذب الجمهور الصحيح ولا تتلقى استرجاعات غاضبة.
+### 2. In practice
+- Set the clock rate to `0` while the player stands still, reads, or plans on the map. Tie it to two clear variables only: distance traveled, or an action that spends time (fishing, searching, repairing, digging).
+- Give each action a readable time cost: 45 game minutes to haul up a strange relic, two hours to sail to the next island, one of the day's 6 slices for a quick search.
+- Keep the clock at the edge of the screen, always legible, never shouting. Let the shift from day to dusk to night gradually change the light color and ambient sound as a warning.
+- Always leave one last decision with 20% of the day left before dusk: go back now, or risk one more site?
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تبدأ اللعبة في فراغ أسود غامض برموز سريالية غير مفهومة وموسيقى نشاز منذ الثانية الأولى، بلا حلقة لعب واضحة ولا سبب يجعل اللاعب العام يهتم بما سيفعله بعد دقيقتين.
-- **حيّ ✅ (ذائقة بشرية):** تبدأ بقارب صيد صغير في صباح مشمس وميناء ودود يشرح لك بيع السمك لتسديد دين القارب، ثم بعد عشر دقائق من الصيد المريح تسحب شباكك سمكة مشوّهة تتأوه بعيون متعددة وتهمس لك بشيء لا يريد العمدة أن تسأل عنه.
+### 3. Dead vs alive
+- **Dead:** a red countdown runs in real time (02:59, 02:58...) while the player tries to read a map. They miss the story or resent the fake pressure.
+- **Alive:** your boat sits still while you study the map and look at a distant lighthouse, and the clock is stopped. Push the throttle or cast a line, and the sun disc turns visibly and the fog creeps closer with every meter.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- استعملت **Inscryption** حلقة Deckbuilder Roguelike شديدة الإدمان داخل الكوخ كبوابة جذب جماهيرية قبل أن تكشف تدريجياً أنها لغز ما-ورائي متعدد الطبقات يبتلع الوسط نفسه، وهو ما يوضّحه [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf).
-- قدّمت **Dredge** نفسها كلعبة صيد مريحة ومُرضية نهاراً بإدارة مخزون لمسية وتطوير قارب واضح، ما سمح للاعبين لا يلمسون ألعاب الرعب عادةً بالدخول والاستمتاع قبل التوغل في الذعر الكوني الليلي. ويقول مطوروها في [Trawling in the Deep](https://www.gamedeveloper.com/design/trawling-in-the-deep-how-black-salt-games-made-spooky-fishing-rpg-i-dredge-i-) إنهم لم يقصدوا صنع لعبة صعبة، وإن الصيد يجب ألا يُحبط.
-- اختبأت **Night in the Woods** خلف شكل منصة ثنائية الأبعاد ودودة وروتين بلدة خريفية قبل أن تتسرب تحتها هواجس الاكتئاب والانهيار الاقتصادي وطائفة مظلمة. ويبيّن [Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods) كيف تُسخَّر ألعابها المصغّرة لإظهار اضطراب Mae النفسي.
+### 4. In real games
+- In *Dredge*, time passes only when the boat moves, or when the player fishes or dredges the seabed. Cut the engine and time freezes, so each extra fish or distant crate is a bet against nightfall, as the team explains in [Trawling in the Deep](https://www.gamedeveloper.com/design/trawling-in-the-deep-how-black-salt-games-made-spooky-fishing-rpg-i-dredge-i-).
+- *Citizen Sleeper* has no running clock. Its Cycles advance only when you decide to spend your limited dice and go to sleep, so curiosity is an open trade against survival. [How Citizen Sleeper was inspired by tabletop RPGs](https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work) explains that the day's dice are all rolled at its start so you feel the limits of what you can give.
 
-### 5. تطبيقها في الإنتاج
-صمّم نموذجك الأولي (Vertical Slice) ليكون «لعبة التروجان» وحدها أولاً واختبرها لمدة 15 دقيقة مع لاعبين لم تخبرهم عن القصة؛ إن لم يستمتعوا بالحلقة الأساسية بدون غموض فالتروجان مكسور. بعد تثبيت متعة الحلقة، أضف طبقة `AnomalyDirector` تحقن الانحرافات تدريجياً عبر نفس الأنظمة دون بناء لعبة ثانية من الصفر.
+### 5. In production
+In Godot, do not feed `WorldClock` blindly from `_process(delta)`. While the player moves, advance it by `effort_delta = velocity.length() * time_per_meter * delta`. Inside interactions (fishing, digging, examining), call `advance_minutes(cost)`. The daylight system (`DayNightController`), the danger meter and timed story systems then follow one clock, and nobody has to pause in order to think.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تأخر أول شذوذ أكثر من 30–40 دقيقة، سيشعر جمهور الغموض بالملل ويظن اللعبة محاكي صيد أو روتين عادي؛ وإذا كان «التروجان» رديء التصميم ومملاً بذاته («أصلاً اللعبة ليست عن الورق بل عن القصة!»)، سيهجر اللاعب اللعبة قبل أن يصل أصلاً للحظة الانقلاب.
+### 6. Limits
+If movement costs so much that the player spends 70% of the game heading back to harbor or bed before finding anything, tension becomes paperwork. A few rare peaks (a real chase, a collapse) need time to run by itself, so the player feels control slip.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو لعبت أول 15 دقيقة بلا أي نص سردي غامض، هل حلقة اللعب وحدها ممتعة وبديهية بما يكفي لتُبقي اللاعب العام متشوقاً للدورة التالية؟
-> **شرط الرفض:** إذا كانت الحلقة التمهيدية بطيئة ومملة وتعتمد على «اصبر حتى تتحسّن القصة في الساعة الثالثة»، أو إذا صدمت اللاعب بغرابة مفكّكة قبل بناء ألفة ميكانيكية، فالبداية ميتة.
+### 7. Taste test
+> **Ask:** Can the player stop for thirty seconds to think without being punished, then feel the clock as soon as they risk one more step?
+>
+> **Reject if:** time runs while the player reads text or studies the map, or passing time has no real effect on the danger and the mystery.
 
----
+## 05. Make gear and loot share one grid
 
-## 04. الزمن المشروط بحركة اللاعب كإيقاع توتّر (Action-Driven Time as Tension Metronome)
+**Use when:** you are designing an inventory that should set greed against survival.
 
-### 1. الجوهر البشري
-الساعات الحقيقية التي تركض باستمرار تسبّب توتراً رخيصاً وتجعل اللاعب العام يتسرّع في قراءة التفاصيل أو يضغط الإيقاف المؤقت كل ثلاث ثوانٍ. أما حين يتوقّف الزمن تماماً كلما توقّفت لتفكّر، ويدور العقرب فقط حين تتحرّك أو تصطاد أو تغامر بخطوة إضافية، تتحوّل الساعة إلى مرآة لضميرك وطموحك. لم تعد اللعبة تسرق وقتك؛ بل أنت الذي تبيع دقائق الضوء الأخيرة من جيبك طوعاً مقابل فضول إضافي، وهذا ما يصنع قلقاً ذكياً لذيذاً لا ذعراً عشوائياً.
+### 1. Human core
+An inventory that is only a number ("34/50 kg") produces no drama. Turn the bag into a tight grid of awkward shapes, where the lamp, engine and medicine sit on squares the player wants for loot, and packing becomes an argument between sense and greed. Each hit might tear open the corner that holds the relic they risked their life for.
 
-### 2. التنفيذ العملي
-- اجعل معامل تقدّم الساعة يساوي `0` أثناء الوقوف، القراءة، أو التخطيط على الخريطة، واربطه حصراً بمتغيّرين واضحين: **المسافة المقطوعة** أو **الفعل المستهلك** (صيد، بحث، إصلاح، نبش).
-- حدّد لكل فعل تكلفة زمنية مقروءة وملموسة (مثلاً: سحب أثر غامض = 45 دقيقة لعبة، الإبحار للجزيرة التالية = ساعتان، البحث السريع = شريحة واحدة من أصل 6 في اليوم).
-- اعرض الساعة في موضع طرفي دائم الوضوح دون أن تصرخ، واجعل انتقالها بين المراحل (النهار ← الغسق ← الليل) يغيّر **لون الإضاءة وصوت البيئة** تدريجياً كإنذار عضوي.
-- وفّر دوماً نقطة «قرار أخير» قبل الغسق بـ 20% من اليوم: هل أعود للأمان الآن أم أغامر بموقع واحد إضافي؟
+### 2. In practice
+- Make survival gear and loot share the same space, or suffer the same damage, so carrying more evidence or treasure costs safety or flexibility.
+- Design 6 to 10 distinct loot shapes (an L, a 1×4 strip, a 2×2 block, diagonal pieces) that force rotating and repacking by hand in under 10 seconds.
+- Wire world damage straight to the grid. A rock or an attack disables one specific cell and ruins or drops what is in it, so placement becomes an emotional tactic.
+- Add a cursed or rotting item whose risk grows (the fish spoils, the relic whispers and raises panic), so the player has to decide now.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عدّاد تنازلي أحمر يركض في الوقت الحقيقي (02:59، 02:58...) بينما يحاول اللاعب قراءة خريطة أو فحص دليل، فإما يفوّت السرد أو يكره اللعبة بسبب ضغط مصطنع.
-- **حيّ ✅ (ذائقة بشرية):** يقف قاربك ساكناً في البحر بينما تدرس الخريطة وتتأمّل ضوء المنارة البعيدة والساعة متوقّفة تماماً؛ وبمجرد أن تدفع الدفّة للأمام أو تُلقي الصنارة، يدور قرص الشمس بسرعة ملموسة ويبدأ الضباب بالزحف مع كل متر تقطعه.
+### 3. Dead vs alive
+- **Dead:** a vertical text list holds 999 items with no real limit. The player presses `E` on each stone, letter and fish and never asks what is worth keeping.
+- **Alive:** at dusk you land a huge rare fish shaped like a T, and your grid has no room. For five tense seconds you decide: throw out three ordinary fish you spent all day catching, leave the strange relic in the sea, or keep the hold crammed and sail home in the dark.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Dredge**، لا يمضي الوقت إلا عندما يتحرّك القارب أو يصطاد اللاعب أو ينبش قاع البحر؛ وبمجرد إيقاف المحرك يتجمّد الزمن، ما يحوّل كل سمكة إضافية أو صندوق حطام بعيد إلى رهان محسوب ضد حلول الظلام، كما يشرح الفريق في [Trawling in the Deep](https://www.gamedeveloper.com/design/trawling-in-the-deep-how-black-salt-games-made-spooky-fishing-rpg-i-dredge-i-).
-- في **Citizen Sleeper**، لا توجد ساعة حقيقية تركض فوق رأسك، بل دورات (Cycles) لا تتقدّم إلا بقرارك في استهلاك نردك المحدود والذهاب للنوم، فتصبح كل خطوة فضول استكشافية مقايضة صريحة بالبقاء. ويوضّح [How Citizen Sleeper was inspired by tabletop RPGs](https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work) أن نرد اليوم يُرمى كله في أوله ليشعرك بحدود ما تستطيع بذله.
+### 4. In real games
+*Dredge* put a Tetris-like cargo grid at the center of its daily drama. Engines, lights, rods, fish and relics compete for hull squares. Hit a rock in the fog and actual squares break, losing the fish or stopping the engines in them. [Trawling in the Deep](https://www.gamedeveloper.com/design/trawling-in-the-deep-how-black-salt-games-made-spooky-fishing-rpg-i-dredge-i-) says the spatial inventory replaced a simple list that added nothing to play. For the visual side, see the case study [Crafting Dredge: Cozy Atmospheric Horror](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror).
 
-### 5. تطبيقها في الإنتاج
-في Godot، لا تربط `WorldClock` بدالة `_process(delta)` بشكل أعمى؛ اربطها بمتغيّر `effort_delta = velocity.length() * time_per_meter` أثناء الحركة، ودالة `advance_minutes(cost)` داخل الأفعال التفاعلية (صيد، تنقيب، فحص عميق). بهذه الطريقة يتكامل نظام الإضاءة النهاري (`DayNightController`) ومؤشر الخطر والأنظمة السردية الزمنية بسلاسة دون أن يضطر اللاعب للقتال مع زر Pause أثناء التفكير.
+### 5. In production
+- Build the grid in Godot as a small 2D array, for example `6x5` growing to `8x6` with upgrades.
+- Use a custom `Control` with drag, drop and instant rotation on one button (`R` or `RB`), and tactile sound: a wooden click on placing, a splash on throwing away.
+- Give each piece a simple `Bitmask` for its shape.
+- Connect the damage system to a function that picks an unprotected cell and closes it with a visible crack until the player repairs it.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت تكلفة الحركة بالوقت عالية جداً لدرجة تجعل اللاعب يقضي 70% من وقته عائداً للميناء أو للسرير قبل أن يكتشف شيئاً، يتحول الإيقاع من «توتر ممتع» إلى «بيروقراطية خانقة». كما أن بعض لحظات الذروة النادرة (مطاردة حقيقية أو انهيار) تحتاج استثناءً مؤقتاً يعود فيه الوقت للحركة الذاتية ليشعر اللاعب بفقدان السيطرة.
+### 6. Limits
+The mechanic turns into punishment if packing is admin work every 30 seconds without fast rotation and smooth dragging, or if throwing away an essential story tool can soft-lock the game. Give decisive evidence a protected pocket or a clear way to recover it. Keep the tension on loot, resources and risk.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب التوقّف ثلاثين ثانية للتفكير وتأمل المكان دون أن يعاقَبه الزمن، ثم يشعر بثقل الساعة فور أن يقرّر المغامرة بخطوة إضافية؟
-> **شرط الرفض:** إذا كان الزمن يجري عشوائياً أثناء قراءة النصوص أو تأمل الخريطة، أو إذا لم يكن لمرور الوقت أي أثر حقيقي على درجة الخطر والغموض، فالإيقاع ميت.
+### 7. Taste test
+> **Ask:** In the first hour, was the player forced by lack of space to give up something they badly wanted, or to stay in danger for it?
+>
+> **Reject if:** the player can pick up everything they see all game without once choosing between two items or repacking.
 
----
+## 06. Break your own rules at the midpoint
 
-## 05. المقايضة المكانية في المخزون تحت إغراء الجشع (Spatial Inventory Greed vs. Safety)
+**Use when:** you are preparing a mid-game reversal that redefines what the experience is.
 
-### 1. الجوهر البشري
-المخزون في معظم الألعاب مجرد جدول أرقام ممل («34/50 كيلوغرام»)؛ لا يولّد أي دراما. لكن حين يصبح المخزون شبكة حيزٍ ضيقة ذات أشكال غير منتظمة—تتشارك فيها أدوات البقاء (المصباح، المحرك، الدواء) نفس المربعات التي تريد حشوها بالغنائم والآثار الغامضة—يتحوّل ترتيب الشنطة إلى مسرح للصراع بين العقل والجشع. كل مربع فارغ يغريك برفع قطعة إضافية قبل الظلام، وكل ضربة تتلقّاها قد تمزّق بالذات الزاوية التي خبّأت فيها الأثر الذي خاطرت بحياتك لأجله.
+### 1. Human core
+Experienced players see spoken twists coming: the friend was the traitor, the hero was dead. They are less ready for the game itself to break the contract it signed in the first act. When the rules they mastered come apart, the question moves from "what will happen to this character?" to "what is this thing running on my computer?"
 
-### 2. التنفيذ العملي
-- اجعل **معدّات البقاء والغنائم تتقاسم المساحة نفسها** (أو تتأثر بالأضرار نفسها)، بحيث يعني حمل المزيد من الأدلة أو الكنوز التضحية بمساحة الأمان أو المرونة.
-- صمّم **6 إلى 10 أشكال هندسية متباينة** للغنائم (حرف L، شريط 1×4، كتلة 2×2، أشكال مائلة) تجبر اللاعب على التدوير وإعادة الترتيب اللمسي في أقل من 10 ثوانٍ.
-- اربط **ضرر العالم بالشبكة مباشرة**: الاصطدام بصخرة أو التعرّض لهجوم يُعطّل خانة محدّدة في الشبكة ويفسد أو يُسقط ما بداخلها، ما يحوّل توزيع الأشياء إلى تكتيك عاطفي.
-- أضف «عنصراً ملعوناً أو متعفّناً» يزداد خطره مع الوقت (تفسد السمكة أو يبدأ الأثر بالهمس ورفع الذعر)، ليجبرك على حسم القرار الآن لا لاحقاً.
+### 2. In practice
+- Establish the first contract firmly for at least 90 to 180 minutes. The player must know a rule by heart before you break it.
+- Plant 3 small, escalating cracks before the full reversal: a card that remembers a previous run, a menu button that refuses to respond, an element that breaks a fixed numerical rule. The break should feel discovered.
+- Make the new system mirror the story stage. If intimate captivity opens into a wider investigation, widen the perspective and the structure of play too.
+- Keep one shared mechanical thread through all the acts, such as the idea of sacrifice or the same symbols, so it feels like one game growing instead of three glued together.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قائمة نصية عمودية تحمل 999 غرضاً بلا قيود حقيقية، فيلتقط اللاعب كل حجر ورسالة وسمكة بضغطة `E` آلية دون أن يفكر لحظة واحدة فيما يستحق الاحتفاظ به.
-- **حيّ ✅ (ذائقة بشرية):** تصطاد سمكة نادرة ضخمة على شكل حرف T في الغسق ولا تتسع لها شبكتك؛ فتقف خمس ثوانٍ متوتّرة تقرّر فيها: هل ترمي ثلاث سمكات عادية جمعتها طوال النهار، أم تترك الأثر الغامض في البحر، أم تخاطر بإبقاء الشبكة مكدّسة والعودة في الظلام الدامس؟
+### 3. Dead vs alive
+- **Dead:** a first-person horror game suddenly turns into random pixel art for two minutes, a meta trick copied from *Inscryption*. It does nothing for the theme or for how the player sees the world.
+- **Alive:** you spend hours mastering a dark card game against a shadowy opponent, and think you have finished. You press "New Game" and discover that the button was disabled all along inside the fiction. The whole cabin was a hacked file in a much older RPG that is only now starting.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- حوّلت **Dredge** عنبر القارب الشبكي (Tetris-like Cargo Grid) إلى قلب الدراما اليومية: المحركات والمصابيح والصنارات والأسماك والآثار كلها تتنافس على مربعات الهيكل، وإذا اصطدمت بصخرة في الضباب تتحطّم مربعات حقيقية من الهيكل وتضيع الأسماك أو تتعطل المحركات داخلها فوراً. ويذكر [Trawling in the Deep](https://www.gamedeveloper.com/design/trawling-in-the-deep-how-black-salt-games-made-spooky-fishing-rpg-i-dredge-i-) أن المخزون المكاني حلّ محلّ قائمة بسيطة لم تكن تضيف شيئاً للعب؛ وعن جانبها البصري راجع دراسة [Crafting Dredge: Cozy Atmospheric Horror](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror).
+### 4. In real games
+*Inscryption* moves the player from a dark 3D roguelike deckbuilder in the cabin to a 2D pixel-art RPG in the second act, then to a cold industrial version run by a different opponent (`P03`) in the third, and late battles use files from the player's own machine. The [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf) and the article [Inscryption's journey from game jam joint to cult classic](https://www.gamedeveloper.com/marketing/-i-inscryption-s-i-journey-from-game-jam-joint-to-cult-classic) recount that Mullins wanted players to think they had finished the game when it had barely begun.
 
-### 5. تطبيقها في الإنتاج
-ابنِ الشبكة في Godot كمصفوفة ثنائية صغيرة (مثلاً `6x5` تتوسّع بالترقية إلى `8x6`) باستخدام `Control` مخصّص يدعم السحب والإفلات والتدوير الفوري بزر واحد (`R` أو `RB`) مع استجابة صوتية لمسية (نقرة خشبية للوضع، صوت ماء عند الرمي). اجعل للقطعة `Bitmask` بسيطاً يمثّل شكلها، واربط نظام الضرر بدالة تختار خانة غير محمية فتُغلقها بعلامة شقّ مرئية حتى يُصلحها اللاعب.
+### 5. In production
+Do not start by building three huge games. Design one Core Ruleset Resource and make each act a new skin and a drastic modification of the same math: a new camera perspective, a lighter asset set for the transitional act, a different energy source or constraints. Make the first act the strongest and visually richest, because it is your store page and hook.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّل المخزون إلى عمل إداري متكرر كل 30 ثانية بدون تدوير سريع وسحب سلس، أو إذا أجبر اللاعب على رمي «أداة قصة أساسية» فيضيع التقدّم (Soft-lock)، فالميكانيكية تتحوّل إلى عقاب مقيت. الأدلة الحاسمة يجب أن يكون لها جيب محمي أو إمكانية استعادة واضحة، بينما يبقى التوتر محصوراً في الغنائم والموارد والمخاطرة.
+### 6. Limits
+If the act after the reversal is sharply less fun, slower or worse balanced, players feel they lost their favorite game to an intellectual exercise. If you delete the player's progress, compensate at once with something dramatic, so the loss makes them curious instead of angry.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل أُجبر اللاعب خلال أول ساعة على التخلّي عن شيء كان يريده بشدة أو المخاطرة بالبقاء في الخطر بسبب ضيق المساحة؟
-> **شرط الرفض:** إذا استطاع اللاعب التقاط كل ما يراه في العالم طوال اللعبة دون أن يقف مرة واحدة ليفاضل بين غرضين أو يعيد ترتيب مساحته، فالمخزون ميت ومجرّد زينة.
+### 7. Taste test
+> **Ask:** Does breaking the rule serve a real question about the identity of the world or the narrator, and are the five minutes after it still fun and surprising?
+>
+> **Reject if:** the break is a surface trick, a screen glitch or a sudden change of look with no buildup and no mechanical follow-through.
 
----
+## 07. Let the player stand up from the table
 
-## 06. كسر قواعد اللعب نفسها كصدمة سردية (Rule-Breaking Mechanics as Narrative Twist)
+**Use when:** you want to break out of the main screen and let spatial puzzles rewrite the game.
 
-### 1. الجوهر البشري
-اللاعب المخضرم بات يتوقّع تقلّبات القصة الكلامية («الصديق كان الخائن!»، «البطل كان ميتاً!»). لكن ما يزلزل أعصاب اللاعب حقاً ويجعله يشهق أمام الشاشة هو حين تتحوّل **اللعبة نفسها** إلى راوٍ غير موثوق وتكسر العقد المقدّس الذي وقّعته معه في الفصل الأول. حين يتقن اللاعب قوانيناً محددة، ثم تُفكّك اللعبة تلك القوانين وتبدّل واجهتها أو نوعها أو نظامها بالكامل، ينتقل الفضول من «ماذا سيحدث للشخصية؟» إلى «ما هو هذا الشيء المسكون الذي يعمل على جهازي الآن؟».
+### 1. Human core
+There is a childlike thrill in feeling trapped at an opponent's table, then finding out you can get up and walk around the dark room. You can tamper with a wall clock or open a safe, then sit back down with a card that tips the balance. The table is where you test what you stole from the room.
 
-### 2. التنفيذ العملي
-- أسّس «العقد الأول» بإحكام لمدة **90 إلى 180 دقيقة** على الأقل؛ لا يمكن كسر قاعدة قبل أن يحفظها اللاعب ويشعر بالأمان داخلها.
-- ازرع **3 تصدّعات صغيرة متدرّجة** قبل الانقلاب الكامل (بطاقة تتذكّر جولة سابقة، زر قائمة يرفض الاستجابة، عنصر يخرق قاعدة رقمية ثابتة) حتى يبدو الكسر مكتشفاً لا عشوائياً.
-- اجعل النظام الجديد بعد الانقلاب **يعكس المرحلة السردية**: إذا انتقلت القصة من الحبس الحميمي إلى التحقيق الأوسع، فليتغيّر المنظور وبنية اللعب لتجسّد هذا الاتساع.
-- احتفظ بخيط ميكانيكي واحد مشترك (مثل مفهوم التضحية أو الرموز نفسها) يعبر كل الفصول كي يشعر اللاعب أن اللعبة تتطور عضوياً وليست ثلاث ألعاب منفصلة ملصقة ببعضها.
+### 2. In practice
+- Bind standing up to a natural button or gesture: pull down, or press `S` to back away from the table. Do not hide the room behind a submenu.
+- Make the relationship run both ways. Clues seen during table play (a number on a card, a symbol in the rulebook) solve a puzzle in the room, and solving it grants a permanent change that breaks the table's balance.
+- Limit the room to 4 to 6 focused interaction points (safe, clock, painting, statue, door) so every corner means something and there is no empty wandering.
+- Make the opponent or the world notice your absence, or comment on what you took when you sit down again. The two spaces are one place.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** فجأة وبلا مقدمات تتحول لعبة رعب أول شخص إلى شاشة بكسل آرت عشوائية لمدة دقيقتين فقط كـ «حيلة ميتا» رخيصة لتقليد *Inscryption*، دون أن تخدم الثيمة أو تغيّر فهم اللاعب للعالم.
-- **حيّ ✅ (ذائقة بشرية):** تقضي ساعات في إتقان لعبة ورق مظلمة أمام خصم غامض وتظن أنك هزمته وأنهيت اللعبة، فتضغط «لعبة جديدة» لتكتشف أن الزر كان معطّلاً طوال الوقت داخل الحكاية، وأن الكوخ بأكمله لم يكن إلا ملفاً مخترَقاً من لعبة RPG أقدم بكثير تبدأ الآن فعلياً.
+### 3. Dead vs alive
+- **Dead:** an empty 3D room where you open the settings menu or read side texts that change nothing on the table.
+- **Alive:** during a losing round you notice odd symbols carved into the back of a card. You get up, circle the cabin, and use them to crack the safe beside your opponent. Inside is a living card. It goes into your deck and changes every match from then on.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- نفّذت **Inscryption** أعظم انقلاب ميكانيكي في العقد الأخير حين نقلت اللاعب من Roguelike Deckbuilder ثلاثي الأبعاد داكن في الكوخ، إلى RPG ثنائي الأبعاد بأسلوب 16-bit في الفصل الثاني، ثم إلى نسخة صناعية باردة يتحكّم فيها خصم آخر (`P03`) في الفصل الثالث، مع استخدام ملفات جهاز اللاعب نفسه في معارك متأخرة. ويروي [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf) ومقال [Inscryption's journey from game jam joint to cult classic](https://www.gamedeveloper.com/marketing/-i-inscryption-s-i-journey-from-game-jam-joint-to-cult-classic) أن Mullins أراد للاعب أن يظن أنه ختم اللعبة وهي لم تكد تبدأ.
+### 4. In real games
+In *Inscryption*, Daniel Mullins built an escape-room loop into Leshy's cabin. Between rounds the player gets up to examine the cuckoo clock, the safe, the oil painting and the wolf statue. Each puzzle solved in the room unlocks talking cards or permanent tools (the knife, the extra candle, the ring) that rewrite your odds at the table. The [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf) and the article [Inscryption's journey from game jam joint to cult classic](https://www.gamedeveloper.com/marketing/-i-inscryption-s-i-journey-from-game-jam-joint-to-cult-classic) explain that these puzzles push the story forward and break up the card loop.
 
-### 5. تطبيقها في الإنتاج
-لا تبدأ التطوير ببناء ثلاث ألعاب ضخمة؛ صمّم **نواة قواعد واحدة (Core Ruleset Resource)** في محركك، واجعل كل فصل «قشرة وتعديلاً جذرياً» على نفس المنطق الرياضي (تغيير منظور الكاميرا، مجموعة أصول أخف في الفصل الانتقالي، وتبديل مصدر الطاقة أو القيود). خطّط للفصل الأول كأقوى وأغنى فصل بصرياً لأنه واجهة المتجر وخطاف الانغماس.
+### 5. In production
+- Move between table mode and room mode with a single `Camera3D` that glides (a `Tween` of 0.4 to 0.6 seconds) between fixed `Marker3D` points. Use node-based movement, or free movement inside a small square, instead of a large map.
+- Store room rewards as `RunModifier` entries in the permanent progress file (`MetaState`), so the player sees the effect of their exploring on the table immediately.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كان الفصل ما بعد الانقلاب أضعف متعةً أو أبطأ إيقاعاً أو أفقر توازناً بشكل حاد من الفصل الأول، يشعر اللاعب أنه خُسر لعبته المفضلة مقابل «استعراض فكري». كذلك احذر أن تحذف إنجاز اللاعب دون تعويض درامي فوري يجعل الخسارة مثيرة للفضول لا للغضب.
+### 6. Limits
+The rhythm breaks if the room is big and dark with no clear visual draws, or if tangled puzzles hold the player away from the main loop for 20 minutes. Keep it a tense discovery break of 1 to 3 minutes between rounds.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يخدم كسر القاعدة سؤالاً سردياً عميقاً عن هوية العالم أو الراوي، وهل تظل الدقائق الخمس التي تلي الانقلاب ممتعة ميكانيكياً ومشحونة بالدهشة؟
-> **شرط الرفض:** إذا كان الكسر مجرد خدعة سطحية («غليتش» على الشاشة أو تغيير شكل مفاجئ بلا بناء مسبق ولا استمرار ميكانيكي)، فالفكرة ميتة وتصنّف كتقليد أعمى.
+### 7. Taste test
+> **Ask:** Does every puzzle solved in the room change the rules or tools of the core loop when the player returns?
+>
+> **Reject if:** the room is a decor gallery or a 3D menu that neither affects the core system nor feeds on it. Tie it into the system or delete it.
 
----
+## 08. Teach one-scene mechanics without a tutorial
 
-## 07. النهوض من الطاولة لتغيير قواعد اللعبة داخل الغرفة (Table-to-Room Diegetic Escape Loop)
+**Use when:** you are introducing a mechanic that lasts one scene and do not want instruction screens to break it.
 
-### 1. الجوهر البشري
-هناك سحر طفولي غريزي حين تشعر أنك محبوس داخل «شاشة لعبة» أو «طاولة خصم»، ثم تكتشف فجأة أنه يمكنك النهوض من مقعدك والتجوّل في الغرفة المعتمة خلف ظهر الخصم. هذا الفعل يكسر الجدار النفسي بين اللاعب والنظام: اللعبة لم تعد شاشة مسطّحة تحترم حدودها، بل مكان حقيقي يمكنك فيه العبث بساعة الحائط أو فتح خزنة سرّية ثم العودة للطاولة ببطاقة أو أداة تقلب ميزان القوى. الغرفة تصبح الوجه الآخر للغز، والطاولة تصبح ساحة اختبار ما سرقته من الغرفة.
+### 1. Human core
+A gray pop-up that covers half the screen to say "Press Shift + Ctrl + E while turning the wheel to use the swing" kills a tender or frightening moment. Narrative mysteries often invent a new interaction for each scene, so the controller has to disappear within three seconds and leave attention on the scene.
 
-### 2. التنفيذ العملي
-- اربط **حركة النهوض** بزر أو إيماءة طبيعية (السحب للأسفل أو الضغط على `S` للابتعاد عن الطاولة)، ولا تخفِ وجود الغرفة خلف قائمة فرعية.
-- اجعل العلاقة بين الطاولة والغرفة **ثنائية الاتجاه**: أدلة تظهر أثناء اللعب على الطاولة (رقم على بطاقة، رمز في كتاب القواعد) تحلّ لغزاً في الغرفة، وحل لغز الغرفة يمنحك تغييراً دائماً يكسر توازن الطاولة.
-- حدّد مساحة الغرفة بـ **4 إلى 6 نقاط تفاعل مركّزة** فقط (خزنة، ساعة، لوحة، تمثال، باب) حتى تبقى كل زاوية مشحونة بالمعنى وخالية من التجوال الفارغ.
-- اجعل خصمك أو العالم **يلاحظ غيابك** أو يعلّق على ما أخذته عند عودتك للجلوس، لتؤكّد أن الفضاءَين كيان واحد حيّ.
+### 2. In practice
+- Limit any one-off sequence to one input, or two symmetrical inputs at most: a single stick to steer, or `L2/R2` for the right and left foot.
+- Make the world respond to any natural attempt (forgiving input mapping). If a handle has to be turned, accept clockwise and counterclockwise, unless the direction is part of the meaning.
+- Show a button prompt only in context, silently, after 4 to 6 seconds without a correct input. Hide it at the first correct response.
+- Test with someone who rarely plays, such as a sister or a non-gamer friend. If they ask "what do I press now?" more than once, redesign the visual cue, not the tutorial text.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة ثلاثية الأبعاد فارغة تمشي فيها فقط لفتح قائمة الإعدادات أو قراءة نصوص جانبية لا تغيّر شيئاً في اللعبة الأساسية الموجودة على الطاولة.
-- **حيّ ✅ (ذائقة بشرية):** تلاحظ أثناء جولة بطاقات خاسرة وجود رموز غريبة محفورة على ظهر إحدى البطاقات، فتنهض من الكرسي وتدور حول الكوخ لتفك شيفرة الخزنة بجانب الخصم وتستخرج «بطاقة حيّة» جديدة تضعها في مجموعتك وتغيّر مجرى المواجهة الدائمة.
+### 3. Dead vs alive
+- **Dead:** before a 4-minute emotional sequence, a black screen lists 5 tutorial bullets for a control scheme the player will never use again.
+- **Alive:** the player is suddenly looking through a camera lens, or sitting on a swing. They push the stick forward and back, the body follows at once, and an iron chain creaks. They have the whole rule in two seconds.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Inscryption**، قدّم Daniel Mullins حلقة Escape Room مدمجة داخل كوخ Leshy: ينهض اللاعب بين الجولات ليتفحّص ساعة الوقواق والخزنة واللوحة الزيتية وتمثال الذئب، وكل لغز يُحل في الغرفة يفتح بطاقات ناطقة وأدوات دائمة (مثل السكين والشمعة الإضافية والخاتم) تعيد كتابة فرصك على الطاولة. ويوضّح [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf) ومقال [Inscryption's journey from game jam joint to cult classic](https://www.gamedeveloper.com/marketing/-i-inscryption-s-i-journey-from-game-jam-joint-to-cult-classic) أن ألغاز الكوخ هذه تدفع السرد وتكسر رتابة حلقة البطاقات.
+### 4. In real games
+- In [Foolproofing the Controls for What Remains of Edith Finch](https://gdcvault.com/play/1025449/Foolproofing-the-Controls-for-What), Evan Rogers shows how Giant Sparrow made more than ten different mechanics (kite, swing, photography, fish cannery, diving in the bathtub) and made it almost impossible to get stuck. The talk's summary gives the goal: each is learned at once with no explicit tutorial, and feels like control while gently leading the player at the story's intended pace.
+- *Inside* uses only two buttons besides movement (jump and grab), and builds submarine puzzles, shock waves and a mind-control helmet from them without a line of instruction on screen. The [GDC Narrative Review on Playdead's INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf) argues that without text or dialogue, everything else, from physics systems to sound design, tells the story.
 
-### 5. تطبيقها في الإنتاج
-صمّم الانتقال بين «وضع الطاولة» و«وضع الغرفة» عبر `Camera3D` واحدة تتحرّك بانسيابية (`Tween` بزمن 0.4–0.6 ثانية) بين نقاط `Marker3D` محدّدة (Node-based Movement أو حركة حرة محدودة داخل مربع صغير) بدلاً من بناء خريطة ضخمة. اربط مكافآت الغرفة بـ `RunModifier` محفوظة في ملف التقدّم الدائم (`MetaState`) كي يرى اللاعب أثر استكشافه فوراً على الطاولة.
+### 5. In production
+In Godot, add a small component called `GracefulHintTimer` that watches the interaction's progress. If `progress > 0.05` has not been reached within 5 seconds, fade in the button icon beside the object itself, never as a text box that stops play. Give each path a tolerance angle (`±35°` for the stick) and a barrier that keeps the player out of dead corners.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت الغرفة كبيرة ومظلمة بلا نقاط جذب بصرية واضحة، أو تطلّبت ألغازاً متشابكة تجبرك على التوقف 20 دقيقة بعيداً عن حلقة اللعب الرئيسية، سينكسر إيقاع الإدمان. الغرفة يجب أن تبقى «استراحة اكتشاف متوتّرة» مدتها 1–3 دقائق بين الجولات، لا لعبة منفصلة تسرق البؤرة.
+### 6. Limits
+Oversimplifying leaves one repeated button press with no weight or timing, an empty quick-time event. Remove the friction you did not intend (which button?) and keep the friction you did (the weight of the act, the character's hesitation).
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل كل لغز تحلّه في الفضاء المحيط يغيّر فعلياً قواعد أو أدوات حلقة اللعب الأساسية عند عودتك إليها؟
-> **شرط الرفض:** إذا كانت الغرفة مجرد معرض ديكور أو قائمة ثلاثية الأبعاد لا تؤثّر على النظام الأساسي ولا تتغذّى منه، فالغرفة ميتة ويجب دمجها بالنظام أو حذفها.
+### 7. Taste test
+> **Ask:** Does a general player seeing this scene for the first time know what to do within 3 to 5 seconds, without reading instructions?
+>
+> **Reject if:** you had to write a tutorial window for a mechanic that lasts under 10 minutes, or a tester took more than 8 seconds to work out the button.
 
----
+## 09. Hand out fewer dice than the day needs
 
-## 08. تبسيط التحكّم لصفر احتكاك معرفي في المقاطع الفريدة (Zero-Friction Onboarding for Bespoke Mechanics)
+**Use when:** you are designing daily resource management that should make survival feel tight.
 
-### 1. الجوهر البشري
-لا شيء يقتل لحظة إنسانية رقيقة أو رهبة نفسية أسرع من نافذة منبثقة رمادية تغطّي نصف الشاشة لتقول: «اضغط Shift + Ctrl + E مع تدوير العجلة لتشغيل الأرجوحة». في ألعاب الغموض السردي المخصّصة للاعب العام—خصوصاً عندما تبتكر تفاعلات خاصة لكل مشهد—يجب أن يذوب جهاز التحكّم في يد اللاعب خلال ثلاث ثوانٍ. حين تفهم اليد المطلوب بالحدس البصري دون أن يتوقف العقل لقراءة دليل تشغيل، يبقى القلب مفتوحاً تماماً للانغماس العاطفي.
+### 1. Human core
+Power-fantasy heroes have endless energy. Most people know the other situation: you wake up tired with a few usable hours and see at once that you cannot do everything today. A handful of dice with uneven numbers makes that concrete. Does the precious 6 go on medicine, on saving a friend, or on uncovering the station's secret?
 
-### 2. التنفيذ العملي
-- حصر تفاعل أي مقطع فريد في **مدخل واحد أو مدخلين متناظرين كحد أقصى** (مثلاً: عصا واحدة للتوجيه، أو `L2/R2` لخطوات اليمنى واليسرى).
-- اجعل **العالم يستجيب لأي محاولة طبيعية** (Forgiving Input Mapping): إذا كان المطلوب تدوير مقبض، فاقبل التدوير مع عقارب الساعة وعكسها ما لم يكن الاتجاه جزءاً من المعنى.
-- اعرض أي تلميح زرّي (Prompt) بشكل **سياقي صامت ومؤقت** فقط إذا بقي اللاعب بلا تفاعل صحيح لمدة **4 إلى 6 ثوانٍ**، وأخفه فوراً عند أول استجابة صحيحة.
-- اختبر المشهد مع شخص لا يلعب ألعاب فيديو كثيراً (Playtest الأخت أو الصديق غير المحترف): إذا سأل «ماذا أضغط الآن؟» أكثر من مرة، أعد تصميم الإشارة البصرية لا النص التعليمي.
+### 2. In practice
+- Give the player only 3 to 5 dice at the start of each day. Tie the number to physical health or mental state, so a worsening condition costs a die the next day.
+- Split outcomes into 3 zones readable at a glance. High (5–6) is full success, middle (3–4) is success with a cost or side effect, low (1–2) is a failure that advances a danger clock or brings a loss.
+- Give low dice a use in specific places (slow sneaking, safe routine work, recharging a tool), so the player can outsmart bad luck.
+- Do not let dice come back easily within the day. Each day must end with at least one thing the player wanted and had no die or time for.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قبل مقطع عاطفي قصير مدته 4 دقائق، تظهر شاشة سوداء مليئة بـ 5 نقاط تعليمية تشرح نظام تحكّم مخصّصاً لن يستخدمه اللاعب مرة أخرى طوال اللعبة، فيخرج من المزاج تماماً.
-- **حيّ ✅ (ذائقة بشرية):** يجد اللاعب نفسه فجأة يحدّق من عدسة كاميرا أو يتأرجح فوق أرجوحة؛ وبمجرد أن يحرّك العصا للأمام والخلف يتحرّك الجسم معه باستجابة فيزيائية فورية وصوت سلسلة حديدية، فيفهم القاعدة كلها خلال ثانيتين بلا حرف شرح واحد.
+### 3. Dead vs alive
+- **Dead:** an energy system gives you 100 points and refills them free with a sleep button. You finish all the main and side tasks with no sacrifice.
+- **Alive:** your body is decaying, so you wake with four dice: 1, 2, 4, 6. Put the 6 into safe work and you can buy the stabilizer dose that keeps you alive. That leaves the 2 for helping the mechanic who trusts you, and a bad result could show the bounty hunter where you are.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- استعرض Evan Rogers في محاضرة [Foolproofing the Controls for What Remains of Edith Finch](https://gdcvault.com/play/1025449/Foolproofing-the-Controls-for-What) كيف ابتكر فريق Giant Sparrow أكثر من عشر ميكانيكيات فريدة تماماً (الطائرة الورقية، الأرجوحة، التصوير، مصنع السمك، الغوص في حوض الاستحمام) وجعلها شبه مستحيلة العلق. ويصف ملخّص المحاضرة الغاية: أن تُتعلَّم كل واحدة فوراً بلا دروس صريحة، وتمنح إحساساً بالتحكّم وهي تقود اللاعب برفق ليتقدّم السرد بالإيقاع المقصود.
-- في **Inside**، تتعلّم اللعبة بأكملها بزّرَين فقط إلى جانب الحركة (القفز والإمساك)، ومع ذلك تبني بهما ألغاز غواصة وموجات صدمة وخوذة تحكّم ذهني دون سطر تعليمي واحد على الشاشة. وترى ورقة [GDC Narrative Review on Playdead's INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf) أن غياب النص والحوار يجعل بقية عناصر اللعبة، من أنظمة الفيزياء إلى تصميم الصوت، هي التي تروي القصة.
+### 4. In real games
+*Citizen Sleeper* draws on tabletop games such as *Blades in the Dark* and ties the condition of its android body (`Condition`) to the number of daily dice, from 5 at full health down to one at breakdown. Gig work and survival on a capitalist station press on each story decision. Gareth Damian Martin talks about taking the dice from tabletop games and from gig work they did themselves in [How Citizen Sleeper was inspired by tabletop RPGs](https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work) and the [Point'n Think Interview](https://www.pointnthink.fr/en/interview-gareth-damian-martin-2/).
 
-### 5. تطبيقها في الإنتاج
-أضف في Godot مكوّناً صغيراً باسم `GracefulHintTimer` يراقب تقدّم حالة التفاعل؛ إن لم يتغيّر `progress > 0.05` خلال 5 ثوانٍ يظهر أيقونة الزر بشفافية ناعمة قرب العنصر نفسه (وليس كصندوق نصي يعطّل اللعب). واجعل دوماً «مسار التفاعل» يضمّ زاوية تسامح (`±35°` في حركات العصا) وحاجزاً يمنع اللاعب من العلق في زاوية ميتة أثناء المقطع الفريد.
+### 5. In production
+This is a cheap system for a small team. In Godot you need a `DayState` that stores a small array of `int` (the dice) and a set of `ActionSlot` nodes that accept dice dragged onto them. Show the exact odds of success, complication and failure before the drop (`Hover Preview`). Fairness depends on it.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التبسيط الزائد يفسد اللعبة إذا حوّل المقطع إلى مجرد ضغطة زر واحدة متكرّرة بلا إحساس بالوزن أو التوقيت (Quick-Time Event مفرغ من المعنى). الهدف هو إزالة **الاحتكاك المعرفي غير المقصود** (كيف أضغط؟) مع الإبقاء على **الاحتكاك الشعوري المقصود** (ثقل الفعل أو تردّد الشخصية).
+### 6. Limits
+If one bad roll ends the game in sudden death after 4 hours, or weak dice have no clever way to be made up for, the feeling turns from human fragility into unfair luck and the player quits. Flooding the economy with dozens of side currencies also blurs the pressure.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يفهم لاعب عام يرى هذا المشهد لأول مرة ماذا يفعل بيده خلال 3 إلى 5 ثوانٍ دون قراءة فقرة تعليمية؟
-> **شرط الرفض:** إذا اضطررت لكتابة نافذة Tutorial نصية لميكانيكية ستدوم أقل من 10 دقائق، أو تعثّر مختبِر في فهم الزر المطلوب لأكثر من 8 ثوانٍ، فالتحكّم ميت ويجب تبسيطه.
+### 7. Taste test
+> **Ask:** On most days, does the player have to pick one painful priority and postpone another they wanted, because the dice do not cover both?
+>
+> **Reject if:** the player can do every available action each day without a trade-off, or high and low results do not change how the day goes.
 
----
+## 10. Put the threat on a visible clock
 
-## 09. تخصيص النرد المحدود كمحاكاة للهشاشة اليومية (Scarce Dice Allocation as Precarity Simulation)
+**Use when:** you need a pursuit or a mental decline the player can see, without conventional combat.
 
-### 1. الجوهر البشري
-في ألعاب القوة التقليدية، يمتلك البطل طاقة لا تنتهي لإكمال كل مهمة جانبية في الخريطة. لكن في الإثارة النفسية والغموض الإنساني، أكثر شعور صادق يمسّ الإنسان المعاصر هو **الهشاشة وضيق الهامش**: أن تستيقظ صباحاً بجسد متعب وعدد محدود من الساعات، فتدرك فوراً أنك لن تستطيع فعل كل شيء اليوم. حين تترجم هذا الضعف إلى عدد قليل من أحجار النرد المتقلّبة الأرقام، يصبح كل قرار توزيع—أأصرف «الـ 6» الثمينة لجلب الدواء أم لإنقاذ صديق أم لكشف سر المحطة؟—نزيفاً أخلاقياً ملموساً لا عملية حسابية جافة.
+### 1. Human core
+A narrative horror or mystery game can raise the pulse without fights or loud chases by filling a circle one slice at a time in front of the player. A pursuit clock that jumps from 3/6 to 5/6 because they botched a sneak or lost a day works like footsteps on the floor above. It tests nerves and priorities, and asks nothing of their reflexes, which suits a general audience.
 
-### 2. التنفيذ العملي
-- امنح اللاعب في بداية اليوم **3 إلى 5 رميات نرد فقط**، واربط عددها بصحته الجسدية أو حالته النفسية (كلما تدهورت حالتك خسرت نرداً في اليوم التالي).
-- قسّم نتائج الأفعال إلى 3 مناطق واضحة بالعين المجردة: **رقم مرتفع (5–6)** نجاح كامل، **متوسط (3–4)** نجاح بثمن أو عارض، **منخفض (1–2)** فشل يحرّك عدّاد خطر أو يجلب خسارة.
-- اجعل **النرد المنخفض مفيداً أحياناً** في أماكن محدّدة (كالتسلّل البطيء أو العمل الروتيني الآمن أو إعادة شحن أداة) كي لا يشعر اللاعب بالعجز العبثي بل بالتحايل الذكي على سوء الحظ.
-- امنع استعادة النرد بسهولة داخل اليوم نفسه؛ يجب أن ينتهي اليوم دائماً وبقائمة أحلامك شيء واحد على الأقل لم يبقَ له نرد ولا وقت.
+### 2. In practice
+- Draw each long threat or project as a circle cut into 4, 6 or 8 slices. Past 10 slices it loses its visual edge.
+- Put two opposing clocks in one scene. One is a hopeful clock you race to fill, such as forging the escape passport (6 slices). The other is a threat clock that creeps forward by itself or with each mistake, such as the hunter's ship arriving (4 slices).
+- Mark each new slice with a brief audio and visual cue: a low pulse, the slice lighting up in dull red, or one short observation line in the interface.
+- Make a full clock trigger a real story and gameplay event (someone arrives to threaten you, an area closes, an urgent choice is forced), never a bare `Game Over` screen.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نظام طاقة سطحي يمنحك 100 نقطة تستعيدها مجاناً بضغط زر نوم لا كلفة له، فتنهي كل المهام الجانبية والأساسية بلا أي تضحية أو ضغط اقتصادي.
-- **حيّ ✅ (ذائقة بشرية):** تستيقظ اليوم بأربعة نرد فقط لأن جسدك يتآكل (1، 2، 4، 6)؛ تقف أمام الشاشة متجمّداً: إن وضعت الـ 6 في العمل الآمن ستشتري جرعة الاستقرار للبقاء حياً، لكنك ستضطر لوضع الـ 2 في مساعدة الميكانيكية التي تثق بك والمخاطرة بكشف مكانك لصائد الجوائز.
+### 3. Dead vs alive
+- **Dead:** the threat system lives entirely in the code. After two hours the player hits an unexplained fail screen, having felt no rising pressure and had no chance to respond.
+- **Alive:** a 4-slice clock labeled "The hunter closes in" appears at the edge of the station map. The first quarter fills when you fail to cover your tracks. You drop your comfortable plans at once and race the three slices left before he knocks on your door.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- استلهمت **Citizen Sleeper** من ألعاب الطاولة مثل *Blades in the Dark* لتربط حالة جسد البطل الآلي (`Condition`) بعدد أحجار النرد اليومية (من 5 نرد في ذروة الصحة إلى نرد واحد فقط عند الانهيار)، مما جعل اقتصاد العمل المؤقت (Gig Work) والبقاء داخل محطة فضائية رأسمالية تجربة حسّية يضغط فيها القلق على كل قرار سردي. ويتحدث Gareth Damian Martin في [How Citizen Sleeper was inspired by tabletop RPGs](https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work) ومقابلة [Point'n Think Interview](https://www.pointnthink.fr/en/interview-gareth-damian-martin-2/) عن استلهام النرد من ألعاب الطاولة ومن العمل المؤقت الذي عاشه.
+### 4. In real games
+*Citizen Sleeper* borrowed its Clocks from *Blades in the Dark* to turn story races into something you can see. A conspiracy, a bounty hunter's pursuit, a ship's arrival date or a complex repair each has a sliced circle on the map that advances at a readable pace. That builds suffocating suspense with no combat system, as its creator explains in [How Citizen Sleeper was inspired by tabletop RPGs](https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work).
 
-### 5. تطبيقها في الإنتاج
-هذا من أذكى الأنظمة إنتاجياً لفرق صغيرة: كل ما تحتاجه في Godot هو `DayState` يحفظ مصفوفة صغيرة من `int` (النرد) ومجموعة `ActionSlot` تقبل سحب النرد وإسقاطه عليها، مع عرض احتمالات النجاح/المضاعفة/الفشل بشفافية تامة قبل الإفلات (`Hover Preview`). الشفافية الرياضية هي سرّ العدالة؛ يجب أن يرى اللاعب بالضبط نسبة المخاطرة قبل أن يلتزم بها.
+### 5. In production
+- Add a light UI component in Godot called `TensionClock` that takes `segments: int`, `filled: int` and `polarity` (hope or danger), drawn with a segmented radial `TextureProgressBar`.
+- Connect each clock to a `clock_completed(clock_id)` signal that fires an event in the story manager.
+- Show no more than 3 to 4 active clocks on one screen, or the suspense turns into a crowded accounting board.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تسبّبت رمية نرد سيئة في إغلاق اللعبة بنهاية موت مفاجئ بعد 4 ساعات، أو لم توجد طرق تعويض ذكية للنرد الضعيف، سيتحول الشعور من «هشاشة إنسانية مؤثرة» إلى «حظ عشوائي ظالم» يغلق اللاعب اللعبة بسببه. كما أن إغراق الاقتصاد بعشرات العملات الفرعية يشتّت صفاء المعادلة النفسية.
+### 6. Limits
+Ten clocks at once paralyze a general player, and each circle loses its dread. If a frightening clock fills and nothing in the world changes, you have cried wolf, and the player ignores every clock after it.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يضطر اللاعب في معظم الأيام إلى اختيار أولوية واحدة مؤلمة وتأجيل أخرى كان يريدها لأن نرده المحدود لا يكفي للجميع؟
-> **شرط الرفض:** إذا استطاع اللاعب تنفيذ كل الأفعال المتاحة يومياً بلا مفاضلة أو إذا كانت نتائج النرد العالية والمنخفضة لا تغيّر مسار اليوم، فالنظام ميت.
+### 7. Taste test
+> **Ask:** Did a visible danger clock make the player change plans out of real worry, and did filling it cause a concrete turn in the story?
+>
+> **Reject if:** the clock is cosmetic with no real consequence, or it sits among more than four simultaneous clocks and cannot be read.
 
----
+## 11. Let the player choose when night begins
 
-## 10. العدّادات المرئية كمحرّك قلق ناعم بلا قتال (Visible Clocks as Systemic Anxiety Engine)
+**Use when:** you are pacing a day and night cycle in which the player walks into danger by choice.
 
-### 1. الجوهر البشري
-في ألعاب الرعب السردي والغموض التي لا تريد قتالاً أو مطاردات أكشن صاخبة، كيف تصنع خفقان القلب؟ بالعدّادات الدائرية المرئية التي تمتلئ شريحةً بعد شريحة أمام عينيك. رؤية «عدّاد المطاردة» يقفز من 3/6 إلى 5/6 لأنك أخفقت في تسلّل أو تأخّرت يوماً واحداً تولّد توتراً ناعماً ومستداماً يشبه صوت خطوات في الطابق العلوي. هذا القلق لا يختبر سرعة ردّ فعلك العضلي، بل يختبر أعصابك وأولوياتك، وهو ما يجعله مثالياً تماماً للاعب العام.
+### 1. Human core
+Fear forced on the player every thirty seconds wears them out. Danger they walked into on their own feet hits much harder. Give them a sunny harbor by day, wrong-looking fog by night, and the valve between the two. They can always dock and sleep, but the rarest secrets only show after sunset, so each frightened minute is a deal they made with themselves, set to their own courage.
 
-### 2. التنفيذ العملي
-- ارسم كل تهديد أو مشروع طويل في صورة **دائرة مقسّمة إلى 4 أو 6 أو 8 شرائح** (أكثر من 10 شرائح يفقد الحدّة البصرية).
-- ضع **عدّادَين متضادَّين في المشهد الواحد**: عدّاد إيجابي تسابق لملئه (مثلاً: فك شيفرة جواز الهروب — 6 شرائح) أمام عدّاد تهديد يزحف تلقائياً أو مع كل خطأ (وصول سفينة الصيّاد — 4 شرائح).
-- اربط كل شريحة جديدة بـ **تلميح صوتي وبصري مقتضب** (نبضة منخفضة، إضاءة شريحة بلون أحمر باهت، أو جملة رصد قصيرة في الواجهة) حتى يحسّ اللاعب بثقل كل خطوة.
-- امنح العدّاد المكتمل **حدثاً سردياً وميكانيكياً حقيقياً** (وصول شخصية تهدّدك، إغلاق منطقة، فرض خيار عاجل) لا مجرد شاشة `Game Over`.
+### 2. In practice
+- Make the day an honest refuge, 90% of the time: clear visibility, warm music, and relaxed gathering or conversation.
+- Keep a safe haven within 20 to 45 seconds of most play areas, so retreat is always a realistic option.
+- Tie night content to a clear trigger, never to chance. Let 20 to 30% of secrets, creatures or strange signals wake only in the dark.
+- Spend 15% of the cycle on a warning dusk. Colors shift and the music quiets before the dangers wake.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نظام تهديد مخفي بالكامل في الكود لا يراه اللاعب، فيفاجأ فجأة بعد ساعتين بشاشة فشل أو موت غير مفهوم دون أن يشعر بتصاعد الضغط أو يملك فرصة للرد.
-- **حيّ ✅ (ذائقة بشرية):** يظهر على زاوية المحطة عدّاد من 4 شرائح بعنوان «اقتراب الملاحِق»؛ يمتلئ الربع الأول حين تفشل في إخفاء أثرك، فيتبدّل تفكيرك فوراً وتلغي خططك المريحة لتتسابق مع الشرائح الثلاث المتبقية قبل أن يطرق بابك.
+### 3. Dead vs alive
+- **Dead:** the world sits in permanent darkness and thunder from the first minute to the last, with nowhere to rest and no way to back out. After ten minutes the player is used to it and feels nothing.
+- **Alive:** you are fishing quietly under a golden sun when an odd purple light shows on the horizon. It appears only after seven in the evening. You could go home and sleep. You put off docking by two minutes, the dark closes in, and you hear the horn of a ship that should not be there.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- استعارت **Citizen Sleeper** نظام الـ Clocks من *Blades in the Dark* لتحويل السباق السردي إلى توتر بصري ملموس: كل مؤامرة، مطاردة صائد الجوائز، موعد وصول سفينة، أو مشروع إصلاح معقّد له دائرة شرائح مرئية على الخريطة تتقدّم بإيقاع واضح، فتصنع إثارة نفسية خانقة دون رصاصة واحدة أو شريط صحة تقليدي، كما يشرح مبتكرها في [How Citizen Sleeper was inspired by tabletop RPGs](https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work).
+### 4. In real games
+*Dredge* puts its day and night cycle entirely in the player's hands. You can stay near the harbor and sleep every evening in a warm fishing game, but night fish and some rare relics tempt you to break your own promise of safety and face the fog and the hallucinations. See [Trawling in the Deep](https://www.gamedeveloper.com/design/trawling-in-the-deep-how-black-salt-games-made-spooky-fishing-rpg-i-dredge-i-) and the case study [Crafting Dredge: Cozy Atmospheric Horror](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror).
 
-### 5. تطبيقها في الإنتاج
-أضف في Godot مكوّن UI خفيفاً اسمه `TensionClock` يستقبل `segments: int` و`filled: int` و`polarity` (أمل أو خطر) ويُعرض بـ `TextureProgressBar` دائري مقطّع. اربط كل عدّاد بإشارة `clock_completed(clock_id)` تُطلق حدثاً في مدير السرد، ولا تعرض أكثر من **3 إلى 4 عدّادات نشطة** في الشاشة الواحدة حتى لا تتحول الإثارة إلى لوحة محاسبة مزدحمة.
+### 5. In production
+- In Godot, split `WorldEnvironment` and `AudioBus` settings into two blendable states (`DayProfile` and `NightProfile`), driven by one `night_factor: float` from `0.0` to `1.0`.
+- Make safe areas (`SafeZone Area3D`) lower tension, switch off the distortion effects, and offer "Sleep until dawn" on one button.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا فتحت عشرة عدّادات في آنٍ واحد ستُصيب اللاعب العام بشلل التحليل وتفقد كل دائرة رهبتها الفردية. وإذا امتلأ عدّاد تهديد مرعب ثم لم يحدث شيء يغيّر العالم فعلياً («ذئب كاذب»)، سيفقد اللاعب ثقته بالنظام كله ويتجاهل كل عدّاد لاحق.
+### 6. Limits
+If the whole story can be finished in daylight, a cautious player stays in the safe zone all game and misses the point. If the harbor does not protect them (attacks break into the safe zone early), the rule of safety is gone and so is the contrast.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل دفع عدّاد خطر مرئي اللاعب إلى تغيير خطته الحالية بقلق حقيقي، وهل أنتج امتلاؤه تحوّلاً ملموساً في القصة لا مجرد إشعار عابر؟
-> **شرط الرفض:** إذا كان العدّاد تجميلياً بلا عاقبة فعلية، أو مزدحماً وسط أكثر من خمسة عدّادات متزامنة تربك القراءة، فالنظام ميت.
+### 7. Taste test
+> **Ask:** Is the player free to choose when to return to safety and when to stay in danger for a clear secret or reward?
+>
+> **Reject if:** the mood is dark and tense 100% of the time with no warm refuge worth returning to, or there is no real reason to risk the dark.
 
----
+## 12. Make death in a loop cost nothing
 
-## 11. صمام التحكم الطوعي بين النهار الآمن والليل المختلّ (Cozy-Day / Uncanny-Night Pacing Valve)
+**Use when:** you are building a time loop and want death to raise questions instead of repeating a penalty.
 
-### 1. الجوهر البشري
-الخوف المفروض قسراً كل ثلاثين ثانية يُرهق الأعصاب ويُفقد اللاعب العام رغبته في الاستمرار، أما الخطر الذي يختاره اللاعب بقدميه فتضاعف قسوته عشرة أضعاف. حين تمنحه ميناءً دافئاً مشمساً في النهار وساحات ضباب مختلّة في الليل، وتضع بيده صمام التبديل—يمكنه دائماً الرسوّ والنوم وتفادي الظلام، لكن أندر الأسرار وأغلى الغنائم لا تظهر إلا بعد الغروب—يتحوّل الرعب من «عقوبة من المصمّم» إلى «صفقة خطيرة عقدتها مع نفسك». هذا الإحساس بالمسؤولية الطوعية يضبط التوتر تلقائياً حسب شجاعة كل لاعب.
+### 1. Human core
+Death in most games is a small insult: a red screen, lost progress, the same scene again. In a short, fixed loop where the player's knowledge and discovery log survive every ending, failure becomes a way to test things. They jump into the black hole to see what happens, because the next twenty minutes are a chance to try a better theory.
 
-### 2. التنفيذ العملي
-- اجعل **النهار ملاذاً صادقاً بنسبة 90%**: رؤية واضحة، موسيقى دافئة، ومهام جمع أو حوار مريحة تشحن إحساس الأمان الحقيقي لا الزائف.
-- وفّر **ملاذاً آمناً قابلاً للوصول خلال 20 إلى 45 ثانية** من معظم مناطق اللعب بحيث يشعر اللاعب دوماً أن الانسحاب خيار واقعي قبل الانهيار.
-- اربط **المحتوى الليلي بمحفّز واضح لا عشوائي**: 20–30% من الأسرار أو الكائنات أو الإشارات الغامضة لا تنشط إلا في العتمة، ما يخلق إغراءً مدروساً لا إجباراً فجّاً.
-- اجعل الانتقال بين النهار والليل يستغرق **مرحلة غسق تحذيرية (15% من الدورة)** تتغيّر فيها الألوان وتهدأ الموسيقى قبل أن تستيقظ الأخطار فعلياً.
+### 2. In practice
+- Keep the loop between 12 and 22 minutes. Under 8 minutes chokes exploration, and over 30 makes waiting for timed events dull.
+- Get the player back to the action within 60 to 90 seconds of waking, through shortcuts in the space or a meditate or fast-forward ability.
+- Keep everything they discovered in a permanent knowledge log that survives the reset. Nothing is erased or has to be found twice.
+- Make the end of the loop a sensory event. Music rises over the last 90 seconds and the sky changes, so the player feels the end coming and rushes to finish one last theory.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** العالم غارق في ظلام دائم ومطر رعدي من الدقيقة الأولى حتى النهاية، بلا مساحة راحة أو خيار تراجع، فيعتاد اللاعب العتمة بعد عشر دقائق ويشعر بالتبلّد.
-- **حيّ ✅ (ذائقة بشرية):** تصطاد بهدوء تحت شمس ذهبية دافئة ثم ترى على الأفق ضوءاً أرجوانياً غريباً لا يظهر إلا بعد السابعة مساءً؛ يمكنك العودة للميناء والنوم بأمان، لكنك تؤخّر الرسوّ دقيقتين فقط فتطبق العتمة وتسمع بوق سفينة لا ينبغي أن تكون هناك.
+### 3. Dead vs alive
+- **Dead:** each loop repeats unskippable opening dialogue and a slow 5-minute walk, and dying wipes your map and notes.
+- **Alive:** you die jumping into a strange whirlpool and wake by the campfire three seconds later. Your ship's chart already has a new thread linking that whirlpool to another island. You take off to try something bolder.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- صمّمت **Dredge** دورة النهار والليل كصمام إيقاع بيد اللاعب بالكامل: يمكنك البقاء قرب المرفأ والنوم كل مساء في لعبة صيد دافئة، لكن الأسماك الليلية وبعض الآثار النادرة تجبرك طوعاً على خرق عهدك بالأمان ومواجهة الضباب والهلوسة، كما تشرح مقالة [Trawling in the Deep](https://www.gamedeveloper.com/design/trawling-in-the-deep-how-black-salt-games-made-spooky-fishing-rpg-i-dredge-i-) ودراسة [Crafting Dredge: Cozy Atmospheric Horror](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror).
+### 4. In real games
+*Outer Wilds* has a 22-minute cycle that ends when the sun explodes (`Supernova`). Falling into the black hole in Brittle Hollow or being buried in sand starts as a failure and becomes a deliberate way to explore. A quiet, sad piece of music begins a minute and a half before the explosion. The [Outer Wilds GDC Talk](https://www.youtube.com/watch?v=QaGu9tGCNbI) explains the idea: failure is progress, and dying in a cave that fills with sand teaches you how the cave works, so you can later go deeper safely. The talk [4D Level Design of Outer Wilds](https://gdconf.com/article/see-the-4d-level-design-of-outer-wilds-deconstructed-at-gdc-2020/) was announced as covering how to pace a story in a world that changes over time.
 
-### 5. تطبيقها في الإنتاج
-في Godot، قسّم `WorldEnvironment` و`AudioBus` إلى حالتَين قابلتَين للمزج (`DayProfile` و`NightProfile`) يُحرّكهما معامل واحد `night_factor: float` من `0.0` إلى `1.0`. اجعل مناطق الملاذ الآمن (`SafeZone Area3D`) تُخفض التوتر وتُطفئ مؤثرات التشويه وتمنح خيار «النوم حتى الفجر» بضغطة زر واحدة لتظل السيطرة النفسية ملموسة في يد اللاعب.
+### 5. In production
+- In Godot, build a central `LoopClock` that sends `loop_time` to every timed object (`TimelineDrivenNode`). Derive the world state (sand level, open passage, platform position) directly from time as `f(t)`.
+- Keep `PersistentKnowledgeSave` fully separate from `LoopSceneState`.
+- From day one, add a wait or nap option at the start point that speeds time to the minute the player needs.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أمكن إنهاء القصة كلها في النهار دون أي حاجة للمغامرة ليلاً، سيظل اللاعب الحذر في المنطقة الآمنة طوال اللعبة ويفوته جوهر الإثارة النفسية؛ وعلى العكس، إذا لم يحمِ الميناء اللاعب فعلاً (هجمات تخترق المنطقة الآمنة مبكراً)، تنكسر قاعدة الأمان ويموت التباين.
+### 6. Limits
+If a puzzle needs a full 15-minute wait with no way to speed time up, and a mistake in the last second means waiting again from zero, curiosity turns into a chore and the player quits.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يملك اللاعب حرية اختيار متى يعود للأمان ومتى يمدّد بقاءه في الخطر مقابل سرّ أو مكافأة واضحة؟
-> **شرط الرفض:** إذا كان الجو مظلماً وموتّراً بنسبة 100% بلا ملاذ دافئ يُغري بالعودة إليه، أو إذا لم يكن هناك سبب حقيقي للمخاطرة في الظلام، فالصمام ميت.
+### 7. Taste test
+> **Ask:** After dying at the end of a cycle, does the player want to try a bold new theory within a minute, or do they dread the walk back?
+>
+> **Reject if:** getting back to the point of exploration takes more than two minutes of repeated steps or unskippable scenes.
 
----
+## 13. Take away the hero's power
 
-## 12. التكرار الزمني كمساحة تجريب فضولي بلا عقاب (Punishment-Free Time Loop Experimentation)
+**Use when:** you are deciding what the hero can do in an oppressive world or a suffocating psychological thriller.
 
-### 1. الجوهر البشري
-الموت في الألعاب التقليدية إهانة صغيرة: شاشة حمراء، فقدان تقدّم، وإعادة مملّة للمشهد نفسه. لكن حين تدمج الموت داخل «حلقة زمنية قصيرة ومحدّدة» حيث يبقى عقلك—وسجل اكتشافاتك—سليماً بالكامل بعد كل نهاية، يتحوّل الفشل فجأة إلى أداة بحث علمي مبهجة. لم يعد اللاعب يخشى القفز في ثقب أسود أو فتح باب مريب ليرى ما سيحدث؛ بل يضحك بفضول وهو ينفجر مع الشمس لأن الدقائق العشرين المقبلة ستكون تجربته الجديدة لفرضية أذكى.
+### 1. Human core
+Give the hero of a psychological mystery a rifle, a double jump or superhuman stealth, and the world becomes a hunting ground where the player has the upper hand. A hero who can only stumble along, hide behind a crate and hammer the button of a slow elevator makes the place feel huge and hostile.
 
-### 2. التنفيذ العملي
-- حدّد طول الحلقة الزمنية بين **12 إلى 22 دقيقة** كحد أقصى؛ أقصر من 8 دقائق يخنق الاستكشاف، وأطول من 30 دقيقة يجعل انتظار الأحداث الزمنية مملاً.
-- احرص على ألا يتجاوز زمن «العودة إلى نقطة الفعل» بعد الاستيقاظ **60 إلى 90 ثانية** عبر اختصارات مكانية أو قدرة «التأمّل/التسريع» لتخطي الانتظار.
-- احتفظ بكل ما اكتشفه اللاعب في **سجل معرفي دائم** ينجو من إعادة الضبط، حتى لا يُعاد كتابة أو مسح أي معلومة مهما مات اللاعب.
-- اجعل **نهاية الحلقة حدثاً حسّياً لا يُنسى** (موسيقى تتصاعد تدريجياً قبل النهاية بـ 90 ثانية، تغيّر السماء) كي يشمّ اللاعب قرب الختام فيسارع لإنهاء فرضيته الأخيرة بشغف.
+### 2. In practice
+- Limit the core actions to 3 or 4 modest human ones: walk or jog, a short jump, grab or push, one ordinary tool. Cut any ability that gives combat superiority.
+- Keep the hero small against the architecture. In wide shots the character fills 12 to 18% of the frame height.
+- Give weakness an honest physical weight: a slight stumble on landing from a height, audible panting after 6 seconds of running, slow dragging of a heavy crate.
+- Let obstacles fall to wit, timing and environment (using shadows, opening a valve, drawing attention away), never to breaking the threat by force.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حلقة زمنية تجبرك على تكرار حوارات تمهيدية غير قابلة للتخطي ومشي بطيء لمدة 5 دقائق في كل دورة، وتُفقدك خريطتك أو ملاحظاتك لتعاقبك على الموت.
-- **حيّ ✅ (ذائقة بشرية):** تموت لأنك حاولت القفز داخل دوامة غامضة فتستيقظ بجانب نار المخيم خلال ثلاث ثوانٍ، ومخطّط سفينتك قد أضاف فوراً خيطاً جديداً يربط تلك الدوامة بجزيرة أخرى، فتقلع متحمساً لتجربة فكرة جريئة جديدة فوراً.
+### 3. Dead vs alive
+- **Dead:** a thriller opens with choking dread aboard a spaceship. In the second hour it hands you a laser pistol, health upgrades and armor to kill the mutants, and becomes an average shooter.
+- **Alive:** a thin boy in a red shirt has no weapon. Against the dogs and the guards he can clear a fence by the last millimeter, or hold his breath behind a concrete wall while searchlights pass over his head.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- حوّلت **Outer Wilds** دورة الـ 22 دقيقة التي تنتهي بانفجار الشمس (Supernova) إلى أعظم ملعب تجريب بلا عقاب: يبدأ السقوط في الثقب الأسود في Brittle Hollow أو الغرق في الرمل كفشل، ثم يصبح وسيلة استكشاف متعمّدة، وتبدأ مقطوعة موسيقية حزينة هادئة قبل الانفجار بدقيقة ونصف لتعلن نهاية الجولة بكرامة ودهشة. وتشرح [Outer Wilds GDC Talk](https://www.youtube.com/watch?v=QaGu9tGCNbI) فكرتها: الفشل تقدّم، فموتك في كهف تملؤه الرمال يعلّمك كيف يعمل الكهف، فتتوغّل فيه لاحقاً بأمان. وقد أُعلن أن محاضرة [4D Level Design of Outer Wilds](https://gdconf.com/article/see-the-4d-level-design-of-outer-wilds-deconstructed-at-gdc-2020/) تتناول ضبط إيقاع السرد في عالم يتغيّر مع الزمن.
+### 4. In real games
+- In *Inside*, the hero is a weak child whom any guard, dog or shock wave kills at a touch, and that helplessness makes the factory's totalitarian dread suffocating without dialogue. The [GDC Narrative Review on Playdead's INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf) tracks how the balance flips at the end, from a child who hides and runs to a mass that breaks through walls and tramples the engineers.
+- In *Mouthwashing*, the crew trapped in the wreck of the `Tulpar` has no superhero. You work with ordinary ship objects such as a heavy emergency axe and bottles of mouthwash with no nutritional value. In the [MinnMax interview](https://www.youtube.com/watch?v=bSK8kWoAlD0), Johanna Kasurinen describes the first idea as someone trying to hold things together on a dying ship while nothing works.
 
-### 5. تطبيقها في الإنتاج
-في Godot، صمّم `LoopClock` مركزياً يُرسل `loop_time` لكل كائن زمني (`TimelineDrivenNode`)، بحيث تُشتق حالة العالم (موقع الرمل، فتح الممر، تحرّك المنصّة) كدالة مباشرة من الوقت `f(t)`، وافصل `PersistentKnowledgeSave` تماماً عن `LoopSceneState`. وأضف من اليوم الأول خيار «الانتظار/الغفوة» عند نقطة البداية لتسريع الوقت نحو الدقيقة المطلوبة دون ملل.
+### 5. In production
+In Godot, resist the skill tree and the weapon shop. Spend those hours on responsive `CharacterBody` animation: the head turns toward danger, a hand goes to the wall when it is close, the run trembles. Body language sells fragility. Disabled buttons do not.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تطلّب لغز معين الانتظار 15 دقيقة كاملة دون وجود طريقة لتسريع الزمن، وإذا أخطأ اللاعب في الثانية الأخيرة اضطر لإعادة الانتظار من الصفر، فالتكرار يتحوّل من متعة علمية إلى عذاب روتيني يدفع اللاعب لإغلاق اللعبة فوراً.
+### 6. Limits
+Do not let fragility become frustrating movement. Running that feels like wading through mud across empty space, or one-touch death that sends the player 5 minutes back, reads as annoyance. Autosave every 15 to 30 seconds ahead of danger keeps it fair.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد موت اللاعب في نهاية الدورة، هل يميل فوراً لتجربة فرضية جريئة جديدة خلال دقيقة واحدة، أم يشعر بالضيق من تكرار المشي والروتين السابق؟
-> **شرط الرفض:** إذا استغرق العودة إلى لحظة الاستكشاف أكثر من دقيقتين من الخطوات المكرّرة أو المشاهد غير القابلة للتخطي، فالحلقة ميتة.
+### 7. Taste test
+> **Ask:** Does the player have to survive by cunning, hiding and using the environment because they are physically weaker than the threat?
+>
+> **Reject if:** the player can face the main danger head-on and destroy it with a weapon or a power upgrade. That is an action game.
 
----
+## 14. Split the player's hands to show dissociation
 
-## 13. تقييد قدرات البطل لتغليب الهشاشة على فانتازيا القوة (Constraint Over Power Fantasy)
+**Use when:** you want the player's two hands to act out daydreaming and escape from routine.
 
-### 1. الجوهر البشري
-في اللحظة التي تمنح فيها بطل لعبة الغموض النفسي بندقية أو قفزة مزدوجة أو قدرة تخفّي خارقة، يتبخّر الخوف الوجودي ويتحوّل العالم إلى حلبة صيد يملك فيها اللاعب اليد العليا. الهشاشة ليست نقصاً في التصميم، بل هي العدسة التي تجعل العالم يبدو هائلاً وقاسياً وموثّقاً. حين لا يملك بطلك سوى الجري المتعثر، والاختباء خلف صندوق، والضغط المذعور على زر مصعد يتباطأ في الإغلاق، يشعر اللاعب بجلده الحقيقي بثقل النظام الذي يطارده أو العزلة التي تحاصره.
+### 1. Human core
+Dissociation is hard to show in any medium: the body runs like a machine in a suffocating job while the mind slips into a fantasy. A game can give each half to a different hand. In the first minute the player feels clumsy. By the third they notice their right hand still doing the dull work unwatched, and see that they have drifted off as the character has.
 
-### 2. التنفيذ العملي
-- حدّد أفعال اللاعب الأساسية في **3 إلى 4 أفعال إنسانية متواضعة فقط** (مشي/جري بطيء، قفز قصير، إمساك/دفع، استخدام أداة عادية واحدة)، واحذف أي قدرة تمنحه تفوقاً قتالياً.
-- اضبط **نسبة حجم البطل إلى الفضاء** بحيث يبدو صغيراً وسط المعمار (تُشكّل قامة الشخصية 12–18% فقط من ارتفاع الكادر في اللقطات الواسعة).
-- أضف **وزناً جسدياً صادقاً للضعف**: تعثّر خفيف عند الهبوط من ارتفاع، لهث صوتي بعد جري 6 ثوانٍ، وبطء في سحب صندوق ثقيل ليشعر اللاعب أن الجسد محدود فعلاً.
-- اجعل التغلّب على العقبات يتمّ دائماً عبر **الذكاء والتوقيت والبيئة** (استخدام الظلال، فتح صمام، صرف انتباه) لا عبر تحطيم التهديد بالقوة.
+### 2. In practice
+- Give the first hand a safe, linear, repeated routine: a grab, cut, throw motion on a steady beat every 1.5 seconds, learned within 30 seconds.
+- Bring the fantasy into the second hand gradually. It starts at 15% of the screen, grows each minute to 40% and then 80%, and finally covers the drab reality.
+- Keep the fantasy path linear and free of lethal obstacles, so the player cannot get lost or stuck while the other hand is busy.
+- Tie the fantasy's progress to the routine. Each batch of work opens a door or a bridge in the other hand. At the climax, both hands join in the final, devastating action.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة إثارة نفسية تبدأ برعب خانق داخل سفينة فضائية، ثم في الساعة الثانية تمنح البطل مسدس ليزر وترقيات صحة ودروعاً لقتل المسوخ، فينهار كل توتر نفسي وتصبح لعبة تصويب متوسطة.
-- **حيّ ✅ (ذائقة بشرية):** صبي نحيل بقميص أحمر لا يملك أي سلاح؛ كل ما بيده أمام الكلاب الشرسة أو الحراس هو القفز فوق سياج بالملّيمتر الأخير أو حبس أنفاسه خلف جدار أسمنتي بينما تمرّ الكشافات فوق رأسه.
+### 3. Dead vs alive
+- **Dead:** a worker complains at length about his boring job, then a cutscene drops him into a colorful dream that plays as an ordinary platformer with no physical link to the job.
+- **Alive:** your right hand grabs salmon, beheads them on the guillotine and throws them on the belt. It keeps cutting while your left hand moves a tiny hero through a colored maze. The maze swallows the factory, and you walk him to his coronation and lower his head under the crown, which is the guillotine.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تجسّد **Inside** هذه الذائقة بنقاء شبه مطلق: البطل طفل ضعيف يقتله أي حارس أو كلب أو موجة صدمة بلمسة واحدة، وهذا العجز الجسدي المقصود هو ما يجعل الرهبة الشمولية في المصنع خانقة دون كلمة حوار. وترصد ورقة [GDC Narrative Review on Playdead's INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf) كيف تنقلب المعادلة في الختام: من طفل يتخفّى ويهرب إلى كتلة تخترق الجدران وتدوس المهندسين.
-- في **Mouthwashing**، لا يمتلك الطاقم المحاصر في حطام سفينة `Tulpar` أي بطل خارق ولا حلّاً قتالياً؛ أدواتك هي مفكّ براغي، وفأس طوارئ ثقيل، وزجاجات غسول فم بلا قيمة غذائية. وتصف Johanna Kasurinen في [مقابلة MinnMax](https://www.youtube.com/watch?v=bSK8kWoAlD0) فكرتها الأولى: شخص يحاول لملمة الأمور على سفينة محتضرة ولا شيء ينجح.
+### 4. In real games
+Lewis's fish cannery in *What Remains of Edith Finch* is the clearest case. The right hand or mouse cuts salmon and pushes it onto the belt. The left hand or WASD steers his fantasy as it grows from a 2D maze to a full 3D kingdom. [Why I Loved Edith Finch](https://www.gamedeveloper.com/design/why-i-loved-quot-edith-finch-quot-) places it near the game's peak. For the control philosophy, see Evan Rogers's talk [Foolproofing the Controls for What Remains of Edith Finch](https://gdcvault.com/play/1025449/Foolproofing-the-Controls-for-What).
 
-### 5. تطبيقها في الإنتاج
-في Godot، قاوم إغراء إضافة شجرة مهارات أو متجر أسلحة؛ استثمر تلك الساعات في **دقة الأنيميشن التفاعلي لـ `CharacterBody`** (التفات الرأس نحو مصدر الخطر، وضع اليد على الجدار عند الاقتراب، ارتعاش الجري) لأن الهشاشة الملموسة تُباع عبر لغة الجسد الصادقة لا عبر تعطيل الأزرار.
+### 5. In production
+- In Godot, split the screen between a `SubViewport` for the fantasy and the `MainViewport` for reality. Drive the size of the `SubViewport` with `dissociation_ratio`, growing from `0.15` to `1.0` with each step of progress.
+- Have the `InputHandler` separate `left_axes` from `right_axes` (or `WASD` from `Mouse`) cleanly.
+- Provide a comfortable keyboard and mouse layout that does not need a third hand.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الهشاشة يجب ألا تتحول إلى «إحباط حركي»: إذا كان الجري بطيئاً جداً كالسير في الوحل أثناء مساحات فارغة، أو إذا كان الموت بلمسة واحدة يعيدك 5 دقائق للخلف، سيشعر اللاعب بالعجز المزعج لا بالضعف الدرامي. قِصر نقاط الحفظ التلقائي (كل 15–30 ثانية قبل الخطر) هو ما يجعل الهشاشة ممتعة وعادلة.
+### 6. Limits
+This is a concentrated dose and cannot carry a 6-hour game. After 6 to 8 minutes it becomes real strain. It also fails if the player is punished harshly when the routine hand stops for two seconds. Let the routine wait or slow down, with no fail screen.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يضطر اللاعب للنجاة عبر الدهاء والاختباء واستغلال البيئة لأنه أضعف جسدياً من التهديد المحيط به؟
-> **شرط الرفض:** إذا كان بإمكان اللاعب مواجهة الخطر الرئيسي وجهاً لوجه وتدميره بأداة قتالية أو ترقية قوة، فالهشاشة ميتة وتصنّف اللعبة كأكشن لا إثارة نفسية.
+### 7. Taste test
+> **Ask:** By the middle of the scene, is one of the player's hands working by itself while their eyes and mind are on the other path?
+>
+> **Reject if:** the player has to stop one path completely to run the other, or loses for falling out of sync.
 
----
+## 15. Build a daily routine before you break it
 
-## 14. تقسيم الانتباه بمدخلين متزامنين لمحاكاة الانفصال العقلي (Dual-Input Split Attention as Dissociation)
+**Use when:** you are establishing the warmth of everyday life before danger seeps into a familiar place.
 
-### 1. الجوهر البشري
-من أصعب الحالات الإنسانية نقلاً في أي وسط فني هو «الانفصال العقلي» (Dissociation)—حين يعمل جسدك كآلة ميتة في وظيفة خانقة بينما يهرب عقلك بالكامل إلى عالم خيالي يبتلعك ببطء. الألعاب وحدها قادرة على فعل ما تعجز عنه السينما والأدب هنا: أن تفصل نصفي دماغ اللاعب حرفياً بين يده اليمنى ويده اليسرى. في الدقيقة الأولى تشعر بالتشويش والارتباك، وفي الدقيقة الثالثة تتفاجأ أن يدك اليمنى ما زالت تؤدّي العمل الممل تلقائياً دون أن تنظر إليها، لتدرك برعشة باردة أنك قد «انفصلت» تماماً مثل الشخصية.
+### 1. Human core
+A monster that attacks a town of strangers is a rubber puppet in a haunted house. It hurts when something creeps into the street you walk every morning, where you greet the sarcastic shopkeeper and play a bad song with your friends. Once the player is attached to that rhythm, any small fault feels like an attack on something of theirs.
 
-### 2. التنفيذ العملي
-- خصّص **اليد الأولى لروتين متكرر خطي وآمن** (حركة سحب-قطع-رمي بإيقاع ثابت كل 1.5 ثانية) بحيث تلتقطها الذاكرة العضلية خلال 30 ثانية.
-- أدخل **المسار التخيلي في اليد الثانية تدريجياً**: يبدأ كمساحة صغيرة (15% من الشاشة)، ثم يتسع مع كل دقيقة إلى 40% ثم 80% حتى يغطي الواقع الكئيب بالكامل.
-- صمّم المسار التخيلي بحيث يكون **خطيّ الملاحة وبلا عقبات قاتلة**، حتى لا يضيع اللاعب أو يعلق بينما يده الأخرى مشغولة بالإيقاع الآلي.
-- اربط **تقدّم الخيال بإيقاع الروتين**: كل دفعة عمل آلي تفتح باباً أو جسرَ خيال في اليد الأخرى، ثم في الذروة اجعل اليدين تتوحّدان في الفعل الختامي المفجع.
+### 2. In practice
+- Build a daily cycle of 3 short stops that takes 6 to 10 minutes in total: wake up and check the house, pass through a small fixed neighborhood whose details change daily, then pick a companion or activity for the evening.
+- Make the daily changes small and real: a shop sign gone, a neighbor in a new spot, a new song to practice, a joke that runs over three days.
+- Include calm minigames (playing a tune, taking a photo, throwing a stone, climbing a roof for the sunset), none longer than 90 seconds.
+- Erode the routine itself when danger arrives. On day four, the person you met at the same corner each morning is absent, and no text points it out.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حوار طويل يشكو فيه العامل من ملل وظيفته ثم ينتقل بقطع سينمائي (Cutscene) إلى حلم ملون يلعب فيه بلاتفورمر عادياً بلا أي رابط حسي بالواقع.
-- **حيّ ✅ (ذائقة بشرية):** تمسك بيدك اليمنى أسماك السلمون وتقطع رؤوسها على المقصلة وترميها على السير، وبينما تستمر يدك اليمنى بالقطع آلياً تتحرّك يدك اليسرى ببطل صغير داخل متاهة ملونة تتوسّع حتى تبتلع المصنع وتقودك بنفسك إلى وضع رأسك تحت التاج—وهو المقصلة نفسها.
+### 3. Dead vs alive
+- **Dead:** a scream and a body in minute two, in a town whose people you never saw alive. A character says, "This used to be such a warm little town."
+- **Alive:** for two days you go downstairs to say good morning to your mother, hop along the power lines to chat with the old man on the roof, and pick your anxious friend or your reckless one for evening mischief. When a shadow appears in the woods on the fourth night, you are afraid for those particular friends.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يُعدّ مقطع مصنع السمك لقصة **لويس** في **What Remains of Edith Finch** الذروة المطلقة لهذه الذائقة: اليد اليمنى/الفأرة تقطع السلمون وتدفعه على السير، واليد اليسرى/WASD تقود خيال لويس المتوسّع من متاهة ثنائية الأبعاد إلى مملكة ثلاثية الأبعاد كاملة، ويعدّه مقال [Why I Loved Edith Finch](https://www.gamedeveloper.com/design/why-i-loved-quot-edith-finch-quot-) قريباً من ذروة اللعبة؛ وعن فلسفة التحكّم فيها راجع محاضرة Evan Rogers: [Foolproofing the Controls for What Remains of Edith Finch](https://gdcvault.com/play/1025449/Foolproofing-the-Controls-for-What).
+### 4. In real games
+- *Night in the Woods* does this in `Possum Springs`. Walking the same autumn streets, playing with the band, and choosing Gregg or Bea for the evening make the economic strain and the surreal mystery under the town both painful and familiar, as documented in [Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods) and [GDC18: The Design of Night in the Woods](https://80.lv/articles/gdc18-the-design-of-night-in-the-woods).
+- *Firewatch* builds closeness through the morning radio check-in with Delilah, the lookout tower and the sunny valley, before signs of eavesdropping spoil the calm. [Realism in Games: What makes Firewatch feel personal](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) describes this mix of quiet daily routine and a conspiracy tracking Henry and Delilah.
 
-### 5. تطبيقها في الإنتاج
-في Godot، قسّم الشاشة بين `SubViewport` للخيال و`MainViewport` للواقع، واربط حجم الـ `SubViewport` بمتغيّر `dissociation_ratio` ينمو من `0.15` إلى `1.0` مع كل خطوة تقدّم. اجعل مستمع المدخلات (`InputHandler`) يفصل `left_axes` عن `right_axes` (أو `WASD` عن `Mouse`) بوضوح، وتأكّد من وجود وضع بديل مريح للوحة المفاتيح والفأرة لا يطلب يداً ثالثة.
+### 5. In production
+Reuse one small map across the days (`DayIndex = 1..7`) instead of building seven. Change only the character schedule (`ScheduleResource`), the lighting, and two environment states a day. This saves about 60% of the production budget, and makes a small change on day five jump out.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-هذه الميكانيكية جرعة مركّزة لا تصلح لتكون حلقة لعب كاملة لمدة 6 ساعات؛ بعد 6–8 دقائق يتحوّل السحر إلى إجهاد عصبي حقيقي. كذلك تفشل تماماً إذا عاقبت اللاعب بقسوة عند توقّف يده الروتينية لثانيتين؛ يجب أن ينتظر الروتين صابراً أو يتباطأ فقط دون شاشة خسارة.
+### 6. Limits
+If the routine takes more than 25% of the game with no seed of mystery or hidden tension, or the same dialogue repeats without development, the player feels locked in a routine simulator.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل وصل اللاعب في منتصف المشهد إلى لحظة يعمل فيها أحد نصفي يديه تلقائياً دون وعي بينما ينغمس بصره وذهنه في المسار الآخر؟
-> **شرط الرفض:** إذا اضطر اللاعب للتوقف الكامل في أحد المسارين لتشغيل الآخر، أو عاقبه النظام بالخسارة لتعثر التزامن، فالانفصال لم يتحقق.
+### 7. Taste test
+> **Ask:** If a familiar object or side character vanished on day four with no text, would the player notice at once and feel uneasy?
+>
+> **Reject if:** the world changes at random, with no familiar place and no living routine to get attached to before the shock.
 
----
+## 16. Keep the player moving while people talk
 
-## 15. الطقوس اليومية الصغيرة لبناء الألفة قبل الصدمة (Grounding Daily Routine Micro-Loops)
+**Use when:** you are combining dialogue with exploration and do not want to take control away.
 
-### 1. الجوهر البشري
-الوحش الذي يقتحم مدينة لا تعرف سكانها مجرد دمية مطاطية في بيت أشباح؛ لكن الشيء الغامض الذي يتسلّل إلى الشارع الذي تمشي فيه كل صباح لتلقي التحية على البائع الساخر، وتجري فوق أسلاك الكهرباء، وتعزف أغنية سيئة مع أصدقائك—هذا يمزّق قلبك فعلاً. الطقوس اليومية الصغيرة ليست «وقتاً ضائعاً قبل القصة»، بل هي عملية حقن الدفء والحياة في شرايين المكان. حين يحب اللاعب هذا الروتين ويتعلّق بإيقاعه البشري العادي، يصبح أي خلل صغير لاحقاً اعتداءً شخصياً على عالمه.
+### 1. Human core
+Two people on a walk rarely stop, stare at each other like statues, trade information and set off again. Freezing the player whenever someone speaks tells them that play has stopped and listening has started. If they can keep climbing, opening doors and reading maps, and can answer, interrupt or ignore the talk on the move, the story happens inside the play.
 
-### 2. التنفيذ العملي
-- ابنِ **دورة يومية مألوفة من 3 محطات قصيرة** تستغرق معاً 6 إلى 10 دقائق فقط: الاستيقاظ/تفحّص البيت، المرور على حيّ صغير ثابت بتفاصيل تتغيّر يومياً، واختيار «رفيق أو نشاط مسائي» يغلق اليوم.
-- اجعل **التغييرات اليومية دقيقة وحقيقية**: لافتة متجر أُغلقت، جار يغيّر مكانه، أغنية جديدة تتدرّب عليها، ومزحة ممتدة عبر ثلاثة أيام.
-- أدمج **ألعاباً مصغّرة خفيفة بلا توتر** (عزف لحن، التقاط صورة، رمي حجر، تسلق سطح لمراقبة الغروب) لا تتجاوز الواحدة منها 90 ثانية لتكون مرساة الذاكرة العاطفية.
-- ابدأ **تآكل الطقس نفسه** عند دخول الخطر: في اليوم الرابع، تغيب الشخصية التي اعتدت رؤيتها كل صباح عند الزاوية نفسها، دون أن يصرخ أي نص ليخبرك بذلك.
+### 2. In practice
+- Do not lock movement (`lock_player_input`) in 90% of conversations. Keep reply buttons (`1/2/3` or the face buttons) separate from the movement stick and camera.
+- Give each choice a natural window of 4 to 7 seconds that fades if the player says nothing. Write a reaction to silence or distraction.
+- Add a contextual resume. If the player walks off or touches an object mid-talk, the character interrupts themselves ("Hang on, what did you find?") and returns to it later ("Anyway, I was telling you...").
+- Keep lines spoken while walking to 8 to 16 words, so the player can follow them without hitting a wall.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تبدأ اللعبة مباشرة بصرخة وجثة في الدقيقة الثانية داخل بلدة لم ترَ أهلها أحياء ولا تعرف طعم حياتهم، فتسمع أن «هذه البلدة كانت دافئة» دون أن تشعر بها ثانية واحدة.
-- **حيّ ✅ (ذائقة بشرية):** تقضي اليومين الأولين تنزل الدرج لتحية أمك، وتقفز فوق أسلاك الكهرباء للثرثرة مع العجوز على السطح، وتختار بين مرافقة صديقتك المتوترة أو صديقك المتهوّر في مشاغبة مسائية؛ وحين يظهر الظل المجهول في الغابة في الليلة الرابعة تشعر برعب حقيقي على هؤلاء الأصدقاء بالذات.
+### 3. Dead vs alive
+- **Dead:** click a companion or cross an invisible line, and the camera pushes in, your feet freeze and a black box opens with 4 long paragraphs. Then control snaps back.
+- **Alive:** you cross the island's dark hills with two friends. Three light bubbles appear over your head as you climb a ladder. You can cut into your friend's joke while jumping a gap in the rock, or ignore him to check a strange signal. He is mildly annoyed, and your feet never stop.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- أثبتت **Night in the Woods** قوة الطقوس اليومية في `Possum Springs`: المشي اليومي في نفس الشوارع الخريفية، العزف المصغّر مع الفرقة، واختيار الصديق الذي ستقضي معه المساء (Gregg أو Bea) هي التي جعلت التوتر الاقتصادي واللغز السريالي تحت المدينة موجعاً ومألوفاً في آنٍ واحد، كما توثّق مقالة [Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods) وتغطية [GDC18: The Design of Night in the Woods](https://80.lv/articles/gdc18-the-design-of-night-in-the-woods).
-- أسّست **Firewatch** ألفة يومية حميمة عبر طقس الإبلاغ الصباحي باللاسلكي مع ديليلا وتفحّص برج المراقبة وإطلالة الوادي المشمسة، قبل أن تبدأ علامات التلصّص بتلويث هذا الهدوء. ويصف [Realism in Games: What makes Firewatch feel personal](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) هذا المزيج من روتين يومي هادئ وتهديد مؤامرة تتعقّب هنري وديليلا.
+### 4. In real games
+- *Oxenfree* broke up the stiff dialogue tree with bubbles that float over Alex's head during free movement, exploration and radio tuning. Lines are built with a tail that allows smooth interruption, and silence counts as a full choice, as documented in [How Oxenfree's narrative unfolds like a free-flowing conversation](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation) and [The joy of Oxenfree's natural dialogue system](https://www.rockpapershotgun.com/the-joy-of-oxenfrees-natural-dialogue-system).
+- In *Firewatch* you walk and climb while talking on the radio. The [Firewatch GDC Talk](https://www.youtube.com/watch?v=wj-2vbiyHnI) shows the teenagers scene: they keep talking while you think about a reply, throw their things in the lake, or walk away.
 
-### 5. تطبيقها في الإنتاج
-أعد استخدام **الخريطة الصغيرة نفسها** عبر أيام متعددة (`DayIndex = 1..7`) بدلاً من بناء سبع خرائط منفصلة؛ غيّر فقط جدول مواقع الشخصيات (`ScheduleResource`) والإضاءة وحالتين بيئيتين يومياً. هذا يوفر 60% من ميزانية الإنتاج، وفي الوقت نفسه يصنع الألفة المكانية التي تجعل أي تغيير صغير في اليوم الخامس يصرخ في عين اللاعب فوراً.
+### 5. In production
+- In Godot, do not run dialogue under `SceneTree.paused = true`. Build a separate `DialogueRunner` that works in parallel with `PlayerController`.
+- Give each choice a soft `Timer` and an `InterruptionTag` that says whether it cuts in at once or waits for the last 0.8 seconds of the current line.
+- Store interrupted conversations in a small stack (`DeferredTopics`), and let characters pick them up after 5 seconds of quiet.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا طالت الطقوس اليومية أكثر من 25% من زمن اللعبة دون زرع أي بذرة غموض أو توتّر خفي تحت السطح، أو إذا كرّرت الحوارات نفسها بلا تطوّر ملحوظ، يملّ اللاعب العام ويشعر أنه محبوس في «محاكي روتين» بلا قصة تتقدّم.
+### 6. Limits
+A conversation full of decisive secrets loses half its content if the player is solving a hard puzzle or escaping at the same time. Use this during travel and light exploration, and thin out the obstacles during the key emotional lines.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو اختفى عنصر مألوف أو شخصية جانبية من موقعها المعتاد في اليوم الرابع دون أي إعلان نصي، هل سيلاحظ اللاعب غيابها فوراً ويشعر بوخزة قلق؟
-> **شرط الرفض:** إذا كان العالم يتبدّل عشوائياً بلا مكان مألوف ولا روتين حيّ يتعلّق به اللاعب قبل الصدمة، فالألفة ميتة.
+### 7. Taste test
+> **Ask:** In 90% of conversations, can the player walk, look around, use the environment and pick a reply (or stay silent) without losing the stick?
+>
+> **Reject if:** the player freezes in every ordinary conversation, or characters stand like dolls waiting for a press of `Next`.
 
----
+## 17. Make the player's own hand do harm
 
-## 16. استمرار الحركة والتفاعل أثناء الحوار بلا تجميد للّعب (Walk-and-Talk Continuous Agency)
+**Use when:** you want the player to be a physical partner in a cruel act by pressing the button themselves.
 
-### 1. الجوهر البشري
-في الحياة الحقيقية، نادراً ما يتوقّف شخصان عن المشي ويحدّقان في عيني بعضهما كالتمثالين لتبادل المعلومات ثم يستأنفان السير. التجميد المفاجئ لحركة اللاعب في كل مرة تتحدث فيها شخصية يُرسل رسالة خفية للعقل: «توقّف عن اللعب الآن، حان وقت الاستماع». أما حين يواصل اللاعب التسلّق وفتح الأبواب وفحص الخرائط بينما تنساب المحادثة فوق رأسه أو عبر اللاسلكي، ويمتلك حرية الرد أو المقاطعة أو التجاهل وهو يتحرّك، يذوب الحد الفاصل بين السرد واللعب تماماً.
+### 1. Human core
+A cutscene of someone doing something terrible leaves the viewer innocent. It is different when the game stops, puts the knife, the pliers or the pill bottle in the player's hand, and waits in silence for them to move the mouse and hurt a helpless body, or pull their own tooth. They may know the story forces it. The finger that pressed was still theirs.
 
-### 2. التنفيذ العملي
-- امنع **قفل حركة اللاعب (`lock_player_input`)** في 90% من حوارات اللعبة؛ اجعل أزرار اختيار الردود (`1/2/3` أو أزرار الوجه في يد التحكّم) منفصلة تماماً عن عصا الحركة والكاميرا.
-- امنح كل خيار حواري **نافذة زمنية طبيعية (4 إلى 7 ثوانٍ)** تتلاشى بسلاسة إذا اختار اللاعب عدم الرد، مع ردّ فعل مكتوب للصمت أو للتشتّت.
-- أضف **آلية «استئناف السياق» (Contextual Resume)**: إذا ابتعد اللاعب أو تفاعل مع غرض جانبي في منتصف الحديث، تقاطع الشخصية نفسها طبيعياً («ثانية، ماذا وجدت هناك؟») ثم تعود لاحقاً للموضوع («على فكرة، كنت أقول لك...»).
-- اضبط طول الجمل المنطوقة أثناء المشي بـ **8 إلى 16 كلمة للسطر الواحد** كي يقرأها أو يسمعها اللاعب دون أن يصطدم بالحائط أو يفقد تركيزه المكاني.
+### 2. In practice
+- Make the cruel act a slow, gradual interaction: a continuous drag, a 2.5-second hold, or three clicks in sequence. A quick press passes without notice.
+- Leave a silent moment to hesitate. If the player stops, do not finish the act for them. Camera and sound wait.
+- Answer with something honest and painful (screen tremor, ragged breathing, an immediate change in the victim or the scales) and no cheap gore.
+- Save it for two or three pivotal moments in the whole game. Rarity gives it its moral weight.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** كلما ضغطت على رفيقك أو عبرت خطاً غير مرئي، تقترب الكاميرا وتجمّد قدميك وتفتح نافذة سوداء بها 4 فقرات طويلة حتى تنتهي ثم تُعيد لك التحكّم فجأة.
-- **حيّ ✅ (ذائقة بشرية):** تمشي فوق تلال الجزيرة المعتمة مع صديقيك، وتظهر ثلاث فقاعات خفيفة فوق رأسك أثناء صعودك السلم؛ يمكنك مقاطعة نكتة صديقك وأنت تقفز فوق شقّ صخري، أو تجاهله لتفحّص إشارة غريبة فيعلّق هو بانزعاج لطيف دون أن تتوقف قدماك ثانية واحدة.
+### 3. Dead vs alive
+- **Dead:** a passive cutscene shows the hero committing the betrayal while the player's hands rest, or a two-button prompt offers "Be cruel / Be kind."
+- **Alive:** you stand over the burned captain, who cannot speak. The game does not move on until you pick up the painkillers, force his mouth open and press to make him swallow, while his body shakes and he moans through it.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- كسرت **Oxenfree** جمود شجرات الحوار عبر فقاعات علوية تطفو فوق رأس أليكس أثناء الحركة الحرة والاستكشاف وضبط الراديو، مع تصميم «ذيل كلامي» يسمح بالمقاطعة السلسة ومعاملة الصمت كخيار كامل، كما يوثّق [How Oxenfree's narrative unfolds like a free-flowing conversation](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation) ومقال [The joy of Oxenfree's natural dialogue system](https://www.rockpapershotgun.com/the-joy-of-oxenfrees-natural-dialogue-system).
-- في **Firewatch** تمشي وتتسلّق وأنت تتحدّث عبر اللاسلكي. وفي [Firewatch GDC Talk](https://www.youtube.com/watch?v=wj-2vbiyHnI) مشهد المراهقين: يواصلون الكلام بينما تفكّر في ردّك، أو ترمي أغراضهم في البحيرة، أو تنسحب.
+### 4. In real games
+- *Mouthwashing* repeatedly makes the player complicit in the cruelty of its narrator, `Jimmy`, most of all when force-feeding painkillers to the mutilated captain `Curly` and cutting the horrific birthday "cake" near the end. In the [MinnMax interview](https://www.youtube.com/watch?v=bSK8kWoAlD0), Johanna Kasurinen says they ruled out multiple choices so the player would never think their words could change anything.
+- In *Inscryption*, Leshy lets you tip the scales when you are losing by pulling out a tooth with pliers or putting out your own eye with a knife. In the [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf), Daniel Mullins stresses showing the game state through objects in its world, with no interface.
+- *What Remains of Edith Finch* makes the player's own fingers pull the guillotine or lead a child to his death, in painfully intimate interactions that [Why I Loved Edith Finch](https://www.gamedeveloper.com/design/why-i-loved-quot-edith-finch-quot-) highlights.
 
-### 5. تطبيقها في الإنتاج
-في Godot، لا تضع الحوار داخل `SceneTree.paused = true`؛ ابنِ `DialogueRunner` مستقلاً يعمل بالتوازي مع `PlayerController`، ويربط كل خيار بـ `Timer` ناعم ومُعطى `InterruptionTag` يحدّد هل تقاطع الجملة فوراً أم تنتظر آخر 0.8 ثانية من السطر الجاري. وخزّن «المحادثات المقاطَعة» في مكدّس صغير (`DeferredTopics`) لتستأنفها الشخصيات تلقائياً بعد 5 ثوانٍ من الهدوء.
+### 5. In production
+Build a `DeliberateHoldAction` component in Godot whose progress never shows in the interface. The 3D hand's movement, camera shake and rising pitch carry it as `hold_progress` nears `1.0`. If the player lets go at `0.6`, the hand draws back trembling, so finishing means choosing twice.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت المحادثة مليئة بأسرار حاسمة ومعلومات دقيقة بينما تطلب من اللاعب في اللحظة نفسها حلّ لغز معقّد أو الهروب من خطر، سيتشتت دماغه ويفوّت نصف الكلام. استخدم Walk-and-Talk أثناء التنقّل والاستكشاف الخفيف، وخفّف كثافة العقبات الميكانيكية أثناء الجمل العاطفية الجوهرية.
+### 6. Limits
+Used for edgy shock with nothing revealed about the narrator or the theme, it makes the player disgusted with the developer. Never lecture them afterward ("You're a monster for pressing the button we made you press").
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب خلال 90% من المحادثات أن يمشي ويلتفت ويتفاعل مع البيئة ويختار رده (أو يصمت) دون أن تُسحب منه عصا التحكّم؟
-> **شرط الرفض:** إذا تجمّد اللاعب في مكانه في كل حوار عادي كأنه ينتظر انتهاء استمارة، أو عادت الشخصيات للوقوف صامتة كالدمى تنتظر ضغطة `Next`، فالإيقاع ميت.
+### 7. Taste test
+> **Ask:** Did the player's finger hesitate before the press, because the act makes them a physical partner in the tragedy?
+>
+> **Reject if:** the shocking act happens in a passive cutscene, or on a quick automatic press like opening a chest.
 
----
+## 18. Let the controls grow from one body to many
 
-## 17. التواطؤ الميكانيكي القسري لتعميق الشعور بالذنب (Forced Mechanical Complicity)
+**Use when:** you are escalating the control physics to carry a theme of absorption and lost individuality.
 
-### 1. الجوهر البشري
-مشاهدة شخصية ترتكب فعلاً بشعاً في مشهد سينمائي تمنحك راحة المتفرّج البريء: «يا إلهي، ما أفظع ما فعله!». لكن حين تُوقف اللعبة كل شيء وتضع السكين أو الكماشة أو علبة الدواء في يدك أنت، وتنتظر بصمتٍ بارد أن تسحب الفأرة أو تضغط الزر لتؤذي جسداً عاجزاً أو تقتلع سنّك بيدك—يذوب الدرع الأخلاقي فوراً. حتى لو كنت تعرف أنك مجبر لتكمل القصة، فإن العضلة التي ضغطت الزر هي عضلتك أنت. هذا التواطؤ الجسدي الصغير يولّد قشعريرة ذنب واشمئزاز حقيقية لا تستطيع السينما الاقتراب منها.
+### 1. Human core
+Writing about losing yourself in a crowd is easy. Here the player goes through it in the controls. They start as one weak, frightened person. Then a helmet makes empty bodies copy each step, slightly and eerily late. At last they dissolve into one huge mass of flesh that rolls through walls, and the shift from victim to blind force is something they feel as weight and momentum.
 
-### 2. التنفيذ العملي
-- حوّل الفعل القاسي إلى **تفاعل لمسي بطيء ومتدرّج** (سحب مستمر، ضغط مطوّل لمدة 2.5 ثانية، أو ثلاث نقرات متعاقبة) لا ضغطة سريعة عابرة يمرّ عليها اللاعب دون وعي.
-- وفّر **لحظة تردّد صامتة**: إذا توقّف اللاعب قبل التنفيذ، لا تُكمل اللعبة الفعل نيابةً عنه؛ اترك الكاميرا والصوت ينتظران قرار يده في صمت ثقيل.
-- اربط الفعل بـ **استجابة حسّية مؤلمة وصادقة** (ارتجاف الشاشة، صوت تنفّس متقطّع، تغيّر فوري في مظهر الضحية أو الميزان) دون الاستعراض الدموي الرخيص.
-- احتفظ بهذه الورقة لـ **لحظتين أو ثلاث لحظات محورية فقط** طوال اللعبة؛ قيمتها الأخلاقية تتضاعف بندرتها الشديدة.
+### 2. In practice
+- Plan 3 distinct physical stages over the length of the game:
+  1. The fragile individual (first act): one light body that sneaks and hides.
+  2. Control and dependence (second act): a tool ties your movement to 4 to 12 other bodies that follow with a delay of `0.15–0.35` seconds, and you need them to open heavy doors.
+  3. Dissolution and momentum (third act): mass and inertia flip completely. You are now the force that was hunting you, heavy and rolling, breaking the old barriers.
+- Set inertia and momentum clearly apart at each stage. The hand must feel the difference between a 35 kg body and a mass of several tons at once.
+- Use the follower bodies as living puzzle tools (throwing the hero upward, weighting a platform, forming a human ladder), so using people this way feels morally strange.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مشهد سينمائي سلبي يُظهر البطل يرتكب خيانة أو جريمة بينما يضع اللاعب يديه على صدره، أو قرار ساذج من زرين («كن شريراً / كن طيباً») يفتقد للثقل النفسي.
-- **حيّ ✅ (ذائقة بشرية):** تقف فوق قبطان السفينة المحترق العاجز عن الكلام، ولا تمضي اللعبة ثانية واحدة حتى تُمسك بيدك علبة المسكّن وتفتح فمه بالقوة وتضغط لإجباره على البلع بينما يرتجف جسده وتسمع أنينه المكتوم.
+### 3. Dead vs alive
+- **Dead:** diary pages talk about brainwashing and melting into the herd, while you play the same ordinary person from start to finish, solving matching-key puzzles.
+- **Alive:** you begin as a boy running from a system that makes human puppets. Then you put on the helmet yourself, and your fingers move ten living corpses that lift you over walls. In the last third the mass swallows you, and you steer a huge collective body that crushes the offices that were watching you.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تُجبر **Mouthwashing** اللاعب مراراً على التواطؤ الجسدي في قسوة الراوي `Jimmy`، أبرزها إطعام القبطان المشوّه `Curly` المسكّنات بقوة يد اللاعب وتقطيع «كعكة» عيد الميلاد المروّعة في النهاية. وتقول Johanna Kasurinen في [مقابلة MinnMax](https://www.youtube.com/watch?v=bSK8kWoAlD0) إنهم استبعدوا الخيارات المتعددة كي لا يظنّ اللاعب لحظةً أن كلامه سيغيّر شيئاً.
-- في **Inscryption**، يتيح لك Leshy لقلب ميزان الخسارة أن تقتلع أحد أسنانك بالكماشة أو تفقأ عينك بالسكين على الطاولة لترجيح كفّة الميزان. ويشدّد Daniel Mullins في [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf) على تمثيل حالة اللعبة بأشياء من داخل عالمها بلا واجهة.
-- وفي **What Remains of Edith Finch**، تُجبر أصابع اللاعب نفسه على سحب المقصلة أو قيادة الطفل نحو حتفه في تفاعلات حميمية مؤلمة كما يبرز [Why I Loved Edith Finch](https://www.gamedeveloper.com/design/why-i-loved-quot-edith-finch-quot-).
+### 4. In real games
+This arc is the silent spine of *Inside*. A child sneaks, then mind-control helmets (`Mind-Control Helmets`) bend the downtrodden workers to your will, and finally you are the `Huddle`, a vast soft-bodied mass that overturns the balance of power and makes you doubt you were ever free, as the [GDC Narrative Review on Playdead's INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf) analyzes.
 
-### 5. تطبيقها في الإنتاج
-ابنِ في Godot مكوّن `DeliberateHoldAction` يعتمد على شريط تقدّم **مخفي عن الواجهة (Diegetic)** يُترجم عبر حركة اليد ثلاثية الأبعاد واهتزاز الكاميرا وارتفاع نبرة الصوت كلما اقترب `hold_progress` من `1.0`. وإذا أفلت اللاعب الزر عند `0.6` تتراجع اليد بارتجاف، ما يجعل قرار الإتمام فعلاً إرادياً مضاعفاً.
+### 5. In production
+- The herd stage needs no complex AI in Godot. Feed each `PuppetBody` from a delayed command queue (`InputHistoryRingBuffer`) that reads the player's input from 200 milliseconds ago, plus a little `jitter`. The bodies follow you with a creepy lag.
+- Simulate the mass with a group of physics nodes tied by springs (`DampedSpringJoint2D` in 2D, or `Generic6DOFJoint3D` with its springs enabled in 3D) to get the roll and the enormous weight.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا استُعمل التواطؤ القسري لصدمة مجانية (Edgy Shock Value) بلا سياق نفسي يعرّي نفسية الراوي أو الثيمة، يشعر اللاعب بالاشمئزاز من المطوّر نفسه لا من الشخصية. كذلك يجب ألا يتحوّل إلى عقاب يعظ اللاعب لاحقاً بلهجة متعالية («أنت وحش لأنك ضغطت الزر الذي أجبرناك على ضغطه!»).
+### 6. Limits
+If the followers' delay ruins precise jumps, or one gets stuck behind a corner and breaks the puzzle, the player is fighting the physics. Give followers forgiving collision (a smooth `Capsule`) and wide gathering zones for pressing buttons.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل شعر اللاعب بوخزة تردّد حقيقية في إصبعه قبل الضغط على الزر لأن الفعل يجعله شريكاً جسدياً في مأساة القصة؟
-> **شرط الرفض:** إذا نُفّذ الفعل الصادم في مشهد سينمائي سلبي بلا يد اللاعب، أو نُفّذ بضغطة سريعة آلية تشبه فتح صندوق عادي، فالتواطؤ ميت.
+### 7. Taste test
+> **Ask:** Do the player's hands feel a concrete change in weight, momentum and the individual's relation to the group that follows the theme, without a word of explanation?
+>
+> **Reject if:** the control physics and the body you move stay the same all game while the story talks about transformation, control and loss of self.
 
----
+## 19. Give the player a dial to tune
 
-## 18. تحوّل التحكّم من فرد متسلّل إلى توجيه قطيع وكتلة واحدة (Hive-Mind Crowd & Puppet Physics)
+**Use when:** you are giving the player a tactile analog tool that uncovers hidden layers.
 
-### 1. الجوهر البشري
-الكتابة عن «فقدان الهوية الفردية والذوبان في الجماعة» أمر سهل ورخيص؛ لكن أن تجعل اللاعب يختبر ذلك عبر فيزياء التحكّم ذاتها فهو فنّ من طراز نادر. حين تبدأ اللعبة بتحريك فرد واحد ضعيف وخائف، ثم تمنحه خوذة تُحرّك أجساداً خاوية تقلّد كل خطوة يخطوها بتأخير زمني طفيف ومخيف، ثم تذيبه أخيراً داخل كتلة لحمية جماعية ضخمة تتدحرج وتحطّم الجدران—تصبح الفيزياء هي الفلسفة. اللاعب لا يقرأ عن التحوّل من ضحية إلى قوّة عمياء، بل يحسّ بثقله وزخمه بين كفّيه.
+### 1. Human core
+A scan button and a green arrow leave the player nothing to do. An analog tool makes them eavesdrop on what they cannot see: a crackling radio dial, a needle that trembles near an anomaly, a receiver that picks up an instrument from a distant planet. They turn the dial through white noise until a human whisper comes out, and their own listening found it.
 
-### 2. التنفيذ العملي
-- خطّط لتصاعد التحكّم عبر **3 مراحل فيزيائية متمايزة** تمتد على عمر اللعبة:
-  1. **الفصل الأول (الفرد الهش):** جسم واحد خفيف الوزن، يتسلّل ويختبئ.
-  2. **الفصل الثاني (السيطرة والتبعيّة):** أداة تربط حركتك بـ 4 إلى 12 جسداً آخر يتبعونك بتأخير `0.15–0.35 ثانية` وبحاجة لتعاونك لفتح أبواب ثقيلة.
-  3. **الفصل الثالث (الذوبان والزخم):** انقلاب كامل في الكتلة والقصور الذاتي؛ تصبح القوة التي كانت تطاردك هي أنت، بتحكّم ثقيل متدحرج يحطّم الحواجز القديمة.
-- اضبط **قوانين القصور الذاتي (Inertia) والزخم** بوضوح بين كل مرحلة؛ يجب أن تشعر اليد فوراً بفرق الوزن بين جسد بوزن 35 كغ وكتلة تزن أطناناً.
-- استغلّ الأجساد التابعة كـ **أدوات ألغاز حيّة** (رمي البطل لأعلى، وزن منصّة، تكوين سلم بشري) لتعميق الغرابة الأخلاقية للاستخدام البشري.
+### 2. In practice
+- Give the tool continuous control. Turn a dial with the stick or wheel between `88.0` and `108.0`, or point a receiver through 360 degrees.
+- Build a sound gradient in 3 layers: pure white noise far from the target, then pulses, dropouts and a tangled signal within `±1.5`, then sharp clarity or a clear whisper at the exact point with a light haptic pulse.
+- Tie the tool to the environment. On the right frequency the world itself reacts: a symbol glows, a rift opens, a lamp goes out, a hidden place is revealed.
+- Let the player use it while moving, or as a quick transparent layer (a `Toggle` within 0.25 seconds), so it never becomes a window that interrupts play.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة تتحدث في مذكرات نصية عن «غسل الأدمغة والذوبان في القطيع»، لكن طريقة لعبك من البداية للنهاية تبقى نفس الشخص العادي يحل ألغاز مفاتيح متطابقة بلا أي تطور جسدي.
-- **حيّ ✅ (ذائقة بشرية):** تبدأ صبياً هارباً من نظام يصنع دُمىً بشرية، ثم ترتدي الخوذة بنفسك وتجد أصابعك تحرّك عشر جثث حيّة ليرفعوك فوق الجدران، وفي الثلث الأخير تبتلعك الكتلة الحية فتتحكّم بجسد جماعي ضخم يسحق المكاتب التي كانت تراقبك.
+### 3. Dead vs alive
+- **Dead:** press "Detective Vision," the screen turns blue, and each secret shines with a huge yellow icon. No listening, no searching.
+- **Alive:** you raise an old radio in an abandoned room and turn the dial slowly. Through the broken crackle comes a broadcast from 1943. As the needle nears `99.4`, the walls start to shake and ghostly cracks appear that the naked eye could not see.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- قدّمت **Inside** هذا القوس الميكانيكي-الفلسفي كعمودها الفقري الصامت: من طفل يتسلّل، إلى خوذات التحكّم الذهني (`Mind-Control Helmets`) التي تُخضع العمال الأذلّاء لإرادتك، انتهاءً بالـ `Huddle`—الكتلة الجماعية المهولة بفيزياء لينة مدهشة تقلب ميزان القوة وتشكّك في حريتك أصلاً، كما تحلّل ورقة [GDC Narrative Review on Playdead's INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf).
+### 4. In real games
+- *Oxenfree* puts a pocket radio at the center of its investigation. The player turns the dial by hand while walking Edwards Island to catch anomalous frequencies, open time portals and hear strange broadcasts. [How Oxenfree's narrative unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation) covers how its dialogue was designed to flow unbroken as the player moves around the island.
+- *Outer Wilds* uses the `Signalscope` to pick up travelers' instruments across the solar system, quantum frequencies and lost signals, so the player follows sound through space instead of GPS markers. The [Outer Wilds GDC Talk](https://www.youtube.com/watch?v=QaGu9tGCNbI) says each planet has a traveler playing an instrument, which makes them easy to find by ear.
 
-### 5. تطبيقها في الإنتاج
-في Godot، لا تتطلّب مرحلة «القطيع» ذكاءً اصطناعياً معقّداً: يكفي ربط الـ `PuppetBody` بـ **طابور أوامر مؤخّر (`InputHistoryRingBuffer`)** يقرأ مدخلات اللاعب قبل 200 مللي ثانية مع عامل تشتّت طفيف (`jitter`)، فتبدو الأجساد تابعة لك ببطء غرائبي مقشعر. أما مرحلة الكتلة الجماعية فيمكن محاكاتها بمجموعة عقد فيزيائية مربوطة بنوابض (`SpringJoint` / `PinJoint`) تمنح إحساس التدحرج والوزن الهائل.
+### 5. In production
+- In Godot you need no complex signal processing. Feed `tuning_distance = abs(current_freq - target_freq)` into a smooth curve that sets the volume of two synchronized `AudioStreamPlayer` nodes (`StaticNoise` and `TargetSignal`), with an `AudioEffectBandPassFilter` that widens as the player gets closer.
+- Add a drawn needle that shakes with `FastNoiseLite` for a mechanical feel. The whole thing fits in under 80 lines of code.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تسبّب تأخير الأجساد التابعة في إفساد القفزات الدقيقة أو علق أحد التابعين خلف زاوية هندسية فأفسد اللغز، تتحوّل الفكرة العبقرية إلى صراع مزعج مع الفيزياء. امنح الأجساد التابعة تصادماً متسامحاً (`Capsule` سلسة) ومناطق تجميع واسعة للضغط على الأزرار.
+### 6. Limits
+A capture window that is too narrow (such as `±0.05`) or harsh white noise gives the player a headache. Low-pass the static so it sounds warm, and add a gentle magnetic lock (`Snap Assist`) once they are close enough.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يختبر اللاعب بيديه تغيّراً ملموساً في الوزن والزخم وعلاقة الفرد بالجماعة يعكس تطور ثيمة القصة دون كلمة شرح؟
-> **شرط الرفض:** إذا بقيت فيزياء التحكّم وهوية الجسد الذي تحرّكه ثابتة تماماً رغم أن القصة تتحدث عن التحوّل والسيطرة وفقدان الذات، فالتجسيد ميت.
+### 7. Taste test
+> **Ask:** Does the player find the secret by listening and gradual tuning, instead of an automatic X-ray flash?
+>
+> **Reject if:** the tool is a scan button that reveals icons in one press, with no search and no gradual tuning by ear or eye.
 
----
+## 20. Replace canned puzzles with a law of physics
 
-## 19. موالفة الترددات والأدوات التناظرية ككاشف للغموض الخفي (Tactile Tuning Tools for Unseen Worlds)
+**Use when:** you want physical phenomena, whose law the player discovers, in place of packaged puzzles.
 
-### 1. الجوهر البشري
-التكنولوجيا الرقمية الحديثة باردة وصامتة: تضغط زراً فيظهر سهم أخضر يخبرك أين السر. لكن الأدوات التناظرية—قرص راديو قديم يخشخش، إبرة مؤشّر ترتجف عند الاقتراب من شذوذ، أو لاقط إشارات يلتقط نغمة آلة موسيقية من كوكب بعيد—تُوقظ حاسة بدائية في الإنسان: **التنصّت على ما لا يُرى بالعين**. حين تدير القرص ببطء وسط التشويش الأبيض فتبرز فجأة همسة بشرية أو شقّ زمني يفتح العالم، يتحوّل الاستماع واللمس نفسه إلى أداة تحقيق مشحونة بالرهبة.
+### 1. Human core
+A four-digit lock or a pop-up board of symbols reminds the player that a developer is testing them. A law running in the world does not: cyclones that throw you up or down depending on their spin, a pressure wave that knocks over everything not sheltered behind a pillar, sand that flows between two planets, drowning some tunnels and baring others.
 
-### 2. التنفيذ العملي
-- اصنع للأداة التناظرية **تحكّماً مستمراً لا رقمياً** (تدوير قرص بالعصا أو العجلة بين ترددات `88.0` إلى `108.0`، أو توجيه لاقط نحو 360 درجة في الفضاء).
-- ابنِ **تدرّجاً صوتياً من 3 طبقات**: تشويش أبيض خالص بعيداً عن الهدف ← نبض وتقطّع وإشارة متشابكة ضمن نطاق `±1.5` ← صفاء حادّ أو همس واضح عند النقطة الذهبية مع استجابة اهتزاز خفيفة (Haptic Pulse).
-- اربط الأداة بالبيئة مباشرة (Diegetic): عند التقاط التردد الصحيح يتفاعل العالم نفسه—يتوهّج رمز، يفتح شقّ، تنطفئ لمبة، أو يُكشف موقع مخفي.
-- اجعل الأداة قابلة للاستخدام **أثناء الحركة** أو كطبقة شفافة سريعة (`Toggle` خلال 0.25 ثانية) حتى تصبح امتداداً طبيعياً لحواس اللاعب لا نافذة تقطع التدفق.
+### 2. In practice
+- Pick one real physical phenomenon per area (air current, shifting gravity, a periodic shock wave, floating and sinking, water pressure). It governs all bodies there, with no fake exceptions.
+- Introduce it first as an obstacle or a striking natural sight. Let the player watch it act on rocks or debris for 15 seconds before it touches them.
+- Make one logical physical exception the key to the secret. For example, all cyclones spin counterclockwise and push you up, except one that spins clockwise and drives you under the current to the hidden depths.
+- Allow immediate, fair experiments. Throw in a tool, a camera or a stone, and the phenomenon responds honestly and shows the law without text.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تضغط زر «رؤية المحقق» فتتحول الشاشة للون الأزرق وتلمع كل الأسرار بأيقونات صفراء ضخمة لا تحتاج منك أي إصغاء أو بحث حقيقي.
-- **حيّ ✅ (ذائقة بشرية):** ترفع قرص الراديو القديم وسط غرفة مهجورة وتديره ببطء؛ وسط الخشخشة المتقطّعة يظهر فجأة بثّ تاريخي من سنة 1943، وكلما اقتربت إبرة التردد من `99.4` تبدأ الجدران بالاهتزاز وتنكشف صدوع طيفية لم تكن موجودة بالعين المجردة.
+### 3. Dead vs alive
+- **Dead:** you find an old reactor on a deserted planet, and a window pops up with colored pipes to rotate until the door opens. It has nothing to do with the place.
+- **Alive:** a violent current stops you from diving to the planet's core. On another island you notice that the one cyclone spinning the other way pushes rocks down. You fly into it, and the physics itself drives you through the current.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- جعلت **Oxenfree** جهاز الراديو الجيبي قلب التحقيق الغرائبي: يدير اللاعب القرص يدوياً أثناء المشي وسط جزيرة Edwards لالتقاط ترددات الشذوذ وفتح البوابات الزمنية والاستماع للبثوث الغامضة. أما مقالة [How Oxenfree's narrative unfolds](https://www.gamedeveloper.com/design/how-i-oxenfree-i-s-narrative-unfolds-like-a-free-flowing-conversation) فتشرح كيف صُمّم حوارها ليتدفّق بلا انقطاع أثناء تنقّل اللاعب في الجزيرة.
-- وظّفت **Outer Wilds** جهاز الـ `Signalscope` لالتقاط أصوات آلات المسافرين الموسيقية عبر النظام الشمسي والترددات الكمّية والإشارات الضائعة، فيتبع اللاعب الصوت عبر الفضاء ببوصلة سمعية حيّة بدل علامات GPS. وفي [Outer Wilds GDC Talk](https://www.youtube.com/watch?v=QaGu9tGCNbI) أن على كل كوكب مسافراً يعزف آلته، فيسهل العثور عليه بالتقاط صوته.
+### 4. In real games
+- *Outer Wilds* is built on a live simulation of gravity and time. The crust of `Brittle Hollow` falls into its black hole, sand flows from `Ash Twin` to `Ember Twin`, and the cyclones of `Giant's Deep` follow laws. The player uses this physics as evidence, as [Show-Don't-Tell Storytelling in Outer Wilds](https://www.gamedeveloper.com/business/explaining-the-value-of-show-don-t-tell-storytelling-in-i-outer-wilds-i-) explains. See also the talk [4D Level Design of Outer Wilds](https://gdconf.com/article/see-the-4d-level-design-of-outer-wilds-deconstructed-at-gdc-2020/).
+- *Inside* turns periodic sonic shock waves and inverted buoyancy into spatial puzzles the player reads by eye and ear. The [GDC Narrative Review on Playdead's INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf) notes that the physics systems and sound design carry the story.
 
-### 5. تطبيقها في الإنتاج
-في Godot، لا تحتاج معالجة إشارات معقّدة: اربط `tuning_distance = abs(current_freq - target_freq)` بمنحنى ناعم يتحكّم في مستوى صوت قناتين متزامنتين داخل `AudioStreamPlayer` (قناة `StaticNoise` وقناة `TargetSignal`) مع فلتر `AudioEffectBandPassFilter` يتسع تدريجياً مع الاقتراب. وأضف إبرة مرسومة تهتز بـ `FastNoiseLite` لإعطاء ملمس ميكانيكي ساحر بأقل من 80 سطر كود.
+### 5. In production
+- In Godot, do not simulate a whole universe. Pick one force field (an `Area3D` with `gravity_space_override`, or an `ImpulseWave`) that acts on every `RigidBody` and `CharacterBody` in the area with complete consistency.
+- Add particles (`GPUParticles3D`), dust or small debris that obey the same law, so the player sees the direction of the force before entering it.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت نافذة التقاط التردد ضيّقة جداً (مثل `±0.05` فقط) أو كان صوت التشويش الأبيض حاداً ومؤذياً للأذن، سيتحول السحر إلى صداع تقني. اضبط صوت التشويش بترددات دافئة مفلترة (Low-pass) واجعل نقطة القفل المغناطيسي (`Snap Assist`) لطيفة بمجرد الاقتراب الكافي من التردد.
+### 6. Limits
+Loose physics breeds random bugs, such as a crate that flies out of the level or wedges in a corner and stops the game. Add soft guard rails (reset the crate if it falls, keep top speeds `clamped`) so the solution works 100% of the time.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يكتشف اللاعب السر عبر الإصغاء والتدريج الحسي الملموس بأداته التناظرية بدلاً من وميض «رؤية الأشعة» الأوتوماتيكية؟
-> **شرط الرفض:** إذا كانت الأداة مجرد زر فحص يكشف الأيقونات بضغطة واحدة دون بحث أو موالفة سمعية/بصرية تدريجية، فالأداة ميتة.
+### 7. Taste test
+> **Ask:** Can the player solve it by watching and testing a live physical law that acts on everything in the scene, with no separate puzzle window?
+>
+> **Reject if:** play stops for a packaged puzzle screen (connecting wires, arranging pictures, detached numbers) with no link to the world's physics.
 
----
+## 21. Make panic bend what the player sees
 
-## 20. الفيزياء الحية كدليل تحقيق لا مجرد ألغاز مفصولة (Live Systemic Physics as Mystery Clues)
+**Use when:** you are turning psychological tension into visual and spatial hallucinations that build gradually.
 
-### 1. الجوهر البشري
-اللغز «المعلّب» (قفل أرقام من 4 خانات، أو لوحة ترتيب رموز منبثقة في نافذة) يذكّرك فوراً بأنك داخل برنامج كتبه مطوّر ليختبر ذكاءك. لكن حين يكون اللغز نابعاً من **قانون فيزيائي حيّ يعمل فعلاً في محاكاة العالم**—أعاصير تدفعك نحو الأعلى أو الأسفل حسب اتجاه دورانها، موجة ضغط تطيح بكل ما ليس محتمياً خلف عمود، أو رمل ينساب بين كوكبين ليُغرق أنفاقاً ويكشف أخرى—لا تشعر أنك «تحل لغزاً»، بل تشعر أنك تفهم الطبيعة وتخترق أسرار الكون بعينيك.
+### 1. Human core
+A sanity bar that drains to zero and shows a death screen is a second health bar. A panicking mind betrays its owner and fakes what they see. A rock that was not there a second ago, a friendly ship that turns into a monster up close, whispers in the waves: now the player doubts their own senses, and that worries them more than dying.
 
-### 2. التنفيذ العملي
-- اختر **ظاهرة فيزيائية حقيقية واحدة لكل منطقة** (تيار هوائي، جاذبية متغيرة، موجة صدمة دورية، طفو/غرق، ضغط مائي) واجعلها تحكم كل الأجسام في المنطقة بلا استثناءات مزيفة.
-- قدّم الظاهرة أولاً كـ **عقبة أو مشهد طبيعي مدهش** (تراقب تأثيرها على صخور أو حطام لمدة 15 ثانية قبل أن تلمسك).
-- اصنع **استثناءً فيزيائياً منطقياً** يكون هو مفتاح السر: مثلاً، كل الأعاصير تدور عكس عقارب الساعة فتدفعك للأعلى، إلا إعصاراً واحداً يدور مع عقارب الساعة فيدفعك تحت التيار المائي إلى القاع المخفي.
-- اسمح بـ **تجريب فوري وعادل**: إذا ألقى اللاعب أداة أو كاميرا أو حجراً داخل الظاهرة، يجب أن تستجيب الفيزياء بصدق وتكشف له القانون بالمشاهدة لا بالنص.
+### 2. In practice
+- Split panic into 4 behavior thresholds instead of instant death at 100%:
+  - **0–25% (calm):** the world is fully honest.
+  - **25–50% (slight doubt):** passing whispers, quick flickers at the edge of vision, a slight widening of the eye indicator.
+  - **50–75% (false space):** phantom obstacles appear in the fog and hit you if you are careless, or false lights tempt you off course.
+  - **75–100% (perception collapses):** real threats and identical-looking hallucinations chase you, and you choose between running and the deadly risk of ignoring them.
+- Replace the explicit number (`Panic: 73%`) with an organic symbol that reads at once: a pupil that widens and darts, or a pulse at the frame's edges.
+- Tie recovery to natural behavior (warm light, sleep, returning somewhere familiar), never to random bottles of sanity medicine.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تجد مفاعلاً قديماً في كوكب مهجور، فتفتح نافذة منبثقة من أنابيب ملونة (Pipe-Connect Minigame) لتدويرها وفتح الباب، بلا أي صلة بفيزياء المكان أو طبيعته.
-- **حيّ ✅ (ذائقة بشرية):** تصطدم بتيار مائي عنيف يمنعك من الغوص لنواة الكوكب، ثم تكتشف أثناء استكشاف جزيرة أخرى أن الإعصار الوحيد الذي يدور بالاتجاه المعاكس يدفع الصخور للأسفل، فتطير بسفينتك نحوه وتغوص بقوة الفيزياء نفسها عبر التيار.
+### 3. Dead vs alive
+- **Dead:** a blue counter reads `Sanity 100/100` and drains in the dark under a noise filter. At zero, the character drops dead of a heart attack.
+- **Alive:** you stay at sea past midnight, and the eye icon starts to stare and redden. A phantom rock grows in a channel you know by heart. Then a friendly fishing boat's light calls you with its horn. When you get close, it opens two giant jaws from the deep.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- بُنيت **Outer Wilds** بالكامل على محاكاة فيزيائية حيّة للجاذبية والزمن: تساقط قشرة كوكب `Brittle Hollow` داخل الثقب الأسود، تدفّق الرمل من `Ash Twin` إلى `Ember Twin`، وقوانين الأعاصير في `Giant's Deep`—كلها ليست مشاهد مرسومة بل فيزياء يراقبها اللاعب ويستثمرها كأدلة تحقيق، كما توضّح مقالة [Show-Don't-Tell Storytelling in Outer Wilds](https://www.gamedeveloper.com/business/explaining-the-value-of-show-don-t-tell-storytelling-in-i-outer-wilds-i-) وتحليل [4D Level Design of Outer Wilds](https://gdconf.com/article/see-the-4d-level-design-of-outer-wilds-deconstructed-at-gdc-2020/).
-- وفي **Inside**، تتحوّل موجات الصدمة الصوتية الدورية (Shockwave Facility) وفيزياء الطفو المقلوبة إلى ألغاز مكانية خالصة يقرأها اللاعب بالعين والأذن فوراً. وتشير ورقة [GDC Narrative Review on Playdead's INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf) إلى أن أنظمة الفيزياء وتصميم الصوت في اللعبة هي التي تحمل السرد.
+### 4. In real games
+*Dredge* shows panic through a gradual eye symbol. The longer you stay in darkness or thick fog without sleep, the more the sea becomes a trap of phantom rocks that really do disable your boat, deceptive ghost ships and red eyes in the fog. A full meter does not trigger an automatic death. The case study [Crafting Dredge: Cozy Atmospheric Horror](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror) says the lights you look for at night turn into something else. [Trawling in the Deep](https://www.gamedeveloper.com/design/trawling-in-the-deep-how-black-salt-games-made-spooky-fishing-rpg-i-dredge-i-) explains that each longer trip eats daylight and raises the risk of being caught by night.
 
-### 5. تطبيقها في الإنتاج
-في Godot، لا تحاول محاكاة الفيزياء الكاملة للكون؛ اختر **حقل قوّة واحداً (`Area3D` مع `gravity_space_override` أو `ImpulseWave`)** يتفاعل مع كل `RigidBody` و`CharacterBody` داخل المنطقة بانتظام تام. أضف جزيئات بصرية (`GPUParticles3D`) وغباراً أو حطاماً صغيراً يتحرّك بالقانون نفسه كي «يرى» اللاعب اتجاه القوة قبل أن يغامر بدخولها.
+### 5. In production
+- In Godot, create a `HallucinationDirector` that reads `panic_level: float` and activates a small table of `PhantomHazard` objects. They wake at medium distance and dissolve in light smoke when the lamp hits them or panic drops.
+- Do not flood the screen with nauseating `ChromaticAberration`. Put 80% of the panic budget into deceptive world events and only 20% into gentle light and sound changes.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الفيزياء الحية غير المنضبطة قد تولّد أخطاءً عشوائية (صندوق يطير خارج المرحلة أو ينحشر في زاوية فتتوقف اللعبة). يجب دائماً تقييد حرية الفيزياء بقضبان حماية ناعمة (إعادة تموضع الصندوق إذا سقط، وقيم سرعة قصوى `clamped`) حتى يظل السحر فيزيائياً والحل مضمون العمل 100%.
+### 6. Limits
+Hallucinations that are too dense, cannot be dodged, or hide the basic navigation landmarks make the game unfair. Each one needs a fair tell that an alert player can catch 1.5 to 2 seconds before impact.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب اكتشاف حل العقبة عبر مراقبة وتجريب قانون فيزيائي حيّ يعمل على كل عناصر المشهد، دون فتح نافذة لغز منفصلة؟
-> **شرط الرفض:** إذا انقطع اللعب بظهور شاشة لغز معلّب (توصيل أسلاك، ترتيب صور، أرقام منفصلة عن البيئة) لا يرتبط بفيزياء العالم، فاللغز ميت.
+### 7. Taste test
+> **Ask:** Does rising panic make the player doubt what they see in the environment, without sudden death when a bar fills?
+>
+> **Reject if:** the panic meter is a second health bar that ends the game at zero, or a blur filter that changes nothing in the world.
 
----
+## 22. Lead exploration with questions instead of icons
 
-## 21. مقياس الذعر كمُحرّف تدريجي للواقع لا شريط موت مفاجئ (Escalating Panic Meter as Reality Warper)
+**Use when:** you are designing an exploration map driven by visual questions.
 
-### 1. الجوهر البشري
-شريط «العقل» (Sanity Bar) الذي يعمل كشريط صحة ثانٍ—ينقص حتى الصفر فتظهر شاشة الموت—تدمير كامل للرعب النفسي؛ لأن العقل البشري لا «يموت» حين يذعر، بل **يخون صاحبه ويُزيّف ما تراه عيناه**. حين يتحوّل تصاعد التوتر إلى انحرافات تدريجية ماكرة في العالم نفسه—صخرة لم تكن هنا قبل ثانية، سفينة صديقة تتلاشى أو تتحول لوحش عند الاقتراب، وهمسات تخالط صوت الموج—يدخل اللاعب في شكٍّ حيّ في حواسه ذاتها. الخطر الأكبر هنا ليس الموت، بل ألا تعود تثق بما تراه على شاشتك.
+### 1. Human core
+Open a map covered in fifty golden question marks and you become a courier ticking off a list. Open mysteries hold people through questions they raise for themselves. You go to a strange light on an island because you want to. There a letter mentions a sunken tower to the north and a shipwreck to the east. Each small answer opens two concrete questions.
 
-### 2. التنفيذ العملي
-- قسّم مقياس الذعر إلى **4 عتبات سلوكية تدريجية** بدل موت فوري عند 100%:
-  - **0–25% (هدوء):** العالم صادق تماماً.
-  - **25–50% (شكّ طفيف):** همسات عابرة، وميض طرفي سريع، وتمدّد خفيف في مؤشر العين.
-  - **50–75% (تزييف مكاني):** عقبات شبحية تظهر في الضباب وتصطدم بك إن لم تنتبه، أو أضواء زائفة تغريك بالانحراف عن المسار.
-  - **75–100% (انهيار الإدراك):** تهديدات حقيقية وهلوسات متطابقة المظهر تطاردك، بحيث تضطر للمفاضلة بين الهرب أو التجاهل المميت.
-- استبدل الرقم الصريح (`Panic: 73%`) بـ **رمز عضوي مقروء فوراً** (حدقة عين تتّسع وتتحرّك بقلق، أو نبض حواف الكادر) كي يبقى التوتر حسّياً لا حسابياً.
-- اجعل **التعافي يرتبط بسلوك طبيعي** (الضوء الدافئ، النوم، العودة لمكان مألوف) بدل شرب زجاجات «دواء عقل» عشوائية.
+### 2. In practice
+- Design clear sightlines. From any point on the map the player should see at least two mysterious landmarks on the horizon (rising smoke, a blinking lighthouse, a cracked planet, something wrong in the sky) that pull by eye.
+- Apply a 1 → 2 rule to clues. Each secret place closes one old question and plants two new ones in two different areas.
+- Let the exploration log show only what the player has found or heard about, as a mind map joined by threads. No `?` marks on land they have not visited.
+- Shrink the map for density. A compact world you cross in 3 to 4 minutes, with a unique puzzle every 200 meters, beats a vast empty one.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عدّاد أزرق مكتوب عليه `Sanity 100/100` يتناقص في الظلام مع فلتر تشويش كسول يعمي العين، وعندما يصل للصفر تسقط الشخصية ميتة فجأة بنوبة قلبية.
-- **حيّ ✅ (ذائقة بشرية):** تبقى في البحر بعد منتصف الليل فتبدأ أيقونة العين أعلى الشاشة بالتحديق والاحمرار؛ فجأة تنبت صخرة شبحية في ممر تحفظه عن ظهر قلب، ثم يظهر ضوء قارب صيد ودود يناديك ببوقه، وحين تقترب منه يفتح فكين عملاقين من الأعماق.
+### 3. Dead vs alive
+- **Dead:** a compass bar puts a yellow arrow over the next quest door, and the minimap holds 35 question marks. The player looks at icons instead of the world.
+- **Alive:** you notice a green beam shoot from a distant planet in every loop, and fly there out of curiosity. A recording says the power source is hidden in an ice moon you had never noticed. You leave for it at once.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- قدّمت **Dredge** نموذجاً مثالياً لمقياس الذعر عبر رمز «العين» المتدرّج: كلما طال بقاؤك في الظلام أو الضباب الكثيف دون نوم، تحوّل البحر نفسه إلى فخ إدراكي مليء بالصخور الوهمية التي تُعطّل قاربك فعلياً، وسفن شبحية خدّاعة، وعيون حمراء تترصّدك في الضباب، دون أن تنتهي اللعبة بموت أوتوماتيكي بارد عند امتلاء المقياس. وتذكر دراسة [Crafting Dredge: Cozy Atmospheric Horror](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror) أن الأضواء التي تبحث عنها ليلاً تنقلب إلى شيء آخر، ويشرح [Trawling in the Deep](https://www.gamedeveloper.com/design/trawling-in-the-deep-how-black-salt-games-made-spooky-fishing-rpg-i-dredge-i-) أن كل رحلة أبعد تأكل ضوء النهار وتزيد خطر أن يدركك الليل.
+### 4. In real games
+- In *Outer Wilds*, each planet can be seen working from afar, and the ship's log (`Rumor Mode`) draws threads between questions you opened instead of telling you where to go. The [Outer Wilds GDC Talk](https://www.youtube.com/watch?v=QaGu9tGCNbI) says curiosity is the game's only driver, with no quests or imposed goals.
+- In *Dredge*, an island glimpsed from the harbor or a bottled message pulled from the seabed points toward another archipelago and draws you a little farther each trip. [Dredge wasn't originally going to be a narrative game](https://www.gamedeveloper.com/design/dredge-wasn-t-originally-going-to-be-a-narrative-game-but-then-it-became-one-of-2023-s-best) notes that the story is told mainly through dialogue, along with bottle messages and quest descriptions.
 
-### 5. تطبيقها في الإنتاج
-في Godot، أنشئ `HallucinationDirector` يقرأ `panic_level: float` ويُفعّل جدولاً صغيراً من `PhantomHazard` (كائنات تنشط ضمن مسافة رؤية متوسطة وتذوب بدخان خفيف إذا أُضيء عليها المصباح أو إذا هبط الذعر). ولا تُشبع الشاشة بتشويش `ChromaticAberration` يسبّب الغثيان؛ وجّه 80% من ميزانية الذعر إلى **أحداث عالمية خادعة** و20% فقط إلى تعديل إضاءة وصوت لطيف.
+### 5. In production
+- At the whitebox stage in Godot or Blender, turn off all compass and map markers and stand at 5 random points. If you cannot see two things on the skyline that make you ask what they are, reshape the terrain and light before writing a line of dialogue.
+- Build the clue log as a graph (`GraphNode`) of 15 to 25 linked nodes, filled only by what the player has touched.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أصبحت الهلاوس كثيفة جداً بحيث تعاقب اللاعب بعقبات مستحيلة التفادي أو تخفي معالم الملاحة الأساسية تماماً، يتحول الذعر من إثارة نفسية إلى لعبة غير عادلة. يجب أن تظل لكل هلوسة «قراءة عادلة» يمكن للّاعب اليقظ كشفها قبل الاصطدام بـ 1.5 إلى 2 ثانية.
+### 6. Limits
+If nothing marks that a place still holds an undiscovered clue, players revisit it ten times and feel lost. The *Outer Wilds* log solves this with a line saying there is more to explore there.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يجعل ارتفاع الذعر اللاعب يشكّ في صدق ما يراه في البيئة فعلاً، دون أن يعاقبه بموت مفاجئ عند امتلاء شريط رقمي؟
-> **شرط الرفض:** إذا كان مقياس الذعر مجرد شريط صحة ثانٍ يُنهي اللعبة عند الصفر، أو مجرد فلتر ضبابية مزعج لا يغيّر عناصر العالم، فالنظام ميت.
+### 7. Taste test
+> **Ask:** With compass and quest arrows off, can the player pick their next destination within 10 seconds, drawn by something they saw or just heard?
+>
+> **Reject if:** the player gets lost or stops once the markers are hidden, because the world itself raises no questions.
 
----
+## 23. Give every chore a story beat
 
-## 22. سلاسل الفضول المفتوحة بدل قوائم الأيقونات المزدحمة (Curiosity-Chained Open Exploration)
+**Use when:** you are checking that routine tasks have not become padding that drives players away.
 
-### 1. الجوهر البشري
-عندما تفتح خريطة عالم مفتوح فتغرق عيناك بخمسين علامة استفهام ذهبية وأسهم إرشاد فوق البوصلة، يموت الفضول البشري في تلك الثانية؛ لأنك لم تعد مستكشفاً بل موظف توصيل يشطب بنود قائمة مهام. سرّ الإدمان النقي في ألعاب الغموض المفتوحة هو **سلسلة الأسئلة المولّدة ذاتياً**: ترى من بعيد ضوءاً غريباً على جزيرة فتذهب إليه بدافع شخصي، فتجد هناك رسالة تذكر برجاً غارقاً في الشمال وحطام سفينة في الشرق. كل إجابة صغيرة تفتح سؤالين ملموسين على الأفق، فيظل اللاعب هو قبطان رحلته.
+### 1. Human core
+A lot of indie horror falls into the chore-simulator trap: twenty-five minutes of wiping tables, mopping floors, arranging five cans and opening three identical locks to push the runtime past Steam's two-hour mark. An ordinary task works if it is short, and tension, human friction or a sign of danger creeps in while the player does it.
 
-### 2. التنفيذ العملي
-- صمّم **خطّ رؤية بصرياً واضحاً (Visual Landmarks)** من أي نقطة في الخريطة: يجب أن يرى اللاعب دائماً **معلمَين غامضَين على الأقل** على الأفق (دخان متصاعد، منارة متقطّعة، كوكب متصدّع، شذوذ سماوي) يشدّانه بالعين لا بالأيقونة.
-- طبّق قاعدة **1 → 2 لتسلسل الأدلة**: كل موقع سرّي يزوره اللاعب يجب أن يُغلق سؤالاً قديماً ويزرع بذرة سؤالَين جديدَين في منطقتين مختلفتين.
-- اجعل سجل الاستكشاف يعرض **فقط ما اكتشفه اللاعب أو سمع عنه** كخريطة ذهنية مترابطة بخيوط، بلا علامات `؟` مسبقة مبعثرة على أراضٍ لم يزرها.
-- قلّص مساحة الخريطة لصالح **الكثافة العالية**: عالم صغير مضغوط تقطعه في 3–4 دقائق وفي كل 200 متر منه لغز فريد أفضل بألف مرة من خريطة شاسعة فارغة.
+### 2. In practice
+- Put a hard cap of 60 to 120 seconds on any ordinary task, unless a story turn or a strange fault breaks the monotony during it.
+- Apply "task plus friction." Pair each routine action (repairing a generator, mixing a drink, checking a gate) with one of three things: dialogue heavy with denial, a growing sensory fault (a sound behind you, a flickering light), or a small clue in the middle of the routine.
+- Do not repeat for quantity. Do an action once, or 3 times at most if something changes each time. One fault with weight and its own interaction beats "restart 6 identical generators in 6 rooms."
+- Use the deletion test. If the scene without this task loses no feeling and no information, only 4 minutes of playtime, delete it.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بوصلة علوية تضع سهماً أصفر فوق باب المهمة التالية و35 علامة استفهام على الخريطة المصغّرة، فيقود اللاعب عينيه نحو الأيقونات بدلاً من النظر إلى العالم نفسه.
-- **حيّ ✅ (ذائقة بشرية):** تنظر عبر السماء فتلمح شعاعاً أخضر ينطلق من كوكب بعيد في كل دورة، فتتّجه إليه بفضولك المحض؛ وعندما تصل تجد تسجيلاً يذكر أن مصدر الطاقة مخفي في قمر جليدي لم تلاحظه من قبل، فتطير فوراً إليه دون أن يأمرك سهم واحد.
+### 3. Dead vs alive
+- **Dead:** a horror game in a night cafe opens with 18 minutes of making 12 cups of coffee, throwing out 8 trash bags and wiping 5 tables, with no live dialogue and nothing getting stranger. The Steam review reads "boring cleaning simulator."
+- **Alive:** you get one ordinary 45-second task inside a wrecked ship: fetch the mouthwash, or unscrew a maintenance panel. Meanwhile you notice cracks in the narrator's story, and the crew's bitter grumbling exposes the hunger and defeat he is trying to hide.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تُعدّ **Outer Wilds** المعيار الذهبي لهذه الذائقة: كل كوكب يشبه ساعة سويسرية مرئية من بعيد، وسجل السفينة (`Rumor Mode`) لا يملي عليك «اذهب هنا» بل يرسم خيوطاً بين الأسئلة التي فتحتها أنت بنفسك. وتقول [Outer Wilds GDC Talk](https://www.youtube.com/watch?v=QaGu9tGCNbI) إن الفضول هو المحرّك الوحيد للّعبة، بلا مهام ولا أهداف مفروضة.
-- في **Dredge**، نبت السرد حول سلاسل الفضول المكانية: كل جزيرة بعيدة تلمحها من المرفأ أو زجاجة رسالة تسحبها من القاع تُلقي خيطاً غامضاً نحو أرخبيل آخر فتجذبك للخروج أبعد قليلاً في كل رحلة. ويذكر [Dredge wasn't originally going to be a narrative game](https://www.gamedeveloper.com/design/dredge-wasn-t-originally-going-to-be-a-narrative-game-but-then-it-became-one-of-2023-s-best) أن القصة تُروى أساساً بالحوار، ومعه رسائل الزجاجات وأوصاف المهام.
+### 4. In real games
+- The player discussion [Why are most indie horror games just becoming a chore simulator?](https://www.reddit.com/r/HorrorGaming/comments/1ndcjdh/why_are_most_indie_horror_games_just_becoming_a/) records frustration with many indie horror games turning into housework.
+- *Mouthwashing* works because each small task (mixing a spoiled drink, inspecting the cargo, fixing the foam leak) is short and loaded with black corporate satire and rising tension in the crew. For more, see the [MinnMax interview](https://www.youtube.com/watch?v=bSK8kWoAlD0).
+- *Firewatch* makes routine field jobs (checking the communication line, watching fireworks smoke) a vessel for intimate dialogue and a growing conspiracy. [Realism in Games: What makes Firewatch feel personal](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) argues that the ordinariness of Henry's tasks is deliberate: a job without supernatural thrills feels taken from life.
 
-### 5. تطبيقها في الإنتاج
-في مرحلة الـ Whitebox في Godot/Blender، أوقف تماماً أي واجهة بوصلة أو علامات خريطة، وقف في 5 نقاط عشوائية من العالم؛ إن لم تَرَ في كل نقطة شيئاً واحداً على الأقل في خط الأفق يثير سؤال «ما هذا الشيء هناك؟»، أعد تشكيل التضاريس والإضاءة قبل كتابة سطر حوار واحد. واصنع سجل الأدلة كرسم بياني (`GraphNode`) من 15–25 عقدة مترابطة يُملأ فقط بما لامسه اللاعب.
+### 5. In production
+Add a mandatory `NarrativePayload` column to your `QuestTable`: what reveal or tension happens during the task itself? At the greybox stage, strike any task that leaves it empty, or that repeats the same verb with nothing changed, before anyone spends an hour coding it.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تفرّعت الخيوط بشكل فضفاض جداً دون إشارة بصرية واضحة لمكان «بقي فيه دليل لم تكتشفه بعد» (مثل عبارة «ما زال هنا شيء آخر للاستكشاف» في سجل *Outer Wilds*)، سيعود اللاعب لنفس المكان عشر مرات في ملل ويشعر بالضياع بدل الفضول.
+### 6. Limits
+Replace every ordinary task with screaming and back-to-back shocks, and the game loses its realistic ground. Compress the human routine so it builds familiarity or worry in seconds.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أطفأنا البوصلة وأسهم المهام تماماً، هل يستطيع اللاعب خلال 10 ثوانٍ اختيار وجهته التالية بحماس بدافع الفضول البصري أو خيط سمعه للتو؟
-> **شرط الرفض:** إذا تاه اللاعب أو توقّف عن الحركة بمجرد إخفاء علامات المهام لأن العالم نفسه لا يجذب العين ولا يولّد أسئلة، فالتصميم ميت.
+### 7. Taste test
+> **Ask:** Does each routine task end in under two minutes and carry friction or a concrete reveal while it is being done?
+>
+> **Reject if:** a silent routine action (collecting, cleaning, repairing) repeats unchanged to stretch playtime, with no rising tension or new reveal. Cut it.
 
----
+## 24. Guide the player with terrain and light
 
-## 23. المهام العادية المشحونة بالتوتر ضد فخ محاكي الأعمال المنزلية (Tension-Charged Tasks vs. Chore Padding)
+**Use when:** you are controlling the route and the story's rhythm through architecture instead of invisible walls.
 
-### 1. الجوهر البشري
-آفة العصر في ألعاب الرعب السردي المستقلة هي **«فخ محاكي الأعمال المنزلية»**: خمس وعشرون دقيقة من تنظيف الطاولات، مسح الأرضيات، ترتيب خمس علب، وفتح ثلاث أقفال مكرّرة بلا روح فقط لمطّ زمن اللعبة فوق حاجز الساعتين في Steam. المهمة اليومية العادية ليست شريرة بذاتها—بل قد تكون عبقرية—بشرط واحد صارم: أن تكون **قصيرة ومكهربة بتوتر نفسي أو احتكاك بشري أو علامة خطر تتسلّل أثناء أدائها**. الفرق بين «تنظيف يبني الرهبة» و«تنظيف يقتل اللعبة» هو وجود نبض درامي تحت كل حركة.
+### 1. Human core
+An invisible wall, or ten minutes among identical trees looking for the exit, ruins a sense of place. Good geography whispers: a slope you slide down so there is no empty walk back, a warm line of light through a dark corridor, a door that closes behind you for a believable reason.
 
-### 2. التنفيذ العملي
-- ضع **سقفاً زمنياً حديدياً لأي مهمة عادية**: لا يجوز أن تتجاوز 60 إلى 120 ثانية إلا إذا حدث أثناءها تحوّل سردي أو خلل غامض يكسر الرتابة.
-- طبّق قاعدة **«مهمة + احتكاك»**: كل فعل روتيني (إصلاح مولّد، إعداد مشروب، فحص بوابة) يجب أن يقترن بأحد ثلاثة أشياء: حوار مشحون بالإنكار، أو خلل حسي متصاعد (صوت خلفك/ضوء يرمش)، أو كشف دليل صغير وسط الروتين.
-- امنع **التكرار الكمي الفارغ (Rule of 1 or 3 Max)**: إذا أردت أن يُصلح اللاعب عُطلاً، فليكن عطلاً واحداً ذا وزن وتفاعل فريد، لا «أعد تشغيل 6 مولّدات متطابقة في 6 غرف».
-- اختبر المهمة بسؤال الحذف: إذا حذفت هذه المهمة بالكامل، هل سيخسر المشهد شعوراً أو معلومة؟ إن كانت الإجابة «لا، فقط خسر 4 دقائق من وقت اللعب»، احذفها فوراً بلا رحمة.
+### 2. In practice
+- Use architectural funneling. Give wide spaces to discovery and long conversations, then narrow them at a dramatic turn into one clear passage (a bridge, a rope descent, a crevice) that takes the player past the reveal.
+- Replace invisible walls with convincing limits: dense shrubs, a cliff, deep water, a rundown fence, stacked furniture that belongs there.
+- Put leading lines at each fork that steer the eye in 0.5 seconds without a UI arrow: a hanging cable, footprints, a trail sign, warm light on the exit against cold shadow.
+- Prevent dead backtracking. When the player returns through a passage, change at least two things in it (sunset light, a new sound, an overturned object, a shortcut that cuts 60% of the distance).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بداية لعبة رعب نفسي في مقهى ليلي تجبرك لمدة 18 دقيقة على صنع 12 كوب قهوة ورمي 8 أكياس قمامة ومسح 5 طاولات بلا حوار حيّ ولا تصاعد غرابة، فيكتب اللاعب في مراجعة Steam: «محاكي تنظيف ممل».
-- **حيّ ✅ (ذائقة بشرية):** تُطلب منك مهمة عادية واحدة تستغرق 45 ثانية—إحضار غسول الفم أو فك لوحة صيانة داخل حطام سفينة—وخلال تلك الثواني الأربعين تكتشف شقوقاً في قصة الراوي، وتسمع تذمّراً قاسياً من الطاقم يفضح الجوع والانكسار الذي يحاول إخفاءه.
+### 3. Dead vs alive
+- **Dead:** a flat forest with no landmarks and transparent edges between the trees. After one letter, you walk back 4 minutes in silence on the same road.
+- **Alive:** warm color contrast leads you up a forest road to the lookout tower. You rope down into the valley, which closes the way back, and the view opens on a mysterious fence just as Delilah asks about it on the radio.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يرصد نقاش مجتمع اللاعبين في [Why are most indie horror games just becoming a chore simulator?](https://www.reddit.com/r/HorrorGaming/comments/1ndcjdh/why_are_most_indie_horror_games_just_becoming_a/) ضيق اللاعبين من تحوّل كثير من ألعاب الرعب المستقلة إلى محاكيات أعمال منزلية.
-- في المقابل، تنجح **Mouthwashing** لأن كل مهمة صغيرة (خلط مشروب معطوب، تفحّص شحنة السفينة، إصلاح رغوة التسريب) قصيرة، مشحونة بسخرية الشركات السوداء وتصاعد التوتر بين أفراد الطاقم. وللاستزادة: [مقابلة MinnMax](https://www.youtube.com/watch?v=bSK8kWoAlD0).
-- وبالمثل تجعل **Firewatch** كل مهمة ميدانية روتينية (تفحّص خط الاتصالات، مراقبة دخان الألعاب النارية) وعاءً لحوار حميمي وتصاعد مؤامرة نفسية. ويرى [Realism in Games: What makes Firewatch feel personal](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) أن عادية مهام هنري مقصودة: وظيفة بلا إثارة خارقة تبدو مأخوذة من الحياة.
+### 4. In real games
+- *Firewatch* uses terrain, slopes and graded color lines from the work of Jane Ng and Olly Moss to guide the player through a huge forest without invisible walls or a loud compass screen, and ties trail lengths to the timing of radio calls. [Realism in Games: What makes Firewatch feel personal](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) notes that you navigate without a HUD, by paper map and compass. For the visual style, see [How Firewatch Translated 2D Concept Art Into a 3D Open World](https://ctrl500.com/art/how-firewatch-translated-2d-concept-art-into-a-3d-open-world/).
+- *What Remains of Edith Finch* turns the stacked family house into a disguised linear maze. Secret passages, locked doors and floating text draw the eye from room to room without a map, as [Vice on Edith Finch](https://www.vice.com/en/article/what-remains-of-edith-finch-perfectly-illustrates-gamings-storytelling-power/) highlights.
 
-### 5. تطبيقها في الإنتاج
-أضف عموداً إلزامياً في جدول تصميم المهام (`QuestTable`) باسم **`NarrativePayload`** (ما الكشف أو التوتر الذي يحدث *أثناء* المهمة لا بعدها فقط؟). أي مهمة فارغة العمود أو تستعمل الفعل نفسه أكثر من مرتين دون تغيّر جذري تُشطب في مرحلة الـ Greybox قبل إهدار ساعة برمجة واحدة عليها.
+### 5. In production
+In Godot, run a silent walk with no UI. Ask a tester who does not know the map to go from start to end with no text or marker, and record where they hesitate (`Heatmap`). Wherever they were lost for more than 6 seconds, adjust the light angle (`SpotLight3D`) or add an architectural line toward the exit, never an arrow.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-حذف كل المهام العادية لصالح الصراخ المتواصل والمشاهد الصادمة المتلاحقة يُفقد اللعبة أرضيتها الواقعية؛ المطلوب ليس قتل الروتين البشري بل **تكثيفه وتلغيمه** كي يخدم الألفة أو القلق خلال ثوانٍ لا دقائق ميتة.
+### 6. Limits
+Too much narrow tunnel feels like a ghost train. Always leave small side pockets (a side room, a hut, a viewpoint) 10 to 15 seconds off the main path. They reward curiosity with a human detail, then lead back.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل كل مهمة روتينية في لعبتك تنتهي خلال أقل من دقيقتين وتحمل أثناء تنفيذها احتكاكاً نفسياً أو كشفاً ملموساً؟
-> **شرط الرفض:** إذا تكرّر فعل روتيني صامت (جمع/تنظيف/إصلاح) أكثر من مرتين لإطالة مدة اللعب دون تصاعد توتّر أو كشف جديد، فالمقطع حشو ميت يجب بتره فوراً.
+### 7. Taste test
+> **Ask:** Does a new player reach each reveal without hitting an invisible wall or losing more than 15 seconds on an empty road?
+>
+> **Reject if:** you need floating arrows to keep people from getting lost, or the player walks back for more than two minutes with nothing new on the path.
 
----
+## 25. Let failure move the story forward
 
-## 24. التوجيه الجغرافي الذكي لمنع الضياع في ألعاب المشي السردية (Architectural Funneling Without Invisible Walls)
+**Use when:** you are handling failure, silence or bad luck and do not want players to reload.
 
-### 1. الجوهر البشري
-في ألعاب الاستكشاف السردي، لا شيء يحطّم سحر المكان أسرع من أن يصطدم اللاعب بـ «جدار هوائي غير مرئي» وسط ممر مفتوح، أو يضيع عشر دقائق في غابة متشابهة الأشجار يبحث عن المخرج الذي نسيه المصمّم. التوجيه الجغرافي الذكي هو فنّ الهمس المعماري: منحدر صخري تنزلق منه فلا تضطر للعودة الفارغة، خط إضاءة دافئ يجذب العين عبر ممر مظلم، وباب يُغلق خلفك طبيعياً بتبرير واقعي. اللاعب يشعر أنه حرّ يختار طريقه، بينما تتدفّق خطواته بإيقاع مضبوط بالثانية مع نبض القصة.
+### 1. Human core
+Save scumming drains a story. The player loses a roll, the game shuts the door, and they reload until the result is perfect. What is left has no scars. Failure should bend the story somewhere tenser: a late reply leaves an awkward silence, a lost roll brings a scar and someone on your trail.
 
-### 2. التنفيذ العملي
-- استخدم **القمع المعماري (Architectural Funneling)** لضبط الإيقاع: مساحات واسعة للاكتشاف وتبادل الحوارات الطويلة، تتضيّق تدريجياً عند نقاط التحوّل الدرامي إلى ممر واحد واضح (جسر، حبل نزول، شق صخري) يضمن مرور اللاعب بنقطة الكشف.
-- استبدل الجدران غير المرئية بـ **حدود فيزيائية مقنعة**: شجيرات كثيفة، جرف صخري حاد، مياه عميقة، سياج متهالك، أو أثاث مكدّس يبدو جزءاً طبيعياً من العالم.
-- ضع **إشارات قيادة بصرية (Leading Lines)** عند كل مفترق طرق: حبل كهربائي متدلٍّ، أثر أقدام، لافتة مسار، أو تباين إضاءة (نور دافئ على المخرج أمام ظل بارد على الحواف) يوجّه العين خلال 0.5 ثانية دون سهم UI.
-- امنع **التراجع الفارغ (Dead Backtracking)**: إذا عاد اللاعب عبر ممر مرّ به سابقاً، غيّر فيه عنصرَين على الأقل (إضاءة الغروب، صوت جديد، غرض مقلوب، أو اختصار مفتوح يقطع 60% من المسافة).
+### 2. In practice
+- Allow no dead end from bad luck or a single mistake. After a failed skill check or roll, the story moves one step forward at a concrete cost (a slice on a danger clock, a lost resource, a strained relationship, a harder alternate route) instead of "You failed, try again."
+- Make silence and a late reply a legitimate story choice with its own consequences and reactions. The game does not wait forever.
+- Use continuous single-slot autosave that records consequences as they happen, as long as no unfair bad ending denies the player the mystery over a small mistake.
+- Reward scars with unique scenes. Let 20% of the game's most beautiful and honest human moments appear only to someone who failed, lost or broke earlier.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غابة مستوية متشابهة بلا معالم، تصطدم فيها بحواف شفافة غير مرئية بين الأشجار، ثم تضطر للعودة 4 دقائق مشياً في صمت تام على الطريق نفسه بعد التقاط رسالة واحدة.
-- **حيّ ✅ (ذائقة بشرية):** تصعد عبر طريق غابي يقوده تباين لوني دافئ نحو برج المراقبة، وتنزل بحبل إلى الوادي فتُغلق العودة التلقائية طبيعياً وتُفتح أمامك زاوية كاميرا مدهشة تكشف سياجاً غامضاً بالتزامن تماماً مع سؤال ديليلا عبر اللاسلكي.
+### 3. Dead vs alive
+- **Dead:** you fail to persuade a guard. The door shuts for good and a prompt says "Mission failed. Press R to reload." The player retries three times and the story loses all weight.
+- **Alive:** the roll fails while you are hacking the station's system. You get half the information, and a silent alarm fills two slices of the pursuit clock. Now you have to ask for help from someone you were avoiding.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- استخدمت **Firewatch** التضاريس الطبيعية، والمنحدرات، والخطوط اللونية المتدرّجة من عمل Jane Ng وOlly Moss لتوجيه اللاعب بسلاسة عبر غابة شاسعة دون جدران خفية أو شاشة بوصلة صاخبة، مع ربط طول المسارات بتوقيت مكالمات اللاسلكي. ويلاحظ [Realism in Games: What makes Firewatch feel personal](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) أن التوجّه فيها بلا HUD، بخريطة ورقية وبوصلة فقط؛ وعن أسلوبها البصري راجع مقال [How Firewatch Translated 2D Concept Art Into a 3D Open World](https://ctrl500.com/art/how-firewatch-translated-2d-concept-art-into-a-3d-open-world/).
-- حوّلت **What Remains of Edith Finch** البيت العائلي المتراكب إلى متاهة خطّية مموّهة بعبقرية: ممرات سرية وأبواب مغلقة ونصوص عائمة في الفضاء تسحب العين من غرفة لأخرى بلا خريطة ولا ضياع ثانية واحدة، كما يبرز مقال [Vice on Edith Finch](https://www.vice.com/en/article/what-remains-of-edith-finch-perfectly-illustrates-gamings-storytelling-power/).
+### 4. In real games
+- *Citizen Sleeper* is built on partial success and failing forward, from tabletop games. A middling roll gives progress at a price. A failed roll pushes the story and its clocks toward new crises, as its creator explains in [How Citizen Sleeper was inspired by tabletop RPGs](https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work).
+- In *Oxenfree*, if you hesitate and miss the reply window, your friends keep talking and hold you to account for your silence. [The joy of Oxenfree's natural dialogue system](https://www.rockpapershotgun.com/the-joy-of-oxenfrees-natural-dialogue-system) describes that honest awkwardness.
+- In *Inscryption*, even losing to Leshy opens Deathcards and moves the story and the cabin's secrets forward. One stage of the game's development in the [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf) is named "Deathcard Cabin."
 
-### 5. تطبيقها في الإنتاج
-في Godot، طبّق اختبار «السير الصامت بلا UI»: اطلب من مختبِر لا يعرف الخريطة السير من البداية إلى النهاية دون أي نص توجيهي أو علامة هدف، وسجّل خريطة حرارية لنقاط تردّده (`Heatmap`). في كل نقطة توقّف فيها المختبر أكثر من 6 ثوانٍ حائراً، عدّل زاوية الإضاءة (`SpotLight3D`) أو أضف خطاً معمارياً مائلاً نحو المخرج بدل إضافة سهم إرشاد.
+### 5. In production
+In your Godot event tree, do not write an `on_fail()` that replays the same node. Give each check three standard exits (`Success`, `MixedCost`, `Complication`) that converge on the next main scene. Pass along a state tag (`scar_flag`) that changes later dialogue and situations. This diamond branching keeps the number of branches under control.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الإفراط في «النفق الخطّي الضيق» يخنق إحساس الاستكشاف ويجعل اللاعب يشعر أنه داخل قطار أشباح لا يملك فيه حرية الالتفات. اترك دوماً جيوباً جانبية صغيرة (غرفة جانبية، كوخ، إطلالة) تبعد 10–15 ثانية عن المسار الرئيسي وتكافئ الفضول بتفصيل إنساني ثم تعيدك بسلاسة للتيار الرئيسي.
+### 6. Limits
+Failing forward breaks down if it hides information the mystery needs with no other route to it, or if all choices seem to lead to the same canned result. The player must clearly see the scar's effect in at least two later situations.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يتحرّك اللاعب الجديد بسلاسة نحو كل كشف دون أن يصطدم بجدار غير مرئي أو يضيع أكثر من 15 ثانية في طريق فارغ؟
-> **شرط الرفض:** إذا احتجت لأسهم طافية فوق الأرض لمنع الضياع، أو عاد اللاعب مشياً لأكثر من دقيقتين في مسار مفرغ من أي حدث جديد، فالهندسة المكانية ميتة.
+### 7. Taste test
+> **Ask:** When the player fails a check, misses a reply or loses a round, does the story branch into something tenser without making them want to reload?
+>
+> **Reject if:** failure throws the player onto a repeating "try again" screen, or closes a story path with no interesting alternative.
 
----
+## 26. Keep every puzzle piece in plain sight
 
-## 25. تقدّم السرد عبر الفشل الجزئي بدل إجبار الإعادة المثالية (Fail-Forward Narrative Consequences)
+**Use when:** you are designing puzzles whose solution the player can read directly in the visible space.
 
-### 1. الجوهر البشري
-أسوأ عادة تقتل السحر العاطفي في الألعاب السردية هي **«إعادة التحميل الهوسي» (Save Scumming)**: حين يخطئ اللاعب في اختيار حواري أو يخسر رمية نرد فتغلق اللعبة الباب في وجهه، فيضطر للخروج للقائمة وإعادة التحميل حتى يحصل على «النتيجة المثالية». النتيجة؟ قصة معقّمة كالبلاستيك خالية من الندوب. في الحياة الحقيقية—وفي أعظم ألعاب الإثارة النفسية—الفشل لا يُوقف القصة، بل **يلوي عنقها نحو مسار أشد توتراً وصدقاً**؛ الرد الذي فات أوانه يصنع صمتاً محرجاً، ورمية النرد الخاسرة تجلب ندبة وملاحِقاً يضاعف الإثارة.
+### 1. Human core
+Most players give up on old point-and-click logic, where you combine a rubber chicken with a pulley to open a window. Working through an item list means guessing what the designer was thinking. When the weights, switches, lights, water and ropes are all on the same screen, the player can reason with their eyes.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **«لا طريق مسدود بسبب سوء حظ أو خطأ واحد»**: عند فشل اختبار مهارة أو رمية نرد، تقدّم القصة خطوة للأمام مع **كلفة ملموسة** (تتقدّم شريحة في عدّاد خطر، تخسر مورداً، تتوتر علاقة، أو تُجبر على طريق بديل أصعب) بدل جملة «فشلت، أعد المحاولة».
-- اجعل **الصمت وتأخر الرد خياراً سردياً شرعياً** له عواقبه وردود أفعاله الخاصة، لا مجرد فراغ ينتظر اللاعب للأبد.
-- اعتمد **حفظاً تلقائياً فورياً ومستمرّاً (Single-Slot Autosave)** يلتقط العواقب كما حدثت—بشرط ألا توجد شاشات «نهاية سيئة ظالمة» تحرم اللاعب من فهم الغموض بسبب خطأ صغير.
-- كافئ الندوب بمشاهد فريدة: اجعل 20% من أجمل وأصدق اللحظات البشرية في اللعبة لا تظهر إلا لمن أخفق أو خسر أو انكسر في موقف سابق.
+### 2. In practice
+- Put 100% of the puzzle's elements in one field of view, or within a 15-second walk, so cause and effect connect by looking.
+- Give each interactive element a clear visual line to its result: a yellow wire from the switch to the door, a pipe that shakes when the valve turns, a shadow that moves on the wall with the lamp.
+- Ban combining two items in a 2D menu unless the game is about crafting. Interact through the character's body and one built-in tool.
+- Escalate as A → B → A+B. Teach a simple environmental rule in a safe room (30 seconds), then a second rule, then combine them in one room under visual or time pressure.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تفشل في إقناع حارس أو في رمية حظ، فيغلق الباب نهائياً ويظهر تنبيه «فشلت المهمة — اضغط R لإعادة التحميل»، فيعيد اللاعب المحاولة ثلاث مرات حتى يملّ وتفقد القصة أي وزن.
-- **حيّ ✅ (ذائقة بشرية):** تخفق رمية النرد أثناء اختراق نظام المحطة؛ لا تتوقّف اللعبة، بل تحصل على نصف المعلومة المطلوبة بينما ينطلق إنذار صامت يملأ شريحتين من عدّاد المطاردة، فتتغير خطتك كلها وتضطر للاستعانة بشخصية كنت تتجنّبها.
+### 3. Dead vs alive
+- **Dead:** in front of a rusty door, you open a 24-slot bag and try "engine oil" with "cloth" with "screwdriver" until the code accepts the recipe only the writer thought of.
+- **Alive:** a heavy gate has a rope over it tied to a counterweight, with a water pump beside it. You push a metal cart onto the button and open the valve. The float rises, pulls the rope, and the gate opens in front of you. You never open a menu.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- بنيت **Citizen Sleeper** كلياً على فلسفة «النجاح الجزئي والفشل المتقدّم» (Fail-Forward) من ألعاب الطاولة: الرمية المتوسطة تمنحك التقدّم بثمن، والرمية الفاشلة لا توقف اللعبة بل تدفع القصة والعدّادات نحو أزمات مشوّقة جديدة، كما يشرح مبتكرها في [How Citizen Sleeper was inspired by tabletop RPGs](https://www.gamedeveloper.com/business/how-citizen-sleeper-was-inspired-by-tabletop-rpgs-and-gig-work).
-- في **Oxenfree**، إذا تردّدت وفاتتك نافذة الرد، لا تتجمّد اللعبة لتنتظر إجابتك المثالية بل يستمر الأصدقاء بالكلام ويحاسبونك على صمتك، ما يصنع إحراجاً إنسانياً صادقاً يرويه مقال [The joy of Oxenfree's natural dialogue system](https://www.rockpapershotgun.com/the-joy-of-oxenfrees-natural-dialogue-system).
-- وفي **Inscryption**، حتى خسارتك على الطاولة أمام Leshy تفتح لك بطاقات الموت (Deathcards) وتدفع السرد وأسرار الكوخ للأمام بدل إعادتك لنقطة الصفر. ولا عجب أن تحمل إحدى مراحل تطوير اللعبة في [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf) اسم «Deathcard Cabin».
+### 4. In real games
+- *Inside* has no inventory. Its puzzles (the hanging cage, the submarine, bodies floating in inverted water, the escape from the shock waves) can be read entirely in the level, with only jump and grab buttons. The [GDC Narrative Review on Playdead's INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf) counts the absence of text and description as the game's strongest element.
+- *Outer Wilds* has no bag of items to combine. Its puzzles are spatial and timed, read from the movement of planets, lights, the flashlight and the small camera. The talk [4D Level Design of Outer Wilds](https://gdconf.com/article/see-the-4d-level-design-of-outer-wilds-deconstructed-at-gdc-2020/) was announced as covering levels that control story delivery inside a physics simulation that changes over time.
 
-### 5. تطبيقها في الإنتاج
-في شجرة الأحداث داخل Godot، لا تكتب دالة `on_fail()` تعيد نفس العقدة؛ اجعل لكل اختبار **ثلاثة مخارج قياسية (`Success`، `MixedCost`، `Complication`)** تتقارب جميعها نحو المشهد الرئيسي التالي مع تمرير وسم حالة (`scar_flag`) يغيّر نبرة الحوار والموقف اللاحق دون تفجير عدد الفروع الإنتاجية (Diamond Branching).
+### 5. In production
+In Godot, use simple physical components you can reuse across the project (`PressurePlate`, `PulleyWeight`, `LightSensor`, `WaterLevelVolume`), wired with clean signals and visible cables (`Path3D` + `CSGPolygon3D`). Five solid components that react to each other can give you twenty puzzles without a line of item-combining code.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تسبّب الفشل المتقدّم في حجب معلومة جوهرية للغز دون بديل للحصول عليها، أو جعل اللاعب يشعر أن خياراته كلها تؤدي لنفس النتيجة المعلّبة بلا فرق ملموس، ينهار الإيمان بالنظام. يجب أن يرى اللاعب بوضوح أثر الندبة في موقفين لاحقين على الأقل.
+### 6. Limits
+A puzzle that needs exaggerated precision (a crate at 45 degrees to the millimeter) or hides a small switch in a dark corner is pixel hunting in 3D. Give each interactive element a contrast in color or motion that separates it from decor at once.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** حين يفشل اللاعب في اختبار أو يفوته ردّ أو يخسر جولة، هل تتفرّع القصة لوضع أكثر توتراً وإثارة دون أن يشعر بالحاجة لإعادة التحميل؟
-> **شرط الرفض:** إذا كان الفشل يرمي اللاعب إلى شاشة «أعد المحاولة» المتكررة، أو يغلق مساراً سردياً بلا بديل مثير، فالنظام ميت.
+### 7. Taste test
+> **Ask:** Can a player standing in the middle of the room understand how the pieces relate by looking, without opening a bag or guessing combinations?
+>
+> **Reject if:** the player has to try each inventory item on each door to guess what the designer wants. Move the puzzle into the environment.
 
----
+## 27. Alternate dread with wonder and warmth
 
-## 26. ألغاز بيئية سياقية بلا قوائم دمج أدوات غير منطقية (Inventory-Free Contextual World Puzzles)
+**Use when:** you are balancing anxiety with stretches of beauty and warmth so the player stays sensitive to it.
 
-### 1. الجوهر البشري
-اللاعب العام يهرب فوراً من ألغاز الـ Point-and-Click القديمة المصطنعة («ادمج دجاجة مطاطية مع بكرة حبل لتفتح نافذة!»). ذلك النوع من المنطق القائم على قوائم الأغراض يقطع الانغماس ويحوّل التحقيق إلى تخمين عشوائي (Pixel Hunting) في ذهن المصمّم. بالمقابل، حين يكون اللغز مدمجاً بالكامل داخل الفضاء المرئي—أوزان ومفاتيح وأضواء ومياه وحبال تقع كلها في إطار الشاشة نفسه—يعمل ذكاء اللاعب البصري والحدسي بلا حواجز، ويشعر أن العالم منطقي وحقيقي وقابل للقراءة بالعين.
+### 1. Human core
+Nobody stays frightened for six hours. After about twenty minutes of unbroken darkness and worry, players go numb and the game turns into gray noise. Follow a tight stretch of dread with sudden wonder, plain beauty, or human warmth around a campfire, and the player can feel the next wave.
 
-### 2. التنفيذ العملي
-- ضع **100% من عناصر اللغز داخل فضاء الرؤية الواحدة** (أو ضمن دائرة نصف قطرها 15 ثانية مشي) بحيث يربط العقل بين السبب والنتيجة بالنظر المباشر.
-- اربط كل عنصر تفاعلي بـ **خط بصري واضح للنتيجة**: سلك أصفر يمتد من المفتاح إلى الباب، أنبوب يهتز عند تدوير الصمام، أو ظل يتحرّك على الجدار مع حركة المصباح.
-- احظر تماماً **دمج غرضين داخل قائمة 2D** إلا إذا كانت اللعبة مبنية أصلاً على الحرفية اليدوية؛ تفاعل مباشرةً مع البيئة بجسد الشخصية وأداة واحدة مدمجة.
-- اصمم تصاعد الألغاز بقاعدة **A ← B ← A+B**: علّم اللاعب قاعدة بيئية بسيطة في غرفة آمنة (30 ثانية)، ثم قاعدة ثانية، ثم اجمعهما معاً في غرفة واحدة تحت توتر بصري أو زمني.
+### 2. In practice
+- Draw an emotional curve for each chapter. No continuous peak of tension runs longer than 8 to 15 minutes without 3 to 5 minutes of beauty, warmth or happy discovery after it.
+- Rotate three kinds of relief:
+  1. Visual or cosmic wonder: a sudden sunrise, a quiet forest, or striking architecture after a tight tunnel.
+  2. Musical or human warmth: a simple banjo or piano tune, an honest joke with a friend, a warm harbor.
+  3. The thrill of understanding: a beautiful piece of history comes clear and curiosity softens the fear.
+- Tie the music to the swing. Use tense silence or a low hum during dread, then bring in a warm string instrument with a clear melody as soon as the player steps into the open.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تقف أمام باب صدئ، فتفتح حقيبة من 24 خانة وتحاول عشوائياً دمج «زيت محرك» مع «قطعة قماش» و«مفك» حتى يقبل الكود التركيبة السرية التي خطرت ببال الكاتب وحده.
-- **حيّ ✅ (ذائقة بشرية):** ترى بوابة ثقيلة فوقها حبل موصول بثقل موازن ومضخة ماء بجانبها؛ تدفع عربة معدنية فوق الزر وتفتح صمام الماء ليرتفع العوّام فيسحب الحبل ويفتح البوابة أمام عينيك دون فتح قائمة واحدة طوال اللعبة.
+### 3. Dead vs alive
+- **Dead:** six straight hours of dark corridors, blood on the walls, heavy noise and depressed characters, with no smile and no breath. By the second hour the player is tired and does not care.
+- **Alive:** you have just escaped the giant fish of Dark Bramble and your heart is pounding. Back in orbit, you raise the signal scope and hear your friends playing around campfires scattered across space. You listen for a while before the next puzzle.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- خلت **Inside** تماماً من أي قائمة مخزون؛ كل ألغازها العبقرية (القفص المعلّق، الغواصة، الأجسام العائمة في الماء المقلوب، والهروب من موجات الصدمة) مقروءة بصرياً بالكامل في فضاء المرحلة وبزّرَي قفز وإمساك فقط. وتعدّ ورقة [GDC Narrative Review on Playdead's INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf) غياب النص والوصف أقوى عناصر اللعبة.
-- وفي **Outer Wilds**، لا توجد حقيبة أغراض لدمج المفاتيح؛ كل الألغاز مكانية وزمنية سياقية تُقرأ من حركة الكواكب والأنوار والكشاف والكاميرا الصغيرة فقط. وقد أُعلن أن محاضرة [4D Level Design of Outer Wilds](https://gdconf.com/article/see-the-4d-level-design-of-outer-wilds-deconstructed-at-gdc-2020/) تتناول مراحل تتحكّم في تسليم السرد داخل محاكاة فيزيائية تتغيّر مع الزمن.
+### 4. In real games
+- *Outer Wilds* moves from suffocating in the ocean depths, or panic at blind creatures, to toasting food by the campfire under the stars with a warm banjo tune. The [Outer Wilds GDC Talk](https://www.youtube.com/watch?v=QaGu9tGCNbI) says that controlling tone, by mixing light tales with tragic ones, mattered a great deal in the writing.
+- *Dredge* built its commercial and creative identity on this swing, with relaxing daytime sun and warm colors against cosmic fog at night, as documented in [Crafting Dredge: Cozy Atmospheric Horror](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror).
+- *Night in the Woods* balances economic collapse and cult rituals with young, warm humor and autumn music. [Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods) sees Mae's three friends as her support in her darkest hours.
 
-### 5. تطبيقها في الإنتاج
-في Godot، استخدم مكوّنات فيزيائية بسيطة قابلة لإعادة الاستخدام في كل المشروع (`PressurePlate`، `PulleyWeight`، `LightSensor`، `WaterLevelVolume`) مربوطة بإشارات نظيفة وكابلات مرئية (`Path3D` + `CSGPolygon3D`). خمسة مكوّنات بيئية صلبة تتفاعل فيما بينها تنتج عشرين لغزاً عبقرياً بلا سطر كود واحد لقائمة دمج أدوات.
+### 5. In production
+Keep an emotional heat map (`PacingBeatSheet`) for each chapter. Color each 10-minute scene between dark blue (dread, suffocation) and warm gold (wonder, warmth). If you find two dark blue cells in a row with no gold between them, add a moment of visual stillness or a warm conversation before moving on.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تطلّبت الألغاز البيئية دقة فيزيائية مبالغاً فيها (وضع صندوق بزاوية 45 درجة بالملّيمتر) أو أخفت مفتاحاً صغيراً في زاوية مظلمة لا تراه العين، نعود لفخ الـ Pixel Hunting لكن بثلاثية الأبعاد. يجب أن يكون لكل عنصر تفاعلي تباين لوني أو حركي يميّزه عن الديكور فوراً.
+### 6. Limits
+A crude joke in the middle of a harsh tragedy, such as a Marvel-style quip over a friend's body, destroys credibility. Root the relief in the world's own tone: honest quiet, natural beauty, calm tenderness.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب يقف في منتصف الغرفة أن يفهم علاقة عناصر اللغز ببعضها بالنظر المباشر دون فتح حقيبة أغراض أو تخمين تركيبات؟
-> **شرط الرفض:** إذا اضطر اللاعب لتجربة كل غرض في مخزونه على كل باب في الغرفة ليحزر ما يريده المصمّم، فاللغز ميت ويجب نقله للبيئة نفسها.
+### 7. Taste test
+> **Ask:** Does each hour of play hold at least two clear waves of tension followed by beautiful or human relief?
+>
+> **Reject if:** the game stays on one dark note for more than 25 continuous minutes with no breath of wonder or warmth.
 
----
+## 28. Make power cost something the player loves
 
-## 27. التأرجح الإيقاعي بين الرهبة والانبهار لمنع التبلّد (Dread-to-Wonder Emotional Oscillation)
+**Use when:** you are building mechanical choices that require giving up something concrete and dear.
 
-### 1. الجوهر البشري
-الجهاز العصبي البشري لا يستطيع البقاء في حالة رعب متواصل لمدة ست ساعات؛ بعد عشرين دقيقة من الظلام والقلق المستمر، يُفعّل الدماغ آلية التخدير الدفاعي فتتحوّل اللعبة إلى ضجيج رمادي مملّ. سرّ الخلود العاطفي في أعظم ألعاب الغموض هو **موجة التنفّس بين القطبين**: انقباض خانق ورهبة كونية، تليها فجأة فسحة دهشة أو جمال صافٍ أو دفء إنساني حول نار مخيم. ذلك الهدوء الدافئ ليس تشتيتاً عن الرعب، بل هو الشاحن الذي يعيد لأعصابك حساسيّتها الحادّة قبل أن تضربك الموجة التالية من الرهبة.
+### 1. Human core
+Choosing between a stronger sword and a weaker one is arithmetic. Players remember the decision that charged them something they were attached to: slaughtering the small creature card that stayed with them all run to summon the wolf that saves them, or taking the last medicine from a crew member so their plan survives. When the core mechanic makes every power cost a felt sacrifice, each tactical decision has a moral side.
 
-### 2. التنفيذ العملي
-- ارسم **منحنى الإيقاع العاطفي لكل فصل** بحيث لا تتجاوز أي ذروة توتر أو رعب متواصلة **8 إلى 15 دقيقة** دون أن يعقبها متنفس جمال أو دفء أو اكتشاف مبهج يستغرق **3 إلى 5 دقائق**.
-- استخدم **ثلاثة أنواع من «فسحات الانبهار»** بالتناوب:
-  1. **انبهار بصري/كوني:** منظر شروق مفاجئ، غابة هادئة، أو معمار ساحر بعد الخروج من نفق خانق.
-  2. **دفء موسيقي/بشري:** لحن بانجو أو بيانو بسيط، مزحة صادقة مع صديق، أو ميناء دافئ.
-  3. **نشوة فهم (Aha!):** لحظة تتكشّف فيها قطعة جميلة من التاريخ تخفّف الخوف بالفضول.
-- اربط **الموسيقى بالتأرجح**: صمت متوتر أو همهمة منخفضة أثناء الرهبة ← دخول آلة وترية دافئة بنغمة واضحة فور الخروج إلى الفسحة المفتوحة.
+### 2. In practice
+- Build the core currency on loss instead of free collecting. A powerful action or an opened path requires sacrificing something the player owns now and can see: a card with a name and personality, a dear tool, a body part, a critical survival resource.
+- Give it a small human or sensory presence before the moment comes. The card's eyes look at you, it moans briefly, you have talked with it before.
+- Make sacrifices hard to undo within the run. Keep the gap visible in the interface, or audible as a missing voice, for the rest of the chapter.
+- Set survival against morals. The cruel sacrifice must be tactically tempting (a clear 40 to 60% advantage), or there is no conflict.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ست ساعات متواصلة من الممرات المعتمة، والدماء على الجدران، وموسيقى التشويش الثقيل، والشخصيات المكتئبة بلا لحظة جمال أو ابتسامة أو تنفّس واحدة؛ فيشعر اللاعب بالتعب واللامبالاة في الساعة الثانية.
-- **حيّ ✅ (ذائقة بشرية):** تخرج للتو من رعب أسماك الظلام العملاقة في Dark Bramble وقلبك يخفق بعنف، فتعود إلى مدار الكوكب وتستمع عبر لاقط الإشارات إلى أصدقائك يعزفون حول نيران المخيمات المتفرقة في الفضاء، فتملأ عينيك دمعة دهشة وسلام قبل الغوص في اللغز التالي.
+### 3. Dead vs alive
+- **Dead:** blue mana refills by itself each turn, so you play your cards at no emotional price. Or the sacrifice option asks for a worthless duplicate you have no tie to.
+- **Alive:** you lay the Squirrel on the altar, or the stoat card that has talked to you and warned you since the start, and press the knife. It whispers a reproach before you summon the beast that will save you this turn.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تبرع **Outer Wilds** في هذا التأرجح كمعزوفة موسيقية: تنتقل من رهبة الاختناق في أعماق المحيط أو الفزع من الكائنات العمياء إلى نشوة الشواء بجانب نار المخيم ومشهد النجوم ولحن البانجو الدافئ. وتذكر [Outer Wilds GDC Talk](https://www.youtube.com/watch?v=QaGu9tGCNbI) أن ضبط النبرة، بمزج الحكايات الخفيفة بالمفجعة، كان أمراً كبير الأهمية في الكتابة.
-- صنعت **Dredge** هويتها التجارية والإبداعية الكاملة على هذا التأرجح بالذات («Cozy Atmospheric Horror»)—شمس نهارية مريحة وألوان دافئة مقابل ضباب كوني مقشعر ليلاً، كما توثّق دراسة [Crafting Dredge: Cozy Atmospheric Horror](https://unity.com/resources/crafting-dredge-cozy-atmospheric-horror).
-- ووازنت **Night in the Woods** كآبة الانهيار الاقتصادي وطقوس الطائفة بلحظات فكاهة شبابية حارّة وموسيقى خريفية ساحرة. ويرى [Narrativizing Night in the Woods](https://www.gamedeveloper.com/design/narrativizing-night-in-the-woods) أن أصدقاء Mae الثلاثة هم سندها في أحلك ساعاتها.
+### 4. In real games
+- *Inscryption* makes blood and sacrifice its tactical and philosophical pulse, from slaughtering squirrels and talking cards on the table, to risking a dear card at the campfire, to giving an eye and teeth to tip the scales. Even Daniel Mullins's GDC talk was titled *Sacrifices Were Made*, as its slides show: [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf).
+- The tragedy of *Mouthwashing* turns on selfishly sacrificing other people, limbs and supplies to stay alive in a doomed ship, so each tactical step by the narrator is felt as a moral crime. For more, see the [MinnMax interview](https://www.youtube.com/watch?v=bSK8kWoAlD0).
 
-### 5. تطبيقها في الإنتاج
-علّق على جدار التطوير (أو في ملف تصميم الفصل) **خريطة حرارة عاطفية (`PacingBeatSheet`)** تلوّن كل مشهد بـ 10 دقائق بين الأزرق الداكن (رهبة/اختناق) والذهبي الدافئ (انبهار/دفء). إذا وجدت ثلاث خانات زرقاء داكنة متتالية بلا خانة ذهبية تفصلها، ازرع فوراً لحظة سكون بصري أو حوار إنساني دافئ قبل المضي قدماً.
+### 5. In production
+In Godot, do not make the cost of an action a number such as `mana -= 2`. Route it through a `sacrifice(entity_ref)` function that triggers a short time stop (`hit_stop = 0.08s`), a distinctive sound, and a permanent change to the board or to a record of the lost (`MemorialLog`).
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا جاءت لحظة المزاح أو الدفء فجّة وساذجة في منتصف مأساة قاسية (مثل نكتة مارفل الساخرة فوق جثة صديق)، تدمّر المصداقية الدرامية بالكامل. يجب أن يكون «الانبهار» متجذّراً في نبرة العالم نفسها (هدوء صادق، جمال طبيعي، أو حنان هادئ لا تهريج مبتذل).
+### 6. Limits
+Harsh sacrifices forced at random each minute cause compassion fatigue. The player closes off and treats all characters and tools as cheap fuel. Balance real moments of attachment against rare, calculated sacrifices.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تحتوي كل ساعة لعب على موجتَين واضحتَين على الأقل من التوتر والانفراج الجمالي/الإنساني تمنع تبلّد أعصاب اللاعب؟
-> **شرط الرفض:** إذا بقيت اللعبة على وتيرة رعب داكن أحادي اللون والنغمة لأكثر من 25 دقيقة متصلة بلا متنفس دهشة أو دفء، فالإيقاع ميت.
+### 7. Taste test
+> **Ask:** Did the player hesitate for real seconds before a tactical sacrifice because they were attached to what they would lose, and was the price clear after it was gone?
+>
+> **Reject if:** decisions cost only energy that refills for free, or abstract numbers the player spends without regret.
 
----
+## 29. Set a runtime budget and cut the padding
 
-## 28. القرار التكتيكي المدفوع بالتضحية الملموسة المؤلمة (Sacrifice-Driven Decision Mechanics)
+**Use when:** you are tuning the rhythm of reveals and cutting filler from the whole game.
 
-### 1. الجوهر البشري
-الاختيار بين «سيف أقوى» و«سيف أضعف» ليس قراراً؛ بل عملية حسابية سهلة. القرار الذي يعلق في ذاكرة اللاعب لسنوات هو الذي يطلب منك **دفع ثمن ملموس ومؤلم من شيء تعلّقت به فعلاً**: أن تذبح بطاقة مخلوق صغير رافقك طوال الجولة لتستدعي ذئباً ينقذك من الموت، أو أن تتخلّى عن المورد الطبي الأخير لأحد أفراد الطاقم كي تنجو خطتك. حين تُبنى الميكانيكية الأساسية نفسها على قانون «كل قوّة لها تضحية محسوسة»، يكتسب كل قرار تكتيكي طعماً أخلاقياً لا يُمحى.
+### 1. Human core
+"Longer is better" has hurt a lot of indie mysteries. Players work, study and have limited time. Give them 3 to 8 dense hours and they finish shaken, write a long review and tell their friends. A 12-hour game with 6 hours of repeated walking and filler to justify the price gets dropped halfway.
 
-### 2. التنفيذ العملي
-- اجعل **عملة اللعب الأساسية مبنية على الفقد لا على التجميع المجاني**: لاستدعاء فعل قوي أو فتح طريق، يجب التضحية بعنصر تملكه الآن وتراه بعينيك (بطاقة ذات اسم وشخصية، أداة عزيزة، عضو، أو مورد نجاة حرج).
-- امنح العنصر الذي ستضحّي به **حضوراً إنسانياً أو حسّياً صغيراً** قبل لحظة التضحية (عينا البطاقة تنظران إليك، صوت أنين قصير، حوار سابق معه) ليشعر اللاعب بوخزة الفقد لا برقم يُطرح.
-- صمّم **تضحيات غير قابلة للتراجع السهل** داخل الجولة، بحيث يظل الفراغ الذي تركته القطعة المفقودة مرئياً في واجهتك أو في غياب صوتها لبقية الفصل.
-- اخلق **توتّراً مستمراً بين النجاة والأخلاق**: يجب أن تكون التضحية القاسية مغرية تكتيكياً حقاً (تمنحك تفوقاً واضحاً بـ 40–60%) وإلا لن يختبر اللاعب صراعاً نفسياً حقيقياً.
+### 2. In practice
+- Apply a density rule. Any continuous 15 minutes must contain one of three things: a reveal that reinterprets earlier information, a concrete shift in mechanics or environment, or a memorable emotional peak.
+- Set the target runtime before production, by structure:
+  - Dense linear experience (*Mouthwashing*, *Inside*, *Edith Finch*, *Firewatch*): 2.5 to 5 hours with no fat.
+  - Open exploration or a hybrid loop (*Dredge*, *Inscryption*, *Citizen Sleeper*, *Outer Wilds*): 7 to 15 hours, ending before the loop gets dull.
+- Hold a "kill your darlings" session two months before launch. Cut 15 to 20% of the empty corridors, repeated dialogue and weak transitional levels.
+- Match the price and store page honestly to the real length. Players respect a fairly priced 3-hour game and resent a 4-hour game with 3 more hours of filler.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نظام مانا أزرق يتجدّد تلقائياً كل دور لتلعب أوراقك بلا أي ثمن عاطفي، أو خيار تضحية يطلب منك التخلي عن غرض مكرّر لا قيمة له ولا علاقة لك به.
-- **حيّ ✅ (ذائقة بشرية):** تضع بطاقة «السنجاب» أو بطاقة «ابن عرس» الذي يتحدث إليك ويحذّرك منذ بداية اللعبة فوق مذبح التضحية وتضغط بالسكين لتضحّي بدمه فتسمعه يهمس بعتاب قبل أن تستدعي الوحش الذي سينقذك في هذا الدور.
+### 3. Dead vs alive
+- **Dead:** a story good for three hours. The developer fears refunds and adds 3 repeated key hunts, an hour-long dark maze and slow walking to reach 6 hours. Players refund at minute 40 out of boredom.
+- **Alive:** a tight experience of exactly 3 hours. Every ten minutes the time, the place or the angle on the truth changes, and no scene resembles the last. The player finishes in one night and thinks about it for a week.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- حوّلت **Inscryption** ميكانيكية «الدم والتضحية» إلى نبضها الفلسفي والتكتيكي (حتى عنوان محاضرة GDC كان *Sacrifices Were Made*): من ذبح السناجب والبطاقات الناطقة على الطاولة، إلى حرق بطاقة عزيزة على نار المعسكر أو التضحية بعينك وأسنانك لترجيح الميزان. وعنوان شرائح Daniel Mullins نفسه شاهد على ذلك: [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf).
-- وفي **Mouthwashing**، تدور المأساة النفسية حول التضحية الأنانيّة بالآخرين وبالأطراف وبالمؤن للبقاء داخل سفينة محكوم عليها بالفناء، مما يجعل كل خطوة تكتيكية للراوي جريمة أخلاقية محسوسة. وللاستزادة: [مقابلة MinnMax](https://www.youtube.com/watch?v=bSK8kWoAlD0).
+### 4. In real games
+- *What Remains of Edith Finch* (about two and a half hours), *Inside* (3 to 4 hours), *Firewatch* (4 hours) and *Mouthwashing* (3 hours) earned classic status and very strong Steam reviews through density and a refusal to stretch. In [Why I Loved Edith Finch](https://www.gamedeveloper.com/design/why-i-loved-quot-edith-finch-quot-), Raph Koster describes it as more captivating despite being short. [Realism in Games: What makes Firewatch feel personal](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) links the appeal of *Firewatch* to its ordinary, quiet day.
+- The player discussion [Why are most indie horror games just becoming a chore simulator?](https://www.reddit.com/r/HorrorGaming/comments/1ndcjdh/why_are_most_indie_horror_games_just_becoming_a/) complains that padding with routine tasks makes the imitators all alike.
 
-### 5. تطبيقها في الإنتاج
-في أنظمة اللعب بـ Godot، لا تجعل كلفة الأفعال مجرد رقم `mana -= 2`؛ اربطها بدالة `sacrifice(entity_ref)` تُشغّل لحظة توقّف زمني قصيرة (`hit_stop = 0.08s`) وصوتاً مميزاً وتغييراً دائماً في حالة اللوحة أو سجل الذكريات (`MemorialLog`). هذا التفاعل الصغير يجعل النظام الرياضي البسيط ينبض بثقل درامي ضخم.
+### 5. In production
+Record a full playthrough without skipping. Watch it at `2x` with a timer beside you. Put a red mark on any stretch longer than 3 minutes where you want to fast-forward because it adds no mechanic, tension or information. Delete it or merge it into the previous scene.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا فُرضت التضحيات القاسية بشكل عشوائي ومجاني كل دقيقة، سيغلق اللاعب قلبه عاطفياً ويتعامل مع كل الشخصيات والأدوات كـ «وقود رخيص» (Compassion Fatigue). وازن بين لحظات تعلّق حقيقية وبين لحظات التضحية النادرة والمحسوبة.
+### 6. Limits
+Short does not mean amputated. Do not cut the emotional setup or rush the ending like an encyclopedia summary. Remove moments that are empty of meaning, and keep the silence, reflection and warm routine that charge the story.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تردّد اللاعب لثوانٍ حقيقية قبل تنفيذ تضحية تكتيكية لأنه كان متعلّقاً بما سيفقده، وهل كان للعنصر المفقود ثمن واضح وملموس بعد رحيله؟
-> **شرط الرفض:** إذا كانت كلفة القرارات مجرد طاقة تتجدّد مجاناً أو أرقام مجردة لا يشعر اللاعب بأي أسف عند إنفاقها، فالميكانيكية ميتة.
+### 7. Taste test
+> **Ask:** In a full recording of your game, does each 15 minutes offer a new idea, reveal or feeling worth the player's time?
+>
+> **Reject if:** any section longer than 10 minutes repeats the same action and the same information to stretch the hour count. Cut it.
 
----
+## 30. End with a farewell the player performs
 
-## 29. كثافة العمر القصير المركّز بلا مطّ مصطنع للساعات (Tight 3–10 Hour Runtime Integrity)
+**Use when:** you are designing a final chapter that gathers the player's skills into one interactive ending.
 
-### 1. الجوهر البشري
-أكبر كذبة تسويقية دمّرت ألعاب الغموض المستقلة هي الاعتقاد بأن «اللعبة الأطول أفضل». اللاعب العام على Steam يعمل ويدرس ويملك وقتاً محدوداً؛ حين يمنحك 3 إلى 8 ساعات محترمة لا تخلو دقيقة فيها من اكتشاف جديد أو تحوّل ميكانيكي أو جملة تصفع الروح، يغلق اللعبة بدموع أو بقشعريرة ويكتب فوراً مراجعة إيجابية طويلة ويرشّحها لكل صديق. أما اللعبة التي تمتد 12 ساعة منها 6 ساعات مشي مكرّر ومهام حشو لتبرير السعر، فتُترك في المنتصف ولا يعود إليها أحد أبداً.
+### 1. Human core
+Many excellent mysteries fail in the last quarter hour, with a long cutscene that explains everything or a clumsy boss unlike anything before it. A lasting finale asks for everything the player has learned, even the broken rules, in one closing act they perform themselves.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **«الكثافة كل 15 دقيقة»**: في أي ربع ساعة متصلة من لعبتك، يجب أن يحدث واحد من ثلاثة: كشف سردي يعيد تأويل معلومة سابقة، أو تحوّل ملموس في ميكانيكية/بيئة اللعب، أو ذروة عاطفية لا تُنسى.
-- حدّد **الميزانية الزمنية المستهدفة قبل الإنتاج** حسب بنية لعبتك:
-  - تجربة خطّية مكثّفة (مثل *Mouthwashing*، *Inside*، *Edith Finch*، *Firewatch*): **2.5 إلى 5 ساعات** بلا جرام شحم واحد.
-  - استكشاف مفتوح أو حلقة لعب هجينة (مثل *Dredge*، *Inscryption*، *Citizen Sleeper*، *Outer Wilds*): **7 إلى 15 ساعة** تنتهي قبل أن تتكرر الحلقة بملل.
-- أجرِ **«جلسة البتر القاسي» (Kill Your Darlings Cut)** قبل الإطلاق بشهرين: احذف 15–20% من الممرات الفارغة والحوارات المكرّرة والمراحل الانتقالية الضعيفة. كل ساعة تحذفها ترفع متوسط تقييمك على Steam.
-- طابِق **السعر ووصف صفحة المتجر** بصدق مع الطول الحقيقي؛ اللاعب يحترم لعبة عبقرية مدتها 3 ساعات بسعر عادل ويكره لعبة 4 ساعات مملوءة بحشو 3 ساعات إضافية.
+### 2. In practice
+- List the 3 to 4 most important skills or laws the player discovered, such as signal tuning, a physical law, a fact about time and a symbolic sacrifice.
+- Design a final journey of 12 to 20 minutes with no arbitrary death and no grind. It calls on all of them in a rising sequence, like instruments joining one at a time.
+- Save the very last action for the player's hand. They start the melody, play the last card, or roll the mass toward the light. Do not hand that press to a video.
+- Let each step add a layer to the closing music until it is complete at the farewell.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قصة رائعة تكفي لثلاث ساعات، لكن المطور يخشى طلبات الاسترجاع فيحشوها بـ 3 مفاتيح مكررة ومتاهة ظلام تستغرق ساعة ومشي بطيء لرفع الزمن إلى 6 ساعات؛ فيستردّ اللاعبون أموالهم في الدقيقة 40 بسبب الملل.
-- **حيّ ✅ (ذائقة بشرية):** تجربة مشدودة مدتها 3 ساعات بالضبط؛ كل عشر دقائق تغيّر الزمان أو المكان أو زاوية الحقيقة، ولا تحتوي على مشهد واحد يشبه ما قبله، فينهيها اللاعب في جلسة ليلية واحدة ويبقى يفكر بها أسبوعاً كاملاً.
+### 3. Dead vs alive
+- **Dead:** after 8 hours of thoughtful mystery, the game ends on a boss with a red health bar and lasers, or a 12-minute cutscene in which the villain explains the plot.
+- **Alive:** you stop the time core, pass silently between blind monsters and enter the secret coordinates. In a dark forest you find your friends' instruments with the signal scope. Together you play a new universe into being, then you jump into the glowing sphere yourself.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- استطاعت **What Remains of Edith Finch** (حوالي ساعتين ونصف) و**Inside** (3–4 ساعات) و**Firewatch** (4 ساعات) و**Mouthwashing** (3 ساعات) تحقيق مكانة كلاسيكية ومراجعات ساحقة على Steam تحديداً بسبب كثافتها المدهشة ورفضها المطّ. ويصف Raph Koster في [Why I Loved Edith Finch](https://www.gamedeveloper.com/design/why-i-loved-quot-edith-finch-quot-) لعبة Edith Finch بأنها آسرة أكثر رغم قصرها، ويربط مقال [Realism in Games: What makes Firewatch feel personal](https://www.gamedeveloper.com/design/realism-in-games-what-makes-firewatch-feel-personal) جاذبية Firewatch بعادية يومها وهدوئه.
-- في المقابل، يشكو نقاش مجتمع اللاعبين في [Why are most indie horror games just becoming a chore simulator?](https://www.reddit.com/r/HorrorGaming/comments/1ndcjdh/why_are_most_indie_horror_games_just_becoming_a/) من أن الحشو بمهام روتينية يجعل المقلّدات متشابهة.
+### 4. In real games
+- The *Outer Wilds* finale gathers the laws of physics and time you learned into one tense last trip with the Warp Core. Then the `Signalscope` becomes a way to bring your friends to a last campfire. The [Outer Wilds GDC Talk](https://www.youtube.com/watch?v=QaGu9tGCNbI) sees the payoff as finishing the journey the Nomai began.
+- In *Inscryption*, while data is erased around you, `Leshy` quietly asks for one last round of cards with no scales, winning or losing. Mullins notes in the [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf) that the further apart a game's parts are, the more they need a link.
+- In *Inside*, the climax joins the changed body, the physics and the destruction in an escape that ends in complete stillness on a lit shore, as analyzed in the [GDC Narrative Review on Playdead's INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf).
 
-### 5. تطبيقها في الإنتاج
-سجّل فيديو كاملاً للعبك (Full Playthrough) دون تخطي، ثم شاهده مسرّعاً `2x` مع مؤقت بجانبك؛ أي مقطع يستمر أكثر من 3 دقائق وأنت تميل للضغط على «تقديم للأمام» فيه لأنه لا يضيف ميكانيكية ولا توتراً ولا معلومة جديدة، ضع عليه علامة حمراء واحذفه أو ادمجه في المشهد السابق.
+### 5. In production
+Design the ending on paper early, even in the first month, as a map that joins the core mechanics. Do not glue it on in the last week. It reuses existing systems, so its code cost is low. Put 80% of the effort into music timing, lighting, and how the last moment feels in the hand.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-قصر العمر لا يعني البتر المخلّ الذي يقطع التمهيد العاطفي أو يسرّع النهاية كأنها ملخص ويكيبيديا! الكثافة تعني حذف **اللحظات الفارغة من المعنى**، بينما تبقى لحظات الصمت والتأمل والروتين الدافئ ضرورية طالما أنها تشحن القصة.
+### 6. Limits
+If the finale sends the player back five times over a timing mistake, or kills them repeatedly in the last two minutes, anger replaces the tears. Keep the tension high in touch and sound, the failure margin forgiving, and the save points very close.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو شاهدت تسجيلاً كاملاً للعبتك من البداية للنهاية، هل يقدم كل 15 دقيقة فكرة أو كشفاً أو شعوراً جديداً يستحق وقت اللاعب؟
-> **شرط الرفض:** إذا وُجدت فقرة تزيد عن 10 دقائق تكرّر نفس الفعل ونفس المعلومة فقط لإطالة عدّاد الساعات، فالإيقاع ميت ويجب بتر الحشو فوراً.
-
----
-
-## 30. ذروة ميكانيكية تجمع كل ما تعلّمته في طقس وداع واحد (Climactic Mechanical Synthesis Finale)
-
-### 1. الجوهر البشري
-خيبة الأمل الكبرى في كثير من ألعاب الغموض الممتازة تحدث في آخر ربع ساعة: تسحب اللعبة يد التحكّم من يديك وتُجلسك لمشاهدة مشهد سينمائي طويل يشرح كل شيء، أو ترمي عليك زعيم قتال أخرق لا يشبه شيئاً لعبته من قبل. الذروة الخالدة في هذا التصنيف تفعل العكس تماماً: تحوّل الوداع الأخير إلى **طقس تفاعلي مهيب يجمع كل ما تعلّمته بيديك وعقلك طوال الرحلة**—المعرفة، والأدوات التناظرية، والقواعد الفيزيائية، وحتى القواعد المكسورة—في فعل ختامي واحد تصنعه أنت بنفسك فتخرج وأنت تشعر أنك لم «تشاهد» النهاية، بل أدّيتها.
-
-### 2. التنفيذ العملي
-- اجرد قائمة **أهم 3 إلى 4 مهارات أو قوانين** اكتشفها اللاعب طوال اللعبة (مثلاً: موالفة الإشارة + قانون فيزيائي + حقيقة زمنية + تضحية رمزية).
-- صمّم **رحلة ختامية مدتها 12 إلى 20 دقيقة** بلا موت تعسفي ولا حواجز طحن، تتطلّب استدعاء كل تلك القوانين بتتابع سلس متصاعد كسيمفونية تُجمع فيها الآلات واحدة تلو الأخرى.
-- احفظ **آخر فعل في اللعبة بالكامل ليد اللاعب**: هو الذي يضغط لإطلاق اللحن، أو يقفز في الشقّ، أو يلعب الورقة الأخيرة مع الخصم المحتضر، أو يدحرج الكتلة نحو الضوء؛ لا تسرق منه الضغطة الأخيرة بمشهد فيديو!
-- اربط الذروة بتحول صوتي وموسيقي متكامل: كل خطوة ينفّذها اللاعب تضيف طبقة جديدة للموسيقى الختامية حتى تكتمل المقطوعة عند لحظة الوداع.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بعد 8 ساعات من الغموض والتأمل الذكي، ينتهي الفصل الأخير إما بمعركة زعيم تقليدية بشريط صحة أحمر يطلق ليزراً، أو بمشهد سينمائي سلبي مدته 12 دقيقة يجلس فيه الشرير ليشرح الحبكة بالكامل.
-- **حيّ ✅ (ذائقة بشرية):** تستخدم كل ما اكتشفته عبر النظام الشمسي—إيقاف نواة الوقت، العبور بصمت بين الوحوش العمياء، إدخال الإحداثيات السرية، ثم التقاط آلات أصدقائك واحداً تلو الآخر بجهاز الإشارات وسط غابة مظلمة لتعزفوا معاً لحن ولادة الكون الجديد قبل أن تقفز بيدك في الكرة المضيئة.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تُعدّ خاتمة **Outer Wilds** أبلغ طقس وداع ميكانيكي في تاريخ الألعاب: تجمع في رحلة واحدة أخيرة تحت توتّر سحب الـ Warp Core كل قانون فيزيائي وزمني تعلّمته، ثم تحوّل جهاز الـ `Signalscope` من أداة تحقيق إلى أداة لجمع أصدقائك حول نار المخيم الأخيرة. وترى [Outer Wilds GDC Talk](https://www.youtube.com/watch?v=QaGu9tGCNbI) أن ثمرة الخاتمة أنك تُتمّ رحلة الـ Nomai وتنهي ما بدأوه.
-- في **Inscryption**، بينما يتلاشى ملف اللعبة وتُمسح البيانات حولك، يطلب منك خصمك القديم `Leshy` بهدوء حزين أن تلعبا جولة ورق أخيرة بلا ميزان ولا فوز ولا خسارة—يختفي فيها الحماس التنافسي وتبقى الميكانيكية نفسها طقس وداع إنساني. ويلاحظ Mullins في [Inscryption GDC 2022 Post-Mortem](https://media.gdcvault.com/GDC+2022/Speaker+Slides/GDC22_Inscryption_Post-Mortem.pdf) أنه كلما تباعدت أجزاء اللعبة اشتدّت الحاجة إلى ما يربطها.
-- وفي **Inside**، تجمع الذروة تحوّل الجسد والفيزياء والتحطيم في هروب ساحق يتصاعد حتى السكون التام على شاطئ مُضاء، كما تحلّل ورقة [GDC Narrative Review on Playdead's INSIDE](https://media.gdcvault.com/gdc2017/GameNarrativeReview/John%20Myres_GDCNarrativeContest2016.pdf).
-
-### 5. تطبيقها في الإنتاج
-صمّم **مشهد الخاتمة مبكراً على الورق** (حتى في الشهر الأول للإنتاج) كخريطة تجميع للميكانيكيات الأساسية، لا كفصل تلصقه في آخر أسبوع حين ينفد الوقت والميزانية! لأنها تعيد توظيف نفس أنظمة وأدوات اللعبة الموجودة أصلاً، فإن كلفتها البرمجية منخفضة، بينما يذهب 80% من الجهد إلى توقيت الموسيقى، والإضاءة، وسلاسة اللحظة الأخيرة في يد اللاعب.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّلت الذروة التجميعية إلى «امتحان صعوبة مفرط» يعيدك خمس مرات بسبب خطأ توقيت قاسٍ (مثلاً موت متكرر في آخر دقيقتين من اللعبة)، تتبخر الدموع والرهبة ويحل محلها الغضب! اجعل التوتر عالياً في الملمس والصوت، لكن اجعل هامش الفشل متسامحاً ونقاط الحفظ قريبة جداً في طقس الوداع.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل ينفّذ اللاعب الخاتمة بيديه مستخدماً القوانين والأدوات التي أتقنها طوال اللعبة في لحظة تفاعلية تجمع العاطفة باللعب، أم سُحبت منه يد التحكّم لصالح مشهد سينمائي أو قتال غريب عن الجينرا؟
-> **شرط الرفض:** إذا انتهت اللعبة بشرح سينمائي سلبي طويل أو بقتال زعيم أكشن لم تُبنَ عليه اللعبة أصلاً، فالخاتمة ميتة ويجب إعادة بنائها كطقس تفاعلي جامع.
+### 7. Taste test
+> **Ask:** Does the player perform the ending with the laws and tools they mastered, with no cutscene or out-of-genre fight taking over?
+>
+> **Reject if:** the game ends with a long passive explanation or an action boss it was never built around. Rebuild it as an interactive ritual.

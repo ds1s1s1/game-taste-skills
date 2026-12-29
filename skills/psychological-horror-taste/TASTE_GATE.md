@@ -1,63 +1,69 @@
-# بوابة الذائقة: رعب نفسي وبقاء سردي
+# Taste gate: psychological horror and narrative survival
 
-افحص بها كل مخرج قبل عرضه على صاحب المشروع: فكرة، مشهد، حوار، واجهة، شخصية، أو كود يؤثر على ما يراه اللاعب. اقرأ المخرج كأنك لاعب يراه لأول مرة، لا كمن كتبه. الجواب «نعم» يحتاج دليلاً من المخرج نفسه، وما لا دليل عليه يُحسب «لا».
+Run this on every output before the project owner sees it: an idea, a scene, dialogue, UI, a character, or code that affects what the player sees. Read the output like a player meeting it for the first time, not like the one who wrote it. A "yes" needs evidence from the output itself. No evidence counts as "no."
 
-تخطَّ البنود التي لا تنطبق على مهمتك واكتب «لا ينطبق» مع السبب.
+Skip items that do not apply to the task. Write "n/a" and the reason.
 
-## 1. الرفض الفوري
+## 1. Instant rejects
 
-وجود علامة واحدة يكفي لإعادة البناء. بجانب كل علامة الذوائق التي تعالجها (الملف: الرقم).
+One of these is enough to rebuild. The entries that fix each one follow it (file: entry).
 
-1. ارتفاع مفاجئ في الصوت مع وجه هو أداة التخويف الأساسية. (`01: 1 · 04: 27`)
-2. اللاعب يمشي في ممر ويفعّل أحداثاً، بلا مورد يخسره ولا قرار يندم عليه. (`01: 1، 18`)
-3. شاشة سوداء تجبر اللاعب على رفع السطوع ليجد الباب. (`04: 21`)
-4. موسيقى أو همهمة مقلقة لا تتوقف من أول دقيقة. (`04: 27`)
-5. «كان كله في خياله» أو تشخيص نفسي يُلقى كحل للقصة. (`02: 27`)
-6. شخصية مصدومة تصف ذنبها بجملة مرتبة وكاملة. (`03: 1، 5`)
-7. مذكرة أطول من نصف صفحة تشرح تاريخ المكان بلا كاتب له وجع خاص. (`02: 14 · 03: 17`)
-8. وحش يمكن نقله إلى لعبة أخرى دون أن يخسر معناه. (`05: 1، 2`)
-9. مسار دورية يحفظه اللاعب في دقيقتين ثم يتجاهله. (`01: 21 · 05: 13`)
-10. مفاتيح أو فيوزات متطابقة موزعة لإطالة الوقت فقط. (`01: 12، 16`)
+1. A sudden loud noise with a face is the main tool for scaring. (`01: 1 · 04: 27`)
+2. The player walks down a corridor triggering events, with no resource to lose and no decision to regret. (`01: 1, 18`)
+3. A black screen forces the player to raise the brightness to find the door. (`04: 21`)
+4. Uneasy music or a drone runs without a break from the first minute. (`04: 27`)
+5. "It was all in their head," or a diagnosis, is handed over as the solution to the story. (`02: 27`)
+6. A character in shock describes their guilt in one tidy, complete sentence. (`03: 1, 5`)
+7. A note longer than half a page explains the history of the place, and its writer has no pain of their own. (`02: 14 · 03: 17`)
+8. The monster could move to another game without losing its meaning. (`05: 1, 2`)
+9. A patrol route the player memorizes in two minutes and then ignores. (`01: 21 · 05: 13`)
+10. Identical keys or fuses are scattered around only to add time. (`01: 12, 16`)
 
-## 2. بطاقة الفحص
+## 2. Scorecard
 
-عشرة أسئلة، اثنان لكل محور. تمر المهمة إذا كان جواب كل سؤال ينطبق «نعم» مع دليله.
+Ten questions, two per pillar. The task passes when every question that applies gets a "yes" with its evidence.
 
-| # | المحور | السؤال | الدليل المطلوب |
+| # | Pillar | Question | Evidence |
 | :--- | :--- | :--- | :--- |
-| 1 | اللعب | هل يتردد اللاعب قبل فعل ضروري لأنه يعرف ثمنه؟ | سمّ الفعل وثمنه. |
-| 2 | اللعب | هل يبقى المشهد مخيفاً لو حذفت كل المشغّلات المبرمجة؟ | ما النظام الذي يعمل وحده؟ |
-| 3 | القصة | هل يرجع الرعب إلى ذنب أو إنكار يخص شخصاً محدداً؟ | من، وماذا ينكر؟ |
-| 4 | القصة | هل يصمد الكشف عند إعادة اللعب من البداية؟ | مشهد مبكر تغيّر معناه. |
-| 5 | الحوار | هل يتهرب المتحدث من الشيء الذي يخيفه؟ | الموضوع الذي غيّره، والسطر. |
-| 6 | الحوار | هل تصف الجمل أشياء تُلمس بدل كلمات مثل «رعب» و«ظلام أبدي»؟ | احذف الكلمات المجردة واقرأ من جديد. |
-| 7 | البصريات | هل يُقرأ المخرج ومصدر الخطر في أحلك لقطة؟ | لقطة بإعداد السطوع الافتراضي. |
-| 8 | البصريات | هل يوجد صمت حقيقي قبل الذروة؟ | مدته ومكانه. |
-| 9 | الشخصيات | هل يحكي شكل الوحش شيئاً عن البطل؟ | العلاقة في جملة واحدة. |
-| 10 | الشخصيات | هل يثير الوحش أو الضحية شفقة إلى جانب النفور؟ | التفصيلة التي تفعل ذلك. |
+| 1 | Gameplay | Does the player hesitate before a necessary action because they know its price? | The action and its price. |
+| 2 | Gameplay | Would the scene still frighten with every scripted trigger removed? | The system that keeps working on its own. |
+| 3 | Story | Does the horror lead back to one particular person's guilt or denial? | Who, and what they deny. |
+| 4 | Story | Does the reveal hold up when the game is replayed from the start? | An early scene whose meaning changed. |
+| 5 | Dialogue | Does the speaker avoid the thing that frightens them? | The subject they changed, and the line. |
+| 6 | Dialogue | Do the lines describe things you can touch instead of "terror" and "eternal darkness"? | Delete the abstract words and read again. |
+| 7 | Visuals | Can the exit and the source of danger be read in the darkest shot? | A screenshot at default brightness. |
+| 8 | Visuals | Is there real silence before the peak? | How long, and where. |
+| 9 | Characters | Does the monster's shape say something about the hero? | The connection in one sentence. |
+| 10 | Characters | Does the monster or victim stir pity along with disgust? | The detail that does it. |
 
-## 3. فحص العربية
+## 3. Text check
 
-لأي نص عربي يراه اللاعب، أصلياً كان أو معرّباً.
+For any text the player reads or hears, in any language.
 
-- اقرأ السطر بصوت مسموع. إذا لم يقله أحد تعرفه بهذا الترتيب، فأعد كتابته من المعنى لا من الكلمات.
-- لا أثر لتراكيب مترجمة: «قم بـ»، «تم + مصدر»، «من قبل»، «بشكل + صفة»، «هل أنت بخير؟» في غير محلها.
-- مستوى اللغة ثابت لكل متحدث، ومفصول بين الواجهة والوثيقة والكلام.
-- التذكير والتأنيث والمثنى والجمع صحيحة في كل متغير يُركّب داخل الجملة.
-- الخائف يتكلم بجمل مقطوعة وكلمات يومية، بلا خطابة ولا مترادفات متلاصقة مثل «الخوف والرعب والهلع».
-- اللازمة المكررة ونداءات الراديو والوثائق تُسمع عربية من أصلها، والتشويه المتعمد في النص لا يختلط بعطل في عرض الحروف.
+- Read each line aloud. If nobody you know would say it in that order, rewrite it from the meaning, not from the words.
+- No line announces its own feeling, theme, or lesson.
+- No speech pattern you would find in any AI draft: "not X, but Y," tidy groups of three, a closing aphorism, everyone finishing their sentences.
+- Each speaker keeps one register, and UI, documents, and speech each keep their own.
+- Strings with variables stay correct for one, many, and every gender the language marks.
+- A frightened person speaks in broken sentences and everyday words, with no speeches and no stacked synonyms like "fear, terror, and dread."
+- Refrains, radio calls, and documents sound native in every language, and deliberate text corruption cannot be mistaken for a rendering bug.
 
-## 4. تقرير التمرير
+For Arabic text, also check:
 
-ضعه في ردك على صاحب المشروع عند نهاية المهمة، خارج الملف المسلَّم:
+- No translated constructions: «قم بـ», «تم» + verbal noun, «من قبل», «بشكل» + adjective, or «هل أنت بخير؟» where nobody would say it.
+- Masculine, feminine, dual, and plural are correct in every string built from variables.
+
+## 4. Pass report
+
+Put it in your reply when the task is finished, outside the delivered file:
 
 ```text
-تقرير الذائقة: psychological-horror-taste
-المهمة:
-الذوائق المطبّقة: (مثال 01: 4 ، 03: 12) وما الذي غيّرته كل واحدة
-النسخة الميتة التي تجنّبتها:
-الرفض الفوري: لا علامات / ظهرت العلامة رقم __ وأُصلحت بـ __
-البطاقة: __ من __ (البنود غير المنطبقة: __)
-العربية: مرّ / لا ينطبق / أُصلح __
-ما لم أستطع التحقق منه:
+Taste report: psychological-horror-taste
+Task:
+Entries applied: (for example 01: 4, 03: 12) and what each one changed
+Dead version avoided:
+Instant rejects: none / sign __ appeared and was fixed by __
+Scorecard: __ of __ (n/a: __)
+Text check: passed / n/a / fixed __
+Not verified:
 ```

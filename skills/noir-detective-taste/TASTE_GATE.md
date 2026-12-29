@@ -1,63 +1,69 @@
-# بوابة الذائقة: تحقيق واستنتاج ومكتب نوار
+# Taste gate: noir detective, deduction, and desk mystery
 
-افحص بها كل مخرج قبل عرضه على صاحب المشروع: فكرة، مشهد، حوار، واجهة، شخصية، أو كود يؤثر على ما يراه اللاعب. اقرأ المخرج كأنك لاعب يراه لأول مرة، لا كمن كتبه. الجواب «نعم» يحتاج دليلاً من المخرج نفسه، وما لا دليل عليه يُحسب «لا».
+Run this on every output before the project owner sees it: an idea, a scene, dialogue, UI, a character, or code that affects what the player sees. Read the output like a player meeting it for the first time, not like the one who wrote it. A "yes" needs evidence from the output itself. No evidence counts as "no."
 
-تخطَّ البنود التي لا تنطبق على مهمتك واكتب «لا ينطبق» مع السبب.
+Skip items that do not apply to the task. Write "n/a" and the reason.
 
-## 1. الرفض الفوري
+## 1. Instant rejects
 
-وجود علامة واحدة يكفي لإعادة البناء. بجانب كل علامة الذوائق التي تعالجها (الملف: الرقم).
+One of these is enough to rebuild. The entries that fix each one follow it (file: entry).
 
-1. زر أو توهّج يحدد الدليل المهم، أو بطل ينطق بالاستنتاج قبل اللاعب. (`01: 2`)
-2. دليل يحتمل تفسيرين منطقيين واللعبة تقبل واحداً وتتجاهل الثاني. (`01: 20، 30`)
-3. يمكن تجربة كل الأسماء واحداً واحداً حتى تقبل اللعبة، بلا ثمن. (`01: 3، 9`)
-4. المكتب أزرار وجداول: لا سحب ولا قلب ولا صوت ورق ولا وزن. (`01: 1 · 04: 11`)
-5. مشتبه به يجيب مباشرة عن السؤال ويشرح دافعه من أول مرة. (`03: 1، 2`)
-6. محادثة كاملة يمكن تخطيها دون خسارة أي معلومة أو تغيير أي حالة. (`03: 9، 12`)
-7. الدليل لا يُقرأ بحجم الشاشة الحقيقي بسبب العتمة أو التنقيط. (`04: 21، 22`)
-8. التواء في آخر عشر دقائق لا يوجد له أثر واحد في الملفات السابقة. (`02: 6، 20`)
-9. كل أيام العمل متطابقة ولا يدخل شرط جديد يغيّر طريقة الفحص. (`01: 11`)
-10. نص عربي يكشف جنس الجاني بضمير أو تأنيث فعل قبل وقته. (`03: 27`)
+1. A button or glow marks the important clue, or the hero says the deduction before the player reaches it. (`01: 2`)
+2. A clue supports two logical readings, and the game accepts one and ignores the other. (`01: 20, 30`)
+3. The player can try every name one by one until the game accepts, at no cost. (`01: 3, 9`)
+4. The desk is buttons and tables: nothing to drag or turn over, no paper sound, no weight. (`01: 1 · 04: 11`)
+5. A suspect answers the question directly and explains their motive the first time they are asked. (`03: 1, 2`)
+6. A whole conversation can be skipped without losing any information or changing any state. (`03: 9, 12`)
+7. The evidence cannot be read at real screen size because of darkness or dithering. (`04: 21, 22`)
+8. A twist in the last ten minutes left no trace in any earlier file. (`02: 6, 20`)
+9. Every working day is the same, and no new rule changes how the player inspects. (`01: 11`)
+10. A pronoun, title, or gendered word gives away the culprit too early. (`03: 27`)
 
-## 2. بطاقة الفحص
+## 2. Scorecard
 
-عشرة أسئلة، اثنان لكل محور. تمر المهمة إذا كان جواب كل سؤال ينطبق «نعم» مع دليله.
+Ten questions, two per pillar. The task passes when every question that applies gets a "yes" with its evidence.
 
-| # | المحور | السؤال | الدليل المطلوب |
+| # | Pillar | Question | Evidence |
 | :--- | :--- | :--- | :--- |
-| 1 | اللعب | هل يستطيع لاعب أن يشرح لماذا إجابته صحيحة بدليلين مستقلين؟ | سمّ الدليلين ومكانيهما. |
-| 2 | اللعب | هل للخطأ أثر يظهر لاحقاً والقصة مستمرة؟ | ماذا يتغير، ومتى يراه اللاعب؟ |
-| 3 | القصة | هل كُتبت الحقيقة الكاملة أولاً ثم قُطّعت إلى شظايا؟ | خط زمني للحقيقة في 5 أسطر. |
-| 4 | القصة | هل يبقى سؤال «لماذا» حياً بعد معرفة «من»؟ | اكتب السؤال كما يسأله اللاعب. |
-| 5 | الحوار | هل لكل سطر استجواب هدف مخفي غير معناه الظاهر؟ | عمودان: ما يُقال، وما يُقصد. |
-| 6 | الحوار | هل يتغير طول الجمل وإيقاعها كلما ضاق الخناق؟ | قارن أول رد بآخر رد. |
-| 7 | البصريات | هل أفتح أو أشبع نقطة في المشهد هي نقطة الاهتمام؟ | حوّل اللقطة إلى رمادي وتحقق. |
-| 8 | البصريات | هل يقرأ اللاعب الدليل في ثانيتين بحجم الشاشة الفعلي؟ | لقطة بنسبة 100% لا مكبّرة. |
-| 9 | الشخصيات | هل للمشتبه عادة تنقطع لحظة الكذب أو المحاصرة؟ | سمّ العادة ولحظة الانقطاع. |
-| 10 | الشخصيات | هل يملك كل مشتبه سراً لا علاقة له بالجريمة؟ | السر في سطر واحد لكل شخصية. |
+| 1 | Gameplay | Can a player explain why their answer is right with two independent pieces of evidence? | Both pieces, and where they are found. |
+| 2 | Gameplay | Does a mistake show up later while the story keeps going? | What changes, and when the player sees it. |
+| 3 | Story | Was the whole truth written first and then broken into fragments? | A 5-line timeline of the truth. |
+| 4 | Story | Is "why" still alive after the player knows "who"? | The question as the player would ask it. |
+| 5 | Dialogue | Does every interrogation line have a hidden aim besides its surface meaning? | Two columns: what is said, what is meant. |
+| 6 | Dialogue | Do sentence length and rhythm change as the pressure rises? | Compare the first reply with the last. |
+| 7 | Visuals | Is the brightest or most saturated point in the scene the point of interest? | Convert the shot to grayscale and check. |
+| 8 | Visuals | Can the player read the evidence in two seconds at actual screen size? | A 100% screenshot, not a zoomed one. |
+| 9 | Characters | Does the suspect have a habit that breaks when they lie or are cornered? | The habit, and the moment it breaks. |
+| 10 | Characters | Does every suspect have a secret unrelated to the crime? | One line per character. |
 
-## 3. فحص العربية
+## 3. Text check
 
-لأي نص عربي يراه اللاعب، أصلياً كان أو معرّباً.
+For any text the player reads or hears, in any language.
 
-- اقرأ السطر بصوت مسموع. إذا لم يقله أحد تعرفه بهذا الترتيب، فأعد كتابته من المعنى لا من الكلمات.
-- لا أثر لتراكيب مترجمة: «قم بـ»، «تم + مصدر»، «من قبل»، «بشكل + صفة»، «هل أنت بخير؟» في غير محلها.
-- مستوى اللغة ثابت لكل متحدث، ومفصول بين الواجهة والوثيقة والكلام.
-- التذكير والتأنيث والمثنى والجمع صحيحة في كل متغير يُركّب داخل الجملة.
-- كل ضمير وتأنيث وتذكير في الأدلة مراجَع: لا يفضح الجاني، ولا يناقض الصورة أو الوثيقة.
-- التورية التي يعتمد عليها اللغز أُعيد بناؤها بالعربية وجُرّب حلها بالعربية وحدها.
+- Read each line aloud. If nobody you know would say it in that order, rewrite it from the meaning, not from the words.
+- No line announces its own feeling, theme, or lesson.
+- No speech pattern you would find in any AI draft: "not X, but Y," tidy groups of three, a closing aphorism, everyone finishing their sentences.
+- Each speaker keeps one register, and UI, documents, and speech each keep their own.
+- Strings with variables stay correct for one, many, and every gender the language marks.
+- Every pronoun and gendered word in the evidence has been checked: it does not expose the culprit or contradict a photo or document.
+- Any wordplay a puzzle depends on was rebuilt in the target language and solved by someone using that language alone.
 
-## 4. تقرير التمرير
+For Arabic text, also check:
 
-ضعه في ردك على صاحب المشروع عند نهاية المهمة، خارج الملف المسلَّم:
+- No translated constructions: «قم بـ», «تم» + verbal noun, «من قبل», «بشكل» + adjective, or «هل أنت بخير؟» where nobody would say it.
+- Masculine, feminine, dual, and plural are correct in every string built from variables.
+
+## 4. Pass report
+
+Put it in your reply when the task is finished, outside the delivered file:
 
 ```text
-تقرير الذائقة: noir-detective-taste
-المهمة:
-الذوائق المطبّقة: (مثال 01: 4 ، 03: 12) وما الذي غيّرته كل واحدة
-النسخة الميتة التي تجنّبتها:
-الرفض الفوري: لا علامات / ظهرت العلامة رقم __ وأُصلحت بـ __
-البطاقة: __ من __ (البنود غير المنطبقة: __)
-العربية: مرّ / لا ينطبق / أُصلح __
-ما لم أستطع التحقق منه:
+Taste report: noir-detective-taste
+Task:
+Entries applied: (for example 01: 4, 03: 12) and what each one changed
+Dead version avoided:
+Instant rejects: none / sign __ appeared and was fixed by __
+Scorecard: __ of __ (n/a: __)
+Text check: passed / n/a / fixed __
+Not verified:
 ```

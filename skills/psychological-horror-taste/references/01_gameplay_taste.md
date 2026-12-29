@@ -1,1000 +1,1083 @@
-# ذائقة اللعبة وطرق اللعب (Gameplay, Core Loop & Game Feel) — رعب نفسي وبقاء سردي
-
-> **ملاحظة تحريرية للوكيل (How to Use This Pillar):** افتح هذا الملف قبل أن تكتب أي نظام خطر أو مورد أو مطاردة، واختر من الفهرس الذائقة التي تطابق ما تبنيه اليوم، ثم اقرأها كاملة قبل السطر الأول من الكود.
-> الأرقام كلها نقاط بداية للضبط وليست حقائق عن الألعاب المذكورة؛ وما كُتب بجانبه «ملاحظة من اللعب» لا يستند إلى الرابط المجاور له. غيّر الرقم بعد أول جلسة اختبار، ولا تغيّر شرط الرفض.
-> بعد التنفيذ مرّر المخرج على **اختبار الذائقة (Taste Gate)**. إذا تحقق شرط الرفض فأعد بناء اللحظة نفسها، ولا تعالجها بصوت أعلى أو وحش إضافي.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-| :--- | :--- | :--- | :--- |
-| 01 | الرعب النظامي فوق الفزعات المبرمجة | Systemic Dread Over Scripted Jumpscares | حين تجد نفسك تضع منطقة تشغيل (Trigger) لفزعة، أو تبدأ بناء سلوك المطارد |
-| 02 | التكلفة الصوتية لكل قرار بقاء | Acoustic Cost of Every Survival Action | عند كتابة قيم الضجيج للخطوات والأبواب والأقفال قبل بناء أول مرحلة |
-| 03 | السلاح الذي يعضّ صاحبه | Weapons That Bite Back | عند إضافة أي سلاح أو توزيع الذخيرة على الفصول |
-| 04 | مخروط الرؤية المقيّد والظهر المكشوف | Restricted Vision Cone & Exposed Blind Spots | عند ضبط الكاميرا والإضاءة في لعبة علوية أو جانبية يرى فيها اللاعب أكثر مما يجب |
-| 05 | الوقود والضوء كعداد تنازلي حي | Fuel & Light as a Ticking Survival Clock | عند تصميم مولّد أو مصباح أو أي مورد ينفد مع الوقت |
-| 06 | ضغط الحقيبة كمعضلة تكتيكية لا إدارية | Inventory Scarcity as Tactical Anxiety | عند تحديد عدد خانات الحمل وما يجده اللاعب في كل جولة |
-| 07 | إيقاع الغرفة الآمنة النابض | The Pulsing Safe-Room Rhythm | عند توزيع نقاط الحفظ ورسم منحنى التوتر لكل فصل |
-| 08 | الاحتكاك الحركي المقصود | Intentional Ludic Friction | حين تبدو الحركة خفيفة أكثر من اللازم، أو يشتكي المختبِرون من بطء التحكم |
-| 09 | التفاعل اليدوي الملموس تحت الذعر | Tactile Manual Interactions Under Panic | عند تصميم فعل حرج مثل فتح مزلاج أو تعبئة وقود أثناء المطاردة |
-| 10 | دورة النهار للاستكشاف والليل للحصار | Day-Scavenge & Night-Siege Loop | عند بناء مخبأ يُدافع عنه، أو دورة وقت تفصل الجمع عن التحصين |
-| 11 | تدهور العتاد وخيانته في اللحظة الحرجة | Equipment Degradation & Clutch Betrayal | عند إضافة متانة أو بطاريات أو أعطال للأدوات |
-| 12 | الألغاز المدمجة في جغرافيا الخوف | Spatially Grounded Horror Puzzles | عند كتابة أي لغز أو قفل، وقبل وضع رموز لا تخص سكان المكان |
-| 13 | تكلفة الوقت والانكشاف أثناء حل اللغز | Exposure Cost During Puzzle Solving | حين يحل اللاعب ألغازك وهو مرتاح لأن العالم متوقف |
-| 14 | انكشاف اللاعب في الزمن الحقيقي أثناء التنظيم | Real-Time Vulnerability in Menus & Maps | عند بناء الحقيبة والخريطة وتحديد ما يوقف الزمن وما لا يوقفه |
-| 15 | الهروب والمراوغة كخيار أذكى من القتل | Evasion Over Extermination Economy | عند موازنة صحة الأعداء والغنائم، أو حين يقتل المختبِرون كل شيء |
-| 16 | إعادة التدوير الخرائطي عبر الاختصارات المقفلة | Looping Metroidvania-Style Dread Maps | عند رسم مخطط المنطقة وترتيب الأبواب المقفلة والعودة إلى الممرات |
-| 17 | الجثث التي لا تضمن موتَها | Unreliable Enemy Permanence | عند تقرير ما يحدث للعدو بعد سقوطه وعند عودة اللاعب إلى الغرفة |
-| 18 | الاختباء المحدود بالوكالة لا بالشلل | Bounded Agency Stealth Over Passive Hiding | حين تتحول مواجهات التسلل إلى انتظار داخل خزانة |
-| 19 | معضلة الاختيار الأخلاقي الميكانيكي | Mechanized Moral Agony | عند كتابة قرار أخلاقي، وقبل وضعه في قائمة خيارات |
-| 20 | المكافأة التي تحمل بذرة اللعنة | Cursed Risk-Reward Pickups | عند وضع غنيمة نادرة أو مفتاح مهم في مكان مكشوف |
-| 21 | عدم اليقين تجاه عدائية المجهول | Ambiguous Threat Telegraphing | عند إدخال كائن جديد لا تريد أن يعرف اللاعب نيته فوراً |
-| 22 | الحفاظ على الرعب دون عقوبة موت مكررة | Non-Frustrating Fail States & Safe Modes | حين يموت المختبِرون في الموضع نفسه أكثر من مرتين، أو عند تصميم نمط بلا موت |
-| 23 | الملاذ المخترق في اللحظة غير المتوقعة | Subverting the Safe Space Once | عند التفكير في مهاجمة اللاعب داخل غرفة الحفظ أو تغيير شيء فيها |
-| 24 | ميكانيكيات التحقيق وإعادة تشكيل الواقع | Cognitive Investigation & Reality-Shifting Mechanics | عند تصميم لوحة أدلة أو نظام استنتاج يجب أن يغيّر المكان |
-| 25 | تأثير أسلوب اللعب الصامت على المصير | Hidden Behavioral Tracking Toward Endings | عند تخطيط النهايات المتعددة وتحديد ما يُسجَّل من سلوك اللاعب |
-| 26 | الفشل الذي يدفع القصة للأمام بدلاً من الإعادة | Forward-Failing Horror Encounters | عند كتابة نتيجة الخسارة في مواجهة مميزة أو مطاردة رئيسية |
-| 27 | تبديل المنظور أو الإيقاع لكسر الاعتياد | Perspective & Tempo Shifts | حين يهبط التوتر في منتصف اللعبة، أو عند إضافة بطل ثانٍ |
-| 28 | ترويض الرعب بالمقاومة الجسدية الهشة | Fragile Physical Counters | عند تصميم أداة ردع مثل صليب أو شعلة أو فخ |
-| 29 | الملاحة بالسمع والعلامات لا ببوصلة المهام | Audio-Spatial & Landmark Navigation | عند التفكير في إضافة سهم أو علامة هدف، أو حين يضيع المختبِرون |
-| 30 | تصعيد العجز التدريجي في الفصل الأخير | Controlled Late-Game Vulnerability Escalation | عند تخطيط آخر ساعة، وقبل إضافة سلاح أقوى أو زعيم نهائي |
-
----
-
-## 01. الرعب النظامي فوق الفزعات المبرمجة (Systemic Dread Over Scripted Jumpscares)
-
-### 1. الجوهر البشري
-اللاعب الذي مات مرة وأعاد المقطع يحفظ مكان الفزعة: «عند الزاوية الثانية يسقط الدولاب». من تلك اللحظة صار يعرف المخرج ولا يخاف الوحش. الرعب النظامي (Systemic Horror) يسحب منه هذه المعرفة، لأن ما يحدث في الممر نتيجة لما فعله قبل دقيقة: الباب الذي تركه مفتوحاً، والزجاجة التي داسها، والمصباح الذي أبقاه مضاءً. حين يسمع خدشاً خلف الجدار لا يسأل «متى يشتغل المشهد؟»، يسأل «هل هذا بسببي؟». السؤال الثاني يبقى معه حتى في الغرفة الفارغة، ولهذا تكفي غرفة فارغة لإخافته.
-
-### 2. التنفيذ العملي
-- حدّد **ثلاثة أنظمة فقط** تتحدث مع بعضها: مصدر ضوء ينطفئ، وصوت له نصف قطر، ومطارد يستقبل الاثنين. أي نظام رابع ينتظر حتى تنتج الثلاثة مواقف لم تكتبها بيدك.
-- أعطِ المطارد متغيّر «انزعاج» من 0 إلى 100. ابدأ بـ: خطوة ركض +4، باب مدفوع بعنف +12، طلقة +60، وهبوط بمعدل 1 كل ثانيتين. الخروج إلى الممر قرار يُتخذ عند 70، والموقع يُختار من أقرب ثلاث فتحات لمصدر الصوت.
-- ضع سقفاً للفزعات المكتوبة يدوياً: ابدأ بـ **3 في اللعبة كلها**، ولكل واحدة سبب سردي مكتوب في سطر.
-- سجّل مكان كل ظهور للمطارد في عشر جلسات اختبار. إذا وقع أكثر من ثلثها في البقعة نفسها فقد كتبت حدثاً وأنت تظنه نظاماً.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ممر المستشفى. تلمس قدمك منطقة خفية فيُغلق الباب خلفك بصوت مدوٍّ ويعبر ظل من اليمين إلى اليسار. تموت لاحقاً، ترجع إلى الممر نفسه، فيُغلق الباب ويعبر الظل في الثانية ذاتها.
-- **حيّ ✅ (ذائقة بشرية):** ممر المستشفى نفسه. جررت سريراً لتسد به باب العنبر فصرّت عجلاته أربع ثوانٍ. لا شيء يحدث. بعد دقيقة، وأنت تفتش الأدراج، تسمع عجلات السرير تتحرك وحدها.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Amnesia: The Bunker** يشرح قائد الفريق الإبداعي فريدريك أولسون أن المطارد لو كان مبرمجاً لعرف اللاعب من أي غرفة سيخرج، وأنه نادراً ما يظهر في المكان نفسه. ويرى أن التخويف الحقيقي يُربط بأفعال اللاعب بدل نقاط التشغيل على الأرض، حتى إن تحريك صندوق قد تكون له عاقبة سيئة: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
-- يصف توماس غريب نقطة البداية عند **Frictional** بأنها سؤال «هل هذا مخيف؟» قبل سؤال المتعة، ويحكي كيف أخافته لعبة سلندرمان وهو يمشي نحو بيت لم يحدث فيه شيء بعد، لأن رأسه هو الذي كان يعمل: [Four Ways to Design for Horror](https://www.gamedeveloper.com/design/four-ways-to-design-for-horror-from-i-amnesia-i-dev-frictional-games).
-
-### 5. تطبيقها في الإنتاج
-اصنع في Godot سكربت Autoload باسم `NoiseBus` فيه إشارة واحدة `noise_made(position, loudness)`. كل باب وخطوة وسلاح يطلقها، والمطارد وحده يستمع. ضع فتحات الخروج كعقد `Marker3D` في مجموعة `vents`، واختر منها بالمسافة مع وزن عشوائي عبر `RandomNumberGenerator`. وللاختبار، اكتب كل خروج في ملف بـ `FileAccess` ثم ارسم النقاط فوق الخريطة. بهذا يستطيع مبرمج واحد بناء النواة خلال أيام، ويكمل مصمم المراحل بلا أي `Area3D` للفزع.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-النظام الحرّ قد يعطي عشرين دقيقة بلا حدث واحد، أو ثلاث زيارات متتالية تحوّل الوحش إلى جار ثقيل. أضف مخرجاً خفياً (Director) يضمن فسحة 90 ثانية بعد كل مواجهة ويرفع الانزعاج ببطء إذا طال السكون. ويفشل كذلك حين لا يفهم اللاعب السبب: إن لم يربط الصوت بالقدوم خلال أول ساعة فالنظام عنده حظ سيئ.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أعاد لاعبان المقطع نفسه بسلوك مختلف، هل يختلف مكان الخطر أو توقيته لسبب يستطيعان شرحه؟
-> **شرط الرفض:** أكثر من نصف لحظات الخوف في المرحلة مربوط بمناطق تشغيل تعمل مرة واحدة وتعطي النتيجة نفسها كل مرة.
-
----
+# Psychological horror: gameplay
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Let systems produce the scares](#01-let-systems-produce-the-scares) | You catch yourself placing a trigger volume for a jumpscare, or you are starting on the stalker's behavior. |
+| 02 | [Put a noise price on every action](#02-put-a-noise-price-on-every-action) | You are setting noise values for footsteps, doors, and locks, before the first level is built. |
+| 03 | [Make every gunshot cost the shooter](#03-make-every-gunshot-cost-the-shooter) | You are adding any weapon or spreading ammunition across chapters. |
+| 04 | [Hide living things outside the vision cone](#04-hide-living-things-outside-the-vision-cone) | You are tuning camera and light in a top-down or side-view game where the player sees more than they should. |
+| 05 | [Run the lights on fuel players can hear](#05-run-the-lights-on-fuel-players-can-hear) | You are designing a generator, a lamp, or any resource that drains over time. |
+| 06 | [Make the bag too small on purpose](#06-make-the-bag-too-small-on-purpose) | You are setting the number of carry slots and what the player finds on each run. |
+| 07 | [Pulse the tension with safe rooms](#07-pulse-the-tension-with-safe-rooms) | You are placing save points and drawing the tension curve of each chapter. |
+| 08 | [Put weight on four actions only](#08-put-weight-on-four-actions-only) | Movement feels too light, or testers complain that the controls are slow. |
+| 09 | [Break critical actions into hand movements](#09-break-critical-actions-into-hand-movements) | You are designing a critical action, such as opening a latch or pouring fuel, that happens during a chase. |
+| 10 | [Scavenge by day, get besieged by night](#10-scavenge-by-day-get-besieged-by-night) | You are building a hideout to defend, or a time cycle that separates gathering from fortifying. |
+| 11 | [Let tools fail after a visible warning](#11-let-tools-fail-after-a-visible-warning) | You are adding durability, batteries, or malfunctions to tools. |
+| 12 | [Build puzzles out of the room itself](#12-build-puzzles-out-of-the-room-itself) | You are writing any puzzle or lock, before you add symbols that mean nothing to the people who lived there. |
+| 13 | [Make players solve with their back exposed](#13-make-players-solve-with-their-back-exposed) | Players solve your puzzles in comfort because the world has stopped. |
+| 14 | [Keep the world running behind the inventory](#14-keep-the-world-running-behind-the-inventory) | You are building the bag and the map and deciding what stops time. |
+| 15 | [Make killing cost three times more than evading](#15-make-killing-cost-three-times-more-than-evading) | You are balancing enemy health and loot, or testers are killing everything. |
+| 16 | [Loop the map back through familiar corridors](#16-loop-the-map-back-through-familiar-corridors) | You are laying out an area, ordering its locked doors, and planning returns to old corridors. |
+| 17 | [Leave bodies that might get up](#17-leave-bodies-that-might-get-up) | You are deciding what happens to an enemy after it falls and when the player returns to the room. |
+| 18 | [Keep the player deciding while they hide](#18-keep-the-player-deciding-while-they-hide) | Stealth encounters are turning into waiting inside a closet. |
+| 19 | [Turn the moral choice into a physical act](#19-turn-the-moral-choice-into-a-physical-act) | You are writing a moral decision, before you put it in a list of options. |
+| 20 | [Curse one treasure in four, visibly](#20-curse-one-treasure-in-four-visibly) | You are placing rare loot or an important key out in the open. |
+| 21 | [Make players guess whether it is hostile](#21-make-players-guess-whether-it-is-hostile) | You are introducing a creature whose intent the player should not know right away. |
+| 22 | [Keep players near death, rarely dead](#22-keep-players-near-death-rarely-dead) | Testers die in the same place more than twice, or you are designing a mode without death. |
+| 23 | [Break the safe room once, late](#23-break-the-safe-room-once-late) | You are thinking of attacking the player in the save room or changing something in it. |
+| 24 | [Let the case board change the building](#24-let-the-case-board-change-the-building) | You are designing an evidence board or deduction system that should change the place. |
+| 25 | [Choose the ending from quiet habits](#25-choose-the-ending-from-quiet-habits) | You are planning multiple endings and deciding which player behavior to record. |
+| 26 | [Let some defeats move the story forward](#26-let-some-defeats-move-the-story-forward) | You are writing what happens when the player loses a signature encounter or a major chase. |
+| 27 | [Switch character or tempo before fear goes numb](#27-switch-character-or-tempo-before-fear-goes-numb) | Tension drops in the middle of the game, or you are adding a second protagonist. |
+| 28 | [Give players a counter that wears out](#28-give-players-a-counter-that-wears-out) | You are designing a deterrent such as a cross, a torch, or a trap. |
+| 29 | [Guide players by sound and landmarks](#29-guide-players-by-sound-and-landmarks) | You are thinking of adding an arrow or objective marker, or testers are getting lost. |
+| 30 | [Take things away in the last chapter](#30-take-things-away-in-the-last-chapter) | You are planning the last hour, before you add a stronger weapon or a final boss. |
+
+## 01. Let systems produce the scares
+
+**Use when:** you catch yourself placing a trigger volume for a jumpscare, or you are starting on the stalker's behavior.
+
+### 1. Human core
+A player who replays a section learns that the cabinet falls at the second corner, and stops fearing the monster. In a systemic scare, the corridor answers what they did a minute ago: the door left open, the bottle stepped on. Hearing a scratch, they wonder whether they caused it, even in an empty room.
+
+### 2. In practice
+- Pick three systems that talk to each other and no more: a light that can go out, sound with a radius, and a stalker that receives both. A fourth waits until these surprise you.
+- Give the stalker an annoyance value from 0 to 100. Start with: running step +4, door shoved open +12, gunshot +60, decay of 1 every two seconds. At 70 it enters the corridor, through one of the three vents nearest the sound.
+- Cap hand-scripted scares. Start with 3 in the whole game, each with a one-line story reason.
+- Log where the stalker appears across ten test sessions. If more than a third land on the same spot, you wrote an event and mistook it for a system.
+
+### 3. Dead vs alive
+- **Dead:** a hospital corridor. The door slams behind you and a shadow crosses from right to left. You die, come back, and both happen on the same second.
+- **Alive:** you dragged a bed across to block the ward door, and its wheels squealed for four seconds. Nothing happens. A minute later, while you search the drawers, the wheels move on their own.
+
+### 4. In real games
+- Creative lead Fredrik Olsson explains that a scripted stalker in *Amnesia: The Bunker* would give away which room it comes out of, and that it rarely appears in the same place. He ties real scares to player actions, so even moving a crate can end badly: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
+- Thomas Grip says Frictional asks whether something is scary before whether it is fun. A Slender Man game frightened him on the way to a house where nothing had happened yet, because his head was doing the work: [Four Ways to Design for Horror](https://www.gamedeveloper.com/design/four-ways-to-design-for-horror-from-i-amnesia-i-dev-frictional-games).
+
+### 5. In production
+Make an Autoload called `NoiseBus` with one signal, `noise_made(position, loudness)`. Every door, footstep, and weapon emits it, and only the stalker listens. Place exits as `Marker3D` nodes in a `vents` group and choose by distance plus a random weight from `RandomNumberGenerator`. For testing, log every exit with `FileAccess` and plot the points over the map. One programmer can build this core in days, with no scare `Area3D` at all.
+
+### 6. Limits
+A free system can give you twenty empty minutes, or three visits in a row that turn the monster into an annoying neighbor. Add a hidden director that guarantees 90 seconds of space after each encounter and slowly raises annoyance in long quiet stretches. Players who have not linked noise to arrival within the first hour will read the system as bad luck.
+
+### 7. Taste test
+> **Ask:** If two players replay the section and behave differently, does the place or timing of the danger change for a reason both can explain?
+>
+> **Reject if:** more than half of the level's frightening moments hang on one-shot triggers that give the same result every time.
+
+## 02. Put a noise price on every action
+
+**Use when:** you are setting noise values for footsteps, doors, and locks, before the first level is built.
+
+### 1. Human core
+Watch someone open a wooden door in a good horror game: they hold their own breath, as if the mic were on. Speed, a broken lock, and a shortcut over shattered glass are all paid for in noise, and the player does not know when whoever heard it will arrive.
+
+### 2. In practice
+- Write a noise price list in meters before building levels. Start with: crouch-walk 2 m, walk 5 m, run 14 m, breaking a lock with a rock 22 m, gunshot 60 m. A new action enters the list before it enters the game.
+- Change the price by floor: carpet ×0.5, tile ×1, glass or water ×1.8.
+- Give every locked door at least two solutions, one fast and loud, one slow and quiet, 15 to 40 seconds apart.
+- Delay the reaction 3 to 8 seconds, and open it with a distant sign: a drip that stops, a step on the floor above. In that gap the player decides whether to finish or run.
+
+### 3. Dead vs alive
+- **Dead:** you crowbar the pharmacy lock, hear a huge metallic clang, and nothing in the building changes. You break the next two locks at the same pace.
+- **Alive:** you hit the pharmacy lock once and it bends without breaking. The groaning in the ceiling pipes stops. A second blow would finish it, or there is a key in a distant office, says the shift note. You raise the crowbar, then lower it slowly.
+
+### 4. In real games
+- In *Little Nightmares* the Janitor hunts with his ears and long arms because his eyes are covered, so creaking boards and knocked-over objects are the real danger in his chapter (observed in play). For *Little Nightmares VR*, the Iconik team carried some sounds through vents and small gaps, and made footsteps change with the surface for player and residents alike: [How Little Nightmares VR Is Powered by Unity](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design).
+- [Silence Is Scary](https://www.wayline.io/blog/silence-is-scary-sound-design-horror-games) warns that constant music numbs the ear and gives danger away early. Players cannot budget noise under a permanent hum.
+
+### 5. In production
+- Store `noise_radius` in a `Resource` file per surface and action, never inside the player script.
+- When a sound fires, find listeners with `PhysicsDirectSpaceState3D.intersect_shape` and a sphere of that radius. Halve the value if a wall blocks the `intersect_ray` check.
+- Play the audible sound from an `AudioStreamPlayer3D` with `max_distance` close to the logical radius, so the player hears what the monster calculates.
+- Add a debug mode that draws the circles on the floor for the level designer.
+
+### 6. Limits
+If every action costs the same, crawling is the only strategy and the level becomes two hours of crouching. Leave naturally loud areas (a running generator, rain on a tin roof) where running is free. Do not punish a sound the player could not control, such as bumping a can they had no way to see.
+
+### 7. Taste test
+> **Ask:** Does every main room have a fast option that is heard and a slow one that is not, and do their consequences differ?
+>
+> **Reject if:** the player can run and break locks from the start of the level to its end without changing the behavior of any creature in it.
 
-## 02. التكلفة الصوتية لكل قرار بقاء (Acoustic Cost of Every Survival Action)
-
-### 1. الجوهر البشري
-راقب لاعباً يفتح باباً خشبياً في لعبة رعب جيدة: يكتم نَفَسه هو، على كرسيه، كأن المايك مفتوح. هذا يحدث حين يصير الصوت عملة يدفعها. السرعة تُشترى بالضجيج، والقفل المكسور يُشترى بالضجيج، والاختصار عبر الزجاج المهشم كذلك. الخوف هنا يأتي من الفاتورة المؤجلة؛ دفعتَ الآن، ولا تعرف متى يصل من سمعك. اللاعب الذي يمشي على أطراف أصابعه عشر دقائق ثم يركض ثلاث ثوانٍ لأنه تعب، يعرف تماماً ماذا اشترى.
+## 03. Make every gunshot cost the shooter
 
-### 2. التنفيذ العملي
-- اكتب **جدول أسعار صوتية** بالأمتار قبل بناء المراحل. ابدأ بـ: مشي منحنٍ 2م، مشي 5م، ركض 14م، كسر قفل بحجر 22م، طلقة 60م. كل فعل جديد يدخل الجدول قبل أن يدخل اللعبة.
-- غيّر السعر بحسب الأرض: سجاد ×0.5، بلاط ×1، زجاج أو ماء ×1.8. هكذا تصبح قراءة الأرضية جزءاً من التخطيط.
-- أعطِ لكل باب مقفل **حلين على الأقل**، واحد سريع صاخب وآخر بطيء هادئ، والفارق بينهما من 15 إلى 40 ثانية.
-- أخّر رد الفعل من 3 إلى 8 ثوانٍ بعد الصوت، واجعل أوله علامة بعيدة مثل توقف التنقيط أو خطوة في الطابق الأعلى. الفجوة هي المكان الذي يفكر فيه اللاعب: أكمل أم أهرب؟
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تكسر قفل غرفة الصيدلية بعتلة، فتسمع مؤثراً معدنياً ضخماً، ولا يتغير شيء في المبنى. تكسر الثاني والثالث بالإيقاع ذاته. الصوت هنا زينة.
-- **حيّ ✅ (ذائقة بشرية):** تضرب قفل الصيدلية مرة فيلتوي ولا ينكسر. يتوقف أنين مواسير السقف. أمامك ضربة ثانية تنهي المهمة، أو مفتاح ذكرته ورقة المناوبة في مكتب بعيد. ترفع العتلة ثم تنزلها ببطء.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Little Nightmares** يطاردك البوّاب بأذنيه ويديه الطويلتين لأن عينيه مغطّاتان، فتصبح ألواح الأرض التي تصرّ والأشياء التي تُسقطها هي الخطر الفعلي في فصله (ملاحظة من اللعب). وفي نسخة **Little Nightmares VR** بنى فريق Iconik نظاماً ينقل بعض الأصوات عبر فتحات التهوية والفجوات الصغيرة، وخطوات تتغير بحسب نوع السطح للاعب وللسكان معاً: [How Little Nightmares VR Is Powered by Unity](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design).
-- يحذّر مقال [Silence Is Scary](https://www.wayline.io/blog/silence-is-scary-sound-design-horror-games) من الموسيقى المتواصلة لأنها تخدّر الأذن وتفضح الخطر قبل وصوله. النتيجة المباشرة لهذه الذائقة: لا يمكن أن تطلب من اللاعب حساب صوته وأنت تغطيه بهمهمة دائمة.
+**Use when:** you are adding any weapon or spreading ammunition across chapters.
 
-### 5. تطبيقها في الإنتاج
-ضع قيمة `noise_radius` في ملف `Resource` لكل نوع سطح وفعل، ولا تكتبها داخل سكربت اللاعب. عند إطلاق الصوت ابحث عن المستمعين بـ `PhysicsDirectSpaceState3D.intersect_shape` ومعها كرة بنصف القطر، ثم خفّض القيمة إلى النصف إذا قطع الجدار شعاع `intersect_ray`. شغّل الصوت المسموع نفسه من `AudioStreamPlayer3D` واضبط `max_distance` قريباً من نصف القطر المنطقي، حتى يصدق ما يسمعه اللاعب ما يحسبه الوحش. أضف وضع تطوير يرسم الدوائر على الأرض لمصمم المرحلة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت كل الأفعال مكلفة بالدرجة نفسها يصبح الزحف الاستراتيجية الوحيدة، وتتحول المرحلة إلى ساعتين من الانحناء. اترك مناطق صاخبة بذاتها (مولّد يعمل، مطر على سقف صفيح) تعطي اللاعب نافذة يركض فيها مجاناً. ولا تعاقب صوتاً لا يتحكم به، كأن يصطدم جسمه بعلبة لم يكن يستطيع رؤيتها.
+### 1. Human core
+A player with six rounds walks down the middle of the corridor. A player with two hugs the wall and counts, because they have something to lose. With no weapon they would simply hide. A scarce, loud one keeps asking: now, or save it for something worse? The harshest moment is firing, surviving, and feeling that you lost.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد في كل غرفة رئيسية خيار سريع يُسمع وخيار بطيء لا يُسمع، وهل تختلف عاقبتهما فعلاً؟
-> **شرط الرفض:** يستطيع اللاعب الركض وكسر الأقفال من أول المرحلة إلى آخرها ولا يتغير سلوك أي كائن فيها.
+### 2. In practice
+- Budget ammunition as a deficit. Start at 0.6 rounds per situation that a round could solve, and check the balance at the end of each chapter. A healthy pocket holds 1 to 4 rounds.
+- Give a round three competing jobs: stop the stalker for a moment, break a lock from a distance, blow up a barrel.
+- Make the weapon buy a limited delay: 20 to 40 seconds of retreat, then a return that is warier or tougher.
+- Slow reloading to 1.5–2.5 seconds per round, interruptible, and never show the count on screen. A player who wants it opens the cylinder and looks.
 
----
+### 3. Dead vs alive
+- **Dead:** the creature comes out of the laundry room. You empty the pistol into it, and it drops an ammo box with the same number of rounds. Your balance has not changed, and neither has your fear.
+- **Alive:** you fire your second-to-last round and it backs into the dark, growling. The whole house heard. In front of you is the locked cellar door you meant to open with that very round, and one is left.
 
-## 03. السلاح الذي يعضّ صاحبه (Weapons That Bite Back)
+### 4. In real games
+- Olsson says the team decided early on that bullets in *Amnesia: The Bunker* would not kill the monster, and that after the first shot it would come back needing two. He also describes a hole in a Maintenance wall through which you can hit a lock, and the hesitation over spending the bullet there: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
+- In *Darkwood* a melee weapon must be drawn back before it comes down, so a rushed attack leaves you open (observed in play). An interview with [Artur Kordas](https://culture.pl/en/article/bringing-out-the-fear-in-players-imaginations-a-chat-with-artur-kordas-co-creator-of-video-game) covers how the game's horror rests on what you cannot see. A slow weapon serves that: you face one side and leave the others.
 
-### 1. الجوهر البشري
-لاعب معه ست طلقات يمشي في منتصف الممر. لاعب معه طلقتان يلتصق بالجدار ويعدّ. الفرق بينهما أن الثاني يملك شيئاً يخسره. نزع السلاح نهائياً يريح اللاعب من القرار، فهو سيختبئ في كل الأحوال. أما السلاح الشحيح الذي يصرخ حين يُستعمل فيضع في يده سؤالاً لا يغادره: الآن، أم أوفّرها لما هو أسوأ؟ أقسى مواقف هذه الذائقة حين تطلق النار وتنجو وتشعر أنك خسرت.
+### 5. In production
+Write the weapon in Godot as a state machine with five states: `idle`, `aim`, `fire`, `open`, `load_one`. The `open` state shows the real cylinder with its rounds, which replaces the counter. Connect firing to the shared noise event, and have a hit call `retreat(seconds)` on the stalker instead of subtracting health. In Blender, two short animations are enough: opening the cylinder, and inserting one round, repeated as needed.
 
-### 2. التنفيذ العملي
-- وزّع الذخيرة على أساس العجز: ابدأ بنسبة **0.6 طلقة لكل موقف يمكن حله بطلقة**، وراقب الرصيد عند نهاية كل فصل. الرقم الصحي بين 1 و4 طلقات في الجيب.
-- أعطِ الطلقة **ثلاث وظائف متنافسة**: إيقاف المطارد لحظات، كسر قفل من مسافة، تفجير برميل. شحّ المورد يؤلم أكثر حين تتزاحم عليه الاستعمالات.
-- اجعل أثر السلاح تأخيراً محدوداً: 20 إلى 40 ثانية من الانسحاب، ثم عودة أشد حذراً أو أكثر تحملاً.
-- أبطئ التلقيم إلى 1.5–2.5 ثانية للطلقة الواحدة مع إمكان المقاطعة، ولا تعرض عدد الطلقات على الشاشة. من أراد العدد يفتح الأسطوانة وينظر.
+### 6. Limits
+If the weapon never helps, players stop carrying it. It has to save them three or four times, unmistakably. The second failure is an autosave after the last round is wasted in front of a lock that only a round can open. Keep an ammo-free route through every mandatory door.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يخرج المسخ من غرفة الغسيل. تفرغ فيه مخزن المسدس فيسقط ويترك علبة ذخيرة بنفس العدد. رصيدك لم يتغير، وخوفك أيضاً.
-- **حيّ ✅ (ذائقة بشرية):** يخرج المسخ من غرفة الغسيل. تطلق طلقتك قبل الأخيرة فيتراجع إلى العتمة وهو يزمجر. البيت كله سمعها. أمامك باب القبو المقفل الذي كنت تنوي أن تفتحه بتلك الطلقة نفسها، وبقيت واحدة.
+### 7. Taste test
+> **Ask:** After each successful shot, is the player worse off in at least one way they can name?
+>
+> **Reject if:** killing enemies refunds the ammunition spent or more, or the player finishes the last chapter with full pockets.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يروي أولسون أن القرار المبكر في **Amnesia: The Bunker** كان ألّا تقتل الرصاصات الوحش، وأن يعود بعد الطلقة الأولى محتاجاً إلى طلقتين. ويصف ثقباً في جدار منطقة الصيانة يسمح بإصابة قفل من خلاله، والتردد الذي يسبقه: هل أصرف الرصاصة هنا؟ المصدر: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
-- في **Darkwood** تحتاج الضربة القريبة إلى سحب السلاح للخلف قبل إنزاله، فتعلّمك اللعبة أن الهجوم المتسرع يترك صدرك مكشوفاً (ملاحظة من اللعب). يتناول حوار [أرتور كورداس](https://culture.pl/en/article/bringing-out-the-fear-in-players-imaginations-a-chat-with-artur-kordas-co-creator-of-video-game) كيف يُبنى رعب اللعبة على ما لا تراه، والسلاح البطيء يخدم الفكرة لأنه يجبرك على مواجهة جهة واحدة وترك البقية.
+## 04. Hide living things outside the vision cone
 
-### 5. تطبيقها في الإنتاج
-اكتب السلاح في Godot كآلة حالات من خمس حالات: `idle`, `aim`, `fire`, `open`, `load_one`. حالة `open` تعرض الأسطوانة فعلياً بالطلقات الموجودة، فتستغني عن العدّاد. اربط إطلاق النار بحدث الضجيج العام، واجعل تأثير الإصابة يستدعي في المطارد دالة `retreat(seconds)` بدل خصم نقاط صحة. في Blender تكفي حركتان قصيرتان: فتح الأسطوانة، وإدخال طلقة واحدة تتكرر بقدر ما يحمل اللاعب.
+**Use when:** you are tuning camera and light in a top-down or side-view game where the player sees more than they should.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يفسد كل شيء إذا اكتشف اللاعب أن السلاح لا ينفع أبداً. حينها يتوقف عن حمله ويضيع القرار. يجب أن ينقذه ثلاث أو أربع مرات بوضوح لا لبس فيه. وحالة الفشل الثانية حفظٌ تلقائي بعد إهدار آخر طلقة قبل قفل لا يُفتح إلا بها؛ أبقِ لكل باب إلزامي طريقاً بلا ذخيرة.
+### 1. Human core
+Someone who sees everything from above is not afraid. Keep the camera overhead and pull the knowledge down to eye level: living things appear only inside the cone. Now the player has a back. They turn around every few steps without being told, and pick corners the way people do in a café they do not trust.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد كل طلقة ناجحة، هل صار وضع اللاعب أسوأ من ناحية واحدة على الأقل يستطيع تسميتها؟
-> **شرط الرفض:** قتل الأعداء يعيد الذخيرة المصروفة أو يزيدها، أو ينهي اللاعب الفصل الأخير وجيوبه ممتلئة.
+### 2. In practice
+- Start with a 70 to 90 degree angle and a range of about one and a half room widths. Outside the cone, show walls and furniture desaturated and hide everything that moves.
+- Leave a small halo around the feet (half a meter) so the player does not trip on things the character would feel.
+- Any creature that enters the blind area within 6 meters must make at least one directional sound every 4 seconds.
+- Limit how fast the head turns. Start at 300 degrees per second: quick enough to respond, slow enough that looking around has a price.
 
----
+### 3. Dead vs alive
+- **Dead:** a night forest from above with a circle of light around the hero. You spot the wolf before it spots you, whichever side it comes from, circle it, and hit it.
+- **Alive:** the same forest. The cone lights two trunks and a mud path. A branch snaps behind you to the left. You turn and see only a bush shaking. Now the path you were watching is the one at your back.
 
-## 04. مخروط الرؤية المقيّد والظهر المكشوف (Restricted Vision Cone & Exposed Blind Spots)
+### 4. In real games
+- One of *Darkwood*'s creators explains on [Culture.pl](https://culture.pl/en/article/bringing-out-the-fear-in-players-imaginations-a-chat-with-artur-kordas-co-creator-of-video-game) that the top-down view denied them the solutions of first and third person, so they had to come up with others. Observed in play: trees and walls cut the cone, so everything out of sight is a threat and each trunk is a question.
+- The *Little Nightmares* team liked their dollhouse camera because it is limited enough that players never fully understand their surroundings or how close danger is. The article's author finds two arms reaching out of a wall scarier than seeing their owner: [Crafting the Gameworld of Little Nightmares](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
 
-### 1. الجوهر البشري
-في المنظور العلوي يملك اللاعب عادةً عين طائر، ومن يرى كل شيء لا يخاف. الحيلة أن تترك الكاميرا فوق وتسحب المعرفة إلى مستوى العينين: ما خلفك مرسوم كأثاث ساكن، والأحياء لا يظهرون إلا داخل المخروط (Vision Cone). فجأة صار للّاعب ظهر. يبدأ بالالتفات كل بضع خطوات من غير أن يطلب منه أحد، ويختار الجلوس في الزاوية كما يفعل الناس في المقاهي حين لا يرتاحون للمكان. ذلك الالتفات المتكرر هو علامة أن التصميم اشتغل.
+### 5. In production
+- In a 2D Godot project, use a `PointLight2D` with a cone texture and `shadow_enabled`, a `LightOccluder2D` on every wall and trunk, and `CanvasModulate` to darken the world.
+- Light alone will not hide creatures. Check the angle between the look direction and the creature, cast a `RayCast2D`, and fade `modulate.a` with a `Tween` over 0.15 seconds so nothing flickers at the cone's edge.
+- Expose angle and range as `@export` variables the designer can tune during play.
 
-### 2. التنفيذ العملي
-- ابدأ بزاوية **70 إلى 90 درجة** ومدى يعادل عرض غرفة ونصف. خارج المخروط اعرض الجدران والأثاث بتشبّع منخفض، وأخفِ كل ما يتحرك.
-- اترك هالة صغيرة حول القدمين (نصف متر) حتى لا يتعثر اللاعب بما يفترض أنه يحسّه.
-- كل كائن يدخل المنطقة العمياء ضمن 6 أمتار يجب أن يصدر صوتاً واحداً على الأقل كل 4 ثوانٍ، مع تحديد الجهة. الظهر المكشوف بلا صوت ظلم.
-- حدّد سرعة دوران الرأس. ابدأ بـ 300 درجة في الثانية: سريعة بما يكفي للاستجابة، وبطيئة بما يكفي ليشعر اللاعب أن الالتفات فعل له ثمن.
+### 6. Limits
+Constant turning is tiring on a slow stick or a high-sensitivity mouse, and can cause motion sickness. Crowds break the cone too: five attackers from five sides turn horror into a lottery. Keep it to two, and offer a setting that widens the angle by 20 degrees.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غابة ليلية من الأعلى مع دائرة ضوء حول البطل. ترى الذئب قبل أن يراك من أي جهة جاء، فتدور حوله وتضربه. الظلام مجرد إطار أسود للشاشة.
-- **حيّ ✅ (ذائقة بشرية):** الغابة نفسها. المخروط يضيء جذعين وممر طين. غصن ينكسر خلفك إلى اليسار. تلتفت فلا ترى إلا شجيرة تهتز. الآن الطريق الذي كنت تنظر إليه هو الذي صار في ظهرك.
+### 7. Taste test
+> **Ask:** Do testers look behind them on their own about once a minute in an area with no enemy in it?
+>
+> **Reject if:** any living thing is visible outside the hero's actual field of view, or a hit lands from behind with no sound before it.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Darkwood** هي المرجع هنا. يشرح أحد مبتكريها في [Culture.pl](https://culture.pl/en/article/bringing-out-the-fear-in-players-imaginations-a-chat-with-artur-kordas-co-creator-of-video-game) أن المنظور العلوي حرمهم حلول المنظورين الأول والثالث فاضطروا إلى ابتكار غيرها. ومن اللعب: مخروط رؤية يجعل كل ما يقع خارج البصر مصدر تهديد. وعند اللعب تلاحظ أن الأشجار والجدران تقطع المخروط، فيصبح كل جذع سؤالاً.
-- الفكرة نفسها بكاميرا مختلفة في **Little Nightmares**: يذكر الفريق أن كاميرا «بيت الدمى» أعجبتهم لأنها محدودة بما يكفي كي لا يفهم اللاعب محيطه كاملاً ولا يعرف كم هو قريب من الخطر. ويضيف كاتب المقال أن ذراعين تمتدان من فتحة الجدار أخوف من رؤية صاحبهما: [Crafting the Gameworld of Little Nightmares](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
+## 05. Run the lights on fuel players can hear
 
-### 5. تطبيقها في الإنتاج
-في مشروع Godot ثنائي الأبعاد استعمل `PointLight2D` بصورة (texture) مخروطية مع `shadow_enabled`، وضع `LightOccluder2D` على كل جدار وجذع. أعتم العالم بـ `CanvasModulate`. ولإخفاء الأحياء لا تعتمد على الضوء وحده: افحص الزاوية بين اتجاه النظر والكائن، ثم أطلق `RayCast2D`، وغيّر `modulate.a` عبر `Tween` خلال 0.15 ثانية حتى لا يومض الكائن على حافة المخروط. اجعل الزاوية والمدى متغيّرات `@export` يضبطها المصمم أثناء اللعب.
+**Use when:** you are designing a generator, a lamp, or any resource that drains over time.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يتعب اللاعب إذا أجبرته على الالتفات المتواصل بعصا تحكّم بطيئة أو بفأرة عالية الحساسية، وقد يصيبه دوار. ويخرب المخروط أيضاً في المراحل ذات الأعداء الكثيرين؛ خمسة مهاجمين من خمس جهات يحوّلون الرعب إلى قرعة. أبقِ العدد عند اثنين، وقدّم في الإعدادات خياراً لتوسيع الزاوية 20 درجة.
+### 1. Human core
+A red timer at the top of the screen makes players resent the designer. A generator coughing in a distant room makes them resent their own decision, because they knew it held a quarter tank and left anyway. They leave with a sum in their head, six minutes there and three back, then find one more drawer and steal a minute from the return.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يلتفت المختبِر إلى الخلف من تلقاء نفسه مرة كل دقيقة تقريباً في منطقة لا عدو فيها؟
-> **شرط الرفض:** يظهر أي كائن حي خارج مجال البصر الفعلي للبطل، أو تأتي ضربة من الخلف بلا صوت سابق.
+### 2. In practice
+- Size the tank so a full fill covers an average trip plus a third. Start with 12 minutes for a trip that needs nine. The spare three are the price of curiosity.
+- Warn physically, in stages: at 30% the lamps flicker once every 20 seconds, at 10% the generator changes its sound, and at zero the corridors go dark from farthest to nearest within 5 seconds.
+- Provide a portable gauge the player checks by hand, such as a pocket watch or a dial on the can.
+- Make darkness change the rules: a bolder stalker, rats closing in, sight limited to two meters.
 
----
+### 3. Dead vs alive
+- **Dead:** "02:00 until power failure" appears with a beep that speeds up. The count ends, the screen goes black, and the checkpoint reloads.
+- **Alive:** you are at the far end of the living quarters with a half-full fuel can. The ceiling light sags and recovers. Your watch says two minutes. The generator is four corridors away. The fourth goes dark first, and you hear it.
 
-## 05. الوقود والضوء كعداد تنازلي حي (Fuel & Light as a Ticking Survival Clock)
+### 4. In real games
+- Olsson says *Amnesia: The Bunker* plays a Shepard tone with the generator, an auditory illusion of a pitch that falls forever. You feel the fuel running out even if you never notice the tone, and it vanishes when the generator dies. From the start, the team was after the moment when the lights go out and you are far from the save room: [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
+- In *Darkwood* the hideout generator needs gasoline every night, and other jobs need it too, so by day you decide how much light the night deserves (observed in play). On how it relies on imagining what you cannot see, read the interview with [one of its creators](https://culture.pl/en/article/bringing-out-the-fear-in-players-imaginations-a-chat-with-artur-kordas-co-creator-of-video-game).
 
-### 1. الجوهر البشري
-شريط وقت أحمر أعلى الشاشة يجعلك تكره المصمم. مولّد يسعل في غرفة بعيدة يجعلك تكره قرارك أنت، لأنك عرفت أن فيه ربع خزان وخرجت رغم ذلك. الضوء مورد غريب؛ لا ينفعك حين يزيد، ويرعبك حين يقل، ويقيس لك المسافة إلى الأمان من غير أن يكتب رقماً. اللاعب يخرج وفي رأسه حساب: عشر دقائق ذهاب، خمس عودة. ثم يجد درجاً إضافياً، فيسرق دقيقة من العودة.
+### 5. In production
+- Make the generator one node that owns `fuel_seconds` and drains it in `_physics_process`.
+- Sort corridor lamps into groups `ring_1` to `ring_4` by distance. When fuel runs out, a `Tween` lowers their `light_energy`, with a `tween_interval` of one second between rings.
+- Play the generator from an `AudioStreamPlayer3D` and slide `pitch_scale` from 1.0 to 0.86 over the last tenth of the tank.
+- Save the fuel value, or players will find that reloading fills the tank for free.
 
-### 2. التنفيذ العملي
-- اضبط الخزان بحيث تكفي التعبئة الكاملة **رحلة متوسطة وربعاً**. ابدأ بـ 12 دقيقة لرحلة تحتاج تسعاً. الثلاث الباقية هي ثمن الفضول.
-- أعطِ إنذارات مادية على مراحل: عند 30% تهتز المصابيح مرة كل 20 ثانية، عند 10% يتغير صوت المولّد، وعند الصفر تنطفئ الممرات **من الأبعد إلى الأقرب** خلال 5 ثوانٍ.
-- وفّر أداة قياس محمولة يفحصها اللاعب بيده، كساعة جيب أو مؤشر على العلبة. المعرفة متاحة لمن يتوقف وينظر.
-- اجعل الظلام يغيّر القواعد: مطارد أجرأ، وفئران تقترب، ورؤية لا تزيد على مترين. الظلام الذي يعتم الصورة فقط لا يستحق سباقاً.
+### 6. Limits
+Fuel becomes housework when refills are frequent, close, and safe: every four minutes you go back, pour, and leave. If testers sigh instead of tensing up, refill less often and add distance. A player with no fuel in the dark needs a small guaranteed source within crawling reach.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تظهر عبارة «تبقى 02:00 على انقطاع الكهرباء» مع صفير يتسارع. ينتهي العد، تُعتم الشاشة، يُعاد تحميل نقطة الحفظ.
-- **حيّ ✅ (ذائقة بشرية):** أنت في آخر جناح السكن ومعك صفيحة وقود نصف ممتلئة. يرتخي ضوء السقف ويعود. تخرج ساعتك: دقيقتان. المولّد خلف أربعة ممرات. ينطفئ الممر الرابع أولاً، وتسمعه.
+### 7. Taste test
+> **Ask:** Can the player estimate how much light is left by looking and listening inside the world, with no number on screen?
+>
+> **Reject if:** running out of fuel reloads the game straight away, or dims the picture without changing how any threat behaves.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يذكر أولسون أن **Amnesia: The Bunker** تشغّل مع المولّد نغمة شيبرد (Shepard Tone)، وهي وهم سمعي بصوت يهبط بلا نهاية، فتشعر أن الوقود ينفد حتى إن لم تنتبه لها، وتختفي لحظة موت المولّد. ويقول إن مشهد انطفاء الأنوار وأنت بعيد عن غرفة الحفظ كان اللحظة التي أراد الفريق الوصول إليها منذ البداية: [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
-- في **Darkwood** يحتاج مولّد المخبأ إلى البنزين كل ليلة، والبنزين نفسه تحتاجه في أعمال أخرى، فتقرر في النهار كم من الضوء تستحقه الليلة القادمة (ملاحظة من اللعب). وعن اعتماد اللعبة على خيال اللاعب أمام ما لا يُرى راجع حوار [أحد مبتكريها](https://culture.pl/en/article/bringing-out-the-fear-in-players-imaginations-a-chat-with-artur-kordas-co-creator-of-video-game).
+## 06. Make the bag too small on purpose
 
-### 5. تطبيقها في الإنتاج
-اجعل المولّد عقدة واحدة تملك `fuel_seconds` وتنقصه في `_physics_process`. رتّب مصابيح الممرات في مجموعات `ring_1` إلى `ring_4` بحسب بعدها، وعند النفاد مرّر عليها `Tween` يخفض `light_energy` مع `tween_interval` بمقدار ثانية بين حلقة وأخرى. لصوت المولّد استعمل `AudioStreamPlayer3D` وانزل بقيمة `pitch_scale` من 1.0 إلى 0.86 في آخر عُشر من الخزان. احفظ قيمة الوقود مع ملف الحفظ، وإلا اكتشف اللاعب أن إعادة التحميل تعبئ الخزان مجاناً.
+**Use when:** you are setting the number of carry slots and what the player finds on each run.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يتحول الوقود إلى عمل منزلي حين تكون التعبئة متكررة وقريبة وآمنة: كل أربع دقائق ترجع وتصبّ وتخرج. إذا لاحظت أن المختبِر يتنهد ولا يتوتر فقلّل التكرار وزد المسافة. واحذر الدوامة القاتلة؛ لاعب بلا وقود في الظلام يحتاج مصدراً صغيراً مضموناً في مكان يصل إليه زحفاً.
+### 1. Human core
+Before leaving the safe room, the player rearranges six items for the fourth time. If I take the pistol there is no room for the key, and if I leave it, what if that thing is on the stairs? Nobody worries about 34.5 of 50 kilograms. Everyone worries when they find medicine with their hands full.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب تقدير ما بقي من الضوء بالنظر والسمع داخل العالم، دون رقم على الشاشة؟
-> **شرط الرفض:** نفاد الوقود يعيد التحميل مباشرة، أو يعتم الصورة من غير أن يغيّر سلوك أي خطر.
+### 2. In practice
+- Start with six slots, and let essential tools eat into them. A player with a weapon and a healing item leaves with three empty slots or fewer.
+- Design each run outside the shelter to offer 5 useful things for three spaces. List them in the level document and check that at least two of them hurt to leave.
+- Keep an item where it was left and mark it on the map.
+- Loosen the limit once or twice in the whole game (two extra slots) as a big event, placed before a chapter that adds more keys, never after it.
 
----
+### 3. Dead vs alive
+- **Dead:** a grid of forty slots. At the end of the boiler room corridor you find a fuse and take it without thinking, with everything else on the shelf. Later you spend three minutes deleting rusty pipes.
+- **Alive:** the end of the boiler room corridor, all six slots full, the fuse on the shelf. You could inject your last healing item while healthy, drop the rounds, or make two trips. You hear a cough while you work it out.
 
-## 06. ضغط الحقيبة كمعضلة تكتيكية لا إدارية (Inventory Scarcity as Tactical Anxiety)
+### 4. In real games
+- A [Game Studies](https://gamestudies.org/2502/articles/kalmanlehto/) paper observes that playing *Signalis* as a fighter means giving up limited slots to weapons and ammunition, so the player goes back and forth between places to collect keys. Courage costs distance, which makes the six slots a tactical decision.
+- The *Crow Country* team handles scarcity from the other side. Healing items turn up in trash cans and vending machines when you carry none, so players worry about running out without doing so: [Interview: SFB Games](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country).
 
-### 1. الجوهر البشري
-قبل الخروج من الغرفة الآمنة يقف اللاعب أمام الصندوق ويعيد ترتيب ستة أشياء للمرة الرابعة. ظاهرياً هو يرتب، وفعلياً يتخيّل ما ينتظره: إذا أخذتُ المسدس فلن يبقى مكان للمفتاح، وإذا تركتُه فماذا لو كان واقفاً عند السلم؟ كل خانة رهان على شكل الدقائق القادمة. لهذا يعمل الضيق هنا أحسن من الوزن بالكيلوغرام؛ لا أحد يشعر بالقلق من 34.5 من 50، والجميع يشعر به حين يجد دواءً ويداه ممتلئتان.
+### 5. In production
+- Represent the bag as a fixed-length array of `ItemData` (a `Resource`) instead of a growing list.
+- Build the UI as a `GridContainer` of six buttons, reachable by stick through `focus_neighbor_right` and its siblings.
+- Save items left in the world in a dictionary keyed by node path so they survive scene changes.
+- Before approving a level, run a script that prints the mandatory items, the slots, and the minimum number of trips. Over three trips for one puzzle, the limit has become a walking tax.
 
-### 2. التنفيذ العملي
-- ابدأ بـ **ست خانات**، واجعل الأدوات الأساسية تأكل منها. لاعب مسلّح ومعه علاج يخرج بثلاث خانات فارغة أو أقل.
-- صمّم كل جولة خارج الملجأ بحيث تعرض **5 أشياء مفيدة لثلاثة أماكن**. اكتب القائمة في مستند المرحلة وراجع أن اثنين منها مؤلم تركهما فعلاً.
-- دع الشيء المتروك في مكانه ويظهر على الخريطة كعلامة. الندم يحتاج عنواناً يرجع إليه.
-- قلّل الضيق مرة أو مرتين في اللعبة كلها (خانتان إضافيتان) كحدث كبير، وضعه قبل فصل يزيد فيه عدد المفاتيح لا بعده.
+### 6. Limits
+The dilemma collapses when the way to the storage box is free of danger. The player walks it three times, bored, and calls the game slow, and they are right. It also collapses when a mandatory flashlight holds a slot the player can never free. Leave such a slot out of the count.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شبكة من أربعين خانة، وفي آخر ممر غرفة المرجل تجد فيوزاً فتلتقطه بلا تفكير مع كل ما على الرف. قبل النوم تقضي ثلاث دقائق في حذف أنابيب صدئة.
-- **حيّ ✅ (ذائقة بشرية):** آخر ممر غرفة المرجل، خاناتك الست ممتلئة، والفيوز على الرف. تستطيع أن تحقن علاجك الأخير وأنت سليم لتفرغ مكاناً، أو ترمي الطلقات، أو ترجع مرتين. تسمع سعالاً في الممر وأنت تحسبها.
+### 7. Taste test
+> **Ask:** Did the tester leave something useful behind at least once per chapter, and could they explain why?
+>
+> **Reject if:** the player leaves the shelter with the same load every time, or fills the bag without having to weigh one thing against another.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تلاحظ دراسة [Game Studies](https://gamestudies.org/2502/articles/kalmanlehto/) أن اللعب القتالي في **Signalis** يفرض التضحية بخانات محدودة لصالح السلاح والذخيرة، فيضطر اللاعب إلى الذهاب والإياب بين المواقع لجمع المفاتيح. أي أن الشجاعة نفسها لها كلفة في المسافة، وهذا ما يجعل الست خانات قراراً تكتيكياً.
-- يعالج فريق **Crow Country** الندرة من جهة أخرى: عناصر العلاج في سلال المهملات وآلات البيع تظهر حين لا تحمل شيئاً منها، والغاية أن يقلق اللاعب من النفاد دون أن ينفد ما معه فعلاً: [Interview: SFB Games](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country).
+## 07. Pulse the tension with safe rooms
 
-### 5. تطبيقها في الإنتاج
-مثّل الحقيبة بمصفوفة ثابتة الطول من `ItemData` (نوعه `Resource`) بدل قائمة تكبر. واجهتها `GridContainer` بستة أزرار يصلها اللاعب بالعصا عبر `focus_neighbor_right` وإخوتها. الأشياء المتروكة في العالم تُحفظ في قاموس مفتاحه مسار العقدة حتى تبقى بعد تبديل المشهد. قبل اعتماد أي مرحلة شغّل سكربت بسيطاً يطبع: عدد الأشياء الإلزامية، عدد الخانات، وعدد الرحلات الأدنى. إذا طلع الأدنى أكثر من ثلاث رحلات للغز واحد فالضيق صار ضريبة مشي.
+**Use when:** you are placing save points and drawing the tension curve of each chapter.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تنكسر المعضلة حين يكون الطريق إلى الصندوق خالياً من أي خطر. عندها يذهب اللاعب ويعود ثلاث مرات ببرود ويسمّي اللعبة بطيئة، وهو محق. وتنكسر أيضاً حين يشغل المصباح الإلزامي خانة لا يمكن التخلي عنها؛ الخانة التي لا خيار فيها ليست جزءاً من القرار، احذفها من الحساب.
+### 1. Human core
+When the save room door closes, the player lets out a breath they did not know they were holding. Nerves go numb like a hand in cold water, and after fifteen minutes of constant strain a third monster makes no difference. Two minutes in a warm room give the feeling back so it can be lost again.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل ترك المختبِر شيئاً مفيداً خلفه مرة واحدة على الأقل في كل فصل، واستطاع أن يشرح لماذا؟
-> **شرط الرفض:** يخرج اللاعب من الملجأ بالحمولة نفسها في كل مرة، أو يملأ الحقيبة دون أن يضطر إلى المفاضلة.
+### 2. In practice
+- Start with 8 to 12 minutes of tension against one and a half to three minutes of calm. Draw the curve on paper per chapter, and never let two consecutive peaks run past fifteen minutes without a dip.
+- Give the safe room a signature of three signs that appear nowhere dangerous: one light color, one short quiet piece of music, and the sound of a heavy door closing.
+- Put work for the hands in it: a storage box, a map on the wall, something to repair. A player with nothing to do leaves after ten seconds, still tense.
+- Two meters outside the door, leave one fresh sign of danger, such as a drag mark that was not there on the way in.
 
----
+### 3. Dead vs alive
+- **Dead:** the save room in the abandoned hotel has the usual moldy walls and tense music, with "Safe Place" written above the typewriter. The player saves in two seconds and leaves.
+- **Alive:** the receptionist's room: a kettle on a small stove, a radio murmuring an old song, a folded blanket. The bolt slides shut and the rain fades. When you reach for the handle, you notice you do not want to go.
 
-## 07. إيقاع الغرفة الآمنة النابض (The Pulsing Safe-Room Rhythm)
+### 4. In real games
+- Olsson enjoys a scene that recurs in recordings of *Amnesia: The Bunker*: after the chapel area in Maintenance, players run to the safe room, shut the door, and take a deep, audible breath, as if it were their first in a while: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
+- Kyle Rowley of the *Alan Wake 2* team describes the same principle: use distance and time to build anticipation, then open a release valve. Build nonstop and the player stops feeling it: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
 
-### 1. الجوهر البشري
-أصدق صوت في جلسات اختبار ألعاب الرعب هو الزفير الذي يخرج من اللاعب حين يُغلق باب غرفة الحفظ. لم يكن يعرف أنه يحبس نفسه. الأعصاب تتبلّد مثل اليد في الماء البارد، وبعد ربع ساعة من الشد المتواصل لن يفرق معه وحش ثالث. الدقيقتان في الغرفة الدافئة تعيدان له الإحساس كي يخسره من جديد. الغرفة الآمنة إذن أداة رعب: من دونها لا يوجد «خارج» يخافه.
+### 5. In production
+- In Godot, create an audio bus called `Outside` with an `AudioEffectLowPassFilter`. When the shelter door closes, use a `Tween` to drop `cutoff_hz` from 20000 to 500 over one second, so the world moves behind a thick wall.
+- Use only two light sources: a warm `OmniLight3D` near the worktop, and a cold line under the door as a reminder of what waits.
+- Build the room as one inheritable scene, then change three personal objects in each copy to show who used to sleep there.
 
-### 2. التنفيذ العملي
-- ابدأ بدورة من **8 إلى 12 دقيقة توتر مقابل دقيقة ونصف إلى ثلاث هدوء**. ارسمها كخط على ورقة لكل فصل، ولا تترك قمتين متتاليتين أطول من ربع ساعة بلا قاع.
-- أعطِ الغرفة الآمنة **توقيعاً من ثلاث علامات** لا تتكرر في أي مكان خطر: لون ضوء واحد، ومقطوعة قصيرة هادئة، وصوت باب ثقيل يُغلق.
-- ضع فيها عملاً يشغل اليدين: صندوق، خريطة على الجدار، شيء يُصلح. اللاعب الواقف بلا عمل يغادر بعد عشر ثوانٍ ولم يهدأ.
-- قبل الباب من الخارج بمترين اترك علامة خطر واحدة طازجة، كأثر جرّ لم يكن موجوداً عند الدخول.
+### 6. Limits
+Too many shelters kill the effect. With less than four minutes between two safe rooms, calm means nothing, and players go out for one task and come back to save. The opposite fails too: one distant shelter plus a quick death costs fifteen minutes, and the player quits angry.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة الحفظ في الفندق المهجور لها الجدران العفنة ذاتها، والموسيقى المتوترة ذاتها، وفوق الآلة الكاتبة عبارة «مكان آمن». يحفظ اللاعب في ثانيتين ويخرج.
-- **حيّ ✅ (ذائقة بشرية):** غرفة موظف الاستقبال: إبريق على موقد صغير، راديو يهمس بأغنية قديمة، وبطانية مطوية. يُغلق المزلاج ويخفت المطر. تفرد أغراضك على السرير. حين تمد يدك للمقبض تلاحظ أنك لا تريد الخروج.
+### 7. Taste test
+> **Ask:** With eyes closed, does the player know from sound alone that they have entered a safe place?
+>
+> **Reject if:** there is no audible or visible difference between the safe room and the corridor next to it, or testers leave it within twenty seconds every time.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يحب أولسون مشهداً يتكرر في تسجيلات اللاعبين لـ **Amnesia: The Bunker**: بعد منطقة الكنيسة الصغيرة في الصيانة يركضون إلى الغرفة الآمنة، يغلقون الباب، ثم يأخذون نفساً عميقاً مسموعاً، كأنه أول نفس منذ مدة: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
-- يصف كايل راولي من فريق **Alan Wake 2** المبدأ نفسه بلغة أخرى: تُستعمل المسافة والوقت لبناء الترقب ثم يُفتح صمام تنفيس، ولا يمكن فعل ذلك طوال الوقت وإلا فقد اللاعب إحساسه: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
+## 08. Put weight on four actions only
 
-### 5. تطبيقها في الإنتاج
-في Godot خصّص ناقل صوت باسم `Outside` عليه `AudioEffectLowPassFilter`. عند إغلاق باب الملجأ أنزل `cutoff_hz` عبر `Tween` من 20000 إلى 500 خلال ثانية، فيبدو العالم كأنه صار وراء جدار سميك. الإضاءة مصدران فقط: `OmniLight3D` دافئ قرب سطح العمل، وخط بارد من تحت الباب يذكّر بما ينتظر. جهّز الغرفة كمشهد واحد قابل للوراثة، ثم غيّر في كل نسخة ثلاثة أغراض شخصية تروي من كان ينام هنا.
+**Use when:** movement feels too light, or testers complain that the controls are slow.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-كثرة الملاجئ تقتلها. إذا كان بين كل غرفتين آمنتين أقل من أربع دقائق فلن يصل اللاعب إلى الاختناق الذي يعطي للهدوء معنى، وسيبدأ بالخروج لإنجاز مهمة واحدة والرجوع للحفظ. والنقيض معروف أيضاً: ملجأ واحد بعيد مع موت سريع يعيد له ربع ساعة من اللعب، فيغلق اللعبة غاضباً.
+### 1. Human core
+Unlocking your front door is hard with a shaking hand. Intentional friction gives the character's body that weight: a shoulder against a rusty door, a pistol that does not settle at once. Aim for weight players can plan around, so they say "I started too late" and never "the buttons don't work."
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أغمض اللاعب عينيه، هل يعرف من الصوت وحده أنه دخل مكاناً آمناً؟
-> **شرط الرفض:** لا فرق مسموعاً أو مرئياً بين الغرفة الآمنة والممر المجاور، أو يخرج المختبِرون منها قبل مرور عشرين ثانية في كل مرة.
+### 2. In practice
+- Respond immediately, finish slowly. The shoulder starts moving two to four frames after the press, and the action completes 0.4 to 0.9 seconds later (reloading runs longer).
+- Put the weight on four actions: a full turn (0.5 s), opening a door (0.8 s), steadying the aim (0.7 s), and loading one round (1.5 s, the fast end of entry 03's range). Keep all other movement light.
+- Allow canceling up to the midpoint. After that the player is committed, and that is the frightening part.
+- Add help nobody notices: a slight pull toward the door handle within 15 degrees, and a small path correction on narrow ledges.
 
----
+### 3. Dead vs alive
+- **Dead:** you reach the sterilization room door with the nurse a few meters behind. You press the button, the door opens instantly, and you slide through like a ghost.
+- **Alive:** the same door, the same nurse. Your shoulder moves it a few inches and it groans. Her heels click on the tile. Half open is enough for your body. You squeeze through, then find you have to push it shut from the other side.
 
-## 08. الاحتكاك الحركي المقصود (Intentional Ludic Friction)
+### 4. In real games
+- The *Little Nightmares* team found narrow beams hard to control precisely and added two hidden systems. Jump Alignment nudges jumps toward the target, and Beam Alignment keeps the girl on the beam while the general direction is right, though she can still fall: [Crafting the Gameworld of Little Nightmares](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
+- An [analysis of Steam reviews](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) classes forced slow walking and disabled sprinting during story scenes as padding, next to complaints about bad controls in games with excellent ideas.
+- In *Crow Country*, Mara's body stays planted while she aims, so raising the gun is a decision to stop fleeing (observed in play).
 
-### 1. الجوهر البشري
-جرّب أن تفتح قفل بيتك ويدك ترتجف. المفتاح هو المفتاح والباب هو الباب، ومع ذلك صار الأمر صعباً. الاحتكاك المقصود (Ludic Friction) يعيد إلى جسد الشخصية هذا الوزن: كتفٌ يدفع باباً صدئاً، وكعبان يحتاجان لحظة قبل الاستدارة، ومسدس لا يستقر فوراً على الهدف. حين تمسح ألعاب الحركة كل ذلك يصبح الوحش هدفاً يُتجاوز بخفة. والمطلوب ثقل يفهمه اللاعب ويخطط له، بحيث يقول «بدأتُ متأخراً» ولا يقول «الأزرار لا تستجيب».
+### 5. In production
+- Build the heavy actions as `AnimationPlayer` clips with a Call Method Track that marks the `commit()` moment. Before it, the script accepts a cancel.
+- For turning, use `rotate_toward` on the body angle with a fixed maximum speed, and let the camera lead the body by a tenth of a second so it does not read as input lag.
+- Keep the four durations in one resource called `FrictionProfile`, and try two versions on testers the same day.
 
-### 2. التنفيذ العملي
-- اجعل **الاستجابة فورية والإتمام بطيئاً**. تبدأ حركة الكتف خلال إطارين إلى أربعة من الضغطة، ويكتمل الفعل بعد 0.4 إلى 0.9 ثانية.
-- وزّع الثقل على أربعة أفعال فقط: الاستدارة الكاملة (0.5 ث)، فتح باب (0.8 ث)، تلقيم طلقة (1.2 ث)، تثبيت التصويب (0.7 ث). بقية الحركة تبقى خفيفة.
-- اسمح بالإلغاء حتى منتصف الفعل. بعد المنتصف يلتزم اللاعب، وهذا هو الجزء المخيف.
-- أضف مساعدة لا يشعر بها أحد: جذب خفيف لمقبض الباب ضمن 15 درجة، وتصحيح مسار بسيط على الحواف الضيقة.
+### 6. Limits
+Weight becomes an insult when it outlives its reason: a slow door in an empty corridor, on the twentieth crossing. Cut the time of doors already opened to a quarter. Beware high friction combined with one-hit deaths: players blame their hands once, and after that they blame you.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تقترب من باب غرفة التعقيم والممرضة وراءك بأمتار. تضغط الزر، فيُفتح الباب بلا يد ولا زمن، وتنزلق منه كأنك شبح. لم تكن في خطر لحظة واحدة.
-- **حيّ ✅ (ذائقة بشرية):** الباب نفسه والممرضة نفسها. تضع كتفك عليه فيتحرك شبراً ويئنّ. تسمع كعبيها على البلاط وتعرف أن نصف الباب يكفي لجسمك. تنحشر وتمر، ثم تكتشف أن عليك دفعه من الجهة الأخرى.
+### 7. Taste test
+> **Ask:** After losing, does the tester describe the mistake as something they did ("I pushed too late")?
+>
+> **Reject if:** more than a tenth of a second passes between the press and the first visible movement, or an action has a time cost the player cannot cancel at any stage.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- واجه فريق **Little Nightmares** صعوبة التحكم الدقيق في العوارض الضيقة فأضاف نظامين خفيين: Jump Alignment يوجّه القفز قليلاً نحو الهدف، وBeam Alignment يبقي الطفلة على العارضة ما دام الاتجاه العام صحيحاً، مع بقاء السقوط ممكناً. هذا احتكاك محسوب: العالم خطر والتحكم عادل. المصدر: [Crafting the Gameworld of Little Nightmares](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
-- الوجه السيئ موثّق في [تحليل مراجعات Steam](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews): المشي البطيء الإجباري وتعطيل الركض أثناء السرد يُصنّفان ضمن الحشو، ومعهما شكاوى من تحكم سيئ في ألعاب فكرتها ممتازة.
-- في **Crow Country** يثبت جسم مارا في مكانه أثناء التصويب، فيصير رفع السلاح قراراً بالتوقف عن الهرب (ملاحظة من اللعب).
+## 09. Break critical actions into hand movements
 
-### 5. تطبيقها في الإنتاج
-ابنِ الأفعال الثقيلة كمقاطع في `AnimationPlayer` وفيها مسار استدعاء دوال (Call Method Track) يحدد لحظة `commit()`. قبل تلك اللحظة يقبل السكربت الإلغاء. للاستدارة استعمل `rotate_toward` على زاوية الجسم بسرعة قصوى ثابتة، ودع الكاميرا تسبق الجسم بعُشر ثانية كي لا يبدو الأمر تأخراً في الإدخال. اجمع الأزمنة الأربعة في مورد واحد اسمه `FrictionProfile`، وجرّب نسختين منه على المختبِرين في اليوم نفسه.
+**Use when:** you are designing a critical action, such as opening a latch or pouring fuel, that happens during a chase.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يتحول الثقل إلى إهانة إذا بقي بعد أن اختفى سببه، كباب بطيء في ممر خالٍ يعبره اللاعب للمرة العشرين. قصّر زمن الأبواب التي فُتحت من قبل إلى الربع. وانتبه للمزج القاتل بين احتكاك عالٍ وموت من ضربة واحدة: اللاعب سيلوم يديه مرة، ثم سيلومك.
+### 1. Human core
+People untie a practiced knot in five seconds. When the place shakes, they forget which end to pull. When a door takes three movements (lift the latch, slide it, push), fear shows: the player pushes before lifting and hears the metal bounce back.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد الخسارة، هل يصف المختبِر خطأه بفعل قام به («تأخرت في الدفع»)؟
-> **شرط الرفض:** يوجد تأخير بين الضغطة وأول حركة مرئية يتجاوز عُشر ثانية، أو تكلفة زمنية لا يستطيع اللاعب إلغاءها في أي مرحلة منها.
+### 2. In practice
+- Break up five actions and no more: the latch, pouring fuel, starting the hand-cranked flashlight, wrapping a bandage, turning a valve. Each has two to four steps.
+- Teach each action twice in a quiet place before asking for it under pressure. The third time comes with the danger ten seconds away.
+- Match each step to a similar movement: pulling back on the mouse or stick, a sustained hold, a rotation. Avoid button mashing, which people do with an empty head.
+- Make mistakes audible and recoverable: a latch pushed before it is lifted clangs and costs a second, then you continue from where you were.
 
----
+### 3. Dead vs alive
+- **Dead:** "Press E to start the generator." A circular bar fills in three seconds while you watch it. The thing behind you waits for it to finish.
+- **Alive:** you unscrew the tank cap and set it on the floor. You lift the can, and the fuel pours as fast as you tilt. A step behind you. You tilt further and half of it spills on your shoe. Now you have to pull the starter cord, and you have forgotten the cap.
 
-## 09. التفاعل اليدوي الملموس تحت الذعر (Tactile Manual Interactions Under Panic)
+### 4. In real games
+- Thomas Grip says *Amnesia* began from two of the simplest decisions, first person and physics-based interaction, and that the other mechanics were added to serve the emotional goal: [Four Ways to Design for Horror](https://www.gamedeveloper.com/design/four-ways-to-design-for-horror-from-i-amnesia-i-dev-frictional-games). Anyone who has dragged a closet door shut on themselves with the mouse knows why.
+- In its five pillars for *SOMA*, Frictional writes that a puzzle always comes out of the story, and that solving it makes the player a participant in a narrative scene: [The Five Foundational Design Pillars of SOMA](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/). For the hand, that means every step you split out says something about the place where the machine was made.
 
-### 1. الجوهر البشري
-في التدريب يفكّ الإنسان عقدة الحبل في خمس ثوانٍ، وحين يهتز المكان ينسى أي طرف يسحب. هذه الفجوة بين ما تعرفه يداك وما تفعله الآن هي مادة هذه الذائقة. حين يكون فتح الباب ثلاث حركات (ارفع المزلاج، اسحبه، ادفع) يصبح الخوف قابلاً للقياس: ستدفع قبل أن ترفع، وستسمع المعدن يرتد. اللاعب لا يحتاج عدّاداً لدقات القلب، فأصابعه أخبرته.
+### 5. In production
+- In Godot, read `InputEventMouseMotion.relative` while the object is held and convert it to a progress value between 0 and 1 that drives an `AnimationPlayer` clip through `seek`, so the hand on screen follows the player's.
+- Use `RigidBody3D` with `HingeJoint3D` for doors that need free pushing, and one simple value for latches. Full physics on a small latch brings more bugs than fear.
+- Offer an accessibility option that turns every movement into a button hold of the same duration.
 
-### 2. التنفيذ العملي
-- جزّئ **خمسة أفعال** لا أكثر: المزلاج، صبّ الوقود، تشغيل المصباح اليدوي، لفّ الضمادة، تدوير الصمام. كل واحد من خطوتين إلى أربع.
-- علّم كل فعل في مكان هادئ مرتين قبل أن تطلبه تحت الضغط. المرة الثالثة تأتي والخطر على بعد عشر ثوانٍ.
-- اربط الخطوات بحركة تشبهها: سحب للخلف بالفأرة أو العصا، إمساك مستمر، دوران. تجنّب الضغط المتكرر السريع؛ الناس يؤدونه وعقولهم فارغة.
-- اجعل الخطأ مسموعاً وقابلاً للاستدراك: مزلاج دُفع قبل رفعه يصدر رنّة ويكلّف ثانية، ثم تكمل من حيث كنت.
+### 6. Limits
+This fails when applied to every drawer and door. After two hundred handles, the player hates the one that mattered. It also fails on a gamepad if it was designed for the mouse and ported unchanged. Test both devices in the first week, because fixing it later means redoing all the animation.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** «اضغط E لتشغيل المولّد». يمتلئ شريط دائري في ثلاث ثوانٍ وأنت تنظر إلى الشريط. الشيء الذي كان خلفك انتظر حتى اكتمل.
-- **حيّ ✅ (ذائقة بشرية):** تفك غطاء الخزان بحركة دائرية وتضعه على الأرض. ترفع الصفيحة وتميلها، والوقود ينزل بقدر الميل. خطوة خلفك. تميلها أكثر فينسكب نصفها على حذائك. عليك الآن أن تسحب حبل التشغيل، وقد نسيت الغطاء.
+### 7. Taste test
+> **Ask:** Does the tester perform the action more slowly or with more mistakes when danger is near, though its conditions have not changed?
+>
+> **Reject if:** the critical manual task takes one press and a progress bar, or needs on-screen instructions during the chase.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يذكر توماس غريب أن **Amnesia** بدأت من أبسط قرارين: منظور الشخص الأول والتفاعل المبني على الفيزياء، ثم أضيفت بقية الميكانيكيات لخدمة الهدف الشعوري: [Four Ways to Design for Horror](https://www.gamedeveloper.com/design/four-ways-to-design-for-horror-from-i-amnesia-i-dev-frictional-games). من يتذكر سحب باب الخزانة على نفسه بالفأرة يعرف لماذا اختاروا الفيزياء.
-- في أعمدة **SOMA** الخمسة تكتب Frictional أن اللغز ينبع دائماً من القصة، وأن فعل حلّه نفسه يجعل اللاعب مشاركاً في مشهد سردي: [The Five Foundational Design Pillars of SOMA](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/). طبّق ذلك على اليد: كل خطوة تجزّئها يجب أن تقول شيئاً عن المكان الذي صُنعت فيه الآلة.
+## 10. Scavenge by day, get besieged by night
 
-### 5. تطبيقها في الإنتاج
-في Godot اقرأ `InputEventMouseMotion.relative` أثناء الإمساك وحوّلها إلى قيمة تقدم بين 0 و1 تحرّك مقطع `AnimationPlayer` بدالة `seek`. هكذا تتحرك اليد على الشاشة مع يد اللاعب تماماً. مثّل الأبواب بـ `RigidBody3D` مع `HingeJoint3D` إذا احتجت دفعاً حراً، ومثّل المزالج بقيمة واحدة بسيطة؛ الفيزياء الكاملة لمزلاج صغير تجلب أخطاء أكثر من الخوف. وفّر خيار وصول يحوّل كل حركة إلى إمساك زر، مع إبقاء الزمن نفسه.
+**Use when:** you are building a hideout to defend, or a time cycle that separates gathering from fortifying.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تفشل حين تُطبَّق على كل درج وكل باب. اللاعب الذي يسحب المقبض مئتي مرة سيكره المرة التي كانت مهمة. وتفشل على يد التحكم إذا صُممت للفأرة فقط ونُقلت كما هي. اختبر الحركة على الجهازين في الأسبوع الأول، لأن تصحيحها لاحقاً يعني إعادة التحريك كله.
+### 1. Human core
+This loop uses the old unease about sunset. By day you are a thief in someone else's forest, choosing how greedy to be. At night your house is what gets searched. Every plank protecting you is one you carried instead of medicine.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل ينفّذ المختبِر الفعل أبطأ أو أكثر أخطاءً حين يقترب الخطر، مع أن شروط الفعل لم تتغير؟
-> **شرط الرفض:** تُنجز المهمة اليدوية الحرجة بضغطة واحدة وشريط تقدم، أو يحتاج تنفيذها إلى ظهور تعليمات على الشاشة وقت المطاردة.
+### 2. In practice
+- Start at 10 minutes of day to 4 minutes of night. Each night minute feels like three.
+- Share daytime resources between attack and defense: wood boards a window or builds a trap, fuel runs the light or the saw. No separate "night materials."
+- Write 12 night events drawn by weight, a third of which do not attack: a knock and then silence, a chair that moved, a light passing behind the curtain. One night in five, nothing should happen.
+- Signal dusk in three steps over the last two minutes: the color of the light, then the birds going quiet, then a distant bell.
+- Reward dawn with something small and tangible, such as a visitor who barters.
 
----
+### 3. Dead vs alive
+- **Dead:** night falls and "Wave 3" appears. Twenty enemies run at the farmhouse door while you shoot from the roof. Then the upgrade screen opens.
+- **Alive:** night falls at the farm. You boarded two windows out of three. From your corner you can see the door and the open window. Something walks on the roof, stops above your head, and does not come down. You think about the plank you left by the well.
 
-## 10. دورة النهار للاستكشاف والليل للحصار (Day-Scavenge & Night-Siege Loop)
+### 4. In real games
+- *Darkwood* is built on this split: scavenging by day, and nights in a hideout whose windows you board and whose doors you block with furniture. Surviving earns reputation with the trader in the morning (observed in play). One of its creators says on [Culture.pl](https://culture.pl/en/article/bringing-out-the-fear-in-players-imaginations-a-chat-with-artur-kordas-co-creator-of-video-game) that players often mention its lack of cheap tricks and jumpscares.
+- Other phases work too. The *Little Nightmares VR* team describes levels that move between quiet stretches of discovery and puzzles and intense sections of deadly hide-and-seek with the residents: [80.lv](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design).
 
-### 1. الجوهر البشري
-الرابعة عصراً في الشتاء: الناس تلقائياً ينظرون إلى النافذة. هذه الدورة تستعمل ذلك الانقباض القديم من الغروب. في النهار أنت لص في غابة غيرك، تختار أين تذهب وكم تطمع. في الليل تنقلب الأدوار، ويصبح بيتك هو الشيء الذي يُفتَّش. ثم يأتي الجزء الذي لا تعوّضه أي مطاردة: كل خشبة تحميك الليلة أنت الذي قررت نهاراً أن تحملها بدل الدواء، وكل نافذة مكشوفة أنت الذي أجّلتها.
+### 5. In production
+- Use one manager, `DayCycle`, that emits `dusk_started`, `night_started`, and `dawn`. In 2D, animate the `CanvasModulate` color. In 3D, animate the `DirectionalLight3D` rotation and the fog density in `WorldEnvironment`.
+- Store night events as `Resource` files with a weight, the first night allowed, and a spatial requirement (an open window, for example). Draw with `RandomNumberGenerator` and remove what you draw until the list is empty, then refill it without the last event drawn, so nothing repeats two nights running.
+- A plank on a window is a `StaticBody2D` node, hit points, and three damage sprites, no more.
 
-### 2. التنفيذ العملي
-- ابدأ بنسبة **10 دقائق نهار إلى 4 دقائق ليل**. الليل أقصر لأنه أثقل، والدقيقة فيه تُحسّ ثلاثاً.
-- اجعل موارد النهار مشتركة بين الهجوم والدفاع: خشب يسد نافذة أو يصنع فخاً، وقود يشغّل الضوء أو المنشار. لا تصنع «مواد ليلية» مستقلة.
-- اكتب **12 حدثاً ليلياً** تُسحب بأوزان، وثلثها لا يهاجم: طرق على الباب ثم صمت، كرسي تحرك، ضوء يمر خلف الستارة. الليلة التي لا يحدث فيها شيء ضرورية مرة من كل خمس.
-- أعطِ إنذار غروب من ثلاث درجات خلال آخر دقيقتين: لون الضوء، ثم صمت الطيور، ثم جرس بعيد.
-- كافئ الفجر بشيء ملموس وصغير، كزائر يقايض، حتى يصبح الصباح هدفاً يُنتظر.
+### 6. Limits
+Night dies when the player finds the perfect corner and stands there. Add a reason to move inside the hideout, such as a lamp that goes out or a noise in the cellar. Day dies when it hardens into a schedule. If a tester repeats a route three days in a row, change what is on it.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يحل الليل فتظهر «الموجة 3». يركض عشرون عدواً نحو باب المزرعة وأنت تطلق من السطح. تنتهي الموجة وتُفتح شاشة التطوير.
-- **حيّ ✅ (ذائقة بشرية):** يحل الليل في المزرعة. سددت نافذتين من ثلاث. تجلس في زاوية ترى منها الباب والنافذة المفتوحة معاً. شيء يمشي على السطح، يقف فوق رأسك تماماً، ولا ينزل. تفكر في الخشبة التي تركتها عند البئر.
+### 7. Taste test
+> **Ask:** Can the player connect what happened tonight to a specific decision they made that day?
+>
+> **Reject if:** night is enemy waves with rising numbers, or nothing about the siege changes when the player skips fortifying altogether.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Darkwood** بنت اللعبة كلها على هذا الشق: نهار للتنقيب، وليل داخل مخبأ تسد نوافذه بالخشب وتجر أثاثه أمام أبوابه، والناجي ينال سمعة عند التاجر في الصباح (ملاحظة من اللعب). ويقول أحد مبتكريها في [Culture.pl](https://culture.pl/en/article/bringing-out-the-fear-in-players-imaginations-a-chat-with-artur-kordas-co-creator-of-video-game) إن اللاعبين كثيراً ما يذكرون خلوّها من الحيل الرخيصة وفزعات القفز.
-- التناوب بين طورين مبدأ أوسع من الليل والنهار. يصف فريق **Little Nightmares VR** مراحله بأنها تنتقل بين فترات هادئة للاكتشاف والألغاز ومقاطع مكثفة من الغميضة القاتلة مع سكان المكان: [80.lv](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design).
+## 11. Let tools fail after a visible warning
 
-### 5. تطبيقها في الإنتاج
-مدير واحد باسم `DayCycle` يبث إشارات `dusk_started`, `night_started`, `dawn`. في 2D حرّك لون `CanvasModulate`، وفي 3D حرّك دوران `DirectionalLight3D` وكثافة الضباب في `WorldEnvironment`. الأحداث الليلية ملفات `Resource` فيها: الوزن، أول ليلة مسموحة، والمتطلب المكاني (نافذة مكشوفة مثلاً). اسحب منها بـ `RandomNumberGenerator` واحذف المسحوب حتى تفرغ القائمة، فلا يتكرر حدث ليلتين متتاليتين. خشبة على نافذة تساوي عقدة `StaticBody2D` ونقاط صحة وثلاث صور للتكسر، لا أكثر.
+**Use when:** you are adding durability, batteries, or malfunctions to tools.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يموت الليل حين يجد اللاعب الزاوية المثالية ويقف فيها كل مرة وعينه على الهاتف. أضف سبباً يدفعه للتحرك داخل المخبأ، كمصباح ينطفئ أو صوت في القبو. ويموت النهار حين يصير جدول جمع موارد ثابتاً؛ إذا كرر المختبِر المسار نفسه ثلاثة أيام فغيّر ما في الطريق.
+### 1. Human core
+Anyone who has driven an old car has patted the dashboard and asked it for one more trip. A tool that might fail you becomes a character. The betrayal only works if you saw it coming and gambled: the flashlight blinked twice before you went in. When it breaks, you are angry at yourself first.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب أن يربط ما حدث له هذه الليلة بقرار محدد اتخذه في نهارها؟
-> **شرط الرفض:** الليل موجات أعداء بأرقام متصاعدة، أو لا يتغير شيء في الحصار إذا أهمل اللاعب التحصين كلياً.
+### 2. In practice
+- Use four visible states instead of a percentage: sound, tired, damaged, about to go. Each one changes how the tool looks or sounds.
+- Never allow failure from the first two states. Start the third at a 5% chance per use and the fourth at 30%.
+- Make failure a stumble before it is a break: a jammed round that takes a second and a half to clear, a flashlight that dies and returns after a shake.
+- Let repairs consume a contested resource, in one place only. Start with one repair per 25 minutes of play.
 
----
+### 3. Dead vs alive
+- **Dead:** an axe with 100 durability. After forty swings it vanishes from your hand and a message says "Weapon broken." You open the menu and equip an identical second axe.
+- **Alive:** the axe head has been loose since last night, and every swing ends in a faint rattle. You spent the wire that could have bound it on the hideout door. On your second swing in the corridor, the head flies off into the water.
 
-## 11. تدهور العتاد وخيانته في اللحظة الحرجة (Equipment Degradation & Clutch Betrayal)
+### 4. In real games
+- The *Amnesia: The Bunker* team fell for the dynamo flashlight as soon as they found the idea. Olsson calls World War I technology both a blessing and an obstacle, because new mechanics are hard to find inside that limit: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/). In play, a noisy cord charges it, so renewing your light gives you away.
+- *Darkwood* weapons wear out with use and are repaired at the workbench with materials other needs compete for (observed in play).
+- On how much randomness players tolerate, Thomas Grip's answer about monster behavior in *SOMA* applies: too mechanical is boring, too random is a fog nobody can read, so aim for strict rules that look foggy: [The Tricky Design Problem of SOMA's Monsters](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters).
 
-### 1. الجوهر البشري
-كل من قاد سيارة قديمة يعرف العلاقة: تربّت على المقود وتقول «عشان خاطري، بس هالمشوار». الأداة التي قد تخذلك تصبح شخصية في القصة، والتي لا تتلف أبداً تصبح زراً. الخيانة المؤثرة لها شرط واحد: أن تكون قد رأيتها قادمة وغامرت. المصباح ومض مرتين قبل أن تدخل، والمقبض كان ملفوفاً بشريط لاصق منذ الفصل الأول. حين ينكسر في يدك تغضب من نفسك أولاً، ثم تبدأ بالبحث عن أي شيء ثقيل.
+### 5. In production
+Keep the four states as an `enum` in the tool's resource, each pointing to its own material and sound. In Blender, build one model with three small additions (tape, a crack, a tilted head) and toggle them with `visible`. For the flashlight flicker, read a `Curve` with `sample` and multiply it into `light_energy`. Roll the result one use ahead and store it, so an honest warning sound can play before the failure.
 
-### 2. التنفيذ العملي
-- استعمل **أربع حالات ظاهرة** بدل نسبة مئوية: سليم، متعب، متضرر، على وشك. لكل حالة تغيّر يُرى أو يُسمع على الأداة نفسها.
-- لا تسمح بالفشل من الحالتين الأولى والثانية إطلاقاً. في الثالثة ابدأ باحتمال 5% لكل استعمال، وفي الرابعة 30%.
-- الفشل يأتي على شكل **تعثّر** قبل الانكسار: طلقة محشورة تحتاج ثانية ونصف لإخراجها، أو مصباح ينطفئ ويعود بعد هزّة.
-- الإصلاح يستهلك مورداً مشتركاً مع احتياج آخر، ويتم في مكان واحد. ابدأ بإصلاح واحد لكل 25 دقيقة لعب.
+### 6. Limits
+This collapses if the game seems to choose the worst moment on purpose. A flashlight that dies whenever the monster appears is a funny alarm by the third time. Tie failure to condition alone and never pass it the danger state. It also fails in a game with many tools, since nobody bonds with axe number nine.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عتلة متانتها 100. بعد أربعين ضربة تختفي من يدك وتظهر رسالة «انكسر السلاح». تفتح القائمة وتجهّز العتلة الثانية المطابقة لها.
-- **حيّ ✅ (ذائقة بشرية):** رأس العتلة يهتز منذ البارحة، وكل ضربة يتبعها صليل خفيف. كان عندك سلك يكفي لربطها، فصرفته على باب المخبأ. في الممر تضرب الضربة الثانية، فيطير الرأس ويسقط في الماء، وتبقى العصا الخشبية في يدك.
+### 7. Taste test
+> **Ask:** At the first malfunction, can the tester name a sign they saw or heard before it?
+>
+> **Reject if:** a tool breaks from a state that looks sound, or the player replaces it with an identical copy in under a minute.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- وقع فريق **Amnesia: The Bunker** في حب فكرة مصباح الدينامو فور اكتشافها، وقال أولسون إن قِدم التقنية في الحرب العالمية الأولى كان نعمة وعائقاً معاً، لأن إيجاد ميكانيكيات جديدة ضمن هذا القيد صعب: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/). والمصباح في اللعب يشحنه حبل صاخب، أي أن تجديد الضوء نفسه يكشفك.
-- في **Darkwood** تهترئ الأسلحة مع الضرب وتُصلح عند طاولة العمل بمواد تتنافس عليها احتياجات أخرى (ملاحظة من اللعب).
-- كم من العشوائية يحتمل اللاعب؟ إجابة توماس غريب عن سلوك الوحوش في SOMA تصلح هنا أيضاً: الآلية الزائدة مملّة، والعشوائية الزائدة ضباب لا يستطيع اللاعب فهمه، والمطلوب قواعد صارمة تبدو ضبابية: [The Tricky Design Problem of SOMA's Monsters](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters).
+## 12. Build puzzles out of the room itself
 
-### 5. تطبيقها في الإنتاج
-الحالات الأربع `enum` داخل مورد الأداة، وكل حالة تشير إلى خامة وصوت مختلفين. في Blender جهّز نسخة واحدة من النموذج مع ثلاث إضافات صغيرة (شريط، شرخ، ميلان في الرأس) وبدّل بينها بخاصية `visible`. ومض المصباح يُصنع بـ `Curve` تُقرأ بـ `sample` وتُضرب في `light_energy`. ولا ترمِ النرد لحظة الاستعمال وحدها: احسب النتيجة قبلها بضربة وخزّنها، كي تتمكن من تشغيل صوت تحذير صادق يسبق الفشل.
+**Use when:** you are writing any puzzle or lock, before you add symbols that mean nothing to the people who lived there.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تسقط الذائقة إذا رأى اللاعب أن اللعبة تختار أسوأ لحظة عمداً. مصباح ينطفئ كل مرة يظهر فيها الوحش سيُكشف في المرة الثالثة، ويصبح إنذاراً مضحكاً. اربط الفشل بالحالة وحدها ولا تمرر له حالة الخطر أبداً. وتسقط أيضاً في لعبة أدواتها كثيرة؛ لا أحد يرتبط بالعتلة رقم تسعة.
+### 1. Human core
+Ask of every puzzle who put it here, and why. If the answer is the designer, the player is solving a puzzle magazine. A good horror puzzle makes you look for a long time at a room you wanted to leave fast. You study one dustless shelf and forget to look behind you.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند أول عطل، هل يستطيع المختبِر أن يذكر علامة رآها أو سمعها قبله؟
-> **شرط الرفض:** تتلف الأداة من حالة تبدو سليمة، أو يعوّضها اللاعب بنسخة مطابقة خلال أقل من دقيقة.
+### 2. In practice
+- Write a two-line biography for each puzzle: who made the barrier, and what it protected in ordinary life. A pharmacist afraid of one employee fitted the medicine cabinet lock.
+- Put the clue within two rooms of the solution in 80% of puzzles, so players recall a place instead of searching a building.
+- Use the place as the key: a window's direction, the number of steps on a staircase, a column's shadow under a certain light. At least one puzzle in three is solved by standing in the right spot.
+- Mark which puzzles are required and which are optional. Getting lost in a side puzzle eats the fear.
 
----
+### 3. Dead vs alive
+- **Dead:** a morgue door with a marble panel of a sun, a moon, and a star. A note on the floor: "The sun follows the moon when the star weeps." You try six combinations and it opens.
+- **Alive:** the morgue door has a four-digit lock. One name on the shift board is violently crossed out, and that man's locker has a sticker from a girl's birthday. Her date opens the door, and you see why he came here at night.
 
-## 12. الألغاز المدمجة في جغرافيا الخوف (Spatially Grounded Horror Puzzles)
+### 4. In real games
+- SFB Games say the puzzles in *Crow Country* exist to send the character between rooms and into real contact with the world: touching, pushing, pressing buttons, even kicking. The answers to the arcade's mermaid quiz are correct as of 1990 specifically, so the puzzle lives in the story's time: [Patch Magazine](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country).
+- In another interview they call it a puzzle game at heart, with a map that shows which puzzles are required and which are optional secrets: [Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/).
+- In *Silent Hill 2* you set the hands of an old clock in an apartment and discover it was hiding a hole in the wall that leads to the other side (observed in play).
 
-### 1. الجوهر البشري
-اسأل عن كل لغز سؤالاً واحداً: من وضع هذا هنا، ولماذا؟ إذا كان الجواب «المصمم» فاللاعب خرج من المكان وجلس يحل مجلة تسالي. اللغز الجيد في الرعب يجبرك على النظر طويلاً إلى غرفة كنت تريد أن تغادرها بسرعة. تقرأ ترتيب الكراسي، وتلاحظ أن الغبار ناقص عن رف واحد، وتفهم شيئاً عن الذي عاش هنا قبل أن تفهم الرقم. والتركيز نفسه يضعف حذرك، فتنسى أن تلتفت.
+### 5. In production
+Before any script, take a printed map of the room and draw the clue, the lock, the line between them, and what the player sees on the way. In Godot, make each inspectable piece an `Area3D` that points to one text resource, and place a second, fixed inspection `Camera3D` near details that must be read. Store the answer in a resource outside the scene, so the writer can change it when a character's dates change.
 
-### 2. التنفيذ العملي
-- اكتب لكل لغز **سيرة من سطرين**: من صنع الحاجز، وما الذي كان يحميه في حياته العادية. قفل خزنة الأدوية وضعه صيدلي خائف من موظف بعينه.
-- ضع الدليل ضمن **غرفتين من الحل** في 80% من الألغاز. اللاعب يجب أن يتذكر مكاناً، لا أن يفتش مبنى.
-- استعمل المكان نفسه كمفتاح: اتجاه نافذة، عدد درجات سلم، ظل عمود عند إضاءة معينة. لغز من كل ثلاثة على الأقل يُحل بالوقوف في نقطة صحيحة.
-- ميّز للّاعب المطلوب من الاختياري. الضياع في لغز جانبي ظنّه إلزامياً يأكل من الخوف.
+### 6. Limits
+Bury the only clue in crowded furniture and the room becomes a pixel hunt. Give every important clue in two forms, written and visual. A puzzle built on local cultural knowledge needs an in-game alternative, or it breaks in translation.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** باب مشرحة عليه لوحة رخام فيها شمس وقمر ونجمة. ورقة على الأرض: «الشمس تتبع القمر حين تبكي النجمة». تجرّب ستة احتمالات وينفتح.
-- **حيّ ✅ (ذائقة بشرية):** باب المشرحة بقفل من أربعة أرقام. على السبورة جدول مناوبات فيه اسم مشطوب بعنف، وعلى خزانة صاحبه ملصق عيد ميلاد طفلة. تفتح الباب بتاريخها، وتفهم لماذا كان يأتي إلى هنا ليلاً.
+### 7. Taste test
+> **Ask:** If you moved this puzzle to another room in the game, would its meaning or its solution break?
+>
+> **Reject if:** it uses symbols or colors that had no place in the residents' lives, or can be solved entirely from a pop-up window without looking at the room.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تقول SFB Games عن **Crow Country** إن الألغاز موجودة لتدفع الشخصية إلى التنقل بين الغرف والتفاعل الحقيقي مع العالم: لمس أشياء، دفعها، ضغط أزرار، وحتى ركل بعضها. وأجوبة مسابقة عروس البحر في صالة الألعاب صحيحة بمعرفة عام 1990 تحديداً، فاللغز نفسه يسكن زمن القصة: [Patch Magazine](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country).
-- وفي حوار آخر يصفون اللعبة بأنها لعبة ألغاز في جوهرها، ويذكرون أن الخريطة تبيّن أي الألغاز مطلوب وأيها سر اختياري: [Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/).
-- في **Silent Hill 2** تضبط عقارب ساعة قديمة في شقة، ثم تكتشف أنها كانت تخفي فتحة في الجدار تعبر منها إلى الجهة الأخرى (ملاحظة من اللعب). الجائزة ممر، وليست مفتاحاً في صندوق.
+## 13. Make players solve with their back exposed
 
-### 5. تطبيقها في الإنتاج
-ابدأ اللغز على خريطة الغرفة المطبوعة قبل أي سكربت: ارسم مكان الدليل، ومكان القفل، والخط بينهما، وما الذي سيراه اللاعب في الطريق. في Godot اجعل كل قطعة قابلة للفحص عقدة `Area3D` تشير إلى مورد نصي واحد، وضع كاميرا فحص `Camera3D` ثانية ثابتة قرب التفاصيل التي يجب أن تُقرأ. احفظ إجابة اللغز في مورد منفصل عن المشهد، حتى يغيّرها الكاتب إذا تغيّر تاريخ الشخصية في القصة.
+**Use when:** players solve your puzzles in comfort because the world has stopped.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-حين تُدفن العلامة الوحيدة في زحمة الأثاث تتحول الغرفة إلى بحث عن بكسل. اللاعب يمسح الجدران بالمؤشر وقد نسي أنه خائف. كرر الدليل المهم في صورتين مختلفتين (مكتوب ومرئي). واللغز الذي يعتمد على معرفة ثقافية محلية يحتاج بديلاً داخل المكان، وإلا سقط عند ترجمته.
+### 1. Human core
+Read a seven-digit number aloud while someone walks slowly behind your chair. People focus badly on small things while they are watching their back, and an exposed puzzle needs both. The player almost knows the code already. What they are working out is how many more seconds they can keep their back to the door.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو نقلت هذا اللغز إلى غرفة أخرى في اللعبة، هل ينكسر معناه أو حلّه؟
-> **شرط الرفض:** رموز أو ألوان لا وجود لها في حياة سكان المكان، أو لغز يُحل كاملاً من نافذة منبثقة دون أن ينظر اللاعب إلى الغرفة.
+### 2. In practice
+- Give each puzzle one exposure currency: a light burning down, a sound that carries, a slot taken up, or an unguarded back. Two at once confuse people.
+- Once the idea is understood, solving should take 20 to 45 seconds. Less does not frighten, and more is a punishment.
+- Allow interruption and keep partial progress: three digits out of five stay set if you run and come back.
+- Place the puzzle so the player can see one entrance and cannot see the second.
 
----
+### 3. Dead vs alive
+- **Dead:** you open the radio set in the broadcast room. The game freezes and a full interface appears with a waveform and a dial. You solve it at your leisure, drinking your tea, while the world politely waits.
+- **Alive:** you turn the radio's dial in the broadcast room and static fills the place. At 88 a woman's voice is counting numbers. You need the set quiet to hear the corridor, and loud to hear the fourth number. You turn it down a little and miss the number.
 
-## 13. تكلفة الوقت والانكشاف أثناء حل اللغز (Exposure Cost During Puzzle Solving)
+### 4. In real games
+- A [Game Studies](https://gamestudies.org/2502/articles/kalmanlehto/) paper notes that puzzles in *Signalis*, including door codes and radio frequencies, each have one solution, and that finding the clues takes attention to the environment, reading documents, and listening to characters' monologues. That attention is withdrawn from the player's caution.
+- Some *FAITH* players ask for written translations of the demon voices. Airdorf prefers to leave them unclear, because thinking you heard words in the static is disturbing in itself: [Game Developer interview](https://www.gamedeveloper.com/design/faith-the-unholy-trinity). Each extra listen is an extra stop where you do not want to stand.
+- In *Amnesia: The Bunker* locker codes are random on every playthrough, and you have to find the body carrying the right tag: [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/). The way to the number is the price.
 
-### 1. الجوهر البشري
-اقرأ رقماً من سبع خانات بصوت عالٍ بينما أحدهم يمشي ببطء خلف كرسيك. هذه التجربة الصغيرة تشرح الذائقة كلها. العقل البشري لا يحسن التركيز على شيء دقيق وهو يراقب ظهره، واللغز المكشوف يضع هاتين الحاجتين على طرفي حبل واحد. السؤال الذي يعيشه اللاعب ليس «ما الرمز؟»، فهو يكاد يعرفه. السؤال: كم ثانية أخرى أستطيع أن أُدير ظهري للباب؟
+### 5. In production
+- Build the interface in the world: a 3D model the `Camera3D` approaches with a `Tween` over 0.4 seconds, with 30% of the frame left for the room behind it. Never pause with `get_tree().paused`. The exit button works at once from any step.
+- For a radio frequency, play two synchronized tracks (static and message) in `AudioStreamPlayer3D` nodes and balance `volume_db` between them by distance from the right frequency.
+- Tell the noise system that the set emits a continuous sound whose radius follows its volume.
 
-### 2. التنفيذ العملي
-- حدّد لكل لغز **عملة انكشاف واحدة**: ضوء يحترق، أو صوت يُسمع، أو خانة تُشغل، أو ظهر مكشوف. عملتان معاً تُربكان.
-- اجعل المدة المطلوبة للحل بعد معرفة الفكرة من 20 إلى 45 ثانية. أقل من ذلك لا يخيف، وأكثر منه يصبح عقوبة.
-- اسمح بالتوقف وحفظ التقدم الجزئي: ثلاثة أرقام من خمسة تبقى مضبوطة إذا هربت وعدت.
-- ضع اللغز بحيث يرى اللاعب **مدخلاً واحداً** ولا يرى الثاني. الموضع الجسدي للوحة جزء من صعوبتها.
+### 6. Limits
+Pressure kills a puzzle that needs new thinking. Players who do not have the idea yet die three times, then open a walkthrough. Split the stages: understanding somewhere quiet, execution somewhere exposed. Give players with hearing loss a visual alternative for every spoken number.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تفتح جهاز اللاسلكي في غرفة البث، فتتجمد اللعبة وتظهر واجهة كاملة بها موجة وزر تدوير. تحلها على مهلك وتشرب شايك. العالم ينتظرك بأدب.
-- **حيّ ✅ (ذائقة بشرية):** تدير مقبض اللاسلكي في غرفة البث والتشويش يملأ المكان. عند 88 يطلع صوت امرأة تعدّ أرقاماً. تحتاج أن يسكت الجهاز لتسمع الممر، وتحتاج أن يعلو لتسمع الرقم الرابع. تخفضه قليلاً، ويفوتك الرقم.
+### 7. Taste test
+> **Ask:** Did the tester leave the puzzle unfinished at least once to look around or run, then come back to complete it?
+>
+> **Reject if:** the world stops completely during solving, or the puzzle restarts from zero after every interruption.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تذكر دراسة [Game Studies](https://gamestudies.org/2502/articles/kalmanlehto/) أن ألغاز **Signalis**، ومنها تحديد رموز الأبواب وترددات الراديو، لكل منها حل واحد، والوصول إلى أدلتها يتطلب الانتباه للبيئة وقراءة الوثائق والإصغاء إلى مونولوجات الشخصيات. الانتباه هنا يُسحب من رصيد الحذر.
-- في **FAITH** يطلب بعض اللاعبين ترجمة مكتوبة لأصوات الشياطين، ويفضّل Airdorf إبقاءها غامضة، لأن ظنّك أنك سمعت كلاماً في التشويش مزعج بذاته: [مقابلة Game Developer](https://www.gamedeveloper.com/design/faith-the-unholy-trinity). كل إصغاء إضافي وقفة إضافية في مكان لا تريد الوقوف فيه.
-- وفي **Amnesia: The Bunker** رموز الخزائن عشوائية في كل محاولة، وعليك إيجاد الجثة التي تحمل القلادة الصحيحة: [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/). الطريق إلى الرقم هو الثمن.
+## 14. Keep the world running behind the inventory
 
-### 5. تطبيقها في الإنتاج
-ابنِ واجهة اللغز داخل العالم: نموذج ثلاثي الأبعاد يقترب منه `Camera3D` بـ `Tween` خلال 0.4 ثانية، مع إبقاء 30% من الإطار للغرفة خلفه. لا توقف الشجرة عبر `get_tree().paused`. زر الخروج يعمل فوراً من أي خطوة. لتردد الراديو شغّل مسارين متزامنين (تشويش ورسالة) في `AudioStreamPlayer3D` ووزّع `volume_db` بينهما بحسب المسافة عن التردد الصحيح. وأخبر نظام الضجيج أن الجهاز يصدر صوتاً مستمراً نصف قطره يتبع مستواه.
+**Use when:** you are building the bag and the map and deciding what stops time.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الضغط يقتل لغزاً يحتاج تفكيراً جديداً. إذا كان اللاعب لا يعرف الفكرة أصلاً فسيموت ثلاث مرات قبل أن يفهمها، ويفتح دليل الحلول. افصل المرحلتين: الفهم في مكان هادئ، والتنفيذ في المكان المكشوف. وراعِ من يعانون ضعف السمع ببديل بصري لأي رقم منطوق.
+### 1. Human core
+The pause button is the closet where players hide from your game. When things get tense they open the bag, everything freezes, and they take their time. Take that closet away and they open the map with one hand on the movement key, look for three seconds, and look up again, like someone reading a street sign after midnight.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل ترك المختبِر اللغز ناقصاً مرة واحدة على الأقل ليلتفت أو يهرب، ثم عاد لإكماله؟
-> **شرط الرفض:** يتوقف العالم كلياً أثناء الحل، أو يبدأ اللغز من الصفر بعد كل مقاطعة.
+### 2. In practice
+- Split interfaces into two layers and never mix them: live (bag, map, weapon check) while the world runs, and dead (settings, save, quit, long notes) while it is stopped.
+- Keep at least 35% of the screen open to the world in a live interface, and lower the interface's sound, never the sound of the place.
+- Get every common sorting action under two and a half seconds in experienced hands. Pressure comes from the danger, never from tangled menus.
+- Put the map somewhere physical at first, such as a board on the shelter wall, so the player memorizes the route before leaving.
 
----
+### 3. Dead vs alive
+- **Dead:** you hear crawling in the vent and press TAB. The sound freezes halfway. You craft a bandage, load the pistol, read the medicine's description, then return to the same second fully prepared.
+- **Alive:** you hear crawling in the vent. You open the bag on your thigh and look for the bandage while the crawling continues. You wrap it once and stop, because the sound has stopped. You close the bag quietly with the bandage half wrapped.
 
-## 14. انكشاف اللاعب في الزمن الحقيقي أثناء التنظيم (Real-Time Vulnerability in Menus & Maps)
+### 4. In real games
+- Olsson describes a common situation in *Amnesia: The Bunker*: you are behind a shelf, the stalker is approaching, and you wonder whether you loaded the bullet you found. You have to take out the gun, look in the cylinder, and put it back, all of it dynamic and unscripted: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
+- A [Game Studies](https://gamestudies.org/2502/articles/kalmanlehto/) paper details the statistics of *Signalis* and notes that active play time excludes menus, inventory, and notes. That opposite choice is legitimate: a game that gets its pressure from scarce slots can leave the menu calm.
+- In *Alan Wake 2* the world continues while the inventory is open, so you learn to sort it before entering the forest (observed in play).
 
-### 1. الجوهر البشري
-زر الإيقاف هو الخزانة التي يختبئ فيها اللاعب من لعبتك. كلما اشتد الموقف فتح الحقيبة، فتجمّد كل شيء، وأخذ وقته. حين تأخذ منه هذا المخبأ يتغير جلوسه: يفتح الخريطة ويده الأخرى على زر الحركة، ينظر إليها ثلاث ثوانٍ ثم يرفع عينيه، تماماً كمن يقرأ لوحة شارع في حيّ لا يعرفه بعد منتصف الليل. المعرفة صارت شيئاً يُؤخذ على دفعات.
+### 5. In production
+- Use `get_tree().paused` only for the dead layer, and set its menu's `process_mode` to `PROCESS_MODE_WHEN_PAUSED`.
+- Make the live bag a `Control` scene inside a `CanvasLayer`, or better, two 3D hands opening a real bag. While it is open, allow slow walking and block running.
+- Log how long each bag opening lasts in tests. If the median is above eight seconds, fix the interface before you blame the player's nerve.
 
-### 2. التنفيذ العملي
-- قسّم الواجهات إلى طبقتين: **الحيّة** (حقيبة، خريطة، فحص السلاح) والعالم يعمل، و**الميتة** (إعدادات، حفظ، خروج) والعالم متوقف. لا تخلط بينهما أبداً.
-- أبقِ 35% من الشاشة على الأقل مفتوحة على العالم أثناء الواجهة الحيّة، وخفّض صوتها هي وليس صوت المكان.
-- اضبط كل عملية تنظيم شائعة تحت **ثانيتين ونصف** بيد خبيرة. الضغط يأتي من الخطر، لا من قوائم متشابكة.
-- ضع الخريطة في مكان مادي أول الأمر، كلوحة على جدار الملجأ، فيحفظ اللاعب الطريق بعقله قبل الخروج.
+### 6. Limits
+Long notes do not survive this system. A player hit from behind mid-letter stops reading letters. Move any text over forty words into the dead layer, or place it somewhere guaranteed quiet. Players with slower motor control need an option that slows time in the bag to a quarter, in the settings from day one.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تسمع زحفاً في فتحة التهوية فتضغط TAB. يتجمد الصوت في منتصفه. تصنع ضمادة، وتعبئ المسدس، وتقرأ وصف الدواء، ثم ترجع إلى الثانية نفسها جاهزاً تماماً.
-- **حيّ ✅ (ذائقة بشرية):** تسمع زحفاً في فتحة التهوية. تفتح الحقيبة على فخذك وتبحث عن الضمادة، والزحف مستمر. تلفّها لفة واحدة ثم تتوقف لأن الصوت توقف. تغلق الحقيبة بهدوء، والضمادة نصف ملفوفة.
+### 7. Taste test
+> **Ask:** Does the tester pick a place to retreat to before opening the bag or map?
+>
+> **Reject if:** the player can heal, reload, or plan while the monster stands frozen a meter away.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يصف أولسون موقفاً يحدث كثيراً في **Amnesia: The Bunker**: أنت خلف رف، والمطارد يقترب، وتسأل نفسك هل لقّمتُ الرصاصة التي وجدتها؟ عليك إخراج المسدس والنظر في الأسطوانة ثم إعادتها، وكل ذلك ديناميكي وغير مكتوب مسبقاً: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
-- تفصّل دراسة [Game Studies](https://gamestudies.org/2502/articles/kalmanlehto/) إحصاءات **Signalis** وتذكر أن زمن اللعب النشط يستثني القوائم والحقيبة والملاحظات. هذا اختيار معاكس ومشروع: لعبة تأخذ ضغطها من ضيق الخانات تستطيع أن تترك القائمة هادئة.
-- في **Alan Wake 2** يستمر العالم أثناء فتح الحقيبة، فتتعلم أن ترتبها قبل دخول الغابة (ملاحظة من اللعب).
+## 15. Make killing cost three times more than evading
 
-### 5. تطبيقها في الإنتاج
-لا تستعمل `get_tree().paused` إلا للطبقة الميتة، واضبط `process_mode` لقائمتها على `PROCESS_MODE_WHEN_PAUSED`. الحقيبة الحيّة مشهد `Control` داخل `CanvasLayer`، ويفضّل أن تكون يدين ثلاثيتي الأبعاد تفتحان حقيبة فعلية. أثناء فتحها أبقِ المشي البطيء مسموحاً وامنع الركض. سجّل في وضع الاختبار مدة كل فتحة للحقيبة؛ إذا كان الوسيط أعلى من ثماني ثوانٍ فالمشكلة في الواجهة قبل أن تكون في شجاعة اللاعب.
+**Use when:** you are balancing enemy health and loot, or testers are killing everything.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-نص الملاحظات الطويل لا يحتمل هذا النظام. لاعب يقرأ رسالة وداع وهو يُضرب من الخلف سيتوقف عن قراءة كل الرسائل. أوقف العالم للنصوص فوق أربعين كلمة، أو ضعها في أماكن مضمونة الهدوء. ومن يعاني بطئاً حركياً يحتاج خيار تباطؤ الزمن داخل الحقيبة إلى الربع، موجوداً في الإعدادات من اليوم الأول.
+### 1. Human core
+You close a door in something's face, lean on it, and hear it pound and then lose interest. It is still there, which is why the door matters. Clearing every room turns the haunted house into a task list. When killing costs more than passing, they think like clever prey: where does it stand, which door creaks?
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يختار المختبِر مكاناً يلجأ إليه قبل أن يفتح حقيبته أو خريطته؟
-> **شرط الرفض:** يستطيع اللاعب العلاج أو التلقيم أو التخطيط والوحش متجمد على بعد متر منه.
+### 2. In practice
+- Price killing and passing in one common value for every encounter. Start at a threefold gap: killing the nurse costs 3 rounds, most of the 1 to 4 that entry 03 leaves in the pocket, and a mistake while slipping past costs one bandage, worth about one.
+- Give each enemy one behavioral gap that observation reveals: it stops at mirrors, cannot open doors that pull, follows the latest sound.
+- Make doors and obstacles into tools: a chair under the handle delays 12 seconds, a toppled shelf 6.
+- Never reward a kill with loot. Reward a clean evasion with information, such as seeing where the thing came in.
+- Leave one or two enemies per area that are worth killing because your route passes them five times.
 
----
+### 3. Dead vs alive
+- **Dead:** three creatures in the dining hall of the maternity hospital. The next door stays locked until all of them die. You circle the table, shoot, and circle.
+- **Alive:** three in the dining hall. You know the long-armed one goes to any sound. You throw a plate into the kitchen, wait for it to pass, and crawl along the wall. The door opens inward, and a chair is blocking it.
 
-## 15. الهروب والمراوغة كخيار أذكى من القتل (Evasion Over Extermination Economy)
+### 4. In real games
+- According to a [Game Studies](https://gamestudies.org/2502/articles/kalmanlehto/) paper, the options against enemies in *Signalis* are sneaking, fighting, and fleeing. Elster stays undetected if she keeps her distance or leaves the line of sight, while running or shooting draws in those nearby.
+- After *SOMA*, Thomas Grip said the direction he wanted next was a player who is active in the encounter and able to make plans. He cited the tools for luring the creature in *Alien: Isolation*, while avoiding fighting it or looking it in the face so that part of it stays unknown: [The Tricky Design Problem of SOMA's Monsters](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters).
 
-### 1. الجوهر البشري
-أجمل انتصار في لعبة رعب أن تُغلق باباً في وجه شيء، وتسند ظهرك إليه، وتسمعه يضرب ثم يملّ. لم تقتله، وما زال هناك، وهذا ما يجعل الباب مهماً. أما اللاعب الذي ينظّف كل غرفة فقد حوّل البيت المسكون إلى قائمة مهام. حين تجعل الأرقام القتل أغلى من المرور يبدأ اللاعب بالتفكير كفريسة ذكية: أين يقف، وأي باب يصرّ، ومتى يلتفت؟
+### 5. In production
+- Prepare a table with four columns for every encounter: rounds to kill, seconds to pass, chance of being hit, what stays behind you.
+- Give the enemy a `NavigationAgent3D` and a few states: wander, listen, chase, lose track.
+- To block a door, temporarily disable its `NavigationLink3D` instead of rebaking the mesh. The player hears the enemy take a longer way around.
+- Lose track after 7 seconds without sight, with a search movement readable from a distance.
 
-### 2. التنفيذ العملي
-- احسب **سعر القتل وسعر المرور** بالعملة نفسها لكل مواجهة. ابدأ بفارق ثلاثة أضعاف: قتل الممرضة يكلف 6 طلقات، والمرور خلفها يكلف ضمادة إذا أخطأت.
-- أعطِ كل عدو **ثغرة سلوكية واحدة** تُكتشف بالمراقبة: يتوقف عند المرايا، لا يفتح الأبواب التي تُسحب، يتبع آخر صوت.
-- اجعل الأبواب والعوائق أدوات: كرسي تحت المقبض يؤخر 12 ثانية، رف يُقلب يؤخر 6.
-- لا تكافئ القتل بأي غنيمة. وكافئ المراوغة الناجحة بمعلومة، كأن ترى من أين دخل.
-- اترك عدواً أو اثنين في كل منطقة يستحق أن يُقتل لأن طريقك يمر به خمس مرات.
+### 6. Limits
+If running straight ahead beats every enemy, the game becomes a sprint between save points. Narrow the corridors at chosen spots so passing takes timing. At the other extreme, an enemy that never loses track makes evasion an illusion, and the player goes back to emptying the pistol.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ثلاثة مسوخ في قاعة الطعام بمستشفى الولادة. الباب التالي مغلق حتى يموتوا جميعاً. تدور حول الطاولة وتطلق وتدور.
-- **حيّ ✅ (ذائقة بشرية):** ثلاثة في قاعة الطعام. تعرف أن طويل الذراعين يذهب نحو أي صوت. ترمي صحناً في المطبخ، وتنتظر حتى يمر، وتزحف على طول الجدار. عند الباب تكتشف أنه يُسحب إلى الداخل، وأن كرسياً يسده.
+### 7. Taste test
+> **Ask:** Does an experienced player who avoids most enemies finish the chapter with more resources than one who killed them?
+>
+> **Reject if:** even one door on the main path opens only when everything in the room is dead, or any enemy drops a resource when it dies.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Signalis**، بحسب دراسة [Game Studies](https://gamestudies.org/2502/articles/kalmanlehto/)، الخيارات الثلاثة أمام الأعداء هي التسلل والقتال والفرار، وتبقى إلستر غير مكشوفة إذا حافظت على المسافة أو خرجت من خط النظر، بينما الركض أو إطلاق النار يجذبان القريبين إليها. القتال هنا له ثمن فوري يدفعه الجيران.
-- بعد SOMA قال توماس غريب إن الطريق الذي يريده بعدها أن يكون اللاعب فاعلاً في المواجهة وقادراً على وضع خطط، واستشهد بأدوات استدراج الكائن في Alien: Isolation، مع تجنّب قتاله والنظر في وجهه حتى يبقى جزء منه مجهولاً: [The Tricky Design Problem of SOMA's Monsters](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters).
+## 16. Loop the map back through familiar corridors
 
-### 5. تطبيقها في الإنتاج
-حضّر جدولاً لكل مواجهة بأربعة أعمدة: طلقات القتل، ثواني المرور، احتمال الإصابة، ما يبقى خلفك. العدو يملك `NavigationAgent3D` وحالات قليلة: يتجول، يصغي، يطارد، يفقد الأثر. لسدّ الأبواب عطّل `NavigationLink3D` الخاص بالباب مؤقتاً بدل إعادة خبز الشبكة، فيبحث العدو عن طريق أطول ويسمعه اللاعب وهو يدور. فقدان الأثر يبدأ بعد 7 ثوانٍ بلا رؤية، ومعه حركة بحث واضحة تُقرأ من بعيد.
+**Use when:** you are laying out an area, ordering its locked doors, and planning returns to old corridors.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كان الركض المستقيم يتجاوز كل عدو فلن يرى اللاعب شيئاً مما صممته، وستنتهي اللعبة إلى سباق بين نقطتي حفظ. ضيّق الممرات في نقاط مختارة حتى يتطلب المرور توقيتاً. وفي الجهة الأخرى، عدو لا يفقد الأثر أبداً يجعل المراوغة وهماً، فيعود اللاعب إلى إفراغ المسدس.
+### 1. Human core
+By your seventh trip through the second-floor corridor, you know the green door is always closed. Then you find it ajar. A new place cannot frighten you that way, because it has no past with you. A looping map buys that memory cheaply: build fewer rooms, and let players live in them.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل ينهي لاعب متمرس الفصل بموارد أكثر إذا تجنّب معظم الأعداء مقارنة بمن قتلهم؟
-> **شرط الرفض:** باب واحد على المسار الرئيسي لا يُفتح إلا بقتل كل من في الغرفة، أو عدو يسقط منه مورد عند موته.
+### 2. In practice
+- Build the area around one hub the player returns to 5 to 8 times, with three arms that each end at a door opening from the inside toward the hub.
+- Open a shortcut every 15 to 20 minutes. A trip of two and a half minutes becomes twenty seconds, and the house seems to fold.
+- Change at least one thing in every corridor between the third visit and the fifth: an enemy moved, a light went out, furniture shifted. Keep the changes in a table.
+- Give each arm its own floor, sound, and ceiling height, so the player knows where they are before opening the map.
 
----
+### 3. Dead vs alive
+- **Dead:** the abandoned girls' dormitory: twelve identical corridors from one asset pack, a colored card for each door. After the last door you walk the whole way back, because the exit is at the start.
+- **Alive:** the same dormitory with four corridors. After half an hour in the washrooms and the cellar, you push a heavy door and find yourself behind the supervisor's desk, where you began. The lamp you left on is off.
 
-## 16. إعادة التدوير الخرائطي عبر الاختصارات المقفلة (Looping Metroidvania-Style Dread Maps)
+### 4. In real games
+- The *Crow Country* developers compare exploring their park to *Resident Evil*: going back and forth, opening every door until you can reach every room. They name the mansion and the police station as meaningful places that stay in memory and that players enjoy spending time in: [Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/).
+- A [Game Studies paper](https://gamestudies.org/2502/articles/kalmanlehto/) describes the maps of *Signalis* as interconnected, with doors to unlock and one-way shortcuts that give several routes. With a small bag, you count each shortcut in enemies you will not pass again.
+- In *Silent Hill 2* you return to Brookhaven Hospital after it changes into a rusted version of itself, and what you memorized about the building works against you (observed in play).
 
-### 1. الجوهر البشري
-أول مرة تعبر ممر الطابق الثاني تنظر إلى كل شيء. في المرة السابعة تعرف أي بلاطة مكسورة، وتعرف أن الباب الأخضر كان مغلقاً دائماً. ثم تجده موارباً. الخوف الذي يولّده باب مألوف تغيّر وضعه لا يقدر عليه أي مكان جديد، لأن المكان الجديد لا يملك ماضياً معك. الخريطة الدائرية تشتري هذه الذاكرة بسعر رخيص: تبني غرفاً أقل، وتجعل اللاعب يسكنها حتى يلاحظ ما تحرك فيها.
+### 5. In production
+Start on paper: circles for rooms, lines for doors, an arrow on each one-way door. Move it into Godot's `AStar2D`, where `connect_points` allows one-way links, and print the path length from every room to the shelter before and after each shortcut opens. A gray Blender blockout is enough to test the loops before any texture exists. Drive corridor changes with a `visit_count` dictionary that loads the right furniture version on entry.
 
-### 2. التنفيذ العملي
-- ابنِ المنطقة حول **محور واحد** يعود إليه اللاعب من 5 إلى 8 مرات، ومنه ثلاثة أذرع تنتهي كلها بباب يُفتح من الداخل نحو المحور.
-- افتح اختصاراً كل 15 إلى 20 دقيقة. المشوار الذي كان دقيقتين ونصفاً يصبح عشرين ثانية، ويشعر اللاعب أن البيت انطوى.
-- غيّر **شيئاً واحداً على الأقل** في كل ممر بين الزيارة الثالثة والخامسة: عدو انتقل، إضاءة نقصت، أثاث أزيح. اكتب التغييرات في جدول كي لا تنساها.
-- ميّز كل ذراع بأرضية وصوت وارتفاع سقف مختلف، حتى يعرف اللاعب أين هو قبل فتح الخريطة.
+### 6. Limits
+Backtracking becomes padding when the corridor is still empty and unchanged on the sixth visit. If you cannot change it, shorten it. A player who comes back after a week needs a map that marks the locked doors they have touched, or they will spend half an hour trying handles and quit.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** سكن الطالبات المهجور: اثنا عشر ممراً متطابقاً من حزمة أصول واحدة، لكل باب بطاقة لونية، وبعد آخر باب تعود مشياً الطريق كله لأن الخروج من البداية.
-- **حيّ ✅ (ذائقة بشرية):** السكن نفسه بأربعة ممرات. بعد نصف ساعة من الدوران في المغاسل والقبو تدفع باباً ثقيلاً، فتجد نفسك خلف مكتب المشرفة حيث بدأت. المصباح الذي تركته مضاءً على المكتب مطفأ.
+### 7. Taste test
+> **Ask:** After an hour, can the tester roughly draw the area from memory and name one place in it that changed?
+>
+> **Reject if:** the player passes through a corridor more than four times and no danger, light, or route in it changes.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يشبّه مطورو **Crow Country** استكشاف الحديقة بـ Resident Evil: ذهاب وإياب، وفتح تدريجي لكل الأبواب حتى تصل إلى كل الغرف. ويذكرون القصر ومركز الشرطة كأماكن لها معنى تبقى في الذاكرة ويسعد اللاعب بقضاء وقته فيها: [Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/).
-- خرائط **Signalis** توصف في [دراسة Game Studies](https://gamestudies.org/2502/articles/kalmanlehto/) بأنها مترابطة بأبواب تُفتح واختصارات باتجاه واحد تعطي خيارات متعددة للتنقل. مع الحقيبة الضيقة يصبح كل اختصار مكسباً يُحسب بعدد الأعداء الذين لن تمر بهم ثانية.
-- في **Silent Hill 2** تعود إلى مستشفى بروكهافن نفسه بعد أن يتبدل وجهه إلى نسخة صدئة، فتستعمل ما حفظته عن المبنى ضده (ملاحظة من اللعب).
+## 17. Leave bodies that might get up
 
-### 5. تطبيقها في الإنتاج
-ابدأ بورقة: دوائر للغرف وخطوط للأبواب، وسهم على كل باب باتجاه واحد. انقلها إلى `AStar2D` في Godot، حيث تسمح `connect_points` باتصال من جهة واحدة، ثم اطبع طول الطريق من كل غرفة إلى الملجأ قبل فتح كل اختصار وبعده. نموذج Blockout رمادي في Blender يكفي لاختبار الدوران قبل صنع أي خامة. تغييرات الممرات تُدار بقاموس `visit_count` لكل ممر يشغّل نسخة الأثاث المناسبة عند الدخول.
+**Use when:** you are deciding what happens to an enemy after it falls and when the player returns to the room.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-العودة تتحول إلى حشو حين يكون الممر فارغاً وثابتاً في الزيارة السادسة. إذا لم تستطع تغييره فاختصره. وانتبه كذلك لمن يترك اللعبة أسبوعاً ثم يعود؛ من دون خريطة تعلّم الأبواب المقفلة التي لمسها سيقضي نصف ساعة يجرّب المقابض، ثم يفتح لعبة غيرها.
+### 1. Human core
+In most games the body disappears, and your guilt and fear go with it. Here you glance at it on the way out and look longer on the way back. Was its arm under its body before? That doubt is harsher than the fight, because you will have to step over this thing carrying the key.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع المختبِر رسم المنطقة تقريبياً من ذاكرته بعد ساعة، ويذكر مكاناً واحداً تغيّر فيها؟
-> **شرط الرفض:** يمر اللاعب في ممر أكثر من أربع مرات ولا يتغير فيه خطر ولا ضوء ولا طريق.
+### 2. In practice
+- Give every downed enemy three states: still, stirring, rising. Start with a possible return 6 minutes after the fall, and only if the player has left the room once.
+- Provide a rare permanent finisher: something that burns, in a quantity of about a third of the number of enemies. The player chooses who deserves it by the route still ahead.
+- Show a sign before the rise: a twitching finger, a stain that spread, a head facing another way. Whoever watches is rewarded.
+- Make the one who rises slightly different, slower and fiercer for example, so the fight is not a rerun.
 
----
+### 3. Dead vs alive
+- **Dead:** you drop the jailer in the cell corridor. The body fades into black smoke and +50 XP appears. An hour later a new jailer spawns on the same spot because the scene reloaded.
+- **Alive:** you drop the jailer in the cell corridor, face to the wall. Ten minutes later you come back with a plank filling both hands, and it is facing the ceiling. You have one flare, and you will pass here two more times.
 
-## 17. الجثث التي لا تضمن موتَها (Unreliable Enemy Permanence)
+### 4. In real games
+- In *Signalis* fallen enemies get up after a while unless you burn them with scarce thermite flares that take a place in your bag (observed in play). [Game Studies](https://gamestudies.org/2502/articles/kalmanlehto/) notes that the exploration style requires killing enemies to search every room. So curiosity is what plants bodies along your way back.
+- A body that never moves has a job too. For the exploration mode of *Crow Country* the team removed the enemies but laid dead versions of them on the ground, because the story refers to them: [Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/).
 
-### 1. الجوهر البشري
-في أغلب الألعاب تختفي الجثة بعد ثوانٍ، ومعها ذنبك وخوفك. هنا تبقى. تمر بجانبها ذهاباً فتنظر، وتمر إياباً فتنظر أطول. هل كانت ذراعها تحت جسمها؟ هذا الشك أقسى من المعركة، لأنك أنت من صنع هذا الشيء على الأرض، وأنت من سيدوس فوقه حاملاً المفتاح في آخر خانة. الممر الذي «نظّفته» صار دَيناً مؤجلاً، ولا تعرف موعد السداد.
+### 5. In production
+- Do not `queue_free` an enemy when it falls. Move it to a `downed` state, disable its collision, and save its position, pose, and time of fall in a global dictionary keyed by enemy ID.
+- On entering the room, compute the elapsed time and decide the state. Never leave a `Timer` running in an unloaded room.
+- In Blender, prepare four fallen poses per enemy, with only a turn of the head between the first and second. Swapping poses in an empty room is cheaper than animation and hits harder.
+- Burning is `GPUParticles3D` plus a black `Decal` that stays.
 
-### 2. التنفيذ العملي
-- أعطِ كل عدو ساقط **ثلاث حالات**: ساكن، يتململ، ينهض. ابدأ بعودة ممكنة بعد 6 دقائق من السقوط، ولا يحدث النهوض إلا إذا غادر اللاعب الغرفة مرة.
-- وفّر وسيلة إنهاء نهائية نادرة: مادة حارقة بعدد يساوي **ثلث عدد الأعداء** تقريباً. اللاعب يختار من يستحقها بحسب مروره القادم.
-- أظهر علامة سابقة للنهوض: ارتعاش إصبع، بقعة اتسعت، اتجاه رأس مختلف. من يراقب يُكافأ.
-- اجعل الناهض مختلفاً قليلاً عن سابقه، أبطأ وأشرس مثلاً، حتى لا تكون المواجهة إعادة.
+### 6. Limits
+If killing seems useless, players abandon it along with half of your systems. A fall must buy enough time to finish a clear task in the area. It also collapses when everyone rises together on your return, which looks like a level refill. One in three is enough to cast doubt on the rest.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تُسقط السجّان في ممر الزنازين، فيتلاشى جسمه في دخان أسود وتظهر +50 خبرة. بعد ساعة يولد سجّان جديد في النقطة نفسها لأن المشهد أُعيد تحميله.
-- **حيّ ✅ (ذائقة بشرية):** تُسقط السجّان في ممر الزنازين. كان وجهه إلى الجدار. ترجع بعد عشر دقائق ومعك خشبة طويلة تملأ يديك، فتجد وجهه إلى السقف. معك شعلة واحدة، وتعرف أنك ستمر من هنا مرتين أخريين.
+### 7. Taste test
+> **Ask:** Does the tester change their route or slow down near a body they dropped themselves?
+>
+> **Reject if:** bodies disappear automatically, or an enemy rises in front of the player with no sign they could have noticed earlier.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Signalis** ينهض الأعداء الساقطون بعد مدة ما لم تحرقهم بمشاعل الثرميت الشحيحة التي تأخذ مكاناً في حقيبتك (ملاحظة من اللعب). وتذكر [Game Studies](https://gamestudies.org/2502/articles/kalmanlehto/) أن أسلوب الاستكشاف يتطلب قتل الأعداء لتفتيش كل غرفة. اجمع الاثنين، وستجد أن الفضول نفسه هو الذي يزرع الجثث في طريق عودتك.
-- الجثة التي لا تتحرك لها وظيفة أيضاً: في نمط الاستكشاف بـ **Crow Country** أزال الفريق الأعداء، لكنه وضع نسخاً ميتة منهم على الأرض لأن القصة تشير إليهم: [Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/). الجسد يروي حتى من دون تهديد.
+## 18. Keep the player deciding while they hide
 
-### 5. تطبيقها في الإنتاج
-لا تحذف العدو بـ `queue_free` عند سقوطه. انقله إلى حالة `downed`، وعطّل تصادمه، واحفظ موضعه ووضعيته ووقت سقوطه في قاموس عام مفتاحه معرّف العدو. عند دخول الغرفة احسب الزمن المنقضي وقرر الحالة، ولا تترك `Timer` يعمل في غرفة غير محمّلة. في Blender جهّز أربع وضعيات ساقطة لكل عدو، والفرق بين الأولى والثانية دورة رأس بسيطة؛ تبديل الوضعية والغرفة خالية أرخص من أي حركة وأشد أثراً. الحرق جسيمات `GPUParticles3D` و`Decal` أسود يبقى.
+**Use when:** stealth encounters are turning into waiting inside a closet.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تنهار حين يشعر اللاعب أن القتل بلا فائدة إطلاقاً، فيتركه، ومعه نصف أنظمتك. يجب أن يشتري السقوط وقتاً كافياً لإنهاء مهمة واضحة في المنطقة. وتنهار حين ينهض الجميع معاً عند العودة؛ سيبدو كأنه إعادة تعبئة للمستوى. واحد من كل ثلاثة يكفي كي يشك في الباقين.
+### 1. Human core
+The first closet is great: you look through the crack with your pulse in your ears. The tenth is a waiting room, and the player takes out their phone. Hide-and-seek is fun when you change places as the counting gets closer. Leave something to decide every few seconds: slip under the bed, throw something, risk the door.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يغيّر المختبِر مساره أو يبطئ خطوته قرب جثة أسقطها بنفسه؟
-> **شرط الرفض:** تختفي الأجساد تلقائياً، أو ينهض عدو أمام اللاعب بلا أي علامة كان يمكن ملاحظتها من قبل.
+### 2. In practice
+- Put a natural time limit on every closed hiding place. Start with 15 seconds before breathing becomes audible. After that they move, or hold their breath at a cost.
+- Place at least three pieces of cover in every encounter room, 2 to 4 meters apart, so crossing takes two steps of timing.
+- Build detection as a value that accumulates from light, distance, and movement. Show it through the enemy's behavior (it slows, it tilts its head) and never as an eye icon on screen.
+- Give the player two actions inside a hiding place: a peek through the crack that raises the risk slightly, and a small throw that redirects the search.
 
----
+### 3. Dead vs alive
+- **Dead:** the cook enters the storeroom. You press E at the cupboard, watch a circle fill for forty seconds while he walks a fixed line, and press E again.
+- **Alive:** the cook enters the storeroom and you are behind the flour sacks. He opens the cupboard first. When he turns his back you slip under the table and leave a white footprint. He stops. He looks at the floor. The door is three meters away.
 
-## 18. الاختباء المحدود بالوكالة لا بالشلل (Bounded Agency Stealth Over Passive Hiding)
+### 4. In real games
+- Olsson says the *Amnesia: The Bunker* team asked of every new mechanic whether sitting under the table was still the solution. They wanted the answer to be no, because the generator's limited time pushes you out: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
+- The *Little Nightmares VR* team ruled out teleport movement because the game is built on stealth and hide-and-seek, where position, timing, and spatial awareness are essential: [80.lv](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design).
+- Steam complaints collected in [this analysis](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) include giving the player nothing to do, and a chase game whose audio never tells you whether the pursuer is beside you or upstairs.
 
-### 1. الجوهر البشري
-الخزانة الأولى رائعة: تنظر من الشق ونبضك في أذنيك. الخزانة العاشرة غرفة انتظار. اللاعب يخرج هاتفه حرفياً حتى ينتهي الوحش من جولته. ما يحبه الناس في الغميضة منذ الطفولة هو تغيير المخبأ في اللحظة التي تسمع فيها العدّ يقترب، وليس الجلوس في المخبأ. اترك للّاعب إذن شيئاً يقرره كل بضع ثوانٍ: ينزل تحت السرير الآن، يعبر خلفه وهو ينحني، يرمي شيئاً، يجازف بالباب.
+### 5. In production
+- Write detection in Godot as an `awareness` value between 0 and 1. Cast three `RayCast3D` rays from the enemy's head to the player's head, chest, and hand, and raise the value by the number that arrive and the area's light level, set in an `Area3D`. Tie thresholds to clear movements in the `AnimationTree`.
+- Cover is ordinary geometry below standing height, with no snap button.
+- Test the room first with gray cubes and a capsule enemy. If that is not tense, art will not save it.
 
-### 2. التنفيذ العملي
-- ضع حداً زمنياً طبيعياً لكل مخبأ مغلق: ابدأ بـ **15 ثانية** قبل أن يصبح التنفس مسموعاً. بعدها يجب أن يتحرك أو يحبس نفسه بثمن.
-- وزّع في كل غرفة مواجهة ثلاث كتل تغطية على الأقل، المسافة بينها من 2 إلى 4 أمتار، بحيث يحتاج العبور إلى توقيت خطوتين.
-- قسّم كشف اللاعب إلى نسبة تتراكم بحسب الضوء والمسافة والحركة، واعرضها بسلوك العدو (يبطئ، يميل رأسه) وليس بعين مرسومة على الشاشة.
-- أعطِ اللاعب **فعلين** داخل المخبأ: نظرة من الشق تزيد الخطر قليلاً، وإلقاء شيء صغير يغيّر اتجاه البحث.
+### 6. Limits
+Too many tools turn horror into a spy game, and players start teasing the monster with tin cans. Limit throwables to two in the pocket, and make the stalker ignore a third sound from the same direction. If detection is instant from far away, nobody leaves the hiding place however many options you add.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يدخل الطبّاخ المخزن. تضغط E أمام الدولاب. تشاهد دائرة تمتلئ أربعين ثانية وهو يمشي على خط مرسوم ثم يخرج. تضغط E.
-- **حيّ ✅ (ذائقة بشرية):** يدخل الطبّاخ المخزن وأنت خلف أكياس الطحين. يفتح الدولاب أولاً. تنتقل إلى ما تحت الطاولة حين يدير ظهره، فتترك أثر قدم أبيض. يتوقف. ينظر إلى الأرض. الباب على بعد ثلاثة أمتار.
+### 7. Taste test
+> **Ask:** In the longest stealth encounter, did the tester make a movement decision about every ten seconds?
+>
+> **Reject if:** the best solution to any encounter is to stay in one place with no input until the enemy leaves.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يحكي أولسون أن فريق **Amnesia: The Bunker** سأل عند كل ميكانيكية جديدة: هل ما زال الجلوس تحت الطاولة هو الحل؟ وكان الجواب المطلوب لا، لأن المولّد يعمل على وقت محدود ويدفعك إلى الخروج: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
-- استبعد فريق **Little Nightmares VR** التنقل بالانتقال الفوري لأن اللعبة مبنية على التسلل والغميضة، وفيها الموضع والتوقيت والوعي بالمكان أساسية: [80.lv](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design). كل ثانية بين مخبأ وآخر محسوبة من صلب اللعب.
-- من شكاوى مراجعات Steam التي يجمعها [هذا التحليل](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) غياب أي فعل للاعب، ولعبة مطاردة لا يخبرك صوتها هل المطارد بجانبك أم في الطابق الأعلى. التسلل بلا معلومات صوتية يعيدك إلى الشلل.
+## 19. Turn the moral choice into a physical act
 
-### 5. تطبيقها في الإنتاج
-اكتب الكشف في Godot كمتغيّر `awareness` بين 0 و1. أطلق ثلاثة أشعة `RayCast3D` من رأس العدو إلى رأس اللاعب وصدره ويده، وزد القيمة بحسب عدد الأشعة الواصلة ومستوى إضاءة المنطقة المحدد في `Area3D`. اربط العتبات بحركات واضحة في `AnimationTree`. التغطية مجسمات عادية بارتفاع أقل من ارتفاع الوقوف، ولا تحتاج زر التصاق. اختبر الغرفة أولاً بمكعبات رمادية وعدو كبسولة؛ إذا لم تكن مشدودة هكذا فلن ينقذها الفن.
+**Use when:** you are writing a moral decision, before you put it in a list of options.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الإفراط في منح الأدوات يقلب الرعب إلى لعبة تجسس، ويبدأ اللاعب بالسخرية من الوحش بعلب الصفيح. حدّد ما يُرمى باثنين في الجيب، واجعل المطارد يتجاهل الصوت الثالث من الاتجاه نفسه. وإذا كان الكشف فورياً من مسافة بعيدة فلن يخرج أحد من المخبأ مهما كثرت الخيارات.
+### 1. Human core
+Offered "help him" and "leave him," players pick the person they like to be and go back to their coffee. Give them a lever to pull down, and wait. They hear their own excuses: he is only a copy, he would have stopped anyway. Afterward the game never says whether they were right.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** في أطول مواجهة تسلل، هل اتخذ المختبِر قرار حركة كل عشر ثوانٍ تقريباً؟
-> **شرط الرفض:** الحل الأمثل لأي مواجهة هو البقاء في مكان واحد بلا مدخلات حتى يخرج العدو.
+### 2. In practice
+- Turn the decision into a physical action of 3 to 6 seconds, reversible until the very end: a lever pulled down, a cable drawn out, a door closed slowly.
+- Use no timer and no music. Leave one continuous sound from the other side, such as him chatting as usual, unaware.
+- Give the harsher act a practical payoff: a part they need, power that opens the door. With nothing to gain there is no complicity.
+- Remove every judgment: no achievement, no "will remember this," no change in the music. Leave one trace, visible on the second pass.
+- Three dilemmas are enough for a whole game, at least an hour apart.
 
----
+### 3. Dead vs alive
+- **Dead:** a medical machine speaks in a child's voice. "[Save him: +10 Humanity] [Shut him down: +50 Power]." You click, and a line about hard choices appears.
+- **Alive:** the machine asks whether the rain has stopped. The battery that runs it is the one the elevator needs. You pull the cable, and it resists a little. You stop. "Hello?" says the machine. "Are you still there?"
 
-## 19. معضلة الاختيار الأخلاقي الميكانيكي (Mechanized Moral Agony)
+### 4. In real games
+- In *SOMA*, you need a chip and must break one of two robots to get it: the small helper that rescued you, or one that talks happily to itself with a copy of a human mind inside. You shock it yourself until it drops. Grip explains that these choices aim to make the player stop at the question, without a branching story, and the game refuses to judge you: [How SOMA Creates Existential Dread](https://www.gamedeveloper.com/design/how-i-soma-i-creates-existential-dread).
+- That extends a pillar published before release: themes come out of play instead of cutscenes and long dialogue, and the debate happens inside the player: [The Five Foundational Design Pillars](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/).
+- In *OMORI* the first real-world confrontation with Aubrey puts a knife behind the gentle battle system, and the familiar attack button gains weight (observed in play).
 
-### 1. الجوهر البشري
-حين تعرض اللعبة سطرين، «ساعده» و«اتركه»، يختار اللاعب الشخص الذي يحب أن يكونه ثم يشرب قهوته. وحين تعطيه مقبضاً عليه أن ينزله بيده، وتنتظر، يختلف كل شيء. لا أحد يستعجله، ولا يوجد زر خاطئ. في تلك الثواني يسمع التبرير الذي يقوله لنفسه: «هو نسخة أصلاً»، «كان سيتوقف وحده». الألم هنا يأتي من المسافة القصيرة بين الإصبع والنتيجة، ومن أن اللعبة سكتت بعدها ولم تقل له إن كان على حق.
+### 5. In production
+- Read the input as a progress value from 0 to 1 that follows the mouse drag and slides back slowly on release. The decision executes only at 1.
+- Log how often testers backed off and how many seconds they stood still. That is more honest than a survey.
+- Write the accompanying dialogue as a loop of eight ordinary sentences, cut off mid-word at completion with `AudioStreamPlayer3D.stop()` and no fade.
+- Save the outcome in one variable that changes one object in a later scene.
 
-### 2. التنفيذ العملي
-- حوّل القرار إلى **فعل مادي مدته من 3 إلى 6 ثوانٍ** يمكن التراجع عنه حتى النهاية: مقبض يُنزَل، سلك يُسحب، باب يُغلق ببطء.
-- لا تضع مؤقتاً ولا موسيقى. اترك صوتاً واحداً مستمراً من الطرف الآخر، كلامه العادي مثلاً، وهو لا يعرف.
-- أعطِ اللاعب **سبباً عملياً** للفعل الأقسى: قطعة يحتاجها، طاقة تفتح الباب. من غير مصلحة لا يوجد تواطؤ.
-- احذف كل حكم: لا إنجاز، ولا «سيتذكر هذا»، ولا تغيير في الموسيقى. اكتفِ بأثر واحد يُرى عند المرور ثانية.
-- ثلاث معضلات في اللعبة كافية. بين الواحدة والتالية ساعة على الأقل.
+### 6. Limits
+The decision fails when players can see an obvious third solution the game forbids, such as a spare battery on the shelf. Where it touches illness or ending a life, avoid detail, give a content warning, and never make cruelty a condition for a better ending.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** آلة طبية تتكلم بصوت طفل. نافذة: «[أنقذه: +10 إنسانية] [أطفئه: +50 طاقة]». تضغط، فتظهر جملة عن ثقل القرارات.
-- **حيّ ✅ (ذائقة بشرية):** الآلة تسألك إن كان المطر توقف. البطارية التي تشغّلها هي التي يحتاجها المصعد. تمسك طرف الكابل وتسحب، فيقاوم قليلاً. تتوقف. تقول الآلة: «ألو؟ ما زلت هنا؟». الكابل ما زال في يدك.
+### 7. Taste test
+> **Ask:** Did at least half of the testers pause before completing the act, with nothing asking them to?
+>
+> **Reject if:** the decision appears as a list of options, or comes with a moral verdict from the interface, the music, or an achievement.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **SOMA** يحتاج التقدم إلى قطعة من روبوت يثرثر بسعادة وهو يحمل نسخة من عقل إنسان، وعليك أن تحطّمه بيدك لتأخذها. ويوضح غريب أن هذه الاختيارات لا تهدف إلى قصة متفرعة، وإنما إلى إجبار اللاعب على الوقوف عند السؤال بدل تجاوزه، واللعبة ترفض أن تحكم عليك: [How SOMA Creates Existential Dread](https://www.gamedeveloper.com/design/how-i-soma-i-creates-existential-dread).
-- هذا امتداد لعمود تصميمي معلن قبل الإصدار: أن تخرج الموضوعات من اللعب نفسه لا من مشاهد سينمائية وحوارات طويلة، وأن يدور النقاش داخل اللاعب: [The Five Foundational Design Pillars](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/).
-- في **OMORI** تنقل المواجهة الأولى مع أوبري في العالم الحقيقي نظام القتال اللطيف إلى يد تحمل سكيناً، فيصبح زر الهجوم الذي ضغطته عشرات المرات فعلاً له وزن (ملاحظة من اللعب).
+## 20. Curse one treasure in four, visibly
 
-### 5. تطبيقها في الإنتاج
-اقرأ الإدخال كقيمة تقدم من 0 إلى 1 تتحرك مع سحب الفأرة، وترجع ببطء عند الإفلات. لا يُنفَّذ القرار إلا عند 1. سجّل في ملف الاختبار: كم مرة تراجع اللاعب، وكم ثانية وقف. هذان الرقمان أصدق من استبيان. اكتب الحوار المصاحب كحلقة من ثماني جمل عادية تنقطع في منتصف الكلمة لحظة الاكتمال، واستعمل للانقطاع `AudioStreamPlayer3D.stop()` بلا تلاشٍ. احفظ النتيجة بمتغيّر واحد يغيّر غرضاً واحداً في مشهد لاحق.
+**Use when:** you are placing rare loot or an important key out in the open.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يفشل القرار حين يرى اللاعب حلاً ثالثاً بديهياً تمنعه اللعبة، كبطارية احتياطية مرئية على الرف. سيغضب من المصمم ولن يفكر في الروبوت. وفي المواقف التي تمس المرض أو إنهاء الحياة ابتعد عن التفاصيل، وقدّم تنبيهاً للمحتوى، ولا تجعل القسوة شرطاً لنهاية أفضل.
+### 1. Human core
+In old tales nobody robs the abandoned house unharmed. Players know the rule and still reach out for a full box of bullets. In the second before the grab they look at the box, then the door, then the box. If all loot is free they never look at the door. If it is all traps they never reach. You are designing the length of that look.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل توقف نصف المختبِرين على الأقل قبل إكمال الفعل، من غير أن يطلب منهم شيء ذلك؟
-> **شرط الرفض:** يظهر القرار كقائمة خيارات أو يصاحبه تقييم أخلاقي من الواجهة أو الموسيقى أو إنجاز.
+### 2. In practice
+- Curse one in every four rare items, and make it clearly different: carefully staged, lit more than it should be, clean in the middle of the dust.
+- Choose the consequence from three families: immediate (a sound, a light that goes out), delayed (something follows you 5 minutes later), permanent (a door that will never open again).
+- Show the price before the grab with one readable sign, such as a taut wire from the box to the ceiling. Noticing it can lower the price but never cancel it.
+- Make the value real. Three rounds do not justify a curse. Half a tank of fuel does.
 
----
+### 3. Dead vs alive
+- **Dead:** a golden chest in the middle of the abandoned cinema. You open it and take a key, the doors lock, and four monsters rise from the floor. Kill them and the doors open.
+- **Alive:** the key to the back door hangs on the turning film reel, and the projector is the only light in the hall. Take the key and it stops. You count the rows to the door, eleven, and reach out.
 
-## 20. المكافأة التي تحمل بذرة اللعنة (Cursed Risk-Reward Pickups)
+### 4. In real games
+- *Amnesia: The Bunker* has a blind soldier who has lost his mind and carries a stronger weapon than yours. Olsson says you can let him walk around reciting his poem, but if you kill him you get a new tool: [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/). The price is being the one who took it.
+- The *Crow Country* developers mention that enemies sometimes come out of walls, crates, and closets: [Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/). Once is enough to make every later crate suspect.
+- In *Darkwood* you cook the essence and inject yourself to gain abilities, along with permanent drawbacks you choose from options that are all bad (observed in play).
 
-### 1. الجوهر البشري
-في الحكايات القديمة لا أحد يأخذ شيئاً من البيت المهجور ويخرج سالماً. اللاعب يعرف هذه القاعدة في عظامه، ومع ذلك يمد يده، لأن على الطاولة علبة رصاص كاملة. القوة هنا في الثانية التي قبل الأخذ: ينظر إلى العلبة، ثم إلى الباب، ثم إلى العلبة. إذا كانت كل الغنائم مجانية فلن ينظر إلى الباب أبداً. وإذا كانت كلها فخاخاً فلن يمد يده. ما تصممه هو طول تلك النظرة.
+### 5. In production
+- Add an optional `consequence` field to the item's resource, pointing to a small scene that is created on pickup, runs itself, and disappears. New curses never touch the bag's script.
+- Make a delayed curse a `Timer` node in that scene, and save the time left so reloading does not cancel it.
+- Do not color the cursed item red in the interface. The level designer makes the sign in the scene, with light and arrangement.
 
-### 2. التنفيذ العملي
-- اجعل **واحداً من كل أربعة** أغراض نادرة ملعوناً، والملعون يبدو مختلفاً بوضوح: منصوب بعناية، مضاء أكثر مما ينبغي، نظيف وسط الغبار.
-- اختر العاقبة من ثلاث عائلات: **فورية** (صوت، ضوء ينطفئ)، **مؤجلة** (شيء يتبعك بعد 5 دقائق)، **دائمة** (باب لن يُفتح بعدها).
-- اعرض الثمن قبل الأخذ بعلامة واحدة قابلة للقراءة، كسلك مشدود من العلبة إلى السقف. من يلاحظ يستطيع تخفيض الثمن ولا يستطيع إلغاءه.
-- اجعل القيمة حقيقية. ثلاث طلقات لا تبرر لعنة؛ نصف خزان وقود يبررها.
+### 6. Limits
+A curse on a mandatory item is not a choice, and repeating it teaches players that the game punishes progress. Keep harsh consequences for things that can be left behind, and give essential keys a light one. The idea is ruined if saving before the grab cancels the risk.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** صندوق ذهبي في منتصف قاعة السينما المهجورة. تفتحه، تأخذ مفتاحاً، تُغلق الأبواب وتخرج أربعة وحوش من الأرض. بعد أن تقتلهم تُفتح الأبواب.
-- **حيّ ✅ (ذائقة بشرية):** مفتاح غرفة العرض معلّق على بكرة الفيلم الدائرة. البكرة هي الضوء الوحيد في القاعة. إذا أخذته تتوقف. تعدّ المقاعد بينك وبين الباب: أحد عشر صفاً. تحفظ العدد، وتمد يدك.
+### 7. Taste test
+> **Ask:** Did some testers leave behind valuable loot they had clearly seen, and say they were afraid of what would come with it?
+>
+> **Reject if:** no visible or audible sign lets players predict an item's price, or every rare item starts a fight in the same room.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Amnesia: The Bunker** جندي أعمى فقد عقله، معه سلاح أقوى من سلاحك. يقول أولسون إنك تستطيع تجنّبه وتركه يمشي ويردد قصيدته، أما إن قتلته فتحصل على أداة جديدة: [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/). الغنيمة معلّقة على إنسان مكسور، والثمن أنك أنت من أخذها.
-- يذكر مطورو **Crow Country** أن الأعداء يخرجون أحياناً من الجدران والصناديق والخزائن: [Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/). يكفي أن يحدث ذلك مرة عند صندوق حتى ينظر اللاعب إلى كل صندوق بعده نظرة مختلفة.
-- في **Darkwood** تطبخ الخلاصة وتحقن نفسك بها لتكسب قدرات، ومعها عيوب دائمة تختارها أنت من بين خيارات كلها سيئة (ملاحظة من اللعب).
+## 21. Make players guess whether it is hostile
 
-### 5. تطبيقها في الإنتاج
-أضف إلى مورد الغرض حقلاً اختيارياً `consequence` يشير إلى مشهد صغير يُنشأ عند الالتقاط ويدير نفسه ثم يختفي. بذلك تضيف لعنة جديدة دون لمس سكربت الحقيبة. اللعنة المؤجلة عقدة `Timer` داخل ذلك المشهد، ومعها حفظ الوقت المتبقي حتى لا تلغيها إعادة التحميل. لا تلوّن الغرض الملعون في الواجهة بالأحمر؛ العلامة تُصنع بالإضاءة والترتيب داخل المشهد، ويتولاها مصمم المرحلة.
+**Use when:** you are introducing a creature whose intent the player should not know right away.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-اللعنة على غرض إلزامي ليست اختياراً، وتكرارها يعلّم اللاعب أن اللعبة تعاقبه على التقدم. احصر العواقب القاسية بما يمكن تركه، وللمفاتيح الأساسية عاقبة خفيفة تلوّن الموقف. وتفسد الذائقة إذا اكتشف اللاعب أن الحفظ قبل الأخذ يلغي كل مخاطرة.
+### 1. Human core
+A man stands at the end of the parking lot and does not move. He may be a guard. He may be waiting for you. Your body has already changed direction. An obvious monster is almost a relief, because you know what to do. A creature crying in the corner takes that ready answer away and leaves you between pity and the pistol.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل ترك بعض المختبِرين غنيمة ثمينة رأوها بوضوح، وقالوا إنهم خافوا مما سيأتي معها؟
-> **شرط الرفض:** ثمن الغرض غير قابل للتوقع بأي علامة مرئية أو مسموعة، أو كل غرض نادر يفتح معركة في الغرفة نفسها.
+### 2. In practice
+- Design three kinds with the same shape: always peaceful, always hostile, and conditional on your behavior. Start at a ratio of 5 : 2 : 3.
+- Give the conditional kind one rule players can discover, such as getting angry at direct light on its face for more than two seconds. Ambiguity with no rule is randomness.
+- Leave a clear telegraph before aggression: a second and a half of changed posture or interrupted sound.
+- Give the creature speech or moaning that carries partial meaning. A human voice is the fastest way to stop a trigger finger.
 
----
+### 3. Dead vs alive
+- **Dead:** a hunched woman in a metro station cries with her face to the wall. You approach, she turns, screams, and attacks. Nobody goes near the second one.
+- **Alive:** a woman in the metro station counts the tiles under her breath. You pass behind her and she stops, then continues from the same number. At the next station another woman is counting. When you pass behind her, she goes back to one.
 
-## 21. عدم اليقين تجاه عدائية المجهول (Ambiguous Threat Telegraphing)
+### 4. In real games
+- Thomas Grip says the *SOMA* team spent weeks on floating robots whose hostility was meant to puzzle players, who ran straight at them or ignored them instead. He thinks the missing pieces were warning behavior and clearer speech from the monsters: [The Tricky Design Problem](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters). Ambiguity needs a story reason to come closer.
+- Molly Maloney of the *Alan Wake 2* team describes the principle as revealing without explaining, because the player's interpretation is often scarier than the real one: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/). In the Dark Place, many shadows mutter around Alan. Most dissolve as you pass, and some attack (observed in play).
 
-### 1. الجوهر البشري
-رجل يقف في آخر موقف السيارات ولا يتحرك. قد يكون حارساً. قد يكون ينتظرك. جسمك اتخذ قراره قبل عقلك وغيّرت طريقك. الوحش المكشوف يعطي اللاعب راحة غريبة: عرف ما عليه فعله. الكائن الذي يبكي في الزاوية يسحب منه رد الفعل الجاهز، فيقف بين الشفقة والمسدس. كل ثانية تأخير هناك مصنوعة من أسئلة: هل يراني؟ هل آذيته لو أطلقت؟ وماذا لو ابتعدتُ وكان يطلب المساعدة؟
+### 5. In production
+- Use one model and one animation set for all three kinds. The difference is a `Temperament` resource that holds the rule, which saves you the art for two enemies.
+- To detect light on the face, take the `dot` of the flashlight direction and the head direction, plus a ray that confirms nothing is in the way.
+- Log the first ten testers in two columns: who approached and who fired. If one column is empty, the creature gives its intent away. Change the pose first, before the AI.
 
-### 2. التنفيذ العملي
-- صمّم **ثلاثة أصناف من الشكل نفسه**: مسالم دائماً، وعدائي دائماً، ومشروط بسلوكك. ابدأ بنسبة 5 : 2 : 3.
-- أعطِ المشروط قاعدة واحدة يمكن اكتشافها، كأن يغضب من الضوء المباشر على وجهه لأكثر من ثانيتين. الغموض من دون قاعدة عشوائية.
-- اترك مسافة إعلان (Telegraph) واضحة قبل العدوان: ثانية ونصف من تغيّر الوقفة أو انقطاع الصوت.
-- امنح الكائن كلاماً أو أنيناً يحمل معنى جزئياً. الصوت البشري هو أسرع ما يوقف إصبع اللاعب عن الزناد.
+### 6. Limits
+Punish mercy twice and players will kill everything that moves until the end, so make the first two meetings peaceful. The idea also fails in a small mandatory room. With no distance to observe from, there is only luck.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** امرأة منحنية في محطة المترو تبكي ووجهها للجدار. كل لاعب رأى هذا المشهد من قبل. تقترب، تلتفت، تصرخ، تهاجم. المرأة الثانية لا يقترب منها أحد.
-- **حيّ ✅ (ذائقة بشرية):** امرأة في محطة المترو تعدّ البلاط بصوت منخفض. تمر خلفها فتتوقف عن العد، ثم تكمل من الرقم نفسه. في المحطة التالية امرأة أخرى تعدّ، وحين تمر خلفها ترجع إلى الرقم واحد.
+### 7. Taste test
+> **Ask:** At the first meeting with the same creature, do testers split between approaching, backing away, and firing?
+>
+> **Reject if:** the creature's intent can be read from its color, its music, or its health bar before it acts.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- هذه الذائقة صعبة حتى على من أتقن التصنيف. يحكي توماس غريب أن فريق **SOMA** قضى أسابيع على روبوتات طافية يُفترض أن يحتار اللاعب في عدائيتها، فإذا به يركض نحوها مباشرة أو يتجاهلها، ولم يحدث التردد المطلوب. ويظن أن الناقص كان سلوكاً منذراً وكلاماً أوضح من الوحوش: [The Tricky Design Problem](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters). الدرس: الغموض يحتاج سبباً سردياً للاقتراب.
-- تصف مولي مالوني من فريق **Alan Wake 2** المبدأ بأنه كشف بلا شرح، لأن تفسير اللاعب كثيراً ما يكون أخوف من التفسير الفعلي: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/). وفي المكان المظلم تتمتم ظلال كثيرة حول آلان، أغلبها يتلاشى إذا مررت به، وبعضها يهاجم (ملاحظة من اللعب).
+## 22. Keep players near death, rarely dead
 
-### 5. تطبيقها في الإنتاج
-النموذج والحركة واحدة للأصناف الثلاثة، والفرق مورد `Temperament` يحمل القاعدة. هذا يوفر عليك فن عدوين. لاكتشاف الضوء على الوجه احسب `dot` بين اتجاه المصباح واتجاه الرأس مع شعاع يتأكد من عدم وجود حاجز. سجّل رد فعل أول عشرة مختبِرين في عمودين: من اقترب ومن أطلق. إذا طلع أحد العمودين فارغاً فالكائن يعلن نيته أكثر من اللازم، وأول ما تعدّله هو الوقفة لا الذكاء الاصطناعي.
+**Use when:** testers die in the same place more than twice, or you are designing a mode without death.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا عوقب اللاعب مرتين على الرحمة سيقتل كل ما يتحرك حتى النهاية، وتكون قد دفنت الذائقة بيدك. اجعل أول لقاءين مسالمين. ويخرب الأمر كذلك في غرفة ضيقة إلزامية؛ من دون مسافة للمراقبة لا توجد حيرة، يوجد حظ.
+### 1. Human core
+The first death frightens. The second teaches. The fourth turns the monster into a scheduling problem: wait three seconds, run, go left. What frightens is death being close, a hand that touched the shoulder and slipped. Keep players on that edge as long as you can and push them over it rarely.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل ينقسم المختبِرون بين من يقترب ومن يبتعد ومن يطلق عند أول لقاء مع الكائن نفسه؟
-> **شرط الرفض:** يمكن معرفة نية الكائن من لونه أو موسيقاه أو شريط صحته قبل أن يتصرف.
+### 2. In practice
+- Track average deaths per encounter in tests. Aim for 0.5 to 1.5. Fix anything above 3 first.
+- Add a layer between safe and dead. The first grab wounds, knocks down, and blurs vision, and the attacker withdraws for 10 to 20 seconds. The second kills.
+- A checkpoint costs no more than three minutes of progress and never repeats dialogue the player has heard.
+- Change something after every retry: where the monster enters, which door is ajar.
+- Offer a deathless mode with a respectful name, "for story and atmosphere," and never call it "easy."
 
----
+### 3. Dead vs alive
+- **Dead:** the deformed diver grabs you in the drainage tunnel. Red screen, "You died," loading. Same scene, six times. On the seventh you put on a podcast.
+- **Alive:** the diver grabs you in the drainage tunnel and slams your head into the wall. You wake on your side with water over one ear. The flashlight is out of reach, lighting the ceiling. You hear it walk away, and you do not know why.
 
-## 22. الحفاظ على الرعب دون عقوبة موت مكررة (Non-Frustrating Fail States & Safe Modes)
+### 4. In real games
+- Frictional added Safe Mode to *SOMA* after players got there first with mods that removed the monsters. You cannot die in it, but the creatures stay dangerous if you push them, so the world remains as hostile as the team wanted: [How Frictional Pacified SOMA's Monsters](https://www.gamedeveloper.com/design/how-frictional-pacified-i-soma-i-s-monsters-without-sacrificing-the-scary).
+- Kyle Rowley wants the player on the edge of death most of the time without dying, because replaying a section makes the unexpected expected, and six deaths in one section numb the feeling: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
+- The exploration mode of *Crow Country* removes the enemies and keeps the break-in events, so a wall may explode with nothing coming out: [Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/).
 
-### 1. الجوهر البشري
-الموتة الأولى تخيف. الثانية تعلّم. الرابعة تحوّل الوحش إلى مشكلة جدولة: ينتظر اللاعب ثلاث ثوانٍ، يركض، يلتف يساراً. يرى الآن الأسلاك التي كانت مخفية. وما يخيف قبل الموت هو احتماله القريب، نَفَسٌ على الرقبة، يدٌ لمست الكتف وأفلتت. أبقِ اللاعب على هذه الحافة أطول وقت ممكن، وادفعه عنها أقل عدد ممكن من المرات.
+### 5. In production
+- Make safe mode a layer on the same AI. A `lethal = false` variable turns the attack state into shoving, scaring, and withdrawing. Do not build a second monster.
+- For the blackout, use a black `ColorRect` with a `Tween` on its opacity, lower the master bus, and move the player to the nearest `Marker3D` in a list within 15 meters.
+- Save deaths per encounter in a local file and review it weekly, sorted from the top. The first three lines are your work list.
 
-### 2. التنفيذ العملي
-- راقب **متوسط الموت لكل مواجهة** في الاختبار. الهدف بين 0.5 و1.5. أي مواجهة تتجاوز 3 تُعدَّل قبل أي شيء آخر.
-- أضف طبقة بين السلامة والموت: القبضة الأولى تجرح وتُسقط وتشوّش الرؤية، ويتراجع المهاجم من 10 إلى 20 ثانية. الثانية قاتلة.
-- نقطة العودة لا تسلب أكثر من **ثلاث دقائق** من التقدم، ولا تعيد حواراً سمعه اللاعب.
-- غيّر شيئاً بعد كل إعادة: مكان دخول الوحش، أو الباب الموارب. المقطع المعاد يجب ألا يكون المقطع المحفوظ.
-- قدّم نمطاً بلا موت يصف نفسه باحترام: «للقصة والجو»، من غير عبارة «سهل».
+### 6. Limits
+If players learn that the monster can never hurt them in normal mode, they start taking photos with it. The blackout must leave a trace for ten minutes: a limp, or an item fallen from the bag. Some will use it as fast travel, so never move them forward.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يمسكك الغوّاص المشوّه في نفق الصرف. شاشة حمراء، «لقد مُتّ»، تحميل. المشهد نفسه، الجملة نفسها، ست مرات. في السابعة تشغّل مقطعاً مسموعاً وأنت تعيد.
-- **حيّ ✅ (ذائقة بشرية):** يمسكك الغوّاص في نفق الصرف ويضرب رأسك بالجدار. تفيق على جنبك والماء يغطي أذناً واحدة. المصباح بعيد ويضيء السقف. تسمعه يبتعد ببطء، ولا تعرف لماذا تركك.
+### 7. Taste test
+> **Ask:** After the first grab, did the tester get more careful or less interested? The answer has to be more careful.
+>
+> **Reject if:** on the mandatory path there is an encounter where more than half of testers die three times or more and replay dialogue or a scene with it.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- أضافت Frictional النمط الآمن (Safe Mode) إلى **SOMA** بعد أن سبقها اللاعبون بتعديلات تزيل الوحوش. الموت فيه غير ممكن، لكن الكائنات تبقى خطرة إذا تماديت معها، فيبقى العالم معادياً كما أراد الفريق: [How Frictional Pacified SOMA's Monsters](https://www.gamedeveloper.com/design/how-frictional-pacified-i-soma-i-s-monsters-without-sacrificing-the-scary).
-- يقول كايل راولي إنه يريد اللاعب على حافة الموت معظم الوقت دون أن يموت فعلاً، لأن إعادة المقطع تجعل غير المتوقع متوقعاً، والموت ست مرات في مقطع واحد يخدّر الإحساس: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
-- في نمط الاستكشاف بـ **Crow Country** أزيل الأعداء وبقيت أحداث الاقتحام، فقد ينفجر جدار ولا يخرج منه شيء: [Source Gaming](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/). الفراغ خلف الجدار مخيف بطريقته.
+## 23. Break the safe room once, late
 
-### 5. تطبيقها في الإنتاج
-اجعل النمط الآمن طبقة على الذكاء نفسه: متغيّر `lethal = false` يحوّل حالة الهجوم إلى «دفع وتخويف ثم انسحاب»، ولا تصنع نسخة ثانية من الوحش. للإغماء استعمل `ColorRect` أسود مع `Tween` على الشفافية، وخفّض ناقل الصوت الرئيسي، وانقل اللاعب إلى أقرب نقطة من قائمة `Marker3D` ضمن 15 متراً. احفظ عدد الموت لكل مواجهة في ملف محلي، وراجعه أسبوعياً مرتباً من الأعلى. أول ثلاثة أسطر هي قائمة عملك.
+**Use when:** you are thinking of attacking the player in the save room or changing something in it.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-حين يعرف اللاعب أن الوحش لا يستطيع إيذاءه أبداً في النمط العادي يبدأ بالتقاط الصور معه. طبقة الإغماء يجب أن تترك أثراً يدوم عشر دقائق: عرج، أو شيء سقط من الحقيبة. وانتبه لمن يستغلها كوسيلة نقل سريعة؛ لا تنقله إلى الأمام أبداً في هذا النظام.
+### 1. Human core
+You come back to your hotel room and the curtain you closed is open. Nobody is there and nothing was stolen. You will not sleep. Every time players entered, saved, and breathed, they were depositing trust. You withdraw all of it at once, and then there is nothing left to withdraw.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد أول إمساك، هل زاد حذر المختبِر أم انخفض اهتمامه؟ يجب أن يكون الجواب: زاد.
-> **شرط الرفض:** توجد مواجهة على المسار الإلزامي يموت فيها أكثر من نصف المختبِرين ثلاث مرات أو أكثر، ويعيدون معها حواراً أو مشهداً.
+### 2. In practice
+- Leave the shelter alone until the player has visited it 12 times or spent 4 hours in the game, whichever comes later.
+- Breach it once. Two visits earlier, plant a small anomaly they can deny: a chair moved, a cupboard ajar.
+- Do not kill the player inside. Leave a sign, a visitor, or an absence, and give saving back within a minute.
+- Keep the shelter safe for the rest of the game and do not say so. Their doubt will do the work.
+- Tie the breach to a turning point in the story, so it feels like a particular person came in.
 
----
+### 3. Dead vs alive
+- **Dead:** the guard room, second visit. You press save, the glass breaks, and the creature leaps at the camera at full volume. After that the player trusts no room.
+- **Alive:** the guard room, fifteenth visit. The radio plays the same song. There are two cups on the table. All game there has been one, and you put it there. Steam is still rising from the second.
 
-## 23. الملاذ المخترق في اللحظة غير المتوقعة (Subverting the Safe Space Once)
+### 4. In real games
+- In *Amnesia: The Bunker* the player climbs to the pillbox and sees the sky, thinking the stalker cannot reach it and that they can leave from there. Then they understand that a sniper is waiting and they have to go back down the hole. Even a raised helmet gets shot: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
+- Molly Maloney explains that games train players to expect things, and that knowing this behavior lets you turn the rule on them: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/). The shelter is the longest training in your game.
+- The epilogue of *Darkwood* puts you in a warm, ordinary apartment after all that ruin. If you inspect its floor, you find that the warmth is the trick (observed in play).
 
-### 1. الجوهر البشري
-تخيّل أنك رجعت إلى غرفتك في الفندق ووجدت الستارة مفتوحة وأنت متأكد أنك أغلقتها. لا أحد في الغرفة، ولم يُسرق شيء. لن تنام. الأمان الذي بُني على مدى ساعات ينكسر بتفصيل واحد، ولا يحتاج هجوماً. قوة هذه الذائقة في رصيدها: كل مرة دخل فيها اللاعب الغرفة وحفظ وتنفّس كان يودع ثقة. أنت تسحبها كلها دفعة واحدة، ثم لا يبقى لديك ما تسحبه.
+### 5. In production
+- Store a visit counter in the shelter scene, with three furniture arrangements in `Node3D` nodes whose `visible` you swap while the room is off camera or unloaded.
+- For the breach itself, add one object and remove one sound. Muting a familiar fridge or clock is cheaper than any model, and the body notices first.
+- Write the trigger condition in one place (visits, play time, story chapter), and test that loading an older save does not repeat the breach.
 
-### 2. التنفيذ العملي
-- لا تلمس الملاذ قبل أن يزوره اللاعب **12 مرة أو يقضي 4 ساعات**، أيهما أبعد. الخرق المبكر يلغي فكرة الأمان من أصلها.
-- الخرق يحدث **مرة واحدة**. قبله بزيارتين ازرع شذوذاً صغيراً يمكن إنكاره: كرسي أزيح، باب خزانة موارب.
-- لا تقتل اللاعب داخل الملاذ. اترك علامة أو زائراً أو غياباً، ثم أعد له وظيفة الحفظ خلال دقيقة.
-- بعد الخرق أبقِ الملاذ آمناً فعلاً في بقية اللعبة ولا تخبره بذلك. شكه سيعمل بدلاً عنك.
-- اربط الخرق بنقطة تحوّل في القصة، حتى يشعر اللاعب أن شخصاً محدداً دخل.
+### 6. Limits
+Repeated breaches make the shelter an ordinary room, and you lose all release in the second half of the game. A breach that takes stored resources is a different betrayal: hours of work lost to a rule you promised. Take their peace of mind and leave them the ammunition.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** غرفة الحراسة، ثاني زيارة. تضغط حفظ فينكسر الزجاج ويقفز المسخ على الكاميرا بأعلى صوت. بعدها لا يثق اللاعب بأي غرفة، ولا يجد مكاناً يهدأ فيه.
-- **حيّ ✅ (ذائقة بشرية):** غرفة الحراسة، الزيارة الخامسة عشرة. الراديو يعزف الأغنية نفسها. على الطاولة كوبان. طوال اللعبة كان كوباً واحداً، وأنت من وضعه. البخار ما زال يصعد من الثاني.
+### 7. Taste test
+> **Ask:** After the breach, does the tester look around the room before saving on at least the next two visits?
+>
+> **Reject if:** the breach happens more than once, or costs the player a death or resources in the place where safety was promised.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Amnesia: The Bunker** يصعد اللاعب إلى نقطة المراقبة المحصّنة (Pillbox) ويرى السماء، ويظن أن المطارد لا يصل إليها وأنه يستطيع الخروج منها. ثم يفهم أن قنّاصاً ينتظره، وأن عليه الرجوع إلى الحفرة. حتى الخوذة المرفوعة تُصاب بالرصاص: [The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/).
-- تشرح مولي مالوني أن الألعاب تدرّب اللاعب على توقعات، وأن معرفة هذا السلوك تسمح بقلب القاعدة عليه: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/). الملاذ هو أطول تدريب في لعبتك، وأثمن قاعدة يمكن قلبها.
-- خاتمة **Darkwood** تضعك في شقة دافئة عادية بعد كل ذلك الخراب، ومن يفتش أرضيتها يكتشف أن الدفء نفسه هو الخدعة (ملاحظة من اللعب).
+## 24. Let the case board change the building
 
-### 5. تطبيقها في الإنتاج
-عدّاد زيارات بسيط يحفظه مشهد الملاذ، وثلاث نسخ من ترتيب الأثاث في عقد `Node3D` تبدّل `visible` بينها حين تكون الغرفة خارج الكاميرا أو غير محمّلة. تجهيز الخرق نفسه: غرض واحد جديد، وصوت واحد ناقص. كتم صوت مألوف مثل ثلاجة أو ساعة أرخص من أي مجسم ويلاحظه الجسم أولاً. اكتب شرط التشغيل في مكان واحد (زيارات، وقت لعب، فصل القصة)، واختبر أن الخرق لا يتكرر عند تحميل حفظ أقدم.
+**Use when:** you are designing an evidence board or deduction system that should change the place.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الخرق المتكرر يحوّل الملاذ إلى غرفة عادية، فتخسر إيقاع التنفيس كله في النصف الثاني من اللعبة. والخرق الذي يسلب موارد مخزّنة خيانة من نوع آخر: سيغضب اللاعب لأنه خسر عمل ساعات بسبب قاعدة وعدته بها أنت. خذ منه الاطمئنان واترك له الذخيرة.
+### 1. Human core
+In detective novels the investigator thinks and the truth appears. In psychological horror they think and something else appears. When an idea pinned to the board can change the corridor ahead, deduction is dangerous. Being right is worse than being wrong, because then they walk around inside the answer.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد الخرق، هل يتفقد المختبِر الغرفة بعينيه قبل أن يحفظ، في زيارتين تاليتين على الأقل؟
-> **شرط الرفض:** وقع الخرق أكثر من مرة، أو كلّف اللاعب موتاً أو موارد داخل المكان الذي وُعد فيه بالأمان.
+### 2. In practice
+- Work from a small formula: place × idea = a version of the place. Start with three places and three ideas, so nine versions at most, only four of them necessary.
+- Have each version change three things: a route that opens, a danger that appears, and a detail that contradicts the previous version.
+- Give wrong ideas a result too: a blocked room with evidence of why they were wrong. Never print "Incorrect."
+- Cut the board to one drag and one confirmation, with 4 to 7 seconds from the idea to seeing its effect.
+- Keep the investigator in danger while thinking, or at least let them hear the world.
 
----
+### 3. Dead vs alive
+- **Dead:** a case board with twenty photos. You stick each one in its glowing slot and the heroine says, "So the killer was here." The board closes and the building is as it was.
+- **Alive:** you pin "Father never left" to the board and go out to the hall you have crossed three times. A man's wet coat hangs on the rack. The closet is now a bedroom, and a light is moving under its door.
 
-## 24. ميكانيكيات التحقيق وإعادة تشكيل الواقع (Cognitive Investigation & Reality-Shifting Mechanics)
+### 4. In real games
+- *Alan Wake 2* is the clearest reference. [Sam Lake's interview with GamesBeat](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/) covers turning investigation and writing into tangible mechanics split between two protagonists. In play, Saga pins evidence to the wall of her mental office, while Alan swaps a scene's idea on the plot board and the station or hotel changes around him.
+- In [SOMA and the Lost Layer](https://www.theastronauts.com/2015/09/soma-and-the-lost-layer-of-narrative-design/), Adrian Chmielarz lists flaws in adventure game puzzles: a puzzle solved only because it is there, a solution that adds nothing to your knowledge of the world, an easier solution the player sees and the game forbids. Check every idea on your board against these.
 
-### 1. الجوهر البشري
-المحقق في الروايات البوليسية يفكّر فتظهر الحقيقة. في الرعب النفسي يفكّر فيظهر شيء آخر. حين تكون الفكرة التي يثبّتها اللاعب على اللوحة قادرة على تغيير الممر الذي سيمشي فيه، يصبح الاستنتاج فعلاً خطراً. يتردد قبل أن يربط الخيطين، لأنه يعرف أن الربط سيفتح باباً. والأسوأ من الخطأ أن يكون مصيباً، فيمشي داخل الجواب.
+### 5. In production
+- Build the place as a base scene and the versions as sub-scenes added with `instantiate` and removed, so fixed walls and basic navigation stay the same. Bake each version's navigation mesh ahead of time in the editor.
+- Keep the mapping in a dictionary keyed by the pair `(place_id, idea_id)`.
+- Hide the swap behind something short, a lamp flicker or a typewriter key, never a loading screen.
+- Start with two versions of one place. If they do not surprise testers, nine will not.
 
-### 2. التنفيذ العملي
-- اعمل بمعادلة صغيرة: **مكان × فكرة = نسخة من المكان**. ابدأ بثلاثة أماكن وثلاث أفكار، أي تسع نسخ كحد أقصى، وأربع منها فقط ضرورية.
-- اجعل كل نسخة تغيّر ثلاثة أشياء محددة: طريق يُفتح، وخطر يظهر، وتفصيل يناقض النسخة السابقة.
-- الفكرة الخاطئة تعطي نتيجة أيضاً: غرفة مسدودة فيها دليل على سبب خطئها. لا تكتب «غير صحيح».
-- قلّل خطوات اللوحة إلى سحب واحد وتأكيد واحد. من **4 إلى 7 ثوانٍ** من الفكرة إلى رؤية أثرها.
-- أبقِ المحقق في خطر أثناء التفكير، أو على الأقل دعه يسمع العالم.
+### 6. Limits
+With few ideas and unpredictable results, players run through them in order like TV channels. They should predict the kind of change and be surprised by its extent. The board also fails when it explains something they worked out half an hour ago, so make it skippable.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لوحة تحقيق فيها عشرون صورة. تلصق كل صورة في خانتها المضيئة فتقول البطلة: «إذن القاتل كان هنا». تُغلق اللوحة، والمبنى كما كان.
-- **حيّ ✅ (ذائقة بشرية):** تعلّق على اللوحة «الأب لم يسافر». تخرج إلى الصالة التي عبرتها ثلاث مرات. على المشجب معطف رجالي مبلول. الباب الذي كان خزانة صار غرفة نوم، ومن تحته ضوء يتحرك.
+### 7. Taste test
+> **Ask:** Before confirming, can the tester say what they expect to change in the place, and come close every other time?
+>
+> **Reject if:** the case board only summarizes what happened, and no door, danger, or object in the world is affected by it.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Alan Wake 2** أوضح مرجع. يعرض [حوار سام ليك مع GamesBeat](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/) تحويل التحقيق والكتابة إلى ميكانيكيات ملموسة وتوزيعها على بطلين. في اللعب تعلّق ساغا الأدلة على جدار مكتبها الذهني، أما آلان فيبدّل فكرة المشهد على لوحة الحبكة فتتبدّل المحطة أو الفندق حوله فعلاً.
-- لماذا تخيّب أغلب الألغاز؟ يعدّد أدريان خميلارز في [SOMA and the Lost Layer](https://www.theastronauts.com/2015/09/soma-and-the-lost-layer-of-narrative-design/) عيوباً في ألغاز ألعاب المغامرة: لغز يُحل لأنه موجود فقط، أو حل لا يزيد معرفتك بالعالم، أو حل أسهل يراه اللاعب ولا تسمح به اللعبة. افحص كل فكرة على لوحتك بهذه الثلاثة.
+## 25. Choose the ending from quiet habits
 
-### 5. تطبيقها في الإنتاج
-ابنِ المكان مشهداً أساسياً، والنسخ مشاهد فرعية تُضاف بـ `instantiate` وتُزال، بحيث تبقى الجدران الثابتة والملاحة الأساسية واحدة. جدول الربط قاموس مفتاحه زوج `(place_id, idea_id)`. بدّل النسخة خلف حركة قصيرة: وميض مصباح، أو صوت مفتاح آلة كاتبة، ولا تستعمل شاشة تحميل. خبز شبكة الملاحة لكل نسخة يتم مسبقاً في المحرر. وابدأ بنسختين لمكان واحد؛ إذا لم تفاجئا المختبِر فتسع نسخ لن تفعل.
+**Use when:** you are planning multiple endings and deciding which player behavior to record.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يتحول النظام إلى تجربة عشوائية حين تكون الأفكار قليلة ونتائجها غير متوقعة بأي منطق، فيمرّ اللاعب عليها بالترتيب كأنها قناة تلفاز. يجب أن يتوقع نوع التغيير قبل الضغط، ويفاجئه مقداره. ويفشل أيضاً حين تشرح اللوحة استنتاجاً وصل إليه اللاعب قبل نصف ساعة؛ أعطه طريقاً لتخطيها.
+### 1. Human core
+The most frightening question at the end of a game is "How did you know?" The player chose nothing from a menu. They let a wound bleed to save bandages, took her photo out more often than needed, and ran past everyone who asked to talk. A morality bar asks you to play a character. Silent tracking describes who you were when you thought nobody was looking.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع المختبِر أن يقول قبل التأكيد ما الذي يتوقع أن يتغير في المكان، ويكون قريباً من الصواب مرة من كل مرتين؟
-> **شرط الرفض:** لوحة التحقيق تلخّص ما حدث فقط، ولا يوجد باب أو خطر أو غرض واحد في العالم يتأثر بها.
+### 2. In practice
+- Track 5 to 8 behaviors and no more, with at least three feeding each ending, so one habit never decides it.
+- Choose behaviors that mean something psychologically: average health, times the keepsake was examined, time spent with a character after they finish talking, locked doors tried twice.
+- Spread the points over the whole game, and give the last third no more than 40% of the weight.
+- Do not hint inside the game. On the results screen, show raw numbers (time, deaths, healing) without saying what they did.
+- Define a fallback ending for ties, as strong as the others.
 
----
+### 3. Dead vs alive
+- **Dead:** before the last scene your sister asks, "Have you forgiven yourself?" with two options, one blue and one red. You save, try blue, reload, try red.
+- **Alive:** your sister asks nothing. She looks at the hand you have left unbandaged since chapter two and says, "You were never planning to come back, were you?" You remember the four bandages you never used.
 
-## 25. تأثير أسلوب اللعب الصامت على المصير (Hidden Behavioral Tracking Toward Endings)
+### 4. In real games
+- A [Game Studies](https://gamestudies.org/2502/articles/kalmanlehto/) paper analyzes three *Signalis* endings built on hidden statistics: play time, enemies killed, damage, healing, and talking to characters. It warns that the list of factors comes from the players' wiki and is not fully confirmed. The ending screen shows the name and the numbers without explaining the link.
+- The same paper says *Silent Hill 2* collects points from acts closer to the story, such as reading letters and listening to conversations, along with average health. [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) observes that the player shares James's persistence before having anything to judge him by, which is why silent measurement suits him.
 
-### 1. الجوهر البشري
-أكثر سؤال مخيف في نهاية اللعبة: «كيف عرفتِ؟». لم يختر اللاعب شيئاً من قائمة. فقط ترك جرحه ينزف طويلاً لأنه كان يوفّر الضماد، وأخرج صورتها من جيبه أكثر مما يحتاج، وركض من أمام كل من طلب منه الكلام. ثم انتهت اللعبة على مقاسه. شريط الأخلاق يطلب منك أن تمثّل شخصية. التتبع الصامت يصف الشخصية التي كنتَها حين ظننت أن لا أحد ينظر.
+### 5. In production
+- Use one resource, `PsycheLog`, that receives events with fixed names, such as `log_event("keepsake_viewed")`, and one function at the end that reads it and chooses. Do not scatter ending conditions across scenes.
+- Write a small test that runs three fake players (reckless, careful, attached) and confirms that each reaches a different ending.
+- Before the final dialogue, prepare one variable line per prominent behavior. A line that catches a habit is cheaper than a scene and is remembered longer.
 
-### 2. التنفيذ العملي
-- تتبّع **من 5 إلى 8 سلوكيات** لا أكثر، ولكل نهاية ثلاثة منها على الأقل، حتى لا تحسمها عادة واحدة.
-- اختر سلوكيات لها معنى نفسي بذاتها: متوسط الصحة، مرات فحص التذكار، الوقت مع شخصية بعد انتهاء كلامها، عدد الأبواب المغلقة التي جُرّبت مرتين.
-- وزّع النقاط على اللعبة كلها، ولا تعطِ الثلث الأخير أكثر من 40% من الوزن.
-- لا تلمّح داخل اللعبة. في شاشة النتائج اعرض أرقاماً خاماً (زمن، موت، علاج) من غير أن تقول كيف أثّرت.
-- حدّد نهاية احتياطية للتعادل، واجعلها قوية مثل غيرها.
+### 6. Limits
+Reading low skill as a state of mind is unfair: a new player who dies a lot gets the despair ending. Leave the first hour out and use ratios instead of counts. Do not tie neglected healing to an ending about self-harm without a content warning and respectful treatment. The player may have forgotten the button.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قبل المشهد الأخير تقول أختك: «هل سامحت نفسك؟» مع خيارين، أحدهما أزرق والآخر أحمر. تحفظ، تجرّب الأزرق، تعيد، تجرّب الأحمر.
-- **حيّ ✅ (ذائقة بشرية):** لا تسألك أختك شيئاً. تنظر إلى يدك التي بقيت بلا ضماد منذ الفصل الثاني، وتقول: «ما كنت ناوي ترجع أصلاً، صح؟». تتذكر أن معك أربع ضمادات لم تستعملها.
+### 7. Taste test
+> **Ask:** When you reveal why testers got their ending, do they recognize themselves in the behavior?
+>
+> **Reject if:** one decision in the last ten minutes can change the ending, or the interface shows any sign of the path during play.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تحلل دراسة [Game Studies](https://gamestudies.org/2502/articles/kalmanlehto/) نهايات **Signalis** الثلاث المبنية على إحصاءات مخفية: زمن اللعب، والأعداء المقتولون، والضرر، والعلاج، والحديث مع الشخصيات. وتنبّه الدراسة إلى أن قائمة العوامل مأخوذة من ويكي اللاعبين وغير مؤكدة بالكامل. شاشة النهاية تعرض الاسم والأرقام دون شرح الصلة بينهما.
-- الدراسة نفسها تذكر أن **Silent Hill 2** تجمع نقاطاً من أفعال أقرب إلى السرد، كقراءة الرسائل والاستماع للمحادثات، ومعها متوسط الصحة. ويلاحظ مقال [Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f) أن اللاعب يشارك جيمس إصراره قبل أن يملك ما يحكم به عليه، وهذا ما يجعل القياس الصامت مناسباً له.
+## 26. Let some defeats move the story forward
 
-### 5. تطبيقها في الإنتاج
-مورد واحد `PsycheLog` يستقبل أحداثاً بأسماء ثابتة مثل `log_event("keepsake_viewed")`، ودالة واحدة في نهاية اللعبة تقرؤه وتختار. لا توزّع شروط النهاية بين المشاهد. اكتب اختباراً صغيراً يمرر ثلاث شخصيات وهمية (متهور، حذر، متعلق) ويتأكد أن كل واحدة تصل إلى نهاية مختلفة. وقبل الحوار الأخير جهّز سطراً متغيراً واحداً لكل سلوك بارز، فالسطر الذي يلتقط عادة اللاعب أرخص من مشهد كامل وأبقى في الذاكرة.
+**Use when:** you are writing what happens when the player loses a signature encounter or a major chase.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تقع في الظلم حين تفسّر ضعف المهارة كموقف نفسي: لاعب جديد يموت كثيراً تعطيه نهاية اليأس. اطرح أول ساعة من الحساب، واعتمد النسب بدل الأعداد. وتجنّب ربط إهمال العلاج بنهاية عن إيذاء النفس بلا تنبيه للمحتوى ومعالجة محترمة؛ قد يكون اللاعب نسي الزر فقط.
+### 1. Human core
+Nightmares have no "try again" screen. The thing catches you, then you are in your grandmother's house and the door is upside down. Players who thought they had lost wake in a room survivors never see, and wonder whether that was intended. The word "Loading" kills that doubt.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** حين تكشف للمختبِر سبب نهايته، هل يتعرف على نفسه في السلوك المذكور؟
-> **شرط الرفض:** يمكن تغيير النهاية بقرار واحد في آخر عشر دقائق، أو تعرض الواجهة أي مؤشر يدل على المسار أثناء اللعب.
+### 2. In practice
+- Choose two or three encounters in the whole game and design two full exits for each, survival and fall, with 3 to 6 minutes of different content.
+- Rejoin the paths after one chapter. Leave one small permanent difference: a scar, a character who knows, a missing object.
+- Move the player in under 4 seconds, with no screen or logo. The last sound of the fall is the first of the new place.
+- Give the fall a price and a gain together: they lost the flashlight, and saw the face of whoever took it.
+- Never reveal in the interface that another path exists. Players find out when they talk to each other.
 
----
+### 3. Dead vs alive
+- **Dead:** you drown in the desalination plant's tank. "Game Over." Back on the ladder, your coworker repeats the line about the valve, and you know when it will grab you.
+- **Alive:** you drown in the desalination plant's tank. The light fades and the sound of the pump stays. You wake in the workers' clinic, and the pump is a machine beside your bed. The band on your wrist has your coworker's name, dated a year ago.
 
-## 26. الفشل الذي يدفع القصة للأمام بدلاً من الإعادة (Forward-Failing Horror Encounters)
+### 4. In real games
+- An [analysis of Steam reviews](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) describes rage caused by repetition: distant checkpoints and unreadable chases. In one final chase with invisible walls, a single correct path, and no checkpoints, a reviewer reported being stuck for about forty minutes. Such places deserve a fall exit first.
+- In *OMORI* not every player opens the door when Kel knocks. Ignoring him leads to a complete alternative route mentioned in [this critical analysis](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/). In the final confrontation, falling and getting up become part of the ending (observed in play).
+- In *Silent Hill 2* Pyramid Head knocks James off the hospital roof, and the fall is the way to the next wing (observed in play).
 
-### 1. الجوهر البشري
-في الكابوس لا توجد شاشة «حاول مجدداً». يمسكك الشيء، ثم أنت في بيت جدتك، والباب مقلوب، ولا أحد يشرح. هذا هو منطق الفشل الذي نريده في بعض اللحظات: السقوط بداية مكان جديد. اللاعب الذي ظن أنه خسر يفتح عينيه في غرفة لم يكن سيراها لو نجا، ويبدأ بسؤال مزعج: هل كان هذا مقصوداً؟ عدم معرفة الجواب يحفظ له الوهم الذي تقتله كلمة «تحميل».
+### 5. In production
+- End every signature encounter with `resolve(outcome)` instead of a direct reload, and use a small table to map the outcome to the next scene.
+- To carry sound between the places, put the `AudioStreamPlayer` in an Autoload node so `change_scene_to_file` does not cut it.
+- Reuse places: the fall scene is an earlier room with other lighting and three different objects.
+- Budget two days per exit. Past that, cut it and settle for a scar and a line of dialogue.
 
-### 2. التنفيذ العملي
-- اختر **مواجهتين أو ثلاثاً** في اللعبة كلها، وصمّم لكل منها مخرجين كاملين: نجاة، وسقوط. الفارق في المحتوى من 3 إلى 6 دقائق.
-- المساران يلتقيان بعد فصل واحد. ما يبقى مختلفاً شيء صغير دائم: ندبة، شخصية تعرف ما حدث، غرض مفقود.
-- انقل اللاعب خلال **أقل من 4 ثوانٍ** بلا شاشة ولا شعار. آخر صوت في مشهد السقوط هو أول صوت في المكان الجديد.
-- اجعل للسقوط ثمناً ومكسباً معاً: خسر المصباح، ورأى وجه من يحمله.
-- لا تكشف في الواجهة أن هناك مساراً آخر. دع اللاعبين يكتشفون ذلك حين يتحدثون.
+### 6. Limits
+If every fall is a scene, players throw themselves in to see the content. Keep ordinary death in the rest of the game. Beware the forced defeat, where the player spends all their ammunition and loses by script. End it within twenty seconds, or give back what they spent.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تغرق في خزان محطة التحلية. «انتهت اللعبة». تعود إلى السلم، وتسمع زميلك يقول الجملة نفسها عن الصمام، وتنزل ثانية وأنت تعرف متى سيمسكك.
-- **حيّ ✅ (ذائقة بشرية):** تغرق في خزان محطة التحلية. يخفت الضوء ويبقى صوت المضخة. تفتح عينيك على سرير في عيادة العمال، وصوت المضخة هو جهاز بجانبك. في يدك سوار باسم زميلك، مؤرخ قبل سنة.
+### 7. Taste test
+> **Ask:** Is it hard for a player who fell to tell whether it was their mistake or part of the story?
+>
+> **Reject if:** the fall path returns to the same point in under a minute, or repeats content the player has already played word for word.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يصف [تحليل مراجعات Steam](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) نمطاً اسمه الغضب بالتكرار: نقاط حفظ بعيدة ومطاردات غير مقروءة، ومنه مطاردة ختامية بجدران غير مرئية ومسار صحيح واحد بلا نقاط حفظ، قال مراجع إنه علق فيها نحو أربعين دقيقة. هذه هي المواضع الأولى التي تستحق مخرج سقوط.
-- في **OMORI** لا يفتح كل اللاعبين الباب حين يطرقه كيل. من يتجاهله يدخل مساراً بديلاً كاملاً يذكره [هذا التحليل النقدي](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/)، فالانسحاب نفسه له قصة. وفي المواجهة الأخيرة يصبح السقوط والنهوض منه جزءاً من الخاتمة (ملاحظة من اللعب).
-- في **Silent Hill 2** يسقط رأس الهرم جيمس من سطح المستشفى، فتكون السقطة هي الطريق إلى الجناح التالي (ملاحظة من اللعب).
+## 27. Switch character or tempo before fear goes numb
 
-### 5. تطبيقها في الإنتاج
-اجعل نهاية كل مواجهة مميزة تستدعي `resolve(outcome)` بدل إعادة التحميل المباشرة، وجدول صغير يربط النتيجة بالمشهد التالي. لربط الصوت بين المكانين ضع `AudioStreamPlayer` في عقدة Autoload حتى لا ينقطع عند `change_scene_to_file`. استعمل أماكن موجودة لديك: مشهد السقوط غرفة سابقة بإضاءة أخرى وثلاثة أغراض مختلفة. خصّص يومين لكل مخرج، وإذا تجاوزهما فاحذفه واكتفِ بندبة وسطر حوار.
+**Use when:** tension drops in the middle of the game, or you are adding a second protagonist.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا صار كل سقوط مشهداً فلن يخاف أحد من السقوط، وسيرمي اللاعب نفسه عمداً لرؤية المحتوى. أبقِ الموت العادي قائماً في بقية اللعبة. وهناك خطر الهزيمة المفروضة: معركة يستهلك فيها اللاعب كل ذخيرته ثم يخسر بقرار من النص. إن كانت محسومة فأنهها خلال عشرين ثانية، أو أعد له ما صرفه.
+### 1. Human core
+Your nose stops smelling your own house after a few minutes, and by the fourth hour nerves do the same with fear. Switching perspective opens a window: you leave someone trembling for someone who investigates coldly, and the same corridor is an accident scene. Going back is worse, because you know how many bodies were carried out.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يصعب على من سقط أن يعرف هل كان سقوطه خطأً منه أم جزءاً من القصة؟
-> **شرط الرفض:** مسار السقوط ينتهي إلى النقطة نفسها خلال أقل من دقيقة، أو يعيد حرفياً محتوى سبق أن لعبه اللاعب.
+### 2. In practice
+- Schedule a big switch every 60 to 90 minutes (another character, camera angle, or kind of play) and a small change of speed every 15 minutes.
+- Give each side one action the other lacks and a different fear. The first fears what they see, the second what they deduce.
+- Carry one piece of information across each switch, so the player knows something the current character does not.
+- Do not switch after a big reveal unless the next section answers it or makes it worse. Check every switch point against that.
+- Let no quiet section pass 20 minutes without a small crack that recalls the danger.
 
----
+### 3. Dead vs alive
+- **Dead:** after three hours in the cellar you move to a second character, with the same walk and the same flashlight, in another cellar. Only the name in the corner of the screen has changed.
+- **Alive:** after eighty minutes in the cellar it is noon, and you are an insurance adjuster assessing damage in the same house. She writes on the form: door broken from the inside. You know who broke it. She does not. Then she puts her foot on the first step.
 
-## 27. تبديل المنظور أو الإيقاع لكسر الاعتياد (Perspective & Tempo Shifts)
+### 4. In real games
+- Kyle Rowley says the *Alan Wake 2* team wanted each protagonist's story to have its own tone, one heavier on paranoia, the other for a character entering a supernatural horror she knows nothing about: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
+- A warning from *OMORI*: [Intermittent Mechanism](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/) argues that returning to colorful Headspace after the first successful real-world section lost the tension for hours in the Sweetheart part, until the dream itself started to come apart. The open questions have to move with the switch.
+- The *Little Nightmares* team avoided a single genre and balanced stealth, puzzles, and chases so players never rest long in one mode: [Game Developer](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
 
-### 1. الجوهر البشري
-الأنف يتوقف عن شم رائحة البيت بعد دقائق، والأعصاب تفعل الشيء نفسه بالخوف. اللاعب في الساعة الرابعة لم يصبح شجاعاً، هو فقط توقف عن الشم. تبديل المنظور يفتح النافذة: تخرج من جلد شخص يرتجف إلى شخص يحقق ببرود، فترى الممر ذاته كموقع حادث. ثم تعود إلى الأول، والممر أسوأ، لأنك تعرف الآن كم جثة رُفعت منه.
+### 5. In production
+- Draw the game's rhythm on a wall with colored paper: a color per character, height for tension. A strip of one color at one height is your boring section.
+- In Godot, make each protagonist a scene that inherits from a base `CharacterBody3D`, with its own camera, speed, footstep sound, and action list.
+- Reuse the same place with a different `WorldEnvironment`. It is the cheapest switch and the closest to the story's meaning.
 
-### 2. التنفيذ العملي
-- ضع تبديلاً كبيراً كل **60 إلى 90 دقيقة**: شخصية أخرى، أو زاوية كاميرا أخرى، أو نوع لعب آخر. وتبديلاً صغيراً في السرعة كل 15 دقيقة.
-- أعطِ كل طرف **فعلاً لا يملكه الآخر** ونوع خوف مختلفاً. الأول يخاف مما يراه، والثاني يخاف مما يستنتجه.
-- انقل معلومة واحدة عند كل تبديل، بحيث يعرف اللاعب شيئاً لا تعرفه الشخصية التي بيده.
-- لا تبدّل بعد كشف كبير إلا إذا كان المقطع التالي يجيب عنه أو يزيده سوءاً. راجع كل نقطة تبديل بهذا السؤال وحده.
-- المقطع الهادئ لا يتجاوز 20 دقيقة من دون شرخ صغير يذكّر بالخطر.
+### 6. Limits
+Cutting a chase at its peak feels like a reward taken away. Repeat it and players treat the second character as an ad. Leave a small end point before the cut. If one side is much more fun, testers will ask when they go back.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بعد ثلاث ساعات في القبو تنتقل إلى شخصية ثانية، بالمشية نفسها والمصباح نفسه، في قبو آخر. الاسم في زاوية الشاشة هو الشيء الوحيد الذي تبدّل.
-- **حيّ ✅ (ذائقة بشرية):** بعد ثلاث ساعات في القبو يصبح الوقت ظهراً وأنت موظفة تأمين تقيّم الأضرار في البيت ذاته. تكتب في النموذج: باب مكسور من الداخل. أنت تعرف من كسره، وهي لا تعرف. ثم تضع قدمها على أول درجة.
+### 7. Taste test
+> **Ask:** From ten silent seconds of each side with no faces shown, can you tell who is being played by how they move and interact?
+>
+> **Reject if:** two consecutive sections longer than half an hour share the same tension and the same actions, or a switch adds no information.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يقول كايل راولي إن فريق **Alan Wake 2** أراد لكل من بطليه حكاية بنبرة تخصه: واحدة أثقل في البارانويا، وأخرى لشخصية تدخل رعباً خارقاً لا تعرف عنه شيئاً: [The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/).
-- مثال تحذيري من **OMORI**: يرى [Intermittent Mechanism](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/) أن العودة إلى عالم Headspace الملوّن بعد أول مقطع واقعي ناجح أضاعت التوتر لساعات في قسم سويت هارت، ثم استعادته اللعبة حين بدأ الحلم نفسه يتفكك. التبديل وحده لا يكفي، يجب أن تنتقل الأسئلة معه.
-- تجنّب فريق **Little Nightmares** أن تكون لعبتهم من نوع واحد، ووازن بين التسلل والألغاز والمطاردات كي لا يرتاح اللاعب طويلاً في وضع واحد: [Game Developer](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-).
+## 28. Give players a counter that wears out
 
-### 5. تطبيقها في الإنتاج
-ارسم خط إيقاع للعبة على جدار بورق ملون: لون لكل شخصية، وارتفاع لمستوى التوتر. إذا وقفت بعيداً ورأيت شريطاً بلون واحد وارتفاع واحد فقد وجدت مقطع الملل قبل أي اختبار. في Godot اجعل كل بطل مشهداً مستقلاً يرث من `CharacterBody3D` أساسي، وتختلف فيه الكاميرا والسرعة وصوت الخطوة وقائمة الأفعال. أعد استعمال المكان نفسه بإضاءة `WorldEnvironment` مختلفة؛ هذا أرخص تبديل ممكن، وأقربه إلى معنى القصة.
+**Use when:** you are designing a deterrent such as a cross, a torch, or a trap.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التبديل الذي يقطع مطاردة في ذروتها يُشعر اللاعب بأن المكافأة سُحبت منه، وإذا تكرر سيعامل الشخصية الثانية كإعلان. اترك له نقطة نهاية صغيرة قبل القطع. وإذا كان أحد الطرفين أمتع بكثير فستظهر المشكلة في الاختبار بجملة واحدة: «متى أرجع؟».
+### 1. Human core
+Raise a chair at an angry dog. It could get past, but it took a step back, and now you have three seconds and two shaking arms. A fragile counter works only while you stand behind it, looking straight at what you fear. A gun keeps you away from the monster. A torch keeps you in front of it.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو شاهدت عشر ثوانٍ صامتة من كل طرف وبلا وجوه، هل تعرف من تلعب من طريقة الحركة والتفاعل؟
-> **شرط الرفض:** مقطعان متتاليان أطول من نصف ساعة لهما مستوى التوتر نفسه والأفعال نفسها، أو تبديل لا يضيف معلومة.
+### 2. In practice
+- Let the tool buy a set time. Start with 3 to 6 seconds of retreat per use, and no permanent harm.
+- Demand physical commitment: standing still, facing the thing, or a hand that lets go of the flashlight. A tool that works while you run away does not frighten.
+- Wear it down inside the encounter: the first use has full effect, the second 60%, and the third flickers and fails. Strength returns after leaving the place.
+- Show the strain on both sides: the enemy covers its face and circles the edge of the light looking for a gap, while the hero's hand slowly drops.
 
----
+### 3. Dead vs alive
+- **Dead:** you raise the blessed lantern, a golden wave bursts out, and all four in the churchyard burn. A counter appears: "Ready in 30 seconds."
+- **Alive:** you raise the lantern in the churchyard and the nearest one stops and tilts its head. The other three walk along the edge of the light. The oil is dropping and so is your arm. You back toward the door, counting the steps from memory.
 
-## 28. ترويض الرعب بالمقاومة الجسدية الهشة (Fragile Physical Counters)
+### 4. In real games
+- In *FAITH* all Father John has is a cross to raise at whatever approaches (observed in play). What approaches is a few pixels: Airdorf says he kept redrawing the creature with less detail and more ambiguity, looking for players to wonder what the thing is: [Game Developer interview](https://www.gamedeveloper.com/design/faith-the-unholy-trinity).
+- The *Amnesia: The Bunker* team found during development that the fuel you pour into the generator could be poured on the floor and lit. Fire opened up many ideas within the limited technology of the time: [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/). The barrier that saves you is made of your next hour of light.
+- The hand flare in *Alan Wake 2* gives you a small circle to breathe in, then goes out (observed in play).
 
-### 1. الجوهر البشري
-ارفع كرسياً في وجه كلب غاضب. الكلب لا يخاف الكرسي، والكرسي لن يوقفه لو قرر. لكنه تراجع خطوة، وأنت الآن تملك ثلاث ثوانٍ وذراعين ترتجفان. هذه هي المقاومة الهشة: أداة تعمل ما دمت واقفاً خلفها، وتطلب منك أن تنظر إلى ما تخافه مباشرة حتى تنفع. السلاح يبعدك عن الوحش، والشعلة تُبقيك أمامه.
+### 5. In production
+- Represent the tool as a cone-shaped `Area3D` in front of the player. Enemies inside switch to a `held` state, circling the edge through `NavigationAgent3D` instead of freezing.
+- Shorten the cone with a `Curve` over the time it is raised, and drive `spot_range` on the `SpotLight3D` and the droop of the hero's arm from the same value, so the player sees it weaken without a bar.
+- In Blender, one raised pose, one exhausted pose, and the blend between them are enough.
 
-### 2. التنفيذ العملي
-- الأداة تشتري وقتاً محدداً: ابدأ بـ **3 إلى 6 ثوانٍ** من التراجع لكل استعمال، ولا تسبب أي ضرر دائم.
-- اشترط التزاماً جسدياً: تثبيت في المكان، أو مواجهة بالوجه، أو يد تترك المصباح. الأداة التي تعمل أثناء الهرب لا تخيف.
-- ضع تآكلاً داخل المواجهة نفسها: الاستعمال الأول كامل الأثر، والثاني 60%، والثالث يومض ولا يعمل. تعود القوة بعد مغادرة المكان.
-- أظهر المقاومة على الطرفين: العدو يغطي وجهه ويدور حول حافة الضوء باحثاً عن ثغرة، ويد البطل تهبط ببطء.
+### 6. Limits
+A tool that always works the same way lets players herd monsters. One that fails for no visible reason stays in the bag. Keep the first use 100% reliable, because trust in it is what makes the third terrifying.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ترفع الفانوس المبارك فتخرج منه موجة ذهبية، ويحترق الأربعة في فناء المقبرة. ينزل عدّاد: «يمكن الاستعمال بعد 30 ثانية».
-- **حيّ ✅ (ذائقة بشرية):** ترفع الفانوس في فناء المقبرة فيتوقف الأقرب ويميل رأسه. الثلاثة الآخرون يمشون على حافة الضوء. الزيت ينخفض وذراعك تنزل شبراً. تتراجع نحو الباب بظهرك، وأنت تعدّ الدرجات من ذاكرتك.
+### 7. Taste test
+> **Ask:** Does the tester use the tool while moving toward a known exit, instead of standing with it until the danger goes away?
+>
+> **Reject if:** the tool kills, or can be repeated without weakening until any encounter is solved from one spot.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **FAITH** كل ما يملكه القس جون صليب يرفعه في وجه ما يقترب (ملاحظة من اللعب). وما يقترب بضعة بكسلات فقط، إذ يذكر Airdorf أنه كان يعيد رسم المخلوق ليصبح أقل تفصيلاً وأكثر غموضاً، بحثاً عن رد فعل «ما هذا الشيء؟»: [مقابلة Game Developer](https://www.gamedeveloper.com/design/faith-the-unholy-trinity). أن تقف ثابتاً أمام شيء لا تستطيع تسميته أصعب من إطلاق النار عليه.
-- اكتشف فريق **Amnesia: The Bunker** أثناء التطوير أن الوقود الذي يُصب في المولّد يمكن صبّه على الأرض وإشعاله، ففتحت النار باباً كاملاً من الأفكار ضمن تقنية ذلك الزمن المحدودة: [Superjump](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/). الحاجز الناري الذي ينقذك مصنوع من ضوء ساعتك القادمة.
-- الشعلة اليدوية في **Alan Wake 2** تعطيك دائرة ضيقة تتنفس فيها ثم تنطفئ (ملاحظة من اللعب).
+## 29. Guide players by sound and landmarks
 
-### 5. تطبيقها في الإنتاج
-مثّل الأداة بـ `Area3D` مخروطية أمام اللاعب. الأعداء داخلها ينتقلون إلى حالة `held` وهي حركة دوران حول حدود المنطقة عبر `NavigationAgent3D`، لا توقف كامل. قلّل طول المخروط بـ `Curve` مع زمن الرفع، واربط القيمة نفسها بـ `spot_range` في `SpotLight3D` وبميلان ذراع البطل، فيرى اللاعب ضعف الأداة من غير شريط. في Blender تكفيك وقفة رفع واحدة، ووقفة إنهاك، والمزج بينهما.
+**Use when:** you are thinking of adding an arrow or objective marker, or testers are getting lost.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-أداة تعمل دائماً بالأثر نفسه تصبح جهاز تحكم عن بعد، ويبدأ اللاعب بقيادة الوحوش كقطيع. وأداة تفشل بلا سبب ظاهر تصبح زينة ويتركها في الحقيبة. احفظ ثبات الاستعمال الأول: يجب أن يصدق مئة بالمئة، لأن الثقة به هي التي تجعل الثالث مرعباً.
+### 1. Human core
+Put a floating arrow on screen and the player's eyes never come down to the corridor again. Remove it and they tell themselves to go left at the stopped clock, then follow the sound of water. A player who knows exactly where they are is hardly afraid, and one who knows nothing gets angry. You want the one who knows roughly.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستعمل المختبِر الأداة وهو يتحرك نحو مخرج يعرفه، بدلاً من الوقوف بها حتى يختفي الخطر؟
-> **شرط الرفض:** الأداة تقتل، أو يمكن تكرارها بلا تناقص حتى تُحل أي مواجهة من مكان واحد.
+### 2. In practice
+- Put a unique architectural landmark at every junction, one per 30 meters, that can be described in two words ("overturned piano").
+- Give every main area a fixed sound source audible from two areas around it: a pump, a generator, a radio. Three to five are enough for the whole map.
+- Write directions the way people talk: "Behind the prayer room, the door with a mailbox on it."
+- Make a paper map that shows rooms, never the player's position, and lets players draw their own marks.
+- Test a gray version with no text. 8 out of 10 should reach the goal within twice the ideal time.
 
----
+### 3. Dead vs alive
+- **Dead:** "Go to the Archive Room (142m)." You follow the number down, pass a mural that took the artist a week, and never look up.
+- **Alive:** the guard's note says, "Archive's under the printer that never shuts up." You stand in the dark newspaper lobby and listen. A clatter, to the right and slightly below. You walk toward it, and the printer stops.
 
-## 29. الملاحة بالسمع والعلامات لا ببوصلة المهام (Audio-Spatial & Landmark Navigation)
+### 4. In real games
+- In the design pillars for *SOMA*, Frictional writes that the game does not tell players exactly how to progress. Blinking objectives and arrows keep them from engaging deeply, while some effort makes them map the place in their heads: [The Five Foundational Design Pillars](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/).
+- Dropping the arrow does not excuse dropping the clues. In an [analysis of Steam reviews](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews), players ask for more environmental signs that show the right way.
+- Environment artist Michael Tran shows an abandoned corridor on [80.lv](https://80.lv/articles/light-shadows-in-environments) where shadows lead the eye and reduce clutter. He turned off some objects' shadows when they added noise.
+- The map in *Darkwood* does not draw where you stand, so you work from landmarks (observed in play).
 
-### 1. الجوهر البشري
-ضع سهماً عائماً فوق الشاشة وراقب عيني اللاعب: لن تنزلا إلى الممر بعدها. سيمشي في بيتك المسكون وهو ينظر إلى واجهة. أزل السهم، وسيقول لنفسه «عند الساعة المتوقفة يسار، ثم أتبع صوت الماء». صار المبنى في رأسه، وصار ضياعه فيه حقيقياً. في الرعب، من يعرف أين هو بالضبط لا يخاف كثيراً، ومن لا يعرف شيئاً يغضب. نحن نريد من يعرف **تقريباً**.
+### 5. In production
+- Make each sound landmark an `AudioStreamPlayer3D` whose `max_distance` covers the neighboring area and fades after it.
+- Put an `AudioEffectLowPassFilter` on a separate bus for sounds behind walls, and move the source to it when a `RayCast3D` is blocked.
+- Judge visual landmarks by silhouette. Show the model in solid black in Blender, and if you cannot tell it from others at ten meters, change its shape before its texture.
+- Provide a visual cue for players who cannot hear.
 
-### 2. التنفيذ العملي
-- ضع علامة معمارية فريدة عند كل تقاطع: **علامة واحدة لكل 30 متراً**، تُوصف بكلمتين («البيانو المقلوب»).
-- أعطِ كل منطقة رئيسية مصدر صوت ثابتاً يُسمع من منطقتين حولها. مضخة، مولّد، راديو. يكفي ثلاثة إلى خمسة في الخريطة كلها.
-- اكتب التوجيه بلغة الناس: «ورا المصلى، الباب اللي عليه صندوق بريد» بدل نقطة على الشاشة.
-- الخريطة الورقية تعرض الغرف ولا تعرض موقعك. أضف علامة يدوية يرسمها اللاعب بنفسه.
-- اختبر بنسخة رمادية بلا أي نص: 8 من 10 يجب أن يصلوا إلى الهدف خلال ضعف الزمن المثالي.
+### 6. Limits
+Nothing saves a maze of identical corridors from one asset pack. If a sound source disappears with no replacement, the player circles for fifteen minutes. Add late help inside the world after 6 minutes of being lost, such as a flickering light or a door slamming in the right direction.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** «اذهب إلى غرفة الأرشيف (142م)». تتبع الرقم وهو ينقص، تمر بلوحة جدارية كلّفت الفنان أسبوعاً، ولا ترفع رأسك.
-- **حيّ ✅ (ذائقة بشرية):** الحارس كتب على الورقة: «الأرشيف تحت الطابعة اللي ما تسكت». تقف في بهو الجريدة المظلم وتصغي. الطقطقة تأتي من اليمين وأسفل قليلاً. تمشي نحوها، ثم تتوقف الطابعة.
+### 7. Taste test
+> **Ask:** Does the tester describe the route to someone else using things they saw or heard in the place?
+>
+> **Reject if:** the next goal cannot be reached with every interface element hidden, or a floating marker sits above it.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في أعمدة تصميم **SOMA** تكتب Frictional أن اللعبة لا تخبر اللاعب بالضبط كيف يتقدم، وأن الأهداف الوامضة والأسهم تمنعه من التعامل مع العالم بعمق، بينما بعض الجهد يجبره على رسم المكان في ذهنه: [The Five Foundational Design Pillars](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/).
-- غياب السهم ليس عذراً لغياب الدليل. في [تحليل مراجعات Steam](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews) يطلب لاعبون علامات بيئية أكثر تبيّن الطريق الصحيح.
-- يعرض فنان البيئات مايكل تران في [80.lv](https://80.lv/articles/light-shadows-in-environments) ممراً مهجوراً استعمل فيه الظلال أداة تكوين لتوجيه العين وتقليل التشويش، وألغى ظلال بعض الأغراض حين زادت الضجيج.
-- خريطة **Darkwood** لا ترسم لك أين تقف، فتستدل بالمعالم (ملاحظة من اللعب).
+## 30. Take things away in the last chapter
 
-### 5. تطبيقها في الإنتاج
-كل علامة صوتية `AudioStreamPlayer3D` بقيمة `max_distance` تغطي المنطقة المجاورة وتتلاشى بعدها. أضف `AudioEffectLowPassFilter` على ناقل منفصل للأصوات القادمة من خلف الجدران، وانقل المصدر إليه حين يقطع شعاع `RayCast3D` الطريق. للعلامات البصرية ابدأ من الظل الخارجي (Silhouette): اعرض النموذج في Blender بلون أسود كامل، وإذا لم تميّزه عن غيره من عشرة أمتار فغيّر شكله قبل خامته. وفّر إشارة بصرية بديلة لمن لا يسمع.
+**Use when:** you are planning the last hour, before you add a stronger weapon or a final boss.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تخرب في الممرات المتشابهة: لا سمع ولا علامة تنقذ متاهة من حزمة أصول واحدة. وتخرب إذا اختفى مصدر الصوت دون بديل، فيدور اللاعب ربع ساعة. ضع مساعدة متأخرة داخل العالم بعد 6 دقائق من الضياع، كضوء يومض أو باب يُصفق في الجهة الصحيحة.
+### 1. Human core
+Many horror games end with a flamethrower and rousing music, and you forget what you felt before. A better last hour takes the flashlight at the stairs, then the map, then the voice in your earpiece. You reach the last door with only what you learned, and this time you know exactly what is missing.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يصف المختبِر الطريق لشخص آخر بأسماء أشياء رآها أو سمعها داخل المكان؟
-> **شرط الرفض:** لا يمكن الوصول إلى الهدف التالي بعد إخفاء كل عناصر الواجهة، أو توجد علامة عائمة فوقه.
+### 2. In practice
+- Draw the power curve before building: a slow rise until 70% of the game, then a descent in three steps to the end.
+- Take one thing at each step, for a reason inside the story: water ruins the ammunition, a door opens only for less weight, someone needs the flashlight more than you.
+- Replace every tool you take with knowledge. A player without a flashlight must have learned to navigate by sound two hours earlier.
+- Finish on a simple, heavy action of under two minutes: a corridor, a handle, a choice. No enemy with three health bars.
+- Keep the chapter to 20 to 35 minutes. Long deprivation turns into boredom.
 
----
+### 3. Dead vs alive
+- **Dead:** before the last door in the lighthouse cellar: two crates of ammunition, three healing syringes, and a save point. The player knows they will meet a boss and win.
+- **Alive:** before the same door: a table with a note in your sister's handwriting, "Leave everything here." You put down the pistol, then the flashlight. You hesitate over the radio, which has warned you all night. You put it down, and it goes quiet for the first time.
 
-## 30. تصعيد العجز التدريجي في الفصل الأخير (Controlled Late-Game Vulnerability Escalation)
+### 4. In real games
+- Thomas Grip's example of an idea that only sounds good is weapon upgrades. They could make a Frictional horror game more fun but would destroy its horror: [Four Ways to Design for Horror](https://www.gamedeveloper.com/design/four-ways-to-design-for-horror-from-i-amnesia-i-dev-frictional-games).
+- The author of [Signalis: A Love Letter to Silent Hill 2](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) admits that the false ending of *Signalis* left them irritated, until they found that the real story begins after it. Players who have said goodbye have no defenses left.
+- At the Lakeview Hotel in *Silent Hill 2*, the staff elevator does not move until James leaves everything he carries on the shelf: his weapon, his light, his radio (observed in play).
 
-### 1. الجوهر البشري
-الساعة الأخيرة في كثير من ألعاب الرعب تعطيك قاذفة لهب وموسيقى حماسية، فتنسى كل ما شعرت به قبلها. النهاية التي تبقى معك تفعل العكس: تأخذ. أخذت المصباح عند السلم، ثم الخريطة، ثم الشخص الذي كان يكلمك في السماعة. تصل إلى الباب الأخير أخف مما كنت في البداية، ولا يبقى معك إلا ما تعلمته. هذا العجز لا يشبه عجز الدقيقة الأولى؛ أنت الآن تعرف تماماً ما الذي ينقصك.
+### 5. In production
+- Keep one `Resource` file called `LateGameCurve` with a list: at which event, what is taken, and which line or object justifies it. The script reads the list, so you can change the order between two tests in a minute.
+- For the farewell, build a shelf with empty `Marker3D` points shaped like the tools, which the player places one by one.
+- Spend the team's time here on sound and lighting, since the chapter has few systems and shows every detail.
 
-### 2. التنفيذ العملي
-- ارسم منحنى القوة قبل البناء: صعود بطيء حتى **70%** من اللعبة، ثم هبوط على ثلاث درجات حتى النهاية.
-- انزع شيئاً واحداً في كل درجة، وبسبب داخل القصة: ماء يفسد الذخيرة، باب لا يُفتح إلا بوزن أقل، شخص يحتاج المصباح أكثر منك.
-- عوّض كل أداة تنزعها بمعرفة: اللاعب بلا مصباح يجب أن يكون قد تعلّم التنقل بالصوت قبل ساعتين.
-- اختم بفعل بسيط وثقيل مدته أقل من دقيقتين. ممر، مقبض، اختيار. لا تضع عدواً بثلاثة أشرطة صحة.
-- قصّر الفصل: **من 20 إلى 35 دقيقة**. الحرمان الطويل يتحول إلى ضجر.
+### 6. Limits
+Players are rightly angry if you take a resource they saved for ten hours and then ask for a fight. Any remaining encounter must be solvable with what they hold. Before the stripping, offer one generous encounter to spend savings on. Ten minutes of forced slow walking also ruins it.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قبل الباب الأخير في قبو المنارة: صندوقان من الذخيرة وثلاث حقن علاج ونقطة حفظ. يعرف اللاعب أن هناك زعيماً، ويعرف أنه سيفوز.
-- **حيّ ✅ (ذائقة بشرية):** قبل الباب الأخير في قبو المنارة: طاولة عليها ورقة بخط أختك، «اترك كل شيء هنا». تضع المسدس، ثم المصباح. تتردد عند الراديو لأنه كان يحذرك طوال الليل. تضعه، ويصمت لأول مرة.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يعطي توماس غريب ترقية الأسلحة مثالاً على فكرة تبدو جيدة، وقد تجعل لعبة رعب من **Frictional** أمتع، لكنها ستدمر عنصر الرعب فيها: [Four Ways to Design for Horror](https://www.gamedeveloper.com/design/four-ways-to-design-for-horror-from-i-amnesia-i-dev-frictional-games). الفصل الأخير هو أكثر مكان يغريك بهذه الترقية.
-- يعترف كاتب مقال [Signalis: A Love Letter to Silent Hill 2](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a) أن النهاية الكاذبة في **Signalis** تركته مغتاظاً، قبل أن يكتشف أن القصة الحقيقية تبدأ بعدها. اللاعب الذي ودّع اللعبة مرة يدخل ما بعدها بلا دفاعات.
-- في فندق البحيرة بـ **Silent Hill 2** لا يتحرك مصعد الموظفين حتى يترك جيمس على الرف كل ما يحمله، سلاحه وضوءه وراديوه (ملاحظة من اللعب). قاعدة وزن بسيطة تجرّده قبل الحقيقة بقليل.
-
-### 5. تطبيقها في الإنتاج
-ملف `Resource` واحد اسمه `LateGameCurve` فيه قائمة: عند أي حدث، وماذا يُنزع، وما السطر أو الغرض الذي يبرره. السكربت يقرأ القائمة وينفذ، فتستطيع تبديل الترتيب بين اختبارين خلال دقيقة. للوداع المادي ضع رفاً فيه نقاط `Marker3D` فارغة بشكل الأدوات، واترك اللاعب يضعها واحدة واحدة. ووجّه وقت الفريق في هذا الفصل إلى الصوت والإضاءة، فهو أقل فصول اللعبة أنظمة وأكثرها حساسية للتفاصيل.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-يغضب اللاعب، وبحق، إذا نزعت منه مورداً وفّره عشر ساعات ثم طلبت منه قتالاً. إن بقيت مواجهة فلتكن قابلة للحل بما في يده الآن. وأعطه فرصة صرف مدّخراته قبل التجريد بمواجهة أخيرة سخية. وتفشل الذائقة أيضاً إذا كان العجز على شكل مشي بطيء إجباري لعشر دقائق.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يملك اللاعب في آخر خمس دقائق خيارات أقل مما كان يملكه عند منتصف اللعبة، ويستطيع مع ذلك أن يتصرف؟
-> **شرط الرفض:** أقوى سلاح أو أكبر كمية ذخيرة في اللعبة موجودة في الفصل الأخير، أو تُحل النهاية بإفراغ مخزن في عدو.
+### 7. Taste test
+> **Ask:** In the last five minutes, does the player have fewer options than at the middle of the game, and can they still act?
+>
+> **Reject if:** the strongest weapon or the largest amount of ammunition in the game is in the last chapter, or the ending is solved by emptying a magazine into an enemy.

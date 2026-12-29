@@ -1,1006 +1,1032 @@
-# ذائقة تصميم الشخصيات (Character Design, Silhouettes & Psychology) — تحقيق واستنتاج / ألعاب مكتب نوار
-
-> **كيف يستخدم الوكيل هذا الملف؟**  
-> ارجع إلى هذا الدليل قبل رسم أي بورتريه، أو نحت أي ظل (`Silhouette`)، أو كتابة ملف سيرة ذاتية لمشتبه به، أو ضبط أنيميشن استجواب في لعبة تحقيق نوار أو لعبة مكتب.  
-> لا تعامل الشخصيات كـ «أوعية أدلة» توزع مفاتيح القضية؛ عامل كل شخصية كجهاز نفسي وبصري يحمل تناقضاً ملموساً يُقرأ بالعين قبل الكلام، ثم مرّر النتيجة على **اختبار الذائقة (Taste Gate)** في نهاية كل بند قبل اعتمادها.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-|---:|---|---|---|
-| 01 | توظيف عيوب المحقق المرضية وهشاشته كقلب التجربة لا عائقاً | Weaponizing the Protagonist's Pathological Flaws | عند تصميم شخصية المحقق البطل وحلقة علاقته باللاعب |
-| 02 | التباين الحاد بين ظلال البطل وخصمه لرسم الصراع بصرياً | Rival Silhouette Contrast Defining Psychological Tension | عند رسم البطل ومنافسه الرئيسي أو المدّعي الخصم |
-| 03 | عادة سمعية أو حركية واحدة تميّز المشتبه وتنقطع حين يُحاصر | Signature Nervous Tic That Breaks Under Cornering | عند تصميم لحظة كشف الكذب ولغة جسد المشتبه به |
-| 04 | بورتريه التشويه النفسي بالفرشاة العنيفة بدل الجمال المصقول | Expressionist Psychological Portraits Over Polished Avatars | عند تحديد أسلوب رسم البورتريهات وبطاقات الهوية |
-| 05 | تفاعل التصميم البصري مع النص: الرسم يعيد تشكيل طباع الشخصية | Iterative Push-and-Pull Between Visual Design and Script | أثناء دورة الإنتاج بين الكاتب والرسام قبل قفل التصميم |
-| 06 | تحطم القناع المسرحي: انتقال الجسد من الغطرسة إلى الانهيار الحركي | Composure-to-Breakdown Animation Escalation | عند تصميم حالات أنيميشن الشاهد في مشاهد المواجهة |
-| 07 | التناقض المقصود بين المظهر البريء والدافع الوحشي | Visual-Moral Dissonance Subverting Stereotype Casting | عند توزيع الجناة وتجنّب «وجه الشرير الجاهز» |
-| 08 | تشفير الهوية والمهنة في الزي والوضعية دون بطاقات تعريف | Diegetic Identity Coding via Uniform, Props & Posture | عند تصميم طاقم كبير يعتمد فيه اللاعب على الاستنتاج البصري |
-| 09 | تطور الشخصية عبر ربع قرن من الشيب والندوب وتبدل المكانة | Multi-Decade Character Aging & Arc Persistence | في القصص الممتدة زمنياً لإظهار أثر القرارات فوق الوجوه |
-| 10 | شريك التحقيق الموزون كمرآة أخلاقية لجنون البطل | The Grounded Partner as Moral & Tonal Anchor | عند تصميم رفيق التحقيق أو المساعد الدائم بجانب المحقق |
-| 11 | الشاهد العابر ذو التفصيل الإنساني الواحد الذي لا يُنسى | One-Scene NPCs Anchored by a Singular Human Detail | عند كتابة شخصيات الطابور أو الشهود العابرين لمشهد واحد |
-| 12 | الوجوه الكاريكاتيرية البشعة عمداً لكشف الجشع والانحطاط الطبقي | Grotesque Caricature Exposing Aristocratic Rot | عند بناء طاقم نخبوي فاسد أو هجاء طبقي في ألعاب الاستنتاج |
-| 13 | تغيّر الثياب والمزاج والإضاءة كدليل زمني على تطور الشاهدة | Performance & Wardrobe Shifts Signposting Chronology | في ألعاب الأرشيف والاستجواب غير الخطي (`Stateless Story`) |
-| 14 | الخصم الذكي الذي يؤمن بعدالة منطقه لا شرير كرتوني | Self-Justifying Antagonist Driven by Coherent Logic | عند كتابة دوافع الجاني وخطاب المواجهة الأخير |
-| 15 | الشخصية المتكررة كخيط إنساني دافئ وسط برد البيروقراطية | Recurring Comic-Relief Character Humanizing Oppression | في ألعاب المكتب والروتين القاسي لكسر البرود واختبار التعاطف |
-| 16 | تفكيك القوالب النمطية وتوزيع الأدوار الجنائية بتنوع غير متوقع | Subverting Archetype Casting in Culprit Selection | عند مراجعة قائمة قضايا اللعبة كاملة لمنع كشف القاتل بالشكل |
-| 17 | القتيل الغائب الذي يُبنى حضوره الكامل من شهادة أشيائه وذويه | The Absent Victim Characterized Purely Through Clues | عند بناء شخصية الضحية التي ماتت قبل بدء التحقيق |
-| 18 | لغة الجسد الصامتة داخل اللقطة المجمدة كبرهان على الدافع | Frozen Micro-Gestures Revealing Hidden Intent | في ألعاب المشاهد الساكنة (`Tableau`) واللقطات المجمّدة |
-| 19 | قراءة الانهيار الأخلاقي للخصم من صراعه الداخلي لا من فوزه أو خسارته | Portraying the Rival's Internal Moral Conflict | عند تصميم قوس تطوّر الخصم المحترف أو المحقق المنافس |
-| 20 | الشخصيات العالقة في روتين محاكى تمتلك أسراراً ومواعيد حقيقية | Simulated Citizens With Authentic Routines & Secrets | عند تصميم مواطني مدينة تحقيق مفتوحة أو جداول زمنية حية |
-| 21 | تشابه الملامح المتعمد في صور الأرشيف كاختبار لملاحظة التفاصيل | Visual Resemblance Traps in Genealogical Portraits | عند تصميم أرشيف صور عائلية أو ملفات تحقيق تاريخية |
-| 22 | تفريق المشتبهين بوضعية وقوف وأيقونية فورية على الشاشات الصغيرة | Instant Low-Res Pose & Silhouette Readability | عند ضبط وضوح الطاقم بالبكسل أو الدقات الصغيرة أو الشاشات المزدحمة |
-| 23 | تناقض الهوية العلنية مع الرغبة السرية لكل مشتبه على متن القضية | Public Persona vs. Secret Vice for Every Suspect | عند صناعة شبكات الأكاذيب الواقعية للشهود الأبرياء |
-| 24 | تجسيد الصراع الأيديولوجي والطبقي داخل عائلة واحدة متناحرة | Ideological & Generational Fault Lines Inside One Cast | عند بناء عائلة أو قرية مغلقة تتشابك فيها الدوافع |
-| 25 | استنطاق الشخصية عبر علاقتها ببيئتها وأغراض مكتبها أو غرفتها | Character Profiling Through Personal Space & Desk Clutter | عند تزيين شقق ومكاتب المشتبهين كوثائق نفسية صامتة |
-| 26 | تعرية غرور المتهم باستفزاز نقطة ضعفه النفسية الدقيقة | Targeting a Suspect's Core Ego Wound | عند تصميم آليات كسر صمت المتهم العنيد أثناء الاستجواب |
-| 27 | تحول نظرة المشتبه إليك ديناميكياً وفق سلوكك وأسئلتك | Dynamic Relationship Posture Shifts During Inquiry | عند ربط لغة جسد ونبرة المشتبه بسمعة وسلوك المحقق |
-| 28 | القاتل ذو الكاريزما الهشّة في دور البطولة العكسية | Playing the Charming, Panicking Culprit Protagonist | عند تصميم بطل/بطلة في لعبة «جريمة مقلوبة» (`Reverse Whodunit`) |
-| 29 | تباين الملامح الوجهية المتكررة مع تغيّر النظرات لاختبار الانتباه | Subtle Facial & Passport Discrepancy Cues | في ألعاب التفتيش وفحص الوثائق والصور الشخصية |
-| 30 | الندم المتأخر وتغيّر نظرة المجتمع للبطل بعد الحكم الظالم | Community Memory & Reputation Scars After a Verdict | في تصميم تبعات الأحكام القضائية وبنية «الفشل المتقدم» |
-
----
-
-## 01. توظيف عيوب المحقق المرضية وهشاشته كقلب التجربة لا عائقاً (Weaponizing the Protagonist's Pathological Flaws)
-
-### 1. الجوهر البشري
-المحقق الخارق المعصوم مملّ نفسياً لأن اللاعب لا يجد فيه موطئ قدم بشرياً يشاركه الخوف أو التردد. في ألعاب النوار الرفيعة، الجرح النفسي للبطل — إدمانه، فقدان ذاكرته، فشله العاطفي، أو إرهاقه الجسدي — ليس «خلفية درامية» تُذكر في المشهد الافتتاحي وتُنسى، بل هو العدسة المكسورة التي يرى عبرها العالم. حين يخذل البطل نفسه أمام شهوده ويحرج اللاعب بضعفه، يولد تعاطف عميق ومؤلم يجعل كل انتصار استنتاجي صغير يبدو وكأنه نجاة من الغرق.
-
-### 2. التنفيذ العملي
-- حدّد **عيبَين نشطين فقط** في المحقق (مثلاً: نوبة ارتعاش يدين تمنعه من لمس جثة دون شرب، أو هوس عاطفي قديم يلوّن قراءته لأي رسالة حب) بدلاً من قائمة صدمات مشتّتة.
-- اجعل العيب يتدخل **ميكانيكياً كل 10–15 دقيقة لعب**: يبدّل خياراً حوارياً، يضخّم شكاً غير مبرر، أو يعطي اللاعب «مكافأة مؤلمة» (مثل فهم دافع مجرم مدمن لأن البطل يعرف ذلك الجحيم من الداخل).
-- طبّق قاعدة **«الثمن المزدوج»**: كل ضعف يفتح باباً لا يفتحه السويّون (كسب ثقة مهمّش أو قراءة كذبة عاطفية) ويغلق باباً آخر (خسارة احترام ضابط صارم أو إضاعة دليل في نوبة دوار).
-- لا تكتب اعترافات ناضجة كجلسة علاج نفسي؛ دع العيب يتسرب عبر أفعال صغيرة محرجة: نسيان اسمه، البحث عن حذائه، أو التمسك بمجاملة قديمة.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** محقق نوار وسيم بمعطف جلدي يهمس في المونولوج: «فقدت زوجتي قبل ثلاث سنوات ومنذ ذلك الحين أشرب لأنسى»، ثم طوال اللعب يجيب ببرود عبقري، ولا تخطئ عينه أبداً، ولا يؤثر ماضيه على خيار حواري واحد.
-- **حيّ ✅ (ذائقة بشرية):** محقق يستيقظ عاجزاً عن تذكّر اسمه، يحاول إخفاء جثته الداخلية المنهارة بابتسامة مهووسة تُرعب الشهود؛ وحين يرى دليلاً يذكّره بحبيبته السابقة، تقاطعه أفكاره الداخلية فجأة وتجرّه نحو خيار حواري مهين أو قراءة خاطئة تقترب حدّ الفضيحة.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Disco Elysium**، استغنى الفريق عن صورة المحقق اللامع وجعل فقدان الذاكرة الكحولي وتصدّع الذات محركاً لكل سطر، حيث تتحول الهشاشة والهزيمة المهينة إلى وقود للتعاطف والكوميديا السوداء. وقد كتب صاحب [مقال Fanfare لـ Disco Elysium](https://fanfare.pub/disco-elysium-is-blowing-my-mind-301aec682891)، وهو بعدُ في ساعاته الأولى، أنه مأخوذ بكتابتها وأدائها.
-- وصدق شخصيات اللعبة لا يولد من البطولة المصقولة بل من التآكل النفسي والتاريخي للمحقق الذي يجرّ حطامه وسط مدينة محطّمة مثله. وتقول الكاتبة هيلين هينبير في [مقابلتها مع Platypus Review](https://platypus1917.org/2025/02/01/forward-looking-return-an-interview-with-disco-elysium-writer-helen-hindpere/) إنهم أرادوا لمس إحساس الهزيمة بعد حلم فشل.
-
-### 5. تطبيقها في الإنتاج
-أنشئ في Godot ملف `Resource` باسم `ProtagonistFlawState` يحمل عدّادين صريحين (مثل `withdrawal_tension: int` و`self_delusion: int`) مربوطين بمصفوفة فلاتر حوارية؛ عند بلوغ عتبة معينة، يحقن النظام تلقائياً سطر مقاطعة داخلي أو يستبدل خيار «تحليل هادئ» بخيار متهور ذي نتيجة مختلفة لا «فشل فوري»، مع تغيير طفيف في تعبير البورتريه الجانبي.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحولت عيوب المحقق إلى عقاب عشوائي يسرق من اللاعب أدلة حاسمة دون تعويض سردي، سيشعر اللاعب بالظلم لا بالهشاشة. وإذا غرق البطل في رثاء الذات بلا لحظات كفاءة حقيقية أو فكاهة سوداء تكسر الثقل، يتحول من إنسان مكسور ومثير للشفقة إلى عبء مزعج ينفر منه اللاعب بعد نصف ساعة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو حذفنا الفقرة الدرامية في ملف سيرة المحقق، هل سيظل اللاعب يكتشف عيبه المرضي ويشعر بأثره الميكانيكي والعاطفي خلال أول عشرين دقيقة لعب؟
-> **شرط الرفض:** إذا بقيت «صدمة البطل» مجرد جملة تزيينية في المقدمة لا تُحرجه أمام شاهد واحد ولا تغيّر خياراً واحداً في التحقيق، فالشخصية ميتة ويجب إعادة هندستها.
-
----
+# Noir detective: characters
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Give the detective a flaw that plays](#01-give-the-detective-a-flaw-that-plays) | You are designing the lead detective and how the player relates to them. |
+| 02 | [Draw hero and rival as opposing silhouettes](#02-draw-hero-and-rival-as-opposing-silhouettes) | You are drawing the lead and their main rival or the opposing prosecutor. |
+| 03 | [Break the suspect's habit when they are cornered](#03-break-the-suspects-habit-when-they-are-cornered) | You are designing the moment a lie is exposed and the suspect's body language. |
+| 04 | [Paint portraits that show the damage](#04-paint-portraits-that-show-the-damage) | You are choosing the style for character portraits and ID cards. |
+| 05 | [Let the drawing rewrite the character](#05-let-the-drawing-rewrite-the-character) | You are in the writer and artist loop, before the design is locked. |
+| 06 | [Break the culprit's posture in three stages](#06-break-the-culprits-posture-in-three-stages) | You are designing a witness's animation states for confrontation scenes. |
+| 07 | [Give the coldest motive to the warmest face](#07-give-the-coldest-motive-to-the-warmest-face) | You are casting culprits and want to avoid the ready-made villain face. |
+| 08 | [Show the job in clothes, props and posture](#08-show-the-job-in-clothes-props-and-posture) | You are designing a large cast that the player identifies by looking. |
+| 09 | [Age the cast across the years](#09-age-the-cast-across-the-years) | Your story spans years and decisions should show on people's faces. |
+| 10 | [Give the detective a partner who can disapprove](#10-give-the-detective-a-partner-who-can-disapprove) | You are designing the permanent partner or assistant at the detective's side. |
+| 11 | [Give each walk-on one human detail](#11-give-each-walk-on-one-human-detail) | You are writing people in the queue or witnesses who appear in a single scene. |
+| 12 | [Draw a corrupt elite as ugly](#12-draw-a-corrupt-elite-as-ugly) | You are building a corrupt upper-class cast or class satire in a deduction game. |
+| 13 | [Date the footage with clothes and light](#13-date-the-footage-with-clothes-and-light) | You are making an archive or nonlinear interrogation game (`Stateless Story`). |
+| 14 | [Let the culprit make a case](#14-let-the-culprit-make-a-case) | You are writing the culprit's motive and the final confrontation speech. |
+| 15 | [Send a friendly regular through the cold queue](#15-send-a-friendly-regular-through-the-cold-queue) | You are making a desk or harsh-routine game and need warmth that also tests sympathy. |
+| 16 | [Audit your culprits across the whole game](#16-audit-your-culprits-across-the-whole-game) | You are reviewing the full case list so that a type does not give the killer away. |
+| 17 | [Build the dead victim from what they left](#17-build-the-dead-victim-from-what-they-left) | You are creating a victim who died before the investigation begins. |
+| 18 | [Hide the motive in eyes and hands](#18-hide-the-motive-in-eyes-and-hands) | You are staging still scenes (`Tableau`) or frozen moments. |
+| 19 | [Crack the rival's loyalty before their pride](#19-crack-the-rivals-loyalty-before-their-pride) | You are designing the arc of a professional opponent or a competing detective. |
+| 20 | [Give simulated citizens real schedules and secrets](#20-give-simulated-citizens-real-schedules-and-secrets) | You are designing citizens for an open detective city or live schedules. |
+| 21 | [Use family resemblance as a fair trap](#21-use-family-resemblance-as-a-fair-trap) | You are designing a family photo archive or historical case files. |
+| 22 | [Make every suspect readable at 64 pixels](#22-make-every-suspect-readable-at-64-pixels) | You are tuning cast clarity for pixel art, small resolutions, or crowded screens. |
+| 23 | [Give every innocent suspect a shameful secret](#23-give-every-innocent-suspect-a-shameful-secret) | You are building believable webs of lies for innocent witnesses. |
+| 24 | [Put the crime on a family fault line](#24-put-the-crime-on-a-family-fault-line) | You are building a family or closed village with tangled motives. |
+| 25 | [Let the room testify against its owner](#25-let-the-room-testify-against-its-owner) | You are dressing suspects' apartments and offices as silent psychological documents. |
+| 26 | [Bait the suspect's ego wound](#26-bait-the-suspects-ego-wound) | You are designing ways to break a stubborn suspect's silence in interrogation. |
+| 27 | [Make witnesses remember how you treated them](#27-make-witnesses-remember-how-you-treated-them) | You are tying a suspect's body language and tone to the detective's reputation and behavior. |
+| 28 | [Make the player's murderer charming and panicked](#28-make-the-players-murderer-charming-and-panicked) | You are designing the lead of a `Reverse Whodunit`. |
+| 29 | [Separate natural change from a forged face](#29-separate-natural-change-from-a-forged-face) | You are making an inspection game that checks documents and ID photos. |
+| 30 | [Make the town remember a wrong verdict](#30-make-the-town-remember-a-wrong-verdict) | You are designing the consequences of verdicts and failure that moves the story forward. |
+
+## 01. Give the detective a flaw that plays
+
+**Use when:** you are designing the lead detective and how the player relates to them.
+
+### 1. Human core
+An infallible detective gives the player nowhere to stand, because there is no fear or doubt to share. The addiction, the lost memory, or the exhausted body has to be the cracked lens the case is seen through. After a humiliation, one small correct deduction feels like coming up for air.
+
+### 2. In practice
+- Pick **two active flaws only**, such as shaking hands that stop them touching a corpse without a drink, or an old love that colors how they read any love letter.
+- Make a flaw interfere mechanically every 10 to 15 minutes of play. It swaps a dialogue option, inflates an unfounded suspicion, or pays a painful reward: they understand an addicted killer's motive because they know that hell from the inside.
+- Charge a **double price**. Each weakness opens a door closed to healthier people (an outcast's trust, an emotional lie read correctly) and shuts another (a strict officer's respect, evidence lost during a dizzy spell).
+- Do not write mature confessions that sound like therapy. Let the flaw leak through small embarrassing acts: forgetting their own name, hunting for a shoe, clinging to an old compliment.
+
+### 3. Dead vs alive
+- **Dead:** a handsome detective in a leather coat murmurs, "I lost my wife three years ago. I've been drinking to forget ever since." For the rest of the game he is coolly brilliant, never misses a clue, and his past changes no dialogue option.
+- **Alive:** the detective wakes up unable to remember his name and hides it behind a manic grin that frightens witnesses. A piece of evidence reminds him of his ex. His own thoughts cut in and drag him toward a humiliating line, or a misreading one step from scandal.
+
+### 4. In real games
+- *Disco Elysium* lets alcoholic amnesia and a fractured self drive the writing, so humiliating defeat feeds both sympathy and black comedy. The author of [a Fanfare essay on the game](https://fanfare.pub/disco-elysium-is-blowing-my-mind-301aec682891), still in the opening hours, was already taken with its writing and acting.
+- Its city is as broken as he is. Writer Helen Hindpere says in [her Platypus Review interview](https://platypus1917.org/2025/02/01/forward-looking-return-an-interview-with-disco-elysium-writer-helen-hindpere/) that they wanted to touch the feeling of defeat after a failed dream.
+
+### 5. In production
+In Godot, create a `Resource` called `ProtagonistFlawState` with two explicit counters, such as `withdrawal_tension: int` and `self_delusion: int`, wired to a matrix of dialogue filters. At a threshold, the system injects an inner interruption, or replaces the "calm analysis" option with a reckless one that leads to a different result, never an instant fail. Shift the side portrait's expression slightly too.
+
+### 6. Limits
+A flaw that randomly steals decisive evidence and gives no story back feels like cheating. A lead who wallows in self-pity with no real competence or black humor wears the player out within half an hour.
+
+### 7. Taste test
+> **Ask:** If you deleted the dramatic paragraph from the detective's bio, would the player still discover the flaw and feel its mechanical and emotional effect in the first twenty minutes?
+>
+> **Reject if:** the trauma is a decorative line in the intro that never embarrasses the detective in front of one witness and never changes one option in the investigation.
+
+## 02. Draw hero and rival as opposing silhouettes
+
+**Use when:** you are drawing the lead and their main rival or the opposing prosecutor.
+
+### 1. Human core
+Players read who holds the power from two outlines before they read any dialogue. If the detective and the rival have the same mass and stance, the first meeting has no charge. Scruffy open lines against sharp closed ones let the player feel outranked, or matched, the moment the rival enters the frame.
+
+### 2. In practice
+- Apply `Shape Language Opposition`. If the lead is built from irregular angles, dropped shoulders, and a forward lean, build the rival from sharp inverted triangles, a perfectly straight spine, and broad shoulders armored by clothing.
+- Keep a color temperature contrast of at least 70/30: a cool, open blue suit for the lead against dark crimson, aristocratic burgundy, or charcoal black with one sharp patch of white cloth at the rival's neck.
+- Design opposing signature gestures. The lead throws a hand forward carelessly, or sweats and grips their collar. The rival crosses their arms, keeps one hand in a pocket, or taps a single finger on their arm in disdain.
+- Test the pair filled in pure black, side by side on neutral gray, at `128x128` pixels.
+
+### 3. Dead vs alive
+- **Dead:** a hero in a long gray coat and a rival in a similar long black one. Both face front in the same symmetrical fashion pose with serious realistic faces. The rival frowns slightly more.
+- **Alive:** a young lawyer in an ordinary blue suit, hair spiked forward, all haste and inexperience. Across from him, a prosecutor in dark burgundy with an arrogant cravat and hair parted like scissor blades stands side-on and will not turn all the way to face him.
+
+### 4. In real games
+- For *Ace Attorney*, designer Kumiko Suekane explains in [Turnabout Interview 1](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) that she refused to let Edgeworth become an older man, as nearly happened, because an opponent close in age is easier to read as a rival. His sharp outline, with its cravat and cutting lines, opposes Phoenix Wright's from their first confrontation.
+- A flustered, fluid detective beside a rigid prosecutor also makes the later wobble heavier, because the player watches a perfect shape crack. In the same interview at the [Gyakuten Saiban Library](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html), Suekane says relationships such as rivalry are easy for anyone to understand and sympathize with.
+
+### 5. In production
+Before final color, or modeling in Blender/Aseprite, make a `Lineup Sheet` with both characters as solid black shapes (`Alpha Fill Black`). No design moves to animation or dialogue until it passes a silent recognition test from one meter away from the screen. Store the `Head-to-Shoulder Ratio` in a reference file and treat it as a production lock.
+
+### 6. Limits
+Horned hair or a cartoon cape in a realistic noir announces the villain in the first second and kills the seriousness. The sharpness has to come from clothes and posture that could exist in your world, not from a fighting game boss.
+
+### 7. Taste test
+> **Ask:** Show both characters as silent black shapes to someone who does not know the game. Within two seconds, can they say which one is haughty and in control and which is the impulsive rebel?
+>
+> **Reject if:** the shapes look like brothers in the same suit, or you need text to explain the relationship.
+
+## 03. Break the suspect's habit when they are cornered
 
-## 02. التباين الحاد بين ظلال البطل وخصمه لرسم الصراع بصرياً (Rival Silhouette Contrast Defining Psychological Tension)
-
-### 1. الجوهر البشري
-عين الإنسان تحكم على موازين القوة في أقل من ثلث ثانية قبل أن تقرأ حرفاً من الحوار. في ألعاب التحقيق والمواجهات القضائية، العلاقة بين المحقق وخصمه هي عمود التوتر الدرامي؛ فإذا تساوت كتلتاهما البصريتان أو تشابهت وقفتهما، ضاعت الكهرباء النفسية منذ أول لقاء. تحويل الصراع الفكري إلى هندسة ظلال متناقضة — خطوط مشعّثة مفتوحة للبطل مقابل خطوط حادة مغلقة للخصم — يجعل اللاعب يشعر بالهيبة والندية في بطنه فور دخول الخصم إلى الكادر.
-
-### 2. التنفيذ العملي
-- طبّق قاعدة **«تضاد الأشكال الأساسية» (`Shape Language Opposition`)**: إذا كان البطل مبنياً على زوايا غير منتظمة وكتفين منخفضين ووقفة مائلة للأمام، فابنِ الخصم على مثلثات مقلوبة حادة، عمود فقري مستقيم تماماً، وكتفين عريضين مصفّحين بالملابس.
-- حافظ على **تباين حرارة الألوان بنسبة 70/30 على الأقل**: بدلة زرقاء مائلة للبرودة والانفتاح للبطل مقابل قرمزي داكن أو عنابي أرستقراطي أو أسود فحمي مع نقطة قماش بيضاء حادة عند العنق للخصم.
-- صمّم **إيماءة توقيع متقابلة**: البطل يمدّ يده للأمام بعشوائية أو يتعرق ممسكاً بياقته، بينما الخصم يكتّف ذراعيه، أو يضع يداً واحدة في جيبه، أو ينقر بسبابة واحدة على ذراعه بتعالٍ.
-- اختبر التباين بوضع الشخصيتين معبّأتَين باللون الأسود الخالص جنباً إلى جنب على خلفية رمادية محايدة عند حجم عرض `128x128` بكسل.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطل بمعطف رمادي طويل وخصم بمعطف أسود طويل مشابه، كلاهما بوقفة عرض أزياء أمامية متناظرة وملامح واقعية جادة، والفرق الوحيد بينهما أن الخصم يقطّب حاجبيه قليلاً.
-- **حيّ ✅ (ذائقة بشرية):** محامٍ شاب ببدلة زرقاء مألوفة وشعر مشوّك للأمام يوحي بالاندفاع وقلة الخبرة، يقف أمام مدّعٍ عام بياقة كرافات متعجرفة، بدلة عنابية قاتمة، شعر مقسوم بحواف حادة كالمقص، ووقفة جانبية ترفض حتى الالتفات الكامل للبطل.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Ace Attorney**، كشفت المصممة كوميكو سويكاني في [مقابلة Turnabout Interview 1](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) كيف رفضت أن يصير «إيدجوورث» رجلاً مسنّاً كما كاد يحدث، لأن النِّد القريب في السن أسهل أن يُقرأ منافساً؛ فجاء ظله الحاد المزدان بالكرافات والخطوط القاطعة ليصنع تضاداً فورياً مع «فينيكس رايت» ويشعل التوتر الدرامي منذ أول مواجهة.
-- والطريقة ذاتها تتعزز حين يُقابَل انسياب جسد المحقق المرتبك بثبات جسد المدّعي، مما يمنح لحظة اهتزاز الخصم لاحقاً ثقلاً مضاعفاً لأن الهندسة البصرية «المثالية» تصدعت أمام عين اللاعب. وفي المقابلة نفسها في [مكتبة Gyakuten Saiban](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) تقول سويكاني إن علاقات مثل المنافسة سهلة الفهم على أي أحد فيتعاطف معها.
-
-### 5. تطبيقها في الإنتاج
-قبل التلوين النهائي أو النمذجة في Blender/Aseprite، أنشئ لوحة مقارنة (`Lineup Sheet`) تضع البطل والخصم في طبقة ظل أسود كامل (`Alpha Fill Black`). لا تسمح بنقل التصميم إلى التحريك أو الحوار قبل أن يجتاز اختبار التمييز الصامت من مسافة متر عن الشاشة، مع حفظ ملف مرجعي لنسب الرأس-إلى-الكتف (`Head-to-Shoulder Ratio`) كقفل إنتاجي ثابت.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المبالغة في شيطنة ظل الخصم بقرون شعر أو عباءة درامية كرتونية داخل لعبة نوار واقعية تقتل الجدية وتصرخ «هذا هو الشرير» منذ الثانية الأولى. يجب أن ينبع الحِدّة والتعالي من هندسة ملابس ووقفة ممكنة داخل عالم اللعبة، لا من تصميم زعيم ألعاب قتال.
+**Use when:** you are designing the moment a lie is exposed and the suspect's body language.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا حوّلتَ البطل والخصم إلى ظلّين أسودين صامتين وعرضتهما على شخص لا يعرف اللعبة، هل سيعرف خلال ثانيتين أيهما المتعالي المسيطر وأيهما المندفع المتمرد؟
-> **شرط الرفض:** إذا بدا الظلان كأخوين في نفس البدلة أو احتجت لشرح العلاقة بينهما نصياً، فالتباين البصري ميت ويجب إعادة تصميم القوام والوضعية.
+### 1. Human core
+A good liar does not shout that you caught them. Their rhythm slips for a second. The player has half-heard the lighter click for the whole interrogation, so the silence after a decisive piece of evidence tells them they hit the nerve before any text does.
 
----
+### 2. In practice
+- Give each main suspect **one habit only**, pairing a small movement with a short clean sound (`0.15–0.40` seconds): a ring tapped on the table, a clicking pen, glasses being wiped, a regular mocking sigh.
+- Loop it every 3.5 to 6 seconds during steady testimony (the `Composure` state) until it becomes the background beat of false confidence.
+- On the `Cornered Trigger`, add a short `Hit-Stop` of `120–180ms` that freezes the habit halfway. The pen hangs in the air, the ring goes quiet, the breath catches. Then the stammering line starts.
+- Under heavier pressure, switch to the **broken version**: the pen drops, or the tapping runs irregularly at `2x` speed.
 
-## 03. عادة سمعية أو حركية واحدة تميّز المشتبه وتنقطع حين يُحاصر (Signature Nervous Tic That Breaks Under Cornering)
+### 3. Dead vs alive
+- **Dead:** the witness breathes slowly in one fixed `Idle` for the whole interrogation. When the player presents the right evidence, a box appears: "Oh no! That's impossible!" with a generic angry face.
+- **Alive:** a smug accountant flicks the lid of a silver lighter with his thumb, tick, tick, each time he lies. You put the burned hotel bill in front of him. The lighter stays open in his hand without a sound for one heavy second, then slides out and hits the desk before he gets out a word of defense.
 
-### 1. الجوهر البشري
-الكذّاب البارع لا يصرخ «لقد كشفتني!»؛ بل يخونه إيقاع جسده لثانية واحدة. في التحقيق الواقعي والسينمائي، أكثر لحظات النشوة إشباعاً ليست قراءة نص الاعتراف، بل لحظة الصمت المفاجئ التي تتوقف فيها عادة المشتبه المتغطرسة — طقطقة أصابعه، أرجحة ساعته، أو رشفة قهوته الرتيبة. العقل البشري يبرمج نفسه لا شعورياً على هذا الإيقاع المتكرر طوال الاستجواب، ولذلك حين ينقطع الإيقاع فجأة عند تقديم دليل حاسم، يشعر اللاعب بصدمة كهربائية حقيقية تقول له: «لقد أصبتَ العصب!».
+### 4. In real games
+- *Ace Attorney* builds signature motions (gripping an arm, tossing hair, repeated boasting) that set up a character's control and scatter when the lawyer hits the gap. Kumiko Suekane says in [Turnabout Interview 1](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) that she handled everything graphical in the first game.
+- In *Ace Attorney Investigations 2*, `Logic Chess` has the player watch the opponent's rhythm, lost composure, and silent hesitation as the cue to strike. Producer Motohide Eshiro explains in [Portraying Mitsurugi Reiji's Conflict](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) that its time limit was meant to give a feeling of pressure.
+- *Her Story* uses sips of tea, twisted hair, and a touched cup as natural rhythms that can stop or tighten near a sensitive subject. [The Guardian's review](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) describes the character as full of physical habits.
 
-### 2. التنفيذ العملي
-- خصّص لكل مشتبه رئيسي **عادة واحدة فقط** (لا ثلاث عادات تتشتت) تجمع بين حركة صغيرة وصوت قصير نقي (`0.15–0.40 ثانية`): طرقعة خاتم على الطاولة، نقر قلم حبر، مسح نظارة، أو تنهد ساخر منتظم.
-- شغّل العادة في دورة طبيعية متكررة كل **3.5 إلى 6 ثوانٍ** أثناء الشهادة المستقرة (حالة `Composure`) حتى يتشربها سمع اللاعب وبصره كخلفية إيقاعية للثقة الزائفة.
-- في لحظة تضييق الخناق (`Cornered Trigger`)، أضف **تجميداً قصيراً (`Hit-Stop` بمقدار `120–180ms`)** تتجمد فيه العادة في منتصفها (القلم يتوقف مرفوعاً في الهواء، الخاتم يسكت، النفس ينقطع) قبل أن تبدأ جملة التلعثم.
-- في المرحلة المتقدمة من الضغط، بدّل العادة الواثقة إلى **نسختها المكسورة** (إسقاط القلم، أو سرعة النقر بمعدل `2x` غير منتظم).
+### 5. In production
+In Godot, keep the habit out of the breathing loop (`idle_loop`). Give it its own track (`TicTimer` + `AudioStreamPlayer` + `AnimationNodeOneShot`) driven by `pressure_level` (0 to 3). When correct evidence moves the value from `0` to `1`, call `tic_player.stop()` at once and hold the `freeze_caught` frame for `0.16` seconds before the next line opens.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شاهد يجلس بوضعية `Idle` ثابتة يتنفس ببطء طوال الاستجواب، وحين يقدم اللاعب الدليل الصحيح يظهر فجأة صندوق نص «أوه لا! هذا مستحيل!» مع صورة وجه غاضب عامة بلا أي ارتباط بسلوكه السابق.
-- **حيّ ✅ (ذائقة بشرية):** محاسب متكبر يطقطق بإبهامه غطاء قداحة فضية «تِك... تِك» كلما كذب بسخرية؛ وفي اللحظة التي تضع أمامه فاتورة الفندق المحروقة، تبقى يده ممسكة بالقداحة مفتوحة بلا صوت لثانية ثقيلة، ثم تنزلق منه على المكتب بصوت معدني حاد قبل أن ينطق بكلمة دفاع مرتبكة.
+### 6. Limits
+A sound that repeats every second, or a shrill one like a whistle or loud tapping, gives players a headache and they mute the game. If every passing witness has a noisy habit, the main culprit's silence no longer stands out.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Ace Attorney** تُبنى لزمات حركية مميزة للشخصيات (كإمساك الذراع أو إرجاع الشعر أو التفاخر المتكرر) تُرسّخ سيطرتهم ثم تتبعثر فجأة حين يضرب المحامي الثغرة. وتقول كوميكو سويكاني في [مقابلة Turnabout Interview 1](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) إنها تولّت كل ما هو رسومي في اللعبة الأولى.
-- وفي **Ace Attorney Investigations 2**، تطوّر آلية `Logic Chess` هذا المبدأ حيث يراقب اللاعب تبدّل إيقاع الخصم وتوقّف رباطة جأشه ولحظة تردّده الصامتة كمؤشر ميكانيكي للانقضاض. ويشرح المنتج موتوهيدي إيشيرو في [مقابلة Portraying Mitsurugi Reiji's Conflict](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) أن الحد الزمني فيها أُريد به منح الإحساس بالضغط.
-- كما توظف **Her Story** رشفات الشاي ولفّ الشعر ولمس الكوب كإيقاعات طبيعية تتوقف أو تتوتر حين يقترب المحقق الغائب من الكلمة الحساسة. ويصف [تقرير The Guardian](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) الشخصية بأنها حافلة بالعادات الجسدية.
+### 7. Taste test
+> **Ask:** If the player closed their eyes and only listened, would they know the suspect was cornered from the broken habit, before reading the confession?
+>
+> **Reject if:** the suspect's animation and ambient sound keep the same pace before and after the killer evidence.
 
-### 5. تطبيقها في الإنتاج
-في Godot، لا تدمج العادة داخل حلقة التنفس (`idle_loop`)؛ بل ابنِ لها مساراً منفصلاً (`TicTimer` + `AudioStreamPlayer` + `AnimationNodeOneShot`) يتحكم فيه متغير `pressure_level` (0 إلى 3). عند انتقال المتغير من `0` إلى `1` نتيجة تقديم دليل صحيح، استدعِ `tic_player.stop()` فوراً مع تشغيل فريم `freeze_caught` لـ `0.16` ثانية قبل فتح سطر الحوار التالي.
+## 04. Paint portraits that show the damage
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تكرر الصوت المرافق للعادة كل ثانية أو بنبرة حادة مزعجة (كصفير أو نقر عالٍ)، سيصيب اللاعب بالصداع ويضطره لكتم الصوت. وإذا مُنح كل شاهد عابر عادة صاخبة، تذوب هيبة العادات وتفقد اللحظة التي يسكت فيها المجرم الرئيسي أثرها المفاجئ.
+**Use when:** you are choosing the style for character portraits and ID cards.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أغمض اللاعب عينيه واستمع لمشهد الاستجواب فقط، هل سيدرك لحظة محاصرة المشتبه به من انقطاع عادته الصوتية/الإيقاعية قبل أن يقرأ سطر الاعتراف؟
-> **شرط الرفض:** إذا استمرّ أنيميشن المشتبه وصوته المحيط بنفس الوتيرة قبل وبعد تقديم الدليل القاتل، فاللحظة ميتة ومسطحة.
+### 1. Human core
+Noir is about wear, so a portrait polished like a perfume ad works against it. Rough strokes, sick color under the eyes, and a deliberate distortion tell the player about someone's state before they speak. Smooth, symmetrical faces give the eye nothing to read.
 
----
+### 2. In practice
+- Replace `Airbrush Soft Shading` with hard-edged knife or brush strokes whose **direction stays visible** on cheeks and forehead: heavy verticals for depression, broken diagonals for paranoia, restless circles for mania.
+- Use the background as a mirror of the mental state instead of a realistic room: dead rust for someone exhausted, sulfur-yellow stains for the envious, scrambled lines for a fractured mind.
+- Break facial symmetry by 10% to 18%: one shoulder higher, one eye half shut and heavier, a jaw slightly off, or a shadow that swallows half the face and leaves the other eye hanging in the light.
+- Let the portrait **change radically at least once**, when the psychological truth comes out (the polite mask comes off, the addiction ends).
 
-## 04. بورتريه التشويه النفسي بالفرشاة العنيفة بدل الجمال المصقول (Expressionist Psychological Portraits Over Polished Avatars)
+### 3. Dead vs alive
+- **Dead:** a full cast with soft plastic skin, balanced studio lighting, and attractive faces of about the same age, like models wearing noir costumes from one shop.
+- **Alive:** a dock worker, face swollen by cold and anger, painted in clashing blue and orange with his eyes sunk in thick shadow. The detective's own portrait wears a manic grimace in nervous brushwork that gives away the collapse before he opens his mouth.
 
-### 1. الجوهر البشري
-البورتريه الرقمي النظيف المصقول كأنه إعلان عطر أو توليد ذكاء اصطناعي متماثل الوجوه يقتل روح النوار فوراً؛ لأن النوار فن التآكل والانكسار لا فن التجميل. عندما ينظر اللاعب إلى وجه مرسوم بضربات فرشاة خشنة، ألوان مريضة تتزاحم تحت العينين، وتشويه تعبيري مقصود يبرز التوتر أو الانحطاط، فإن الصورة نفسها تتحول إلى «تقرير نفسي» يسبق الكلام. العين تلتقط صدق المعاناة من عدم الكمال والتوتر اللوني، بينما تنزلق بملل فوق الوجوه الملساء الخالية من العقد.
+### 4. In real games
+- ZA/UM artist Kaspar Tamsalu told [MCV/DEVELOP](https://mcvuk.com/business-news/we-knew-immediately-that-we-needed-to-make-a-game-with-a-striking-and-unique-look-to-accompany-the-writing-a-look-that-would-balance-the-mundane-with-the-unfamiliar-and-strange-the-art/) that they wanted a striking, unique look for *Disco Elysium* to go with the writing, balancing the mundane with the unfamiliar. The result is an expressionist oil style as dense as the prose.
+- Harry Du Bois's portrait applies the last rule above. When the player makes him drop the manic expression at the mirror, or shaves his beard, it becomes a tired, bare, painful face. The artists say in [MCV/DEVELOP](https://mcvuk.com/business-news/we-knew-immediately-that-we-needed-to-make-a-game-with-a-striking-and-unique-look-to-accompany-the-writing-a-look-that-would-balance-the-mundane-with-the-unfamiliar-and-strange-the-art/) that their way of making characters changed three or four times during development.
 
-### 2. التنفيذ العملي
-- استبدل التظليل الناعم المتدرج (`Airbrush Soft Shading`) بضربات سكين أو فرشاة حادة الحواف تترك **اتجاه الضربة مرئياً** على الوجنات والجبهة لتوحي بحالة داخلية (ضربات عمودية ثقيلة للاكتئاب، مائلة متقطعة للبارانويا، دائرية مضطربة للهوس).
-- استخدم **خلفية البورتريه كمرآة للحالة العقلية** لا كغرفة واقعية: لون صدئ ميت لشخصية منهكة، بقع صفراء كبريتية لحسود، أو خطوط مشوشة لشخصية متصدعة الوعي.
-- كسّر التماثل المثالي للوجه بنسبة **10%–18%**: كتف أعلى من الآخر، عين نصف مطبقة أثقل من أختها، فك منحرف قليلاً، أو ظل يبتلع نصف الوجه ليترك العين الأخرى معلقة في الضوء.
-- اسمح للبورتريه بأن **يتغير جذرياً مرة واحدة** على الأقل عندما تنكشف الحقيقة النفسية للشخصية (مثل إزالة القناع المجامل أو سقوط الإدمان).
+### 5. In production
+Lock one brush set (`3` rough oil or charcoal brushes) and ban the `Soft Round Brush` in the `Art Bible`. Export each portrait at `512x640` with a separate background channel, or a color gradient tied to the character's state (`portrait_default.png` and `portrait_unmasked.png`). In Godot, swap them at the reveal through a `TextureRect` with a slow `Shader` transition of `0.35` seconds.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** طاقم كامل من البورتريهات بجلد بلاستيكي ناعم، إضاءة استوديو متوازنة، ووجوه جذابة متقاربة الأعمار وكأنهم عارضو أزياء يرتدون ملابس نوار تنكرية من متجر واحد.
-- **حيّ ✅ (ذائقة بشرية):** عامل ميناء بوجه متورم من البرد والغضب مرسوم بضربات زرقاء وبرتقالية متصادمة، وعيناه غائرتان في بقعة ظل سميكة؛ بينما بورتريه المحقق نفسه يظهر بتكشيرة مهووسة مرسومة بفرشاة عصبية تفضح انهياره قبل أن يفتح فمه.
+### 6. Limits
+Distortion must not erase who the face belongs to in games built on visual recognition, such as matching passports or a photo archive. If three characters share the same violent smears and the player cannot recall whose portrait it is after five minutes, the style has beaten the deduction.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Disco Elysium**، شرح فنان ZA/UM كاسبار تامسالو في [حوار MCV/DEVELOP](https://mcvuk.com/business-news/we-knew-immediately-that-we-needed-to-make-a-game-with-a-striking-and-unique-look-to-accompany-the-writing-a-look-that-would-balance-the-mundane-with-the-unfamiliar-and-strange-the-art/) أنهم أرادوا مظهراً لافتاً وفريداً يرافق الكتابة ويوازن بين العادي وغير المألوف، وجاء ذلك أسلوباً زيتياً تعبيرياً لا يتخلف عن كثافة الكتابة النفسية.
-- يبلغ هذا المبدأ ذروته في بورتريه «هاري دو بوا» نفسه داخل اللعبة: حين يجبر اللاعب البطل على التخلي عن «التعبير» المهووس في المرآة أو يحلق لحيته، يتبدل البورتريه إلى وجه متعب عارٍ وموجع، مما يحوّل اللوحة الجانبية إلى تطور درامي صامت. ويروي فنانو اللعبة في [MCV/DEVELOP](https://mcvuk.com/business-news/we-knew-immediately-that-we-needed-to-make-a-game-with-a-striking-and-unique-look-to-accompany-the-writing-a-look-that-would-balance-the-mundane-with-the-unfamiliar-and-strange-the-art/) أن طريقة صناعة الشخصيات تغيّرت ثلاث أو أربع مرات خلال التطوير.
+### 7. Taste test
+> **Ask:** Cover the dialogue box and show the portrait alone for three seconds. Can a stranger guess the character's wound, class, or deviance without a word?
+>
+> **Reject if:** the faces are smooth, symmetrical, and pretty, or look like one avatar generator with a different hair color.
 
-### 5. تطبيقها في الإنتاج
-أثبت لوحة فرش واحدة (`3` فرش زيتية/فحمية خشنة فقط) ومنع استخدام `Soft Round Brush` في دليل الفن (`Art Bible`) لتوحيد الأسلوب. صدّر كل بورتريه بدقة `512x640` مع قناة خلفية مستقلة أو تدرج لوني مرتبط بحالة الشخصية (`portrait_default.png` و`portrait_unmasked.png`) حتى يسهل في Godot تبديل البورتريه لحظة الانكشاف عبر `TextureRect` مع انتقال `Shader` بطيء لـ `0.35` ثانية.
+## 05. Let the drawing rewrite the character
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التشويه التعبيري يجب ألا يمحو «الهوية القرائية» للوجه في ألعاب تعتمد على التعرّف البصري ومقارنة الصور (مثل مطابقة الجوازات أو أرشيف الصور). إذا تشابهت البقع الزيتية العنيفة بين ثلاث شخصيات حتى عجز اللاعب عن تذكّر من هو صاحب البورتريه بعد خمس دقائق، يكون الأسلوب قد انتصر على الاستنتاج وأضرّ باللعبة.
+**Use when:** you are in the writer and artist loop, before the design is locked.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو غطّينا صندوق الحوار وعرضنا بورتريه الشخصية وحدها لثلاث ثوانٍ، هل يستطيع مشاهد غريب تخمين جرحها النفسي أو طبقتها أو انحرافها دون كلمة واحدة؟
-> **شرط الرفض:** إذا بدت الوجوه ناعمة متماثلة «جميلة بلا روح» أو كأنها خرجت من مولّد أفاتار واحد بفارق لون شعر فقط، فالبورتريهات ميتة وتُرفض فوراً.
+### 1. Human core
+Locking the script and handing it to an artist to execute produces a body and a voice that never met. Characters get better when the artist finds someone smarter, kinder, or more dangerous than the draft, and the writer goes back to change the lines, the age, and the role to match.
 
----
+### 2. In practice
+- Do not lock a main character's bio or tone before a **two-stage loop**: a behavior draft of `5` lines from the writer, then `3` quick sketches in different poses from the artist, then a review where the artist can veto age, build, or tone.
+- When a sketch shows a striking detail (a scarred palm, cracked glasses, a fussy cravat, a stoop), the writer owes it **at least one echo in dialogue**, or a daily behavior that explains or contradicts it.
+- If the dialogue reads too rude on a face with kind eyes, or the reverse, do not harden the face by default. Ask first whether changing the dialogue makes a deeper, more likable character.
+- Record each mutual change on the `Character Sheet` under "What did the drawing reveal?" so the writer does not slide back to the stiff version later.
 
-## 05. تفاعل التصميم البصري مع النص: الرسم يعيد تشكيل طباع الشخصية (Iterative Push-and-Pull Between Visual Design and Script)
+### 3. Dead vs alive
+- **Dead:** a locked 10-page design document says "assistant detective: strict man, 45." The script goes to an outside artist with no discussion, and back comes a stiff face whose dialogue ignores its own gestures.
+- **Alive:** the writer has the rival prosecutor down as a grim man in his forties. The artist sketches an elegant, arrogant young man of the hero's age. The writer sees that evenly matched rivals burn hotter, and rewrites their past as old friends separated by a tragedy.
 
-### 1. الجوهر البشري
-أكبر كذبة في الإنتاج المؤسسي البارد هي أن «الكاتب يقفل النص أولاً ثم يرميه للرسام لينفّذه». الشخصيات الحية في ألعاب التحقيق العظيمة تولد من احتكاك حقيقي بين القلم والفرشاة؛ حين يرسم الفنان شخصية فيكتشف فيها روحاً أذكى أو أشد خطورة أو أكثر لطفاً مما كان في مسودة الكاتب، فيعود الكاتب ليعدّل الحوار والعمر والدور تبعاً لما أضاءه الرسم. هذا الجدل الإبداعي المتبادل هو ما يصنع شخصيات تبدو متماسكة عضوياً وكأن جسدها ولسانها خُلقا معاً.
+### 4. In real games
+- According to [Turnabout Interview 1 with Kumiko Suekane](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) and [Shu Takumi's talk with Atsushi Inaba](https://gyakutensaibanlibrary.blogspot.com/2017/02/drunkard-takumi-shu-x-final-boss-inaba.html), Takumi first wrote *Ace Attorney*'s Edgeworth as an older, middle-aged prosecutor. Suekane suggested an arrogant young man to match Phoenix.
+- In the talk with Inaba, Takumi says Suekane reviewed the script and pointed out that the early Phoenix was ruder than he should be. He became a flustered, likable lawyer whom players believe when he trembles in court. In [her own interview](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html), Suekane says she wanted players to get attached to the characters, even a little.
 
-### 2. التنفيذ العملي
-- لا تقفل سيرة أو نبرة أي شخصية رئيسية قبل **دورة تفاعل من مرحلتين**: مسودة سلوكية من `5` أسطر فقط للكاتب -> `3` اسكتشات سريعة بوضعيات متباينة من الرسام -> جلسة مراجعة يملك فيها الرسام حق نقض العمر أو الهيئة أو النبرة.
-- عند ظهور تفصيل بصري لافت في الاسكتش (ندبة على الكف، نظارة مشروخة، كرافات متكلف، قامة منحنية)، ألزم الكاتب بدمج **صدى حواري واحد على الأقل** أو سلوك يومي يفسّر هذا التفصيل أو يتناقض معه.
-- إذا بدا الحوار «فظّاً أكثر من اللازم» على وجه مرسوم بعينين طيبتين (أو العكس)، لا تجبر الوجه على القسوة تلقائياً؛ اسأل أولاً: هل تعديل الحوار سيصنع شخصية أعمق وأكثر قرباً للقلب؟
-- وثّق كل قرار تغيير متبادل في بطاقة الشخصية (`Character Sheet`) في خانة «ما الذي كشفه الرسم؟» لضمان عدم تراجع الكاتب للنسخة الجامدة لاحقاً.
+### 5. In production
+Keep a one-page `Living Character Card` in the repo: a Markdown file linking 3 early sketches beside 5 trial lines (`Voice Sample`). Do not produce a `SpriteSheet` or full dialogue until those lines have been tested, by ear and by eye, over the sketch in a one-minute Godot test scene.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** وثيقة تصميم مقفلة من 10 صفحات تصف «المحقق المساعد: رجل عمره 45 سنة صارم»، ثم يسلّم النص لرسام خارجي دون نقاش، فتخرج شخصية بوجه جامد وحوار منفصل عن إشارات جسدها وحركاتها.
-- **حيّ ✅ (ذائقة بشرية):** يكتب الكاتب المدّعي الخصم كرجل متجهم في الأربعين، لكن الرسام يقدّم اسكتشاً لشاب أنيق متعجرف في نفس عمر البطل؛ فيقتنع الكاتب أن الندية المتكافئة أشعل درامياً بعشر مرات، ويعيد كتابة ماضيهما كصديقين قديمين افترقا على مأساة.
+### 6. Limits
+An open loop is no license for endless chaos, or for redesigning a character after `60%` of the story is written. Do the push and pull in `Pre-production` and lock it before full production. Otherwise costs swell and evidence planted in earlier cases stops matching.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Ace Attorney**، وثّقت مقابلة [Turnabout Interview 1 مع كوميكو سويكاني](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) ومقابلة [شو تاكومي وأتسوشي إينابا](https://gyakutensaibanlibrary.blogspot.com/2017/02/drunkard-takumi-shu-x-final-boss-inaba.html) أن تاكومي كتب «إيدجوورث» في البداية كمدّعٍ عام مسنّ في منتصف العمر، لكن سويكاني اقترحت جعله شاباً متغطرساً يوازي «فينيكس»، فحوّله هذا الاقتراح إلى أحد أشهر خصوم تاريخ الألعاب.
-- ويروي تاكومي في الحوار مع إينابا أن سويكاني راجعت النص فنبّهته إلى أن «فينيكس» الأولي أفظّ مما ينبغي، ليصبح محامياً مرتبكاً وقريباً للقلب يصدّقه اللاعب حين يرتجف في المحكمة. وفي [حوار سويكاني](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) تقول إنها أرادت أن يتعلق اللاعبون بالشخصيات ولو قليلاً.
+### 7. Taste test
+> **Ask:** Is there at least one detail in the character's temperament or past that was missing from the first draft and came directly from the drawn shape or pose?
+>
+> **Reject if:** the visual design is a dry, literal translation of a list of written traits, with no effect back on the writing.
 
-### 5. تطبيقها في الإنتاج
-اعمل بـ **«نموذج الورقة الواحدة المتحولة» (`Living Character Card`)** في مستودع المشروع: ملف Markdown يضم روابط 3 اسكتشات مبكرة بجانب 5 جمل تجريبية من الحوار (`Voice Sample`)؛ ولا تنتقل لإنتاج ملفات الـ `SpriteSheet` أو الحوارات الكاملة إلا بعد اختبار جمل الحوار صوتياً وبصرياً فوق الاسكتش داخل محرك Godot في مشهد تجريبي مدته دقيقة واحدة.
+## 06. Break the culprit's posture in three stages
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التفاعل المفتوح لا يعني فوضى لا تنتهي أو إعادة تصميم الشخصية بعد كتابة `60%` من القصة؛ يجب أن يحدث هذا الشدّ والجذب في مرحلة ما قبل الإنتاج (`Pre-production`) ويُقفل قبل دخول الإنتاج الكامل، وإلا تتضخم التكاليف وتتشوه استمرارية الأدلة المزروعة في القضايا السابقة.
+**Use when:** you are designing a witness's animation states for confrontation scenes.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل هناك تفصيل واحد على الأقل في طباع الشخصية أو ماضيها لم يكن موجوداً في المسودة النصية الأولى ووُلد مباشرة من شكلها أو وضعيتها المرسومة؟
-> **شرط الرفض:** إذا كان التصميم البصري مجرد «ترجمة حرفية جافة» لقائمة صفات نصية دون أي أثر عكسي على الكتابة والحوار، فالشخصية مصنّعة بخط تجميع آلي وتحتاج جلسة احتكاك حقيقية.
+### 1. Human core
+A smug suspect has mocked you for an hour with a straight back and a cold smile. You need the catharsis of seeing, in their body, that your logic got through.
 
----
+### 2. In practice
+- Build a `3-Tier Posture Ladder` for each main suspect. Swapping the mouth and eyes does not count as a tier.
+  1. **Tier 1, the mask (`Composure`):** tall stance, slow confident rhythm, control of the frame, looking down on everyone.
+  2. **Tier 2, the crack (`Sweating / Cracked`):** shoulders shrink by `8–12%`, quick sideways glances, a defensive hand (pulling the collar, wiping the brow, biting the lip), and frames running `1.5x` faster.
+  3. **Tier 3, the fall (`Breakdown`):** a one-off sequence of `2.5–4.5` seconds that breaks a fixed part of the design. Glasses fall, a wig slips, the face hits the desk, or an object that stood for their vanity tears.
+- At the peak between tiers 2 and 3, add a light camera shake (`4–6px` for `0.2s`) and a `White/Red Impact Flash` of `2` frames.
+- Afterward, leave them in a `Defeated Idle`. They never return to the old proud stance.
 
-## 06. تحطم القناع المسرحي: انتقال الجسد من الغطرسة إلى الانهيار الحركي (Composure-to-Breakdown Animation Escalation)
+### 3. Dead vs alive
+- **Dead:** all through the interrogation the suspect swaps between a "smiling" and a "frowning" portrait with the same shoulders and hands. At the confession, the frowning one sits above a long text that calmly explains the plan.
+- **Alive:** a proud surgeon stands with both hands in the pockets of a taut white coat. At the first piece of evidence one hand comes out to wipe his glasses. At the last, the glasses jump off his nose, his collar crumples, and he hits the table with both fists, panting. His head sinks between his shoulders and stays there.
 
-### 1. الجوهر البشري
-في ألعاب التحقيق، المكافأة العاطفية العظمى ليست نقطة خبرة ولا شارة إنجاز، بل رؤية المتهم المتعجرف يتشقق أمامك خطوة بخطوة. طوال ساعة كاملة كان هذا الخصم يسخر من ذكائك بظهر مستقيم وابتسامة باردة؛ ولذلك يحتاج اللاعب إلى **تطهير بصري وحركي (`Catharsis`)** يثبت أن منطقه قد هشم قناع المتهم تماماً. الانتقال التدريجي للجسد من الثقة الفولاذية، إلى التعرّق المراوغ، ثم إلى الانهيار الحركي التام هو «ضربة القاضية» في ألعاب الذكاء.
+### 4. In real games
+- *Ace Attorney* takes suspects from exaggerated confidence through sweat and panic to a collapse fit for its courtroom theater. Kumiko Suekane says in [Turnabout Interview 1](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) that the hero was the hardest character to design because he is the most neutral, and his rival the easiest.
+- Each breakdown is cut to one character (a wig falls, a scream exposes the real person) instead of one shock animation reused for every culprit. [Suekane's interview](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) says she drew the characters without specific orders from the director and poured her own ideas into them.
 
-### 2. التنفيذ العملي
-- ابنِ لكل متهم رئيسي **3 درجات حركية متمايزة بالكامل (`3-Tier Posture Ladder`)** لا مجرد تبديل فم وعينين:
-  1. **الدرجة 1 — القناع (`Composure`):** وقفة عالية، إيقاع حركة بطيء واثق، مساحة كادر مسيطرة، نظرة فوقية.
-  2. **الدرجة 2 — التصدع (`Sweating / Cracked`):** انكماش الكتفين بمقدار `8–12%`، التلفت الجانبي السريع، حركة يد دفاعية (شدّ الياقة، مسح الجبين، عضّ الشفة)، مع إيقاع فريمات أسرع بمقدار `1.5x`.
-  3. **الدرجة 3 — الانهيار (`Breakdown`):** تسلسل أنيميشن فريد مدته `2.5–4.5 ثوانٍ` يكسر أحد عناصر التصميم الثابتة (سقوط النظارة، انفلات الشعر المستعار، ارتطام الوجه بالمكتب، أو تمزّق غرض يرمز لغروره).
-- احرص على وضع **اهتزاز كاميرا خفيف (`4–6px` لمدة `0.2s`)** ومض لحظي (`White/Red Impact Flash` لـ `2` فريم) في ذروة الانتقال من الدرجة 2 إلى الدرجة 3.
-- اترك الشخصية بعد الانهيار في **حالة «ما بعد الحطام» (`Defeated Idle`)** لا تعود فيها أبداً لوقفتها المتكبرة القديمة.
+### 5. In production
+In Godot/Aseprite, 4 focused sets per main suspect are enough for an indie project: `pose_smug` (4 frames), `pose_sweat` (4 frames), `anim_breakdown` (8 to 12 frames with uneven `Hold Frames` for more shock), and `pose_ruined` (two frames of heavy breathing). An explicit `[breakdown]` tag in the script plays the animation and mutes the music for one second before the sound of the fall.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** طوال الاستجواب تتبدل صورة المتهم بين بورتريه «مبتسم» وبورتريه «عابس» بنفس وضعية الكتفين واليدين؛ وعندما يعترف في النهاية تظهر نفس الصورة العابسة مع نص طويل يشرح خطته بهدوء.
-- **حيّ ✅ (ذائقة بشرية):** جراح متكبر يقف ويداه في جيبي معطفه الأبيض المشدود؛ عند الدليل الأول يسحب يده ليمسح نظارته بتوتر؛ وعند الدليل القاتل تقفز نظارته عن أنفه، تتجعد ياقته، ويضرب الطاولة بقبضتيه وهو يلهث قبل أن يترهل رأسه فوق كتفيه في وضعية مهزومة لا تزول.
+### 6. Limits
+In a bleak, realistic noir (*Lacuna*, *Pentiment*), a cartoon collapse breaks the tone. There, use a cigarette put out with trembling fingers, a head lowered for a long time, or shoulders dropping in silence. Keep the three physical stages.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تُعدّ **Ace Attorney** المعيار الذهبي لهذا التصعيد؛ فوضعيات المشتبهين تنتقل من الثقة المبالغ فيها والسيطرة الكاملة إلى التعرّق والذعر ثم الانهيار الكارثي الذي يليق بمسرح المحكمة. وتقول كوميكو سويكاني في [مقابلة Turnabout Interview 1](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) إن البطل كان أصعب الشخصيات تصميماً لأنه «الأكثر حياداً»، ومنافسه أسهلها.
-- والسبب في رسوخ هذه اللحظات لعقود هو أن كل انهيار «مفصّل على مقاس الشخصية» (سقوط باروكة، انقطاع خيط غرور، أو صرخة تفضح شخصيتها الحقيقية) لا حركة صدمة واحدة تُعاد لكل الجناة. وتحكي [مقابلة سويكاني](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) أنها رسمت الشخصيات بلا أوامر محددة من المخرج، فصبّت فيها أفكارها.
+### 7. Taste test
+> **Ask:** Does the culprit have a physical breaking moment drawn for them alone, one that breaks the visual symbol they showed off at the start of the case?
+>
+> **Reject if:** the confrontation ends in the same sitting or standing pose it began in, with no irreversible visual change.
 
-### 5. تطبيقها في الإنتاج
-لا تُغرق الرسام بمئات الفريمات؛ يكفيك في مشروع إندي بـ Godot/Aseprite **4 مجموعات رسوم مركزة لكل متهم رئيسي**: `pose_smug` (4 فريمات)، `pose_sweat` (4 فريمات)، `anim_breakdown` (8–12 فريماً بتوقيت متفاوت `Hold Frames` لزيادة الصدمة)، و`pose_ruined` (فريمان للتنفس الثقيل). اربط التحويل بإشارة حوارية صريحة (`[breakdown]`) داخل نص السيناريو تُشغّل الأنيميشن وتكتم الموسيقى لثانية واحدة قبل صوت السقوط.
+## 07. Give the coldest motive to the warmest face
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت لعبتك نوار كئيب واقعي (مثل *Lacuna* أو *Pentiment*)، فإن الانهيار الكرتوني الصارخ المبالغ فيه سيكسر وقار الجو فوراً. في النوار الهادئ، «الانهيار الحركي» يعني إطفاء سيجارة بأصابع مرتعشة، إطراق الرأس الطويل، أو سقوط الكتفين بصمت ثقيل — المهم هو **التحول الجسدي الملموس في ثلاث مراحل**، لا الصراخ الهستيري.
+**Use when:** you are casting culprits and want to avoid the ready-made villain face.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يملك الجاني لحظة تحطم جسدي مرسومة خصيصاً له تكسر الرمز البصري الذي كان يتفاخر به في بداية القضية؟
-> **شرط الرفض:** إذا انتهت مواجهة الجاني بنفس وضعية الجلوس أو الوقوف التي بدأ بها دون تحول بصري لا رجعة فيه، فالمواجهة ميتة وبلا ذروة.
+### 1. Human core
+An experienced player spots lazy casting within thirty seconds. If the scarred man with the evil laugh did it, there was never a surprise. Real cruelty usually dresses in good manners: the friendly old lady, the polite doctor, the shy clerk who lines up the teacups.
 
----
+### 2. In practice
+- **Swap the coats.** Take the coldest motive in the case and give it to the character with the warmest look or the most reassuring job (an elderly servant, a nanny, a family doctor, a gentle priest). Give the frightening look to an innocent suspect hiding something petty or humane.
+- Plant **two small cracks only** in the innocent look, ones that become loud after the reveal: a smile that does not reach the eyes in an archive photo, or a hand that holds a kitchen knife with too much anatomical skill.
+- Do not flip for shock alone. The character's surroundings and position must justify the motive through physical evidence the player can work out before the accusation.
+- Test the lineup on 3 strangers before production. Show only the portraits and ask who the killer is. If more than one gets it at first glance, redesign the look.
 
-## 07. التناقض المقصود بين المظهر البريء والدافع الوحشي (Visual-Moral Dissonance Subverting Stereotype Casting)
+### 3. Dead vs alive
+- **Dead:** a poisoning in an old mansion. There is a harsh, bulging-eyed gardener who hates the family, and a shy cousin in glasses. The gardener did it.
+- **Alive:** the fierce suspect with grease on his hands was secretly trying to save the mansion's sick dog. The smiling aunt in quiet lace swapped the medicine to inherit the deed, and her hand does not shake while she pours the detective's tea.
 
-### 1. الجوهر البشري
-اللاعب المتمرس في ألعاب التحقيق يفضح الكسالى خلال ثلاثين ثانية: إذا كان في الغرفة رجل ذو ندبة ومعطف أسود وضحكة شريرة، فلن يصدّق أحد أنه بريء إلا إن كانت اللعبة ساذجة؛ وإذا كان هو القاتل فعلاً، ماتت المفاجأة قبل أن تبدأ. المتعة النفسية الحقيقية في النوار هي **تعرية المظهر المألوف**: أن يكون القاتل بدم بارد هو السيدة العجوز الودودة، أو الطبيب المهذّب، أو الموظف الخجول الذي يرتّب أكواب الشاي، لأن الشر الواقعي يتنكر في ثياب اللياقة لا في قناع وحش.
+### 4. In real games
+- *The Case of the Golden Idol* plays with dignity, rank, and surface kindness. A polite scholar or a meek servant can look like a victim or minor witness in one scene, and later scenes show them coldly planning murders across years. The developer says in [Game Developer's interview](https://www.gamedeveloper.com/design/case-of-the-golden-idol) that suspects were distributed so most cannot be ruled out at once, since most look suspicious in some way.
+- In *Overboard!*, Veronica uses the elegance and feigned innocence of a 1930s lady to cover up pushing her husband off the ship. The Jon Ingold interview in [Game Developer](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) lists among her tools blackmail, lying, seduction, friendship, and pinning suspicion on others.
 
-### 2. التنفيذ العملي
-- عند توزيع طاقم القضية، طبّق قاعدة **«تبديل المعطف»**: خذ الدافع الأكثر قسوة وبرودة في القضية وأسنده إلى الشخصية صاحبة أدفأ مظهر أو أكثر مهنة «مطمئنة» (خادم مسنّ، مربية، طبيب عائلة، أو قسّ لطيف)، ثم أعطِ المظهر المخيف لمشتبه بريء يخفي هماً تافهاً أو إنسانياً.
-- ازرع **شرخين صغيرين فقط** داخل المظهر البريء يصبحان صارخين بعد كشف الجريمة (مثلاً: ابتسامة لا تصل للعينين في صورة الأرشيف، أو يد تمسك سكين المطبخ بمهارة تشريحية باردة أكثر من اللازم).
-- لا تجعل الانقلاب عشوائياً («مفاجأة لمجرد الصدمة»): يجب أن تبرر بيئة الشخصية ومكانتها الدافع القاسي بأدلة مادية ملموسة يمكن للاعب استنباطها قبل الإدانة.
-- اختبر قائمة المشتبهين مع 3 أشخاص غرباء قبل الإنتاج: اعرض البورتريهات فقط واسألهم «من القاتل؟» — إذا أصاب أكثر من واحد منهم من أول نظرة، أعد تصميم المظهر.
+### 5. In production
+Add two adjacent columns to `cast_matrix.csv`: `First_Impression_Archetype` ("loving grandmother", "strict officer") and `True_Moral_Core` ("murderous opportunist", "kind-hearted coward"). Block any main culprit whose columns match. For the cheapest reveal, have the artist draw two versions of the eyes only (`warm_mask` and `cold_truth`) and swap them.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** في قضية تسميم بقصر قديم، يوجد بستاني ذو عين جاحظة وملامح قاسية يكره العائلة، وابن عم خجول بنظارة؛ وفي النهاية يتضح أن البستاني هو القاتل لأنه «كان يبدو شريراً منذ المشهد الأول».
-- **حيّ ✅ (ذائقة بشرية):** المشتبه ذو الملامح الشرسة واليد الملطخة بالشحم كان يحاول سراً إنقاذ كلب القصر المريض، بينما العمة المبتسمة بثياب الدانتيل الهادئة هي من بدّلت الدواء ببرود حسابي لترث الصك العقاري دون أن ترتجف يدها وهي تصبّ الشاي للمحقق.
+### 6. Limits
+If the innocent-looking one did it in every case, you have an inverted cliché that exposes the culprit as fast as the scar did. Vary it. Sometimes make it the openly arrogant one, with a motive quite different from what the player assumed.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **The Case of the Golden Idol**، تتلاعب الشخصيات بمظاهر الوقار والأرستقراطية والطيبة السطحية؛ إذ قد يبدو عالم مهذّب أو خادم منكسر كضحية أو شاهد هامشي في مشهد ما، ثم تكشف المشاهد اللاحقة تخطيطه البارد لجرائم قتل متسلسلة عبر سنوات. ويذكر المطور في [مقابلة Game Developer عن Golden Idol](https://www.gamedeveloper.com/design/case-of-the-golden-idol) أنهم وزّعوا المشتبهين بحيث لا يُستبعد معظمهم فوراً، فأغلبهم مريب بوجه ما.
-- وفي **Overboard!**، تستغل البطلة فيرونيكا أناقتها وبراءتها المصطنعة كسيدة من الثلاثينيات لتغطية دفعها زوجها من فوق ظهر السفينة. وتذكر المقابلة مع جون إنغولد في [Game Developer عن Overboard!](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) من وسائلها: الابتزاز والكذب والإغواء والصداقة وإلصاق الشبهة بغيرها.
+### 7. Taste test
+> **Ask:** If a smart player saw the culprit's picture alone with no text, would they suspect it at once from evil features, or be shocked later by the gap between the gentle look and the brutal evidence?
+>
+> **Reject if:** an outside tester can pick the killer from the portraits alone at a rate better than chance.
 
-### 5. تطبيقها في الإنتاج
-أضف في جدول تصميم الشخصيات (`cast_matrix.csv`) عمودين متجاورين: `First_Impression_Archetype` (مثلاً: «جدة حنون»، «ضابط صارم») و`True_Moral_Core` (مثلاً: «انتهازية قاتلة»، «جبان طيب القلب»). امنع تطابق العمودين لأي جاني رئيسي، واطلب من الفنان رسم نسختين من العينين فقط (`warm_mask` و`cold_truth`) تُبدَّلان لحظة كشف التناقض بأقل تكلفة رسم.
+## 08. Show the job in clothes, props and posture
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحول «البريء هو القاتل دائماً» إلى قاعدة ميكانيكية متكررة في كل قضية، يصبح كليشيهاً مقلوباً يفضح الجاني بنفس سرعة كليشيه «الشرير ذي الندبة»! القوة الحقيقية في التنويع غير المتوقع: مرة يكون البريء، ومرة يكون المتغطرس الصريح بدافع مختلف تماماً عما ظنه اللاعب.
+**Use when:** you are designing a large cast that the player identifies by looking.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو رأى لاعب ذكي صورة الجاني وحدها دون نص، هل سيشكّ فيه فوراً بناءً على ملامحه الشريرة أم سيصدمه لاحقاً تباين مظهره الوديع مع وحشية دليله؟
-> **شرط الرفض:** إذا استطاع مختبر غريب تحديد القاتل من البورتريهات وحدها بنسبة تتجاوز الصدفة، فالشخصية مصبوبة في قالب جاهز ويجب كسر مظهرها فوراً.
+### 1. Human core
+A label reading "Ahmed, ship's doctor" takes away the observation the player came for. Clothes, pockets, and forearms are the first document in the file. When a leather apron, a chisel belt, and a usual spot by the workshop add up to "carpenter's mate," the player's own eye did it.
 
----
+### 2. In practice
+- Build a `Visual Lexicon` with 3 layers for each trade or class:
+  1. **Main uniform marker:** the number of buttons or shoulder stripes (first officer vs third officer), the type of hat, or a work apron.
+  2. **Carried or hung tool (`Silhouette Prop`):** a leather medical bag, a bosun's whistle, a heavy key ring, a distinctive pipe.
+  3. **What the job did to the body:** permanent ink on the fingers (clerk or printer), small burns on the wrist (smith or cook), a regional tattoo, a particular stoop.
+- Follow the `Rule of Three`. Never rest an identity on one subtle sign. Make it deducible where 2 to 3 consistent signs cross (uniform, tool, and location or accent).
+- Delete floating name tags. Leave an identity slot in the notebook for the player to fill in.
 
-## 08. تشفير الهوية والمهنة في الزي والوضعية دون بطاقات تعريف (Diegetic Identity Coding via Uniform, Props & Posture)
+### 3. Dead vs alive
+- **Dead:** a cast of 12 in the same suit recolored. To tell the engineer from the cook, you click each one and read a UI label.
+- **Alive:** no labels. The player notices a young man beside a hammock numbered `42`, with a particular tribal tattoo on his forearm and striped shoes worn only by a sailor of one nationality in the crew list. They match the three clues and write the name.
 
-### 1. الجوهر البشري
-وضع شريط اسم ومهنة فوق رأس كل شخصية (`"أحمد — طبيب السفينة"`) يسرق من اللاعب متعة الملاحظة التي جاء من أجلها. في ألعاب الاستنتاج الصافي، جسد الشخصية وثيابها وما تحمله في جيبها أو على ساعدها هو الوثيقة الأولى في ملف التحقيق. عندما يكتشف اللاعب بنفسه أن هذا الرجل هو «مساعد النجّار» فقط من مئزره الجلدي وحزام الإزميل ومكانه المعتاد بجانب الورشة دون أن يخبره النص، يقفز الأدرينالين الذهني لأن عينه هي من حلّت اللغز.
+### 4. In real games
+- *Return of the Obra Dinn* has 60 people aboard and no name tags. The player identifies them from uniform cuts, stripes, forearm tattoos, shoes, and carried tools. Emily Short notes in [her analysis](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) that you come to understand the crew as a group: who lived on the ship, how they were connected, and what their duties were.
+- To keep details readable in a `1-bit` style, clothes and faces rely on high contrast and clear areas. Lucas Pope explains on the [PlayStation blog](https://blog.playstation.com/archive/2019/10/17/lucas-pope-on-return-of-the-obra-dinns-art-style) that he put legibility above everything else, with drawn outlines and calculated dithering.
+- *The Case of the Golden Idol* codes identity and allegiance in embroidered emblems, rings, hats, and the contents of dead people's pockets, without direct explanation.
 
-### 2. التنفيذ العملي
-- أنشئ **«قاموس إشارات بصرية» (`Visual Lexicon`)** من 3 طبقات لكل فئة مهنية أو طبقية:
-  1. **شارة الزي الكبرى:** عدد الأزرار أو الأشرطة على الكتف (ضابط أول vs ضابط ثالث)، نوع القبعة، أو مئزر العمل.
-  2. **الأداة المحمولة أو المعلّقة (`Silhouette Prop`):** حقيبة جلدية طبية، صافرة بحرية، سلسلة مفاتيح ثقيلة، أو غليون مميز.
-  3. **أثر المهنة على الجسد والوضعية:** حبر دائم على الأصابع (كاتب/طبّاع)، حروق صغيرة على المعصم (حداد/طباخ)، وشم إقليمي، أو انحناءة ظهر مميزة.
-- التزم بقاعدة **«التثليث العادل» (`Rule of Three`)**: لا تعتمد على إشارة بصرية دقيقة واحدة قد يفوتها اللاعب؛ اجعل الهوية قابلة للاستنتاج من تقاطع 2 إلى 3 إشارات متناسقة (الزي + الأداة + السياق المكاني أو اللهجة).
-- احذف بطاقات الأسماء العائمة فوق الشخصيات، واترك للاعب خانة «استنتاج الهوية» داخل دفتره ليمتلئ الاسم بيده لا بيد المحرك.
+### 5. In production
+Before modeling in Blender or drawing pixels, build a `DiegeticCluesTable` that ties each `CharacterID` to 3 required fields (`uniform_marker`, `hand_or_belt_prop`, `body_tell`). Check that each one is clear at the default camera distance (`>= 12px` on a 1080p screen). Use the `Material/Palette` to bring out stripes and tools, with `No Detective Glow`.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** طاقم من 12 شخصية يرتدون جميعاً نفس البدلة المكررة بألوان مختلفة، والطريقة الوحيدة لمعرفة من هو المهندس ومن هو الطباخ هي النقر على كل واحد لتظهر لافتة UI تكتب اسمه ووظيفته.
-- **حيّ ✅ (ذائقة بشرية):** لا توجد لافتة واحدة في المشهد؛ لكن اللاعب يلاحظ شاباً يقف قرب أرجوحة نوم تحمل الرقم `42`، وعلى ساعده وشم قبلي محدد، ويرتدي حذاءً مقلّماً ينفرد به بحّار من جنسية معينة ذُكر في سجل الطاقم، فيطابق الأدلة الثلاثة ويكتب اسمه بنفسه بنشوة كاملة.
+### 6. Limits
+Coding turns into `Pixel Hunting` when the mark is under 6 pixels, sunk in black shadow, or needs specialist history the game never explains, such as 18th-century British naval ranks with no rank guide in the ship's book.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تُعدّ **Return of the Obra Dinn** المدرسة العليا في هذا الفن؛ إذ يضم الطاقم 60 شخصاً بلا أي شريط أسماء، ويستنتج اللاعب هوياتهم من قصّات الزي الرسمي والأشرطة ووشم الساعد والحذاء والأدوات المحمولة، فيصير عمل اللاعب الاستقصائي هو السرد نفسه. وتلاحظ إيميلي شورت في [تحليلها لـ Obra Dinn](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) أنك تفهم الطاقم مجموعةً: من عاشوا على السفينة وكيف ارتبطوا وما كانت واجباتهم.
-- ولضمان أن تكون هذه التفاصيل قابلة للقراءة رغم أسلوب البكسل أحادي اللون (`1-bit`)، يعتمد الزيّ والملامح على تباين عالٍ ومساحات واضحة بدل التشويش البصري؛ وقد شرح بوب في [مدونة PlayStation عن أسلوب Obra Dinn](https://blog.playstation.com/archive/2019/10/17/lucas-pope-on-return-of-the-obra-dinns-art-style) أنه قدّم الوضوح القرائي على كل شيء، بحدود مرسومة وتنقيط محسوب.
-- وبالمثل، تعتمد **The Case of the Golden Idol** على الشعارات المطرّزة والخواتم والقبعات والأدوات داخل جيوب الموتى لتشفير الهويات والانتماءات دون شروح مباشرة.
+### 7. Taste test
+> **Ask:** With all names and labels hidden, can an attentive player work out the job or rank of 80% of the cast from clothes, belongings, and posture alone?
+>
+> **Reject if:** the characters look like generic civilian dolls and you have to explain each job in their first line.
 
-### 5. تطبيقها في الإنتاج
-قبل النمذجة في Blender أو الرسم بالبكسل، ابنِ جدول `DiegeticCluesTable` يربط كل `CharacterID` بـ 3 حقول إلزامية (`uniform_marker`, `hand_or_belt_prop`, `body_tell`) وتأكد من ظهور هذه العناصر بوضوح على مسافة الكاميرا الافتراضية (`>= 12px` على شاشة 1080p). استخدم الـ `Material/Palette` لتأكيد الأشرطة والأدوات دون إضافة توهج سحري (`No Detective Glow`).
+## 09. Age the cast across the years
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التشفير البصري يفشل ويتحول إلى «تصيّد بكسلات» (`Pixel Hunting`) إذا كانت العلامة المميزة أصغر من 6 بكسلات أو غارقة في ظل أسود أو تتطلب معرفة تاريخية نخبوية غير مشروحة في وثيقة داخل اللعبة (مثل رتب بحرية بريطانية من القرن الـ18 دون دليل رتب داخل دفتر السفينة).
+**Use when:** your story spans years and decisions should show on people's faces.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أخفينا جميع الأسماء واللافتات النصية، هل يستطيع لاعب منتبه استنتاج مهنة أو رتبة 80% من الطاقم من ثيابهم وأغراضهم ووضعياتهم وحدها؟
-> **شرط الرفض:** إذا بدت الشخصيات كـ «دمى مدنية عامة» لا تدل هيئتها على عملها، واضطررت لشرح وظيفة كل شخص في أول جملة حوارية له، فالتصميم البصري ميت.
+### 1. Human core
+The sad part of a detective story is often the time that keeps passing after the verdict. The player meets a curious child in act one, returns seven years later and then eighteen years after that, and finds a scarred young man, a pale widow, or a bent old man living with a judgment the player made.
 
----
+### 2. In practice
+- Set **3 distinct points in time** (for example year 0, year +7, year +20) and redesign every returning character's portrait and stance along **4 axes**:
+  1. **Biological time:** receding or gray hair, lines at the eyes and mouth, heavier shoulders, added height for children.
+  2. **Changed standing:** the apprentice boy now wears the master craftsman's clothes, or the rich wife wears rough mourning after her husband's execution.
+  3. **Mark of the player's decision (`Consequence Scar`):** a scar, a closed eye, a keepsake from the person who was killed, or a default expression that went from open innocence to closed hardness.
+  4. **Continuity of memory:** one fixed visual mark across the decades (a mole, a small pendant, an unusual nose, the color of a shawl) so the player recognizes that child at a glance.
 
-## 09. تطور الشخصية عبر ربع قرن من الشيب والندوب وتبدل المكانة (Multi-Decade Character Aging & Arc Persistence)
+### 3. Dead vs alive
+- **Dead:** a black screen says "Twenty years later." The same characters stand there with the same portraits and clothes, and one says, "We've grown so old, my friend."
+- **Alive:** the girl with two braids who stole bread and laughed in act one returns 18 years later. The face is hers. The eyes are sunken, the widow's dress is faded, and a small boy holds her skirt. He carries the name of her father, whom you wrongly sent to the guillotine.
 
-### 1. الجوهر البشري
-أعظم مأساة إنسانية في ألعاب التحقيق ليست الجريمة نفسها، بل الزمن الذي لا يتوقف بعد صدور الحكم. حين يقابل اللاعب طفلاً فضولياً في الفصل الأول، ثم يعود إلى القرية بعد سبع سنوات وبعد ثماني عشرة سنة ليرى ذلك الطفل قد صار شاباً يحمل ندبة أو أرملة شاحبة أو شيخاً محني الظهر يحمل آثار حكم اللاعب القديم، يتحول عالم اللعبة من «خريطة ألغاز» إلى حياة حقيقية تسكنها أرواح لها عمر ومصير.
+### 4. In real games
+- *Pentiment* runs across 25 years in the Bavarian town of Tassing. The children of the first act grow up, marry, and age, and their fates, trades, and feelings are shaped by whom Andreas accused. [Game Developer's article on small storytelling in Pentiment](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment) gives the example of a child you choose a tale to tell, and your choice later affects how they see storytelling.
+- In the same [Game Developer](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment) article, Hannah Kennedy argues that chasing a feeling of grand scale can hurt a story, because life is built from small moments of familiarity and the ordinary.
 
-### 2. التنفيذ العملي
-- حدّد **3 نقاط زمنية مميزة** (مثلاً: السنة 0، السنة +7، السنة +20) وأعد تصميم بورتريه ووقفة كل شخصية عائدة عبر **4 محاور تطور واضحة**:
-  1. **الزمن البيولوجي:** انحسار الشعر أو الشيب، تجاعيد زوايا العينين والفم، ثقل الكتفين أو زيادة الطول للأطفال.
-  2. **تبدّل المكانة الاجتماعية:** انتقال الصبي المتدرب إلى لباس المعلم الحرفي، أو تحول الزوجة الثرية إلى ثوب حداد خشن بعد إعدام زوجها.
-  3. **أثر قرار اللاعب (`Consequence Scar`):** ندبة جسدية، إغلاق عين، حمل تذكار شخصي من المقتول، أو تبدّل التعبير الافتراضي من براءة مفتوحة إلى قسوة مغلقة.
-  4. **استمرارية الذاكرة:** احتفظ بعلامة بصرية واحدة ثابتة عبر العقود (شامة، قلادة صغيرة، شكل أنف فريد، أو لون شال) كي تتعرف عليها عين اللاعب بلمحة مؤثرة وتقول: «يا إلهي، هذا ذلك الطفل!».
+### 5. In production
+Do not redraw the whole cast for each era. Build `Modular Aging Layers`: keep the base head for adults and add 3 layers on top (gray hair and wrinkles, a change of clothes or rank, a new default expression). Save full redraws for the 4 to 6 children who grow into adults, where a limited indie budget buys the strongest effect.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تقفز القصة عشرين سنة للأمام بشاشة سوداء تكتب «بعد عشرين عاماً»، فتجد نفس الشخصيات بنفس البورتريهات والثياب بالضبط وكأنهم تماثيل شمع لا تشيخ، ويكتفي النص بالقول «لقد كبرنا كثيراً يا صديقي».
-- **حيّ ✅ (ذائقة بشرية):** الفتاة الصغيرة التي كانت تسرق الخبز وتضحك بضفيرتين في الفصل الأول تظهر بعد 18 عاماً بملامح وجهها ذاتها لكن بعينين غائرتين، ثوب أرملة باهت، وبصبي صغير يمسك تنورتها ويحمل اسم والدها الذي أرسلته أنت خطأً للمقصلة.
+### 6. Limits
+If the redesign erases the visual anchor, the tragedy is lost to "Who is this?" Time jumps are also pointless as decoration, with no tie to earlier player decisions.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تُجسّد **Pentiment** هذه الذائقة بأبلغ صورة في تاريخ ألعاب التحقيق؛ إذ يمتد السرد عبر 25 عاماً داخل بلدة «تاسينغ» البافارية، حيث يرى اللاعب أطفال الفصل الأول وهم يكبرون، يتزوجون، يشيخون، وتتشكل أقدارهم ومهنهم ومشاعرهم بناءً على من اتهمه المحقق أندرياس في الجرائم السابقة. ويضرب [تقرير Game Developer عن القيمة السردية الصغيرة في Pentiment](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment) مثالاً بطفل تختار أي حكاية تقصّها عليه، فيؤثر اختيارك لاحقاً في نظرته إلى الحكي.
-- وفي المقال نفسه في [Game Developer](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment) ترى هانا كينيدي أن الانشغال بإحساس «النطاق العظيم» قد يضرّ بالقصة، لأن الحياة تُبنى من لحظات الألفة والعادية الصغيرة.
+### 7. Taste test
+> **Ask:** When the player meets someone after a time jump, do they feel both "I know you" and "what did the years and my decisions do to you?" before reading the first line?
+>
+> **Reject if:** the same picture is used before and after many years, or the character changed so much that recognition needs a blunt text reminder.
 
-### 5. تطبيقها في الإنتاج
-لا تُعد رسم الطاقم كله من الصفر في كل حقبة؛ صمّم في نظام الرسوم بنية **«طبقات التعمير» (`Modular Aging Layers`)**: احتفظ بطبقة الرأس الأساسية للشخصيات البالغة مع 3 طبقات فوقية (طبقة شيب وتجاعيد + طبقة تبديل زي/رتبة + طبقة تعبير افتراضي جديد)، وخصّص إعادة الرسم الكاملة فقط لـ 4–6 أطفال ينتقلون إلى سن الشباب والرشد ليكون تأثيرهم الصادم في أعلى قيمة مقابل ميزانية إندي محدودة.
+## 10. Give the detective a partner who can disapprove
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أعدت تصميم الشخصيات بعد قفزة زمنية لدرجة تمحو «مرساة التعرّف البصري»، سيعجز اللاعب عن ربط الشاب بالطفل الذي عرفه ويضيع الأثر التراجيدي في حيرة «من هذا؟». كما لا معنى للقفزات الزمنية إذا كانت مجرد تجميل بصري بلا أي ارتباط بقرارات اللاعب السابقة.
+**Use when:** you are designing the permanent partner or assistant at the detective's side.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عندما يلتقي اللاعب بشخصية بعد قفزة زمنية، هل يشعر بوخزة إدراك فورية تجمع بين «تعرّفت عليه!» و«ماذا فعلت السنوات وقراراتي به؟» قبل أن يقرأ السطر الأول؟
-> **شرط الرفض:** إذا استُخدمت نفس صورة الشخصية قبل وبعد مرور سنوات طويلة، أو تغيّر شكلها لدرجة استحالة التعرّف دون تذكير نصي فجّ، فالإحساس بالزمن ميت.
+### 1. Human core
+A detective alone slides easily into numbness, absurdity, or narcissism, because nobody is there to judge them, laugh with them, or catch them. A grounded partner is the moral and tonal anchor: their silent look makes you ashamed, and their rare nod is worth more than points.
 
----
+### 2. In practice
+- Set a **sharp functional contrast**. If the lead is chaotic, impulsive, or depressed, make the partner organized, calm, and practical. Or reverse it: a dry, tense lead beside a spontaneous, humane partner.
+- Give the partner **real room to object**. Sometimes they refuse to go along with something low or obsessive, with a short reaction that stings: writing a note in silence, taking off their glasses to wipe them, or one dry line, "You are wasting the case's time."
+- Do not make them a talking hint encyclopedia. They ask the **missing human or practical question** ("Did you ask yourself why the mother lied for someone she hates?") and never solve the puzzle for the player.
+- Design **3 small warm moments unrelated to the case** to earn loyalty: a shared cigarette on the balcony, a quick chat about a car or a favorite meal, a quiet defense of the lead in front of an arrogant boss.
 
-## 10. شريك التحقيق الموزون كمرآة أخلاقية لجنون البطل (The Grounded Partner as Moral & Tonal Anchor)
+### 3. Dead vs alive
+- **Dead:** a police assistant with no opinions trails the detective, says "Great work, Detective!" after each click, and whispers the full solution if the player pauses for 10 seconds.
+- **Alive:** a calm officer, hands behind his back, watches the lead shout an insane theory. He raises one eyebrow and writes a line in his blue notebook. Later, when another cop insults the lead, he defends him in a level voice, and the player hopes never to let this man down.
 
-### 1. الجوهر البشري
-المحقق وحده في الظلام يسهل أن ينزلق نحو التبلّد أو العبثية أو النرجسية الثقيلة؛ لأنه لا توجد عين بشرية قريبة تحاسبه أو تضحك معه أو تلتقطه حين يسقط. الشريك الموزون — سواء كان ضابطاً منضبطاً هادئاً أو مساعدة عفوية دافئة — يعمل كـ **بوصلة نغمية وأخلاقية (`Tonal & Moral Anchor`)**: نظرته الصامتة حين يتصرف المحقق بحماقة تجعل اللاعب يشعر بالخجل الحقيقي، وإيماءة احترامه النادرة تمنح اللاعب أعظم جائزة عاطفية في اللعبة كلها.
+### 4. In real games
+- In *Disco Elysium*, Lieutenant Kim Kitsuragi is the moral and professional anchor for Harry's madness, and his solid sympathy keeps the game from sinking into nihilism. Helen Hindpere's interviewer in the [Platypus Review](https://platypus1917.org/2025/02/01/forward-looking-return-an-interview-with-disco-elysium-writer-helen-hindpere/) describes him as the game's liberal conscience, with a dry pragmatism.
+- In *Ace Attorney*, Maya Fey's cheerful voice balances the dryness of the trials and gives the player someone to protect. Creator Shu Takumi recalls in [an interview on Nintendo Everything](https://nintendoeverything.com/ace-attorney-creator-on-initial-prototype-and-nearly-suspending-development-maya-and-mias-origins-more/) that he suddenly saw a thread connecting the pasts of Phoenix, Maya, and Edgeworth.
 
-### 2. التنفيذ العملي
-- اصنع **تبايناً وظيفياً حاداً** بين البطل والشريك: إذا كان البطل فوضوياً/مندفعاً/مكتئباً، فليكن الشريك منظّماً/هادئاً/عملياً (أو العكس: بطل جاف ومتوتر بجانب شريكة عفوية إنسانية تكسر جليد القضايا).
-- امنح الشريك **مساحة اعتراض حقيقية**: يجب أن يرفض أحياناً مسايرة اللاعب في سلوك دنيء أو مهووس، برد فعل مقتضب ومؤلم (تدوين ملاحظة بصمت، خلع نظارته ومسحها، أو جملة واحدة جافة: «أنت تضيع وقت القضية»).
-- تجنّب جعل الشريك «موسوعة تلميحات ناطقة»؛ دوره أن يطرح **السؤال الإنساني أو العملي الناقص** («هل سألتَ نفسك لماذا كذبت الأم لحماية شخص تكرهه؟») لا أن يحل اللغز نيابة عن اللاعب.
-- صمّم **3 لحظات دفء صغيرة غير متعلقة بالتحقيق** (مشاركة سيجارة على الشرفة، حديث سريع عن سيارة أو وجبة مفضلة، أو دفاع صامت عن البطل أمام رئيس متغطرس) ليبني اللاعب ولاءً حقيقياً له.
+### 5. In production
+Add one hidden counter for the partner to the dialogue system (`partner_trust`, from `-10` to `+10`) that picks up small moral acts: listening, honesty, not mocking victims. Never show it as a friendship bar. Express it through **two subtle signs only**: the tone of the morning greeting, and whether the partner volunteers a helpful observation or stays cold and formal during an interrogation.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مساعد شرطة بلا رأي شخصي يمشي خلف المحقق كالظل، يردد «عمل رائع أيها المحقق!» بعد كل نقرة، وحين يتوقف اللاعب 10 ثوانٍ يهمس فوراً بالحل الكامل للغز.
-- **حيّ ✅ (ذائقة بشرية):** ضابط هادئ يضع يديه خلف ظهره ويراقب بطل اللعبة وهو يصرخ بنظرية مجنونة؛ لا يوبّخه بخطبة أخلاقية طويلة، بل يكتفي برفع حاجب واحد وتدوين سطر في دفتره الأزرق، ثم يدافع بهدوء فولاذي عن كرامة البطل حين يهينه شرطي آخر، مما يجعل اللاعب يتمنى ألا يخذل هذا الرجل أبداً.
+### 6. Limits
+A partner who lectures every two minutes, always needs rescuing, or solves the puzzles first chokes the player's independence. They hold the lamp. The player sees the truth.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Disco Elysium**، يشكّل الملازم «كيم كيتسوراغي» المرساة الأخلاقية والمهنية لجنون «هاري»؛ ووجود شريك صلب ومتعاطف يضاعف حدة التناقض الإنساني ويحمي التجربة من الغرق في العدمية المجردة. ويصفه محاور هيلين هينبير في [مقابلتها مع Platypus Review](https://platypus1917.org/2025/02/01/forward-looking-return-an-interview-with-disco-elysium-writer-helen-hindpere/) بأنه ضمير اللعبة الليبرالي ببراغماتيته الجافة.
-- وفي **Ace Attorney**، تعمل «مايا فاي» صوتاً عاطفياً مرحاً يوازن جفاف المحاكمات ويمنح اللاعب طاقة حوارية دافئة وشخصاً يريد حمايته. ويروي المبتكر شو تاكومي في [حواره على Nintendo Everything](https://nintendoeverything.com/ace-attorney-creator-on-initial-prototype-and-nearly-suspending-development-maya-and-mias-origins-more/) أنه رأى فجأة خيطاً يربط ماضي فينيكس ومايا وإيدجوورث.
+### 7. Taste test
+> **Ask:** Does the player stop for even one second to think "what will my partner say if I do this rotten thing?" out of respect, not fear of losing points?
+>
+> **Reject if:** the partner is a hint machine or an obedient companion who applauds every decision, with no personality and no red line.
 
-### 5. تطبيقها في الإنتاج
-أضف في نظام الحوار عدّاداً مخفياً واحداً للشريك (`partner_trust` من `-10` إلى `+10`) يلتقط الأفعال الأخلاقية الصغيرة (الإنصات، الصدق، عدم السخرية من الضحايا). لا تعرض هذا الرقم للاعب كشريط «نقاط صداقة» مبتذل؛ بل اعكسه في **إشارتين دقيقتين فقط**: نبرة تحية الصباح، وما إذا كان الشريك يتطوع بملاحظة ذكية داعمة أو يتخذ موقفاً رسمياً بارداً أثناء الاستجواب.
+## 11. Give each walk-on one human detail
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحول الشريك إلى «شرطي أخلاقي مزعج» يحاضر في اللاعب كل دقيقتين، أو إلى «مساعد غبي» يحتاج إنقاذاً دائماً، أو إلى «أذكى من اللاعب» يحل الألغاز قبله، فإنه يخنق استقلالية اللاعب. الشريك العظيم يمسك المصباح بجانبك، لكنه يترك لك وحدك شرف رؤية الحقيقة.
+**Use when:** you are writing people in the queue or witnesses who appear in a single scene.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يضطر اللاعب للتفكير لثانية واحدة «ماذا سيقول شريكي لو اخترت هذا الفعل الحقير؟» بدافع الاحترام العاطفي لا خوفاً من خسارة نقاط؟
-> **شرط الرفض:** إذا كان الشريك مجرد آلة تلميحات أو مرافق مطيع يصفّق لكل قرار يتخذه اللاعب دون شخصية أو خط أحمر، فالشريك ميت ويجب إعادة كتابته.
+### 1. Human core
+A noir world comes alive through the people who appear for thirty seconds and never return. A witness who dispenses a clue and turns into a statue is a prop. One with a small private worry that does nothing for the plot (a son waiting, a patched coat, a lost dog) breaks the routine and stays in memory.
 
+### 2. In practice
+- Give every one-scene character (`20–60` seconds on screen) **one concrete human detail** unrelated to today's crime: an expired train ticket kept in a pocket, an apology for the fish smell on their hands, naive pride in shoes bought for a daughter's party.
+- Apply a `2-Sentence Cap`. The first sentence does the character's job in the case or at the desk. The second opens a small crack into their private life.
+- Make the detail **collide with the player's routine**. You must refuse an immigrant whose permit is one day short, and she whispers, "My husband went through just before me. Please." The form becomes a moral problem.
+- Never give two witnesses in a row the same kind of worry. Alternate painful fragility, funny rudeness, silent dignity, and daily absurdity.
 
-## 11. الشاهد العابر ذو التفصيل الإنساني الواحد الذي لا يُنسى (One-Scene NPCs Anchored by a Singular Human Detail)
+### 3. Dead vs alive
+- **Dead:** a night guard says, "Hello, Detective. I saw a man in a black coat running east at ten o'clock. Good luck with your case!" Click again and he repeats it.
+- **Alive:** an old night guard wipes cold soup from a rusty thermos. "Black coat, ten o'clock, right when I nodded off for the first time in six years. Leave that part out of your report, or they'll fire me three months short of my pension."
 
-### 1. الجوهر البشري
-الفرق بين عالم نوار «حيّ» و«ديكور ميت» ليس في أبطال القصة بل في الشخصيات التي تظهر ثلاثين ثانية فقط وتختفي إلى الأبد. في الألعاب الرديئة، الشاهد العابر مجرد «آلة توزيع تلميحات» ينطق بجملة عن القاتل ثم يتحول إلى تمثال صامت. أما في الذائقة البشرية الحقيقية، فكل عابر في الطابور أو الممر يملك هماً صغيراً يخصه وحده لا يخدم الحبكة إطلاقاً — ابنٌ ينتظره، معطفٌ يستحي من رقعته، أو حكاية عن كلبه المفقود — وهذا التفصيل الصغير هو ما يخترق روتين العمل ويترك وخزة في ذاكرة اللاعب لسنوات.
+### 4. In real games
+- In *Papers, Please*, Lucas Pope lets travelers seen for half a minute leave a mark with one line, such as the wife who begs not to be separated from the husband who just crossed, or the girl who silently passes a note about the trafficker behind her. In [this first-playthrough stream](https://www.youtube.com/watch?v=R6ylcpU9W08&t=3180), the note leads the player to say the game has become much more than a yes-or-no simulator.
+- In *Disco Elysium*, talks with residents who hold no main-quest key give Revachol its emotional weight. Writer Justin Keenan explains in [Game Developer](https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-) that details with no apparent link to the story, like the past of the pawnshop owner Roy, make him feel like a person with weight in the world.
 
-### 2. التنفيذ العملي
-- امنح كل شخصية عابرة (تظهر في مشهد واحد مدته `20–60 ثانية`) **تفصيلاً إنسانياً واحداً ملموساً** لا علاقة له بجريمة اليوم: تذكرة قطار منتهية يحتفظ بها في جيبه، اعتذار عن رائحة السمك في يديه، أو فخر ساذج بحذاء اشتراه لعيد ابنته.
-- طبّق قاعدة **«الإيجاز القاتل» (`2-Sentence Cap`)**: لا تكتب للشاهد العابر مونولوجاً درامياً طويلاً؛ جملتان فقط كافيتان — الأولى تؤدي وظيفته في التحقيق أو المكتب، والثانية تكشف شقّاً صغيراً في حياته الخاصة.
-- اجعل التفصيل **يتصادم مع قسوة روتين اللاعب**: عندما تكون مضطراً لرفض دخول مهاجرة لأن تصريحها ناقص بيوم واحد، فتهمس «زوجي عبر قبلي مباشرة، أرجوك»، تتحول الورقة البيروقراطية إلى قنبلة أخلاقية.
-- لا تكرّر نفس نوع الهمّ بين شاهدَين متتاليين؛ نوّع بين الهشاشة المؤلمة، والوقاحة المضحكة، والكرامة الصامتة، والعبث اليومي.
+### 5. In production
+Add a required `human_anchor` field (18 words maximum) to every minor character in `npcs_minor.json`. Before a walk-on enters Godot, read their two lines. If the `human_anchor` is missing or only functional, or there is a stock greeting ("How can I help you today?"), reject the text. The fix takes two minutes.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حارس ليلي يظهر في مشهد واحد ويقول بنبرة آلية: «مرحباً أيها المحقق، رأيت رجلاً بمعطف أسود يركض شرقاً في الساعة العاشرة. بالتوفيق في قضيتك!» ثم يكرر الجملة ذاتها إذا ضغطت عليه مجدداً.
-- **حيّ ✅ (ذائقة بشرية):** حارس ليلي مسنّ يمسح حساءً بارداً من ترمس صدئ ويقول قبل أن يخبرك عن المعطف الأسود: «الساعة العاشرة... بالضبط حين غلبني النعاس للمرة الأولى منذ ست سنوات؛ لا تكتب ذلك في تقريرك وإلا فصلوني قبل التقاعد بثلاثة أشهر».
+### 6. Limits
+Stuff every walk-on with a weepy tragedy ("My whole family died, and today is my orphaned son's birthday") and you get `Melodrama Fatigue`. The player stops caring at all. Keep the detail modest, ordinary, even funny or selfish.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Papers, Please**، برع لوكاس بوب في جعل مسافري الطابور العابرين — الذين يظهر الواحد منهم نصف دقيقة فقط — يتركون أثراً إنسانياً لا يُمحى عبر جملة واحدة حارقة (مثل الزوجة التي تتوسل ألا تفصلها عن زوجها الذي عبر للتو، أو الفتاة التي تمرر ورقة استغاثة صامتة عن مهرب خلفها)، ويظهر أثر ورقة الاستغاثة على لاعب حقيقي في [هذا البث لتجربة أولى](https://www.youtube.com/watch?v=R6ylcpU9W08&t=3180)، حين يقول إن اللعبة صارت أكثر بكثير من محاكي «نعم أو لا».
-- وفي **Disco Elysium**، الحوارات «غير النفعية» مع سكان عابرين (لا يحملون مفاتيح مهمة رئيسية) هي تحديداً ما يمنح ريفاشول وزنها العاطفي. وشرح الكاتب جاستن كينان في [مقال Game Developer](https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-) أن تفاصيل بلا علاقة ظاهرة بالقصة، كماضي صاحب محل الرهن Roy، هي ما يجعله يبدو إنساناً ذا ثقل في العالم.
+### 7. Taste test
+> **Ask:** Half an hour after closing the game, can the player recall one personal worry or one line from a character who was neither killer nor main witness?
+>
+> **Reject if:** all your walk-ons are information dispensers that a notice board on the wall could replace.
 
-### 5. تطبيقها في الإنتاج
-أضف حقلاً إجبارياً باسم `human_anchor` (بحد أقصى 18 كلمة) في جدول جميع الشخصيات الثانوية (`npcs_minor.json`). قبل إدخال أي شاهد عابر لمحرك Godot، راجع السطرين الخاصين به: إذا خلا من `human_anchor` غير نفعي، أو احتوى على جملة ترحيبية مكررة («كيف يمكنني مساعدتك اليوم؟»)، يُرفض النص ويُعاد تحريره خلال دقيقتين.
+## 12. Draw a corrupt elite as ugly
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا حشوت كل شاهد عابر بمأساة بكائية ثقيلة ومتصنّعة («ماتت عائلتي كلها واليوم عيد ميلاد ابني اليتيم»)، يصاب اللاعب بـ «إرهاق الابتزاز العاطفي» (`Melodrama Fatigue`) ويتوقف عن التعاطف تماماً. سر التأثير أن يكون التفصيل متواضعاً، عادياً، وربما مضحكاً أو أنانياً، لا مسرحية تراجيدية مجانية.
+**Use when:** you are building a corrupt upper-class cast or class satire in a deduction game.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد إغلاق اللعبة بنصف ساعة، هل يستطيع اللاعب أن يتذكر همّاً شخصياً أو جملة واحدة لشخصية عابرة لم تكن لا قاتلة ولا شاهدة رئيسية؟
-> **شرط الرفض:** إذا كان جميع الشهود العابرين مجرد «موزّعي معلومات» قابلين للاستبدال بلوحة إعلانات نصية على الحائط، فعالمك ميت بلا نبض بشري.
+### 1. Human core
+If your case takes place among nobles tearing at each other over an inheritance, smooth elegant faces flatter the people the game is accusing. Sagging chins, eyes bulging with greed, and yellow teeth above rich velvet put the player in the seat of a mocking spectator before they know who the killer is.
 
----
+### 2. In practice
+- **Enlarge the vice in the anatomy:**
+  - Gluttony and opportunism: a sagging double chin, swollen cheeks, thick wet lips.
+  - Cunning and lying in wait: a neck stretched like a vulture's, heavy half-closed lids, a sharp hooked nose.
+  - Hysteria and nerves: bulging veins, a tight mouth, teeth bared in a strained smile.
+- Make rich clothes collide with ugly faces. Lace, gold, tall hats, and medals over rotten expressions show the gap between status and substance.
+- Keep `Hard Pixel / Ink Outlines` and a bold clashing palette (bilious green, exaggerated flesh pink, flabby purple) instead of polite pink gradients.
+- Give every face in the mansion one caricatured feature that nobody else has, so 10 characters can share one picture without confusion.
 
-## 12. الوجوه الكاريكاتيرية البشعة عمداً لكشف الجشع والانحطاط الطبقي (Grotesque Caricature Exposing Aristocratic Rot)
+### 3. Dead vs alive
+- **Dead:** an aristocratic family fights over a golden statue, but they are all drawn as good-looking anime or realistic characters with the same nose and jaw. The dinner table stirs no disgust.
+- **Alive:** a fat nobleman in a spotless white wig has a swollen, wine-colored face and eyes like two beads sinking into his greed. Beside him, a skinny heir with a twisted neck and a grasping smile could be the work of an eighteenth-century satirist.
 
-### 1. الجوهر البشري
-حين تصمّم لعبة تحقيق تدور داخل قصور النبلاء أو مكاتب النخبة الفاسدة، فإن رسمهم بوجوه ناعمة أنيقة يخون الموضوع نفسه؛ لأنك بذلك تجامل طبقة تنهش بعضها لأجل الميراث والسلطة. الكاريكاتير القاسي والبشاعة المتعمدة — الذقون المتهدلة، العيون الجاحظة من الطمع، الأنوف المتضخمة، والأسنان الصفراء وسط ثياب مخملية فاخرة — يمارس هجاءً بصرياً فورياً يضع اللاعب في موقع المتفرج الساخر على مسرح انحطاط أخلاقي قبل أن يكتشف هوية القاتل.
+### 4. In real games
+- For *The Case of the Golden Idol*, the Klavins brothers chose rough pixels and deliberately ugly caricatures that reflect the greed and power hunger of the British aristocracy. In [Thinky Games' feature with the developers](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/), Ernests Klavins describes the look of the series as ugly but distinctive.
+- The style also helps deduction. The developer says in [Game Developer's interview](https://www.gamedeveloper.com/design/case-of-the-golden-idol) that they added puzzles about identifying the people in a scene and player satisfaction rose. Exaggerated features let players spot returning characters at a glance across chapters that span decades, despite new clothes and places.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **«تضخيم الرذيلة في العضو التشريحي»**:
-  - الشره والانتهازية -> ذقن مزدوجة متهدلة، خدود متورمة، وشفاه رطبة سميكة.
-  - المكر والتربص -> رقبة ممدودة كنسر، جفون ثقيلة نصف مطبقة، وأنف معقوف حاد.
-  - الهستيريا والعصبية -> عروق بارزة، فم مشدود، وأسنان ظاهرة في ابتسامة متشنجة.
-- اجعل **فخامة الثياب تتصادم مع قبح الوجوه**: قماش دانتيل، ذهب، قبعات عالية، وأوسمة عسكرية فوق وجوه متعفنة التعبير لتجسيد فجوة «المكانة vs الجوهر».
-- حافظ على **خطوط خارجية خشنة (`Hard Pixel / Ink Outlines`)** وبالتة ألوان جريئة متصادمة (أخضر صفراوي، وردي لحمي مبالغ فيه، وأرجواني مترهل) بدل التدرجات الوردية المهذّبة.
-- ميّز كل وجه في القصر بسمة تشريحية كاريكاتيرية واحدة غير مكررة حتى تسهل قراءة 10 شخصيات مجتمعة في لوحة واحدة دون التباس.
+### 5. In production
+Put a satirical reference board in the `Style Guide`, drawn from classic caricature (Hogarth or Gillray) instead of fashion models. For pixel portraits in Aseprite at a low resolution such as `48x64` or `64x80`, draw the distorted head proportions first in 3 colors only. Confirm that each family member has a unique oversized feature before adding hair or clothing.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عائلة أرستقراطية تتقاتل على تمثال ذهبي، لكن جميع أفرادها مرسومون كشخصيات أنمي/واقعية جميلة متماثلة الأنف والفك، فلا تشعر بأي نفور أو هجاء طبقي حين تنظر إلى قاعة العشاء.
-- **حيّ ✅ (ذائقة بشرية):** نبيل سمين يرتدي باروكة ناصعة البياض لكن وجهه متورم بلون نبيذي قاسٍ وعيناه صغيرتان كحبتي خرز تغوصان في طمعه، وبجانبه وارث هزيل برقبة ملوية وابتسامة جشعة كأنه مرسوم بريشة رسام هجاء من القرن الثامن عشر.
+### 6. Limits
+In an intimate, realistic tragedy where the player should weep with the characters (the village in *Pentiment*, the grief in *Lacuna*), grotesque faces mock the pain and block sympathy. Never attach the ugliness to a marginalized group. That turns satire of power into cheap ridicule of the weak.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- قدّمت **The Case of the Golden Idol** درساً مذهلاً في البشاعة الهجائية الهادفة؛ حيث اختار الأخوان كلافينش أسلوب بكسل خشن ووجوهاً كاريكاتيرية قبيحة عن قصد تعكس جشع الطبقة الأرستقراطية البريطانية وهوسها بالسلطة، مما جعل كل لوحة جريمة تفيض بحياة لاذعة لا تُنسى. ويصف إرنستس كلافينش جمالية السلسلة في [حوار Thinky Games مع مطوري Golden Idol](https://thinkygames.com/features/how-the-case-of-the-golden-idol-developers-made-one-of-the-decades-best-detective-games-twice/) بأنها «قبيحة لكن مميّزة».
-- ولهذا الأسلوب أيضاً قيمة عملية في الاستنتاج، إذ يروي المطور في [مقابلة Game Developer عن Golden Idol](https://www.gamedeveloper.com/design/case-of-the-golden-idol) أنهم أضافوا ألغاز التعرّف على الأشخاص في المشهد فزاد رضا اللاعبين؛ والمبالغة التشريحية في الملامح جعلت اللاعب يميز الشخصيات العائدة عبر فصول تمتد لعقود بلمحة عين واحدة رغم تغير ملابسها ومواقعها.
+### 7. Taste test
+> **Ask:** Do the distorted features expose elite greed at a glance, and also make each character faster to tell apart than realistic faces would?
+>
+> **Reject if:** the corrupt look handsome and polite with no satirical bite, or the ugliness is random and uniform and makes suspects harder to separate.
 
-### 5. تطبيقها في الإنتاج
-ضع في دليل الرسم (`Style Guide`) «لوحة مراجع هجائية» مستوحاة من رسوم الكاريكاتير الكلاسيكية (مثل هوغارث أو جيلراي) بدلاً من صور عارضي الأزياء. عند رسم البورتريهات بالبكسل في Aseprite (بدقة منخفضة مثل `48x64` أو `64x80`)، ارسم أولاً نسب الرأس المشوهة بـ 3 ألوان فقط، وتأكد من وجود ميزة تشريحية متضخمة فريدة لكل فرد في العائلة قبل إضافة تفاصيل الشعر والملابس.
+## 13. Date the footage with clothes and light
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت لعبتك تعتمد على مأساة واقعية حميمية تريد من اللاعب أن يبكي فيها مع الشخصيات (مثل تراجيديا قرية *Pentiment* أو حزن *Lacuna*)، فإن الوجوه الكاريكاتيرية البشعة ستسخر من الألم وتمنع التعاطف. كما يجب الحذر من ربط البشاعة الكاريكاتيرية بجماعة أو فئة مهمّشة فتتحول من هجاء للسلطة والجشع إلى سخرية رخيصة من الضعفاء.
+**Use when:** you are making an archive or nonlinear interrogation game (`Stateless Story`).
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يفضح تشويه ملامح الشخصيات النخبوية طمعها وانحطاطها الطبقي بلمحة عين، وفي الوقت نفسه يجعل تمييز كل شخصية عن الأخرى أسرع من الوجوه الواقعية؟
-> **شرط الرفض:** إذا بدت وجوه الفاسدين وسيمة مهذّبة بلا عضّة هجائية، أو كانت بشاعتها عشوائية موحّدة تُصعّب التفريق بين المشتبهين، فالتصميم ميت.
+### 1. Human core
+A player who jumps freely between scattered clips can lose all sense of where the story stands. Turn the witness's body into the clock. A changed shirt, a new bruise over the eyebrow, tied hair that later hangs loose, and a room going from cold morning to dark night let the player order events by eye, without a date bar.
 
----
+### 2. In practice
+- Split the interrogation into **5 to 7 fixed looks** (`Session Visual Signatures`) that never overlap:
+  - Session 1: buttoned formal jacket, neat hair, a composed and careful voice, cold white neon.
+  - Session 3: open collar, a cigarette or a new coffee cup, leaning forward, the fake smile fading.
+  - Session 6: heavy coat, or a light bruise or dark circles, messy hair, eyes avoiding the camera, a dim warm side lamp.
+- Match **the performance or posture** to the look. When a search brings up the witness in the same striped green shirt the player saw ten minutes ago, they know both clips share a day and a mood.
+- Plant **one transitional detail** that links two sessions, such as a bandage that appears on day four and is gone by day seven, or chipped nail polish. It gives order without words.
 
-## 13. تغيّر الثياب والمزاج والإضاءة كدليل زمني على تطور الشاهدة (Performance & Wardrobe Shifts Signposting Chronology)
+### 3. Dead vs alive
+- **Dead:** 40 clips spread over weeks, and the witness wears the same sweater in the same light with the same flat voice. Only the tiny date in the corner separates the first interview from the last.
+- **Alive:** the player searches "mirror" and gets a gray shirt, a cup of tea, and a confident, private laugh. They search "bruise" and get a different shirt, tired light, a hoarse voice, and a slow nervous clap. They can see that this session came after her secret was out.
 
-### 1. الجوهر البشري
-في ألعاب الأرشيف والاستجواب غير الخطي التي يقفز فيها اللاعب بحرية بين مقاطع مبعثرة دون خط زمني خطي، يكون الخطر الأكبر أن يضيع اللاعب وسط ركام المقاطع ويفقد إحساسه بالتطور الدرامي. تحويل **جسد الشاهدة نفسه إلى ساعة زمنية** — قميص يتبدّل من جلسة لأخرى، كدمة جديدة تظهر فوق الحاجب، شعر مربوط في البداية ثم منسدل ومنهك في الأيام الأخيرة، وإضاءة غرفة تميل من البارد الصباحي إلى القاتم الليلي — يجعل اللاعب يستنتج ترتيب الأحداث وتصاعد الانهيار بعينه دون أن ينظر إلى شريط تواريخ ممل.
+### 4. In real games
+- In *Her Story*, Hannah is questioned across seven sessions in 1994. A player jumping at random can order the story through her clothes, hair, bruises that are present or absent, and a performance that moves between mockery, coldness, and breaking. [The Guardian's review](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) notes that her appearance changes drastically from one interview to the next.
+- [The Guardian](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) adds that because the clips come disconnected, the player understands the change only gradually and can easily miss the bigger picture.
 
-### 2. التنفيذ العملي
-- قسّم جلسات الاستجواب أو الفصول الأرشيفية إلى **5–7 «بصمات مظهرية» (`Session Visual Signatures`)** ثابتة لا تتقاطع:
-  - الجلسة 1: سترة رسمية مغلقة، شعر مرتب، نبرة صوت متماسكة حذرة، إضاءة نيون بيضاء باردة.
-  - الجلسة 3: قميص مفتوح الياقة، سيجارة أو كوب قهوة جديد، انحناءة إلى الأمام، تراجع الابتسامة المصطنعة.
-  - الجلسة 6: معطف سميك أو كدمة طفيفة/هالات داكنة، شعر مبعثر، نظرة تتجنب الكاميرا، إضاءة مصباح جانبي دافئ قاتم.
-- اجعل **التحوّل النفسي في الأداء التمثيلي أو الوضعية** متطابقاً مع البصمة المظهرية: حين ينطق اللاعب بكلمة بحث فتظهر له الشاهدة بنفس القميص الأخضر المخطط الذي رآه قبل عشر دقائق، يدرك فوراً أن المقطعين من نفس اليوم ونفس الحالة المزاجية!
-- ازرع **تفصيلاً انتقالياً واحداً** يربط بين جلستين (ضمادة جرح جديدة تظهر في اليوم الرابع وتزول في اليوم السابع، أو طلاء أظافر متقشر) كدليل ترتيب زمني غير لفظي.
+### 5. In production
+With real video (`FMV`), or 2D or 3D portraits in Godot, build a `SessionVisualMatrix` of `5–7` presets (`session_id`, `wardrobe_variant`, `lighting_tint`, `injury_or_prop`, `posture_preset`). Tie each archive clip to exactly one `session_id` so continuity errors cannot happen. Never let a written date be the only signal.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** أرشيف من 40 مقطع استجواب موزعة على أسابيع، لكن الشاهدة تظهر في جميعها بنفس الكنزة ونفس الإضاءة ونفس النبرة الرتيبة، فلا يفرق اللاعب بين بداية التحقيق ونهايته إلا بقراءة رقم التاريخ الصغير في زاوية الشاشة.
-- **حيّ ✅ (ذائقة بشرية):** يبحث اللاعب عن كلمة «مرآة» فيفتح مقطعاً ترتدي فيه الشاهدة قميصاً رمادياً وبجوارها كوب شاي وتضحك بثقة غامضة؛ ثم يبحث عن «كدمة» فيفتح مقطعاً بقميص مختلف وإضاءة متعبة وصوت مبحوح وتصفيق بطيء عصبي، فيدرك بعينه أن هذه الجلسة وقعت بعد انكشاف سرها.
+### 6. Limits
+Gray against slightly darker gray will be missed by someone concentrating on the text. The change in clothes and light must read within half a second. In the other direction, do not alter the core features of the face so much that she looks like someone else, unless that is a deliberate and fair part of an identity puzzle.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تُعتبر **Her Story** النموذج التأسيسي لهذه الحرفة؛ فالشاهدة «هانا» تُستجوب عبر سبع جلسات مختلفة عام 1994، ويستطيع اللاعب الذي يقفز عشوائياً بين المقاطع أن يرتّب القصة داخل رأسه عبر تبدّل ملابسها، وتسريحة شعرها، ووجود أو غياب الكدمات، وتغيّر نبرة أدائها التمثيلي بين السخرية والبرود والانكسار، كما أبرز [تحليل The Guardian لـ Her Story](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game).
-- وتوضح مراجعة [The Guardian](https://www.theguardian.com/technology/2015/jun/25/her-story-review-narrative-video-game) كيف حوّلت هذه الفروق الأدائية والمظهرية غياب الترتيب الخطي (`Stateless Story`) من مصدر إرباك إلى لغز بصري ونفسي آسر يُجمَّع بالكامل داخل ذهن اللاعب.
+### 7. Taste test
+> **Ask:** With the date and time stamp hidden, can the player group clips from the same session, and guess which came first and which came at the breakdown, from clothes, light, and body language alone?
+>
+> **Reject if:** every session shares clothes, tone, and lighting, so the order cannot be known without reading the date.
 
-### 5. تطبيقها في الإنتاج
-سواء كنت تستخدم مقاطع فيديو حقيقية (`FMV`) أو بورتريهات ثنائية/ثلاثية الأبعاد في Godot، أنشئ مصفوفة `SessionVisualMatrix` تضم `5–7` ملفات إعداد جاهزة (`session_id`, `wardrobe_variant`, `lighting_tint`, `injury_or_prop`, `posture_preset`). اربط كل مقطع أرشيفي بـ `session_id` واحد فقط حتى لا يحدث أي خطأ استمرارية، وتجنب الاعتماد على التاريخ المكتوب كإشارة وحيدة.
+## 14. Let the culprit make a case
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت الفروق بين الجلسات طفيفة جداً (درجة لون رمادي مقابل رمادي أغمق بقليل) فلن يلتقطها اللاعب وسط تركيزه على النص؛ يجب أن يكون تغيّر الزي والإضاءة مقروءاً خلال نصف ثانية. وفي المقابل، لا تغيّر ملامح الوجه الجوهرية بشكل يوحي أنها «شخصية أخرى» ما لم يكن ذلك جزءاً متعمداً وعادلاً من لغز الهوية نفسها.
+**Use when:** you are writing the culprit's motive and the final confrontation speech.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أخفينا طابع التاريخ والوقت عن شاشة الأرشيف، هل يستطيع اللاعب تجميع المقاطع التي تنتمي لنفس الجلسة وتخمين أيها وقع في البداية وأيها عند الانهيار من الثياب والإضاءة ولغة الجسد وحدها؟
-> **شرط الرفض:** إذا بدت جميع جلسات الاستجواب متطابقة الملابس والنبرة والإضاءة بحيث يستحيل تمييز التسلسل الزمني دون قراءة التاريخ، فالسرد البصري ميت.
+### 1. Human core
+A killer who did it out of madness lets the player press the guilty button with a yawn. It is harder when the cornered culprit calmly explains why this was the only rational way left to protect someone or repair an older injustice, and the player thinks they might have done the same.
 
----
+### 2. In practice
+- Run a **defense lawyer test** on each main culprit before writing the confrontation. Write `120` words in the culprit's voice defending the crime without lying. At least `40%` of it should convince you.
+- Build the motive from **three pressures at once**: an old injustice documented in the evidence, an inescapable present threat, and a moral blind spot that makes the crime look like the lesser evil or a necessary cleansing.
+- Delete cartoon lines ("You'll never understand my brilliance!", "I'll destroy them all!"). Replace them with cold, polite, painful logic, and let the culprit question the detective: "And you? What will your truth do to the people here?"
+- Plant **one early sign of their humanity** (secret care for someone weak, or a document proving they tried peaceful solutions first) so the player reassesses them afterward.
 
-## 14. الخصم الذكي الذي يؤمن بعدالة منطقه لا شرير كرتوني (Self-Justifying Antagonist Driven by Coherent Logic)
+### 3. Dead vs alive
+- **Dead:** the evidence is out and the doctor's face turns monstrous. "Yes, I'm the killer! I loved the fear in their eyes, because I'm the smartest man in this town! Hahaha!"
+- **Alive:** the printer lowers his head and closes his leather book. "When I choked that man, I choked a secret that would have brought the Duke's soldiers to burn this village. You leave tomorrow with a clear conscience, Detective. We stay here and bury our sons."
 
-### 1. الجوهر البشري
-الشرير الذي يقتل «لأنه مجنون» أو «لأنه يكره الخير» يفرّغ لعبة التحقيق من وزنها الأخلاقي ويجعل اللاعب يضغط زر الإدانة وهو يتثاءب. في ألعاب النوار العظيمة، أصعب وأجمل لحظة هي حين يقف الجاني أمامك بعد أن حاصرته بالأدلة، لا ليضحك ضحكة شيطانية، بل ليشرح لك بهدوء مخيف **لماذا كان فعله هو القرار العقلاني الوحيد المتاح لحماية من يحب أو لإصلاح ظلم أقدم**. عندما تتسلل إلى صدر اللاعب فكرة مقلقة تقول «ربما لو كنت مكانه لفعلت الشيء نفسه»، ترتفع اللعبة من لغز منطقي إلى تراجيديا إنسانية.
+### 4. In real games
+- In *Pentiment*, villagers, clergy, and craftspeople are ruled by survival, old feuds, and conflicting faith, so knowing the motive makes handing them to trial hurt more. Sawyer wanted a cast of flawed human characters ([Game Developer on Pentiment](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment)).
+- *Ace Attorney Investigations 2* builds confrontations on clashing views of justice and law. Its makers say in [Portraying Mitsurugi Reiji's Conflict](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) that the theme was Mitsurugi torn between prosecution and defense.
+- *Lacuna* has opponents who sincerely believe they are preventing a planetary war, so filing the case sheet weighs on the player. The [Lacuna devlog on Game Developer](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) explains that all its puzzles come from the story and dialogue and are answered through the case sheet.
 
-### 2. التنفيذ العملي
-- اجتز **«اختبار محامي الدفاع»** لكل جاني رئيسي قبل كتابة حوار المواجهة: اكتب فقرة من `120 كلمة` بلسان الجاني يدافع فيها عن جريمته دون كذب، بحيث تقتنع أنت شخصياً بـ `40%` من حجته على الأقل.
-- صمّم دوافع الجاني كـ **«تقاطع ثلاث ضرورات لا رغبة واحدة»**: ظلم قديم موثّق في الأدلة + تهديد راهن لا مفر منه + نقطة عمياء أخلاقية يرى بها الجريمة كـ «أهون الشرين» أو «تطهير ضروري».
-- احذف تماماً الجمل الكرتونية («لن تفهم أبداً عبقريتي!»، «سأدمرهم جميعاً!»)، واستبدلها بـ **منطق بارد مهذّب ومؤلم** يسأل فيه الجاني المحقق نفسه: «وأنت؟ ماذا ستفعل الحقيقة التي تكشفها بالناس هنا؟».
-- ازرع **دليلاً واحداً مبكراً يبرهن على إنسانية الجاني** (رعاية سرية لضعيف، أو وثيقة تثبت أنه استنفد الحلول السلمية أولاً) ليعيد اللاعب تقييمه بعد المواجهة.
+### 5. In production
+Add a required section to `case_bible.md`, "The culprit's argument, not easily refuted," and fill it before writing any testimony. Reserve the last `6–8` lines of the confession for a moral question aimed back at the player. Allow two different replies from the detective (legal rigor or sad understanding), neither of which cancels the crime.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بعد كشف الأدلة، يقلب الطبيب وجهه فجأة إلى وحش مهووس ويصيح: «نعم أنا القاتل! أحببت رؤية الخوف في عيونهم لأنني الأذكى في هذه البلدة! هاهاها!».
-- **حيّ ✅ (ذائقة بشرية):** يخفض الطبّاع رأسه بهدوء، يغلق كتابه الجلدي، ويقول بصوت خافت: «إن قتلتُ ذلك الرجل، خنقتُ سرا كان سيحرق القرية كلها بجنود الدوق؛ أنت أيها المحقق سترحل غداً بضمير مرتاح، أما نحن فسنبقى هنا ندفن أبناءنا».
+### 6. Limits
+Do not whitewash the crime. The logic should be understandable and painful, yet morally broken or selfish at its core. In a game with 5 cases, let one belong to a cold opportunist, so the noble killer does not become a predictable cliché.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Pentiment**، لا يواجه اللاعب «أشراراً كرتونيين» بل قرويين ورجال دين وحرفيين تحكمهم مخاوف بقاء حقيقية وثارات قديمة وإيمان متصارع، لدرجة أن معرفة الدافع تزيد وجع اللاعب عند تسليمهم للمحاكمة بدلاً من منحه راحة الانتصار. وقد أراد سوير طاقماً من شخصيات بشرية بعيوبها ([تقرير Game Developer عن Pentiment](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment)).
-- وفي **Ace Attorney Investigations 2**، تنبع قوة الخصوم والمواجهات من تصادم رؤى متماسكة حول معنى العدالة والقانون، لا من شرّ مجاني بلا فلسفة. ويقول صنّاعها في [مقابلة Portraying Mitsurugi Reiji's Conflict](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) إن ثيمتها كانت «ميتسوروغي في صراع» بين أن يبقى مدّعياً أو يصير محامياً.
-- وبالمثل، تبني **Lacuna** صراعاتها السياسية والجنائية على خصوم يعتقدون بصدق أنهم يمنعون حرباً كوكبية، مما يجعل تسليم ورقة القضية قراراً أخلاقياً ثقيلاً يلاحق المحقق. وتشرح [مدونة تطوير Lacuna في Game Developer](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) أن كل ألغازها تنبع من القصة والحوار وتُجاب عبر ورقة القضية.
+### 7. Taste test
+> **Ask:** After the case, can the player honestly summarize the culprit's point of view, and did they hesitate for a second before pressing "Guilty"?
+>
+> **Reject if:** the culprit turns into a cackling madman in the last scene with no convincing inner logic. Rebuild the motive.
 
-### 5. تطبيقها في الإنتاج
-أضف في ملف القضية (`case_bible.md`) قسماً إلزامياً بعنوان **«حجة الجاني غير القابلة للدحض بسهولة»** قبل كتابة أي شهادة. خصّص آخر `6–8` أسطر في مشهد الاعتراف لكي يوجّه الجاني سؤالاً أخلاقياً مضاداً للاعب، واجعل النظام يسمح بردّين مختلفين من المحقق (تصلب قانوني صارم مقابل تفهم حزين) دون إلغاء الجريمة، لتعيش النبرة التراجيدية في ذاكرة اللاعب.
+## 15. Send a friendly regular through the cold queue
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التبرير المنطقي الداخلي لا يعني «تبييض الجريمة» أو إقناع اللاعب أن القاتل لم يخطئ؛ الفارق الدقيق أن يكون منطقه **مفهوماً ومؤلماً، لكنه يظل معطوباً أخلاقياً أو أنانياً في نواته**. وإذا كانت اللعبة تحتوي على 5 قضايا، لا بأس أن تكون قضية واحدة منها لجاني انتهازي بارد بلا نبل، حتى لا يصبح «القاتل النبيل المضطر» كليشيهاً متوقعاً.
+**Use when:** you are making a desk or harsh-routine game and need warmth that also tests sympathy.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب بعد انتهاء القضية أن يلخّص وجهة نظر الجاني بصدق ويشعر بثانية من التردد قبل الضغط على زر «إدانة»؟
-> **شرط الرفض:** إذا انقلب الجاني في مشهد النهاية إلى شرير مجنون يقهقه دون منطق داخلي مقنع، فالكتابة سطحية ويجب إعادة بناء الدافع من الجذور.
+### 1. Human core
+After an hour, an oppressive desk game can turn into gray monotony. A light-footed regular (a friendly con man, a chatty mail carrier, a messy coffee seller) lets some air in. Then comes the trap: will you break a cruel rule for someone who makes you smile?
 
----
+### 2. In practice
+- Bring them in over **4 to 6 visits** spread across the campaign (for example days 4, 6, 8, 11, 19, 29). Every day would make them a nuisance.
+- Give them a consistent **absurd arc**. On each visit they have half-learned from the last mistake: no passport, then a passport drawn in crayon, then a real passport with no permit, then perfect papers, contraband, and an innocent smile.
+- Make them stand out at once: a spontaneous smile among grim faces, and a warmer, faster voice or text rhythm.
+- Tie their fate to an **emotional reward or a secret way out** in the last third of the game for players who treated them humanely, so kindness was not pointless.
 
-## 15. الشخصية المتكررة كخيط إنساني دافئ وسط برد البيروقراطية (Recurring Comic-Relief Character Humanizing Oppression)
+### 3. Dead vs alive
+- **Dead:** a comic character throws fourth-wall jokes and internet memes in every chapter. Their relationship with the player never changes, and how you treat them costs nothing.
+- **Alive:** an old smuggler with a scruffy beard beams at your border window with no passport, insisting in broken speech that a country this great cannot need them. He is back every few days with a funnier, warmer trick, until his is the one face you look forward to on a gray morning. At the end, if you did not betray him, he offers to smuggle your family out.
 
-### 1. الجوهر البشري
-الأنظمة القمعية وألعاب المكتب البيروقراطية الخانقة قد تنقلب بعد ساعة إلى رتابة رمادية ثقيلة تفصل اللاعب عاطفياً عن الشاشة. إدخال شخصية متكررة خفيفة الظل — محتال ودود، ساعي بريد ثرثار، أو بائع قهوة فوضوي يطلّ كل بضعة أيام بابتسامة عريضة وحيلة ساذجة — يعمل كـ **صمام تنفّس إنساني (`Humanity Valve`)**. الأجمل من الضحكة نفسها هو الفخ الأخلاقي الذي تصنعه هذه الشخصية لاحقاً: حين تألفها وتبتسم فور ظهور ظلها في الطابور، يصبح اختبارك الحقيقي هو هل ستكسر القانون القاسي لأجل صديقك المحتال أم ستسحقه بختمك البارد؟
+### 4. In real games
+- Jorji Costava in *Papers, Please* keeps turning up with naive tricks (like the "Cobrastan" passport forged in colored pencil) in a queue full of tension, death, and poverty. In [VaporLens's analysis of the game's reviews](https://vaporlens.app/app/239030/papers_please), players praise the depth of its characters despite its economical storytelling.
+- The affection he builds turns into a real moral dilemma, and he is tied to one of the escape routes at the end. The writer of [Game Informer's piece on Papers, Please ten years later](https://www.gameinformer.com/2024/01/02/papers-please-10-years-later) says you cannot help inventing a story for everyone who stops at your window.
 
-### 2. التنفيذ العملي
-- أدخل الشخصية المتكررة عبر **4 إلى 6 زيارات موزّعة تصاعدياً** على مدار الحملة (مثلاً: اليوم 4، 6، 8، 11، 19، 29) لا كل يوم حتى لا تتحول لإزعاج ممل.
-- ابنِ لها **قوس «تطور عبثي» متماسك**: في كل زيارة تتعلم من خطئها السابق بطريقة مضحكة وناقصة (تأتي بلا جواز -> تعود بجواز مرسوم بأقلام شمع -> تعود بجواز حقيقي لكن بلا تصريح -> تعود بأوراق سليمة لكنها تهرب ممنوعات وتبتسم لك ببراءة).
-- امنحها **تبايناً سمعياً وبصرياً فورياً**: بورتريه يبتسم بعفوية وسط وجوه متجهمة، ونبرة صوتية/إيقاع كتابة أكثر دفئاً وسرعة يكسر صقيع المكتب في اللحظة الأولى لدخولها الكادر.
-- اربط مصيرها بـ **مكافأة عاطفية أو مسار نجاة سري** في الثلث الأخير من اللعبة لمن عامَلها بإنسانية، ليحس اللاعب أن اللطف وسط الجحيم لم يكن بلا معنى.
+### 5. In production
+In `campaign_schedule.json`, add an explicit `relief_visit_index` for the days the regular appears, plus a single `persistent_flag` record with two fields (`befriended_count: int`, `detained_once: bool`). Draw them a unique sprite by hand, outside the procedural generator for queue faces, so the player recognizes them in about `0.2` seconds, before reading the name.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية كوميدية ترمي نكات ثقيلة خارج عالم اللعبة (كسر الجدار الرابع أو ميمات إنترنت) في كل فصل دون أي تطور في علاقتها باللاعب أو أي ثمن أخلاقي لتعامل اللاعب معها.
-- **حيّ ✅ (ذائقة بشرية):** مهرب عجوز أشعث اللحية يطلّ على شباك الحدود باسماً بغير جواز صارخاً بلهجة مكسورة إن بلدك «عظيم لا يحتاج جوازات»، ثم يعود كل بضعة أيام بحيلة أطرف وأدفأ، حتى يصير الوجه الوحيد الذي يفرّح قلبك في الصباح الكئيب — ثم يمدّ لك في النهاية يد النجاة لتهريب عائلتك إن لم تغدر به.
+### 6. Limits
+A comic character who walks into mourning or a direct tragedy ruins the moment and looks like cheap clowning. If the player has to sit through long chatter while the clock eats the day and the family's income, affection turns to hate and they skip the text.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- يُعدّ «جورجي كوستافا» في **Papers, Please** أيقونة خالدة لهذه الذائقة؛ فوسط طابور قاسٍ من التوتر والموت والفقر، يتكرر ظهوره بحيله الساذجة (كجواز «كوبريستان» المزور بأقلام التلوين) ليصبح الخيط الدافئ وسط الكآبة. وفي [تحليل مراجعات VaporLens لـ Papers, Please](https://vaporlens.app/app/239030/papers_please) يثني اللاعبون على عمق الشخصيات رغم اقتصاد السرد.
-- وعبقرية جورجي ليست في الطرافة وحدها، بل في تحويل العاطفة التي يبنيها مع اللاعب إلى معضلة أخلاقية حقيقية وربطه بأحد مسارات الهروب في النهاية. ويقول كاتب ملف [Game Informer لـ Papers, Please بعد عشر سنوات](https://www.gameinformer.com/2024/01/02/papers-please-10-years-later) إنك لا تملك إلا أن تختلق حكاية لكل من يقف أمام شباكك.
+### 7. Taste test
+> **Ask:** Does the player smile on seeing this character's shape enter the office mid-rush, and feel a real pang of conscience if they have to refuse or arrest them?
+>
+> **Reject if:** the character does not develop between visits, or players see a chatty obstacle to click past.
 
-### 5. تطبيقها في الإنتاج
-أدرج في جدول الحملة (`campaign_schedule.json`) علامة صريحة `relief_visit_index` تحدد الأيام التي يزورك فيها الضيف المتكرر، مع `persistent_flag` واحد فقط (`befriended_count: int`, `detained_once: bool`). صمّم له سبرايتاً يدوياً فريداً ومميزاً بالكامل عن المولد الإجرائي لوجوه الطابور العشوائية كي تتعرف عليه عين اللاعب خلال `0.2` ثانية قبل أن يقرأ اسمه.
+## 16. Audit your culprits across the whole game
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا ظهرت الشخصية الكوميدية وسط لحظة حداد أو مأساة مباشرة، فإنها تفسد الرهبة وتبدو كتهريج رخيص. وإذا أُجبر اللاعب على الاستماع لثرثرتها الطويلة مع كل زيارة بينما عداد الوقت يأكل يومه ورزق عائلته، سيتحول الحب إلى كراهية وتسرّع في تخطي نصها.
+**Use when:** you are reviewing the full case list so that a type does not give the killer away.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يبتسم اللاعب تلقائياً حين يرى ظل هذه الشخصية يدخل المكتب وسط ضغط العمل، وهل يشعر بوخزة ضمير حقيقية إن اضطر لرفضها أو اعتقالها؟
-> **شرط الرفض:** إذا كان وجود الشخصية خالياً من التطور عبر الزيارات أو كان اللاعب يراها مجرد معطّل ثرثار يضغط لتجاوزه، فقد فشلت الذائقة.
+### 1. Human core
+Players learn the designer's habits fast. If the first two killers were rich men in their fifties, or women are always the weeping witness or the seductress, they start solving cases three and four by guessing your bias and ignoring the evidence. Anyone should honestly be able to be innocent or guilty.
 
----
+### 2. In practice
+- Draw a `Culprit Diversity Matrix` for the whole game before writing case two. Record each culprit's gender, age group, social class, and how they appear (silent minor character, talkative main witness, or sympathetic figure).
+- Never repeat a class and age type as killer in two consecutive cases. If culprit 1 is old and rich, make culprit 2 a poor young woman, a mid-level civil servant, or a respected doctor.
+- Apply **equal suspicion**. Give every group in the case (old, young, women, men, servants, masters) a real share of motives, lies, and strategic intelligence. Do not reserve the mastermind for older men and the emotional victim for women or the young.
+- Break the pattern in the introduction too. The culprit of case three, for example, can be someone who warmly helped the lead at the start of the chapter.
 
-## 16. تفكيك القوالب النمطية وتوزيع الأدوار الجنائية بتنوع غير متوقع (Subverting Archetype Casting in Culprit Selection)
+### 3. Dead vs alive
+- **Dead:** a game of 5 cases. In 4 of them the killer is a greedy businessman with a gray suit and white hair. In all five the women are the anxious secretary, the murdered wife, or the mysterious seductress.
+- **Alive:** across 5 cases the culprits are a frightened young cook, a precise archive director in her sixties, a dazzling young heiress, a broken former detective, and an idealistic monk. Each has their own intelligence, logic, and way of covering up, so guessing by type fails.
 
-### 1. الجوهر البشري
-في ألعاب التحقيق المتعددة القضايا، يلتقط عقل اللاعب اللاواعي «أنماط المصمم» بسرعة مخيفة. إذا كان القاتل في أول قضيتين رجلاً ثرياً في الخمسين، أو إذا كانت النساء دائماً في دور «الشاهدة الباكية» أو «المرأة اللعوب»، فإن اللاعب يبدأ بحل القضايا الثالثة والرابعة عبر **تخمين تحيّزات المطور** لا عبر الأدلة! مراجعة طاقم اللعبة كله كخريطة ديموغرافية ونفسية واحدة تضمن أن يبقى كل مشتبه به قادراً بصدق على أن يكون بريئاً أو قاتلاً بغض النظر عن عمره أو جنسه أو طبقته.
+### 4. In real games
+- For *Ace Attorney*, Kumiko Suekane says in [Turnabout Interview 1](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) that she put into the designs the idea that women should accept her male characters and men her female ones, and that she argued for changing Mia's role to give her a personal link to the hero.
+- In *Overboard!*, writer and designer Jon Ingold flipped the classic 1930s template by making an attractive society lady the cold mind behind the crime, among passengers with their own secrets. Ingold says in [Game Developer](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) that they raided every cliché they remembered from Agatha Christie novels and cheap 1930s films.
 
-### 2. التنفيذ العملي
-- ارسم **«مصفوفة توزيع الجناة» (`Culprit Diversity Matrix`)** على مستوى اللعبة كلها قبل كتابة القضية الثانية؛ سجّل لكل جاني: الجنس، الفئة العمرية، الطبقة الاجتماعية، وموقع ظهوره (شخصية ثانوية صامتة vs شاهد رئيسي ثرثار vs شخصية متعاطفة).
-- امنع تكرار نفس «النمط الطبقي/العمري» كقاتل في قضيتين متتاليتين: إذا كان جاني القضية 1 مسنّاً ثرياً، فليكن جاني القضية 2 شابة فقيرة أو موظفاً حكومياً متوسطاً أو طبيباً محترماً.
-- طبّق قاعدة **«تساوي الشك»**: أعطِ كل فئة داخل القضية (كبار السن، الشباب، النساء، الرجال، الخدم، الأسياد) نصيباً حقيقياً من الدوافع والأكاذيب والذكاء الاستراتيجي، لا أن تحصر «العقول المدبرة» في الرجال الكبار و«الضحايا العاطفيين» في النساء أو الصغار.
-- اختبر كسر النمط في «المشهد التقديمي»: قدّم جاني القضية الثالثة مثلاً كشخصية ساعدت البطل بحرارة في بداية الفصل، وليس كخصم عدائي منذ الدقيقة الأولى.
+### 5. In production
+Make `cast_audit.csv` a required review before `Narrative Lock`. Check how often values repeat in `culprit_archetype` and `victim_archetype`. If one type covers more than `40%` of the cases, reassign the role to an unexpected character and replant the evidence to fit that character's daily life.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة من 5 قضايا: في 4 منها القاتل رجل أعمال جشع ببدلة رمادية وشعر أبيض، وفي جميع القضايا الخمس تلعب النساء دور السكرتيرة القلقة أو الزوجة المقتولة أو المغرية الغامضة بلا أي استثناء.
-- **حيّ ✅ (ذائقة بشرية):** عبر 5 قضايا متتابعة، يتوزع الجناة بواقعية صادمة: طباخ شاب خائف، مديرة أرشيف دقيقة ومنظمة في الستين، وريثة شابة متألقة، محقق سابق مكسور، وراهب مثالي؛ وكل واحد منهم يمتلك ذكاءً ومنطقاً وأسلوباً خاصاً في التغطية يجعل التخمين النمطي فاشلاً تماماً.
+### 6. Limits
+Breaking types must serve the world and the logic of the evidence. Choosing the least logical person for a surprise, such as a small child who carries out a complex chemical poisoning they could not understand, cheats the player.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Ace Attorney**، كشفت كوميكو سويكاني في [مقابلة Turnabout Interview 1](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) أنها صبّت في التصاميم فكرة أن تتقبل النساءُ شخصياتها الرجالية ويتقبل الرجالُ شخصياتها النسائية، وأنها دافعت عن تغيير دور «ميا» ليكون لها رابط شخصي بالبطل.
-- وفي **Overboard!**، قلب الكاتب والمصمم جون إنغولد القالب الكلاسيكي لروايات ثلاثينيات القرن الماضي عبر وضع سيدة مجتمع جذابة كعقل الجريمة البارد مع طاقم ركاب تتوزع بينهم الريبة والأسرار. ويقول إنغولد في [مقال Game Developer عن Overboard!](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) إنهم نهبوا كل كليشيه تذكّروه من روايات أجاثا كريستي وأفلام الثلاثينيات الرخيصة.
+### 7. Taste test
+> **Ask:** If you lay all the culprit cards in one row, is the player unable to predict the culprit of case four after case two from age, class, or looks?
+>
+> **Reject if:** a tester can name the killer early by saying "the developer always makes it the rich man" or "the stranger."
 
-### 5. تطبيقها في الإنتاج
-ضع جدول التدقيق الديموغرافي (`cast_audit.csv`) كشرط مراجعة إلزامي قبل قفل السيناريو (`Narrative Lock`). افحص نسبة التكرار في عمودي `culprit_archetype` و`victim_archetype`: إذا تكرر نفس القالب أكثر من `40%` من القضايا، أعد إسناد الدور الجنائي لشخصية غير متوقعة وأعد زرع الأدلة بما ينسجم مع عالمها اليومي.
+## 17. Build the dead victim from what they left
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تفكيك القوالب النمطية يجب أن يخدم **صدق العالم ومنطق الأدلة** لا أن يتحول إلى تكلّف مصطنع يختار «أبعد شخص غير منطقي» (كطفل صغير ينفّذ خطة تسميم كيميائية معقدة لا يملك علمها) لمجرد مفاجأة اللاعب. المفاجأة بلا أساس منطقي تغشّ اللاعب ولا تحترم ذكاءه.
+**Use when:** you are creating a victim who died before the investigation begins.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو جمعنا بطاقات جناة اللعبة كلها في صف واحد، هل سيعجز اللاعب بعد القضية الثانية عن التنبؤ بجاني القضية الرابعة من خلال نمطه العمري أو الطبقي أو الشكلي؟
-> **شرط الرفض:** إذا استطاع مختبر اللعبة توقّع القاتل مبكراً بعبارة «المطور دائماً يجعل الرجل الغني/الغريب هو القاتل»، فالتوزيع ميت ونمطي.
+### 1. Human core
+In a weak crime game the victim is a body on the carpet, forgotten within three minutes. Yet draft letters, a pharmacy bill, an undelivered gift, a loving friend, and a bitter brother can add up to the most present person in the story, one who never speaks a live word.
 
----
+### 2. In practice
+- Build a **triangle of conflicting testimony**:
+  1. **What their own hand left (`Self-Artifact`):** a note in a book's margin, an unsent letter, a to-do list, or a receipt that reveals a hidden habit.
+  2. **Someone who loved them (`Fond Bias`):** remembers a generous gesture, or a dream planned a week before the death.
+  3. **Someone they hurt (`Bitter Bias`):** reveals their selfishness, cruelty, or a secret they used for blackmail.
+- Never open with a complete biography. Spread the identity across **4 to 6 discovery points** so the player's judgment changes at least twice (innocent victim, then exploiter, then a terrified person who tried to atone).
+- Make **one small object of the victim's** both the emotional and the logical key at the climax: a ring engraved inside, a crossed-out draft will, a ticket for two.
 
-## 17. القتيل الغائب الذي يُبنى حضوره الكامل من شهادة أشيائه وذويه (The Absent Victim Characterized Purely Through Clues)
+### 3. Dead vs alive
+- **Dead:** the police file says "Victim: wealthy businessman, killed in his office." His desk holds the required clue and the killer's name in code. The player does not care.
+- **Alive:** the family died in a plane crash before the game starts. Old articles, music magazines, and employees' diaries reveal the miserly founder who stole his partner's idea, and the daughter who ran from his empire to play in an obscure band. You feel you knew them for years.
 
-### 1. الجوهر البشري
-في معظم ألعاب الجريمة السطحية، الضحية مجرد «كتلة لحم مرمية على السجادة» تفتح بها القضية ثم ينساها الجميع بعد ثلاث دقائق ليبدأ اللغز. لكن أعظم ألعاب التحقيق تجعل **الميت الذي لم ينطق بكلمة حية واحدة هو أشد شخصيات القصة حضوراً وتعقيداً**. عندما تلملم رسائله المسوّدة، وفاتورة صيدليته، وهداياه غير المسلّمة، وتسمع كيف يصفه صديقه بحب ويصفه شقيقه بمرارة، يتكوّن في ذهن اللاعب شبح إنسان كامل ذي تناقضات، فيتحول التحقيق من «لعبة سودوكو» إلى إعادة بناء روح غائبة.
+### 4. In real games
+- In *Return of the Obra Dinn*, all 60 people who sailed on the ship are gone when the investigator boards. Most are dead, and a few escaped by boat. The player still builds whole tragedies from frozen moments of death, belongings, and hammocks. Emily Short's [essay on Obra Dinn](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) describes it as the collective tragedy of a fractured group.
+- *The Roottrees are Dead* starts from the death of an empire's owners. The internet archive and old newspapers build precise portraits of them, in a text of nearly 90,000 words, as developer Robin Ward notes in the [Building The Roottrees are Dead](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/) post.
 
-### 2. التنفيذ العملي
-- ابنِ للضحية **«مثلث الشهادة المتناقضة»**:
-  1. **ما تركته يده بنفسه (`Self-Artifact`):** ملاحظة في هامش كتاب، رسالة لم يرسلها، قائمة مهام يومية، أو إيصال يكشف عادة خفية.
-  2. **شهادة من أحبه (`Fond Bias`):** تذكر لفتة كريمة أو حلماً كان يخطط له قبل موته بأسبوع.
-  3. **شهادة من تأذى منه (`Bitter Bias`):** كشف عن أنانيته أو قسوته أو سرٍ كان يبتزّ به الآخرين.
-- لا تكشف عن الضحية في «بطاقة سيرة ذاتية كاملة» في بداية الملف؛ وزّع قطع هويتها على **4 إلى 6 نقاط اكتشاف** عبر التحقيق بحيث يتغيّر حكم اللاعب عليها مرتين على الأقل (مثلاً: ضحية بريئة -> شخص مستغلّ -> إنسان مذعور حاول التكفير في النهاية).
-- اجعل **غرضاً صغيراً يخص الضحية** هو المفتاح العاطفي والمنطقي معاً في ذروة القضية (خاتم محفور من الداخل، أو مسوّدة وصية مشطوبة، أو تذكرة سفر لشخصين).
+### 5. In production
+Give each victim a file like the living suspects have (`victim_profile.md`), with `3` good traits, `2` small sins, and `5` objects spread across the scenes. In Godot, mark those objects `inspect_tag = "victim_echo"`. When the player has collected `3` echoes, unlock a short reflection in the detective's notebook that changes how they see the victim without spoiling the killer.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** ملف الشرطة يقول «الضحية: رجل أعمال ثري قُتل في مكتبه»، ولا يوجد على مكتبه إلا ورقة الدليل المطلوب واسم القاتل مشفراً، فلا يعرف اللاعب عنه شيئاً ولا يكترث لموته إطلاقاً.
-- **حيّ ✅ (ذائقة بشرية):** ماتت العائلة في حادث طائرة قبل بدء اللعبة؛ لكن عبر أرشيف مقالات قديمة ومجلات موسيقية ومذكرات موظفين، يكتشف اللاعب شخصية المؤسس البخيل الذي سرق فكرة شريكه، وابنته التي هربت من إمبراطوريته لتعزف في فرقة مغمورة، فتنبض العائلة الميتة بالحياة داخل شجرة العائلة وكأنك عاشرتهم سنوات.
+### 6. Limits
+A `20`-page side novel with no tie to the motives or relationships bores the player. Every detail about the dead must do at least one of two things: explain why a suspect loved or hated them, or reveal a habit that helps solve the night of the murder.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Return of the Obra Dinn**، جميع أفراد الطاقم البالغ عددهم 60 إنساناً غائبون أو أموات منذ سنوات قبل صعود المحقق إلى السفينة؛ ومع ذلك يبني اللاعب مآسي وتحالفات كاملة من مجرد لحظات موت مجمدة وأغراض وأراجيح نوم، وتصفها إيميلي شورت في [مقالها عن Obra Dinn](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) بأنها مأساة جماعية لمجموعة متصدّعة.
-- وفي **The Roottrees are Dead**، تنطلق القضية بأكملها من غياب أصحاب الإمبراطورية الموتى؛ ويصنع نبش أرشيف الإنترنت والصحف القديمة صوراً نفسية دقيقة وحية لأشخاص غابوا قبل بدء اللعب، في نصٍّ يقارب 90 ألف كلمة كما يذكر المطور روبن وارد في [مدونة Building The Roottrees are Dead](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/).
+### 7. Taste test
+> **Ask:** When the case ends, can the player describe the victim's temperament, flaws, and dreams in three real sentences, without ever having talked to them?
+>
+> **Reject if:** the victim is still "body number 1" or "a rich man," and a stolen bag of money could take their place without changing how the game feels.
 
-### 5. تطبيقها في الإنتاج
-أضف لكل ضحية ملفاً مستقلاً مثل المشتبهين الأحياء (`victim_profile.md`) يحتوي على `3` صفات طيبة و`2` خطيئتين صغيرتين و`5` أغراض أثرية موزعة في المشاهد. في Godot، اربط هذه الأغراض بخاصية `inspect_tag = "victim_echo"`؛ وكلما جمع اللاعب `3` أصداء، افتح سطر تأمل قصير في دفتر المحقق يغيّر فهمه للضحية دون حرق هوية القاتل.
+## 18. Hide the motive in eyes and hands
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحولت سيرة الضحية إلى رواية جانبية من `20` صفحة غير مرتبطة بدوافع الجريمة ولا بشبكة العلاقات، سيصاب اللاعب بالتشتت والملل. كل تفصيل عن الغائب يجب أن يخدم **أحد أمرين أو كليهما**: إما فهم سبب كره/حب المشتبهين له، أو كشف عادة شخصية تساعد على حل لغز ليلة مقتله.
+**Use when:** you are staging still scenes (`Tableau`) or frozen moments.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند انتهاء القضية، هل يستطيع اللاعب أن يصف طباع القتيل وعيوبه وأحلامه بثلاث جمل حقيقية رغم أنه لم يتحاور معه ثانية واحدة؟
-> **شرط الرفض:** إذا بقيت الضحية مجرد «جثة رقم 1» أو «رجل ثري» يمكن استبدالها بحقيبة مال مسروقة دون أن يتغير الإحساس باللعبة، فالشخصية الغائبة ميتة تماماً.
+### 1. Human core
+In a frozen tableau, the pose is the only honest testimony. Nobody has time to act innocent as the shot is fired. One person watches the door instead of the victim, a fist hides a key behind a back, a foot already points at the exit.
 
----
+### 2. In practice
+- Give every character in the frame `Dual Silent Vectors`:
+  1. **`Eye Line`:** decide exactly where they look. The innocent look at the shocking event. The accomplice looks at their partner across the hall, or at the thing that fell on the floor.
+  2. **`Hand & Foot Tell`:** a hand sliding toward the victim's pocket, fingers around a small bottle behind a coat, or a body already one step back before the explosion, which proves foreknowledge.
+- Make the sign **readable at play resolution**. Give hands and eyes a `Zoom / Inspect View` or a faint `Rim Light` so the clue does not drown in color noise.
+- Never write "Notice that he is looking at the knife!" on the screen. Draw the look and the grip clearly and leave the catch to the player.
 
-## 18. لغة الجسد الصامتة داخل اللقطة المجمدة كبرهان على الدافع (Frozen Micro-Gestures Revealing Hidden Intent)
+### 3. Dead vs alive
+- **Dead:** six characters at a deadly dinner repeat one shock pose, hands to mouth, eyes on the victim. Only a letter in his pocket gives the accomplice away.
+- **Alive:** the victim chokes at the table and four guests rush over with wide eyes. The servant stands at the back, relaxed, watching the lady's face with relief. She is staring at his pocket watch. Behind his back, one finger quietly closes the window latch.
 
-### 1. الجوهر البشري
-في ألعاب المشاهد الساكنة (`Frozen Tableau`) حيث يتجمد الزمن عند ثانية الجريمة، يتوقف الحوار وتصبح **الوضعية المجمدة هي الشهادة الوحيدة الصادقة**. اللسان يكذب بسهولة، لكن في اللحظة الخاطفة التي يُطلق فيها الرصاص أو يسقط الكأس المسموم، لا يملك الجسد وقتاً لتمثيل البراءة: نظرة العين التي تراقب الباب بدل النظر إلى الضحية، الكف المشدودة التي تخفي مفتاحاً خلف الظهر، أو القدم المتجهة نحو المخرج قبل أن ينتبه أحد — هذه الإشارات المجمدة تمنح اللاعب لذة فكّ شيفرة بشرية صامتة لا تُضاهى.
+### 4. In real games
+- *The Case of the Golden Idol* fills the fatal moment with accomplices smiling in secret, hands stealing in the chaos, and crossed glances that show who deceived whom, with no line of explanation. The developer says in [Game Developer's interview](https://www.gamedeveloper.com/design/case-of-the-golden-idol) that most of their scenes ask what is going on here, and that the fun is moving from total confusion to an aha moment.
+- *Return of the Obra Dinn* freezes the moment of death in 3D. Shot angles, fleeing bodies, and who holds whose hand are proof you read by walking around it. Emily Short's [reading of the game](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) dwells on the firing squad scene and how it comes to life after long study of its drawing.
 
-### 2. التنفيذ العملي
-- عند إخراج مشهد جريمة مجمّد، عيّن لكل شخصية في الكادر **«متجهين صامتين» (`Dual Silent Vectors`)**:
-  1. **متجه النظرة (`Eye Line`):** أين تنظر الشخصية بالضبط؟ (كل الأبرياء ينظرون إلى الحدث الصادم، بينما المتواطئ ينظر إلى شريكه في الطرف الآخر من القاعة أو إلى الشيء الذي سقط على الأرض).
-  2. **متجه اليد والقدم (`Hand & Foot Tell`):** يد تمتد خلسة نحو جيب القتيل، أصابع قابضة على قارورة صغيرة خلف المعطف، أو جسد متراجع خطوة قبل وقوع الانفجار مما يثبت علمه المسبق!
-- اجعل **حجم الإشارة المجمدة مقروءاً على دقة اللعب**: خصّص زاوية تكبير (`Zoom / Inspect View`) أو إضاءة حافة خفيفة (`Rim Light`) على اليدين والعيون كي لا يضيع الدليل في الفوضى اللونية.
-- لا تكتب على الشاشة «لاحظ أنه ينظر إلى السكين!»؛ اكتفِ بتصوير النظرة والقبضة بوضوح تشريحي حاد واترك للعين البشرية شرف الالتقاط.
+### 5. In production
+Before posing a 3D scene (Blender/Godot) or a 2D picture, draw a red `Gaze Arrow Map` layer over the frame: an arrow from each character's eyes to their target, and a green circle around each active hand. If every arrow points at the same spot with no hidden crossing or deliberate exception, the scene is flat and needs new poses.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مشهد مجمّد لجريمة عشاء تظهر فيه ست شخصيات بوضعيات صدمة متكررة («الكل يرفع يديه إلى فمه وينظر للضحية»)، والطريقة الوحيدة لمعرفة المتواطئ هي قراءة رسالة مكتوبة في جيبه.
-- **حيّ ✅ (ذائقة بشرية):** بينما الضحية تختنق على المائدة وأربعة ضيوف يهرعون نحوها بأعين متسعة، يقف الخادم في الخلفية بظهر هادئ وعينيه تراقبان بارتياح وجه السيدة التي تحدّق بدورها في ساعته الجيبية، بينما إصبعه يغلق بهدوء قفل النافذة خلف ظهره.
+### 6. Limits
+If tight pixel resolution or dark lighting makes an eye angle or hand vague, the solution feels like an unfair trap. Safety rule: `4` out of `5` testers must read the sign once they zoom in or focus on it, with no text hint.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تقوم **The Case of the Golden Idol** في جوهرها على هذا التموضع النفسي المجمد؛ إذ يستكشف اللاعب لوحة اللحظة القاتلة ليجد وجوهاً متواطئة تبتسم خلسة، وأيدياً تمتد للسرقة وسط الفوضى، ونظرات متقاطعة تفضح من الذي خدع من دون سطر شرح واحد. ويقول المطور في [مقابلة Game Developer عن Golden Idol](https://www.gamedeveloper.com/design/case-of-the-golden-idol) إن أغلب مشاهدهم من نوع «ما الذي يحدث هنا؟»، ومتعتها في الانتقال من الحيرة التامة إلى لحظة «آها».
-- وبالمثل، تُحوّل **Return of the Obra Dinn** اللقطة ثلاثية الأبعاد المجمّدة لحظة الموت إلى مسرح استنتاج جسدي خالص: زاوية إطلاق النار، اتجاه الجسد الهارب، ومن يمسك يد من، كلها براهين مادية تقرأها العين بالتحرك حول التمثال الزمني. وتقف إيميلي شورت في [قراءتها لـ Obra Dinn](https://emshort.blog/2019/06/06/return-of-the-obra-dinn-lucas-pope/) عند مشهد الإعدام رمياً بالرصاص وكيف يدبّ حياةً بعد طول تأمل لرسمه.
+### 7. Taste test
+> **Ask:** Print the frozen shot with no text and no pocket inventory. Can a sharp player deduce at least one secret relationship or motive from the direction of eyes and hands alone?
+>
+> **Reject if:** everyone stands neutral or in similar shock, with no treacherous glance and no incriminating hand.
 
-### 5. تطبيقها في الإنتاج
-قبل تحريك أو تجميد الشخصيات في مشهد 3D (Blender/Godot) أو لوحة 2D، ارسم طبقة تخطيط حمراء فوق الكادر تُسمّى **«خريطة أسهم النظرات» (`Gaze Arrow Map`)**: سهم من عيني كل شخصية نحو هدفها، ودائرة خضراء حول اليد النشطة لكل شخصية. إذا كانت جميع الأسهم تتجه لنفس النقطة بلا تقاطعات خفية أو شذوذ مقصود، فالمشهد مسطّح ويجب إعادة إخراج الوضعيات.
+## 19. Crack the rival's loyalty before their pride
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت زاوية العين أو حركة اليد مبهمة تشريحياً (بسبب دقة بكسل ضيقة جداً أو إضاءة مظلمة)، فسيشعر اللاعب أن الدليل «فخ غير عادل» حين يقرأ الحل لاحقاً. قاعدة الأمان: يجب أن تكون الإشارة المجمدة واضحة لـ `4` من أصل `5` مختبرين بمجرد أن يقتربوا منها أو يركزوا عليها دون أي تلميح نصي.
+**Use when:** you are designing the arc of a professional opponent or a competing detective.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو طبعنا اللقطة المجمدة على ورقة صامتة بلا نص وبلا جرد جيوب، هل يستطيع لاعب حاد الملاحظة استنتاج علاقة سرية أو دافع واحد على الأقل من اتجاه العيون والأيدي وحدها؟
-> **شرط الرفض:** إذا كانت جميع الشخصيات في المشهد المجمّد تقف في وضعيات حيادية أو ردود فعل صدمة متشابهة بلا نظرة خائنة أو حركة يد فاضحة، فالمشهد ميت.
+### 1. Human core
+A rival who wins or loses like a chess opponent is forgotten when the game closes. What stays is the strict prosecutor learning that the system they serve is crushing an innocent. They hesitate before objecting, or hand you evidence grudgingly in the same haughty tone, fighting the mask they have worn for years.
 
----
+### 2. In practice
+- Build an inner arc with **4 visible stations across the campaign**:
+  1. **Blind rigidity:** they believe in their creed (win the case, obey the system, keep face) and mock the lead's idealism.
+  2. **First splinter:** evidence exposes a corrupt subordinate or superior. They go silent for an unusual `1.2` seconds, then attack too hard, to convince themselves.
+  3. **Silent defection:** they help without confessing it. They object to a witness lying in their favor, leave a file open on the desk "by accident," or ask a question that sinks their own case.
+  4. **Facing themselves:** they adopt a more painful and honest definition of the job, and keep their sharp temper and pride.
+- Skip the cheap monologue ("My God, I've been wrong my whole life!"). Show the conflict in **contradictory actions**: the voice is still sharp, but the hand saves the truth at the cost of a perfect record.
 
-## 19. قراءة الانهيار الأخلاقي للخصم من صراعه الداخلي لا من فوزه أو خسارته (Portraying the Rival's Internal Moral Conflict)
+### 3. Dead vs alive
+- **Dead:** an arrogant rival blocks the hero for four cases in a row. After losing the fourth he announces, "You taught me what justice means. I'm your friend now!" and turns kind and obedient.
+- **Alive:** a prosecutor obsessed with his clean record learns mid-trial that evidence was planted behind his back. His face freezes, he grips his own arm hard, and he shouts "Objection!" at his own witness. He goes on as strict as ever, fighting for the first time to expose the truth instead of to win.
 
-### 1. الجوهر البشري
-الخصم المنافس الذي يظل ثابتاً كالحجر طوال القصة — ينتصر أو يخسر كخصم شطرنج بلا روح — يُنسى بمجرد إغلاق اللعبة. ما يحفر شخصية المنافس في القلب هو رؤية **تشقق ولائه المهني أمام ضميره الحيّ**: اللحظة التي يكتشف فيها المدّعي الصارم أو الضابط الفاسد أن النظام الذي يخدمه يدهس بريئاً، فتراه يتردد قبل الاعتراض، أو يمرّر لك دليلاً على مضض وهو يحافظ على لهجته المتعالية. الصراع الحقيقي ليس «البطل ضد الخصم»، بل «الخصم ضد القناع الذي أقنع نفسه به لسنوات».
+### 4. In real games
+- Producer Eshiro and director Yamazaki explain in [Portraying Mitsurugi Reiji's Conflict](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) how *Ace Attorney Investigations 2* was built around Edgeworth's inner conflict between his identity as a prosecutor and his ideals as a lawyer for justice. The player reads it in how he faces corrupt authority.
+- *Disco Elysium* exposes the fragility of rigid opponents and ideologues when their pride hits a collapsed reality. Helen Hindpere says in [her Platypus Review interview](https://platypus1917.org/2025/02/01/forward-looking-return-an-interview-with-disco-elysium-writer-helen-hindpere/) that they wanted players to arrive at their politics by playing, not by choosing up front.
 
-### 2. التنفيذ العملي
-- ابنِ للمنافس قوساً داخلياً من **4 محطات مرئية عبر الحملة**:
-  1. **الصلابة العمياء:** يؤمن بعقيدته المهنية المطلقة (الفوز بالقضية، طاعة النظام، حفظ الهيبة) ويسخر من مثالية البطل.
-  2. **الشظية الأولى:** يظهر دليل يفضح فساد مرؤوسيه أو رئيسه؛ يطيل الصمت لـ `1.2 ثانية` غير معتادة، ثم يبتلع تردده ويكمل الهجوم بحدة زائدة ليقنع نفسه لا غيره.
-  3. **الانشقاق الصامت:** يساعد البطل بشكل غير مباشر دون اعتراف درامي فجّ (يعترض على شاهد يكذب لصالحه، أو يترك ملفاً مفتوحاً على مكتبه «مصادفة»، أو يطرح سؤالاً ينسف قضيته هو نفسه).
-  4. **المواجهة مع الذات:** يتبنى تعريفاً جديداً أكثر وجعاً وصدقاً لمهنته، مع بقاء حدّة طباعه وكبريائه حتى لا يفقد هويته.
-- لا تكشف صراعه بمونولوج رخيص («يا إلهي، لقد كنت مخطئاً طوال حياتي!»)؛ أظهره في **تضارب أفعاله**: صوته ما زال حاداً، لكنه يمد يده لينقذ الحقيقة على حساب سجله المثالي.
+### 5. In production
+Give the main rival a narrative state separate from round results (`rival_conviction_crack: int`, from `0` to `3`). For each level add one hesitation portrait (`pose_silent_doubt`) and a dialogue delay before the usual reply (`delay_ms = 900`, rising to the full 1.2 seconds at the first splinter). That silence plus a small eye movement replaces long cinematics.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** محقق منافس متغطرس يعرقل البطل في أربع قضايا متتالية، ثم بعد هزيمته في القضية الرابعة يلقي خطبة درامية: «لقد علّمتني معنى العدالة أيها البطل، أنا الآن صديقك!» ويتحول فجأة لشخص لطيف ومطيع.
-- **حيّ ✅ (ذائقة بشرية):** مدّعٍ عام مهووس بسجل انتصاراته النظيف يكتشف أثناء المحاكمة أن دليله المزروع أُعدّ غدراً خلف ظهره؛ تتجمد ملامحه، يضغط على ذراعه بعنف، ثم يصرخ «اعتراض!» ضد شاهده هو نفسه، ويمضي بصرامته المعهودة لكنه للمرة الأولى يقاتل لكشف الحقيقة لا للفوز.
+### 6. Limits
+A moral turn inside one scene looks fake. The rival needs at least two graduated shocks before loyalty cracks. Keep the dry, sharp style afterward. A suddenly gentle rival is no longer the one players liked.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تتجلى هذه الذائقة في أعلى صورها في **Ace Attorney Investigations 2**، حيث فصّل صنّاعها (المنتج إيشيرو والمخرج يامازاكي) في [مقابلة Portraying Mitsurugi Reiji's Conflict](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) كيف بُنيت اللعبة بأكملها حول صراع «إيدجوورث» الداخلي بين هويته كمدّعٍ عام ومثله العليا كمحامٍ للعدالة، بحيث يقرأ اللاعب التمزق الأخلاقي من مواجهته للسلطة الفاسدة لا من مجرد الفوز والخسارة.
-- وبالمثل، تبرز كتابة **Disco Elysium** لشخصيات الخصوم والمحاورين الأيديولوجيين من خلال فضح الهشاشة والتناقض الذاتي داخل الشخصيات المتصلبة حين يصطدم كبرياؤها بواقع منهار. وتقول هيلين هينبير في [مقابلة Platypus Review](https://platypus1917.org/2025/02/01/forward-looking-return-an-interview-with-disco-elysium-writer-helen-hindpere/) إنهم أرادوا أن يبلغ اللاعب مواقفه السياسية باللعب لا باختيار مسبق.
+### 7. Taste test
+> **Ask:** Is there a moment when the rival has to obstruct their own interest or victory because of a silent conflict of conscience, while staying sharp and in character?
+>
+> **Reject if:** the rival is an arrogant difficulty barrier that vanishes when beaten, or suddenly becomes a close friend through a preachy speech.
 
-### 5. تطبيقها في الإنتاج
-أدرج للخصم الرئيسي متغير حالة سردي منفصل عن نتيجة الجولات (`rival_conviction_crack: int` من `0` إلى `3`)، وأضف لكل درجة بورتريه «وقفة تردد» واحدة (`pose_silent_doubt`) مع تأخير حواري مضبوط (`delay_ms = 900`) قبل رده المعتاد. هذا الصمت الإضافي مع التغيير البسيط في حركة العين يمنح اللاعب إحساساً ملموساً بتصدع الجليد دون تكلفة إنتاج مشاهد سينمائية طويلة.
+## 20. Give simulated citizens real schedules and secrets
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التحول الأخلاقي السريع خلال مشهد واحد يبدو مزيفاً ومجانيّاً؛ يحتاج الخصم إلى صدمتين متدرجتين على الأقل قبل أن يتشقق ولاؤه. كما يجب ألا يفقد الخصم بعد تحوّله حدّته وأسلوبه الجاف؛ إذا صار فجأة رقيقاً ومسالماً، فقدت الشخصية سحرها الذي أحبّه اللاعب أصلاً.
+**Use when:** you are designing citizens for an open detective city or live schedules.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمر الخصم المنافس بلحظة يضطر فيها لتعطيل مصلحته أو انتصاره الشخصي بدافع صراع ضميري صامت مع مبادئه، مع بقائه حاد الطبع ومتماسك الشخصية؟
-> **شرط الرفض:** إذا بقي الخصم مجرد «حاجز صعوبة» متغطرس يختفي حين تهزمه، أو انقلب فجأة إلى صديق حميم بخطبة وعظية، فالشخصية ميتة.
+### 1. Human core
+In most detective games, people wait in their rooms like dolls. When a citizen wakes at seven, drinks coffee downstairs at eight, and meets a lover in secret at ten at night, the player starts hunting: watching a window in the rain, checking a lie against a real work log.
 
----
+### 2. In practice
+- Give every citizen a `Minimal Living Citizen Schema` with four linked groups of data:
+  1. **Daily routine (`3` time blocks):** home (sleep), a workplace with a fixed shift and real hours, and a daily leisure spot (bar, café, park).
+  2. **`Physical Forensics`:** a unique fingerprint, shoe size, handwriting or typewriter model, phone number, and apartment key.
+  3. **Social network (`2–4` links):** a coworker, a roommate or lover, and a neighbor who can confirm or deny when they came home.
+  4. **`Observable Secret`:** one secret weekly appointment, a password on a sticky note, or a suspicious receipt in the trash.
+- **Match every trace to a movement.** If a citizen buys a gun or meets the victim at `21:15`, a street camera, a sales log, or a neighbor coming home must catch them at that actual time.
+- Separate the general routine from the crime's exception, so that arriving at work one hour late on Tuesday becomes natural evidence.
 
-## 20. الشخصيات العالقة في روتين محاكى تمتلك أسراراً ومواعيد حقيقية (Simulated Citizens With Authentic Routines & Secrets)
+### 3. Dead vs alive
+- **Dead:** 100 citizens wander at random with no homes, schedules, or traces. When a crime starts, clues spawn in one apartment, unrelated to anyone's life.
+- **Alive:** the victim's diary shows a meeting at `19:00` with "M. S." The detective searches the phone book and the building's companies, then watches an employee finish work at `18:30`. His trash holds a receipt from the same café, and his fingerprint matches the glass at the crime scene.
 
-### 1. الجوهر البشري
-في ألعاب التحقيق التقليدية، الشخصيات «تنتظر اللاعب» كدمى مسرح مجمدة في غرفها حتى يدخل ويضغط زر التحدث. لكن عندما تعيش الشخصيات داخل محاكاة حية — تستيقظ في السابعة، تشرب قهوتها في المقهى السفلي في الثامنة، تدفع إيجارها، تترك بصماتها الحقيقية على مقبض بابها، وتلتقي سراً بعشيق أو شريك في العاشرة مساءً — يتحول اللاعب من قارئ نصوص إلى **صيّاد نوار حقيقي** يراقب نافذة شقة تحت المطر ويكشف الكذبة بمقارنة شهادة الرجل بسجل دوامه الحقيقي.
+### 4. In real games
+- For *Shadows of Doubt*, developer Cole Jefferies explains in [GamesIndustry.biz](https://www.gamesindustry.biz/making-a-true-detective-game-in-shadows-of-doubt) how citizens live their lives around the player's actions, and that the victim usually knows the killer, so the address book becomes an organic path to the culprit.
+- In [devblog 14 on interior colors](https://colepowered.com/shadows-of-doubt-devblog-14-interior-colours/), Jefferies shows how the colors and furniture of each home reflect its resident's class and personality in the procedurally generated city.
 
-### 2. التنفيذ العملي
-- ابنِ لكل مواطن في المدينة أو الحي المحاكى **بطاقة حياة دنيا من 6 بيانات مترابطة (`Minimal Living Citizen Schema`)**:
-  1. **الروتين اليومي (`3` كتل زمنية):** منزل (نوم) + مكان عمل (وردية ثابتة بساعات حقيقية) + مكان ترفيه يومي (حانة/مقهى/حديقة).
-  2. **المعرّفات المادية (`Physical Forensics`):** بصمة إصبع فريدة، مقاس حذاء، خط يد أو نوع آلة كاتبة، ورقم هاتف ومفتاح شقة.
-  3. **الشبكة الاجتماعية (`2–4` روابط):** زميل عمل، شريك سكن أو حبيب، وجار يمكنه تأكيد أو نفي وقت عودته.
-  4. **السر القابل للرصد (`Observable Secret`):** موعد سري واحد في الأسبوع، أو كلمة مرور مكتوبة على ورقة لاصقة، أو فاتورة مشتريات مشبوهة في سلة المهملات.
-- طبّق قاعدة **«تناسق الأثر مع الحركة»**: إذا ذهب مواطن لشراء سلاح أو لقاء الضحية الساعة `21:15`، يجب أن تلتقطه كاميرا الشارع أو سجل المبيعات أو الجار العائد للبيت في ذلك التوقيت الفعلي لا بتزوير نصي.
-- افصل **الروتين العام عن استثناء الجريمة**: شذوذ المواطن عن جدوله المعتاد (تأخره عن العمل ساعة واحدة يوم الثلاثاء) يصبح هو نفسه دليلاً استنتاجياً طبيعياً يكتشفه اللاعب!
+### 5. In production
+Do not simulate 5,000 citizens, or the evidence logic and performance collapse. In Godot, a dense block of `40` to `120` is enough, run by a light scheduler (`CitizenScheduleResource`, updating every `10` seconds for off-camera agents). Above all, write a `Solvability Validator`. When a case is generated, it checks that at least two independent paths tie the culprit's physical routine to the scene (fingerprint plus work log, or camera plus receipt).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مدينة مفتوحة فيها 100 مواطن يتمشون عشوائياً ذهاباً وإياباً بلا منازل حقيقية ولا جداول ولا أثر، وعندما تبدأ الجريمة «تُرسبن» فجأة أدلة منفصلة في شقة واحدة لا علاقة لها بحياة السكان.
-- **حيّ ✅ (ذائقة بشرية):** يقرأ المحقق دفتر مواعيد الضحية فيجد لقاءً في الساعة `19:00` مع «م. س.»، فيفتش دليل الهاتف وشركات المبنى، ثم يراقب موظفاً ينهي دوامه في `18:30` ويجد في قمامة شقته إيصال القهوة لنفس المقهى وبصمته تطابق بصمة الكأس في مسرح الجريمة.
+### 6. Limits
+Neglected dialogue gives you plastic, interchangeable residents, and a random routine that erases the only clue gives you a dead end. Use strict `Deterministic Guardrails` and add a layer of carefully written secrets, or the city feels like moving Excel sheets.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تُعدّ **Shadows of Doubt** الطفرة المعيارية في هذا المجال؛ إذ يشرح المطور كول جيفريز في [مقابلة GamesIndustry.biz](https://www.gamesindustry.biz/making-a-true-detective-game-in-shadows-of-doubt) كيف يعيش المواطنون حياتهم من حول أفعال اللاعب، وأن الضحية غالباً يعرف قاتله، فيصير دفتر عناوينه ومعارفه طريقاً عضوياً إلى الجاني.
-- وتتكامل هذه المحاكاة السلوكية مع الهوية البصرية لمساحات السكان كما يوضح كول جيفريز في [مدونة التطوير 14 عن ألوان الشقق الداخلية](https://colepowered.com/shadows-of-doubt-devblog-14-interior-colours/)، حيث تعكس ألوان وأثاث كل مسكن طبقة وشخصية ساكنه داخل المدينة المولّدة إجرائياً.
+### 7. Taste test
+> **Ask:** If the player shadows a suspect for a full in-game day without a word, will they learn the suspect's real habits, workplace, and at least one hole in the alibi?
+>
+> **Reject if:** citizens stand waiting for the player, or wander at random with no appointments and no physical trace that fits the time of the crime.
 
-### 5. تطبيقها في الإنتاج
-لا تحاول محاكاة 5,000 مواطن فينهار منطق الأدلة والأداء؛ في محرك Godot تكفي **كتلة مركّزة من `40` إلى `120` مواطناً** يدارون بمجدول زمني خفيف (`CitizenScheduleResource` يعمل بتحديث كل `10` ثوانٍ للوكلاء خارج الكاميرا). والأهم هندسياً: اكتب **«مدقق قابلية الحل» (`Solvability Validator`)** يتحقق لحظة توليد القضية من وجود مسارين مستقلين على الأقل يربطان الروتين المادي للجاني بمسرح الجريمة (بصمة + سجل دوام، أو كاميرا + إيصال).
+## 21. Use family resemblance as a fair trap
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-المحاكاة الإجرائية المفتوحة تقع بسهولة في فخ «السكان ذوي الشخصيات البلاستيكية المتشابهة» إذا أُهمل الحوار والتمايز النفسي، أو في فخ «الطريق المسدود» حين يمحو روتين عشوائي دليلاً وحيداً. يجب تقييد المحاكاة بحواجز أمان صارمة (`Deterministic Guardrails`) وإضافة طبقة من الأسرار المكتوبة بعناية لكي لا تشعر المدينة كجداول Excel متحركة.
+**Use when:** you are designing a family photo archive or historical case files.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا قرر اللاعب مراقبة مشتبه به لمدة يوم كامل داخل اللعبة دون أن يكلّمه كلمة واحدة، هل سيكتشف عاداته الحقيقية ومكان عمله وثغرة واحدة على الأقل في حجته الغيابية؟
-> **شرط الرفض:** إذا كان المواطنون يقفون في مكانهم منتظرين اللاعب أو يتجولون عشوائياً بلا مواعيد وأثر مادي متسق مع وقت الجريمة، فالمحاكاة ميتة.
+### 1. Human core
+Real families pass down confusing features, such as one hooked nose or crooked smile across three generations. Drawn on purpose, that turns an old black-and-white photo into a question: is this the father when he was young, or his son in the nineties? The player answers by tying the face to the glasses, the newspaper date, and the background.
 
+### 2. In practice
+- Give each family branch **two fixed `Family Genetic Anchors`** (narrow eyes with an arched brow, or a chin dimple with wavy hair) that pass through father, daughter, and grandchild at a clear `60–75%` similarity.
+- Separate lookalikes with **3 fair signs of time and person**:
+  1. **`Era Tell`:** haircut, shirt collar, and type of photo (warm seventies flash, grainy fifties newspaper print, faded nineties snapshot).
+  2. **A distinctive mark or accessory:** a mole on the right cheek and never the left, round glasses only the uncle wears, a graduation ring on the son's hand.
+  3. **A documented age gap:** the birth date in the records against the publication date of the magazine with the photo.
+- Never make two people impossible to separate. There is always **one decisive clue outside the face** (a magazine date, a party background, a cropped caption).
 
-## 21. تشابه الملامح المتعمد في صور الأرشيف كاختبار لملاحظة التفاصيل (Visual Resemblance Traps in Genealogical Portraits)
+### 3. Dead vs alive
+- **Dead:** family photos drawn at random with no likeness between father and son, or generated with one repeated face for unrelated families, so the player gets lost by accident.
+- **Alive:** two young men share a sharp nose and slanted eyes. One photo is black and white, with a 1968 collar and the logo of a factory that closed in 1974. The other is in color. He has a small scar above the lip and holds an electric guitar. The player ties heredity to time and finds a father and his illegitimate son.
 
-### 1. الجوهر البشري
-في ألعاب الأرشيف وبناء شجرات العائلة، يصبح التعرف على الصور سهلاً ومبتذلاً إذا كان لكل شخص لون شعر وشكل وجه منفصل تماماً عن أقاربه. العائلات الحقيقية تحمل «ملامح متوارثة مربكة» — نفس الأنف المعقوف، نفس الذقن العريضة، نفس الابتسامة المائلة عبر ثلاثة أجيال — وتصميم هذا التشابه العائلي بوعي يحوّل التحديق في صورة أبيض وأسود قديمة إلى تمرين استنتاجي مدهش: «هل هذا هو الأب في شبابه أم ابنه في التسعينيات؟». عندما يجيب اللاعب على هذا السؤال بربط الملامح بنوع النظارة وتاريخ الصحيفة وخلفية الصورة، يذوق حلاوة فحص الأرشيف الحقيقي.
+### 4. In real games
+- For the commercial version of *The Roottrees are Dead*, Robin Ward's post [Building The Roottrees are Dead](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/) documents replacing temporary art with drawings by a professional artist, and building a tool to crop each portrait from the evidence and set its position on the tree.
+- [Thinky Games' review](https://thinkygames.com/reviews/the-roottrees-are-dead-review/) explains that the player must deduce each person's name and last occupation and pick them out in a picture, so the face itself is a lead.
 
-### 2. التنفيذ العملي
-- حدّد لكل فرع عائلي **سمتَين وراثيتين ثابتتين (`Family Genetic Anchors`)** (مثلاً: عيون ضيقة مع حاجب مقوّس، أو غمازة ذقن وشعر مموّج) تمرّان عبر الأب والابنة والحفيد بنسب واضحة (`60–75%` تشابه).
-- فرّق بين المتشابهين عبر **3 مؤشرات سياقية زمنية وشخصية عادلة**:
-  1. **بصمة الحقبة (`Era Tell`):** قصة الشعر، ياقة القميص، نوع عدسة الكاميرا (فلاش السبعينيات الدافئ vs صورة جريدة الخمسينيات المحبّبة vs لقطة التسعينيات الباهتة).
-  2. **الندبة أو الملحق المميز:** شامة على الخد الأيمن لا الأيسر، نظارة مستديرة تلازم العم وحده، أو خاتم تخرّج يظهر في يد الابن.
-  3. **فارق العمر الموثّق:** مقارنة تاريخ ولادة الشخص في السجل بتاريخ نشر المجلة التي ظهرت فيها الصورة.
-- لا تخلق تشابهاً مستحيل التفريق؛ يجب أن يوجد دائماً **دليل حاسم واحد خارج الملامح** (تاريخ مجلة، خلفية حفل، أو تعليق صورة مبتور) يقطع الشك باليقين.
+### 5. In production
+Keep a `BloodlineTraits.md` table in the art guide with `2` hereditary features per branch and `1` non-hereditary mark per person. Apply shared era filters (`1950s_halftone`, `1970s_warm_grain`, `1990s_flash`) as an overlay in Photoshop/Godot. Check that every photo of one person in one decade keeps the moles and eye proportions in exactly the same place.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** صور عائلية مرسومة بشكل عشوائي تماماً بلا أي قرابة شكلية بين الأب وابنه (أو مولّدة بذكاء اصطناعي بنمط وجه واحد متكرر لجميع الأسر الغريبة عن بعضها فيتوه اللاعب بالصدفة لا بالقصد).
-- **حيّ ✅ (ذائقة بشرية):** صورتان متقاربتان جداً لشابين بنفس الأنف الحاد والعيون المائلة؛ لكن الصورة الأولى بالأبيض والأسود بياقة قميص من عام 1968 وفي خلفيتها شعار مصنع أُغلق عام 1974، بينما الثانية ملوّنة لشاب يحمل نفس الملامح مع ندبة صغيرة فوق الشفة ويحمل غيتاراً كهربائياً، فيربط اللاعب الوراثة بالزمن ويكتشف علاقة الأب والابن غير الشرعي.
+### 6. Limits
+If unrelated characters look alike through laziness or `Same-Face Syndrome`, the player is misled and fair deduction is ruined. Use resemblance only when it is intentional, hereditary, and paired with a fair way to tell people apart.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- قدّمت **The Roottrees are Dead** مثالاً ساطعاً على توظيف البورتريهات والصور الأرشيفية؛ ففي عملية تطوير النسخة التجارية التي وثّقها روبن وارد في [مدونة Building The Roottrees are Dead](https://eviltrout.com/blog/2025-01-27-building-the-roottrees/)، جرى استبدال الفن المؤقت برسوم من رسّام محترف، وبُنيت أداة خاصة لقص كل بورتريه من الأدلة وضبط موضعه على الشجرة.
-- وتوضح [مراجعة Thinky Games لـ The Roottrees are Dead](https://thinkygames.com/reviews/the-roottrees-are-dead-review/) أن على اللاعب أن يستنتج لكل فرد اسمه وآخر مهنة له ويميّزه في صورة، فتصبح الملامح نفسها خيط تحقيق لا مجرد زينة.
+### 7. Taste test
+> **Ask:** Given two photos from different generations, does the player notice the likeness, go looking in dates and context, and find a fair sign that settles who is older?
+>
+> **Reject if:** the characters look unrelated, or look alike because one drawing template was reused, which pushes the player into unfair mistakes.
 
-### 5. تطبيقها في الإنتاج
-أنشئ في دليل الرسم «جدول جينات الفروع» (`BloodlineTraits.md`) يخصص `2` ملامح وراثية لكل فرع عائلي و`1` علامة تفريق غير وراثية لكل فرد. طبّق فلاتر حقبة زمنية موحّدة (`1950s_halftone`, `1970s_warm_grain`, `1990s_flash`) كطبقة فوقية في Photoshop/Godot، وتأكد أن جميع صور نفس الشخص في نفس العقد تحافظ على مكان الشامات ونسب العينين بدقة مطلقة.
+## 22. Make every suspect readable at 64 pixels
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تكرر نفس التشابه المضلّل بين شخصيات لا تربطها أي قرابة بسبب كسل الرسام أو «متلازمة الوجه الواحد» (`Same-Face Syndrome`)، سيضلّل اللاعب ويخرب الاستنتاج العادل بالكامل. التشابه البصري سلاح دقيق لا يُستخدم إلا عندما يكون **مقصوداً، وراثياً، ومصحوباً بوسيلة تفريق عادلة**.
+**Use when:** you are tuning cast clarity for pixel art, small resolutions, or crowded screens.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو عرضنا صورتين من جيلين مختلفين لنفس العائلة، هل يلاحظ اللاعب فوراً وجود شبه عائلي يدفعه للبحث في التاريخ والسياق، ثم يجد علامة عادلة تحسم أيهما الأكبر وأيهما الأصغر؟
-> **شرط الرفض:** إذا بدت جميع الشخصيات غريبة عن بعضها بلا قرابة، أو متشابهة بسبب تكرار قالب رسم واحد مما يوقع اللاعب في أخطاء غير عادلة، فالبورتريهات ميتة.
+### 1. Human core
+The player's memory is already full of dates, motives, and evidence. It should not also have to work out who the man in the brown shirt was. A distinct spine, a readable head, and one clear accessory bring the whole file back at a glance, even on a Steam Deck.
 
----
+### 2. In practice
+- Run a `64px Thumbnail Test`. Shrink each sprite or portrait to `64` pixels high. It must stay distinct from the rest of the cast through **3 supports only**:
+  1. **Spine (`Line of Action`):** rigidly straight, leaning in with curiosity, tilted back in arrogance, or slumped in defeat.
+  2. **Head, hair, or hat:** a different geometric crown for each suspect (shiny bald, high bun, wide tilted hat, sharp fringe over one eye).
+  3. **`Single Hook Accessory`:** a long cigar, thick glasses, a wrapped scarf, or a leather bag held to the chest. Never stack 4 accessories that melt together.
+- At low resolutions, clean up the face and shoulders. Replace `Noisy Dithering` and crowded ornament with `Clean Value Shapes`.
 
-## 22. تفريق المشتبهين بوضعية وقوف وأيقونية فورية على الشاشات الصغيرة (Instant Low-Res Pose & Silhouette Readability)
+### 3. Dead vs alive
+- **Dead:** the whole cast stands in the same straight neutral pose, with similar short hair and gray coats covered in fine patterns that turn to mud at 720p. The player mixes up the faces.
+- **Alive:** on a small low-resolution screen you know the old detective by his bent back and dented hat, the doctor by the white glove raised near his chin, and the journalist by her forward lean and raised red notebook, before you read a name.
 
-### 1. الجوهر البشري
-في ألعاب التحقيق، الذاكرة العاملة للاعب مثقلة بالفعل بالتواريخ والدوافع والأدلة؛ فلا يجوز أن يرهق عقله أيضاً بسؤال «لحظة، من كان هذا الرجل صاحب القميص البني؟». عندما تُبنى الشخصية على **وضعية عمود فقري مميزة، وقصة شعر مقروءة، وملحق بصري واحد واضح** حتى على دقة بكسل منخفضة أو شاشة جهاز محمول (Steam Deck)، تتعرف عليها عين اللاعب خلال `0.15` ثانية وتستدعي ملفها النفسي كله في الذاكرة دون عناء.
+### 4. In real games
+- The first *Ace Attorney* characters were designed for the small Game Boy Advance screen (`240x160` pixels), which forces sharp theatrical poses that read at a glance. Kumiko Suekane says in [Turnabout Interview 1](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) that she handled all the graphics, down to the hand-drawn "Objection!" bubble.
+- As a warning, Steam reviews summarized in [VaporLens's report on Return of the Obra Dinn](https://vaporlens.app/app/653530/return_of_the_obra_dinn) list eye strain and trouble telling some similar faces apart in the `1-bit` style among the game's few friction points.
 
-### 2. التنفيذ العملي
-- اخضع كل شخصية في الطاقم لـ **«اختبار الـ 64 بكسل» (`64px Thumbnail Test`)**: صغّر السبرايت أو البورتريه إلى ارتفاع `64` بكسل؛ يجب أن تظل الشخصية مقروءة ومميزة عن كل باقي الطاقم عبر **3 ركائز فقط**:
-  1. **خط القامة والعمود الفقري (`Line of Action`):** مستقيم متشنج، منحنٍ للأمام بفضول، مائل للخلف بغطرسة، أو متهدّل الكتفين بانكسار.
-  2. **شكل الرأس والشعر/القبعة:** تاج هندسي مختلف لكل مشتبه (أصلع لامع، كعكة شعر عالية، قبعة عريضة مائلة، أو غرة حادة تغطي عيناً).
-  3. **ملحق أيقوني وحيد (`Single Hook Accessory`):** سيجار طويل، نظارة سميكة، وشاح ملتف، أو حقيبة جلدية مشدودة للصدر — ولا تكدّس 4 ملحقات تتشابك وتذوب في البكسل.
-- نظّف التفاصيل الصغيرة فوق الوجه والكتفين في الدقات المنخفضة: استبدل التنقيط الكثيف (`Noisy Dithering`) والزخارف المزدحمة بمساحات لون وقيمة صافية (`Clean Value Shapes`) تضمن قراءة الملامح بلا إجهاد للعين.
+### 5. In production
+Add a step to the `Art Review Checklist`: show the full `Cast Lineup` at `25%` size in `Grayscale` for two seconds. If any two characters share a shoulder and head line, change the head angle, collar height, or back before animating a single frame.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** طاقم تحقيق بالبكسل أو 3D يقف جميع أعضائه بنفس وضعية الوقوف العمودية المفرودة (T-pose معدّلة)، بشعر قصير متشابه ومعاطف رمادية مزدحمة بزخارف دقيقة تتوحّل في شاشة 720p أو Steam Deck فتختلط الوجوه في ذهن اللاعب.
-- **حيّ ✅ (ذائقة بشرية):** حتى على شاشة صغيرة بدقة منخفضة، تميّز المحقق العجوز فوراً من انحناءة ظهره وقبعته المقعرة، وتميّز الطبيب من قفازه الأبيض المرفوع قرب ذقنه، وتميّز الصحفية من قامتها المائلة للأمام ومفكرتها الحمراء المرفوعة، قبل أن تقرأ اسماً واحداً.
+### 6. Limits
+Readable does not mean turning ordinary citizens into circus acts with neon hair that breaks a noir world. You can get strong contrast in stance, head, and accessory inside a realistic, restricted palette by relying on geometry, posture, and value instead of loud color.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- صُمّمت شخصيات **Ace Attorney** الأولى لشاشة Game Boy Advance الضئيلة (`240x160` بكسل)، وهو ما يفرض وضعيات مسرحية حادة وأيقونية بصرية تُقرأ في لمحة عين دون تفاصيل مبعثرة. وتقول كوميكو سويكاني في [مقابلة Turnabout Interview 1](https://gyakutensaibanlibrary.blogspot.com/2016/07/turnabout-interview-1-suekane-kumiko.html) إنها تولّت كل الرسوم، حتى فقاعة «Objection!» المرسومة بيدها.
-- وعلى النقيض التحذيري، كشفت مراجعات لاعبي Steam في [تقرير VaporLens لـ Return of the Obra Dinn](https://vaporlens.app/app/653530/return_of_the_obra_dinn) أن إجهاد العين وصعوبة التمييز الفوري لبعض الوجوه المتقاربة في أسلوب `1-bit` كانا من أبرز نقاط الاحتكاك القليلة في تحفة بوب، مما يثبت أن الوضوح الفوري للملامح والوقفة شرط لا يُساوَم عليه في أي دقة عرض.
+### 7. Taste test
+> **Ask:** With every character in the case shrunk to a `64x64` icon in the evidence notebook, can the player tell each suspect apart at once without hovering to read the name?
+>
+> **Reject if:** three or more characters blur together on small screens, or the player needs the name to separate them.
 
-### 5. تطبيقها في الإنتاج
-أضف خطوة فحص تلقائية في مسار الفن (`Art Review Checklist`): اعرض صف الطاقم كاملاً (`Cast Lineup`) بحجم تصغير `25%` وبنسخة تدرج رمادي (`Grayscale`) لمدة ثانيتين؛ إذا تشابهت أي شخصيتين في خط الكتفين والرأس، عدّل زاوية الرأس أو ارتفاع الياقة أو استقامة الظهر فوراً قبل تحريك أي فريم واحد.
+## 23. Give every innocent suspect a shameful secret
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-البحث عن الأيقونية لا يعني تحويل كل مواطن عادي إلى شخصية سيرك بألوان فاقعة وشعر نيون يخرق مصداقية عالم النوار. يمكنك تحقيق تباين حاد في القامة والرأس والملحق داخل باليت ألوان واقعي ومقيّد تماماً، بالاعتماد على **الهندسة والوضعية والقيم الضوئية** لا على الألوان الصارخة.
+**Use when:** you are building believable webs of lies for innocent witnesses.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** عند تصغير جميع شخصيات القضية إلى أيقونات بحجم `64x64` بكسل في دفتر الأدلة، هل يستطيع اللاعب تمييز كل مشتبه به فورياً دون أن يضع مؤشر الفأرة لقراءة الاسم؟
-> **شرط الرفض:** إذا تداخلت ثلاث شخصيات أو أكثر بصرياً على الشاشات الصغيرة أو احتاج اللاعب لقراءة الاسم للتفريق بينها، فالأيقونية البصرية ميتة.
+### 1. Human core
+If the innocent tell the truth and only the killer lies, one caught lie ends the case. In life, and in Agatha Christie, everyone lies: the dignified priest hides a gambling debt, the strict officer an affair. The player then has to separate a lie told from shame from the one told to hide a murder.
 
----
+### 2. In practice
+- Write a `Two-Faced Suspect Card` for each suspect:
+  - **`Public Persona`:** the respectable job or moral image they defend fiercely (pious society lady, honored officer, charitable doctor).
+  - **`Secret Vice`:** a shameful but **non-lethal** act on the night of the crime (stealing a letter, meeting a lover, spying, forging a certificate, running from a debt).
+- Let the vice cause a real `Alibi Conflict`. The suspect lies about where they were at `22:00` because they were breaking into an upstairs safe to steal a debt note.
+- Pay the player when an innocent secret comes out, with **drama and a new fact**. The witness breaks down, confesses, and recalls something seen while hiding: "I swear I was only peeping from the balcony. But I saw someone throw a glove into the sea."
 
-## 23. تناقض الهوية العلنية مع الرغبة السرية لكل مشتبه على متن القضية (Public Persona vs. Secret Vice for Every Suspect)
+### 3. Dead vs alive
+- **Dead:** five suspects on a ship. Four account for the whole night like saints. One stammers and lies about when he had dinner. The player knows the killer before collecting half the evidence.
+- **Alive:** the respected lord lies about being in the smoking room because he was trading spy documents. The officer lies because he slept in a married woman's cabin. The nanny lies because she stole a bottle of morphine. As each lie falls, the circle tightens around the real killer.
 
-### 1. الجوهر البشري
-السبب الذي يجعل معظم ألعاب التحقيق سهلة ومملة هو أن **البريء يقول الحقيقة والقاتل وحده يكذب** — فبمجرد أن تضبط كذبة واحدة، انتهت القضية! أما في الحياة الحقيقية وفي روائع أجاثا كريستي والنوار الحديث، **الجميع يكذب**. القسّ الوقور يخفي ديناً قمارياً، الضابط الصارم يخفي علاقة سرية، والزوجة المتدينة تسرق مجوهرات لتدفع ابتزازاً قديماً. هذه الرذائل الصغيرة تجعل الأبرياء يتصرفون بريبة مقنعة، فتُجبر اللاعب على فصل «الكذبة الخجولة» عن «كذبة القتل» بعقل محقق حقيقي لا بصيد كذبات ساذج.
+### 4. In real games
+- In *Overboard!*, respectable passengers have secrets and weak points the heroine uses to blackmail or frame them. Blackmail is one of the means [Game Developer's article](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) lists for the player to turn suspicion away.
+- Tassing in *Pentiment* is full of people hiding small sins, debts, affairs, and religious doubts, so they dodge the investigator though they are innocent of murder. The team started from the small frictions and feuds among the townspeople ([Game Developer on Pentiment](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment)).
 
-### 2. التنفيذ العملي
-- صمّم لكل مشتبه به في القضية بطاقة من **وجهين متناقضين (`Two-Faced Suspect Card`)**:
-  - **القناع العلني (`Public Persona`):** الوظيفة المحترمة أو الصورة الأخلاقية التي يحميها بشراسة أمام الناس (سيدة مجتمع تقية، ضابط شرف عسكري، طبيب خيري).
-  - **الرذيلة أو السر السري (`Secret Vice`):** فعل مخجل لكنه **غير قاتل** حدث في نفس ليلة الجريمة (سرقة رسالة، لقاء عشيق، تجسس، تزوير شهادة، أو هروب من دين).
-- اجعل السر السري يصنع **تضارباً حقيقياً في الحجة الغيابية (`Alibi Conflict`)**: المشتبه يكذب بشأن مكانه الساعة `22:00` لا لأنه قتل الضحية، بل لأنه كان يقتحم خزانة في الطابق العلوي لسرقة صك دين!
-- كافئ اللاعب لحظة كشف السر البريء بـ **تطهير درامي ومكسب استنتاجي**: عندما ينهار الشاهد البريء ويعترف بسره المخجل، يتذكر تفصيلاً ذهبياً رآه أثناء اختبائه («أقسم أنني كنت أختلس النظر من الشرفة فقط... لكنني رأيت شخصاً يرمي قفازاً في البحر!»).
+### 5. In production
+In each suspect's data (`SuspectData.tres` in Godot), keep `minor_secret_id` and `minor_secret_exposed: bool` fully separate from `is_culprit: bool`. When evidence exposes `minor_secret_id`, do not end the case. Switch the witness from `evasive` to `shaken_cooperative`, so they talk and reveal a new witness or clue against the real killer.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** خمسة مشتبهين في سفينة: أربعة منهم يجيبون بصدق تام وممل عن كل تحركاتهم طوال الليل كأنهم قديسون، وواحد فقط يتلعثم ويكذب بشأن وقت عشائه — فيعرف اللاعب القاتل قبل جمع نصف الأدلة.
-- **حيّ ✅ (ذائقة بشرية):** اللورد المحترم يكذب بشأن وجوده في قاعة التدخين لأنه كان يتبادل وثائق تجسس سراً، والضابط يكذب لأنه نام في كابينة سيدة متزوجة، والمربية تكذب لأنها سرقت زجاجة مورفين؛ وحين تفضح كذبة كل واحد منهم، تضيق الدائرة وتنكشف لك خيوط الليلة الحقيقية التي تقود إلى القاتل الفعلي.
+### 6. Limits
+If the innocents' secrets are worse than the murder (three of them turn out to be serial killers too), the case becomes farce. Every innocent secret also needs a clear deductive payoff, or the player feels they wasted 15 minutes on a useless red herring.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تُجسّد **Overboard!** هذه الديناميكية بعبقرية فائقة؛ إذ يرتدي ركاب السفينة أقنعة اجتماعية محترمة تقابلها أسرار ونقاط ضعف تستغلها البطلة لابتزازهم أو توريطهم. والابتزاز من الوسائل التي يذكرها [مقال Game Developer عن Overboard!](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) للاعب ليصرف الشبهة عن نفسه.
-- وبالمثل، تمتلئ بلدة «تاسينغ» في **Pentiment** بسكان يخفون خطايا صغيرة وديوناً وعلاقات سرية وشكوكاً دينية تجعلهم يراوغون المحقق بشدة رغم براءتهم من جريمة القتل، وهو ما يولّد توتراً اجتماعياً وشكاً خانقاً. وقد بدأ الفريق من الاحتكاكات والخصومات الصغيرة بين أهلها ([تقرير Game Developer عن Pentiment](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment)).
+### 7. Taste test
+> **Ask:** Must the player expose at least one lie by an innocent suspect, born of a shameful personal secret, before learning they are not the killer and getting a decisive lead from them?
+>
+> **Reject if:** all the innocents are completely honest and the killer is the only liar in the room.
 
-### 5. تطبيقها في الإنتاج
-أضف في هيكل بيانات كل مشتبه (`SuspectData.tres` في Godot) حقلين منفصلين: `minor_secret_id` و`minor_secret_exposed: bool` منفصلين تماماً عن `is_culprit: bool`. عند تقديم دليل يفضح `minor_secret_id`، لا تُنهِ القضية؛ بل بدّل حالة الشاهد من `evasive` إلى `shaken_cooperative` ليفكّ عقدة لسانه ويكشف شاهداً أو دليلاً جديداً يضرب القاتل الحقيقي.
+## 24. Put the crime on a family fault line
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت الأسرار السرية للأبرياء أفظع من جريمة القتل نفسها (مثلاً: ثلاثة شهود أبرياء يتضح أنهم قتلة متسلسلون أيضاً)، تنهار مصداقية القضية ويتحول العالم إلى ميلودراما هزلية. كما يجب أن يكون لكل سر بريء **عائد استنتاجي واضح** بعد كشفه حتى لا يشعر اللاعب أنه أضاع 15 دقيقة في مطاردة «رنجة حمراء» بلا فائدة.
+**Use when:** you are building a family or closed village with tangled motives.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يضطر اللاعب إلى فضح كذبة واحدة على الأقل لمشتبه بريء — نابعة من سره الشخصي المخجل — قبل أن يكتشف أنه ليس القاتل ويحصل منه على خيط حاسم؟
-> **شرط الرفض:** إذا كان جميع الأبرياء صرحاء تماماً وكان القاتل هو الكاذب الوحيد في الغرفة، فشبكة المشتبهين ميتة ومكشوفة.
+### 1. Human core
+People rarely kill for money alone. They kill because a younger brother is selling the family legacy, or a tyrant father is choking his children's future. Put a big division of the era inside one house and the dinner table explains the hatred with no invented motive.
 
----
+### 2. In practice
+- Before writing dialogue, draw a fault map that splits the cast along two crossing axes:
+  - **Generation:** the old guard (legacy, power, reputation) vs the new generation (angry at being sidelined, wanting change or a sale of the estate).
+  - **Class or ideology:** those who benefit from the current order vs the marginalized, the servants, or partners whose share was stolen.
+- Give each person the **vocabulary of their camp**. The patriarch talks of duty and the old name, the resentful son of numbers and modernization, the outcast sister of forgotten memories and moral debts.
+- Make the crime land **exactly on the fault line**. The victim was the one blocking the sale of the factory, or the monk holding the oppressive tax records. Every camp then gains something, in belief and in money, from the disappearance.
 
-## 24. تجسيد الصراع الأيديولوجي والطبقي داخل عائلة واحدة متناحرة (Ideological & Generational Fault Lines Inside One Cast)
+### 3. Dead vs alive
+- **Dead:** five relatives trade accusations: "You hate my father because you're greedy!" "No, you're jealous of me!" No history, class gap, or view of life explains the hostility.
+- **Alive:** in one sixteenth-century village, peasants crushed by taxes stand against the rich abbey, the innovating printer against the traditional scribe, the young wife against custom. When the arrogant nobleman is killed, class resentment crosses family revenge and half the village has a convincing reason.
 
-### 1. الجوهر البشري
-الناس لا يقتلون لأجل المال المجرد فقط؛ بل يقتلون لأن أخاهم الأصغر يبيع إرث العائلة، أو لأن الأب المستبد يخنق مستقبل أبنائه، أو لأن العالم القديم ينهار تحت أقدامهم وهم يرفضون الاستسلام. عندما تزرع **انقسامات العصر الكبرى** — الإقطاعي ضد الإصلاحي، المؤسس الرأسمالي ضد الحفيد المتمرد، التقاليد الصارمة ضد الحداثة الانتهازية — داخل بيت واحد أو قرية صغيرة، تصبح مائدة العشاء نفسها برميل بارود لا يحتاج فيه اللاعب إلى «دافع مفتعل» ليفهم لماذا يكره كل فرد الآخر حتى العظم.
+### 4. In real games
+- *Pentiment* condenses the Reformation, peasant revolts, and the tension between abbey and village into a few households, so a conversation over lunch carries class and religious history. Sawyer says in [Game Developer's article](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment) that interactions were built on the characters' personalities and backgrounds.
+- In *The Roottrees are Dead*, an archive covering decades reveals troubled marriages, secret affairs, bitter lawsuits, and maneuvers inside the family company. [Thinky Games' review](https://thinkygames.com/reviews/the-roottrees-are-dead-review/) compares it to an addictive serialized family drama.
 
-### 2. التنفيذ العملي
-- ارسم **«مثلث التصدع العائلي/المجتمعي»** قبل كتابة الحوارات، بحيث ينقسم الطاقم على محورين متقاطعين:
-  - **المحور الجيلي:** الحرس القديم (تمسّك بالإرث والسلطة والسمعة) vs الجيل الجديد (غضب من التهميش، رغبة في التغيير أو تصفية التركة).
-  - **المحور الطبقي/الأيديولوجي:** المستفيدون من النظام القائم vs المهمّشون أو الخدم أو الشركاء المسروق حقهم.
-- امنح كل فرد **لغة ومفردات تخص معسكره**: رب العائلة يتكلم بلغة «الواجب والاسم العريق»، الابن الساخط يتكلم بلغة «الأرقام والتحديث»، والأخت المنبوذة تتكلم بلغة «الذكريات المنسية والديون الأخلاقية».
-- اجعل **الجريمة تقع على خط الصدع بالضبط**: ليس المقتول مجرد شخص غني، بل هو الصمام الذي كان يمنع بيع المصنع، أو الراهب الذي كان يمسك بسجلات الضرائب القمعية، فتصير لكل معسكر مصلحة أيديولوجية ومادية في اختفائه.
+### 5. In production
+Add a simple relationship map (`faction_tension_graph.md`) with at most `3` camps or competing values, never `10` scattered factions. Link each main character to a camp and to **one person inside it they disagree with**, so camps do not become carbon copies. Show the split in furniture and clothes (old, worn, and proud vs new, shiny, and cold).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عائلة مكونة من خمسة أشخاص يتهمون بعضهم في حوارات سطحية: «أنت تكره أبي لأنك طماع!»، «لا، بل أنت تغار مني!»، دون أي جذور تاريخية أو تفاوت طبقي أو رؤية مختلفة للحياة تشرح هذا العداء.
-- **حيّ ✅ (ذائقة بشرية):** داخل قرية واحدة في القرن السادس عشر، يقف الفلاحون المثقلون بالضرائب ضد الدير الثري، والطبّاع المجدّد ضد الناسخ التقليدي، والزوجة الشابة ضد سلطة العرف؛ وحين يُقتل النبيل المتغطرس، يتقاطع الحقد الطبقي مع الثأر العائلي لدرجة أن نصف القرية يملك سبباً مقنعاً لقتله.
+### 6. Limits
+Characters who give long speeches on capitalism or feudalism become loudspeakers for an essay. Always disguise the ideological conflict as a heated personal quarrel over a house, an inheritance, dignity, or a living.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تفوّقت **Pentiment** في تكثيف صراعات الإصلاح الديني وثورات الفلاحين والتوتر بين الدير والقرية داخل بيوت وعائلات محدودة العدد، بحيث يشعر اللاعب أن كل حوار على مائدة غداء يحمل تاريخاً طبقياً ودينياً ثقيلاً. ويقول سوير في [مقال Game Developer عن Pentiment](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment) إن التفاعلات بُنيت على شخصيات أصحابها وخلفياتهم.
-- وفي **The Roottrees are Dead**، لا تقتصر شجرة العائلة على أسماء وتواريخ، بل تكشف عبر أرشيف العقود زيجات مضطربة وعلاقات سرية ودعاوى قضائية مريرة ومناورات داخل شركة العائلة، وهو ما تشبّهه [مراجعة Thinky Games](https://thinkygames.com/reviews/the-roottrees-are-dead-review/) بدراما عائلية متسلسلة جذابة تجعل فك شجرة النسب سرداً لا مجرد لغز.
+### 7. Taste test
+> **Ask:** Does the quarrel in the family or village sum up a class or generational conflict larger than the crime, so the player's relationship with each character depends on where they stand in it?
+>
+> **Reject if:** every suspect has the same motive ("they all want the inheritance") with no real division of values, generation, or class.
 
-### 5. تطبيقها في الإنتاج
-أضف خريطة علاقات بسيطة (`faction_tension_graph.md`) تضم `3` معسكرات أو قيم متصارعة كحد أقصى (لا `10` فصائل مشتتة)، واربط كل شخصية رئيسية بمعسكرها وبـ **شخص واحد داخل معسكرها تختلف معه** لكي لا تتحول المعسكرات إلى نسخ كربونية. انعكس هذا الانقسام بصرياً في الأثاث والثياب (قديم مهترئ فخور vs حديث لامع بارد) لتقرأه العين فوراً.
+## 25. Let the room testify against its owner
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحولت الشخصيات إلى «مكبّرات صوت لمقالات سياسية أو فلسفية» تلقي خطباً طويلة عن الرأسمالية أو الإقطاع بدل أن تتصرف كأفراد من لحم ودم يغارون ويخافون ويحبون، تموت الشخصية ويحل محلها منشور حزبي جاف. الصراع الأيديولوجي يجب أن يتنكر دائماً في هيئة **خلاف شخصي حار على بيت، أو إرث، أو كرامة، أو لقمة عيش**.
+**Use when:** you are dressing suspects' apartments and offices as silent psychological documents.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يختصر خلاف أفراد العائلة أو القرية صراعاً طبقياً أو أجيالياً أكبر من الجريمة نفسها، بحيث تتأثر علاقة اللاعب بكل شخصية بموقفه من ذلك الصراع؟
-> **شرط الرفض:** إذا كانت دوافع جميع المشتبهين نسخة واحدة مكررة («الكل يريد الميراث فقط») دون انقسام قيمي أو جيلي أو طبقي حقيقي بينهم، فالطاقم مسطّح وميت.
+### 1. Human core
+People tidy themselves up when they open the door. Sedatives behind the law books, a family photo face down, or a fridge with one can of food and expensive medicine say more than ten pages of interrogation. An absent suspect's room also wakes the urge to snoop.
 
----
+### 2. In practice
+- Use a `3-Object Psych Profile` in each main suspect's space instead of 50 repeated generic objects:
+  1. **`Front Prop`:** what the suspect wants guests to see (a framed honor, a bookcase arranged for display, old sports trophies).
+  2. **`Private Crack`:** a hidden detail that exposes fragility or obsession (four boxes of sleeping pills in the nightstand, a bin full of torn drafts of an apology, a nail mark where a picture was removed).
+  3. **`Case Anchor`:** a silent clue that ties the personality to the case (a suit cleaning receipt from the night of the incident, a book open at a page on plant poisons).
+- Treat **tidiness** as a psychological variable. A desk lined up with a ruler belongs to someone who hates mess, so an ink stain left on it means sudden panic. An apartment drowning in cigarette butts says the opposite.
+- Do not make every object a lit sign. Let the player spot the contradiction between the framed front and the closed drawer.
 
-## 25. استنطاق الشخصية عبر علاقتها ببيئتها وأغراض مكتبها أو غرفتها (Character Profiling Through Personal Space & Desk Clutter)
+### 3. Dead vs alive
+- **Dead:** five suspects' apartments share the same books and the same copied clean desk. "Evidence #4" lies on a table in the middle of one room like loot.
+- **Alive:** an accountant says he is happy with his simple life. His kitchen has had no fresh food for weeks, and his broken watch stopped on the date his wife left. Behind a religious picture is a worn notebook recording, with frightening precision, his rich neighbor's comings and goings over four months.
 
-### 1. الجوهر البشري
-البشر يتجملون حين يفتحون لك الباب، لكن غرفهم ومكاتبهم لا تعرف الكذب. فوضى الأوراق المكدّسة، زجاجات المهدئات المخفية خلف كتب القانون، صورة عائلية مقلوبة على وجهها، أو ثلاجة فارغة تماماً إلا من علبة طعام واحدة وعلبة دواء غالية — هذه الغرفة «تتكلم» عن صاحبها بأصدق مما سيفعله في عشر صفحات استجواب. في ألعاب النوار، الدخول إلى مساحة مشتبه به غائب يوقظ غريزة التلصص والتحليل النفسي التي تجعل اللاعب يشعر أنه يقرأ عقل الإنسان من رائحة فوضاه.
+### 4. In real games
+- In [Nieman Storyboard's conversation on environmental storytelling](https://niemanstoryboard.org/2011/01/14/harvey-smith-on-environmental-storytelling-and-embedding-narrative/), designer Harvey Smith holds, with Matthias Worch, that a single piece can transform a whole scene, and that an environmental storytelling moment with no identity wastes a chance to say something about the game.
+- In *Shadows of Doubt*, the detective breaks into an apartment and reads its owner through bills, emails, fridge contents, and hidden safe codes ([GamesIndustry.biz](https://www.gamesindustry.biz/making-a-true-detective-game-in-shadows-of-doubt) presents a city whose citizens live independently of the player). Rooms and pockets in *The Case of the Golden Idol* show obsessions and rituals with no interrogation.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة **«الأغراض الثلاثة الفاضحة» (`3-Object Psych Profile`)** في كل شقة أو مكتب لمشتبه رئيسي بدل ملء الغرفة بـ 50 غرضاً عاماً مكرراً:
-  1. **غرض الواجهة (`Front Prop`):** ما يريد المشتبه أن يراه الضيوف (شهادة شرف معلّقة، مكتبة مرتبة للعرض، كؤوس رياضية قديمة).
-  2. **غرض التآكل النفسي (`Private Crack`):** تفصيل خفي يفضح هشاشته أو هوسه (أربع علب أقراص نوم في درج السرير، سلة مهملات مليئة بمسوّدات رسالة اعتذار ممزقة، أو جدار به أثر مسمار لصورة منزوعة).
-  3. **غرض الربط الجنائي (`Case Anchor`):** دليل صامت يربط شخصيته بالقضية بشكل عضوي (إيصال تنظيف بدلة من ليلة الحادث، أو كتاب مفتوح على صفحة عن سموم نباتية).
-- اجعل **مستوى الترتيب والنظافة** نفسه متغيراً سيكولوجياً: مكتب وسواسي مرصوص بالمسطرة يكشف شخصاً يمقت الفوضى (فإذا وجدتُ بقعة حبر متروكة فيه فهذا يعني ذعراً طارئاً!)، مقابل شقة فوضوية غارقة في أعقاب السجائر.
-- احذر من جعل كل غرض «لافتة مضيئة»؛ دع اللاعب يكتشف التناقض البصري بعينه بين الواجهة المعلّقة والدرج المغلق.
+### 5. In production
+In Blender/Godot, build `3` psychological decor kits (`Obsessive_Neat`, `Collapsed_Burnout`, `Performative_Wealth`) for a fast visual base. Then hand-place **3 `Unique Narrative Props`** per main suspect that appear nowhere else in the game. Ban dry inspection text ("This is a coffee cup"). Write a very short observation that does not spoil the deduction ("Three dry coffee rings on old tax papers").
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** خمس شقق لخمسة مشتبهين مختلفين تستخدم جميعها نفس الكتب المكررة ونفس المكتب النظيف المنسوخ، والفارق الوحيد أن «الدليل رقم 4» موضوع فوق الطاولة في منتصف الغرفة كقطعة لووت.
-- **حيّ ✅ (ذائقة بشرية):** تدخل شقة محاسب يدّعي أنه «سعيد بحياته البسيطة»، فتجد مطبخاً بلا طعام طازج منذ أسابيع، ساعته المكسورة متوقفة عند تاريخ رحيل زوجته، وخلف لوحة دينية معلّقة تجد كراساً متآكلاً يسجل فيه بدقة مخيفة مواعيد خروج ودخول جاره الثري طوال أربعة أشهر.
+### 6. Limits
+A room with `40` clickable objects and long useless texts causes `Click Fatigue`. Limit interaction to `6–9` carefully chosen inspection points per room.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- لخّص المصمم المخضرم هارفي سميث هذه الفلسفة بدقة في [حوار Nieman Storyboard عن السرد البيئي](https://niemanstoryboard.org/2011/01/14/harvey-smith-on-environmental-storytelling-and-embedding-narrative/)، إذ يرى مع ماتياس وورش أن قطعة واحدة قد تحوّل المشهد كله، وأن كل لحظة سرد بيئي بلا هوية تضيّع فرصة لقول شيء عن اللعبة.
-- وتنفّذ **Shadows of Doubt** هذا المبدأ على مستوى النظام الحيّ إذ يقتحم المحقق شقة المشتبه فيقرأ شخصيته من فواتيره، ورسائل بريده الإلكتروني، ومخزون ثلاجته، ورموز خزنته المخبأة (ويعرض [تقرير GamesIndustry.biz](https://www.gamesindustry.biz/making-a-true-detective-game-in-shadows-of-doubt) مدينة يعيش مواطنوها حياتهم باستقلال عن اللاعب)، وبالمثل تكشف غرف وجيوب شخصيات **The Case of the Golden Idol** هوسهم وطقوسهم الصامتة دون حرف استجواب.
+### 7. Taste test
+> **Ask:** If the player enters the room before meeting the suspect, can they sketch a precise psychological picture (compulsive, broke, lonely, obsessed) from the desk and room alone?
+>
+> **Reject if:** suspects' rooms are similar decor copies that expose nothing about their owners and hold only the clue dropped in the middle.
 
-### 5. تطبيقها في الإنتاج
-في Blender/Godot، اصنع `3` حزم ديكور سيكولوجي (`Obsessive_Neat`, `Collapsed_Burnout`, `Performative_Wealth`) لتوزيع القاعدة البصرية بسرعة، ثم أضف يدوياً في كل غرفة لمشتبه رئيسي **3 أغراض فريدة (`Unique Narrative Props`)** لا تُنسخ في أي غرفة أخرى في اللعبة. امنع نصوص الفحص الجافة («هذا كوب قهوة») واستبدلها بملاحظة تحليلية قصيرة جداً لا تحرق الاستنتاج («ثلاث حلقات بنّ جاف فوق أوراق ضرائب قديمة»).
+## 26. Bait the suspect's ego wound
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت الغرفة مزدحمة بـ `40` غرضاً قابلاً للنقر وكلها تحمل نصوصاً طويلة غير مفيدة، سيتعب اللاعب من «مسح كل بكسل» (`Click Fatigue`). حصْر التفاعل على `6–9` نقاط فحص مختارة بدقة داخل الغرفة يحافظ على كثافة المعنى ويحترم وقت اللاعب.
+**Use when:** you are designing ways to break a stubborn suspect's silence in interrogation.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو دخل اللاعب غرفة المشتبه به قبل أن يقابله وجهاً لوجه، هل يستطيع رسم صورة نفسية دقيقة له (وسواسي؟ مفلس؟ وحيد؟ مهووس؟) من أغراض مكتبه وغرفته وحدها؟
-> **شرط الرفض:** إذا كانت غرف المشتبهين نسخاً ديكورية متشابهة لا تفضح طباع أصحابها ولا تحمل سوى غرض الدليل المرمي في الوسط، فالبيئة ميتة.
+### 1. Human core
+A seasoned suspect has prepared for shouting and prison threats. They have no plan for the small wound under the arrogance: the fear of being called an amateur, envy of someone better, shame about old poverty. Credit the clever crime to someone else, and their pride answers before they can stop it.
 
----
+### 2. In practice
+- Give each hard main suspect **one specific `Core Ego Wound`**, planted in at least two earlier scenes (an art certificate hung with too much pride, a violent reaction when someone gets their academic title wrong).
+- When the suspect is `Stonewalling`, branch into **3 approaches**:
+  - **Direct legal pressure** fails. The suspect laughs: "Bring me a warrant first."
+  - **Naive sympathy** is mocked and used to dodge the question.
+  - **`Ego Bait`** is an option the player picks knowingly: "Honestly, I think your assistant planned this. It's a bit above your usual level." The suspect loses their temper and corrects a detail only the culprit could know.
+- Build a sharp `Snap Reaction`. The low calm voice jumps to fast and loud, then freezes in silence for one second as they realize it was a trap.
 
-## 26. تعرية غرور المتهم باستفزاز نقطة ضعفه النفسية الدقيقة (Targeting a Suspect's Core Ego Wound)
+### 3. Dead vs alive
+- **Dead:** a numeric persuasion system offers `[Intimidate 75%]` or `[Persuade 60%]`. The roll succeeds and the suspect confesses, and the player has learned nothing about them.
+- **Alive:** an arrogant art critic refuses to speak. The detective has read in the archive that his paintings were rejected in his youth. "Odd thing about this forgery. The technique is childish. Looks like an amateur with no talent." The critic jumps up. "Childish? Mixing the Flemish pigment alone took three weeks!" Then his mouth snaps shut.
 
-### 1. الجوهر البشري
-المتهم الذكي المحنّك لا ينهار حين تصرخ في وجهه أو تهدده بالسجن — إنه مستعد لهذا السيناريو ويجيبك ببرود محامٍ محترف. لكن كل إنسان متغطرس يحمل **جرحاً نرجسياً دقيقاً (`Core Ego Wound`)**: خوفه من أن يُوصف بالهاوي، أو غيرته من عبقري سبقه، أو احتقاره لفقره القديم الذي يحاول محوه. حين يكتشف اللاعب هذه العقدة من الأدلة ويضغط عليها عمداً — عبر مديح ساخر، أو إغفال متعمد لدوره، أو نسبة ذكاء الجريمة لشخص آخر! — يشتعل غرور المتهم ويسقط لسانه قبل أن ينتبه.
+### 4. In real games
+- In *Ace Attorney Investigations 2*, `Logic Chess` turns questioning into a duel over the opponent's pride. The player watches when to provoke and when to stay silent so pride causes the slip. Producer Motohide Eshiro says in [Portraying Mitsurugi Reiji's Conflict](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) that the team took care that it would not become trying every option.
+- In *Disco Elysium*, skills such as `Drama`, `Rhetoric`, and `Empathy` whisper where the other person's ego is cracked: are they faking toughness, do they need their intelligence flattered? [Articy's showcase page](https://www.articy.com/en/showcase/disco-elysium/) notes that the twenty-four skills have recorded voices in the final version.
 
-### 2. التنفيذ العملي
-- حدّد لكل متهم رئيسي صعب المراس **عقدة نرجسية واحدة محدّدة** تُزرع إشاراتها في مشهدين سابقين على الأقل (مثلاً: شهادة فنية معلّقة بفخر مبالغ فيه، أو رد فعل عنيف حين يخطئ أحد في نطق لقبه الأكاديمي).
-- صمّم **تفرّع استجواب من 3 مقاربات** عند وصول المتهم لحائط الصمت (`Stonewalling`):
-  - **الضغط القانوني المباشر:** يفشل ويضحك المتهم ببرود («أحضر لي مذكرة توقيف أولاً»).
-  - **التعاطف الساذج:** يستهزئ به ويستغله للالتفاف.
-  - **طعن الجرح النرجسي (`Ego Bait`):** خيار محدد يصيغه اللاعب بوعي (مثلاً: «في الحقيقة، أظن أن مساعدك هو من خطط لهذه الخدعة الذكية؛ فهي تفوق مستواك المعتاد»)، فيفقد المتهم أعصابه ويصحح لك تفصيلاً لا يعرفه إلا الجاني!
-- اصنع **فاصل استجابة حاد (`Snap Reaction`)**: انتقال فوري من صوت هادئ منخفض إلى نبرة سريعة مرتفعة، يعقبه صمت متجمد لثانية حين يدرك المتهم أنه وقع في الفخ.
+### 5. In production
+Tie the bait to a discovery condition in the dialogue (`unlocked_ego_clue: String`) so it is never a random guess. Once the player finds the clue in the suspect's office or a colleague's testimony, the option appears in the normal color, not in gold that screams "click here to win."
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نظام «إقناع» رقمي بارد يعرض للمتهم زر `[ترهيب 75%]` أو `[إقناع 60%]`؛ يضغط اللاعب الزر فينجح النرد ويعترف المتهم آلياً دون أن يعرف اللاعب شيئاً عن شخصيته أو غروره.
-- **حيّ ✅ (ذائقة بشرية):** ناقد فني متكبر يرفض الإجابة ويلتزم الصمت التام؛ لكن المحقق يقرأ في الأرشيف أن لوحاته رُفضت في شبابه، فيقول له ببرود: «الغريب أن تقنية تزوير اللوحة ساذجة وطفولية... تبدو كعمل هاوٍ بلا موهبة»، فيقفز الناقد غاضباً: «طفولية؟ لقد استغرق خلط الصبغة الفلمنكية وحدها ثلاثة أسابيع!» ثم يطبق فمه مذعوراً.
+### 6. Limits
+If every suspect falls to the same trick ("You're not smart enough to commit this crime!"), the game becomes a predictable comedy. Vary the weak points between professional vanity, family jealousy, perfectionism, and buried guilt. Use the ego trap only on characters whose arrogance is clear from their first scene.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- في **Ace Attorney Investigations 2**، تُحوّل آلية `Logic Chess` الاستجواب إلى مبارزة نفسية على توقيت غرور المتهم وانفعاله؛ إذ يراقب اللاعب متى يستفز الخصم ليخرجه عن طوره ومتى يصمت ليترك غروره يوقعه في الزلّة. ويقول المنتج موتوهيدي إيشيرو في [مقابلة Portraying Mitsurugi Reiji's Conflict](https://gyakutensaibanlibrary.blogspot.com/2016/08/portraying-mitsurugi-reijis-conflict.html) إن الفريق حرص ألا تصير الآلية تجريباً لكل الخيارات.
-- وفي **Disco Elysium**، تتحول المهارات النفسية كـ `Drama` و`Rhetoric` و`Empathy` إلى مستشارين يهمسون للمحقق بنقطة التصدع في غرور المحاور (هل يتظاهر بالصلابة؟ هل يحتاج لتملّق ذكائه لينطق؟). ويذكر [ملف Articy Showcase لـ Disco Elysium](https://www.articy.com/en/showcase/disco-elysium/) أن للمهارات الأربع والعشرين أصواتها المسجّلة في النسخة النهائية.
+### 7. Taste test
+> **Ask:** Is there at least one suspect whom physical evidence alone does not break, so the player must understand their psychological knot and hit it with one smart line?
+>
+> **Reject if:** every suspect gives in to the same generic "threaten" or "persuade" button, with no use of their individual weak points.
 
-### 5. تطبيقها في الإنتاج
-لا تُخفِ الجرح النرجسي كـ «تخمين عشوائي»؛ أضف في بنية الحوار شرطاً مقترناً بالاكتشاف (`unlocked_ego_clue: String`). إذا اكتشف اللاعب المعلومة الممهّدة في مكتب المتهم أو من شهادة زميله، يظهر خيار الاستفزاز الدقيق في شجرة الحوار بلون عادي (لا بلون ذهبي يصرخ «اضغط هنا لتفوز!») ليكون اختياره نابعاً من فهم اللاعب لسيكولوجية الخصم فعلاً.
+## 27. Make witnesses remember how you treated them
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا انهار كل متهم في اللعبة بنفس الحيلة المكررة («أنت لست ذكياً بما يكفي لترتكب هذه الجريمة!»)، تتحول اللعبة إلى كوميديا ساذجة يسهل التنبؤ بها. نوع نقاط الضعف بين **الغرور المهني**، **الغيرة العائلية**، **الهوس بالكمال**، و**الذنب المكبوت** — ولا تستخدم فخ الغرور إلا مع الشخصيات التي بُني تكبّرها بوضوح منذ المشهد الأول.
+**Use when:** you are tying a suspect's body language and tone to the detective's reputation and behavior.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد متهم واحد على الأقل لا ينكسر بالدليل المادي وحده، بل يحتاج من اللاعب أن يفهم عقدته النفسية ويضربها بجملة ذكية تفقده تماسكه؟
-> **شرط الرفض:** إذا استسلم جميع المشتبهين بنفس زر «تهديد» أو «إقناع» العام بلا أي استثمار لنقاط ضعفهم الفردية، فالاستجواب آلي وميت.
+### 1. Human core
+In many detective games you can insult a witness, ask about evidence B in the next line, and get the same friendly portrait. When the witness steps back warily, pities you, or silently despises you after a stupid question, you are talking to someone who sees you.
 
----
+### 2. In practice
+- Replace the affection bar with **3 `Relationship Stance` states** that change within a conversation and across days:
+  1. **`Dismissive / Pitying`:** the lead stumbles, asks embarrassing obvious questions, or looks terrible. The witness lifts their chin, answers curtly, or gives condescending advice that may leak something useful.
+  2. **`Guarded / Hostile`:** the lead pushes hard, threatens, or rudely searches belongings. The witness crosses their arms and their stare freezes. Friendly questions close and sharp confrontation questions open.
+  3. **`Earned Rapport`:** the lead listens to a silence, or recalls a human detail from an earlier talk. The witness's shoulders loosen and they release an emotional fact they would never tell a rude officer.
+- Add `Micro-Reactions` to silent behavior. If the player flips through a notebook on the witness's desk, changes clothes, or stays silent too long, the witness makes a passing remark of `6–10` words that proves they are watching.
 
-## 27. تحول نظرة المشتبه إليك ديناميكياً وفق سلوكك وأسئلتك (Dynamic Relationship Posture Shifts During Inquiry)
+### 3. Dead vs alive
+- **Dead:** in a `Hub Dialogue`, the player picks `[Insult the witness]`. They get one angry line, then the same calm menu, the same default smile, and polite answers to the rest.
+- **Alive:** the witness starts out formal. The detective does not know the simplest facts of the world, or tries a crude bribe. For the rest of the chapter, posture, portraits, and address change from "Detective, sir" to a cold look of pity: "The station will send anyone these days." Some paths close. Others open, because he is no longer a threat.
 
-### 1. الجوهر البشري
-الناس في العالم الواقعي لا يعاملونك بنفس الوجه إذا دخلت عليهم بسخرية متعجرفة كما لو دخلت عليهم بإنصات هادئ ومنكسر. في معظم ألعاب التحقيق البلاستيكية، يمكنك إهانة الشاهد في الجملة الأولى، ثم تسأله في الجملة الثانية عن «الدليل ب» فيجيبك بنفس البورتريه الودود ونفس النبرة وكأن ذاكرته تُمسح كل ثلاث ثوانٍ! عندما يتبدل موقف الشاهد منك **ديناميكياً** — فيتراجع بجسده حذراً، أو يشفق على بؤسك، أو يحتقرك بصمت حين ترتدي معطفاً مثيراً للشفقة أو تطرح سؤالاً غبياً — تشعر أنك تحاور إنساناً يراك فعلاً لا قائمة أسئلة معلّقة في الفراغ.
+### 4. In real games
+- In [Game Developer's article on Disco Elysium's micro-reactive writing](https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-), writer Justin Keenan explains how the game remembers the most trivial decisions, such as shaving your beard, and responds, so you feel that people notice who you are.
+- In *Pentiment*, villagers remember Andreas's insults, compliments, and sympathy, and it shows in how cold or open they are when he needs help. Sawyer says in [Game Developer's article](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment) that the family of whoever you hand over will be upset and elements of the story will change.
 
-### 2. التنفيذ العملي
-- استبدل شريط «المودة» الطفولي بـ **3 حالات موقف علائقي حقيقية (`Relationship Stance`)** تتغير داخل الحوار نفسه وعبر الأيام:
-  1. **الازدراء / الشفقة (`Dismissive / Pitying`):** حين يتعثر البطل، أو يطرح أسئلة بديهية محرجة، أو يظهر بمظهر مزرٍ -> يرفع الشاهد ذقنه، يقتضب إجاباته، أو يتطوع بنصيحة متعالية قد تتسرب منها معلومة مفيدة!
-  2. **الحذر الدفاعي (`Guarded / Hostile`):** حين يضغط البطل بقسوة أو يهدد أو يفتّش الأغراض بوقاحة -> يكتّف الشاهد ذراعيه، تتجمد نظرته، وتنغلق الأسئلة الودية لكن تنفتح أسئلة المواجهة الحادة.
-  3. **الانفتاح الهش (`Earned Rapport`):** حين يُنصت البطل لصمت الشاهد، أو يذكر تفصيلاً إنسانياً من حديث سابق -> يرتخي كتفا الشاهد، ويسمح بخروج معلومة عاطفية لم تكن لتُقال لضابط فظّ.
-- أضف **استجابات مجهرية (`Micro-Reactions`)** لسلوكياتك الصامتة: إذا تصفحتُ مذكرة على مكتبه أثناء الحديث، أو غيرتُ ثيابي، أو صمتُ طويلاً، يجب أن يعلّق الشاهد بجملة عابرة من `6–10` كلمات تثبت أنه يراقبك.
+### 5. In production
+Do not write the dialogue tree 3 times. In Godot, use a `Stance Wrapper`. Each witness has a `stance` variable (`respect`, `guarded`, `pity`) that changes `3` cheap, noticeable things: the greeting and farewell, the default portrait or pose, and `2–3` sensitive lines. The core information stays as written.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حوار قائمة خيارات (`Hub Dialogue`) حيث يختار اللاعب خيار `[إهانة الشاهد]` فيرد الشاهد بجملة غضب واحدة، ثم يعود فوراً إلى نفس القائمة الهادئة ونفس الابتسامة الافتراضية ليجيب عن بقية الأسئلة بأدب.
-- **حيّ ✅ (ذائقة بشرية):** يبدأ الشاهد بمخاطبة المحقق بوقار رسمي؛ فإذا أظهر المحقق جهله بأبسط حقائق العالم أو حاول رشوته بوقاحة، تتغير وضعية الشاهد وبورتريهاته ومخاطبته طوال بقية الفصل من «سيدي المحقق» إلى نظرة شفقة باردة «يبدو أن قسم الشرطة يرسل أي شخص هذه الأيام»، وتُغلق بعض المسارات بينما تفتح مسارات أخرى لأن الشاهد لم يعد يراك تهديداً!
+### 6. Limits
+If an angry witness locks away the only clue that solves the case, you have a `Softlock`. A bad relationship may close the kind route to a fact. It must always leave a harder or costlier one: a secret search, a neighbor's testimony, or a confrontation with counter-evidence.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تُعدّ **Disco Elysium** قمة التفاعل المجهري؛ إذ يشرح الكاتب جاستن كينان في [مقال Game Developer عن الكتابة التفاعلية الدقيقة لـ Disco Elysium](https://www.gamedeveloper.com/business/understanding-the-meaningless-micro-reactive-and-marvellous-writing-of-i-disco-elysium-i-) كيف تتذكر اللعبة أتفه قرارات اللاعب (كحلاقة لحيته) وترد عليها، فتشعر أن من حولك يلاحظون من أنت.
-- وفي **Pentiment**، يتذكر أهل القرية كل إهانة أو مجاملة أو تعاطف أبداه أندرياس، فينعكس ذلك مباشرة في برودة استقبالهم أو انفتاحهم عند طلب المساعدة في التحقيقات المتلاحقة. وفي [تقرير Game Developer عن Pentiment](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment) يقول سوير إن أهل من تسلّمه سينزعجون وتتغير عناصر من القصة.
+### 7. Taste test
+> **Ask:** Play the same interrogation twice, once calm and sympathetic, once rude or chaotic. Do the witness's posture and tone toward you change, and do the effects last into the next scene?
+>
+> **Reject if:** the witness returns to a cold default after one line, as if nothing happened.
 
-### 5. تطبيقها في الإنتاج
-لا تضاعف شجرة الحوار 3 مرات فتنفجر الميزانية! استخدم في Godot نظام **«مبدّلات النبرة والافتتاحية» (`Stance Wrapper`)**: لكل شاهد متغير `stance` (`respect`, `guarded`, `pity`) يغيّر `3` أشياء رخيصة لكن ملموسة جداً: (1) جملة الترحيب والوداع، (2) البورتريه/الوضعية الافتراضية، و(3) استبدال `2–3` أسطر حساسة في التحقيق دون إعادة كتابة المعلومات الأساسية كلها.
+## 28. Make the player's murderer charming and panicked
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تسبب غضب الشاهد في إغلاق الدليل الوحيد اللازم لحل القضية ورمي اللاعب في طريق مسدود (`Softlock`)، ستتحول التفاعلية إلى عقاب مكسور. القاعدة الذهبية: سوء العلاقة قد يُغلق الطريق اللطيف للمعلومة، لكنه يجب أن يبقي **طريقاً بديلاً أصعب أو أكثر كلفة** (تفتيش سري، شهادة جار، أو مواجهة بدليل مضاد) قائماً دائماً.
+**Use when:** you are designing the lead of a `Reverse Whodunit`.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا لعبت نفس مشهد الاستجواب مرتين — مرة بأسلوب متعاطف هادئ ومرة بأسلوب فظّ أو فوضوي — هل تتبدل وضعية الشاهد ونبرة مخاطبته لك وتبقى آثارها ممتدة إلى المشهد التالي؟
-> **شرط الرفض:** إذا عاد الشاهد لوضعه الافتراضي البارد بعد جملة واحدة وكأن شيئاً لم يحدث، فالشخصية دمية جامدة بلا ذاكرة علائقية.
+### 1. Human core
+When the player is the killer trying to get away with it, lazy versions go wrong in two ways. A heartless sadist repels the player, and an innocent forced into it drains the wicked fun. A selfish, quick-tongued lead who is panicking behind a bright smile makes the player an accomplice who tenses at every knock on the door.
 
----
+### 2. In practice
+- Balance **three traits**:
+  1. **`Poise & Wit`:** a sharp tongue, quick flattery, polite evasion, and an elegant look that uses society's expectations.
+  2. **Open selfishness with no fake apology:** do not dress the crime up as charity. Admit the motive (freedom, money, getting rid of an awful husband) so the player enjoys the forbidden game.
+  3. **`Micro-Panic`:** a short inner monologue when the clock runs down or a witness asks something unexpected: "Calm down. Don't look at the floor. The earring's still missing!"
+- Let earlier lies **chase the lead within the same session**. Each lie that covers an old one tightens the noose, and raises the fun of maneuvering or the bitter comedy of exposure.
+- Draw **double portraits**: a smiling face for the people being addressed, and nervous sideways eyes only the player sees.
 
-## 28. القاتل ذو الكاريزما الهشّة في دور البطولة العكسية (Playing the Charming, Panicking Culprit Protagonist)
+### 3. Dead vs alive
+- **Dead:** the killer talks like a movie assassin. "Target eliminated. I will now plant the evidence." There is no tension and no pleasure in the social performance.
+- **Alive:** a glamorous 1930s actress pushed her rich husband off the ship before dawn. She prays aloud with fake innocence, then whispers in panic when she finds her earring fell at the scene. She flirts with the officer to steal his key while her eyes follow the clock toward docking.
 
-### 1. الجوهر البشري
-حين تقلب معادلة التحقيق لتضع اللاعب في جلد **القاتل نفسه** الذي يحاول الإفلات من العقاب (`Reverse Whodunit`)، يقع المصممون الكسالى في أحد خطأين: إما جعل البطل وحشاً سادياً بلا قلب ينفر منه اللاعب، أو جعل البطل بريئاً مضطراً يُفرغ الفكرة من خبثها الممتع. العبقرية النفسية تكمن في «الكاريزما الهشّة»: بطل أو بطلة ماكرة، أنانية، جذابة اللسان، لكنها **مرتبكة وتتنفس الذعر خلف ابتسامتها اللامعة**. هذا التناقض يجعل اللاعب متواطئاً مبتسماً مع حيلها وفي الوقت نفسه متوتراً مع كل طرقة باب قد تفضح كذبتها.
+### 4. In real games
+- Veronica Villensey in *Overboard!* is sarcastic, charming, and cunning under a tight eight-hour limit that fills each lie or frame-up with improvisation. Jon Ingold says in [Game Developer's article on its design](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) that they want the lead attractive, exciting, flawed, and brilliant all at once.
+- In *Overboard!* ([Jon Ingold's GDC talk "The Burden of Proof"](https://www.youtube.com/watch?v=--3meejDM-U)), the contrast between Veronica's social polish and her silent panic over forgotten evidence drives the player to retry with dozens of wicked plans.
 
-### 2. التنفيذ العملي
-- اجمع في كتابة البطل الجاني بين **ثلاث سمات متوازنة**:
-  1. **الجاذبية الذكية (`Poise & Wit`):** لسان حاد، قدرة على الإطراء السريع والمراوغة المهذبة، ومظهر أنيق يستغل توقعات المجتمع لصالحه.
-  2. **الأنانية الصريحة بلا اعتذار زائف:** لا تحاول تبرير الجريمة كعمل خيري؛ اعترف بدافعها الأناني الواضح (الحرية، المال، التخلص من زوج بغيض) ليشعر اللاعب بلذة «اللعبة المحرّمة».
-  3. **الشقوق المرتبكة (`Micro-Panic`):** مونولوج داخلي قصير يفضح التوتر الحقيقي حين تنقص ثوانٍ من الساعة أو حين يسأل شاهد سؤالاً لم تتوقعه («اهدئي... لا تنظري إلى الأرضية... القرط ما زال مفقوداً!»).
-- اجعل **كذبات البطل السابقة تلاحقه في نفس الجلسة**: كلما نسجت كذبة جديدة لتغطية القديمة، يضيق الخناق وتزداد لذة المناورة العصبية أو مرارة الانكشاف المضحك.
-- صمّم **تعبيرات بورتريه مزدوجة للبطل**: وجه خارجي مبتسم للمخاطَبين، وعيون جانبية قلقة أو متوترة لا يراها إلا اللاعب.
+### 5. In production
+Add a record of spoken lies to the dialogue system (`told_lies: Dictionary`, mapping `topic -> claimed_story`). When the player gives a contradictory story to someone who heard the first lie, or who has talked to someone who did, the engine catches it. The lead's expression goes from `charming_poise` to `forced_smile_panic`, and the player may improvise a bolder lie at higher risk instead of getting a game over.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطل قاتل يتكلم بنبرة باردة كآلة قتل سينمائية خالية من القلق («تم التخلص من الهدف، سأقوم الآن بتلفيق الدليل»)، فلا يشعر اللاعب بأي توتر أو سحر إنساني أو متعة في التمثيل الاجتماعي.
-- **حيّ ✅ (ذائقة بشرية):** ممثلة ثلاثينيات فاتنة دفعت زوجها الثري عن ظهر السفينة قبل الفجر؛ تصلي لله ببراءة مصطنعة ثم تهمس لنفسها بذعر وهي تكتشف أن قرطها سقط في مسرح الجريمة، وتغازل الضابط لسرقة مفتاحه بينما عيناها تراقبان الساعة التي تقترب من لحظة الرسو.
+### 6. Limits
+A sadistic, visually disgusting crime, or a weak and innocent victim, turns playful complicity into real revulsion. The role works when the victim is obnoxious or arrogant, as in classic black comedy, and the focus is on clever cover-ups and social survival instead of glorified violence.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- تُعدّ «فيرونيكا فيلينسي» في **Overboard!** التحفة المعيارية لهذا الدور؛ فهي ساخرة فاتنة ماكرة تحت ضغط ثماني ساعات خانقة تجعل كل محاولة كذب أو توريط مليئة بالارتجال والتوتر المبهج. ويقول جون إنغولد في [مقال Game Developer عن تصميم Overboard!](https://web.archive.org/web/20240918053416/https://www.gamedeveloper.com/design/how-get-away-murder-overboard) إنهم يريدون البطل جذاباً ومثيراً ومعيباً ولامعاً في آن واحد.
-- وفي **Overboard!** ([محاضرة Jon Ingold «The Burden of Proof» في GDC](https://www.youtube.com/watch?v=--3meejDM-U)) يعمل التضاد بين لباقة فيرونيكا الاجتماعية السطحية وذعرها الصامت من الأدلة المنسية كمحرك درامي يدفع اللاعب لإعادة المحاولة بعشرات الخطط الخبيثة المختلفة.
+### 7. Taste test
+> **Ask:** Does the player smile along with the culprit's cleverness and, at the same moment, worry that they will slip in front of witnesses?
+>
+> **Reject if:** the lead is cold with no fragility or panic, or hateful and heavy with no charm that makes the player want to conspire with them.
 
-### 5. تطبيقها في الإنتاج
-أضف في نظام الحوار «سجل الأكاذيب المعلنة» (`told_lies: Dictionary` يربط `topic -> claimed_story`). حين يعرض اللاعب رواية متناقضة أمام شاهد حضر الكذبة الأولى أو تواصل مع شاهدها، يلتقط المحرك التناقض فوراً، فتبدّل البطلة تعبيرها من `charming_poise` إلى `forced_smile_panic` وتمنح اللاعب خيار «ارتجال كذبة أجرأ» بمخاطرة أعلى بدل إنهاء اللعبة فوراً.
+## 29. Separate natural change from a forged face
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت الجريمة سادية ومقززة بصرياً أو ضد ضحية ضعيفة بريئة جداً، سيتحول التواطؤ المرح مع الجاني إلى اشمئزاز حقيقي ينهي متعة اللعب. البطولة العكسية تنجح حين يكون الضحية نفسه بغيضاً أو متغطرساً (بأسلوب الكوميديا السوداء الكلاسيكية)، وحين ينصب التركيز على **ذكاء التغطية والبقاء الاجتماعي** لا على تمجيد العنف.
+**Use when:** you are making an inspection game that checks documents and ID photos.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يجد اللاعب نفسه مبتسماً بتواطؤ مع ذكاء البطل الجاني، ومرتبكاً في اللحظة نفسها من الخوف أن يزلّ لسانه أمام الشهود؟
-> **شرط الرفض:** إذا كان البطل الجاني بارداً بلا هشاشة أو ذعر، أو مكروهاً ثقيلاً بلا سحر وكاريزما تدفع اللاعب للتآمر معه، فالتصميم ميت.
+### 1. Human core
+The best moment at an inspection desk is looking up from the passport at the person behind the glass and wondering whether that nose is wider or you are imagining it. Small, fair differences turn people into documents that could be forged.
 
----
+### 2. In practice
+- Generate faces from a `Modular Facial Rig` of independent layers: skull and jaw (`6` templates), nose (`8`), eyes and brows (`8`), mouth (`6`), hair and beard (`10`), and distinguishing marks (`4`: scar, glasses, mole, hat).
+- Draw a strict line between `Allowed Drift` and `Fraud Discrepancy`:
+  - **Allowed:** a slightly different hairstyle, a shaved beard, glasses on or off, a tired expression unlike the old photo. It teaches the player not to rush.
+  - **Fraud:** different bone structure (nose, jaw), an apparent age gap of 25 years, a documented permanent scar that is gone, or a clear mismatch in weight and height on the scale.
+- Add a **small reaction in the eyes** when the player opens `Inspect Mode` or stares too long. A real forger may blink nervously or glance slightly aside. An innocent whose beard changed looks baffled or explains calmly: "I had it cut last month, sir."
 
-## 29. تباين الملامح الوجهية المتكررة مع تغيّر النظرات لاختبار الانتباه (Subtle Facial & Passport Discrepancy Cues)
+### 3. Dead vs alive
+- **Dead:** the forgeries are a joke (a young woman's photo in a bald old man's passport), or a random one-pixel difference that nobody can see, so the penalties are unfair.
+- **Alive:** the traveler has the same hair and glasses as the photo. But his jaw is wider, and his nose is straight where the photo's is hooked. You press compare and his face freezes for a moment. Fingerprints prove the forgery fairly.
 
-### 1. الجوهر البشري
-في ألعاب المكتب وفحص الوثائق، أعظم سحر نفسي هو اللحظة التي ترفع فيها عينك عن جواز السفر لتحدّق في وجه الإنسان الواقف أمامك خلف الزجاج فتهمس في سرك: «لحظة... أنفه هنا أعرض قليلاً، أو وزنه لا يطابق الرقم، أم أنني أتوهّم؟». تدريب عين المحقق على **قراءة البشر أنفسهم كوثائق قابلة للتزوير** — عبر فروق دقيقة لكن عادلة في شكل الفك أو الحاجب أو الندبة أو طول الشعر وتغيّر النظرة — يزرع بارانويا واقعية لذيذة تحوّل كل وجه عابر إلى لغز بصري مشدود.
+### 4. In real games
+- Lucas Pope writes in [the Papers, Please devlog (page 4)](https://dukope.com/devlogs/papers-please/tig-04/) that a traveler's details (face, name, dialogue, nationality, errors) are filled in at random by the game, and that he can force all of them to build story threads. The live face and the faded photo can be compared fairly, with natural variations (a shaved beard, a changed hat) and real forgeries settled by the inspection tool and fingerprints.
+- Player reviews in [VaporLens's report on the game](https://vaporlens.app/app/239030/papers_please) describe its loop of speed, accuracy, and moral decisions, including checking faces against the clock, as addictive.
 
-### 2. التنفيذ العملي
-- صمّم نظام توليد الوجوه في ألعاب التفتيش من **طبقات تشريحية مستقلة (`Modular Facial Rig`)**: شكل الجمجمة والفك (`6` قوالب)، الأنف (`8`)، العينان والحواجب (`8`)، الفم (`6`)، الشعر واللحية (`10`)، والعلامات الفارقة (`4`: ندبة، نظارة، شامة، قبعة).
-- ميّز بدقة صارمة بين **«تغيّر طبيعي مسموح» (`Allowed Drift`)** و**«تزوير حقيقي» (`Fraud Discrepancy`)**:
-  - مسموح (ليس تزويراً): تغيّر تسريحة الشعر قليلاً، حلق اللحية، ارتداء/خلع نظارة، أو تعبير وجه متعب مختلف عن صورة الجواز القديمة — هذا يعلّم اللاعب عدم التسرع!
-  - تزوير حقيقي (مخالفة واضحة): تغيّر بنية العظام (أنف مختلف، فك مختلف، أذنان مختلفتان)، تباين العمر الظاهري بـ 25 عاماً، أو اختفاء ندبة دائمة موثّقة، أو اختلاف واضح في الوزن والطول على المقياس.
-- أضف **رد فعل بصري دقيق للنظرة** حين يفعّل اللاعب وضع المقارنة (`Inspect Mode`) أو يطيل التحديق: المزوّر الحقيقي قد يرمش بتوتر أو يحوّل نظرته جانباً بنسبة طفيفة، بينما البريء الذي تغيّرت لحيته فقط يقف بذهول أو يبرر بهدوء («قصصت شعري الشهر الماضي يا سيدي»).
+### 5. In production
+In Godot, build a `FaceGenerator` that reads a `seed` and composes one `Texture` from separate layers (`head_shape`, `nose`, `eyes`, `mouth`, `hair`, `scar`). For a passport with someone else's photo, change at least two fixed bone layers (`head_shape` plus `nose` or `eyes`) and **keep the hair layer identical**, as a fair trap for the eye. For natural ambiguity, always provide a secondary check (fingerprint, weight, question) that settles the doubt `100%`.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** إما أن تكون صور الجوازات المزورة مضحكة ومكشوفة بوضوح (صورة امرأة شابة لجواز رجل عجوز أصلع دائماً)، أو تكون الفروق شبه مستحيلة الرؤية بفارق بكسل واحد عشوائي يجعل اللاعب يتلقى عقوبات غير عادلة ويسبّ اللعبة.
-- **حيّ ✅ (ذائقة بشرية):** يقف أمامك مسافر بنفس الشعر والنظارة في صورة الجواز؛ لكن حين تقارن بتمعن تلاحظ أن فكّه أعرض وأنفه مستقيم بينما أنف الصورة معقوف، فتضغط زر المقارنة، يتجمد وجهه للحظة، ثم تطلب منه «مسح البصمات» لتثبت التزوير بعدالة تامة.
+### 6. Limits
+If the photo is blurry or tiny (`< 32x32px`) and nobody can make out the nose or eyes, punishing a mismatch is cheating and players will ask for refunds. Visible differences and a second confirmation method are both mandatory.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- ذكر لوكاس بوب في [مدونة تطوير Papers, Please (الصفحة 4)](https://dukope.com/devlogs/papers-please/tig-04/) أن تفاصيل المسافر (الوجه والاسم والحوار والجنسية والأخطاء) تملؤها اللعبة عشوائياً، وله أن يفرضها كلها لبناء خيوط قصصية. والنتيجة مطابقة عادلة بين الوجه الحيّ في الكابينة وصورة الجواز الباهتة، مع إتاحة «تباينات طبيعية» (كحلق اللحية أو تغيّر القبعة) وتباينات تزوير حقيقية تُحسم بأداة الفحص والبصمات.
-- وتُظهر مراجعات اللاعبين في [تقرير VaporLens لـ Papers, Please](https://vaporlens.app/app/239030/papers_please) أن حلقتها التي توازن بين السرعة والدقة والقرار الأخلاقي، بما فيها التدقيق في الوجوه تحت عقارب الساعة، توصف بأنها إدمانية.
+### 7. Taste test
+> **Ask:** Can an attentive player catch a false identity from the structure of the face, even when hair or clothes match, with a fair way to verify when in doubt?
+>
+> **Reject if:** facial forgeries are always trivially obvious, or impossible to see and punished with no second way to verify.
 
-### 5. تطبيقها في الإنتاج
-في محرك Godot، ابْنِ `FaceGenerator` يقرأ بذرة (`seed`) لتركيب `Texture` مدمج من طبقات منفصلة (`head_shape`, `nose`, `eyes`, `mouth`, `hair`, `scar`). عند توليد «جواز مزور بصورة شخص آخر»، بدّل طبقتين عظميتين ثابتتين على الأقل (`head_shape` + `nose` أو `eyes`) مع **إبقاء طبقة الشعر مطابقة** كفخ بصري عادل يختبر عين اللاعب لا مجرد لون الشعر! وعند وجود التباس طبيعي، وفّر دائماً خطوة تحقق ثانوية (بصمة/وزن/سؤال) تحسم الشك بنسبة `100%`.
+## 30. Make the town remember a wrong verdict
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت صورة الجواز مشوّشة أو صغيرة جداً (`< 32x32px`) لدرجة يستحيل معها تمييز شكل الأنف أو العينين، فإن معاقبة اللاعب على خطأ مطابقة الصورة يصبح غشاً تصميمياً يولّد استرداداً فورياً للأموال. الوضوح البصري للفروق ووجود «آلية تأكيد ثانية» (كالبصمات) خط أحمر لا يُتجاوز.
+**Use when:** you are designing the consequences of verdicts and failure that moves the story forward.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب منتبه اكتشاف تزوير الهوية عبر مقارنة البنية الحقيقية للوجه بصورة الوثيقة (رغم تطابق الشعر أو الملابس)، مع امتلاكه وسيلة فحص عادلة للتحقق عند الشك؟
-> **شرط الرفض:** إذا كانت التزويرات الوجهية تافهة مكشوفة دائماً، أو مستحيلة الرؤية ومعاقِبة بلا وسيلة تحقق ثانية، فالنظام ميت وغير عادل.
+### 1. Human core
+A red buzzer and a retry make a wrong accusation free. It costs something when you accuse an innocent because time ran out, and in the next chapter the wife turns her face away and a seat in the tavern stays empty.
 
----
+### 2. In practice
+- Apply `No-Undo Verdict Persistence`. Once a verdict is given, save it for good and let the game go on with the results (`Failing Forward`).
+- Show the weight of an unjust verdict (or a correct but harsh one) in later chapters through **4 signs**:
+  1. **Body language and eye contact:** relatives do not always shout. It hurts more when they shut the door, stop smiling, or look at the ground as you pass.
+  2. **`Absence Scar`:** an empty seat at dinner, a boarded-up shop, or a new grave with the name of the person you condemned.
+  3. **What they call the detective:** "Detective, sir" if you earned respect, a whispered "the state's hangman" or "the blind one" if you wronged a loved innocent.
+  4. **A late, painful, undramatic hint:** one or two chapters later, a passing clue suggests you had the wrong person executed. It neither stops play nor erases your mistake.
 
-## 30. الندم المتأخر وتغيّر نظرة المجتمع للبطل بعد الحكم الظالم (Community Memory & Reputation Scars After a Verdict)
+### 3. Dead vs alive
+- **Dead:** the player accuses an innocent and a red window says "Wrong deduction! Try again from your last save." Or the story moves on and everyone is as warm as ever.
+- **Alive:** short of time, the detective accuses the old monk on incomplete evidence, and he is executed. Seven years later, the abbey servant's daughter will not look the detective in the eye. The monk's pupil, now a hard man, says, "The ink on your papers killed an innocent man."
 
-### 1. الجوهر البشري
-العدالة في ألعاب التحقيق المقلدة بلا ثمن؛ إذا أخطأت، يظهر لك صوت جرس أحمر وتعيد المحاولة فتنتهي القضية بابتسامة نظيفة. لكن في الذائقة النوار العميقة، **الحكم الذي تصدره يلتصق بوجهك إلى الأبد**. حين تتهم شخصاً بريئاً — لأن وقتك نفد أو لأن أدلتك كانت ناقصة أو لأنك انخدعت بمظهره — ثم تسير في الشارع في الفصل التالي فتجد زوجته تدير وجهها عنك بصمت، وصديقك القديم يرفض مجالستك، ومقعد المقتول يظل فارغاً في الحانة، يتسلل إلى روح اللاعب ندم إنساني حقيقي أشد إيلاماً وأعمق فناً من أي شاشة «Game Over».
+### 4. In real games
+- *Pentiment* never tells you for certain whether your verdict was right. You live for decades among the widows, children, and neighbors of the people you sent to execution, with their coldness and grief, as documented in [Game Developer's article](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment).
+- In *Lacuna*, filed case sheets are final, and the results show in partners, the city, and later news. [VaporLens's report on Lacuna](https://vaporlens.app/app/1364100/lacuna_a_scifi_noir_adventure) records praise for the impact of choices and complaints about no manual save. Before release, the team wrote in its [devlog on Game Developer](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) that a wrong answer leads to a less fortunate continuation, not a stop.
 
-### 2. التنفيذ العملي
-- طبّق مبدأ **«لا تصفير بعد الحكم» (`No-Undo Verdict Persistence`)**: بمجرد تسليم ورقة الاتهام أو النطق بالحكم، يُحفظ القرار نهائياً وتستمر اللعبة بآثاره (`Failing Forward`).
-- جسّد ثقل الحكم الظالم (أو حتى الحكم الصحيح القاسي) في **4 إشارات مجتمعية ملموسة** في الفصول اللاحقة:
-  1. **تغيّر لغة الجسد والتواصل البصري:** ذوو المتهم لا يصرخون دائماً؛ أحياناً يكون الأشد إيلاماً أن يغلقوا الباب في وجهك، أو يتوقفوا عن الابتسام، أو ينظروا للأرض بصمت كلما مررت بهم.
-  2. **فراغ المكان (`Absence Scar`):** مقعد فارغ على مائدة العشاء، دكان مغلق بألواح خشبية، أو قبر جديد في فناء القرية يحمل اسم من أدنته.
-  3. **تحوّل لقب المحقق:** يناديك أهل الحي «حضرة المحقق» إذا نلت احترامهم، أو يهمسون «جلاد السلطة» أو «الأعمى» إن أخطأت بحق بريء محبوب.
-  4. **انكشاف متأخر مؤلم (غير مسرحي):** دليل عابر بعد فصل أو فصلين يلمّح لك بمرارة أن الشخص الذي أعدمته لم يكن الجاني الحقيقي، دون أن يوقف اللعب أو يمحو خطأك.
+### 5. In production
+Keep a light dictionary of case decisions in the world save (`WorldMemory.tres` in Godot): `verdicts = { "case_01": { "accused": "npc_id", "was_guilty": false } }`. At the start of each later chapter, the scene manager reads it, replaces the condemned character with an absence object, swaps the greeting of 3 to 5 connected characters to a cold, hurt version, and triggers a short news item or whisper about the result.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يتهم اللاعب شخصاً بريئاً، فتظهر نافذة حمراء «استنتاج خاطئ! أعد المحاولة من آخر نقطة حفظ» — أو تمضي القصة لكن في المشهد التالي يتعامل جميع الشخصيات مع المحقق بنفس الحفاوة المعتادة وكأن أحداً لم يُسجن ظلماً بالأمس.
-- **حيّ ✅ (ذائقة بشرية):** بسبب ضيق الوقت، يتهم المحقق الراهب العجوز بأدلة ناقصة فيُعدم؛ وعندما يعود إلى القرية بعد سبع سنوات، ترفض ابنة خادم الدير النظر في عينيه، ويجد تلميذ الراهب قد تحول لشخص متجهم قاسٍ يذكّره ببرود أن «الحبر على أوراقك قتل رجلاً بريئاً»، فيحمل اللاعب الذنب فوق كتفيه لآخر لحظة في اللعبة.
+### 6. Limits
+If one mistake makes everyone hate the player for the rest of the game, guilt becomes gloom and they quit. Mix the reactions: the victim's family thanks you, the accused's family loathes you, some neighbors forget, and one silent wound stays.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- قدّمت **Pentiment** ذروة هذه الذاكرة المجتمعية الموجعة؛ إذ لا تخبرك اللعبة أبداً بشكل قاطع ما إذا كان حكمك صحيحاً أم ظالماً، لكنها تجبرك على العيش وسط أرامل وأبناء وجيران من أرسلتهم للإعدام ومواجهة برودهم وحقدهم وحزنهم عبر العقود، كما وثّق [تحليل Game Developer لـ Pentiment](https://www.gamedeveloper.com/design/the-value-of-small-storytelling-in-obsidan-s-next-rpg-pentiment).
-- وفي **Lacuna**، تواجه تبعات أوراق القضية المسلَّمة بلا تراجع في وجوه الشركاء والمدينة وفي الأخبار اللاحقة. ويرصد [تقرير VaporLens لـ Lacuna](https://vaporlens.app/app/1364100/lacuna_a_scifi_noir_adventure) إشادة بأثر الخيارات مع شكوى من غياب الحفظ اليدوي، وكان فريقها قد كتب قبل الإصدار في [مدونة تطوير Lacuna على Game Developer](https://www.gamedeveloper.com/design/detective-game-design-puzzles-vs-story-lacuna-devlog-) أن الإجابة الخاطئة تقود إلى استمرار أقل حظاً لا إلى توقف.
-
-### 5. تطبيقها في الإنتاج
-أضف في ملف حفظ العالم (`WorldMemory.tres` في Godot) قاموساً خفيفاً يحفظ قرارات القضايا (`verdicts = { "case_01": { "accused": "npc_id", "was_guilty": false } }`). في بداية كل فصل لاحق، يقرأ مدير المشهد هذا القاموس ليعدّل تلقائياً: (1) إخفاء الشخصية المدانة ووضع غرض «أثر غياب» في مكانها، (2) تبديل سطر تحية 3–5 شخصيات مرتبطة بها إلى النسخة المجرّحة الباردة، و(3) تفعيل خبر قصير أو همسة عابرة تذكّر اللاعب بنتيجة حكمه دون إطالة مملة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا عاقبت اللعبة اللاعب على خطأ واحد بتحويل جميع شخصيات العالم إلى أعداء كارهين يرفضون التحدث معه طوال بقية اللعبة، ستتوقف المتعة ويتحول الذنب إلى كآبة طاردة تدفع اللاعب للانسحاب. وزّع ردود الفعل بواقعية بشرية: أهل الضحية يشكرونك بينما أهل المتهم يمقتونك، وبعض الجيران ينسون مع الوقت بينما يبقى جرح واحد صامت حاضراً ليذكّرك بثمن العدالة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أخطأ اللاعب واتهم بريئاً في الفصل الأول، هل سيلتقي في الفصل التالي بوجه إنساني واحد على الأقل تغيّرت نظرته إليه وأشعره بوزن ذلك الحكم الظالم دون شاشة «أعد المحاولة»؟
-> **شرط الرفض:** إذا محا النظام الخطأ بإعادة تحميل تلقائية، أو نسي المجتمع كله مصير المتهم في الفصل التالي، فقد مات الضمير الأخلاقي للعبة.
+### 7. Taste test
+> **Ask:** If the player accuses an innocent in chapter one, does at least one person in the next chapter look at them differently and make them feel that verdict, with no "try again" screen?
+>
+> **Reject if:** the system erases the mistake with an automatic reload, or the whole community forgets the accused by the next chapter.

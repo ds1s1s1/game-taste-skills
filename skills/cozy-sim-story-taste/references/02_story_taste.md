@@ -1,944 +1,985 @@
-# ذائقة القصة والسرد (Story, Worldbuilding & Emotional Arc) — محاكاة وإدارة مع قصة وشخصيات قوية
-
-> **ملاحظة تحريرية للوكيل والمخرج الإبداعي:** هذا المرجع ليس قائمة «تزيين درامي» تُلصق فوق لعبة إدارة بعد اكتمال أنظمتها، بل هو بوصلة ربط السرد بالحلقة اليدوية اليومية حتى يصبح كل كوب أو نبتة أو غرفة تُبنى سطراً حياً في القصة.
-> اقرأ جدول الفهرس السريع للوصول إلى الذائقة المطابقة للمشكلة التصميمية الراهنة (بنية الأقواس، إيقاع العواطف، التفرع عبر الحِرفة، أو ضبط النبرة)، ولا تكتفِ بالقراءة النظرية بل طبّق قواعد «التنفيذ العملي» ومرّر المخرجات عبر «اختبار الذائقة».
-> إذا رسب المشهد أو النظام في «شرط الرفض»، أعد بناءه من الجذر؛ فالسرد الوعظي الناعم أو نسخ كليشيهات الاسترخاء السطحية هو أسرع طريق للاسترداد على Steam.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-| :--- | :--- | :--- | :--- |
-| 01 | قلب وعد التراكم: إدارة تُفضي إلى الوداع | Inverting Accumulation into Letting Go | عند تصميم الدافع البنيوي لنظام البناء والرعاية |
-| 02 | الحلقة المريحة كوعاء آمن للعواطف الثقيلة | The Cozy Safe-Container Emotional Paradox | عند الموازنة بين دفء الروتين وثقل الثيمة الإنسانية |
-| 03 | الحكاية الحميمة كمرآة لقضايا المجتمع الكبرى | Micro-Narratives as Systemic Social Mirror | عند معالجة قضايا اجتماعية وطبقية دون خطابات وعظية |
-| 04 | تلطيف الإجهاد العاطفي بفترات العمل المنزلي | Grief-Buffering Through Domestic Routine | عند هندسة إيقاع التنفس بين الذرى الحزينة والأنشطة اليدوية |
-| 05 | السرد بالاستنتاج المادي لا بالعرض الإخباري | Artifact-Driven Deductive Narrative | عند كشف الغموض عبر الوثائق والموسوعة والملاحظات الملموسة |
-| 06 | نهايات تحددها الدقة المهنية لا شريط الخير والشر | Competence-Driven Multi-Ending Branching | عند تصميم تفرّع النهايات عبر قرارات الحِرفة لا أزرار الأخلاق |
-| 07 | رهانات الحياة العادية ضد كليشيه إنقاذ العالم | Ordinary-Lives Stakes Over Save-the-World Tropes | عند ضبط حجم الصراع المركزي ليبقى إنسانياً وملموساً |
-| 08 | التجاور المثير بين الدفء المنزلي والغموض الكوني | Cozy-Uncanny Tonal Juxtaposition | عند دمج أجواء المتجر الدافئ مع لغز مظلم أو سوريالي |
-| 09 | تمكين اللاعب من اختيار توقيت لحظات الوداع والذروة | Player-Paced Emotional Thresholds | عند تصميم بوابات الرحيل أو لحظات التحول العاطفي الكبرى |
-| 10 | المتجر كـ«مكان ثالث» تتقاطع فيه خطوط الحياة | The Shop as a Narrative Third Place | عند بناء هوية المقهى أو المتجر كملاذ محايد للقاءات اليومية |
-| 11 | إزالة القتامة المبتذلة عن ثيمة الفقد والرحيل | Demystifying Loss with Warmth and Dignity | عند كتابة المرض أو الموت أو الوداع بكرامة ودفء صادق |
-| 12 | ضفيرة الأقواس السردية لشدّ رحلة 15–40 ساعة | Braided Short-Medium-Long Story Arcs | عند منع ترهّل منتصف اللعبة في حملات الإدارة الطويلة |
-| 13 | مكافأة الذاكرة العاطفية باستدعاء تفاصيل مبكرة | Callback Memory Payoffs Across Days | عند ربط تفاصيل الليالي الأولى بلحظات متأخرة مؤثرة |
-| 14 | الهروب الريفي الصادق الذي يواجه الواقع لا ينكره | Grounded Escapism That Confronts Reality | عند كتابة فانتازيا الهروب من المدينة دون تزييف سكري |
-| 15 | التصميم السردي بالحذف والتركيز الصافي | Narrative Design by Subtraction | عند تقليص الأنظمة الزائدة كي تتنفس العلاقة الإنسانية |
-| 16 | السرد الصامت عبر أثر قراراتك في العالم | World-State Consequence Storytelling | عند ترجمة النتائج بصرياً في المباني والسكان بلا شرح |
-| 17 | نضج البطل عبر مرآة حكايات الزبائن | Protagonist Arc Reflected Through Customers | عند بناء قوس داخلي هادئ لبطلٍ يعمل مستمعاً وراعياً |
-| 18 | الكوميديا العبثية كوقود لتصعيد اللغز الرئيسي | Absurdist Wit Balancing Mystery Escalation | عند استخدام الطرافة والغرابة لتخفيف ثقل اللغز الممتد |
-| 19 | شبكة علاقات مستقلة بين الزبائن أمام عينيك | Autonomous Inter-NPC Story Webs | عند جعل السكان يعيشون صراعاتهم وصلحهم بمعزل عن اللاعب |
-| 20 | الحس الطبقي وكرامة العمل خلف المنضدة | Labor & Working-Class Narrative Subtext | عند توظيف تعب العمل والإيجار لبناء صدق اجتماعي حاد |
-| 21 | الانكشاف الطبقي لأسرار السكان مع تعمّق الثقة | Trust-Gated Backstory Layers | عند تقسيم أسرار الشخصيات على مراحل صداقة مكتسبة |
-| 22 | الهدف البسيط كعمود فقري لاستكشاف حر | Simple Anchor Goal for Freeform Wandering | عند تثبيت دافع وجداني واضح يجمع الانحرافات الاختيارية |
-| 23 | الندم غير المكتمل والانغلاق الواقعي غير المثالي | Unresolved Regret & Imperfect Closure | عند تجنّب النهايات السحرية الكاملة وترك أثر إنساني صادق |
-| 24 | الصحيفة اليومية والبريد كنوافذ على العالم الخارجي | Diegetic Daily Newspapers & Mail Feed | عند ربط المتجر المغلق بنبض المدينة والأحداث الجارية |
-| 25 | انقلاب المألوف البسيط إلى كشف عاطفي مباغت | Subverting the Mundane Premise | عند إخفاء قلب عاطفي عميق خلف فرضية يومية خفيفة |
-| 26 | اقتصاد المتجر كقصة إحياء مجتمعي شامل | Community Revitalization Narrative Arc | عند ربط نمو أرباحك بعودة الحياة والأمل إلى بلدة منسية |
-| 27 | السخرية الذكية من طقوس السلطة والولاء الأعمى | Satirical Power-Dynamics Storytelling | عند توظيف المحاكاة اللطيفة لنقد الزعامة والانقياد بمرح لاذع |
-| 28 | إيقاع متدرّج لدخول الشخصيات الجديدة لمنع التكدّس | Staggered Cast Introduction Pacing | عند جدولة ظهور الضيوف حتى ينال كل واحد مساحته الكاملة |
-| 29 | بصمة المبدع الصادقة ضد السرد المؤسسي البارد | Authentic Authorial Vulnerability | عند ضخّ أسئلة الكاتب الحقيقية بدل القوالب التسويقية المعلّبة |
-| 30 | خاتمة تأملية هادئة تبقى في البال لأيام | Quiet Contemplative Epilogue Resonance | عند إغلاق الرحلة بلحظة سكون وصورة راسخة بدل الصخب |
-
----
-
-## 01. قلب وعد التراكم: إدارة تُفضي إلى الوداع (Inverting Accumulation into Letting Go)
-
-### 1. الجوهر البشري
-تُدرّب ألعاب الإدارة التقليدية دماغ اللاعب على غريزة واحدة: التكديس الأبدي، توسيع المزرعة، وتجميد السكان كأصول دائمة لا تغادر. حين تقلب هذه القاعدة وتجعل كل غرفة تبنيها ووجبة تطبخها وسيلةً لتهيئة ضيف عزيز للرحيل النهائي، تتحول الميكانيكا من «ملكية» إلى «رعاية مؤقتة». يشعر اللاعب بوخزة إنسانية صادقة لأن الجهد اليدوي المبذول يثبّت التعلّق قبل أن يطلب منه التخلّي، فيصبح الوداع ملموساً لا مجرد مشهد حزين يُشاهد من بعيد.
-
-### 2. التنفيذ العملي
-- اجعل ترقية مسكن الضيف أو تلبية طلباته المفضلة تقرّبه حسابياً من نقطة الوداع (3 إلى 5 محطات رعاية ملموسة)، لا من البقاء الدائم.
-- قدّم أول وداع مبكراً في الساعات الـ 3 إلى 4 الأولى عبر شخصية قريبة لتأسيس العقد النفسي مبكراً قبل أن يظن اللاعب أن الموارد تُجمع للتخزين.
-- أبقِ أثراً مادياً شاغراً بعد الرحيل (بيتاً صامتاً، أداةً، أو زهرةً تذكارية) بدلاً من مسح وجود الضيف من الخريطة، لتتحول المساحة نفسها إلى سجل للذاكرة.
-- اربط الفائدة الميكانيكية بعد الوداع بتذكّر الراحل (ترقية تفتح منطقة جديدة عبر زهرة روحية) كي لا يبدو الفقد خسارةً رقميةً بحتة تدفع اللاعب لمنع الرحيل قسراً.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة محاكاة تمنحك 12 ضيفاً دائمين بمقياس مودة يمتلئ بالهدايا، ثم في المشهد الأخير فجأةً يُعلن نص جامد أن «الوقت قد حان للوداع» مع شاشة نتائج تسرد إحصاءاتك دون أن يختفي أحد من الروتين اليومي.
-- **حيّ ✅ (ذائقة بشرية):** تصمم غرفة النسيج لضيفك وتجمع له حبوب القهوة المفضلة وتتقن وجبته الدقيقة، ثم يطرق بابك ذات صباح ليطلب منك الإبحار به إلى البوابة؛ وعندما تعود للسفينة يبقى بيته قائماً على السطح خالياً يصفر فيه الهواء.
+# Cozy sim with story: story
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Make every upgrade lead toward a goodbye](#01-make-every-upgrade-lead-toward-a-goodbye) | You are designing the underlying motive of a building and care system. |
+| 02 | [Use cozy routine to carry heavy themes](#02-use-cozy-routine-to-carry-heavy-themes) | You are balancing the warmth of routine against a heavy human theme. |
+| 03 | [Show social issues through small daily symptoms](#03-show-social-issues-through-small-daily-symptoms) | You are handling class or social issues and want to avoid preaching. |
+| 04 | [Put quiet chores between emotional peaks](#04-put-quiet-chores-between-emotional-peaks) | You are pacing the space between sad peaks and manual activities. |
+| 05 | [Let players deduce the story from objects](#05-let-players-deduce-the-story-from-objects) | You are revealing a mystery through documents, an encyclopedia, or physical notes. |
+| 06 | [Let the player's craft decide the ending](#06-let-the-players-craft-decide-the-ending) | You want endings to branch on craft decisions and not on morality buttons. |
+| 07 | [Keep the stakes the size of ordinary life](#07-keep-the-stakes-the-size-of-ordinary-life) | You are setting the scale of the central conflict. |
+| 08 | [Keep the shop warm and the outside strange](#08-keep-the-shop-warm-and-the-outside-strange) | You are combining a warm shop with a dark or surreal mystery. |
+| 09 | [Let the player choose when to say goodbye](#09-let-the-player-choose-when-to-say-goodbye) | You are designing departure gates or major emotional turning points. |
+| 10 | [Make the shop a third place](#10-make-the-shop-a-third-place) | You are building a café or shop's identity as neutral ground for daily encounters. |
+| 11 | [Write illness and death in warm light](#11-write-illness-and-death-in-warm-light) | You are writing illness, death, or a farewell with dignity and honest warmth. |
+| 12 | [Braid short, medium, and long arcs](#12-braid-short-medium-and-long-arcs) | You need to stop a 15 to 40 hour management campaign from sagging in the middle. |
+| 13 | [Bring back early details days later](#13-bring-back-early-details-days-later) | You are linking details from the first nights to moving moments late in the game. |
+| 14 | [Let the countryside have real problems](#14-let-the-countryside-have-real-problems) | You are writing an escape-from-the-city fantasy without sugarcoating it. |
+| 15 | [Cut systems until the conversation can breathe](#15-cut-systems-until-the-conversation-can-breathe) | You are cutting surplus systems to make room for the human relationship. |
+| 16 | [Show consequences on the daily route](#16-show-consequences-on-the-daily-route) | You are turning outcomes into visible changes in buildings and residents, without explanation. |
+| 17 | [Mirror the protagonist's wound in the customers](#17-mirror-the-protagonists-wound-in-the-customers) | You are building a quiet inner arc for a protagonist who works as a listener and caretaker. |
+| 18 | [Use deadpan comedy to lighten the mystery](#18-use-deadpan-comedy-to-lighten-the-mystery) | You are using humor and oddity to relieve the weight of a long mystery. |
+| 19 | [Give residents relationships without the player](#19-give-residents-relationships-without-the-player) | You want residents to fight and make up independently of the player. |
+| 20 | [Make work behind the counter feel like work](#20-make-work-behind-the-counter-feel-like-work) | You are using tiredness and rent to build sharp social honesty. |
+| 21 | [Open character secrets in four trust layers](#21-open-character-secrets-in-four-trust-layers) | You are dividing a character's secrets across stages of earned friendship. |
+| 22 | [Anchor free exploration to one simple goal](#22-anchor-free-exploration-to-one-simple-goal) | You need one clear emotional motive to hold optional detours together. |
+| 23 | [Leave one or two arcs unhealed](#23-leave-one-or-two-arcs-unhealed) | You want to avoid perfect endings and leave an honest human trace. |
+| 24 | [Bring the city in through paper and mail](#24-bring-the-city-in-through-paper-and-mail) | You are connecting an enclosed shop to the city and current events. |
+| 25 | [Hide a deep story under a light premise](#25-hide-a-deep-story-under-a-light-premise) | You are hiding an emotional core behind a light everyday premise. |
+| 26 | [Let shop profits bring the town back](#26-let-shop-profits-bring-the-town-back) | You are linking profit growth to the return of life in a forgotten town. |
+| 27 | [Make the player laugh at their own power](#27-make-the-player-laugh-at-their-own-power) | You are using a cute sim to satirize leadership and blind obedience. |
+| 28 | [Introduce new characters one at a time](#28-introduce-new-characters-one-at-a-time) | You are scheduling guests so that each one gets full space. |
+| 29 | [Write from the team's own fears](#29-write-from-the-teams-own-fears) | You want to bring the writer's real questions in, in place of packaged marketing templates. |
+| 30 | [End on a quiet, playable epilogue](#30-end-on-a-quiet-playable-epilogue) | You are closing the journey with stillness and one lasting image. |
+
+## 01. Make every upgrade lead toward a goodbye
+
+**Use when:** you are designing the underlying motive of a building and care system.
+
+### 1. Human core
+Management games train one habit: stockpile, expand, and keep residents as permanent assets. Reverse it, so that every room you build and every meal you cook prepares a guest to leave for good, and the player stops owning people and starts looking after them for a while. The manual work creates the attachment before the game asks the player to give it up. That is why the goodbye hurts more than a sad scene watched from a distance.
+
+### 2. In practice
+- Upgrading a guest's home or meeting their favorite requests moves them measurably closer to departure, across 3 to 5 concrete care milestones. It never buys permanent residence.
+- Stage the first goodbye within the first 3 to 4 hours, with a character the player is close to, before they conclude that resources are for hoarding.
+- Leave a vacant physical trace: a silent house, a tool, a memorial flower. Never wipe the guest off the map.
+- Tie the mechanical gain after a goodbye to remembering the person, such as a spirit flower that unlocks a new region. If the loss is purely numerical, players will block the departure.
+
+### 3. Dead vs alive
+- **Dead:** 12 permanent guests with affection meters that fill up with gifts. In the last scene a text box announces "The time has come to say goodbye," a results screen lists your stats, and nobody has left the daily routine.
+- **Alive:** you design a weaving room for your guest, track down their favorite coffee beans, and finally get their dish right. One morning they knock and ask you to sail them to the gate. When you come back, their house is still on deck, empty, with the wind whistling through it.
+
+### 4. In real games
+In *Spiritfarer*, Gwen, the first spirit to join you, teaches you to build her house and learn her preferences, then asks to leave early, which breaks the illusion that residents are yours. Creative director Nicolas Guérin says on the [Origin Story Podcast](https://www.originstory.show/episodes/nick-guerin) that the game was designed to let players experience caring for the dying. [Cambridge's Good Death project](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) observes that the management mechanics gain their meaning by serving the spirits' preparation to cross over.
+
+### 5. In production
+Give each guest an explicit state machine: `ARRIVED -> NESTING -> FULFILLED -> READY_TO_DEPART -> MEMORIAL`. In Godot, keep `HousingNode` separate from `ResidentActor`. On `MEMORIAL`, remove the actor and keep the building, with a slight lighting change and one reflective interaction.
+
+### 6. Limits
+If a departure wrecks the economy (a whole factory lost, or income that cannot be replaced), players will resent caring and leave quests unfinished on purpose. Goodbyes forced every 30 minutes numb the player and turn loss into a checklist.
+
+### 7. Taste test
+> **Ask:** Does the player physically notice the guest's absence in the daily routine, without being punished economically for having treated them well?
+>
+> **Reject if:** the guest vanishes after the farewell with no trace in the environment, or their departure breaks the production loop so players neglect them to keep them working.
+
+## 02. Use cozy routine to carry heavy themes
+
+**Use when:** you are balancing the warmth of routine against a heavy human theme.
+
+### 1. Human core
+Warmth does not mean removing pain from the game. Grinding coffee, cooking soup, or hearing rain on the window puts the player in a mood to listen. When loneliness, loss, or burnout comes up in that setting, they take it in without the defensive sarcasm they would bring to an action game.
+
+### 2. In practice
+- Establish the safety ritual in the first 10 minutes: a constant low ambient sound (rain, calm waves, a crackling fire), warm light, and a repeated hand movement with no pressure of losing.
+- Bring the heavy theme in gradually, at about 70% familiar routine to 30% heavy emotional exposure. No dramatic shock before the player knows the room.
+- Attach a hard confession to a concrete act of service: a hot cup pushed across, a favorite meal, a short hug. The player then has a gentle physical response and is not stuck in front of sad text.
+- Do not cut the lights to black or bring in funeral violins on every painful line. Leave the visuals warm and let the contrast keep the scene honest.
+
+### 3. Dead vs alive
+- **Dead:** a pastel café where a stranger delivers a long monologue about their "shattered childhood" in the first two minutes. Then comes a throwaway joke and a celebration horn when you hand over the cup.
+- **Alive:** for three nights a customer talks about his ordinary job while you listen to the rain and steam the milk. On the fourth night, as you set the hot cup down, he pauses. "I called home on Sunday. My daughter asked who it was."
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في *Spiritfarer*، غوين — أول روح ترافقك — تعلّمك بناء بيتها وتفضيلاتها ثم تطلب الرحيل باكراً لتكسر وهم «امتلاك السكان». ويقول المخرج الإبداعي نيكولاس غيران في مقابلة [Origin Story Podcast](https://www.originstory.show/episodes/nick-guerin) إن اللعبة صُممت ليختبر اللاعب العناية بمن يحتضرون. وتلاحظ قراءة [جامعة كامبريدج لمشروع Good Death](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) أن آليات الإدارة تكتسب معناها لأنها في خدمة تهيئة الأرواح للعبور.
-
-### 5. تطبيقها في الإنتاج
-صمّم آلة حالة لكل ضيف تمر بأربع مراحل صريحة: `ARRIVED -> NESTING -> FULFILLED -> READY_TO_DEPART -> MEMORIAL`. في محرك مثل Godot، افصل `HousingNode` عن `ResidentActor` بحيث عند انتقال الحالة إلى `MEMORIAL` يُزال الممثل وتبقى البنية المعمارية مع تغيّر طفيف في الإضاءة وتفاعل تأملي وحيد، مما يوفر أصولاً جديدة ويعظّم الأثر العاطفي بلا تضخيم في النطاق.
+### 4. In real games
+The *Coffee Talk* team says in [Game Developer's deep dive](https://www.gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-) that the design rests on simplicity and comfort. In play, the rhythm of making warm drinks and the rainy night music form a safe space where racism and family pressure can be discussed without pushing players away. *Spiritfarer*'s director says in [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that the team wanted to treat death with warmth and kindness, and that hugging became central because it reinforces care through mechanics. [Evan Hill's notes on *VA-11 Hall-A*](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) describe how mixing cocktails in a warm bar turns a harsh cyberpunk city into intimate conversation.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا جعلت رحيل الشخصية يعاقب اقتصاد اللاعب بشدة (كأن تخسر مصنعاً كاملاً أو دخلاً لا يُعوّض)، سيكره اللاعب الرعاية وسيجمّد إكمال المهام عمداً لتفادي الخسارة. كذلك فإن إجبار الوداع بوتيرة متلاحقة كل 30 دقيقة يبلّد المشاعر ويحوّل الفقد إلى قائمة تصفية ميكانيكية.
+### 5. In production
+Separate the constant mood layer (`AmbienceLayer`: rain, lighting, steam) from the dramatic layer (`BeatLayer`: text tone, plus a deliberate musical silence of 1.5 to 3 seconds on the pivotal line). The split guards against melodrama without expensive cinematics.
+
+### 6. Limits
+Drop the heavy part for fear of upsetting players and you get a sugary simulator that is forgotten the moment it closes. Make every night and every guest a crushing tragedy and the safe container breaks: players feel drained and quit to get away from the gloom.
+
+### 7. Taste test
+> **Ask:** Does the warm handwork create enough safety for the wound to land harder than it would in a conventional dramatic scene?
+>
+> **Reject if:** routine and tragedy run side by side with no tactile link, or the world has been emptied of real pain to protect the "cozy vibes."
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يشعر اللاعب بغياب الضيف مادياً في روتين المكان بعد رحيله دون أن يُعاقَب اقتصادياً على إحسانه إليه؟
-> **شرط الرفض:** أن يُمحى الضيف بلا أثر بيئي بعد مشهد الوداع، أو أن يؤدي رحيله إلى تعطيل حلقة الإنتاج فيتعمّد اللاعب إهماله لإبقائه في العمل.
+## 03. Show social issues through small daily symptoms
 
----
+**Use when:** you are handling class or social issues and want to avoid preaching.
 
-## 02. الحلقة المريحة كوعاء آمن للعواطف الثقيلة (The Cozy Safe-Container Emotional Paradox)
+### 1. Human core
+Adult players pull away when characters recite slogans that read like an opinion column. Put class prejudice, a collapsing job market, or racism into one small detail on a café counter, such as a daughter afraid to tell her father who her partner is, or a worker counting out rent in coins. The player works out the rest.
 
-### 1. الجوهر البشري
-يخطئ الهواة حين يظنون أن «الدفء» يعني تفريغ اللعبة من الألم أو الجدية؛ فالعكس هو ما يفسّر سحر هذا التصنيف. الطقوس اليدوية المألوفة — طحن البن، طبخ الحساء، سماع المطر خلف الزجاج — تخفض دفاعات اللاعب النفسية وتُدخل جهازه العصبي في حالة أمان وإصغاء. وعندما يطرح النص وسط هذا الدفء جرحاً حقيقياً كالوحدة أو الفقد أو الإرهاق، لا يصدّه اللاعب بدفاعية السخرية كما يفعل في ألعاب الأكشن، بل يستقبله بقلب مفتوح فيصيب عمقاً مضاعفاً.
+### 2. In practice
+- Use the microscope rule. Nobody discusses "capitalism" or "racial bias" as abstract nouns. They complain that their pay is two days late, or about how the guard at the gate of the rich neighborhood looked at them.
+- Spread viewpoints across customers who share the room: a tired worker, an ambitious journalist, a kind police officer in trouble. Avoid the pairing of perfect victim and cartoon villain.
+- Tie each big issue to a physical object: a pile of bills, an abusive job ad in the newspaper, a recipe whose ingredients got expensive because one corporation cornered the supply.
+- Let the player reach the meaning in silence after the customer leaves. Cut any closing line that sums up the moral of the night.
 
-### 2. التنفيذ العملي
-- ثبّت أولاً «طقس الأمان» الحسي في الدقائق الـ 10 الأولى: صوت بيئي ثابت منخفض التردد (مطر، موج هادئ، طقطقة نار)، إضاءة دافئة، وحركة يدوية متكررة لا تفرض ضغط خسارة.
-- أدخل الثيمة الثقيلة بالتدريج بنسبة 70% روتين مألوف ودفء يومي مقابل 30% انكشاف عاطفي ثقيل، فلا تبدأ بصدمة درامية قبل أن يألف اللاعب جدران المكان.
-- اربط لحظة الاعتراف الصعب بفعل خدمة ملموس (مدّ كوب ساخن، تقديم وجبة مفضلة، عناق قصير) ليملك اللاعب استجابة جسدية لطيفة بدل الجلوس عاجزاً أمام نص حزين.
-- تجنّب خفض الإضاءة فجأة إلى ظلام قاتم أو تفجير موسيقى كمان جنائزية عند كل سطر مؤلم؛ اترك الدفء البصري يعمل كمتناقضٍ يحفظ صدق المشهد.
+### 3. Dead vs alive
+- **Dead:** an elf sits down and gives a 6-paragraph speech: "Our society suffers from systemic racism, and we must all embrace our differences to build a better world!" Then she sips her coffee and smiles.
+- **Alive:** a young elf keeps turning his spoon. "Mom's fine with dinner. She just asked me not to say my fiancée's name at the table." He puts the spoon down. "Her people drain people, apparently." One verb carries a whole inheritance of prejudice.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مقهى ملون بالباستيل يرمي عليك في أول دقيقتين مونولوجاً طويلاً من زبون غريب عن «طفولته المدمرة»، ثم يعود فوراً لنكتة سطحية وبوق احتفال عند تسليم الكوب.
-- **حيّ ✅ (ذائقة بشرية):** تصغي لصوت المطر وتبخّر الحليب بهدوء لزبون جاء لثلاث ليالٍ متتالية يتحدث عن عمله العادي، وفي الليلة الرابعة بينما تضع الكوب الساخن أمامه يتوقف لحظة ويبوح بخوفه الصامت من أن عائلته لم تعد تتعرف عليه.
+### 4. In real games
+[Class & Games](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee) shows how *VA-11 Hall-A* exposes precarious work in a dystopian economy through Jill's daily worries: her rent, her bills, and a commission that depends on getting drinks right. Kris Antoni Hadiputra says in [Unwinnable's *Coffee Talk* interview](https://unwinnable.com/2020/04/29/cozy-in-the-cafe-kris-antoni-hadiputra-on-developing-coffee-talk/) that they wanted the stories to mirror their own experiences and the state of the world. In the game, Baileys and Lua's romance and the strain of Gala's hospital job reflect prejudice and social stigma in a recognizable modern setting.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-يقول فريق Coffee Talk في [تحليل Game Developer لتصميم Coffee Talk](https://www.gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-) إن تصميم اللعبة قائم على البساطة والراحة؛ وفيها يجتمع إيقاع تحضير المشروبات الدافئة وموسيقى الليل الممطر فتتكوّن مساحة «علاجية» آمنة تسمح بمعالجة قضايا العنصرية والضغط العائلي بألفة غير منفّرة. وبالمثل يقول مخرج Spiritfarer في [مقال Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن الفريق أراد تناول الموت بدفء ولطف، وإن العناق صار مركزياً ليعزّز العناية بالآخرين ميكانيكياً، فيما التقطت مراجعة [Evan Hill للعبة VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) كيف حوّل مزج الكوكتيلات داخل حانة دافئة قسوة مدينة سايبربانك إلى بوح إنساني حميم.
+### 5. In production
+While writing, keep a two-column translation table for each character: the *structural issue* (never written in dialogue) and the *concrete daily symptom* (what is said over the counter). Store contextual hints as light data tags (`world_topic: housing_rent`) so they recur in the morning paper and in the lines of two different customers, with no large branching charts.
 
-### 5. تطبيقها في الإنتاج
-افصل طبقة «الجو الثابت» (`AmbienceLayer`: صوت المطر/الإضاءة/البخار) عن طبقة «النبض الدرامي» (`BeatLayer`: نبرة النص/صمت موسيقي مدروس لمدة 1.5–3 ثوانٍ عند الجملة المفصلية). هذا الفصل التقني البسيط يمنع فخ الإفراط الميلودرامي ويحافظ على سلامة الوعاء المريح دون الحاجة لمشاهد سينمائية مكلفة.
+### 6. Limits
+Once a conversation becomes a long ideological debate and the writer forgets that the speaker has moods and contradictions, the game turns into an awareness leaflet. Cramming 10 global issues into one small town makes it read like a checklist.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تخلّيت عن الجزء الثقيل تماماً خشية إزعاج اللاعب، تنهار اللعبة إلى «محاكي سكري بلا وزن» يُنسى فور إغلاقه. وفي المقابل، إذا حوّلت كل ليلة وكل ضيف إلى مأساة ساحقة متصلة، يتكسر الوعاء الآمن ويشعر اللاعب بالاستنزاف العاطفي فيغلق اللعبة هرباً من الكآبة.
+### 7. Taste test
+> **Ask:** With every abstract political and social term deleted from the script, is the issue still clear and painful from the details of daily life alone?
+>
+> **Reject if:** a single line of dialogue sounds like a press release or an awareness tweet aimed at the player, where a specific personal incident should be.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يخلق التفاعل اليدوي الدافئ مساحة أمان تجعل الجرح الإنساني أشدّ وقعاً مما لو قُدّم في مشهد درامي تقليدي؟
-> **شرط الرفض:** أن يسير الروتين في وادٍ والمأساة في وادٍ آخر بلا رابط لمسي، أو أن يفرغ العالم من أي ألم حقيقي بدعوى الحفاظ على «الأجواء اللطيفة».
+## 04. Put quiet chores between emotional peaks
 
----
+**Use when:** you are pacing the space between sad peaks and manual activities.
 
-## 03. الحكاية الحميمة كمرآة لقضايا المجتمع الكبرى (Micro-Narratives as Systemic Social Mirror)
+### 1. Human core
+People cannot take two heavy emotional peaks in a row without going numb or pulling away. Harvesting wheat, pruning trees, fishing, or milling flour gives the player room to digest what just happened. Come back from a painful goodbye to a small garden that needs watering and bread that needs baking, and the grief settles quietly.
 
-### 1. الجوهر البشري
-ينفر اللاعب البالغ غريزياً من المحاضرات السياسية والأخلاقية المباشرة التي تضع في فم الشخصيات شعارات جاهزة كأنها مقال رأي. لكن حين تلمس القضايا الكبرى — التحيز الطبقي، تآكل سوق العمل، أو العنصرية — عبر تفصيل صغير فوق منضدة مقهى، كابنة تخشى إخبار والدها بهوية شريكها أو عامل يحسب ثمن الإيجار بالقرش، يدرك اللاعب المنظومة كاملة بذكائه الخاص دون أن يشعر أن الكاتب يلقّنه درساً.
+### 2. In practice
+- After each major peak, place a routine buffer of 8 to 15 minutes of hands-on play with no heavy conversations and no new crisis requests.
+- Pick buffer activities that need light sensory attention: timing a fishing rod, lighting the oven, gathering wood on a sunny island. Keep out complex economic sums that raise tension.
+- Give a gentle return signal after the peak: a cheerful character meets you with a silent hug, or a window of calm weather opens. Do not throw 3 sad quests at a player who has just come back from a farewell.
+- Track narrative tension on a pacing chart across chapters so that two characters' peaks never fall on the same day or the same voyage.
 
-### 2. التنفيذ العملي
-- طبّق قاعدة «العدسة المجهرية»: لا تجعل الشخصية تناقش «النظام الرأسمالي» أو «التحيز العرقي» كأسماء مجرّدة؛ اجعلها تشكو من تأخر راتبها يومين، أو من نظرة حارس الأمن عند مدخل الحي الراقي.
-- وزّع وجهات النظر بين زبائن مختلفين داخل المساحة نفسها (عامل مرهق، صحفي طموح، شرطي طيب القلب ومأزوم) لتعكس تعقيد المجتمع بدلاً من ثنائية «ضحية مثالية ضد شرير كرتوني».
-- اربط تفاصيل القضايا الكبرى بأغراض مادية في العالم: فاتورة متراكمة، إعلان توظيف متعسف في الصحيفة، أو وصفة طعام نادرة ارتفع ثمن مكوناتها بسبب احتكار شركة كبرى.
-- اترك للّاعب حرية استخلاص المعنى في صمت بعد أن يغادر الزبون؛ تجنّب أي جملة ختامية تلخّص «العِبرة الأخلاقية» للّيلة.
+### 3. Dead vs alive
+- **Dead:** the moment a beloved character's death scene ends, a quest window pops up from a second character weeping over a similar tragedy. Two hours of continuous crying later, the player quits from exhaustion.
+- **Alive:** you say goodbye to a spirit at the gate and sail back under a calm sun. You catch two fish, cook soup for a cheerful guest, and shear the sheep for a few silent minutes. The tears arrive there, late, because you finally had time to feel it.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية جنية تجلس أمامك وتلقي خطبة من 6 فقرات: «إن مجتمعنا يعاني من العنصرية الممنهجة ويجب علينا جميعاً أن نتقبل اختلافاتنا لنبني عالماً أفضل!» ثم تشرب قهوتها وتبتسم.
-- **حيّ ✅ (ذائقة بشرية):** شاب جنيّ يحرّك ملعقته بعصبية وهو يحكي لك كيف طلبت منه أمه «ألا يذكر اسم خطيبته» في العشاء العائلي لأن عائلتها «تستنزف الناس»؛ الكلمة الواحدة تكشف إرثاً كاملاً من التمييز دون وعظ واحد.
+### 4. In real games
+*Spiritfarer*'s director says in [Game Developer's report](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that balancing drama with lightness was one of the design challenges. In play, the farming, cooking, weaving, and calm sailing act as rhythmic buffers between trips to the Everdoor. [Cambridge's reading](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) treats the daily management of these small details as what matters at the end of a life. In *Stardew Valley*, the morning farm routine is a place to recover after heavy heart events such as Shane's crisis. Eric Barone says in his [Cheerful Ghost interview](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley) that he does not want players to feel the game is trying to get them down.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في [مقال Class & Games التحليلي](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee)، يتجلى كيف تعرّي *VA-11 Hall-A* هشاشة العمل في اقتصاد الديستوبيا عبر هموم جيل اليومية مع إيجار شقتها، وفواتيرها، وعمولتها المرهونة بدقة المشروب، بينما يقول كريس أنتوني هاديبوترا في [مقابلة Unwinnable حول Coffee Talk](https://unwinnable.com/2020/04/29/cozy-in-the-cafe-kris-antoni-hadiputra-on-developing-coffee-talk/) إنهم أرادوا القصص مرآة لتجاربهم وأحوال العالم؛ ففيها تتحول قصة الحب بين بايليز ولوا أو ضغط غالا في عمله الليلي كمسعف إلى مرايا صادقة للتحيز والوصمة الاجتماعية في عالم معاصر مألوف.
+### 5. In production
+Add an emotional cooldown to `NarrativeDirector` (`emotional_cooldown_days = 1` or `cooldown_minutes = 10`) that stops any event tagged `HEAVY_BEAT` from firing right after another one. It is about 5 lines of code, and it prevents the random event collisions that ruin pacing in nonlinear games.
 
-### 5. تطبيقها في الإنتاج
-أثناء جلسة الكتابة، أنشئ لكل شخصية «جدول ترجمة» من عمودين: *القضية البنيوية* (لا تُكتب أبداً في الحوار) مقابل *العَرَض اليومي الملموس* (ما يُقال فعلاً فوق المنضدة). خزّن التلميحات السياقية كوسوم بيانات خفيفة (`world_topic: housing_rent`) لتتردد تلقائياً في أخبار الصحيفة الصباحية وحوارات زبونين مختلفين دون الحاجة لمخططات تفرّع ضخمة.
+### 6. Limits
+If the buffer runs past 45 to 60 minutes of repeated gathering with no new dialogue and no flash of story, rest becomes grind. The emotional thread snaps and the player forgets what they were feeling.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-حين تنقلب المحادثة إلى مناظرة أيديولوجية مطوّلة ينسى فيها الكاتب أن المتكلم إنسان له مزاج وتناقضات، يفقد المكان سحره وتتحول اللعبة إلى نشرة توعوية مملة. كما أن حشر 10 قضايا عالمية كبرى في بلدة صغيرة يفقدها صدقها ويجعلها قائمة تحقق مصطنعة.
+### 7. Taste test
+> **Ask:** After the game's hardest scene, does the player get 10 minutes of quiet manual work before another tragedy takes over the screen?
+>
+> **Reject if:** two heavy scenes can play on the same day with no time barrier, or the routine break turns into tense, demanding tasks that destroy the calm.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا حذفت كل المصطلحات السياسية والاجتماعية المجردة من النص، هل تبقى القضية الكبرى واضحة وموجعة من خلال تفاصيل الحياة اليومية وحدها؟
-> **شرط الرفض:** وجود سطر حواري واحد يشبه بياناً صحفياً أو تغريدة توعوية تُلقى مباشرةً على مسمع اللاعب بدلاً من حادثة شخصية ملموسة.
+## 05. Let players deduce the story from objects
 
----
+**Use when:** you are revealing a mystery through documents, an encyclopedia, or physical notes.
 
-## 04. تلطيف الإجهاد العاطفي بفترات العمل المنزلي (Grief-Buffering Through Domestic Routine)
+### 1. Human core
+Players feel clever when they are the ones who connect the wax seal on a torn letter, a margin note in an old encyclopedia, and a word a visitor let slip three days ago. An exposition dump leaves them listening while history is dictated.
 
-### 1. الجوهر البشري
-القلب البشري لا يحتمل ذروتين عاطفيتين ثقيلتين متتاليتين دون أن يتخدّر أو ينفر. في ألعاب الإدارة السردية، العمل المنزلي — حصاد القمح، تقليم الشجر، صيد السمك، أو طحن الدقيق — ليس «حشواً يقطع القصة»، بل هو الغرفة التي يتنفس فيها اللاعب ليهضم ما شعر به للتو. عندما تعود من مشهد وداع مؤلم فتجد نفسك تسقي حديقةً صغيرة وتخبز خبزاً دافئاً في صمت، يترسخ الحزن بهدوء ويتحول إلى تأمل شافٍ بدل اختناق درامي.
+### 2. In practice
+- Split every major secret into 3 separate physical clues in different channels, such as a plant description in the encyclopedia, hidden coordinates on a clue card, and an incomplete statement from a visitor. No single clue settles the puzzle.
+- Give the player in-world tools for organizing and annotating: labels they write themselves, a magnifying glass, a folding map. Do not let an automatic quest log make the connection for them.
+- Every scrap of paper or object carries a visible human trace (an ink stain, shaky handwriting, a torn-out page) that tells part of the story before the text is read.
+- Never follow a deduction with dialogue that explains it. Confirm it in the world: a hidden location opens, or a visitor's tone changes because they are shocked that you know.
 
-### 2. التنفيذ العملي
-- افصل كل ذروة عاطفية كبرى بـ «منطقة عازلة روتينية» تستغرق بين 8 و15 دقيقة من اللعب اليدوي الخالي من المحادثات الثقيلة أو طلبات الأزمات الجديدة.
-- اجعل النشاط العازل يتطلب تركيزاً حسياً خفيفاً (توقيت صنارة الصيد، إشعال الفرن، جمع أخشاب على جزيرة مشمسة) لا معادلات اقتصادية معقدة تثير التوتر.
-- أمِّن «إشارة عودة لطيفة» بعد الذروة: كأن تستقبلك شخصية مرحة بعناق صامت أو تفتح أمامك نافذة طقس هادئ، بدلاً من قذف 3 مهمات حزينة فور عودتك من الوداع.
-- راقب منحنى التوتر السردي (Pacing Chart) عبر الفصول بحيث لا تتصادم ذروتا شخصيتين في اليوم نفسه أو الرحلة نفسها.
+### 3. Dead vs alive
+- **Dead:** a scholar walks in and explains over three full text screens: "There is a secret cult, and it needs a rare plant that grows in square B4." The system then puts a bright yellow marker on that square.
+- **Alive:** a short letter mentions a plant "in flower by the hill named for the broken saint." You unfold the map, match the name to an old encyclopedia page, and check the leaf shape under your lens. Nobody tells you that yesterday's quiet visitor was lying about what they wanted. You know.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** فور انتهاء مشهد وفاة شخصية محبوبة، تنبثق نافذة مهمة جديدة من شخصية ثانية تبكي على مأساة مماثلة، فتدخل نفقاً من البكاء المتواصل لمدة ساعتين حتى يغلق اللاعب اللعبة من الإرهاق.
-- **حيّ ✅ (ذائقة بشرية):** تودّع روحاً عزيزة عند البوابة، ثم تبحر عائداً تحت شمس هادئة، تقف لصيد سمكتين وتطبخ حساءً لضيف مرح وتجزّ صوف الخراف لبضع دقائق صامتة؛ وفي هذا الفراغ الهادئ تحديداً تباغتك دمعة متأخرة لأنك وجدت وقتاً لتشعر بها.
+### 4. In real games
+Bad Viking say in their [Game Developer deep dive on *Strange Horticulture*](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture) that they decided against a tutorial to preserve the feeling of discovery. The story comes from crossing the plant book with paper cards and the map around the town of Undermere, so players uncover the conspiracy while matching descriptions of plants such as *Candlewood* and *St. John's Poppy*. The publisher says in [GameDiscoverCo](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures) that the game has elements of *Papers, Please*. The desk and handwritten labels give that quiet detective feeling in a warm, low-stress shell.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-يذكر مخرج Spiritfarer في [تقرير Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) أن من تحديات التصميم الموازنة بين الدراما والخفة. وفي اللعبة تبدو أنشطة الزراعة والطبخ والنسيج والإبحار الهادئ كعوازل إيقاعية مقصودة تفصل بين رحلات Everdoor حتى لا ينهار اللاعب تحت ثقل الموت، وتقرأ [جامعة كامبريدج](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) الإدارة اليومية لهذه التفاصيل الصغيرة بوصفها ما يهمّ حقاً في نهاية العمر. وفي *Stardew Valley* يعمل روتين الصباح في المزرعة كمساحة استشفاء مريحة بعد مشاهد القلوب الثقيلة مثل أزمة شين النفسية (ويقول بارون في [مقابلته مع Cheerful Ghost](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley) إنه لا يريد أن يشعر اللاعب أن اللعبة تحاول إحباطه).
+### 5. In production
+Build the evidence database from `ArtifactResource` entries with `clue_tags`, `visual_props`, and `unlock_hint` fields, in place of linear text. Keep a one-page deduction matrix that confirms every puzzle has at least two readable routes (a visual trait plus a scent or map clue, for example), so nobody gets stuck on one obscure detail.
 
-### 5. تطبيقها في الإنتاج
-أضف في مدير السرد (`NarrativeDirector`) مؤقت تهدئة عاطفي (`emotional_cooldown_days = 1` أو `cooldown_minutes = 10`) يمنع تفعيل أي حدث مصنّف بوسم `HEAVY_BEAT` مباشرة بعد حدث مماثل. هذا القيد البرمجي من 5 أسطر يمنع تصادم الأحداث العشوائي الذي يدمّر إيقاع الألعاب غير الخطية.
+### 6. Limits
+Moon logic without enough evidence in the encyclopedia ruins the calm and sends players to a wiki. Every puzzle must be 100% solvable from what is on the table, with an optional hint system that preserves the player's dignity.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا طالت الفترة العازلة لأكثر من 45–60 دقيقة من جمع الموارد المتكرر بلا أي تطور حواري أو ومضة قصة، يتحول «التنفس الشافي» إلى «ملل وحشو» (Grind) يقطع الخيط العاطفي تماماً ويجعل اللاعب ينسى أصلاً ماذا كان يشعر به.
+### 7. Taste test
+> **Ask:** Can the player uncover the secret by connecting two physical pieces on their table before any dialogue states it?
+>
+> **Reject if:** a character explains the whole mystery aloud, or the player has to guess at random because the table lacks enough physical evidence.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد أعنف مشهد عاطفي في اللعبة، هل يملك اللاعب 10 دقائق من العمل اليدوي الهادئ ليهضم مشاعره قبل أن تقتحم مأساة جديدة الشاشة؟
-> **شرط الرفض:** إمكانية تتابع مشهدين عاطفيين ثقيلين في اليوم ذاته بلا حاجز زمني، أو تحوّل الفاصل الروتيني إلى مهام شاقة متشنجة تسرق السكينة.
+## 06. Let the player's craft decide the ending
 
----
+**Use when:** you want endings to branch on craft decisions and not on morality buttons.
 
-## 05. السرد بالاستنتاج المادي لا بالعرض الإخباري (Artifact-Driven Deductive Narrative)
+### 1. Human core
+A good/evil meter and paired dialogue buttons ("Help them / Trick them") expose the game's structure, and players pick the kind option automatically to collect the happy ending. When the town's fate depends on which plant you hand over or how much alcohol you pour, the choice is part of your job.
 
-### 1. الجوهر البشري
-لا شيء يُشعر اللاعب بالذكاء والانغماس مثل لحظة «أها!» التي يربط فيها بنفسه بين ختم شمعي على رسالة ممزقة، وملاحظة هامشية في موسوعة عتيقة، وكلمة عابرة قالها زائر قبل ثلاثة أيام. العرض الإخباري الجامد (Exposition Dump) يعامل اللاعب كمتلقٍ سلبي يُملى عليه التاريخ، أما السرد بالاستنتاج المادي فيضع الأدلة بين أصابعه فوق الطاولة ليصبح هو المحقق الذي يعيد تركيب الحقيقة بيديه.
+### 2. In practice
+- Remove every visible morality counter and every "this character will remember that" notice. Route the decision through the normal craft interface: deliver a product, change an ingredient, offer a deliberate substitute.
+- Design 3 types of consequential craft decision: *pure accuracy* (exactly what was ordered), *merciful correction* (what the customer needs behind their words), and *error or deliberate sabotage* (a substitute that changes the story's course).
+- Tie each pivotal decision to 2 to 3 silent state variables that accumulate until the last chapter. Their intersections give 4 to 8 logically distinct endings without an exploding tree.
+- A minor work error never triggers "Game Over." It has a natural story consequence that the player lives with and sees two or three days later.
 
-### 2. التنفيذ العملي
-- قسّم كل سرّ رئيسي إلى 3 قرائن مادية منفصلة في قنوات مختلفة (مثلاً: وصف نبتة في موسوعة، إحداثيات مخفية على بطاقة دليل، وتصريح ناقص من زائر) بحيث لا يكفي دليل واحد وحده لحسم اللغز.
-- امنح اللاعب أدوات ملموسة للتنظيم والتدوين داخل العالم — ملصقات يكتبها بيده، عدسة مكبّرة، خريطة قابلة للطي — بدلاً من دفتر مهمات أوتوماتيكي يحلّ الربط نيابة عنه.
-- اجعل كل قصاصة ورق أو غرض يحمل «أثراً بشرياً» بصرياً (بقعة حبر، خط مرتجف، صفحة منزوعة) يحكي جزءاً من القصة قبل قراءة النص نفسه.
-- لا تكرّر المعلومة التي استنتجها اللاعب عبر حوار يشرحها حرفياً بعدها؛ كافئه مباشرةً بتأكيد مادي في العالم (انفتاح موقع مخفي، تغيّر لهجة زائر مصدوم بمعرفتك).
+### 3. Dead vs alive
+- **Dead:** a nervous customer stands at the counter, the screen freezes, and two bright boxes appear: "[Good] Give her the real medicine (+10 Karma)" and "[Evil] Give her the poison (-10 Karma)."
+- **Alive:** on day fifteen Thea Ward asks for a plant for her ritual. There are no dialogue buttons. You take *Widow's Woe* off the shelf to weaken her resolve, or *Dead Man's Fingers* to strengthen it. Your hand hesitating over the shelf is the whole moral scene.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** يدخل باحث إلى المتجر ويخبرك في ثلاث شاشات نصية كاملة: «توجد طائفة سرية اسمها كذا وتحتاج نبتة اسمها كذا موجودة في المربع B4»، ثم يضع النظام علامة صفراء ساطعة فوق المربع على الخريطة.
-- **حيّ ✅ (ذائقة بشرية):** تستلم رسالة مختصرة تذكر «نبتة تزهر قرب تلٍّ يحمل اسم قدّيس مكسور»، فتفتح الخريطة وتطابق الاسم مع صفحة قديمة في الموسوعة وتفحص شكل الأوراق بعدستك، لتدرك وحدك أن الزائر الهادئ الذي زارك بالأمس يكذب بشأن نواياه.
+### 4. In real games
+- *Strange Horticulture* splits its eight endings by what you put in visitors' hands at set points (giving Faye *Candlewood*, or choosing between *Widow's Woe* and *Dead Man's Fingers* for Thea Ward), with no morality bar. Its two developers say in the [Game Developer deep dive](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture) that they held to the theme of plants meeting the occult at every stage.
+- [Evan Hill](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) explains how extra Karmotrine or a substitute drink in *VA-11 Hall-A* changes how far a customer opens up and where the story goes.
+- *Coffee Talk* makes the right recipe on the decisive night the gate to its true ending. The team says in [Game Developer](https://www.gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-) that it put particular effort into the brewing mechanic.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-يقول فريق Bad Viking في [مقال Game Developer لمطوري Strange Horticulture](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture) إنهم قرروا ألا يكون في اللعبة درس تعليمي ليبقى إحساس الاكتشاف؛ فقد ألغوا شاشات الشرح التقليدية وبنوا القصة كاملة عبر تقاطع «كتاب النباتات» مع البطاقات الورقية والخريطة الجغرافية لبلدة أندرمير؛ فاللاعب لا يقرأ عن المؤامرة بل يكتشفها وهو يطابق أوصاف نباتات مثل *Candlewood* و*St. John's Poppy*. ويقول ناشرها في [GameDiscoverCo](https://newsletter.gamediscover.co/p/deep-dive-inside-strange-horticultures) إن فيها عناصر من Papers, Please؛ فهذا التنظيم المادي للطاولة والملصقات اليدوية يولّد إحساس المحقق الهادئ المشابه لـ *Papers, Please* داخل قشرة دافئة غير متوترة.
+### 5. In production
+Skip giant dialogue trees. Keep a flag set (`StoryFlags`, such as `gave_thea_strengthener: bool`, `served_gala_remedy: bool`) updated directly inside `on_item_served(customer_id, item_id)`. In the closing scenes, read the flag combination and assemble the ending from sections.
 
-### 5. تطبيقها في الإنتاج
-ابنِ قاعدة بيانات الأدلة كـ `ArtifactResource` يحمل حقول `clue_tags` و`visual_props` و`unlock_hint` بدلاً من نصوص خطية متسلسلة. صمّم «مصفوفة تحقق استنتاجي» على ورقة واحدة تتأكد فيها أن لكل لغز مسارَين مقروءَين على الأقل (مثل صفة بصرية + صفة رائحة أو خريطة) حتى لا يعلق اللاعب بسبب تفصيل غامض وحيد.
+### 6. Limits
+If the clues separating two options are too obscure, or the options look alike for no reason, the player will feel cheated by a random mistake. The encyclopedia or the conversation must always make the *nature* of both options clear.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّل الاستنتاج إلى ألغاز ملتوية غامضة تعتمد على «منطق القمر» دون قرائن كافية في الموسوعة، سينهار الهدوء الدافئ ويضطر اللاعب لفتح دليل حلول خارجي (Wiki) فيموت سحر الاكتشاف. الاستنتاج الممتع يجب أن يكون «قابلاً للحل بنسبة 100% مما بين يديك» مع نظام تلميح اختياري يحفظ الكرامة.
+### 7. Taste test
+> **Ask:** Can the player change the story's outcome through what they make and serve, without pressing one good/evil button?
+>
+> **Reject if:** a numeric morality meter is visible, or the quality of the player's work has no real effect on characters and endings.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب اكتشاف سرّ القصة بربط قطعتين ماديتين فوق طاولته قبل أن يصرح به أي حوار؟
-> **شرط الرفض:** أن تشرح شخصيةٌ ما اللغزَ كاملاً بصوت عالٍ، أو أن يضطر اللاعب للتخمين العشوائي لغياب قرائن مادية كافية على الطاولة.
+## 07. Keep the stakes the size of ordinary life
 
----
+**Use when:** you are setting the scale of the central conflict.
 
-## 06. نهايات تحددها الدقة المهنية لا شريط الخير والشر (Competence-Driven Multi-Ending Branching)
+### 1. Human core
+Players yawn at a dark lord who threatens the universe because they have saved a thousand universes already. They get tense when a call about their mother's surgery is late, or when rent is due and they have half of it. A stake gains force by being close to something the player has lived through.
 
-### 1. الجوهر البشري
-شريط «الخير والشر» وأزرار الحوار الثنائية («ساعده / اخدعه») تفضح هيكل اللعبة وتجرّد القرار من صدقه الأخلاقي؛ إذ يختار اللاعب الخيار اللطيف آلياً ليكسب النهاية السعيدة. أما حين يتحدد مصير الناس والبلدة عبر **إتقانك لعملك وقراءتك المخلصة للطلب** — أي نبتة تسلمها فعلاً، أو كمية الكحول التي تصبّها في الكأس — يصبح الخيار ملتحماً بيديك وبمسؤوليتك المهنية، ويشعر اللاعب أن النهاية ثمرة انتباهه لا ضغطة زر مفضوحة.
+### 2. In practice
+- Put a small, concrete stake at the center of the first two hours: a rent bill with an exact figure, no phone signal on a mountain, a café close to bankruptcy.
+- Keep the outside world's political or cosmic noise far in the background, on the radio or in the newspaper. The protagonist stays ordinary, with no superpowers and no chosen-one prophecy.
+- Translate small tension into behavior the player can notice: checking the phone nervously, counting tips before bed, worrying about having forgotten a date with an old friend.
+- If the game has a fantastic element (spirits, spells, cyberpunk), use it to amplify ordinary feelings. Do not replace them with a last-act fight against an evil god.
 
-### 2. التنفيذ العملي
-- أزِل تماماً أي عدّاد مرئي للأخلاق أو مؤشر «تذكّر هذه الشخصية ذلك»؛ اجعل القرار نفسه يمرّ عبر واجهة الحِرفة العادية (تسليم منتج، تعديل مكوّن، أو تقديم بديل متعمد).
-- صمّم 3 فئات من القرارات المهنية المؤثرة: *الدقة الصافية* (منح ما طُلب تماماً)، *التصحيح الرحيم* (منح ما يحتاجه الزبون حقاً خلف كلماته)، و*الخطأ أو التخريب المتعمد* (منح بديل يغيّر مسار القصة).
-- اربط كل قرار مهني مفصلي بـ 2 إلى 3 متغيرات حالة صامتة تتراكم حتى الفصل الأخير، بحيث ينتج عن تقاطعها 4 إلى 8 نهايات متميزة منطقياً بلا تفرّع شجري متفجّر.
-- اجعل الخطأ المهني البسيط لا ينهي اللعبة بشاشة «Game Over»، بل يولّد عاقبة سردية طبيعية يتعايش معها اللاعب ويرى أثرها بعد يومين أو ثلاثة.
+### 3. Dead vs alive
+- **Dead:** the game opens as a warm bakery. In chapter three a wizard bursts in: "Your enchanted bread is the only hope of closing the gates of hell and saving the kingdom!" The intimacy of the shop is gone.
+- **Alive:** Claire climbs a sunny mountain, collecting feathers and chatting with strangers, for one modest reason: to get a phone signal at the top. When she arrives, you learn the whole climb was a wait for the call that says her mother's surgery went well.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تقف زبونة متوترة أمام المنضدة ثم تتجمد الشاشة لتظهر نافذتان ساطعتان: «[خير] أعطها الدواء الحقيقي (+10 كارما)» مقابل «[شر] أعطها السم (-10 كارما)».
-- **حيّ ✅ (ذائقة بشرية):** تطلب منك ثيا وورد نبتة لطقسها في اليوم الخامس عشر؛ لا توجد أزرار حوار، بل تسحب بيدك من الرف إما *Widow's Woe* لتضعيف عزيمتها أو *Dead Man's Fingers* لتقويتها — ويدك التي تتردد فوق الرف هي كل المشهد الأخلاقي.
+### 4. In real games
+- [Class & Games](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee) reads *VA-11 Hall-A* as a rare case in cyberpunk fiction. Political unrest and giant corporations stay outside the door, while Jill's stake is paying rent and buying things that keep her from getting distracted on shift.
+- Adam Robinson-Yu writes on the [PlayStation Blog](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) that with *A Short Hike* he wanted to capture the rest you take on reaching a summit and the calm, reflective feeling of exploring the world around you.
+- *Stardew Valley* starts from leaving a suffocating office to build a life worth living.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في *Strange Horticulture*، تنقسم النهايات الثماني تبعاً لما تضعه فعلياً في أيدي الزوار في محطات محددة (مثل إعطاء فاي *Candlewood* أو الاختيار بين *Widow's Woe* و*Dead Man's Fingers* لثيا وورد) دون شريط أخلاق واحد (ويقول مطوراها في [Deep Dive في Game Developer](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture) إنهما تمسّكا بثيمة تقاطع النبات والسحر في كل مرحلة). وفي *VA-11 Hall-A* يشرح [Evan Hill](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) كيف تغيّر جرعة الكارموترين الإضافية أو تقديم مشروب بديل انفتاح الزبون ومسار القصة بالكامل، وهي الفلسفة نفسها التي طوّرتها *Coffee Talk* عبر جعل الوصفة الصحيحة في الليلة الحاسمة هي بوابة النهاية الحقيقية (ويقول فريقها في [تغطية Game Developer](https://www.gamedeveloper.com/design/deep-dive-making-a-cozy-therapeutic-experience-in-i-coffee-talk-i-) إنهم بذلوا جهداً خاصاً في آلية التحضير).
+### 5. In production
+Before approving the story, write a central stake card: one line with none of the big words (save, prophecy, fate of the world, ancient evil). Tie the daily stake to something concrete in the interface, such as a weekly rent counter or a simple daily to-do list, so the player lives it as a material worry.
 
-### 5. تطبيقها في الإنتاج
-بدل كتابة أشجار حوار عملاقة لكل فرع، استخدم مصفوفة أعلام (`StoryFlags` مثل `gave_thea_strengthener: bool`, `served_gala_remedy: bool`) تُحدَّث مباشرة داخل دالة `on_item_served(customer_id, item_id)`. في مشاهد الختام، اقرأ تركيبة الأعلام لإطلاق مقطع نهاية مركّب؛ هكذا تنتج تفاعلية عالية بأقل كلفة إنتاجية.
+### 6. Limits
+Ordinary stakes still have to be stakes. If bills are symbolic and get paid in two clicks, or the family problem carries no emotional weight, the story loses its engine and becomes empty small talk. The day needs an honest urgency and a cost.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت القرائن التي تميّز بين البديلين غامضة جداً أو متشابهة شكلاً بلا مبرر، سيعتقد اللاعب أنه ارتكب خطأً عشوائياً غير عادل ويشعر أن اللعبة خدعته. يجب أن يدرك اللاعب دائماً *طبيعة* البديلين من موسوعته أو من سياق الحديث حتى يكون قراره المهني واعياً ومحمّلاً بالمسؤولية.
+### 7. Taste test
+> **Ask:** Could an ordinary person relate to the protagonist's main motive from their own experience within 30 seconds?
+>
+> **Reject if:** the last quarter slides into a save-the-world plot or a chosen hero to make up for weak human stakes.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع اللاعب تغيير مصير القصة عبر ما تصنعه يداه ويقدّمه للزبون دون ضغط زر «خير/شر» واحد؟
-> **شرط الرفض:** وجود مقياس أخلاق رقمي ظاهر، أو أن تكون جودة عملك المهني بلا أي أثر حقيقي على مسار الشخصيات والنهايات.
+## 08. Keep the shop warm and the outside strange
 
----
+**Use when:** you are combining a warm shop with a dark or surreal mystery.
 
-## 07. رهانات الحياة العادية ضد كليشيه إنقاذ العالم (Ordinary-Lives Stakes Over Save-the-World Tropes)
+### 1. Human core
+Pure warmth gets sleepy after a few hours, and pure cosmic horror wears out the players who came for a sim. Put a black cat asleep on a warm wooden counter while fog full of a cult's whispers settles behind the wet glass, and each makes the other stronger. Because the nest is safe, the player can look at the unknown with curiosity.
 
-### 1. الجوهر البشري
-قد يتثاءب اللاعب أمام «ملك ظلام يهدد بتدمير الكون» لأنه أنقذ ألف كونٍ مثله من قبل، لكنه يتوتر بصدق حين تتأخر مكالمة أمّ خضعت لعملية جراحية، أو حين يقترب موعد سداد الإيجار وفي جيبك نصف المبلغ فقط. الرهانات اليومية العادية تلامس ذاكرة اللاعب الحقيقية؛ فالعظمة الدرامية لا تأتي من ضخامة الخطر الكوني بل من شدة قربه إلى الجلد الإنساني.
+### 2. In practice
+- Make the inside safe and warm (a desk lamp, a purring cat, tidy wood) and the outside mysterious or odd (coded letters, old symbols, visitors in suspicious clothes). The threshold between them keeps producing tension.
+- Hold a ratio of 65% warmth and tangible craft to 35% strangeness and rising mystery, so horror never swallows the pleasure of sorting and caring.
+- Describe disturbing things in calm, polite language, such as an encyclopedia entry on a plant that whispers of blood, written as sober botany. The gap between tone and content does the work.
+- Offer familiar breaks during the escalation: stroke the cat, water the pots, feed the followers. The mystery stays intriguing and never turns bleak.
 
-### 2. التنفيذ العملي
-- ضع «الرهان الملموس الصغير» في قلب الساعتين الأوليين: فاتورة إيجار محددة برقم واضح، إشارة هاتف مقطوعة فوق جبل، أو مشروع مقهى يوشك على الإفلاس.
-- اجعل العالم الخارجي يواصل ضجيجه السياسي أو الكوني في الخلفية البعيدة (عبر الراديو أو الجريدة) بينما يظل بطلك عادياً لا يملك قوى خارقة ولا «نبوءة مختار».
-- ترجم التوتر الصغير إلى سلوكيات دقيقة يلاحظها اللاعب: تفقّد الهاتف بتوتر، حساب نقود البقشيش قبل النوم، أو القلق من نسيان موعد مع صديق قديم.
-- إذا احتوت اللعبة على عنصر خيالي (أرواح، سحر، سايبربانك)، استعمله لتضخيم المشاعر العادية لا لاستبدالها بمعركة ضد إله شرير في الفصل الأخير.
+### 3. Dead vs alive
+- **Dead:** on day five a cheerful herb shop switches to jump scares, blood on the screen, and loud music. The players who came to relax leave, and the horror players laugh.
+- **Alive:** you stroke Hellebore the cat on the desk and print a neat label for a rare plant. The encyclopedia notes, in the tone of a watering tip, that the flower opens the eyes of the dead.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تبدأ اللعبة كمتجر مخبوزات دافئ، ثم في الفصل الثالث يقتحمك ساحر ليخبرك أن «خبزك السحري هو الأمل الوحيد لإغلاق بوابة الجحيم وإنقاذ المملكة!» فتضيع حميمية المكان فوراً.
-- **حيّ ✅ (ذائقة بشرية):** تصعد كلير جبلاً مشمساً وتجمع الريش وتدردش مع الغرباء لهدف واحد متواضع: التقاط إشارة هاتف في القمة؛ وحين تصل تدرك أن كل هذا الصعود كان لانتظار مكالمة تطمئنها على نجاح جراحة والدتها.
+### 4. In real games
+In [Game Developer's article on *Strange Horticulture*](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture), the two developers say they built the world and its factions first and the characters afterward. The game balances the reassurance of running a rainy English plant shop against the rise of an ancient being, the *Woken Dendrew*, and a cult, the *Seeds of Redemption*. The warmth of the desk makes a Lovecraftian mystery pleasant to explore. The [Massive Monster interview on *Cult of the Lamb*](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) shows how the team set the cartoon cuteness of bright-eyed followers beside sacrifice rituals and obscure doctrine.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في [تحليل Class & Games](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee)، تبرز *VA-11 Hall-A* كدرسٍ نادر في خيال السايبربانك؛ إذ تدور اضطرابات سياسية وشركات عملاقة خارج الباب، لكن رهان جيل الحقيقي هو سداد إيجارها وشراء ما يعينها كي لا تتشتت أثناء المناوبة. وفي [مقال PlayStation Blog عن A Short Hike](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/)، يقول آدم روبنسون-يو إنه أراد التقاط لحظة الاستراحة عند بلوغ القمة والإحساس الهادئ التأملي لاستكشاف العالم حولك، فيما تقتبس *Stardew Valley* من رهان الهروب من مكتب خانق لبناء حياة تستحق العيش.
+### 5. In production
+Divide the sound and color palettes into two parallel channels. `Sanctuary` holds amber and wood colors and warm frequencies. `Uncanny` holds cold green or violet shadows and a faint audio pulse that appears only when the player inspects a strange object or a suspicious visitor enters. The director can then dose the strangeness precisely without breaking the visual identity.
 
-### 5. تطبيقها في الإنتاج
-قبل اعتماد قصة المشروع، اكتب «بطاقة الرهان المركزي» في سطر واحد خالٍ من الكلمات الضخمة (إنقاذ، نبوءة، مصير العالم، شر قديم). اربط الرهان اليومي بمتغير ملموس في واجهة اللعب (مثل عداد الإيجار الأسبوعي أو قائمة مهام يومية بسيطة) كي يعيشه اللاعب كهمّ مادي لا كخلفية ورقية.
+### 6. Limits
+If the mystery crosses into shocking violence or gratuitous cruelty toward characters the player has cared for, they will feel the game broke its contract and close it. The contrast works only while the shop or base stays a sanctuary that cheap horror never violates.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الرهان العادي لا يعني «انعدام الرهان»؛ فإذا كانت الفواتير رمزية يسددها اللاعب بنقرتين أو كانت المشكلة العائلية بلا وزن عاطفي حقيقي، تفقد القصة محركها وتتحول إلى ثرثرة يومية فارغة. البساطة تحتاج إلحاحاً صادقاً حتى تُشعر اللاعب بأن اليوم له ثمن.
+### 7. Taste test
+> **Ask:** Does one frame hold both something intimately reassuring and something that provokes curiosity, with neither spoiling the other?
+>
+> **Reject if:** the game splits into two tonally separate halves (naive cute, then crude horror), or cheap jump scares break the safety of the place.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع إنسان عادي في العالم الواقعي أن يتعاطف مع دافع البطل الأساسي من تجربته الشخصية خلال 30 ثانية؟
-> **شرط الرفض:** انزلاق القصة في الربع الأخير نحو «مؤامرة إنقاذ العالم» أو «البطل المختار» لتعويض ضعف الرهانات الإنسانية الصغيرة.
+## 09. Let the player choose when to say goodbye
 
----
+**Use when:** you are designing departure gates or major emotional turning points.
 
-## 08. التجاور المثير بين الدفء المنزلي والغموض الكوني (Cozy-Uncanny Tonal Juxtaposition)
+### 1. Human core
+Grief does not run on a stopwatch. Force a player to say goodbye on a hard timer, or end a journey they are still enjoying, and sadness becomes irritation. Leave the threshold open and setting sail becomes the player's decision.
 
-### 1. الجوهر البشري
-الدفء الخالص وحده قد ينزلق بعد ساعات إلى رتابة ناعسة، والرعب الكوني وحده يستنزف الأعصاب ويبعد جمهور المحاكاة. أما حين تضع قطّةً سوداء تغفو فوق منضدة خشبية دافئة بينما ينزل خلف الزجاج الممطر ضباب يحمل همسات طائفة قديمة، تنشأ كهرباء فنية لا تُقاوم: يشعر اللاعب بأمان «عشّه الصغير» فيتجرأ على التحديق في المجهول بشغف وفضول بدل الذعر الخانق.
+### 2. In practice
+- Make the turning point (the farewell gate, the last climb, the closing night) a place the player walks or sails to. It must not take over the screen when a quest bar fills.
+- Announce that the moment is ready gently and clearly: a warm line of dialogue and a quiet map marker. No flashing notifications, and no penalty for staying another day.
+- Add a small friendly behavior for the lingering period. The guest who is ready to leave sits thinking near the bow or trades quiet hugs, so the extra time feels like a parting gift and not a bug.
+- Before the peak, offer two parallel routes: direct main progress for players who feel finished, and light side activities for those who want to delay another ten minutes.
 
-### 2. التنفيذ العملي
-- اجعل **الداخل آمناً ودافئاً** (إضاءة مصباح مكتبي، صوت قطّة، أخشاب مرتبة) و**الخارج غامضاً أو غرائبياً** (رسائل مشفرة، رموز قديمة، زوار بملابس مريبة)، لتصبح العتبة بينهما مولّداً دائماً للتوتر اللذيذ.
-- حافظ على نسبة 65% دفء وملموسية حرفية مقابل 35% غرابة وغموض متصاعد، بحيث لا يبتلع الرعب متعة التنظيم والرعاية.
-- استخدم لغةً هادئة ومهذّبة لوصف الأمور المقلقة (مثلاً وصف نبتة تهمس بالدم كأنه بندٌ علمي رصين في موسوعة عشبية)؛ فالهوة بين هدوء النبرة وغرابة المضمون هي قلب السحر.
-- امنح اللاعب استراحات مألوفة وسط التصعيد (مداعبة القط، سقي الأصص، إطعام الأتباع) كي يظل الغموض مشوقاً لا قاتماً.
+### 3. Dead vs alive
+- **Dead:** you hand over the guest's last item, the screen cuts to black, and the departure scene starts while you are still holding a frying pan. You never got to say goodbye or finish your round.
+- **Alive:** the guest tells you with a calm smile that they are ready for the Everdoor whenever you are. You spend one last morning together, cook their favorite meal a final time, and hug them. Then you take the wheel and turn the ship toward the gate once you have the courage.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** متجر أعشاب مبهج فجأة يتحول في اليوم الخامس إلى رعب قفزات مفاجئة (Jump Scares) ودماء تلطخ الشاشة وموسيقى صاخبة، فينفر جمهور الاسترخاء ويسخر جمهور الرعب.
-- **حيّ ✅ (ذائقة بشرية):** تداعب قطتك هيلبور على المكتب وتطبع ملصقاً أنيقاً لنبتة نادرة بينما تقرأ بهدوء في موسوعتك أن هذه الزهرة تفتح أعين الموتى — دفء الشاي وغرابة المجهول في الكادر نفسه.
+### 4. In real games
+In *Spiritfarer*, sailing to the Everdoor stays the player's own decision. Its director says in [Game Developer's report](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that they wanted the gate to be a place of serenity and awe that does not frighten. Hawk Peak in *A Short Hike* is likewise a goal without a timer: go straight up, or take your time fishing and wandering around it. In the [GDC 2020 *A Short Hike* postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8), the developer says he wanted the freedom to go in any direction at any time.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في [مقال Game Developer حول Strange Horticulture](https://www.gamedeveloper.com/design/finding-right-plant-job-strange-horticulture)، يقول المطوران إنهما بنيا العالم وفصائله أولاً ثم الشخصيات؛ وفي اللعبة نسجا التوازن بين طمأنينة إدارة متجر نباتات إنجليزي ممطر وبين صعود كيان قديم كـ *Woken Dendrew* وطائفة *Seeds of Redemption*؛ فالدفء المادي للمكتب جعل الغموض اللوفكرافتي قابلاً للاستكشاف بلذة لا بذعر. وفي المقابل تكشف [مقابلة Massive Monster حول Cult of the Lamb](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb) كيف استثمر الفريق اللطف الكرتوني الخالص للأتباع ذوي العيون اللامعة ليجاور طقوس التضحية والعقائد الغامضة في مفارقة لا تُنسى.
+### 5. In production
+Separate "conditions met" (`arc_complete = true`) from "threshold triggered" (`on_enter_threshold_zone()`). When the first becomes true, swap the character's dialogue set for 2 to 3 calm, reflective lines that signal readiness. Leave the geographic trigger available with no timer, and show one gentle confirmation before entry ("Are you ready to go now?").
 
-### 5. تطبيقها في الإنتاج
-قسّم لوحة الصوت والألوان إلى قناتين متجاورتين: قناة `Sanctuary` (ألوان عنبرية وخشبية، ترددات دافئة) وقناة `Uncanny` (ظلال خضراء باردة أو بنفسجية، نبض صوتي خافت يظهر فقط عند فحص قطعة غريبة أو دخول زائر مريب). بهذه القاعدة البسيطة يتحكم المخرج بجرعة الغرابة بدقة دون كسر الهوية البصرية.
+### 6. Limits
+If the peak depends on something logically urgent (a fire, a weekly debt deadline), leaving it hanging for endless days breaks belief in the world. Watch also for players who think delay "protects" the character forever while main progress stalls behind them. The hint should stay gentle but make clear that this departure opens what comes next.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تجاوز الغموض الخط نحو العنف الصادم أو القسوة المجانية على شخصيات أحبها اللاعب ورعاها، يشعر بالخيانة العقدية ويغلق اللعبة فوراً. التناقض يعمل فقط ما دام المتجر أو القاعدة يظل ملاذاً محترماً لا يُنتهك برعب رخيص.
+### 7. Taste test
+> **Ask:** Does the player control the timing of the big emotional moment and enter it knowingly, without being dragged in?
+>
+> **Reject if:** the farewell or ending starts automatically when the last quest closes, with no pause and no deliberate decision to enter.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يجتمع في لقطة واحدة عنصرٌ يبعث الطمأنينة الحميمية وآخر يثير فضولاً غامضاً دون أن يفسد أحدهما الآخر؟
-> **شرط الرفض:** انقسام اللعبة إلى نصفين منفصلين نغمتاً (لطيف ساذج ثم رعب فج)، أو استخدام قفزات فزع رخيصة تكسر أمان المكان.
+## 10. Make the shop a third place
 
----
+**Use when:** you are building a café or shop's identity as neutral ground for daily encounters.
 
-## 09. تمكين اللاعب من اختيار توقيت لحظات الوداع والذروة (Player-Paced Emotional Thresholds)
+### 1. Human core
+Sociologists use "third place" for the neutral refuge outside work and home: a late-night café, a dim bar, a sushi restaurant lit up after a dive. Customers there put their day down on the counter, and their lives cross with strangers who came for the same warmth.
 
-### 1. الجوهر البشري
-المشاعر العميقة لا تستجيب لساعة إيقاف؛ حين يُجبر اللاعب بمؤقت صارم على توديع شخصية أحبها أو إنهاء رحلة لم يشبع منها بعد، يتحول الحزن الجميل إلى ضيق إداري واستياء. أما حين تضع «عتبة الذروة» مفتوحة أمامه وتهمس له: *«الضيف مستعد متى ما كنت أنت مستعداً»*، يصبح قرار الإبحار أو الصعود فعلاً إرادياً يمتلكه اللاعب قلباً وقالباً، فيختار اللحظة التي يتهيأ فيها قلبه للوداع.
+### 2. In practice
+- Fix a sensory identity that rarely changes: a familiar warm camera angle, clear opening and closing rituals, and a distinctive doorbell that announces each new story.
+- Give the space room for at least two or three customers at once, so that conversations tangle between strangers sitting side by side, with or without you.
+- Build the place's memory from small visual details that accumulate: a photo on the wall from a customer, a chair one guest always takes, decorations that change with seasons and occasions.
+- Set a clear contrast in sound and picture between the troubled outside (rain, city noise, dangerous depths) and the intimate inside (amber light, steam, quiet music). Entering should feel like letting out a breath.
 
-### 2. التنفيذ العملي
-- اجعل لحظة التحول العاطفي (بوابة الوداع، الصعود الأخير، الليلة الختامية) مكاناً جغرافياً يذهب إليه اللاعب بقدمه أو سفينته، لا مشهداً يقتحم الشاشة تلقائياً فور اكتمال شريط المهمة.
-- أبلغ اللاعب بجاهزية اللحظة بلطف وحزم معاً (حوار دافئ + علامة هادئة على الخريطة) دون إشعارات وميض مزعجة أو عقوبات تأخير إذا فضّل البقاء يوماً إضافياً.
-- أضف سلوكاً ودياً قصيراً أثناء «فترة التمهّل»: يكتفي الضيف الجاهز للرحيل بالجلوس متأملاً قرب مقدمة السفينة أو تبادل عناقات هادئة، ليشعر اللاعب أن الوقت المضاف هو هدية وداع لا خلل برمجي.
-- وفّر قبل الذروة مسارَين متوازيين: مسار التقدم الرئيسي المباشر لمن يشعر بالاكتمال، ونشاطات جانبية خفيفة لمن يريد تأخير اللحظة عشر دقائق إضافية.
+### 3. Dead vs alive
+- **Dead:** a flat white shop menu. A random face says "I want 3 potions," you press Sell, it vanishes, and the next one appears like an item on a silent factory line.
+- **Alive:** the Coffee Talk doorbell rings under the Seattle rain. Freya, the writer, takes her usual corner with her coffee. Minutes later a tired police officer comes in, then a werewolf just off his hospital shift, and the small corner becomes the place where the city's stories meet.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** فور تسليم آخر غرض للضيف، تُظلم الشاشة قسراً ويبدأ مشهد الرحيل وأنت ما زلت تحمل مقلاة الطبخ في يدك، دون أن تتاح لك فرصة توديعه أو إتمام جولتك.
-- **حيّ ✅ (ذائقة بشرية):** يخبرك الضيف بابتسامة هادئة أنه مستعد للذهاب إلى بوابة Everdoor متى شئت؛ فتقضي معه صباحاً أخيراً، تطبخ له وجبته المفضلة لآخر مرة وتعانقه، ثم تمسك الدفة بيدك وتوجّه السفينة نحو البوابة حين تستجمع شجاعتك.
+### 4. In real games
+- In [80.lv's behind-the-scenes piece on *Coffee Talk*](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk), the team says its goal is a "third place," a warm corner that gives you a short break each time you play, and that the idea began with recovering the feeling of sitting in a café while it rains outside. [Toge Productions' blog](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b) adds how social barriers dissolve at that counter.
+- Bancho's restaurant in *Dave the Diver* turns the end of each diving day into a warm communal celebration. The director says in [Game Developer](https://www.gamedeveloper.com/design/dave-the-diver) that the restaurant brings you distinctive, difficult customers with their own backgrounds, and the side quests grow out of them.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في Spiritfarer يبقى الإبحار نحو Everdoor قراراً يختاره اللاعب بنفسه، فيملك كل لاعب إيقاعه في تقبّل الفقد؛ ويقول مخرجها في [تقرير Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إنهم أرادوا البوابة مكان سكينة ومهابة لا يثير الخوف. وبنفس الروح تبقى قمة Hawk Peak في *A Short Hike* هدفاً بلا مؤقّت: لك أن تقصدها مباشرة أو تتمهّل حولها في الصيد والتسكع. وفي [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) أنه أراد حرية الذهاب في أي اتجاه وفي أي وقت.
+### 5. In production
+Add a simple `SeatPreference` system that ties each regular to a seat or corner of the shop scene. Add a `ShopMementos` array that switches on small decor pieces (a poster, a plant, a keepsake) as character arcs complete. The background remembers its history with the player, with no extra maps.
 
-### 5. تطبيقها في الإنتاج
-افصل بين حالة «إتمام الشروط» (`arc_complete = true`) وحالة «تفعيل العتبة» (`on_enter_threshold_zone()`). عند تحقق الأولى، بدّل حزمة حوار الشخصية إلى 2–3 أسطر تأملية هادئة تُشعر بالسكينة والاستعداد، واترك بوابة التفعيل الجغرافية متاحة دائماً بلا مؤقتات، مع تأكيد لطيف واحد («هل أنت مستعد للذهاب الآن؟») قبل الدخول.
+### 6. Limits
+Fill the shop with an anxious queue and fast anger timers over customers' heads and it becomes a tense fast-food counter. Keep warm liveliness separate from pressured chaos management, except in specific shifts chosen for pacing.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت ذروة القصة مرتبطة بلحظة طارئة منطقياً (مثل حريق أو موعد دين أسبوعي)، فإن تركها معلقة لأيام لا نهائية يكسر تصديق العالم. كذلك احذر من أن يظن اللاعب أن تأخير الرحيل «يحمي» الشخصية للأبد بينما يتوقف التقدم الأساسي خلفها؛ يجب أن يظل التلميح لطيفاً وواضحاً بأن خطوة الرحيل هي الباب لما بعده.
+### 7. Taste test
+> **Ask:** Would the player want to sit in this shop in real life, even with nothing to buy or sell?
+>
+> **Reject if:** the shop is reduced to a transaction screen or a quick corridor that customers pass through one at a time, with no spatial interaction and no lasting mark on the walls.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يمسك اللاعب بيده زمام توقيت اللحظة العاطفية الكبرى ويدخلها واعياً ومستعداً بدل أن تسحبه اللعبة إليها فجأة؟
-> **شرط الرفض:** اقتحام مشهد الوداع أو النهاية تلقائياً بمجرد إغلاق آخر مهمة دون منح اللاعب لحظة تمهّل وقرار إرادي للدخول.
+## 11. Write illness and death in warm light
 
----
+**Use when:** you are writing illness, death, or a farewell with dignity and honest warmth.
 
-## 10. المتجر كـ«مكان ثالث» تتقاطع فيه خطوط الحياة (The Shop as a Narrative Third Place)
+### 1. Human core
+Games that approach illness, old age, or death often reach for skulls, gray fog, thunderstorms, and a violin telling you to cry. That staging moves death into a fantasy horror theater, where nobody recognizes it. Show loss under golden sunlight, with a small joke, warm food, and quiet care for the person's dignity, and players bring their own memories of people they have lost.
 
-### 1. الجوهر البشري
-في علم الاجتماع، «المكان الثالث» هو الملاذ الدافئ المحايد خارج ضغط العمل ورتابة البيت — المقهى الليلي، الحانة الخافتة، أو مطعم السوشي المضيء بعد الغوص. حين يتحول متجرك إلى مكان ثالث حقيقي، لا يدخل الزبون ليشبه «آلة صرف نقود» تشتري غرضاً وتنصرف، بل يدخل ليرمي عبء يومه على المنضدة ويتقاطع مصيره مصادفةً مع غرباء يبحثون عن الدفء نفسه.
+### 2. In practice
+- Show aging, weakness, and illness through respectful, concrete acts of care: walking a guest slowly to the bow, cooking a meal that is easy to digest, honoring a small memory. Never turn physical decline or dementia into horror or crude pity.
+- Keep warm sunlight or a golden sunset for at least 80% of the palette in farewell scenes. Replace heavy funeral music with quiet, intimate instruments, such as solo piano or a warm guitar.
+- Give each departing character a moment of human balance: a last joke, a funny stubbornness, or quiet gratitude. They stay a whole person and never become a patient waiting to die.
+- Do not close with a lecture about the meaning of life. A silent hug or calm departing footsteps will do the work.
 
-### 2. التنفيذ العملي
-- ثبّت هوية مكانية حسية لا تتغير بسهولة: زاوية كاميرا دافئة مألوفة، طقوس فتح وإغلاق واضحة، وجرس باب مميز يعلن دخول كل حكاية جديدة.
-- اجعل مساحة المتجر تتسع لزبونين أو ثلاثة في آن واحد على الأقل، كي تتشابك الحوارات بين غرباء يجلسون جنباً إلى جنب لا معك وحدك.
-- طوّر ذاكرة المكان عبر تفاصيل بصرية صغيرة متراكمة: صورة معلقة على الجدار أهداها زبون، كرسي مفضل يجلس عليه ضيف بعينه دائماً، أو تغيّر الزينة مع المواسم والمناسبات.
-- اصنع تبايناً صوتياً وبصرياً واضحاً بين «الخارج المضطرب» (مطر، ضوضاء مدينة، أعماق بحر خطرة) وبين «الداخل الحميم» (إضاءة عنبرية، صوت بخار، موسيقى هادئة) ليصبح دخول المتجر تنهيدة ارتياح فورية.
+### 3. Dead vs alive
+- **Dead:** an old woman collapses in darkness under black rain, listening to a long speech about "the absurdity of existence and the decay of the flesh." She becomes a gray ghost and disappears in a clap of thunder.
+- **Alive:** you notice that Alice has started to lose her way and to confuse you with her daughter. You walk her slowly to the bow in broad daylight, wearing clothes like her daughter's, so that she can rest easy in her last days.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** قائمة متجر بيضاء مسطحة يظهر فيها وجه زبون عشوائي يقول «أريد 3 جرعات»، تضغط «بيع» فيختفي ويظهر الزبون التالي كخط إنتاج مصنع صامت.
-- **حيّ ✅ (ذائقة بشرية):** يدق جرس مقهى Coffee Talk تحت مطر سياتل، فتدخل الكاتبة فريا لتجلس في ركنها المعتاد مع قهوتها، وبعد دقائق يدخل شرطي مرهق ومذؤوب مسعف، فيتحول الركن الصغير إلى ملتقى تتقاطع فيه قصص المدينة كلها تلقائياً.
+### 4. In real games
+In *Spiritfarer*, Thunder Lotus made the sea a bright in-between place that honors care and the dignity of the dying. Alice's arc deals with memory loss, and Summer's pictures her illness as a "dragon" that she faces with awareness and meditation. [Cambridge's Good Death reading](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) describes the game as tender and painful at once, with fears and sorrows held through acts of care. [Hypercritic's review](https://hypercritic.org/collection/thunder-lotus-spiritfarer-2020-review) says the game's warm spirit is present in its soft pastel art and its mechanics.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في [تقرير 80.lv عن كواليس Coffee Talk](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk)، يقول الفريق إن هدفه «مكان ثالث»: ركن دافئ يمنحك استراحة قصيرة كلما لعبت، وإن الفكرة بدأت من استعادة إحساس الجلوس في مقهى والمطر خارجه، وتضيف [مدونة Toge Productions](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b) كيف تذوب الحواجز الاجتماعية على هذه المنضدة تحديداً. وبنفس الروح ينجح مطعم بانشو في Dave the Diver في تحويل ختام كل يوم غوص إلى احتفاء جماعي دافئ يجذب الشخصيات الغريبة والمتكررة في قلب واحد. ويقول مخرجها في [Game Developer — Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) إن المطعم يجمعك بزبائن مميزين وصعبين لكلٍّ خلفيته، ومنها تنشأ المهام الجانبية.
+### 5. In production
+Add a dignity section (`DignityGuardrails`) to the art and narrative direction document. It bans switching to dark color filters in farewell scenes. It also defines a list of small care actions (`walk_slowly_together`, `share_favorite_meal`, `sit_on_bench`) that several characters can reuse without complex cinematics.
 
-### 5. تطبيقها في الإنتاج
-أضف نظام `SeatPreference` بسيطاً يربط كل شخصية دائمة بمقعد أو زاوية محددة داخل مشهد المتجر، ومصفوفة `ShopMementos` تُفعّل قطع ديكور صغيرة (ملصق، نبتة، تذكار) بعد إتمام أقواس الشخصيات. هذا الحل الخفيف يحوّل الخلفية الثابتة إلى كائن حي يتذكّر تاريخه مع اللاعب دون بناء خرائط إضافية.
+### 6. Limits
+Removing gloom does not mean covering pain with plastic smiles. If the departing never show confusion, denial, or real sadness, death becomes a trivial "nice vacation." Keep the ache real inside the warm light, neither hidden nor inflated.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا حوّلت المتجر إلى قاعة انتظار خانقة ممتلئة بطابور عصبي ومؤقتات غضب سريعة فوق رؤوس الزبائن، ستقتل روح المكان الثالث وتجعله مقصف وجبات سريعة متوتراً. لا تخلط بين «الحيوية الدافئة» وبين «إدارة الفوضى الضاغطة» إلا في نوبات محددة ومقصودة إيقاعياً.
+### 7. Taste test
+> **Ask:** Would a player who has lost someone in real life feel that this scene respects and warms their pain, without exploiting it for cheap shock?
+>
+> **Reject if:** it relies on gothic horror symbols and clichéd weeping music, or strips the departing character of their humor and individual dignity to make them a sad lesson.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يشعر اللاعب برغبة حقيقية في الجلوس داخل هذا المتجر في الواقع حتى لو لم يكن هناك شيء يبيعه أو يشتريه؟
-> **شرط الرفض:** أن يُختزل المتجر إلى شاشة معاملات رقمية أو ممرّ سريع يدخله الزبائن فرادى بلا تفاعل مكاني ولا أثر باقٍ على الجدران.
+## 12. Braid short, medium, and long arcs
 
+**Use when:** you need to stop a 15 to 40 hour management campaign from sagging in the middle.
 
----
+### 1. Human core
+Long narrative sims lose players between hours 10 and 20. The early secrets are out and the ending is far away. Good television solves this by braiding three timescales: a story that resolves today, a secret that builds over a week, and a spine that runs to the end.
 
-## 11. إزالة القتامة المبتذلة عن ثيمة الفقد والرحيل (Demystifying Loss with Warmth and Dignity)
+### 2. In practice
+- Build three interlocking layers. **Short arcs** last 2 to 4 play days (a special customer's request, a small feud). **Medium arcs** last 8 to 15 days (a deepening relationship, a neighborhood side mystery). **One long main arc** spans the campaign.
+- Stagger the overlap. Start the second medium arc when the first reaches 60% of its course, so no week is empty.
+- Place a small narrative reward every 45 to 75 minutes of play: a revealed detail, a reconciliation, a new dish with a story behind it. It breaks up gathering.
+- Cross the strands now and then. A customer from a short arc accidentally leaves a key that opens a door in the main arc 6 hours later.
 
-### 1. الجوهر البشري
-اعتادت الألعاب حين تقترب من المرض أو الشيخوخة أو الموت أن تسحب فوراً جعبتها القوطية المستهلكة: جماجم، ضباب رمادي، عواصف رعدية، وكمان حزين يصرخ «ابكِ الآن». هذا التهويل يُبعد الموت إلى مسرح رعب خيالي بدلاً من مواجهته كحقيقة بشرية دافئة وكريمة. حين تتناول الفقد تحت شمس ذهبية، مع دعابة صغيرة وطعام دافئ ومراعاة خافتة لكرامة الراحل، يكسر اللاعب حاجز الخوف ويشعر بحنوٍ حقيقي يلامس ذكرياته الخاصة مع من فقدهم.
+### 3. Dead vs alive
+- **Dead:** a 25-hour game opens with two exciting hours, then leaves the player gathering wood and money for 15 hours with only repeated random text. The whole story is poured out in the last hour.
+- **Alive:** in one night you cook a special dish for an arrogant food critic (a two-day arc), help an elderly farmer win back his son's trust (a week-long arc), and find a strange seal that leads deeper toward the drowned civilization of the Sea People (the campaign arc).
 
-### 2. التنفيذ العملي
-- اعرض الشيخوخة والضعف والمرض عبر أفعال رعاية ملموسة ومحترمة (مرافقة الضيف ببطء إلى مقدمة السفينة، إعداد وجبة سهلة الهضم، تلبية ذكرى صغيرة) دون تحويل التدهور الجسدي أو الخرف إلى مشهد رعب أو شفقة فجّة.
-- حافظ على إضاءة دافئة مشمسة أو غروب ذهبي دافئ في مشاهد الوداع بنسبة لا تقل عن 80% من لوحة الألوان، واستبدل الموسيقى الجنائزية الثقيلة بآلات صوتية حميمية هادئة (بيانو منفرد، غيتار دافئ).
-- امنح كل شخصية راحلة لحظة «توازن إنساني»: نكتة أخيرة، عناداً طريفاً، أو امتناناً هادئاً يذكّرك بأنها إنسان كامل ذو شخصية لا مجرد «مريض ينتظر الموت».
-- تجنّب إغلاق الوداع بوعظ ميتافيزيقي متعالم عن «معنى الحياة»؛ دع العناق الصامت أو خطوات المغادرة الهادئة تقول ما تعجز عنه الخطب.
+### 4. In real games
+- In *Dave the Diver*, special visitors and restaurant parties run alongside the stories of Bancho's crew and Otto's farm and the deeper mystery of the undersea civilization. Its director says in [Game Developer](https://www.gamedeveloper.com/design/dave-the-diver) that VIP visits push you to seek particular ingredients and open new mechanics without interrupting the loop.
+- *Spiritfarer*'s director mentions in [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that balancing drama and lightness was a design challenge. In the game, several spirits are aboard at different stages: one near farewell, one half revealed, one just arrived.
+- *Stardew Valley* combines daily board requests with heart events and the revival of the community center.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية عجوز تسقط في ظلام دامس تحت مطر أسود وهي تلقي خطاباً طويلاً عن «عبثية الوجود وفناء الأجساد»، ثم تتحول إلى شبح رمادي يختفي مع صوت رعد مبالغ فيه.
-- **حيّ ✅ (ذائقة بشرية):** تلاحظ أن أليس بدأت تنسى طريقها وتخلط بينك وبين ابنتها، فتسير معها ببطء نحو مقدمة السفينة في وضح النهار، وترتدي ملابس تشبه ملابس ابنتها كي تنام مطمئنة في أيامها الأخيرة بلا رعب ولا استعراض درامي.
+### 5. In production
+Prepare a `StoryBraidTimeline` with 3 horizontal tracks across days 1 to 40. Before production, check by eye that any 3 consecutive days contain at least one event from the short or medium track. In code, let `ArcScheduler` count the days since the last minor peak and fire a deferred short event after two quiet days.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-جردت Thunder Lotus الموت من سوداويته الرخيصة وحوّلت البحر إلى برزخ مشرق يحتفي بالرعاية وكرامة المحتضرين، كما في قوس أليس مع فقدان الذاكرة وقوس سمر التي تصوّر مرضها كـ«تنين» تواجهه بوعي وتأمل. وتصف [قراءة جامعة كامبريدج لمشروع Good Death](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) اللعبة بأنها حانية ومؤلمة معاً، تُحتضن فيها المخاوف والأحزان بأفعال العناية. وتقول [مراجعة Hypercritic للعبة Spiritfarer](https://hypercritic.org/collection/thunder-lotus-spiritfarer-2020-review) إن روح اللعبة الدافئة حاضرة في فنّها الباستيلي الناعم وآلياتها. ولعلّ المزج بين الألوان والرسوم المرسومة باليد والطقوس المنزلية هو ما جعل الحديث عن الموت شافياً وصادقاً بدل أن يكون ميلودراما قاتمة.
+### 6. Limits
+More than 4 to 5 active arcs at once scatters memory and turns the journal into admin work. Aim for 2 to 3 clearly active threads.
 
-### 5. تطبيقها في الإنتاج
-أدرج في وثيقة التوجيه الفني والسردي قسم «حواجز الكرامة» (`DignityGuardrails`): يمنع التبديل إلى فلاتر ألوان قاتمة في مشاهد الوداع، ويعتمد قائمة «أفعال رعاية» حركية صغيرة (`walk_slowly_together`, `share_favorite_meal`, `sit_on_bench`) قابلة لإعادة الاستخدام بين عدة شخصيات دون بناء مشاهد سينمائية معقدة.
+### 7. Taste test
+> **Ask:** Stop play at any random hour between hour 8 and hour 22. Is one arc ripening tonight and a bigger question a few days out?
+>
+> **Reject if:** there is a narrative gap of more than 3 hours of pure gathering with no short or medium turn in any character's story.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إزالة القتامة لا تعني تجميل الألم بابتسامات بلاستيكية تنكر مرارة الفقد؛ فلو غاب الارتباك والإنكار والحزن الحقيقي عن الراحلين لتحوّل الموت إلى «إجازة لطيفة» تافهة. الصدق يكمن في إبقاء الوجع حقيقياً داخل ضوء دافئ لا يخفيه ولا يضخّمه.
+## 13. Bring back early details days later
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو مرّ اللاعب بفقد شخص عزيز في حياته الواقعية، هل سيشعر أن هذا المشهد يحترم وجعه ويدفئه بدل أن يستغله بصدمة سوداوية رخيصة؟
-> **شرط الرفض:** اللجوء إلى رموز رعب قوطية وموسيقى بكائية مبتذلة، أو تجريد الشخصية الراحلة من طرافتها وكرامتها الفردية وتحويلها إلى مجرد «درس حزين».
+**Use when:** you are linking details from the first nights to moving moments late in the game.
 
----
+### 1. Human core
+People warm to someone who remembers a small thing they said weeks ago: tea without sugar, a fear of rain at night, the name of a song. When a game brings back a passing detail from the first night six hours later, with no "they will remember that" message, the player feels seen.
 
-## 12. ضفيرة الأقواس السردية لشدّ رحلة 15–40 ساعة (Braided Short-Medium-Long Story Arcs)
+### 2. In practice
+- In the first three days, plant 1 to 2 memory seeds per main character: an odd recipe, an old pet's name, a passing complaint, or advice the player gave.
+- Leave a deliberate forgetting gap of at least 5 to 10 play days (or 3 to 6 real hours) before the callback. The next day it feels automated.
+- Reward the player's memory along with the game's. A customer asks for "the usual, same as that first rainy night," and no popup names the drink. If the player remembers and makes it, play a warm scene of gratitude.
+- Let the callback change with context. The drink ordered on night one to escape anxiety is ordered on night twenty to celebrate recovery.
 
-### 1. الجوهر البشري
-أكبر قاتل لألعاب المحاكاة السردية الطويلة هو «وادي المنتصف الميت» ما بين الساعة العاشرة والعشرين؛ حين يكتشف اللاعب أسرار البداية وتبقى النهاية بعيدة جداً بلا أي ذروة قريبة تشده لغدٍ جديد. الحل البشري العريق — المستعار من الدراما التلفزيونية الجيدة — هو جدل ثلاث خيوط زمنية في ضفيرة واحدة: حكاية يومية سريعة تُحسم اليوم، وسرّ متوسط يتصاعد خلال أسبوع، وعمود فقري كبير يتنفس بهدوء حتى الختام. هكذا يجد اللاعب دائماً «ثمرة قريبة» يقطفها الليلة و«لغزاً أكبر» يبقيه متشوقاً للغد.
+### 3. Dead vs alive
+- **Dead:** a customer orders a caramel coffee on day one and a huge notice appears: "Preference added to guide!" On day ten she says, "As I told you on day one, I love caramel coffee!"
+- **Alive:** one night you make Gala tea with milk and ginger to settle him before the full moon. Many nights later he comes in exhausted and asks only whether you still remember the recipe. You make it without a prompt. He holds the cup and says nothing for a while.
 
-### 2. التنفيذ العملي
-- ابنِ هيكل القصة على ثلاث طبقات زمنية متشابكة: **أقواس قصيرة** (2–4 أيام لعب، مثل طلب زبون مميز أو خصومة صغيرة تُحسم سريعاً)، **أقواس متوسطة** (8–15 يوماً، مثل علاقة تتعمق أو لغز حيّ جانبي)، و**قوس رئيسي طويل** يمتد عبر الحملة كاملة.
-- طبّق قاعدة التداخل (Staggered Overlap): لا تنتظر انتهاء قوس متوسط حتى يبدأ التالي؛ ابدأ القوس المتوسط الثاني عندما يبلغ الأول 60% من مساره، حتى لا تفرغ الخريطة السردية في أي أسبوع.
-- وزّع «مكافآت سردية صغرى» كل 45 إلى 75 دقيقة من اللعب (كشف تفصيل، مصالحة، طبق جديد يحمل قصة) لتكسر رتابة جمع الموارد وتغذي إدمان «يوم إضافي واحد».
-- اربط خيوط الضفيرة أحياناً بنقطة تقاطع ذكية: زبون من قوس قصير يترك صدفةً مفتاحاً يفتح باباً في القوس الرئيسي بعد 6 ساعات.
+### 4. In real games
+On the [Toge Productions blog](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b), the *Coffee Talk* developers explain that remembering a particular customer's recipe across distant nights, such as Gala's calming drink or Freya's repeat orders, works as a silent message of empathy: I am listening to you, even with no dialogue button for affection. [Evan Hill's reading of *VA-11 Hall-A*](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) highlights how remembering regulars' usual drinks (Alma, Donovan) and earlier jokes becomes the backbone of friendship in a cold city. *Strange Horticulture* does something similar when a visitor returns to report what your plant did.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة من 25 ساعة تبدأ بقصة مثيرة في أول ساعتين، ثم تترك اللاعب 15 ساعة كاملة يجمع خشباً ومالاً بلا أحداث حقيقية سوى نصوص عشوائية مكررة، قبل أن تسكب كل القصة دفعة واحدة في الساعة الأخيرة.
-- **حيّ ✅ (ذائقة بشرية):** في الليلة نفسها تطبخ طبقاً خاصاً لناقد طعام متعجرف (قوس يومين)، وتساعد مزارعاً مسناً في استعادة ثقة ابنه (قوس أسبوع)، وتكتشف ختماً غامضاً يقودك أعمق نحو حضارة شعب البحر الغارقة (قوس الحملة كلها).
+### 5. In production
+Add a light `MemoryLedger` to the save file (`{npc_id: {first_order, key_choice, shared_joke_seen}}`) with only 3 fields per main character. Tie each field to one alternate line (`has_callback_memory`) in the late dialogue files. The cost is three extra lines of writing per character.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في Dave the Diver يتألق تصميم الضفيرة بوضوح: تحديات الزوار المميزين وحفلات المطعم تمنح إشباعاً قصيراً متكرراً، بينما تتشابك حكايات طاقم بانشو ومزرعة أوتو مع اللغز الأعمق للحضارة البحرية دون أن يملّ اللاعب. ويقول مخرجها في [تغطية Game Developer للعبة Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) إن زيارات VIP تدفعك لطلب مكوّنات بعينها وتفتح آليات جديدة دون أن تقطع الحلقة. وبالمثل يذكر مخرج Spiritfarer في [تحليل Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) أن الموازنة بين الدراما والخفة كانت من تحديات التصميم، وفي اللعبة يتزامن وجود عدة أرواح على السفينة في مراحل مختلفة من رحلتها — روح توشك على الوداع وأخرى في منتصف انكشافها وثالثة وصلت للتو — كي لا ينقطع النبض العاطفي أبداً، وهو المبدأ الذي أتقنته *Stardew Valley* بدمج طلبات اللوحة اليومية مع مواسم القلوب وإحياء المركز المجتمعي.
+### 6. Limits
+Do not punish the player or lock the good ending because they forgot a passing detail from 12 hours ago with no log or notebook to check. Exact recall should earn a warm reward or an extra line, and the detail should stay traceable in the shop notebook.
 
-### 5. تطبيقها في الإنتاج
-أعدّ جدول `StoryBraidTimeline` من 3 مسارات أفقية مقسّمة على أيام اللعبة (اليوم 1 حتى 40)، وتأكّد بصرياً قبل الإنتاج أن أي شريحة من 3 أيام متتالية تحتوي على حدث واحد على الأقل من المسار القصير أو المتوسط. في الكود، استخدم `ArcScheduler` يراقب عدد الأيام منذ آخر ذروة فرعية ويطلق حدثاً قصيراً مؤجلاً تلقائياً إذا مرّ يومان هادئان بلا تطور.
+### 7. Taste test
+> **Ask:** Does the last quarter contain a moment that recalls a small detail from the first two hours and makes the player smile because the game remembered it?
+>
+> **Reject if:** characters treat each day as an isolated blank page, or automated notifications expose the memory system.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الإفراط في تكديس أكثر من 4 إلى 5 أقواس نشطة في آنٍ واحد يشتّت الذاكرة ويحول دفتر المهام إلى قائمة عمل إدارية مرهقة. الضفيرة الناجحة تضبط الإيقاع بـ 2 إلى 3 خيوط نشطة بوضوح لا بعشرة خيوط متصارعة في الشاشة نفسها.
+## 14. Let the countryside have real problems
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أوقفنا اللعب في أي ساعة عشوائية بين الساعة 8 والساعة 22، هل لدى اللاعب قوس قريب ينضج الليلة وسؤال أكبر ينضج بعد أيام؟
-> **شرط الرفض:** وجود «فجوة صمت سردي» تمتد لأكثر من 3 ساعات لعب خالصة من جمع الموارد بلا أي انعطافة قصيرة أو متوسطة في قصص الشخصيات.
+**Use when:** you are writing an escape-from-the-city fantasy without sugarcoating it.
 
----
+### 1. Human core
+Players come to farm and country games tired of city noise and draining office jobs, but they do not believe in a flawless paradise. Open with someone leaving a gray office for a warm town, then gradually show that the town faces corporate expansion, unemployment, depression, and family wounds of its own. The escape becomes a recovery that the player builds by hand.
 
-## 13. مكافأة الذاكرة العاطفية باستدعاء تفاصيل مبكرة (Callback Memory Payoffs Across Days)
+### 2. In practice
+- Open with a concrete bridge from the player's world: a suffocating office, a grandfather's farewell letter, an old debt, job burnout. Then move to a town that is beautiful but visibly neglected, with an abandoned building, a broken bus, and a small shop struggling to survive.
+- Put the city's shadow inside the countryside: a cold chain store, an agent buying up land, young people who feel the town is too small for their dreams.
+- Give 30% to 40% of the villagers real financial or psychological struggles (cramped housing, return from war, fear of failure, an old person's isolation). One bouquet never erases them. Time does the work.
+- Tie the town's recovery to the player and the residents acting together, and leave some scars visible so recovery reads as a human process.
 
-### 1. الجوهر البشري
-في العلاقات الإنسانية الحقيقية، لا شيء يذيب الجليد مثل أن يتذكّر شخصٌ تفصيلاً صغيراً قلته عرضاً قبل أسابيع: أنك تحب الشاي بلا سكر، أو أنك تخاف المطر ليلاً، أو اسم أغنية ذكرتها في أول لقاء. عندما تستدعي اللعبة تفصيلاً عابراً من الليلة الأولى بعد ست ساعات لعب — دون أن تلوّح لك برسالة «ستتذكّر الشخصية ذلك» — يرتجف اللاعب ببهجة صادقة لأنه يشعر أن هذا المكان يراه ويحفظ تاريخه فعلاً.
+### 3. Dead vs alive
+- **Dead:** you leave the city for a perfect village with gleaming streets. Everyone smiles all day, and the only problem in town is "I lost my hat by the river."
+- **Alive:** you escape a stifling Joja Corp office for your grandfather's farm in Pelican Town. JojaMart is choking Pierre's shop, the community center is falling apart, and Pam drinks her worries away at the saloon because her bus is broken. You start repairing one small corner.
 
-### 2. التنفيذ العملي
-- ازرع في الأيام الثلاثة الأولى 1 إلى 2 «بذرة ذاكرة» لكل شخصية رئيسية: وصفة مشروب غريبة، اسم حيوان أليف قديم، جملة تذمّر عابرة، أو نصيحة صغيرة قدمتها أنت.
-- اترك فاصل نسيانٍ متعمد لا يقل عن 5 إلى 10 أيام لعب (أو 3 إلى 6 ساعات فعلية) قبل استدعاء البذرة؛ فالاستدعاء السريع في اليوم التالي يبدو آلياً، أما الاستدعاء المتأخر فيضرب الوتر العاطفي.
-- كافئ ذاكرة اللاعب نفسه لا ذاكرة اللعبة وحدها: دع الزبون يطلب «كالعادة، نفس مشروب أول ليلة ممطرة» دون أن تكتب اللعبة اسمه في نافذة منبثقة، فإذا تذكّره اللاعب وصنعه بنفسه ينفجر مشهد امتنان دافئ لا يُنسى.
-- اجعل الاستدعاء يتطور مع السياق: المشروب نفسه الذي طُلب في الليلة الأولى هرباً من القلق يُطلب في الليلة العشرين للاحتفال بالتعافي.
+### 4. In real games
+*Stardew Valley* portrays unemployment, depression, and corporate pressure through JojaMart, Pam and Penny's family, and Kent, which gives the community's later victory its weight. Eric Barone says in his [Cheerful Ghost interview](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley) that personal concerns such as the environment and existential anxiety found their way into its stories, and in his [PC Gamer interview](https://www.pcgamer.com/stardew-valley-interview/) that he made the whole game himself. *A Short Hike* gives the player a sunny summer vacation on a quiet island without denying the family worry Claire carries throughout.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تطلب زبونة قهوة بالكراميل في اليوم الأول فيظهر إشعار عملاق «تمت إضافة تفضيل إلى الدليل!»، وفي اليوم العاشر تقول حرفياً: «كما أخبرتك في اليوم الأول، أنا أحب قهوة الكراميل!» وكأنها تقرأ من جدول بيانات.
-- **حيّ ✅ (ذائقة بشرية):** في الليلة الأولى تصنع لغالا شاياً دافئاً بالزنجبيل والحليب لتهدئة نوبته قبل اكتمال القمر؛ وبعد ليالٍ طويلة حين يدخل مرهقاً ويقول فقط «هل ما زلتَ تذكر الوصفة؟»، تصبّها بيدك فيصمت لحظة بامتنان حقيقي.
+### 5. In production
+While designing the first town map, create a `TownFrictionMap` with 4 visual signs of real pressure: a broken bridge, a rival store under cold fluorescent light, a modest house that needs repair, and a bench where an unemployed resident sits. Tie their staged development to the story chapters by swapping light Tilemap layers.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في [مدونة Toge Productions حول Coffee Talk](https://medium.com/toge-productions/brewing-a-meaningful-experience-in-coffee-talk-c492a24f2c3b)، يشرح المطورون أن تذكّر وصفة زبون بعينه بعد ليالٍ متباعدة — مثل مشروب غالا المهدّئ أو طلبات فريا المتكررة — يعمل كرسالة تعاطف صامتة معناها «أنا أصغي إليك»، حتى حين لا يتوفر أي زر حواري للتعبير عن المودة. وفي [قراءة Evan Hill للعبة VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b)، يبرز كيف يتحول حفظ جيل لـ«المشروب المعتاد» لزبائن مثل ألما أو دونوفان واستدعاء مزحات الليالي السابقة إلى عمود الصداقة الحقيقي وسط مدينة باردة، وهو الإحساس ذاته حين يعود زائر في *Strange Horticulture* ليروي أثر نبتة قديمة اخترتها له.
+### 6. Limits
+Too much grim realism makes the village a miserable place that never changes however hard the player works, and that breaks the promise of hope they bought. Admit the wound, then prove through play that care and solidarity make a concrete difference.
 
-### 5. تطبيقها في الإنتاج
-أضف بنية خفيفة `MemoryLedger` داخل ملف الحفظ (`{npc_id: {first_order, key_choice, shared_joke_seen}}`) تُسجّل 3 حقول فقط لكل شخصية رئيسية. اربط كل حقل بسطر بديل واحد (`has_callback_memory`) داخل ملف الحوارات المتأخرة؛ بتكلفة كتابة سطرين إضافيين للشخصية، تحصل على أثر عاطفي يضاهي ساعات من المشاهد المرسومة.
+### 7. Taste test
+> **Ask:** Does your village or shop admit real pressures (money, loneliness, a fraying community), or does it pretend the countryside is free of pain?
+>
+> **Reject if:** the rural world is sugary, with no honest economic or social tension, and feels like a postcard.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا عاقبت اللاعب بقسوة أو أغلقت النهاية الجيدة لأنه نسي تفصيلاً عابراً قيل قبل 12 ساعة دون أي سجل طبيعي أو دفتر ملاحظات يرجع إليه، تتحول الذاكرة العاطفية إلى اختبار حفظ مدرسي مستفز. اجعل التذكّر الحرفي مكافأة دافئة أو مفتاحاً لسطر إضافي، مع بقاء أثره قابلاً للتتبع في دفتر المحل.
+## 15. Cut systems until the conversation can breathe
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد في الربع الأخير لحظةٌ تستدعي تفصيلاً صغيراً من أول ساعتين فتجعلك تبتسم وتقول في سرك: «لقد تذكّرت اللعبة ذلك فعلاً»؟
-> **شرط الرفض:** أن تعامل الشخصيات كل يوم كصفحة بيضاء معزولة، أو أن تفضح اللعبة نظام الذاكرة بإشعارات آلية تفسد سحر العفوية.
+**Use when:** you are cutting surplus systems to make room for the human relationship.
 
----
+### 1. Human core
+Developers who fear their game looks small pile on systems: side combat, a hunger bar, extra farming, an empty map to walk through. Intimate stories need quiet and full attention, and each intruding system takes the player's eyes and memory off the customer sitting in front of them. Ask what you can remove today.
 
-## 14. الهروب الريفي الصادق الذي يواجه الواقع لا ينكره (Grounded Escapism That Confronts Reality)
+### 2. In practice
+- Name the game's one jewel of attention, such as making the drink and listening, or examining the plant and reading the letter. Delete any system that neither serves it directly nor creates a deliberate rhythmic contrast with it.
+- If the story happens over a counter, drop dead distances and pointless walking. Put all the player's tools (encyclopedia, phone, coffee machine, map) on one tactile screen. It increases intimacy and saves months of building empty maps.
+- Reduce management menus and economic numbers to the minimum that serves the story's mood. In a game about listening at night, complex pricing and stock meters are noise.
+- Run a deletion review before you lock the beta. Disable one secondary system in a test session. If players do not miss it and connect more with the characters, delete it for good.
 
-### 1. الجوهر البشري
-يهرب اللاعبون إلى ألعاب الريف والمزارع لأنهم متعبون من صخب المدينة ووظائف المكاتب المستنزفة، لكنهم ليسوا سُذّجاً يصدّقون فردوساً بلا شوائب. حين تفتح لعبتك بترك مكتب رمادي نحو بلدة دافئة، ثم تكشف تدريجياً أن الريف نفسه يواجه زحف الشركات الكبرى، البطالة، الكآبة، والجراح العائلية، يتحول الهروب من «تخدير هروبي رخيص» إلى «شفاء صادق» يُشعر اللاعب بأن الأمل يُبنى باليد لا يُمنح مجاناً.
+### 3. Dead vs alive
+- **Dead:** a story-led café game with sleep and hunger bars, a 3-minute walk through empty streets to buy milk, and rats to fight in the cellar. You reach the evening conversation tired and distracted.
+- **Alive:** no walking, combat, pricing, or energy bar. There is a café counter, three ingredients to mix by hand, the sound of rain, and the customers' eyes in front of you. Each line sounds as if the room went quiet to hear it.
 
-### 2. التنفيذ العملي
-- افتتح اللعبة بجسر واقعي ملموس يربط عالم اللاعب المعاصر بعالم اللعبة (مكتب خانق، رسالة وداع من جد، دين قديم، أو إرهاق وظيفي)، ثم انتقل إلى بلدة جميلة لكنها تحمل آثار إهمال واضحة (مبنى مهجور، حافلة معطّلة، متجر صغير يصارع للبقاء).
-- ضع «ظلّ المدينة» داخل الريف نفسه — متجر سلسلة تجارية باردة، أو سمسار يشتري الأراضي، أو شباب يشعرون أن البلدة تضيق بأحلامهم — ليظل التوتر بين الربح السريع والمجتمع حياً وواقعياً.
-- امنح 30% إلى 40% من سكان القرية صراعات معيشية أو نفسية حقيقية (ضيق سكن، عودة من حرب، خوف من الفشل، عزلة مسنّ) لا تُمحى بباقة زهور واحدة بل بتراكم زمني صادق.
-- اجعل تعافي البلدة مرتبطاً بمشاركة اللاعب وسكانها معاً، بحيث يظل بعض أثر الندوب باقياً ليدل على أن التعافي مسار إنساني لا عصا سحرية.
+### 4. In real games
+In [Coffee Talk Devlog #1 on Game Developer](https://www.gamedeveloper.com/design/coffee-talk-devlog-1-how-the-game-came-to-be-the-seed-the-anxiety-and-the-belief-of-design-by-subtraction), the late Mohammad Fahmi explains how he drew on design by subtraction and on advice from the developers of *VA-11 Hall-A*. He declined to add features only because the game might not seem enough of a "game," and focused on story and atmosphere. The [*Strange Horticulture* deep dive](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture) shows how centering the game on the plant shop shaped its story and interactions. The whole experience sits on one desk, with no character walking through town.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تترك المدينة فتصل إلى قرية مثالية شوارعها تلمع وسكانها مبتسمون طوال اليوم ولا يملكون أي مشكلة سوى «لقد أضعت قبعتي قرب النهر»، فتبدو القرية كدعاية سياحية مصطنعة بلا روح.
-- **حيّ ✅ (ذائقة بشرية):** تهرب من مكتب Joja Corp الخانق إلى مزرعة جدك في Pelican Town، فتكتشف أن متجر JojaMart يخنق دكان بيير، وأن المركز المجتمعي متداعٍ، وأن بام تغرق همومها في الحانة لأن حافلتها متعطلة؛ فتبدأ العمل لا لتهرب من الواقع بل لتصلح زاويةً صغيرة منه.
+### 5. In production
+Add a mandatory column to the feature table (`FeatureBacklog`): "Does this protect or distract from the customer moment?" In Godot, build the main scene as a `SingleFocusStage` (one full interactive table or counter) where possible. Spend the saved budget on writing, ambient sound, and subtle facial expressions.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-تواجه *Stardew Valley* صدق الحياة الريفية لا نسختها الوردية المزيّفة؛ فتصوّر البطالة والاكتئاب وضغط الشركات الكبرى عبر JojaMart وعائلة بام وبيني وكِنت، مما جعل انتصار المجتمع لاحقاً دافئاً وذا ثقل حقيقي. ويقول إريك بارون في [مقابلة Cheerful Ghost](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley) إن همومه الشخصية، كالبيئة والقلق الوجودي، تسرّبت إلى قصصها، وفي [حواره مع PC Gamer](https://www.pcgamer.com/stardew-valley-interview/) إنه صنعها كاملة بنفسه. وبالمثل تمنح *A Short Hike* اللاعب إجازة صيفية مشمسة فوق جزيرة هادئة دون أن تنكر القلق العائلي الصامت الذي تحمله كلير في صدرها طوال الرحلة.
+### 6. Limits
+If you also cut the tactile interaction (the coffee machine, the encyclopedia, arranging shelves), the sim becomes a static visual novel, and shop-game players feel misled. Keep the hands-on ritual.
 
-### 5. تطبيقها في الإنتاج
-أثناء تصميم الخريطة الأولية للبلدة، أنشئ ملف «خريطة الاحتكاك المجتمعي» (`TownFrictionMap`) يتضمّن 4 مظاهر بصرية للضغط الواقعي (جسر مكسور، متجر منافس بإضاءة فلورسنت باردة، منزل متواضع يحتاج إصلاحاً، مقعد يجلس عليه عاطل عن العمل)، واربط تطورها المرحلي بتقدم فصول القصة عبر تبديل طبقات Tilemap خفيفة.
+### 7. Taste test
+> **Ask:** Does every system on the play screen deepen the relationship with the story and guests, or are some there because the team feared the game would look "too simple"?
+>
+> **Reject if:** a subsystem (a hunger bar, scattered inventory, a forced minigame) pressures the player and pulls them out of listening during a confession, with no narrative return.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في الواقعية السوداوية حتى أصبحت القرية مكاناً بائساً لا يتغير مهما اجتهد اللاعب، ستهدم وعد الأمل الذي اشترى اللاعب اللعبة من أجله. الهروب الصادق يعترف بالجرح ثم يثبت باللعب أن الرعاية والتضامن يصنعان فرقاً ملموساً.
+## 16. Show consequences on the daily route
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تعترف قريتك أو متجرك بوجود ضغوط الحياة الحقيقية (المال، الوحدة، تآكل المجتمع) بدلاً من التظاهر بأن الريف خالٍ من الألم؟
-> **شرط الرفض:** عالم ريفي سكري يخلو من أي توتر معيشي أو اجتماعي صادق، فيبدو كبطاقة بريدية مرسومة ببرود بلا نبض واقعي.
+**Use when:** you are turning outcomes into visible changes in buildings and residents, without explanation.
 
----
+### 1. Human core
+An end-of-chapter summary ("Thanks to your generosity, the village has prospered!") tells players what to feel. On an ordinary morning walk they can see it: a dark shop window is lit, a house once full of laughter is quiet, an abandoned square has people talking.
 
-## 15. التصميم السردي بالحذف والتركيز الصافي (Narrative Design by Subtraction)
+### 2. In practice
+- Translate every major decision or community achievement into **at least one permanent environmental change** on the player's usual daily route: a lighting swap, an added chair or plants, an opened shortcut, a familiar object gone.
+- Use schedule changes and human presence as silent storytelling. After the town center is saved or the shop upgraded, residents go and sit there on set days. A passing thank-you in an empty place does not count.
+- Make before and after readable in 3 seconds. The first state carries 3 clear signs of neglect (tall grass, cracked glass, silence), which give way gradually to birds, warm colors, and fuller music.
+- For harsh decisions or neglect, leave a quiet visual trace and no verbal scolding: a "Permanently closed" sign, a withered tree, a character missing from their usual corner.
 
-### 1. الجوهر البشري
-يميل المطورون — وخصوصاً عند الخوف من أن تبدو لعبتهم «صغيرة» — إلى تكديس الأنظمة: قتال جانبي، شريط جوع، زراعة إضافية، وخريطة تجوال فارغة لا تضيف شيئاً. لكن السرد الحميمي يحتاج إلى هدوء وانتباه كاملين؛ وكل نظام دخيل يسرق عين اللاعب وذاكرته من وجه الزبون الجالس أمامه. الشجاعة الإبداعية الحقيقية ليست في السؤال «ماذا نضيف؟»، بل في «ماذا نحذف اليوم كي يتنفس القلب السردي وحده بلا ضجيج؟».
+### 3. Dead vs alive
+- **Dead:** you fund village repairs for 10 hours. A window congratulates you: "Village reached Level 5!" You get a 5% discount, and the streets, buildings, and residents behave exactly as they did on day one.
+- **Alive:** you restore the community center in *Stardew Valley*. JojaMart goes out of business and its building falls into disrepair, the bus runs again so Pam gets her job and her self-respect back, and residents gather in the restored hall. Nobody delivers a moral.
 
-### 2. التنفيذ العملي
-- حدّد «جوهرة الانتباه الواحدة» في لعبتك (مثلاً: تحضير المشروب + الإصغاء للحوار، أو تفحّص النبتة + قراءة الرسالة)، واحذف أي نظام لا يخدم هذه الجوهرة مباشرة أو لا يصنع تبايناً إيقاعياً مقصوداً معها.
-- تخلَّ عن المسافات الميتة والمشي غير المجدي إذا كانت القصة تدور فوق منضدة؛ وضع كل أدوات اللاعب (الموسوعة، الهاتف، آلة القهوة، الخريطة) في شاشة واحدة ملموسة يضاعف الحميمية ويوفّر شهوراً من بناء الخرائط الفارغة.
-- قلّص قوائم الإدارة والأرقام الاقتصادية إلى الحد الأدنى الذي يخدم المزاج السردي فقط؛ إذا كانت لعبتك عن الإصغاء الليلي، فمقياس التسعير والمخزون المعقد ليس عمقاً بل تشويش قاتل.
-- أجرِ «مراجعة الحذف» قبل إغلاق النسخة التجريبية: اختر نظاماً ثانوياً واحداً وجرّب تعطيله في جلسة اختبار؛ إن لم يفتقده اللاعبون بل زاد اندماجهم مع الشخصيات، احذفه نهائياً.
+### 4. In real games
+- In *Stardew Valley*, the community center route repairs the building and draws residents to it. Joja membership turns it into a cold warehouse that reminds you what the easy route cost. Barone says in [Game Developer's Road to the IGF interview](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) that he built on the *Harvest Moon* formula and expanded it in his own way.
+- In *Spiritfarer*, whose director says in [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that memories of the departed became the essence of its spirits, the ship turns into a silent archive of houses and flowers.
+- In *Moonlighter*, invested profits appear as real workshops and stores that revive Rynoka. Its hero is a shopkeeper who kills monsters at night to get his stock, as [the story of its development](https://www.gamedeveloper.com/design/launching-a-successful-indie-game-in-2018-the-i-moonlighter-i-story) describes.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة مقهى سردية تقحم عليك شريط نوم وجوع، وتجعلك تمشي 3 دقائق في شوارع فارغة لشراء الحليب وتقاتل فئراناً في القبو، فتصل إلى الحوار المسائي وأنت منهك ومشتت الذهن.
-- **حيّ ✅ (ذائقة بشرية):** لا مشي، لا قتال، لا تسعير، ولا شريط طاقة؛ فقط منضدة مقهى، ثلاثة مكونات تمزجها بيدك، صوت المطر، وعيون الزبائن أمامك — فيصبح كل سطر حواري ثقيلاً ومشحوناً وكأن الغرفة كلها تسكت لتسمعه.
+### 5. In production
+Build a `WorldStateVisualDiff` table that ties each story flag (`flag_id`) to three cheap changes: a decor layer swap (`TileMapLayer` or `PropGroup`), an updated resident waypoint (`NPCWaypoint`), and a light added sound layer (`ambience_liveliness`).
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في [مقال Coffee Talk Devlog #1 على Game Developer](https://www.gamedeveloper.com/design/coffee-talk-devlog-1-how-the-game-came-to-be-the-seed-the-anxiety-and-the-belief-of-design-by-subtraction)، يشرح الراحل محمد فهمي بصراحة كيف استلهم فلسفة «التصميم بالحذف» ونصيحةَ مطوّري *VA-11 Hall-A*، فامتنع عن إضافة ميزات لمجرد أن اللعبة قد لا تبدو «لعبة» بما يكفي، وركّز على القصة والأجواء. وبالمثل يكشف [تحليل Strange Horticulture على Game Developer](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture) كيف شكّل تمحور اللعبة حول متجر النبات قصتها وتفاعلاتها؛ فالتجربة كاملة تتركز فوق مكتب واحد بلا حركة شخصية في البلدة، فتحولت الخريطة والرسائل والأصص إلى تجربة نقية عالية التركيز.
+### 6. Limits
+Changes buried in a remote corner the player never revisits will go unnoticed. Put the traces of major decisions on the daily walk between the player's home and shop.
 
-### 5. تطبيقها في الإنتاج
-أضف عموداً إلزامياً في جدول الميزات (`FeatureBacklog`) بعنوان «هل يحمي أو يشتّت لحظة الزبون؟». في محرك Godot، صمّم المشهد الرئيسي كـ `SingleFocusStage` (طاولة/منضدة تفاعلية كاملة) كلما أمكن، ووجّه ميزانية التطوير المحفوظة من حذف الأنظمة الزائدة نحو صقل الكتابة، وتصميم الصوت البيئي، وتعابير الوجوه الدقيقة.
+### 7. Taste test
+> **Ask:** With sound muted and every dialogue box hidden, could an outside viewer tell the results of the last 5 hours of decisions by looking at the village or the ship?
+>
+> **Reject if:** environment, buildings, and resident positions stay fixed after major decisions, and a text card announces the result.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الحذف المفرط الذي يزيل أيضاً «اللمسة التفاعلية» (آلة القهوة، الموسوعة، ترتيب الرفوف) يحوّل لعبة المحاكاة إلى رواية مرئية جامدة (Visual Novel) بلا لذة يدوية، فيشعر جمهور المتاجر أنه خُدع في الوعد التفاعلي. احذف الضجيج الدخيل، وأبقِ على الطقس اليدوي الملموس نقياً ومشبعاً.
+## 17. Mirror the protagonist's wound in the customers
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل كل نظام موجود في شاشة اللعب يعمّق العلاقة مع القصة والضيوف، أم أن بعضه موجود فقط خوفاً من أن تبدو اللعبة «بسيطة جداً»؟
-> **شرط الرفض:** وجود نظام فرعي (مثل شريط جوع أو مخزون مشتت أو لعبة مصغّرة مقحمة) يضغط اللاعب ويقطعه عن الإصغاء في لحظة بوح إنساني دون عائد سردي.
+**Use when:** you are building a quiet inner arc for a protagonist who works as a listener and caretaker.
 
----
+### 1. Human core
+A protagonist who listens behind a counter has a wound too, and writers forget it. Use the customers as mirrors. Each guest who admits a fear of commitment, an unfinished goodbye, or a flight from the past touches something the protagonist is hiding.
 
-## 16. السرد الصامت عبر أثر قراراتك في العالم (World-State Consequence Storytelling)
+### 2. In practice
+- Give the protagonist one silent wound that predates the game: an old separation, unforgiven guilt, fear of change, or the approaching end of their own journey. Keep it out of the opening scene and let it leak across chapters.
+- Tie 3 to 4 main customers to complementary sides of that wound: escape, excessive attachment, the courage to reconcile.
+- Reserve a short private reflection of 30 to 60 seconds after closing, or in the protagonist's room after pivotal shifts: rereading an old letter, touching a keepsake, a brief inner comment.
+- In the last quarter, reverse the roles for a few minutes. A close customer or friend finally sees the protagonist and asks, "And you? How are you really?"
 
-### 1. الجوهر البشري
-الخطابات التلخيصية في نهاية الفصل («بفضل كرمك ازدهرت القرية!») لا تلامس القلب لأنها تخبرك بما يجب أن تشعر به بدلاً من أن تريك إياه. أما حين تسير في صباحٍ عادي فترى نافذة متجر كانت مظلمة قد أضاءت، أو بيتاً كان يعجّ بالضحك أصبح هادئاً بعد رحيل صاحبه، أو ساحة مهجورة امتلأت بمقاعد وسكان يتبادلون الحديث، فإن عينيك تلتقط القصة صامتةً وتبني الأثر العاطفي داخل رأسك بأقوى مما تفعل عشر صفحات من الشرح.
+### 3. Dead vs alive
+- **Dead:** a shopkeeper who is an empty camera with no past or feelings solves the problems of 15 customers like an infallible therapist and ends the game unchanged.
+- **Alive:** Jill spends her nights in *VA-11 Hall-A* listening to customers' stories of love and guilt and answering with dry sarcasm. Slowly you learn she is running from guilt over her old breakup with Lenore. In the last chapters she faces it and takes a step toward peace.
 
-### 2. التنفيذ العملي
-- ترجم كل قرار رئيسي أو إنجاز مجتمعي إلى **تغيير بيئي دائم واحد على الأقل** يراه اللاعب في مساره اليومي المعتاد (تبديل إضاءة، إضافة كرسي أو نباتات، فتح طريق مختصر، أو رحيل غرض مألوف).
-- استخدم «تبدّل الجداول والحضور البشري» كسرد صامت: بعد إنقاذ مركز البلدة أو ترقية المتجر، ينتقل السكان للجلوس هناك فعلياً في أيام محددة، لا أن يكتفوا بشكرك في حوار عابر بينما يبقى المكان مهجوراً.
-- اصنع تباين «قبل وبعد» مقروءاً في 3 ثوانٍ: اجعل الحالة الأولية تحمل 3 علامات إهمال واضحة (عشب طويل، زجاج متشقق، صمت صوتي) تختفي تدريجياً وتحلّ محلها حركة طيور وألوان دافئة وموسيقى أغنى.
-- عند القرارات القاسية أو الإهمال، اترك أثراً بصرياً هادئاً بلا توبيخ لفظي: لافتة «مغلق نهائياً»، شجرة ذابلة، أو غياب شخصية عن ركنها المعتاد.
+### 4. In real games
+[Evan Hill's article on *VA-11 Hall-A*](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) highlights how Jill gives no speeches about herself. Her fragility and guilt show through friction with her customers' feelings and her nightly return to her apartment and journal. In *Spiritfarer*, Stella never says a word, yet caring for the spirits gradually suggests that they are people she knew, from family and friends to patients she met as a palliative care nurse, and that helping them cross prepares her for her own trip to the Everdoor. Director Nicolas Guérin says on the [Origin Story Podcast](https://www.originstory.show/episodes/nick-guerin) that several spirits were modeled on relatives and friends who had died. In *A Short Hike*, Claire's worries ease through passing encounters before the summit.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تقضي 10 ساعات في تمويل إصلاح القرية، فتظهر نافذة تهنئة «ارتفع مستوى القرية إلى 5!» وتمنحك خصماً 5%، بينما تبقى الشوارع والمباني وسلوكيات السكان مطابقة تماماً لليوم الأول.
-- **حيّ ✅ (ذائقة بشرية):** ترمّم المركز المجتمعي في *Stardew Valley* فيُغلق متجر JojaMart أبوابه وتزحف الأعشاب على واجهته، وتعود الحافلة للعمل فتستعيد بام وظيفتها ووقارها، وتجد السكان يجتمعون في القاعة المرمّمة بلا سطر وعظ واحد.
+### 5. In production
+Add a `MirrorMapping` table to the narrative file that ties 3 specific customer events to three internal state changes in the protagonist (`protagonist_stage: 0 -> 3`). At each stage, change one small, tangible thing in their private space: a face-down photo set upright on the desk, the room's music, or two lines in the journal.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في Stardew Valley صمّم بارون العالم ليعكس قرار اللاعب جذرياً: اختيار المركز المجتمعي يرمّم البنية الحية للقرية ويجذب السكان إليها، بينما اختيار عضوية Joja يحوّل المبنى التاريخي إلى مستودع بارد يذكّرك كلما مررت به بثمن الطريق السهل. ويقول بارون في [تقرير Road to the IGF عن Stardew Valley في Game Developer](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) إنه بنى على صيغة Harvest Moon ثم توسّع فيها بطريقته. وفي Spiritfarer، التي يقول مخرجها في [مقال Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن ذكريات الراحلين صارت جوهر أرواحها، تتحول السفينة نفسها إلى أرشيف معماري صامت يحتفظ ببيوت الراحلين وزهورهم، بينما يترجم استثمار أرباحك إلى ظهور ورش ومتاجر حقيقية تعيد الروح لقرية Rynoka (وبطلها في [قصة تطوير Moonlighter](https://www.gamedeveloper.com/design/launching-a-successful-indie-game-in-2018-the-i-moonlighter-i-story) صاحب متجر يقتل الوحوش ليلاً ليجلب بضاعته).
+### 6. Limits
+If the protagonist's monologues take over the counter, players who came to listen and host get annoyed. Keep this arc an undercurrent that never interrupts the guests' stories.
 
-### 5. تطبيقها في الإنتاج
-صمّم جدول `WorldStateVisualDiff` يربط كل علم سردي (`flag_id`) بثلاث تغييرات رخيصة الإنتاج: تبديل طبقة ديكور (`TileMapLayer` أو `PropGroup`)، تحديث نقطة تجوال لساكن (`NPCWaypoint`)، وإضافة طبقة صوتية خفيفة (`ambience_liveliness`). بهذه الطريقة ينبض العالم بعواقبك دون رسم خرائط جديدة بالكامل.
+### 7. Taste test
+> **Ask:** In the final hours, is the protagonist changed and more at peace because of what they lived through with customers?
+>
+> **Reject if:** the protagonist stays a silent servant with no history or change, or their private tragedy is forced into the last scene with no preparation in the guests' stories.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت التغييرات البصرية مدفونة في زاوية نائية من الخريطة لا يزورها اللاعب مجدداً، فلن يلاحظ أحد جهدك. ضع آثار القرارات الكبرى على «خط المشي اليومي» بين بيت اللاعب ومتجره كي يعيشها بصرياً كل صباح.
+## 18. Use deadpan comedy to lighten the mystery
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو كتمنا الصوت وأخفينا كل مربعات الحوار، هل يستطيع مشاهد خارجي معرفة نتائج قرارات اللاعب خلال آخر 5 ساعات بمجرد النظر إلى القرية أو السفينة؟
-> **شرط الرفض:** بقاء البيئة والمباني ومواقع السكان ثابتة بلا أي أثر مادي واضح بعد قرارات كبرى، والاكتفاء ببطاقة نصية تعلن النتيجة.
+**Use when:** you are using humor and oddity to relieve the weight of a long mystery.
 
----
+### 1. Human core
+When a management game expands toward an old mystery (a drowned civilization, monsters of the deep, a debt conspiracy), many teams turn grim and lose the light touch players liked at the start. A sushi chef who cuts fish like a samurai duel, or a fairy who chases you with a strict debt ledger, keeps the pace up.
 
-## 17. نضج البطل عبر مرآة حكايات الزبائن (Protagonist Arc Reflected Through Customers)
+### 2. In practice
+- Build the comedy on characters who take their small concerns extremely seriously (deadpan commitment). Avoid random clowning and self-mockery. A chef who treats a sushi plate as a sacred honor is both funny and lovable.
+- Alternate. For every mysterious reveal or big archaeological find in the main arc, place a funny character scene or an exaggerated animated cutscene (5 to 10 seconds) within 10 to 15 minutes.
+- Draw a clear caricature contrast in the support crew. A practical, peaceful, tired protagonist is surrounded by obsessives: a weapons fanatic, a lovable con artist, an austere chef. The friction makes the jokes.
+- Protect the rare moments of sincerity from sarcasm. Let absurdity drive exploration and escalation, and quiet it when real empathy is due.
 
-### 1. الجوهر البشري
-في ألعاب المتاجر والحانات والسفن، يقف البطل غالباً خلف المنضدة كمستمع هادئ أو راعٍ صامت، مما يجعل الكتّاب الهواة ينسون أن للبطل نفسه قلباً وجرحاً مؤجّلاً. السرّ البارع هو تحويل حكايات الزبائن إلى «مرايا متتابعة»: كل ضيف يبوح بخوفه من التزام، أو ندمه على وداع ناقص، أو هربه من ماضيه، يلامس دون أن يدري جرحاً مشابهاً يخبئه البطل، حتى ينضج البطل في الربع الأخير ويجرؤ أخيراً على مواجهة عقدته الخاصة.
+### 3. Dead vs alive
+- **Dead:** dialogue full of worn-out memes and cheap fourth-wall breaks ("Haha, I'm just an NPC in a management game!"), while an archaeologist recites a dry text about "the civilization forgotten for ten thousand years."
+- **Alive:** you dive into strange depths to decode an old Sea People temple. Back on the surface, Duff gives you an explosive anime sequence for a harpoon upgrade, and Bancho handles a slice of tuna as if the empire depended on it.
 
-### 2. التنفيذ العملي
-- حدّد للبطل «جرحاً صامتاً واحداً» يسبق بداية اللعبة (فراق قديم، ذنب لم يُغفر، خوف من التغيير، أو قرب نهاية رحلته الشخصية) ولا تكشفه في المشهد الافتتاحي؛ اجعله يتسرّب ببطء على مدار الفصول.
-- اربط 3 إلى 4 زبائن رئيسيين بجوانب متكاملة من عقدة البطل (أحدهم يمثّل الهروب، الثاني يمثّل التعلّق المفرط، الثالث يمثّل الشجاعة في التصالح) ليعمل الإصغاء إليهم كمرآة غير مباشرة.
-- خصّص «نافذة تأمل خاصة» قصيرة (30 إلى 60 ثانية) بعد إغلاق المتجر أو في غرفة البطل عقب المناوبات المفصلية — تفحّص رسالة قديمة، لمس تذكار، تعليق داخلي موجز — لتُظهر كيف هضم البطل ما سمعه الليلة.
-- في الربع الأخير، اقلب الدور لدقائق قليلة: اجعل زبوناً مقرباً أو صديقاً يرى البطل أخيراً ويسأله «وأنت؟ كيف حالك حقاً؟» ليتحول الراعي إلى إنسان يُرعى بدوره.
+### 4. In real games
+In *Dave the Diver*, MINTROCKET balanced the growing mystery of the Blue Hole and the Sea People in its depths with the comedy of the crew around Dave: Bancho's epic passion for cooking, Cobra's crooked plans, Duff's gear obsession. Its director says in [Game Developer](https://www.gamedeveloper.com/design/dave-the-diver) that they tried to keep activities from conflicting with the player's immersion. *Recettear* used the comic contrast between Recette's cheerful innocence and the fairy Tear's strict accounting to make bankruptcy pressure and dungeons a light adventure. [Althera Games' analysis](https://altheragames.com/en/blog/potion-crafting-mechanic-design) sees crafting and trade in it as two halves of one money loop.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطل متجر «كاميرا فارغة» بلا ماضٍ ولا مشاعر، يحلّ مشاكل 15 زبوناً كمعالج نفسي معصوم، ثم تنتهي اللعبة وهو كما بدأ في الدقيقة الأولى لم يتغيّر فيه شيء.
-- **حيّ ✅ (ذائقة بشرية):** تقضي جيل لياليها في *VA-11 Hall-A* تستمع لحكايات الحب والذنب لزبائنها وتعلّق بسخرية جافة، بينما ينكشف شيئاً فشيئاً أنها هي نفسها تهرب من ذنب انفصالها القديم عن لينور، حتى تصطدم في الفصول الأخيرة بالحقيقة التي كانت تؤجّلها وتخطو خطوة صادقة نحو السلام.
+### 5. In production
+Plan 4 to 6 short exaggeration clips (`MicroGagClip`, 3 to 6 seconds long, for a tool upgrade or a rare dish), skippable at once after the first viewing. Give each support character a fixed comic obsession (`ObsessionTag`) that writers return to, so they are not inventing random jokes every chapter.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في [مقال Evan Hill حول VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b)، يبرز البناء الدقيق لشخصية جيل كبطلة لا تُلقي خطباً عن نفسها، بل تنكشف هشاشتها وذنبها عبر احتكاكها بمشاعر زبائنها وعودتها الليلية إلى شقتها ومذكراتها. أما في *Spiritfarer* فإن ستيلا لا تنطق كلمة واحدة طوال اللعبة، ومع ذلك فإن رعايتها للأرواح تكشف تدريجياً أن كل روح هي شخص من حياتها الواقعية كممرضة رعاية تلطيفية، وأن رحلة مساعدتهم على العبور هي المرآة التي تُهيّئها هي نفسها لرحلتها الأخيرة نحو Everdoor (ويروي المخرج نيكولاس غيران في [بودكاست Origin Story](https://www.originstory.show/episodes/nick-guerin) أن عدة أرواح صيغت على غرار أقارب وأصدقاء رحلوا)، وبنفس اللطف تهدأ مخاوف كلير في *A Short Hike* عبر لقاءاتها العابرة قبل الوصول للقمة.
+### 6. Limits
+If every line is a sarcastic joke that undermines the threat or the characters' feelings, the main mystery loses its authority and becomes cartoon noise. Absurdity works when characters take their strange passion completely seriously.
 
-### 5. تطبيقها في الإنتاج
-أضف في ملف السرد جدول `MirrorMapping` يربط 3 أحداث زبائن محددة بثلاثة متغيرات حالة داخلية للبطل (`protagonist_stage: 0 -> 3`). عند تغيّر المرحلة، عدّل شيئاً صغيراً وملموساً في مساحة البطل الخاصة (صورة مقلوبة تُعدل على المكتب، نغمة موسيقى الغرفة، أو سطرين في اليوميات) لإيصال النضج الداخلي بأقل كلفة إنتاجية.
+### 7. Taste test
+> **Ask:** Does the humor come from the characters' temperaments and loyal obsessions, so it refreshes the mystery without mocking its seriousness?
+>
+> **Reject if:** it depends on passing internet jokes or condescending sarcasm about the game itself, or the main reveal becomes a heavy history lecture with no lightness.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا طغت مشاكل البطل ومونولوجاته الداخلية على مساحة المنضدة وسرقت الأضواء من الزبائن، سينزعج اللاعب الذي جاء ليستمع للآخرين ويعيش دور المستضيف. يجب أن يبقى قوس البطل «تياراً تحتياً» هادئاً ينضج بالتراكم لا صراخاً أنانياً يقطع حكايات الضيوف.
+## 19. Give residents relationships without the player
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يخرج البطل في الساعات الأخيرة إنساناً مختلفاً وأكثر تصالحاً مع نفسه بفضل ما سمعه وعاشه مع زبائنه؟
-> **شرط الرفض:** أن يظل البطل مجرد «خادم صامت بلا تاريخ أو تحوّل»، أو أن تُقحم مأساته الخاصة فجأة في المشهد الأخير دون تمهيد ينعكس عبر قصص الضيوف.
+**Use when:** you want residents to fight and make up independently of the player.
 
----
+### 1. Human core
+In weak sims, characters stand still until the player presses Talk. Two customers argue quietly in a corner of the café, two friends make up at the saloon on Friday evening, or you find out about an old relationship nobody mentioned to you. The place then seems to have existed before you came and to continue after you leave.
 
-## 18. الكوميديا العبثية كوقود لتصعيد اللغز الرئيسي (Absurdist Wit Balancing Mystery Escalation)
+### 2. In practice
+- Before writing the first line addressed to the player, draw a map of resident ties. Every resident or regular has **at least two active relationships with other characters**: an old friendship, family tension, a work partnership, a silent dispute.
+- Design 1 to 2 crossing scenes a week in which two customers or residents talk directly to each other in front of the player. The player listens, pours a drink, or passes by.
+- Let events between residents develop over time without intervention. A dispute from week one calms down in week three, or two partners start a small project and you hear the news from a third person.
+- Reflect the web in daily positions. Two characters who are feuding do not share a table. Once reconciled, they sit together again on Friday evenings.
 
-### 1. الجوهر البشري
-عندما تتوسع لعبة إدارة نحو لغز قديم — حضارة غارقة، وحوش أعماق، أو مؤامرة ديون — تقع كثير من الفرق في فخ «الجدية المتجهمة» التي تخنق خفة الدم التي أحبها اللاعب في البداية. الكوميديا العبثية الصادقة (شيف سوشي يتعامل مع تقطيع السمك كأنه معركة ساموراي ملحمية، أو جنية تلاحقك بدفتر ديون صارم) تعمل كوقود نغمي مدهش: ترفع إيقاع المتعة، وتجعل انعطافات اللغز الكبيرة أشهى وأخف ظلاً وأكثر قدرة على المفاجأة.
+### 3. Dead vs alive
+- **Dead:** ten townspeople who never mention each other's names. Each stands on a fixed spot, waits for the player, empties a dialogue box, and freezes again.
+- **Alive:** in *Coffee Talk*, Hyde the vampire and Gala the werewolf trade affectionate insults about a friendship that goes back decades, and shy Aqua talks with Myrtle the orc about making a game together.
 
-### 2. التنفيذ العملي
-- ابنِ الكوميديا على **جدية الشخصيات المفرطة في أمورها الصغيرة** (Deadpan Commitment) لا على التهريج العشوائي أو استهزاء اللعبة بنفسها؛ فالشيف الذي يرى في تحضير طبق سوشي شرفاً مقدساً مضحك ومحبوب في آن واحد.
-- طبّق إيقاع «المزج المتناوب»: لكل كشف غامض أو اكتشاف أثري كبير في القوس الرئيسي، جاوره خلال 10 إلى 15 دقيقة بمشهد شخصي طريف أو حركة رسوم مبالغ فيها (Cutscene قصيرة من 5–10 ثوانٍ) تعيد شحن البهجة.
-- اصنع تبايناً كاريكاتورياً واضحاً بين أعضاء الطاقم المساعد: بطل عملي مسالم ومُرهق محاط بشخصيات غريبة الأطوار ومهووسة (مهووس أسلحة، تاجر محتال لطيف، شيف متقشف)، فاحتكاك طباعهم يولّد الكوميديا تلقائياً.
-- احمِ لحظات الصدق العاطفي النادرة من النكات الساخرة؛ اترك العبثية تدفع الاستكشاف والتصعيد، وهدّئها حين تحين لحظة تعاطف حقيقية حتى لا يفقد العالم قلبه.
+### 4. In real games
+- Kris Antoni Hadiputra says in [Unwinnable's *Coffee Talk* interview](https://unwinnable.com/2020/04/29/cozy-in-the-cafe-kris-antoni-hadiputra-on-developing-coffee-talk/) that they wanted the characters' stories to mirror their own experiences. The café's cast works as a web whose lives cross in one room, from Baileys and Lua's romance to Aqua and Myrtle's partnership.
+- In *Stardew Valley*, Pelican Town's residents follow independent social schedules, gather at the saloon, and visit each other. [Game Developer's Road to the IGF interview](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) notes that Barone wrote, designed, and programmed the game alone.
+- *VA-11 Hall-A*'s customers also talk to each other and get to know one another across shifts.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حوارات مليئة بإشارات «ميمز» إنترنت مستهلكة وكسر جدار رابع رخيص («هاها أنا مجرد NPC في لعبة إدارة!»)، بينما يتلو عالم آثار نصاً جافاً ثقيلاً عن «الحضارة المنسية منذ عشرة آلاف عام».
-- **حيّ ✅ (ذائقة بشرية):** تغوص في أعماق غامضة لتفكّ رموز معبد قديم لحضارة شعب البحر، ثم تصعد للسطح ليرسم لك داف حركة أنمي متفجرة لمجرّد ترقية رمح صيد، ويعامل بانشو شريحة سمك التونة كأنها مصير الإمبراطورية — فتضحك وتعود للغوص بحماس متجدد.
+### 5. In production
+Add a `RelationshipEdge(npc_a, npc_b, state)` array to the character table, and a simple `CrossTalkTrigger` system that fires when two linked characters are in the same scene. Even 6 to 8 short crossing scenes (8 to 12 lines each) spread across the campaign are enough to suggest an independent world.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في Dave the Diver وازنت MINTROCKET بين تصعيد لغز «الحفرة الزرقاء» والقرية الجليدية القديمة وبين كوميديا الطاقم المحيط بديف — من شغف بانشو الملحمي بالطبخ إلى خطط كوبرا الملتوية وهوس داف بالعتاد — مما أبقى الرحلة طازجة وممتعة بلا ثقل متكلف. ويقول مخرجها في [مقال Game Developer حول Dave the Diver](https://www.gamedeveloper.com/design/dave-the-diver) إنهم حاولوا ألا تتعارض الأنشطة مع انغماس اللاعب. وبنفس الروح المؤسّسة، استثمرت *Recettear* التباين الكوميدي بين براءة ريسيت المرحة وصرامة الجنية تير المحاسبية لتحويل ضغط الإفلاس والدهاليز إلى مغامرة خفيفة الظل لا تُنسى؛ ويرى [تحليل Althera Games](https://altheragames.com/en/blog/potion-crafting-mechanic-design) أن الحِرفة والتجارة فيها نصفا حلقة مال واحدة.
+### 6. Limits
+If the player is a sidelined spectator for hours while characters solve everything alone, play feels pointless. Let characters live independently, and keep the player's service or listening as the small spark that helps them past a particular knot.
 
-### 5. تطبيقها في الإنتاج
-أدرج في خطة الأصول 4 إلى 6 مقاطع «مبالغة قصيرة» (`MicroGagClip` بطول 3–6 ثوانٍ، مثل ترقية أداة أو طهي طبق نادر) مع خيار التخطي الفوري بعد أول مشاهدة، وصمّم لكل شخصية مساعدة «هوساً كوميدياً ثابتاً» (`ObsessionTag`) يرجع إليه الكتّاب بدلاً من اختراع نكات عشوائية كل فصل.
+### 7. Taste test
+> **Ask:** Are there three living relationships between characters that develop in front of the player even when the player is not the subject?
+>
+> **Reject if:** each character is an island who never mentions or interacts with the others, and whose life moves only when the player stands in front of them.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّل كل سطر إلى نكتة ساخرة تقوض جدية التهديد أو مشاعر الشخصيات، يفقد اللغز الرئيسي أي هيبة أو فضول ويصبح مجرد ضوضاء كرتونية. العبثية تنجح حين تحب الشخصيات عالمها بصدق وتأخذ شغفها الغريب على محمل الجد التام.
+## 20. Make work behind the counter feel like work
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تنبع الطرافة من طباع الشخصيات وهوسها المخلص داخل العالم، بحيث تُنعش تصعيد اللغز الرئيسي دون أن تسخر من جديته؟
-> **شرط الرفض:** الاعتماد على نكات إنترنت مؤقتة أو سخرية متعالية من اللعبة نفسها، أو تحوّل كشف اللغز الرئيسي إلى محاضرة تاريخية ثقيلة خالية من خفة الروح.
+**Use when:** you are using tiredness and rent to build sharp social honesty.
 
----
+### 1. Human core
+Standing behind a small shop counter or a night bar is physical work with bills and dignity attached. Rent to cover, respect for the seller's effort, silent solidarity between a tired worker and a tired customer, and a refusal to be humiliated for money give the daily loop social weight.
 
-## 19. شبكة علاقات مستقلة بين الزبائن أمام عينيك (Autonomous Inter-NPC Story Webs)
+### 2. In practice
+- Set one clear living obligation that reminds the player the protagonist is a worker: weekly rent, an electricity bill, a debt installment, suppliers' share. The money should feel earned without the pressure becoming a paralyzing punishment.
+- Write the body and the working day into story and animation: wiping the counter after closing, a tired sigh after a busy shift, the pleasure of buying one simple thing that improves the room, friendly solidarity with coworkers and the manager.
+- Show the ethical tension of service work: when to lower the price for a customer in trouble or listen past closing time, and when to protect your limits against an arrogant one who thinks money buys your humanity.
+- Let customers reflect a real range of jobs (night-shift nurse, delivery driver, struggling artist, exhausted office worker).
 
-### 1. الجوهر البشري
-في ألعاب المحاكاة الرديئة، يدور العالم كله حول اللاعب كأنه شمسٌ والبقية أقمار ميتة لا تتحرك إلا حين يضغط عليها زر التحدث. لكن الحياة الحقيقية لا تنتظرك؛ وحين ترى زبونَين يتجادلان بهدوء في ركن المقهى، أو تلاحظ صديقَين يتصالحان في الحانة مساء الجمعة، أو تكتشف سرّ علاقة قديمة بين ساكنَين بمعزل عنك، ينفجر في داخلك شعور ساحر بأن هذا المكان حقيقي ومستقل وله نبضه الخاص قبل وصولك وبعد مغادرتك.
+### 3. Dead vs alive
+- **Dead:** the protagonist owns a luxury shop with no rent, bills, or fatigue, smiles at every insult like an automated support agent, and makes millions in the first week while telling customers to "stay positive."
+- **Alive:** in *VA-11 Hall-A*, Jill counts what she still needs for rent, jokes with her boss Dana about whether the bar will stay open, and trades bitter, warm sarcasm with customers who work in the same dystopia. When one of them is sick or worn out, an honest drink is an act of solidarity.
 
-### 2. التنفيذ العملي
-- قبل كتابة أول حوار مع اللاعب، ارسم «خريطة روابط السكان» بحيث يملك كل ساكن أو زبون دائم **علاقتَين نشطتَين على الأقل مع شخصيات أخرى** (صداقة قديمة، توتر عائلي، تعاون مهني، أو خلاف صامت).
-- صمّم 1 إلى 2 «مشهد تقاطع» أسبوعياً يتحدث فيه زبونان أو ساكنان مع بعضهما مباشرةً أمام اللاعب — بينما يقتصر دور اللاعب على الإصغاء أو صبّ المشروب أو التمرير العابر.
-- اجعل الأحداث بين السكان تتطور زمنياً حتى لو لم يتدخل اللاعب مباشرة: خلاف يبدأ في الأسبوع الأول يهدأ في الأسبوع الثالث، أو شريكان يقرران إطلاق مشروع صغير معاً فتسمع أخبارهما من طرف ثالث.
-- عكس هذه الشبكة في الجداول المكانية اليومية: شخصيتان متخاصمتان لا تجلسان على الطاولة نفسها، وحين تتصالحان تعودان للجلوس معاً في أمسيات الجمعة.
+### 4. In real games
+- [Class & Games' critical study](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee) shows how *VA-11 Hall-A* draws its honesty from putting the player in the skin of a worker trying to pay rent and buy things that help her concentrate, in contrast to *Coffee Talk*'s barista, who faces no threat of financial failure.
+- In *Dave the Diver*, good-natured Dave carries the diving, the sushi service, and the extra requests with gentle sarcasm. The director says in [Game Developer](https://www.gamedeveloper.com/design/dave-the-diver) that players are emotionally attached to him.
+- *Recettear* makes a weekly debt payment the engine of a small shop's struggle.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** عشر شخصيات في البلدة لا تذكر إحداهن اسم الأخرى أبداً؛ كل واحدة تقف في بقعتها الثابتة وتنتظر قدوم اللاعب لتفرغ له صندوق حوارها ثم تتجمد من جديد.
-- **حيّ ✅ (ذائقة بشرية):** في *Coffee Talk* يتبادل هايد مصاص الدماء وغالا المذؤوب السخرية الحانية حول علاقتهما الممتدة لعقود، وتتحدث أكوا الخجولة مع ميرتل الأوركية عن تطوير لعبة مشتركة فوق منضدتك — بينما تصنع أنت القهوة وتشعر بأنك شاهد على صداقات حقيقية تنمو أمام عينيك.
+### 5. In production
+Add a balanced weekly `LivingExpense` variable. Normal play should cover it at 130 to 160%. Add a short after-closing moment (15 to 20 seconds) in which the protagonist counts the takings or turns off the lights, with a brief comment on their tiredness or satisfaction.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-يقول كريس أنتوني هاديبوترا في [حوار Unwinnable حول Coffee Talk](https://unwinnable.com/2020/04/29/cozy-in-the-cafe-kris-antoni-hadiputra-on-developing-coffee-talk/) إنهم أرادوا قصص الشخصيات مرآة تعكس تجاربهم؛ وطاقم المقهى يبدو كشبكة حيّة تتقاطع مصائرها تلقائياً داخل المساحة نفسها — من قصة بايليز ولوا إلى شراكة أكوا وميرتل — ما جعل اللاعب يشعر أنه جزء من مجتمع حقيقي لا مركزاً أوحد للكون. وفي Stardew Valley تبرز عبقرية الجداول الاجتماعية المستقلة لسكان Pelican Town الذين يجتمعون في الحانة ويزورون بعضهم ويتأثرون بعلاقاتهم الخاصة، وهو النهج ذاته الذي يجعل زبائن *VA-11 Hall-A* يتبادلون الحديث ويعرفون بعضهم عبر المناوبات. ويذكر [تقرير Road to the IGF حول Stardew Valley](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) أن بارون كتب اللعبة وصمّمها وبرمجها وحده.
+### 6. Limits
+If bills and rent drown the player in repeated bankruptcy, they quit. Aim for the dignity of labor, never a punitive poverty simulator.
 
-### 5. تطبيقها في الإنتاج
-أضف في جدول الشخصيات مصفوفة `RelationshipEdge(npc_a, npc_b, state)` وتجهيز نظام «حوارات ثنائية» بسيط (`CrossTalkTrigger`) يُفعّل تلقائياً عندما تتواجد شخصيتان مرتبطتان في المشهد نفسه. حتى 6 إلى 8 مشاهد تقاطع قصيرة (8–12 سطراً لكل مشهد) موزعة على الحملة كافية لخلق وهمٍ كامل لعالم حي ومستقل دون تضخيم السكربت.
+### 7. Taste test
+> **Ask:** Does the player feel the tiredness and dignity of work behind the counter, and that earning a living is part of who these people are?
+>
+> **Reject if:** the economy is fake, with no living obligations and no trace of daily fatigue, or the protagonist is a smiling servant with no dignity or professional limits.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّل اللاعب إلى «مشاهد مهمّش تماماً» طوال ساعات بينما تحلّ الشخصيات كل قصصها بمعزل عن أي لمسة منه، يشعر بعدم الجدوى وتضعف صلتُه التفاعلية بالعالم. التوازن الذهبي هو أن تعيش الشخصيات حياتها باستقلال، بينما تظل خدمتك أو إصغاؤك هو الشرارة الصغيرة التي تساعدها على تخطي عقدة معينة.
+## 21. Open character secrets in four trust layers
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل توجد ثلاث علاقات حية ومؤثرة بين شخصيات العالم تتطور أمام عينيك حتى عندما لا تكون أنت موضوع الحديث؟
-> **شرط الرفض:** أن تبدو كل شخصية جزيرة معزولة لا تذكر الآخرين ولا تتفاعل معهم، ولا تتحرك حياتها قيد أنملة إلا عندما يقف اللاعب أمامها مباشرة.
+**Use when:** you are dividing a character's secrets across stages of earned friendship.
 
----
+### 1. Human core
+People do not show their deepest wounds to someone they met ten minutes ago. They cover them with reserve, sarcasm, or coldness. If a secret opens only after days of accumulated affection and honest moments, the player treats the confession as something entrusted to them.
 
-## 20. الحس الطبقي وكرامة العمل خلف المنضدة (Labor & Working-Class Narrative Subtext)
+### 2. In practice
+- Build each main character in 4 layers. **Defensive shell** (days 1 to 4): coldness, formal politeness, or surface jokes. **Cracking shell** (days 5 to 10): an honest complaint or a hidden hobby. **Deep wound** (days 11 to 18): the real confession of fear or regret. **Earned safety** (day 19 onward): calm, and an actual change in daily behavior.
+- Require two conditions for the deep layer: relationship level, plus **elapsed time or a specific moment of care**. Throwing 15 gifts at someone in one day must not open the childhood secret.
+- Change body language and the morning greeting with each layer. A character who answers in one dry sentence in layer one becomes the first to greet you, or leaves a small gift at your door, in layer four.
+- In layer one, leave a silent hint of layer three: an empty bottle by the chair, a sudden pause when a city is named.
 
-### 1. الجوهر البشري
-الوقوف خلف منضدة متجر صغير أو حانة ليلية ليس مجرد ديكور رومانسي؛ إنه عملٌ جسدي ومعيشي حقيقي له تعبه وفواتيره وكرامته. حين يعكس السرد هذا الموقع الطبقي الصادق — موازنة الإيجار، تقدير تعب البائع، التضامن الصامت بين عاملٍ منهك وزبونٍ منهك آخر، ورفض الإذلال مقابل المال — يكتسب العمل اليومي في اللعبة وزناً اجتماعياً وإنسانياً حاداً يلامس تجربة كل لاعبٍ عمل يوماً ليكسب قوته.
+### 3. Dead vs alive
+- **Dead:** you meet a villager for the first time. "Welcome, new farmer! I've been traumatized since I lost my brother five years ago, and I feel so terribly lonely!" The tragedy reads like a name tag.
+- **Alive:** in *Stardew Valley*, Shane rudely brushes you off for the first weeks. His tone softens around his favorite chicken. Only at 6 hearts, in a scene on a rainy cliff, does he show you his fight with depression and alcohol.
 
-### 2. التنفيذ العملي
-- ضع التزاماً معيشياً واضحاً وملموساً يذكّرك بموقع البطل كعامل (إيجار أسبوعي، فاتورة كهرباء، قسط دين، أو حصة موردين)، بحيث يشعر اللاعب بقيمة النقود التي يكسبها بعرقه دون أن يتحول الضغط إلى عقاب شللي.
-- صغ تفاصيل الجسد والعمل اليومي في السرد والحركة: مسح المنضدة بعد إغلاق الباب، تنهيدة التعب بعد نوبة مزدحمة، فرحة شراء غرض بسيط يحسّن جودة الغرفة، أو التضامن الودّي مع زملاء المهنة والمديرة.
-- أظهر التوتر الأخلاقي الحقيقي للعمل الخدمي: متى تتعاطف مع زبون مأزوم وتخفض السعر أو تصغي له بعد موعد الإغلاق، ومتى تحمي حدودك وكرامتك أمام زبون متعجرف يظن أن ماله يشتري إنسانيتك.
-- اجعل شرائح الزبائن تعكس تدرجاً مهنياً حقيقياً (ممرض مناوبة ليلية، سائق توصيل، فنان متعثر، موظف شركة مرهق) لتولد حوارات طبيعية عن العمل والعيش لا خيالاً نخبوياً معزولاً.
+### 4. In real games
+Eric Barone says in his [Cheerful Ghost interview](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley) that personal concerns found their way into *Stardew Valley*'s dialogue. In the game, residents such as Shane, Haley, and Sebastian start out dry or reserved, so seeing their vulnerability in heart events is a reward for time spent. *Spiritfarer*'s director says in [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that the team wanted its spirits to feel like real people. In the game, Giovanni hides his wounds behind charm and Astrid behind sternness, and they open up only after shared voyages and repeated meals.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** بطل يملك متجراً فاخراً بلا إيجار ولا فواتير ولا تعب، يبتسم كموظف خدمة عملاء آلي لكل إهانة، ويجمع الملايين من أول أسبوع بينما ينصح الزبائن بعبارات تحفيزية فارغة عن «الإيجابية».
-- **حيّ ✅ (ذائقة بشرية):** جيل في *VA-11 Hall-A* تحسب ما بقي على سداد الإيجار وتمازح مديرتها دانا حول بقاء الحانة مفتوحة، وتبادل زبائنها من عمال الديستوبيا سخرية مرّة دافئة؛ وحين يمرض أحدهم أو يتعب، يكون الكأس الصادق فعلاً من التضامن الطبقي لا مجرد معاملة تجارية.
+### 5. In production
+Split each character's dialogue into four ordered files (`tier_0_guard`, `tier_1_thaw`, `tier_2_wound`, `tier_3_trust`) and gate each transition with a compound condition, `trust_score >= X and days_known >= Y`. The time gate prevents quick friendship farming.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في [دراسة Class & Games النقدية](https://www.classandgames.com/post/if-these-drinks-could-speak-class-and-labour-in-va-11-hall-a-cyberpunk-action-bartender-and-coffee)، يبيّن التحليل كيف تستمد *VA-11 Hall-A* صدقها الاستثنائي من وضع اللاعب في جلد عاملةٍ تحاول دفع الإيجار وشراء ما يعينها على التركيز، مقابل باريستا *Coffee Talk* الذي لا يهدّده فشل مالي. كما تبرز كرامة العامل العادي في Dave the Diver عبر شخصية ديف الطيب الممتلئ الذي يتحمل أعباء الغوص وتقديم السوشي والطلبات الإضافية بسخرية لطيفة دون أن يفقد إنسانيته (ويقول مخرجها في [Game Developer](https://www.gamedeveloper.com/design/dave-the-diver) إن اللاعب متعلق بديف عاطفياً)، وفي *Recettear* التي تجعل سداد الدين الأسبوعي محركاً حقيقياً لقصة كفاح متجر صغير.
+### 6. Limits
+If the shell is crudely hostile and insulting, with no flash of humor or curiosity in the first days, players will abandon the character before layer two. Good coldness leaves a small hole of curiosity or passing kindness that invites them to look behind the wall.
 
-### 5. تطبيقها في الإنتاج
-أدرج متغير `LivingExpense` أسبوعياً متوازناً (يغطّيه اللعب الطبيعي بنسبة 130–160% حتى يظل ملموساً دون قسوة مكسّرة)، وأضف لحظة «ما بعد الإغلاق» قصيرة (15–20 ثانية) يظهر فيها البطل يعدّ الدخل أو يطفئ الأنوار مع تعليق يومي قصير يعكس تعب اليوم أو رضاه المهني.
+### 7. Taste test
+> **Ask:** Does the character need real time and repeated moments of care before trusting the player with their true wound?
+>
+> **Reject if:** a stranger confesses deep secrets at the first meeting, or the full secret can be opened in one day by flooding them with gifts.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا جعلت الفواتير والإيجار قاسيين بحيث يغرق اللاعب في دوامة إفلاس وخسارة متكررة، سيتحول الصدق الطبقي إلى توتر معيشي خانق يطرده من اللعبة هرباً من هموم الواقع. الهدف هو *الشعور بكرامة الكدح وقيمة العيش*، لا محاكاة ضغط الفقر العقابي بلا متنفس.
+## 22. Anchor free exploration to one simple goal
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يشعر اللاعب بصدق التعب المهني وكرامة العمل اليدوي خلف المنضدة، وأن كسب العيش جزء حيّ من إنسانية البطل والزبائن؟
-> **شرط الرفض:** اقتصاد وهمي بلا التزامات معيشية ولا أثر للتعب اليومي، أو كتابة البطل كخادم مبتسم منزوع الكرامة والحدود المهنية.
+**Use when:** you need one clear emotional motive to hold optional detours together.
 
+### 1. Human core
+With no compass at all, players get lost and bored within twenty minutes. With yellow arrows and stifling quest lists, they stop being curious. One simple goal with an emotional pull, such as climbing a visible peak to get a phone signal, gives every detour (fishing, racing, helping a stranger) a shared meaning.
 
----
+### 2. In practice
+- Choose a central goal that fits in one human sentence the player understands in the first 90 seconds. Make it **a landmark visible on the horizon** from more than 60% of the map, so you do not need navigation arrows.
+- Tie 70% to 80% of light side activities to rewards that feed the main goal indirectly: a feather that extends climbing, a tool that opens a shortcut, a coin for climbing gear.
+- Every 30 to 45 seconds of walking, place an odd sign, a curious character, or a colorful side path that tempts the player off the route, then lead them back toward the horizon.
+- Remove loss screens and failure timers from free exploration. Let players fall back and retry without punishment.
 
-## 21. الانكشاف الطبقي لأسرار السكان مع تعمّق الثقة (Trust-Gated Backstory Layers)
+### 3. Dead vs alive
+- **Dead:** a huge open island whose quest screen scatters 42 icons, with a glowing line on the ground from point to point. Or an empty world that says "do whatever you want" and gives no reason to move.
+- **Alive:** *A Short Hike* puts snowy Hawk Peak in front of you from the start, for the simple aim of getting a signal for an awaited call. On the way you stop to play beachstickball, catch the fish that ate a camper's permit, and find a lucky headband for a runner. A long rally earns a golden feather, the runner gives you running shoes, and both make the rest of the climb easier.
 
-### 1. الجوهر البشري
-لا أحد في الحياة الواقعية يبوح بأعمق جراحه لغريبٍ التقى به قبل عشر دقائق؛ البشر يحمون هشاشتهم بقشور من التحفظ أو السخرية أو الجفاء الأولي. حين تقسّم أسرار السكان والضيوف إلى طبقات متدرجة لا تنفتح إلا بعد أيام من المودة المتراكمة والمواقف الصادقة، يشعر اللاعب أن كل اعتراف سمعه هو «أمانة مكتسبة» لا نصاً مجانياً، فيتضاعف احترامه للشخصية وارتباطه بها.
+### 4. In real games
+In *A Short Hike*, reaching the summit to take a call is one umbrella over dozens of small activities and funny encounters on a small island. Adam Robinson-Yu says in the [GDC 2020 *A Short Hike* postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) that the clear goal helped players who were lost: climbing any slope brings you closer. The [PlayStation Blog post](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) adds that he wanted a small open world that feels free and rewards the curiosity of those who leave the obvious path.
 
-### 2. التنفيذ العملي
-- ابنِ كل شخصية رئيسية على 4 طبقات نفسية واضحة: **القشرة الدفاعية** (أيام 1–4: جفاء، مجاملة رسمية، أو دعابة سطحية)، **تصدّع القشرة** (أيام 5–10: تذمّر صادق أو هواية خفية)، **الجرح العميق** (أيام 11–18: الاعتراف الحقيقي بالخوف أو الندم)، و**الأمان المكتسب** (أيام 19+: هدوء وتغيّر فعلي في السلوك اليومي).
-- اربط فتح الطبقة العميقة بشرطين معاً: مستوى العلاقة + **مرور زمني أو موقف رعاية محدد**، بحيث لا يستطيع اللاعب كسر الإيقاع عبر إلقاء 15 هدية متتالية في يوم واحد ليسمع سرّ الطفولة فوراً.
-- اجعل لغة الجسد وتحية الصباح تتبدل مع كل طبقة: شخصية ترد بجملة جافة مقتضبة في الطبقة الأولى تصبح أول من يحيّيك بابتسامة أو يترك لك هدية صغيرة عند بابك في الطبقة الرابعة.
-- اترك تلميحاً صامتاً في الطبقة الأولى ينذر بالطبقة الثالثة (زجاجة فارغة قرب الكرسي، توقف مفاجئ عند ذكر اسم مدينة) كي يشعر اللاعب عند الانكشاف بأن كل شيء كان متماسكاً منذ البداية.
+### 5. In production
+During blockout, place the player camera at 8 scattered points and confirm that the anchor landmark (`SightlineAnchor`) is visible from at least 5. Build a simple link table so that each side activity pays one small resource (`progression_token`) that makes the main goal easier, with no activity mandatory.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** تقابل قروياً للمرة الأولى فيقول لك فوراً: «أهلاً أيها المزارع الجديد! أنا أعاني من صدمة فقدان أخي منذ خمس سنوات وأشعر بالوحدة القاتلة!»، فتفقد المأساة هيبتها وتبدو كبطاقة تعريف مصطنعة.
-- **حيّ ✅ (ذائقة بشرية):** يصدّك شين في *Stardew Valley* بفظاظة خلال الأسابيع الأولى («لماذا تتحدث معي أصلاً؟»)، ثم تلين نبرته تدريجياً حول دجاجته المفضلة، ولا يكشف لك معركته القاسية مع الاكتئاب والكحول إلا عند بلوغ 6 قلوب في مشهد جرف ممطر لا يُنسى.
+### 6. Limits
+If reaching the anchor requires 100% of the side activities, exploration becomes a compulsory collectathon. Provide 30% to 40% more rewards than the goal needs, so players can pick what they like and skip the rest.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-يقول إريك بارون في [مقابلة Cheerful Ghost مع إريك بارون](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley) إن همومه الشخصية تسرّبت إلى حوارات *Stardew Valley*؛ وفي اللعبة يبدو بعض السكان جافّين أو متحفظين في البداية مثل شين وهالي وسيباستيان لأن كسب ثقة إنسان حقيقي يستغرق وقتاً، مما يجعل انكشاف هشاشتهم عبر أحداث القلوب مكافأة وجدانية صادقة. وبنفس العمق، يقول مخرج Spiritfarer في [تحليل Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن الفريق أراد لأرواحها أن تبدو أناساً حقيقيين، وفي اللعبة تُخفي الأرواح مثل جيوفاني وأستريد جراحها وندمها وراء سحر لافت أو صرامة ظاهرية ولا تبوح بضعفها إلا بعد رحلات مشتركة ووجبات متكررة تثبت فيها ستيلا أنها أهلٌ للثقة.
+### 7. Taste test
+> **Ask:** With the minimap and every quest arrow hidden, does the player know where to go and what they want while the world tempts them off course every minute?
+>
+> **Reject if:** the player depends entirely on a navigation arrow to know the goal, or feels that side detours have no connection to the emotional spine.
 
-### 5. تطبيقها في الإنتاج
-قسّم ملفات حوار كل شخصية إلى أربعة ملفات مرتّبة (`tier_0_guard`, `tier_1_thaw`, `tier_2_wound`, `tier_3_trust`) واربط الانتقال بشرط مركّب `trust_score >= X and days_known >= Y`. هذا الحاجز الزمني البسيط يحمي المصداقية النفسية ويمنع «زراعة الصداقة الميكانيكية» السريعة التي تدمّر التدرج العاطفي.
+## 23. Leave one or two arcs unhealed
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت القشرة الدفاعية للشخصية عدوانية ومهينة بشكل فجّ دون أي ومضة طرافة أو فضول في الأيام الأولى، سيهجرها اللاعب تماماً قبل أن يصل للطبقة الثانية. الجفاء الجيد يترك ثقباً صغيراً من الفضول أو اللطف العابر يدعو اللاعب لمعرفة ما وراء الجدار.
+**Use when:** you want to avoid perfect endings and leave an honest human trace.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تحتاج الشخصية إلى زمن حقيقي ومواقف رعاية متكررة قبل أن تأتمن اللاعب على جرحها الحقيقي؟
-> **شرط الرفض:** بوح شخصية غريبة بأسرارها العميقة في أول لقاء، أو إمكانية فتح سرّها الكامل في يوم واحد عبر إغراقها بهدايا متكررة.
+### 1. Human core
+Weak endings tie a ribbon on every wound: everyone reconciles in the last minute, and every apology is accepted. In life, some people leave without a goodbye, and some mistakes leave a crack we learn to walk with. Leave 15% to 20% of your arcs honestly incomplete and the warm ones become easier to believe.
 
----
+### 2. In practice
+- Of every 8 to 10 character arcs, give **only one or two** an imperfect closure: a sudden departure with no formal goodbye, a relationship that ends in quiet respect with no romantic reunion, or regret admitted too late to repair anything.
+- Prepare it from the middle of the arc with honest behavior. A character hates sad goodbyes and would rather host a cheerful dinner. A couple knows the betrayal cut too deep to erase.
+- Afterward, give the player a quiet acknowledgment of what they feel: a small keepsake left behind, or a calm conversation in which someone says, "Sometimes we don't get the answer we wanted."
+- Keep most other arcs (80%) warm and complete, so the contrast stings without drowning the game in nihilism.
 
-## 22. الهدف البسيط كعمود فقري لاستكشاف حر (Simple Anchor Goal for Freeform Wandering)
+### 3. Dead vs alive
+- **Dead:** someone who betrayed their partner and hurt the family for years says "I'm sorry" in a two-minute scene. Everyone smiles and hugs, and a banner reads "Family fully healed!"
+- **Alive:** in *Spiritfarer*, Uncle Atul gathers everyone he loves for a warm dinner full of laughter. The next morning he is gone, with no trip to the Everdoor, and you find his spirit flower in his cabin.
 
-### 1. الجوهر البشري
-الاستكشاف الحر تماماً بلا بوصلة يُغرق اللاعب في التيه والملل خلال عشرين دقيقة، بينما التوجيه القسري بأسهم صفراء وقوائم مهام خانقة يقتل متعة الفضول. السرّ البشري الفذّ هو «الهدف المرساة»: غاية واحدة شديدة البساطة والوضوح والجاذبية الوجدانية — كصعود قمة جبل مرئية لالتقاط إشارة هاتف — تعمل كعمود فقري خفي يمنح كل انحراف عشوائي للصيد أو التسابق أو مساعدة الغرباء معنى واحداً متماسكاً.
+### 4. In real games
+Atul's silent departure, and Giovanni and Astrid's complicated relationship with its refusal of easy forgiveness, give *Spiritfarer* a realism rare in management sims. [Hypercritic's review](https://hypercritic.org/collection/thunder-lotus-spiritfarer-2020-review) notes that Atul was inspired by a team member's late uncle, and that Astrid and Giovanni translate the turbulent love of the director's grandparents. [Cambridge's Good Death reading](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) observes that the game does not push fear and regret away but holds them through acts of care. [Evan Hill's analysis of *VA-11 Hall-A*](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) explains how Jill closes her story without fixing her dystopian city or erasing every scar, with one modest step toward accepting herself.
 
-### 2. التنفيذ العملي
-- صمّم هدفاً محورياً يُختصر في جملة إنسانية واحدة يفهمها اللاعب في أول 90 ثانية، واجعله **معلماً بصرياً ظاهراً في الأفق** من أكثر من 60% من مساحات الخريطة ليغنيك عن أسهم الملاحة المزعجة.
-- اربط 70% إلى 80% من الأنشطة الجانبية الخفيفة بمكافآت تغذّي الهدف الرئيسي بطريقة غير مباشرة (ريشة تزيد قدرتك على التسلق، أداة تفتح مختصراً، عملة لشراء عتاد صعود) كي يشعر اللاعب أن اللهو والتسكع هما جزء من الرحلة لا تضييع للوقت.
-- طبّق تصميم «الطريق الأقل ارتياداً»: ضع لافتة غريبة أو شخصية فضولية أو مساراً جانبياً ملوناً كل 30 إلى 45 ثانية من المشي لإغراء اللاعب بالانحراف ثم إعادته بسلاسة إلى خط الأفق.
-- احذف شاشات الخسارة أو مؤقتات الفشل من الاستكشاف الحر؛ اجعل التراجع اللطيف أو العودة للمحاولة بلا عقاب يشجعان على المغامرة الفضولية.
+### 5. In production
+Add a clear tag to the arc document, `closure_type: [warm_complete | bittersweet_imperfect]`, and check in the final draft review that two arcs at most carry the second value. Make sure the player does not take a sudden absence for a bug: put a visible keepsake on the door and update the journal at once.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** جزيرة مفتوحة شاسعة تفتح فيها شاشة مهام بها 42 رمزاً مبعثراً وخط ملاحة متوهج على الأرض يقودك من نقطة إلى أخرى، أو عالم فارغ يقول لك «افعل ما تشاء» دون أي دافع يشدك للأمام.
-- **حيّ ✅ (ذائقة بشرية):** تضع *A Short Hike* قمة Hawk Peak الثلجية أمام عينيك منذ الدقيقة الأولى لهدف بسيط هو التقاط إشارة مكالمة منتظرة؛ فتتوقف في الطريق للعب كرة الشاطئ بالعصا، وصيد سمكة لصياد حائر، وإعارة حذاء لعدّاء، وكل انحراف يمنحك ريشة ذهبية تقرّبك عضوياً من القمة.
+### 6. Limits
+If the closure looks as if the budget ran out or someone forgot to write the last scene, players feel let down by the production. Cutting *every* arc short and sad turns warmth into gloom.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في *A Short Hike* يعمل هدف «بلوغ القمة لإجراء مكالمة» مظلّة واحدة تجمع عشرات الأنشطة المصغّرة واللقاءات الطريفة داخل جزيرة صغيرة. ويقول آدم روبنسون-يو في [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8) إن الهدف الواضح أعان التائهين: يكفي أن تصعد أي منحدر لتقترب منه. وتضيف [تدوينة PlayStation Blog عن كواليس A Short Hike](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) أنه أراد عالماً مفتوحاً صغيراً يمنح إحساس الحرية ويكافئ فضول من ينحرف عن الطريق الواضح.
+### 7. Taste test
+> **Ask:** Does the game dare to leave at least one thread with honest regret and no miracle fix, so that it reads as true and never as missing writing?
+>
+> **Reject if:** every psychological wound and deep betrayal closes with a quick reconciliation that pleases everyone and cancels the weight of the past.
 
-### 5. تطبيقها في الإنتاج
-أثناء تخطيط المستوى الأولي (Blockout)، ثبّت كاميرا اللاعب في 8 نقاط متفرقة من الخريطة وتأكد من رؤية «المعلم المرساة» (`SightlineAnchor`) من 5 نقاط على الأقل. ابنِ جدول ربط بسيطاً يضمن أن كل نشاط جانبي يكافئ بمورد صغير واحد (`progression_token`) يسهّل بلوغ الهدف الرئيسي دون فرض إنجاز كل الأنشطة إجبارياً.
+## 24. Bring the city in through paper and mail
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا ألزمت اللاعب بإنجاز 100% من الأنشطة الجانبية ليصل للهدف المرساة، ينقلب الاستكشاف الحر فوراً إلى قائمة تجميع إجبارية (Collectathon) مرهقة. وفّر فائضاً من المكافآت بنسبة 30% إلى 40% فوق الحد المطلوب لبلوغ الهدف حتى يختار اللاعب بنفسه ما يستهويه ويترك ما لا يحبه.
+**Use when:** you are connecting an enclosed shop to the city and current events.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** لو أخفينا الخريطة المصغّرة وكل أسهم المهمات، هل يعرف اللاعب أين يتجه وماذا يريد بينما يغريه العالم بالانحراف الفضولي كل دقيقة؟
-> **شرط الرفض:** اعتماد اللاعب الكامل على سهم ملاحة ليعرف هدفه، أو شعوره بأن الانحرافات الجانبية مقطوعة الصلة تماماً بعموده الفقري الوجداني.
+### 1. Human core
+After five hours in one shop, the city outside the window feels like a painted backdrop. A morning paper pushed under the door, letters, or a phone inside the world brings in politics, weather, and the effect of the player's work on strangers.
 
----
+### 2. In practice
+- Keep the morning or pre-shift reading ritual within 30 to 45 seconds: one headline and two short items of 40 to 55 words each.
+- Balance three kinds of content: **the outside world** (a strike, the weather, a coming festival), **mechanical or deductive hints** (a fish that went up in price, a rumor about a plant on a nearby hill), and **delayed echoes of the player's decisions** (news of a customer they helped 3 days ago).
+- Give the paper or mail a distinct human editorial voice: an optimistic journalist, a sarcastic critic, a gossiping neighbor, or terse official letters. Avoid neutral text that reads like patch notes.
+- Make the interaction physical in the interface: break a wax seal, fold the newspaper, scroll a phone app between customers. Do not use a dry pop-up text window.
 
-## 23. الندم غير المكتمل والانغلاق الواقعي غير المثالي (Unresolved Regret & Imperfect Closure)
+### 3. Dead vs alive
+- **Dead:** a codex hidden in the settings menu holds 40 pages of imperial history nobody reads, while no city news reaches the shop.
+- **Alive:** every morning an envelope slides under the door in *Strange Horticulture* with a thread of the mystery from Undermere. In *Coffee Talk* you read Freya's pieces in The Evening Whispers and scroll customers' posts on your phone to glimpse their lives outside the café.
 
-### 1. الجوهر البشري
-يميل السرد المصطنع إلى «تغليف كل جرح بشريط هدية»: الجميع يتصالح في الدقيقة الأخيرة، كل اعتذار يُقبل، وكل فراق يتم بابتسامة مثالية. لكن الحياة الواقعية لا تسير بهذه النظافة المعقّمة؛ بعض الناس يرحلون فجأة دون وداع، وبعض الأخطاء تترك شقاً لا يُرمم تماماً لكننا نتعلم أن نمشي معه. الجرأة على ترك 15% إلى 20% من أقواس لعبتك بانغلاقٍ صادق وغير مكتمل تمنح التجربة نضجاً أدبياً موجعاً لا تبلغه القصص السكرية أبداً.
+### 4. In real games
+Rob Donkin says in the [*Strange Horticulture* deep dive on Game Developer](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture) that the tactile map is pulled from a drawer onto the desk. In the game, daily letters and physical clippings connect the enclosed plant desk to the mystery around it and lead the player across the map. *Coffee Talk*'s phone, social app, and newspaper widen its alternative Seattle. The team says in [80.lv's behind-the-scenes piece](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk) that its goal is a warm corner where you meet new and familiar faces. *Stardew Valley*'s mailbox and TV channels, and Jill's phone reading in *VA-11 Hall-A*, do the same job.
 
-### 2. التنفيذ العملي
-- من بين كل 8 إلى 10 أقواس شخصيات في لعبتك، خصّص **قوساً أو قوسين فقط** لانغلاق غير مثالي (رحيل مباغت دون وداع رسمي، علاقة تنتهي باحترام هادئ لا بعودة رومانسية سحرية، أو اعتراف بندمٍ فات أوان إصلاحه).
-- أسّس للانغلاق غير المثالي منذ منتصف القوس بإشارات سلوكية صادقة (شخصية تكره الوداعات الحزينة وتفضّل إقامة عشاء بهيج، أو زوجان يعرفان أن جرح الخيانة أعمق من أن يُمحى) كي يبدو الختام وفياً للشخصية لا صدمة رخيصة.
-- امنح اللاعب بعد الانغلاق غير المكتمل لحظة اعتراف صامتة بمشاعره: عثور على تذكار صغير تركه الراحل، أو محادثة هادئة مع شخصية أخرى تقول ببساطة «أحياناً لا نحصل على الإجابة التي نريدها».
-- احتفظ بأغلب الأقواس الأخرى (80%) ذات دفء واكتمال شافٍ حتى يصنع التباين مع القوس غير المكتمل أثراً لاذعاً ونبيلاً دون إغراق اللعبة في العدمية.
+### 5. In production
+Design a `DailyFeedEntry` structure with a `fixed_world_blurb` field and a `reactive_snippet_map` field (tied to choice flags from earlier days). In Godot, make it a physical object on the table (`DeskMailSlot` / `PhoneDock`) that lights up quietly when a message arrives. Cap each card at 55 words in your text validator.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** شخصية خانت شريكها وأذت عائلتها لسنوات، ثم في مشهد واحد من دقيقتين تقول «أنا آسف»، فيبتسم الجميع ويعانقونها وتظهر لافتة «تم شفاء العائلة بالكامل!».
-- **حيّ ✅ (ذائقة بشرية):** في *Spiritfarer* يجمع العم أتول كل أحبائه على مأدبة عشاء دافئة ومليئة بالضحك، وفي صباح اليوم التالي تستيقظ لتجد زهرته الروحية معلّقة على باب كابينته وقد رحل بصمت دون رحلة Everdoor؛ فيصيبك الذهول والغصة تماماً كما يباغتنا الفقد المفاجئ في الواقع.
+### 6. Limits
+Put more than 200 words of history in the paper every morning and players click past the clues inside. Repeating the same canned letter ("You received a gift from the village mayor") turns the mailbox into junk mail.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-يمنح رحيل أتول الصامت وعلاقة جيوفاني وأستريد المعقدة التي ترفض المسامحة السهلة لعبةَ *Spiritfarer* وزناً واقعياً يندر وجوده في ألعاب المحاكاة؛ وتذكر [مراجعة Hypercritic لـ Spiritfarer](https://hypercritic.org/collection/thunder-lotus-spiritfarer-2020-review) أن أتول مستوحى من عمّ راحل لأحد أعضاء الفريق، وأن أستريد وجيوفاني ترجمة لحبّ جدَّي المخرج المضطرب، وتلاحظ [قراءة جامعة كامبريدج لمشروع Good Death](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) أن اللعبة لا تقصي الخوف والندم بل تحتضنهما بأفعال العناية. وفي السياق نفسه، يوضح تحليل [Evan Hill للعبة VA-11 Hall-A](https://medium.com/@evanhill/game-notes-va-11-hall-a-cyberpunk-bartender-action-e89a4c426e4b) كيف تغلق جيل قصتها دون إصلاح مدينتها الديستوبية ولا مسح كل ندوب ماضيها، مكتفيةً بخطوة إنسانية متواضعة نحو تقبّل الذات.
+### 7. Taste test
+> **Ask:** Do the morning letters or paper make the player feel a whole city outside the window, and catch an echo of their own actions, in under 45 seconds of reading?
+>
+> **Reject if:** the shop has no living window onto the outside world, or buries the player in walls of text they close every morning.
 
-### 5. تطبيقها في الإنتاج
-أضف في وثيقة الأقواس وسماً واضحاً `closure_type: [warm_complete | bittersweet_imperfect]` وتأكّد أثناء مراجعة المسودة النهائية أن قوسين على الأكثر يحملان الوسم الثاني. احرص تقنياً ألا يظن اللاعب أن الغياب المفاجئ «خطأ برمجي» (Bug): أضف تذكاراً واضحاً على الباب وتحديثاً فورياً في دفتر اليوميات يؤكد أن الرحيل مقصود ومكتوب بحب.
+## 25. Hide a deep story under a light premise
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا بدا الانغلاق غير المكتمل كأن المطورين نفدت ميزانيتهم أو نسوا كتابة المشهد الأخير، سيشعر اللاعب بالخذلان التقني لا بالعمق الإنساني. كما أن جعل *كل* الأقواس مبتورة وحزينة يحوّل الدفء إلى كآبة خانقة تنفّر جمهور التصنيف.
+**Use when:** you are hiding an emotional core behind a light everyday premise.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تجرؤ اللعبة على ترك خيطٍ واحد على الأقل يحمل مسحة حسرة صادقة بلا حلّ سحري، بحيث يشعر اللاعب بصدقها لا بكونها نقصاً في الكتابة؟
-> **شرط الرفض:** إغلاق كل الجراح النفسية والخيانات العميقة بمصالحة سحرية سريعة ترضي الجميع وتلغي ثقل الماضي.
+### 1. Human core
+A summer hike, a quiet herb shop, a pleasant ferry job: players relax because they expect a small, charming story. When the last act reveals what was underneath, their guard is down.
 
----
+### 2. In practice
+- Write a two-layer premise. **The visible layer** is a cheerful everyday idea that fits in one line. **The hidden layer** is the heavy or moving human truth behind it, stated openly only at 70% to 85% of the journey.
+- Plant 3 to 4 faint clues before the reveal, starting early in the first half: a relative's passing worried question, an odd detail in the back of a photo, a suspicious likeness between two visitors. At the reveal, the player sees the sign was there all along.
+- Keep the emotion consistent. Move from playful lightness to deeper tenderness and worry, never from a warm outing to a gory horror film.
+- Keep the reveal quiet and brief (a short call, a silent memory, one letter).
 
-## 24. الصحيفة اليومية والبريد كنوافذ على العالم الخارجي (Diegetic Daily Newspapers & Mail Feed)
+### 3. Dead vs alive
+- **Dead:** a warm farming game reveals in the last act that the whole village was an "evil alien simulation."
+- **Alive:** you spend a playful hour with Claire in *A Short Hike*, fishing, racing, and looking for a signal on the mountain. When the call finally comes at the summit, you learn that her mother has had surgery, and that she is all right.
 
-### 1. الجوهر البشري
-الخطر الخفي في ألعاب المتاجر والمقاهي المغلقة هو «اختناق الغرفة الواحدة»: أن يشعر اللاعب بعد خمس ساعات أن المدينة خارج النافذة مجرد خلفية كرتونية لا وجود لها. صحيفة الصباح التي تنزلق من تحت الباب، أو رسائل البريد، أو شاشة الهاتف المدمجة داخل العالم تحوّل جدران المتجر الأربعة إلى نافذة واسعة تنقل نبض المدينة، تقلبات السياسة والطقس، وأصداء قراراتك المهنية في حياة الغرباء.
+### 4. In real games
+- The summit call in *A Short Hike* gathers up the worry Claire carried in silence throughout. Adam Robinson-Yu says on the [PlayStation Blog](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) that he wanted the story, light as it is, to mean something to him and touch on some of his own fears.
+- *Spiritfarer* starts as a cheerful ferry job caring for cute animal spirits. In the last quarter, through Lily's memories, players realize that Stella herself is dying and that those she cared for were loved ones and patients in life. Director Nicolas Guérin describes this mix of sorrow and joy on the [Origin Story Podcast](https://www.originstory.show/episodes/nick-guerin) as what makes the game bittersweet.
+- The quiet plant shop in *Strange Horticulture* gradually becomes the center of an old conspiracy.
 
-### 2. التنفيذ العملي
-- اجعل طقس «قراءة الصباح أو ما قبل المناوبة» مختصراً وخفيفاً لا يتجاوز 30 إلى 45 ثانية (عنوان بارز + خبرَين قصيرَين بـ 40–60 كلمة لكل خبر)، ليصبح متعةً تشبه تصفح الجريدة مع القهوة لا واجباً قرائياً ثقيلاً.
-- قسّم محتوى النشرة اليومية إلى ثلاثة أنواع متوازنة: **نبض العالم الخارجي** (إضراب، طقس، مهرجان قادم)، **تلميحات ميكانيكية أو استنتاجية** (ارتفاع سعر سمك معيّن، شائعة عن نبتة في تلّ قريب)، و**صدى متأخر لقراراتك** (خبر عن زبون ساعدته قبل 3 أيام).
-- امنح الصحيفة أو البريد صوتاً تحريرياً بشرياً مميزاً (صحفية متفائلة، ناقد ساخر، جارة ثرثارة، أو رسائل رسمية مقتضبة) بدلاً من نصوص محايدة تشبه سجل تحديثات النظام.
-- اجعل التفاعل مع الرسائل مادياً داخل الواجهة (فتح ظرف مختوم بالشمع، طي الصحيفة، تصفح تطبيق الهاتف بين الزبائن) لا نافذة نصية جافة منبثقة فوق الشاشة.
+### 5. In production
+Add a `TwoLayerPremise` card to the story document with the surface layer, the hidden core, and 4 planting points at 15%, 35%, 55%, and 70% of the campaign. Test the turn with 3 new testers. If all guess it in the first hour, the clues are too obvious. If it seems to come out of nowhere, strengthen them gently.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لوحة «موسوعة عالم» (Codex) مخبّأة في قائمة الإعدادات تحوي 40 صفحة من تاريخ الإمبراطورية لا يقرؤها أحد، بينما لا يأتيك في المتجر أي أثر لما يجري في المدينة.
-- **حيّ ✅ (ذائقة بشرية):** ينزلق ظرف بريد تحت باب متجر *Strange Horticulture* كل صباح حاملاً خيط لغز من بلدة أندرمير، بينما تقرأ في *Coffee Talk* مقالات فريا في صحيفة Evening Whispers وتتصفح منشورات الزبائن على هاتفك المدمج لتلمح حياتهم خارج المقهى.
+### 6. Limits
+A twist that breaks the tonal contract (a cozy care game turned harshly bleak, or a betrayal that voids what the player built) earns angry reviews. A good turn adds weight to what the player already loved and never mocks or erases it.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في [التحليل المعمّق للعبة Strange Horticulture على Game Developer](https://www.gamedeveloper.com/design/deep-dive-strange-horticulture)، يقول Rob Donkin إن الخريطة الملموسة تُسحب من الدرج إلى المكتب؛ وفي اللعبة جعل فريق Bad Viking الرسائل اليومية وقصاصات الصحف المادية هي الشريان الذي يربط مكتب النباتات المغلق بغموض القرية المحيطة ويقود اللاعب فوق الخريطة. وفي Coffee Talk وسّع الهاتف المدمج وتطبيق التواصل والصحيفة عالم سياتل البديلة وأضفى دفئاً بيئياً متكاملاً دون مغادرة المنضدة، وهو المبدأ ذاته الذي ينجح في صندوق بريد وقنوات تلفاز *Stardew Valley* وتصفح هاتف جيل الصباحي في *VA-11 Hall-A*. ويقول الفريق في [تقرير 80.lv حول كواليس Coffee Talk](https://80.lv/articles/postmortem-creating-a-sequel-to-a-cozy-retro-style-game-coffee-talk) إن هدفه ركن دافئ تلتقي فيه وجوهاً جديدة ومألوفة.
+### 7. Taste test
+> **Ask:** Does the final reveal give the familiar opening a new emotional depth, so the player thinks back fondly on details from the first hours?
+>
+> **Reject if:** a forced shock twist betrays the warm tone, or no deeper emotional layer exists under the everyday surface.
 
-### 5. تطبيقها في الإنتاج
-صمّم بنية بيانات `DailyFeedEntry` تحتوي على حقل `fixed_world_blurb` (ثابت لليوم) وحقل `reactive_snippet_map` (يرتبط بأعلام اختيارات اللاعب من الأيام السابقة). في Godot، ضع المشهد كعنصر مادي فوق الطاولة (`DeskMailSlot` / `PhoneDock`) يضيء بإشارة هادئة عند وجود رسالة جديدة، مع تقييد طول كل بطاقة بـ 55 كلمة كحد أقصى في أداة التحقق النصي.
+## 26. Let shop profits bring the town back
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا حشوت الصحيفة أو البريد بفقرات تاريخية طويلة تتجاوز 200 كلمة كل صباح، سيتجاوزها اللاعب بنقرات سريعة ويفوّت القرائن المهمة داخلها. كما أن تكرار الرسائل المعلّبة نفسها («حصلتَ على هدية من عمدة القرية») يقتل سحر الصندوق ويحوّله إلى بريد دعائي ممل.
+**Use when:** you are linking profit growth to the return of life in a forgotten town.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تجعل رسائل الصباح أو الصحيفة اللاعب يشعر بوجود مدينة كاملة تنبض خارج النافذة وتلتقط صدى أفعاله خلال أقل من 45 ثانية قراءة؟
-> **شرط الرفض:** خلوّ المتجر من أي نافذة حية على العالم الخارجي، أو إغراق اللاعب بجدران نصية طويلة يضغط زر الإغلاق لتخطيها كل صباح.
+### 1. Human core
+Filling a private vault gives a quick numeric pleasure that fades after a few hours. A million gold means little in a dead village. When the shop's profits reopen the blacksmith's forge, bring back the apothecary, and put travelers in the square, the player is proud of something shared.
 
----
+### 2. In practice
+- Present the town on day one as gently faded, never hopeless: an almost empty square, boarded-up shops, and an old story about better days.
+- Design a graded community investment board of 5 to 8 concrete projects, balanced against personal shop upgrades (50% shop, 50% town): fund a blacksmith, repair a fountain or bridge, start a weekly market, restore a community building.
+- Tie each finished project to 3 returns: **economic or mechanical** (new gear or customers), **visual** (lights, decorations, passersby), and **narrative** (a new resident, or live lines of gratitude).
+- Crown the middle or end of the revival with a warm communal celebration (a festival, the opening of a square, a shared dinner) that gathers everyone who came back because of the player's work.
 
-## 25. انقلاب المألوف البسيط إلى كشف عاطفي مباغت (Subverting the Mundane Premise)
+### 3. Dead vs alive
+- **Dead:** the economy lets you collect 500,000 gold to buy luxury golden shelves for your own shop, while the town outside the door stays silent and poor.
+- **Alive:** in *Moonlighter*, you invest dungeon earnings at Rynoka's town board. A forge, a potion shop, and traveling sellers arrive, and the silent village gradually becomes a busy market that adventurers and tourists visit.
 
-### 1. الجوهر البشري
-حين تبدأ لعبتك بوعدٍ يومي متواضع وخفيف الظل — نزهة صيفية لالتقاط إشارة هاتف، إدارة محل أعشاب هادئ، أو قيادة قارب لطيف — يسترخي اللاعب ويخفض حذرَه النقدي تماماً لأنه يظن أنه داخل حكاية لطيفة عابرة. وحين تكشف في الفصل الأخير الطبقة العاطفية العميقة المختبئة بهدوء تحت هذا السطح المألوف، يخترق الصدق دفاعاته كالمطر المفاجئ ويترك أثراً مضاعفاً لا تستطيع المقدمات الملحمية الصاخبة تحقيقه أبداً.
+### 4. In real games
+- In *Moonlighter*, linking the success of Will's shop to rebuilding Rynoka gives dungeon runs and selling a communal purpose beyond individual profit. [The story of its development on Game Developer](https://www.gamedeveloper.com/design/launching-a-successful-indie-game-in-2018-the-i-moonlighter-i-story) describes its hero as a shopkeeper who kills monsters at night to get his stock.
+- In *Stardew Valley*, the farm's harvest pays for repairing bridges and the community center in Pelican Town. Barone says in the [Road to the IGF interview](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) that he wanted to recover the feeling of the early *Harvest Moon* and expand on it.
+- *Recettear* shows how a small shop's activity is reflected in its returning customers and the neighborhood around it.
 
-### 2. التنفيذ العملي
-- صُغ للعبة «فرضية من طبقتين»: **الطبقة الظاهرة** (فكرة يومية مبهجة وسهلة التلخيص في سطر واحد لجذب اللاعب)، و**الطبقة الخفية** (الحقيقة الإنسانية الثقيلة أو المؤثرة التي تقف وراء هذا السلوك اليومي ولا تنكشف صراحةً إلا عند 70–85% من الرحلة).
-- ازرع 3 إلى 4 «قرائن همس» شديدة الرقة في النصف الأول (سؤال قلق عابر من قريبة، تفصيل غريب في خلفية صورة، أو تشابه مريب بين زائرين) بحيث لا تفضح المفاجأة مبكراً، ولكن عند الانكشاف يشهق اللاعب قائلاً «يا إلهي، كانت الإشارة أمام عيني طوال الوقت!».
-- حافظ على الاتساق العاطفي لا التناقض المصطنع: لا تقلب نزهة دافئة إلى فيلم رعب دموي؛ اقلبها من *خفة مرحة* إلى *حنان وقلق إنساني أعمق* ينتمي للروح نفسها.
-- اجعل لحظة الكشف هادئة ومقتضبة في سطورها (مكالمة قصيرة، تذكّر صامت، أو رسالة واحدة) لتضاعف حرارة المفاجأة بدلاً من إغراقها في شروحات مطوّلة.
+### 5. In production
+Add a `TownRevivalBoard` system with 6 stages (`revival_tier` 0 to 6, where 0 is the starting state). The tier drives the number of passersby (`ambient_npc_count`), the volume of daily life in the square, and the appearance of new shop signs. Every thousand coins spent becomes something seen and heard.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة زراعة دافئة تحاول صناعة «التواءة صادمة» في الفصل الأخير فتكشف فجأة أن القرية كلها كانت «محاكاة فضائية شريرة»، فيشعر اللاعب بالخيانة الرخيصة لأن الانقلاب خان روح اللعبة تماماً.
-- **حيّ ✅ (ذائقة بشرية):** تقضي ساعة مرحة مع كلير في *A Short Hike* تصطاد وتتسابق وتبحث عن إشارة هاتف فوق الجبل، وحين ترنّ المكالمة أخيراً في القمة تكتشف أن كل هذا البحث الخفيف كان لأن والدتها في المستشفى تنتظر نتيجة عملية جراحية؛ فتتغير نظرتك لكل لحظة سبقت بدمعة دافئة.
+### 6. Limits
+If the player is the only rich savior who pays for every brick while residents sit waiting for charity, the story turns condescending. Show their contribution too. The blacksmith hammers, the carpenter builds with her own hands, the baker gives out samples.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في A Short Hike تأتي مكالمة القمة بصدق عاطفي هادئ يلتف حول قلق كلير الصامت طوال النزهة؛ ويقول آدم روبنسون-يو في [تدوينة PlayStation Blog عن A Short Hike](https://blog.playstation.com/2021/08/05/crafting-a-tiny-open-world-a-look-behind-the-scenes-at-the-creation-of-a-short-hike/) إنه أراد للقصة، على خفتها، أن تعني له وأن تمسّ بعض مخاوفه. وفي Spiritfarer تتحول فرضية «قائدة عبّارة مرحة تعتني بأرواح حيوانات لطيفة» في الربع الأخير عبر ذكريات ليلي إلى إدراك مباغت ومؤثر أن ستيلا نفسها تحتضر وأن كل من رعتهم كانوا أحبّاءها ومرضاها في الحياة (ويصف المخرج نيكولاس غيران في [بودكاست Origin Story](https://www.originstory.show/episodes/nick-guerin) هذا المزج بين الحزن والفرح بأنه ما يجعل اللعبة حلوة مرّة)، فيما ينقلب متجر النباتات الهادئ في *Strange Horticulture* تدريجياً إلى قلب مؤامرة قديمة.
+### 7. Taste test
+> **Ask:** Does the shop's financial success change the town and its residents visually and socially, so that profit feels like a collective win?
+>
+> **Reject if:** the economy is a personal money counter with no effect on the community, or village upgrades are numeric badges with no new life in the streets.
 
-### 5. تطبيقها في الإنتاج
-اكتب في مستند القصة بطاقة `TwoLayerPremise` تحدد الطبقة السطحية، والقلب الخفي، و4 نقاط زرع مبكرة موزعة عند 15% و35% و55% و70% من الحملة. اختبر الانقلاب مع 3 مختبرين جدد: إن خمنوه جميعاً في الساعة الأولى فالقرائن فاضحة جداً، وإن شعروا أنه «جاء من العدم» فالقرائن ضعيفة وتحتاج تعزيزاً لطيفاً.
+## 27. Make the player laugh at their own power
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كسرت الانقلابيةُ العقدَ النغمي مع اللاعب (مثلاً تحويل لعبة رعاية مريحة إلى سوداوية قاسية أو خيانة تبطل قيمة كل ما بناه اللاعب)، ستتلقى مراجعات غاضبة تتهمك بالتضليل. الانقلاب المبدع يعمّق المعنى الذي أحبه اللاعب ويمنحه وزناً، لا يسخر منه ولا يمحوه.
+**Use when:** you are using a cute sim to satirize leadership and blind obedience.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يُعيد كشف الفصل الأخير إضاءة البداية المألوفة بعمق عاطفي جديد يجعلك تبتسم بحنين وتتذكر تفاصيل الساعات الأولى؟
-> **شرط الرفض:** انقلاب صدمي مفتعل يخون النبرة الدافئة للعبة، أو غياب أي طبقة عاطفية أعمق تحت السطح اليومي طوال الرحلة.
+### 1. Human core
+Sims often cast the player as a good mayor or beloved leader and never ask how strange that absolute power is. Mix cute creatures and village building with cult rituals, obedience decrees, and rousing sermons, and the player ends up laughing at themselves while passing a tyrannical decree as an adorable little lamb.
 
----
+### 2. In practice
+- Set grand ritual titles against petty physical effects. The "Decree of Sacred Enrichment" means shaking your followers for their coins. The "Rite of Enlightenment" means feeding them hallucinogenic mushrooms so they smile while they work.
+- Present power decisions as a comic, practical pair: an immediate economic gain against a funny moral cost, such as "Respect the Elders" or "Sacrifice Them at a Magnificent Party." The player finds out how quick profit tempts them to justify tyranny.
+- Use the naivety of eager followers. They make sincere, absurd requests (a prank on another follower, a group wedding, a wish to taste a disgusting dish out of curiosity) that keep the tone playful.
+- Make the base react to excessive tyranny. One resentful follower rebels and spreads doubt in the square, so the player feels how fragile leadership is inside the management loop.
 
-## 26. اقتصاد المتجر كقصة إحياء مجتمعي شامل (Community Revitalization Narrative Arc)
+### 3. Dead vs alive
+- **Dead:** a "dark kingdom management" game that treats tyranny with heavy cartoon seriousness (a skull, a whip, a villain's evil laugh) with no humor in the contrast.
+- **Alive:** in *Cult of the Lamb*, rosy-cheeked rabbits and cats with wide, shining eyes cheer like children while you read them the decree that settles their fate. The moment the sermon ends, they run off grinning to clean up the mess and plant berries.
 
-### 1. الجوهر البشري
-جمع الذهب لتوسيع خزنة فردية يبعث لذة رقمية سريعة سرعان ما تذبل بعد الساعات الأولى؛ فما جدوى مليون قطعة ذهبية في قرية ميتة؟ لكن عندما تتحول أرباح متجرك الصغير إلى وقودٍ يُعيد إشعال الأضواء في قرية منسية — يفتح الحدّاد ورشته، تعود العطّارة، يزور المسافرون الساحة، ويعود الأمل لوجوه أهل البلدة — يصبح الربح التجاري انتصاراً إنسانياً مشتركاً يفخر به اللاعب بقلبه لا بمحفظته فقط.
+### 4. In real games
+In the [Massive Monster interview on Game Developer](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb), design director Jay Armstrong explains that cute art allows dark actions without making them repellent. Cuteness endears the followers to you while the mechanics tempt you to exploit them, so players swing between treating them as resources and getting attached to names and faces. An [ArtStation analysis of the game's cute horror style](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained) shows how a palette split between the followers' innocence and the rituals' cruelty makes the irony a coherent visual and narrative identity.
 
-### 2. التنفيذ العملي
-- قدّم البلدة في اليوم الأول في حالة «انطفاء لطيف لا يائس»: ساحة شبه خالية، متاجر مغلقة بألواح خشبية، وحكاية قديمة عن أيام عزّ مضت، كي يولد لدى اللاعب دافع عاطفي فوري لإعادتها للحياة.
-- صمّم لوحة استثمارات مجتمعية متدرجة (5 إلى 8 مشاريع ملموسة) تقابل ترقيات متجرك الشخصي بنسبة متوازنة (50% لمتجرك و50% للبلدة): تمويل حدّاد، إصلاح نافورة أو جسر، إنشاء سوق أسبوعي، أو ترميم مبنى مجتمعي.
-- اربط كل مشروع مجتمعي يُنجَز بـ 3 عوائد متكاملة: **عائد اقتصادي/ميكانيكي** (عتاد أو زبائن جدد)، **عائد بصري** (إضاءة وزينة وحركة مارة)، و**عائد سردي** (قدوم ساكن جديد أو جمل امتنان حية من أهل البلدة).
-- توّج منتصف أو نهاية قوس الإحياء باحتفال مجتمعي دافئ (مهرجان، افتتاح ساحة، أو عشاء جماعي) يجمع كل من عادوا للبلدة بفضل جهدك المتراكم.
+### 5. In production
+Build a `DoctrinePair` table for every decree tree. Each option holds three items: `pompous_title` (a grand name), `absurd_animation` (a quick cartoon move of 2 to 3 seconds), and `pragmatic_tradeoff` (a clear economic trade). The decree interface then produces the political comedy, with no long satirical speeches to write.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** نظام اقتصاد يسمح لك بجمع 500,000 قطعة ذهبية لشراء أرفف ذهبية فاخرة في متجرك الخاص فقط، بينما تبقى البلدة خارج الباب صامتة وفقيرة وكأن أرباحك تذهب إلى ثقب أسود.
-- **حيّ ✅ (ذائقة بشرية):** في *Moonlighter*، تستثمر أرباح غنائم الدهاليز على لوحة إعلانات قرية Rynoka فتتوافد ورشة الحدّاد ومتجر الجرعات والباعة الجوالون، وتتحول القرية الصامتة تدريجياً إلى سوق نابض يزوره المغامرون والسياح ويدعم بعضه بعضاً.
+### 6. Limits
+If satire moves into crude, realistic cruelty or real humiliation with no humor, the cozy audience feels sick and leaves. Mock the delusions of power and the comedy of ritual. Do not attack the dignity of the weak.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في Moonlighter شكّل الربط بين ازدهار متجر ويل وبين إعادة إعمار قرية Rynoka العمود الدافع الذي أعطى غزوات الدهاليز والبيع الليلي غاية مجتمعية ملموسة تتجاوز الربح الفردي (وتصف [قصة تطوير Moonlighter على Game Developer](https://www.gamedeveloper.com/design/launching-a-successful-indie-game-in-2018-the-i-moonlighter-i-story) بطلها صاحب متجر يقتل الوحوش ليلاً ليجلب بضاعته). وبالمثل تتحول ثمار مزرعتك إلى ترميم الجسور والمركز المجتمعي وإعادة الروح لـ Pelican Town، فيما تُظهر *Recettear* كيف ينعكس نشاط المتجر الصغير على دفء الزبائن المتكررين وحيوية الحيّ المحيط. ويقول بارون في [تقرير Road to the IGF عن Stardew Valley](https://www.gamedeveloper.com/design/road-to-the-igf-concernedape-s-i-stardew-valley-i-) إنه أراد استعادة إحساس Harvest Moon الأولى والتوسّع فيه.
+### 7. Taste test
+> **Ask:** Do the leader's decrees and the followers' requests get a knowing laugh at absolute power, through the clash between cute looks and self-serving ambition?
+>
+> **Reject if:** exaggerated dark seriousness kills the humor, or the satire is shallow and repetitive, relying on rude words with no management trade-off that exposes the player's own behavior.
 
-### 5. تطبيقها في الإنتاج
-أضف نظام `TownRevivalBoard` مرتبطاً بـ 6 محطات `revival_tier` (من 0 إلى 6) تتحكم تلقائياً في كثافة المشاة العابرين (`ambient_npc_count`)، ومستوى صوت الحياة اليومية في الساحة، وظهور لافتات المتاجر الجديدة. هذا الربط البسيط يجعل كل ألف عملة تنفقها في البلدة تُترجم فوراً إلى حياة مسموعة ومرئية.
+## 28. Introduce new characters one at a time
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا بدا أن اللاعب هو «المنقذ الثري الوحيد» الذي يدفع ثمن كل طوبة بينما يجلس السكان مكتوفي الأيدي ينتظرون الصدقة، يصبح السرد متعالياً ومصطنعاً. أظهر مساهمة السكان في الإحياء أيضاً (الحدّاد يطرق السلاح، النجارة تبني بنفسها، الخباز يوزع عينات) ليكون النجاح تضامناً لا إحساناً فردياً.
+**Use when:** you are scheduling guests so that each one gets full space.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يغيّر نجاح متجرك المالي مصير البلدة المحيطة وسكانها بصرياً واجتماعياً بحيث يشعر اللاعب أن ربحه انتصار جماعي؟
-> **شرط الرفض:** تحوّل اقتصاد اللعبة إلى عدّاد أموال فردي بلا أي انعكاس على ازدهار المجتمع، أو اقتصار ترقيات القرية على مجرد شارات رقمية بلا حياة جديدة في الشوارع.
+### 1. Human core
+Throw 16 residents at the player in the first half hour, with similar names and competing stories, and the faces blur. Open the door to one or two guests, let them settle into the routine, and the next ring of the doorbell becomes an event.
 
----
+### 2. In practice
+- Cap first impressions at **2 to 3 main speaking characters in the first 30 to 45 minutes**. Everyone else stays a silent background face or locked.
+- After that, bring in **one new recurring character every 2 to 3 play days** (or every 60 to 90 real minutes). Each newcomer gets a clean introduction with no other arrival competing on the same night.
+- Tie the arrival to organic progress: an island opens, the shop levels up, the week changes, or an earlier customer says, "I'll bring my friend tomorrow."
+- Split a large cast (20+ residents) into an inner circle of 4 to 5 characters met within the first two days, and an outer circle met gradually at the player's own pace.
 
-## 27. السخرية الذكية من طقوس السلطة والولاء الأعمى (Satirical Power-Dynamics Storytelling)
+### 3. Dead vs alive
+- **Dead:** a tedious opening quest, "Meet all 24 villagers!", makes you run across a huge map and read 24 similar introduction cards in 15 minutes. You forget the first name before you reach the fifth.
+- **Alive:** *Spiritfarer* starts with Gwen alone, so you learn her temperament and design her cabin. Uncle Atul, Summer, and Alice come aboard later from successive islands. *Coffee Talk* opens its first night with only three customers, Freya, Lua, and Baileys, before Hyde, Gala, Rachel, and Aqua arrive on later nights.
 
-### 1. الجوهر البشري
-غالباً ما تضعك ألعاب المحاكاة في دور العمدة الصالح أو الزعيم المحبوب دون أن تسأل أبداً عن غرابة هذه السلطة المطلقة. لكن عندما تمزج جماليات الكائنات اللطيفة وروتين بناء القرية بطقوس طائفة ومراسيم طاعة وخطب حماسية، تولد سخرية لاذعة وخفيفة الظل تعرّي هوس الزعامة الكاريزمية والانقياد الأعمى — فتجعل اللاعب يضحك بذكاء من نفسه وهو يفرض مرسوماً مستبداً بصوت خروف صغير لطيف.
+### 4. In real games
+*Spiritfarer*'s director says in [Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) that the team wanted every spirit to feel like a real person. In the game, the exploration map paces boarding, so the player gets to know each spirit before the crew grows. *Coffee Talk* spreads its customers' arrivals across nights, and *Dave the Diver* brings in Bancho, Duff, Otto, Maki, and the Sea People at spaced intervals. Kris Antoni Hadiputra says in [Unwinnable's *Coffee Talk* interview](https://unwinnable.com/2020/04/29/cozy-in-the-cafe-kris-antoni-hadiputra-on-developing-coffee-talk/) that they removed what was not essential, such as forcing the player to serve before the customer gets angry.
 
-### 2. التنفيذ العملي
-- اصنع **مفارقة لغوية حادة** بين فخامة العناوين الطقوسية وتفاهة أثرها المادي (مثلاً: «مرسوم الإثراء المقدس» يعني حرفياً أن تهزّ أتباعك لتأخذ نقودهم، و«طقس التنوير» يعني إطعامهم فطراً مهلوساً يبقيهم مبتسمين أثناء العمل).
-- قدّم قرارات السلطة دائماً كثنائية هزلية-نفعية (مكسب اقتصادي فوري مقابل كلفة أخلاقية طريفة، كالاختيار بين «احترام الشيوخ» أو «التضحية بهم في حفل مهيب»)، ليختبر اللاعب بنفسه كيف يغري النفع السريع بتبرير الطغيان.
-- استثمر «سذاجة الأتباع المتحمّسين»: اجعلهم يتقدمون بطلبات عبثية مخلصة (مقلب ضد تابع آخر، زواج جماعي، رغبة في أكل طبق مقزز بدافع الفضول) ليظل الجو ساخراً ومرحاً لا قاتماً.
-- اجعل ردة فعل القاعدة حية تجاه الإفراط في الاستبداد (تمرد تابع ساخط ينشر الشك في الساحة) ليعيش اللاعب مفارقة «هشاشة الزعامة» داخل الحلقة الإدارية نفسها.
+### 5. In production
+Prepare a `CastRolloutCurve` document that states the day or chapter each character enters. Once the opening circle is in place, it blocks two newcomers on the same day (`max_new_npcs_per_day = 1`). In playtests, ask the tester after hour two to name from memory the characters they have met. If they recall fewer than 75%, the pacing is crowded.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** لعبة «إدارة مملكة مظلمة» تتعامل مع الطغيان بجدية كرتونية ثقيلة (جمجمة، سوط، شرير يضحك ضحكة شريرة) دون أي ذكاء ساخر أو حس فكاهي في التباين.
-- **حيّ ✅ (ذائقة بشرية):** في *Cult of the Lamb*، يصفق لك أرانب وقطط بعيون واسعة لامعة وخدود وردية وهم يهتفون بحماس طفولي وأنت تقرأ عليهم مرسوماً يقرّر مصيرهم، ثم يركضون فور انتهاء الخطبة لتنظيف الفوضى وزرع التوت بابتسامة عريضة.
+### 6. Limits
+Go too slowly (4 full hours with only two characters in a wide management game) and the world feels empty early. Add a new face whenever the routine settles.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في [مقابلة Massive Monster على Game Developer](https://web.archive.org/web/20250917071421/https://www.gamedeveloper.com/design/interview-corralling-the-inherent-cuteness-of-cult-of-the-lamb)، يشرح مخرج التصميم Jay Armstrong أن الفن اللطيف يتيح أفعالاً مظلمة دون أن تبدو منفّرة، وأن اللطف يحبّب الأتباع إليك بينما تغريك الآليات باستغلالهم، فيتأرجح اللاعب بين معاملتهم «موارد» والتعلق بهم أسماءً ووجوهاً. ويعزّز [تحليل ArtStation لأسلوب Cute Horror في Cult of the Lamb](https://www.artstation.com/retrostyle-games1/blog/e1oWW/cult-of-the-lamb-art-style-cute-horror-explained) كيف رسّخت اللوحة اللونية المنقسمة بين براءة الأتباع وقسوة الطقوس هذه المفارقة الساخرة وجعلتها هوية بصرية وسردية متماسكة.
+### 7. Taste test
+> **Ask:** After the first two hours, can the player recall the names and temperaments of at least 75% of the characters they met, without opening a guide?
+>
+> **Reject if:** the first hour is flooded by a "greet 15 to 25 residents" quest, or three new characters enter at once on the same night and blur each other.
 
-### 5. تطبيقها في الإنتاج
-ابنِ جدول `DoctrinePair` لكل شجرة مراسيم بحيث يحمل كل خيار ثلاثة عناصر: `pompous_title` (عنوان مهيب)، `absurd_animation` (حركة كرتونية سريعة من 2–3 ثوانٍ)، و`pragmatic_tradeoff` (مقايضة اقتصادية واضحة). بهذا الشكل تولّد واجهة المراسيم نفسها كوميديا سياسية خفيفة دون كتابة خطب ساخرة طويلة.
+## 29. Write from the team's own fears
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تجاوزت السخرية خفة الظل نحو قسوة واقعية فجة أو إهانة حقيقية بلا روح فكاهية، ينفر جمهور الألعاب الدافئة ويشعر بالغثيان بدل الضحك. السخرية الذكية تسخر من «أوهام السلطة وهزلية الطقوس»، لا من كرامة الضعفاء بوحشية.
+**Use when:** you want to bring the writer's real questions in, in place of packaged marketing templates.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تثير مراسيم القيادة وطلبات الأتباع ضحكةً ذكية تكشف عبثية السلطة المطلقة من خلال التضاد بين اللطف الظاهري والطموح النفعي؟
-> **شرط الرفض:** جدية قاتمة مبالغ فيها تفقد اللعبة طرافتها، أو سخرية سطحية مكررة تقتصر على كلمات فظّة بلا مقايضة إدارية تكشف سلوك اللاعب نفسه.
+### 1. Human core
+Indie players on Steam spot a product designed by a marketing committee within five minutes, because its dialogue is afraid to bother anyone. The games that last carry someone's own fears, grief, humor, and questions.
 
----
+### 2. In practice
+- Before production, write a one-page statement of personal honesty. The director and writer answer frankly: *which real anxiety, memory, or personal contradiction do we need to talk about in this game?* Use it as the compass for decisions, ahead of bestseller lists.
+- Replace general emotions with specific cultural and personal details: a recipe from the writer's childhood, real work pressure the team went through, a warm local joke.
+- Resist sanding down sharp corners in review. If a consultant or checking tool calls a character "too contradictory" or "a bit harsh," first check whether that roughness is what makes them real.
+- Avoid canned therapy language and office-poster slogans. Write the way a confused, honest person talks at 2 a.m. to a friend they trust.
 
-## 28. إيقاع متدرّج لدخول الشخصيات الجديدة لمنع التكدّس (Staggered Cast Introduction Pacing)
+### 3. Dead vs alive
+- **Dead:** "We're all on a beautiful healing journey. Remember to love yourself, friend!" The game copies the surface of *Stardew Valley* and *Coffee Talk* with no lived experience behind the words.
+- **Alive:** Mohammad Fahmi puts his anxiety as an indie developer and his longing for warm late-night cafés into *Coffee Talk*. Eric Barone puts four years of self-doubt and a refusal of stifling office work into the people of Pelican Town.
 
-### 1. الجوهر البشري
-الذاكرة العاطفية البشرية لها سعة محدودة؛ حين ترمي على اللاعب 16 ساكناً في أول نصف ساعة بأسماء متشابهة وحكايات متزاحمة، يتعطل التعاطف وتتحول الوجوه إلى ضجيج رمادي لا يتذكّر منه شيئاً. أما حين تفتح الباب لضيفة أو ضيفين فقط في البداية، وتتركهما يترسخان في روتينك وقلبك قبل أن يدق جرس الباب معلناً دخول وافد جديد، ينال كل ضيف مساحته العادلة ويصبح حضوره حدثاً مبهجاً لا عبئاً إدراكياً.
+### 4. In real games
+- Barone says in the [Cheerful Ghost interview](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley) that his personal interests and fears, such as existential anxiety and fear of failure, inevitably found their way into the dialogue and stories, and that he wants to connect with people through shared understanding.
+- In [Coffee Talk Devlog #1 on Game Developer](https://www.gamedeveloper.com/design/coffee-talk-devlog-1-how-the-game-came-to-be-the-seed-the-anxiety-and-the-belief-of-design-by-subtraction), Fahmi tells how the game was born on a rainy night with a green tea latte, when he wished for a game that felt that calm, and how real anxiety about weak gameplay came with it.
+- The *Spiritfarer* team drew spirits from loved ones they had lost, as told on the [Origin Story Podcast](https://www.originstory.show/episodes/nick-guerin).
 
-### 2. التنفيذ العملي
-- طبّق قاعدة «الحد الأقصى للانطباع الأول»: لا تقدّم أكثر من **2 إلى 3 شخصيات متحدثة رئيسية في أول 30 إلى 45 دقيقة** من اللعب، مع إمكانية ظهور بقية العالم كوجوه خلفية صامتة أو مقفلة مؤقتاً.
-- حافظ على إيقاع دخول متدرّج بمعدل **شخصية متكررة جديدة واحدة كل 2 إلى 3 أيام لعب** (أو كل 60 إلى 90 دقيقة فعلية)، بحيث يملك الوافد الجديد مشهداً تعريفياً صافياً لا ينافسه فيه وافد آخر في الليلة نفسها.
-- اربط دخول الشخصية الجديدة بإنجاز عضوي في اللعبة (فتح جزيرة، ترقية مستوى المتجر، تغيّر أسبوع، أو توصية من زبون سابق قال «سأحضر صديقي غداً»)، كي يبدو وصولها مكافأةً وتجديداً للحيوية.
-- في الألعاب ذات الطاقم الكبير (20+ ساكناً)، قسّم السكان إلى «دائرة داخلية فورية» (4–5 شخصيات تقابلها حتماً في اليومين الأولين) و«دائرة خارجية استكشافية» يلتقي بها اللاعب تدريجياً وفق وتيرته الخاصة.
+### 5. In production
+Add a personal fingerprint test (`AuthorialCheck`) to the monthly narrative review. Pick 5 scenes at random and ask the team: could any other studio, or a text generator, have written this page the same way? Rewrite every scene that gets a "yes" with a concrete incident or a cultural detail from the writer's own experience.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** مهمة افتتاحية مملّة بعنوان «تعرّف على كل سكان القرية الـ 24!» تجبرك على الجري فوق خريطة ضخمة لقراءة 24 بطاقة تعريف متشابهة في 15 دقيقة، فينسى اللاعب اسم أول شخصية قبل أن يصل للخامسة.
-- **حيّ ✅ (ذائقة بشرية):** تبدأ *Spiritfarer* بغوين وحدها لتتعلم طباعها وتصمم كابينتها، ثم يصعد العم أتول، ثم سمر، ثم أليس عبر جزر متعاقبة؛ وفي *Coffee Talk* تستقر في الليلة الأولى مع فريا وبايليز ولوا وجورجي فقط قبل أن يتوافد هايد وغالا ورايتشل وأكوا في الليالي التالية.
+### 6. Limits
+Personal honesty does not mean a private, cryptic confession that only the author and friends can decode. Translate the experience into human situations a stranger can recognize. Flooding the player with pain you have not healed from hurts both of you.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-يقول مخرج Spiritfarer في [تقرير Game Developer](https://www.gamedeveloper.com/design/inside-the-thoughtful-design-of-thunder-lotus-i-spiritfarer-i-) إن الفريق أراد لكل روح أن تبدو إنساناً حقيقياً، وفي اللعبة هندست Thunder Lotus إيقاع صعود الأرواح إلى السفينة عبر خريطة الاستكشاف بحيث يعيش اللاعب ألفةً حقيقية مع كل روح على حدة قبل توسّع الطاقم، مما أبقى السطح دافئاً لا مزدحماً. وبنفس الوعي الإيقاعي، في Coffee Talk يتوزع دخول زبائن المقهى عبر ليالٍ متعاقبة حتى تترسخ نبرة كل شخصية ووصفتها في ذهن اللاعب، كما تنجح *Dave the Diver* في إدخال طاقمها — بانشو، داف، أوتو، ماكي، وشعب البحر — بجرعات متباعدة تجدد الحماس كل ساعتين. ويقول كريس أنتوني في [حوار Unwinnable حول Coffee Talk](https://unwinnable.com/2020/04/29/cozy-in-the-cafe-kris-antoni-hadiputra-on-developing-coffee-talk/) إنهم حذفوا ما ليس جوهرياً، كإجبار اللاعب على الخدمة قبل أن يغضب الزبون.
+### 7. Taste test
+> **Ask:** Behind the dialogue and art decisions, do you catch a real person with an opinion, a vulnerability, and their own cultural memory, or a marketing committee afraid of risk?
+>
+> **Reject if:** the text is sterile and full of self-help phrases that could be pasted into ten different games unchanged.
 
-### 5. تطبيقها في الإنتاج
-أعدّ وثيقة `CastRolloutCurve` تحدد يوم أو فصل دخول كل شخصية بوضوح، وتمنع الجدول من تسكين شخصيتَين جديدتَين في اليوم نفسه (`max_new_npcs_per_day = 1`). في جلسات الاختبار (Playtest)، اطلب من المختبر بعد الساعة الثانية تسمية الشخصيات التي قابلها من الذاكرة: إذا تذكّر أقل من 75% منها، فإيقاع الدخول مزدحم ويجب تباعده فوراً.
+## 30. End on a quiet, playable epilogue
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تباطأ دخول الشخصيات الجديدة أكثر من اللازم (مثلاً 4 ساعات كاملة مع شخصيتين فقط في لعبة إدارة واسعة)، يشعر العالم بالخواء والرتابة المبكرة. الإيقاع المثالي يجمع بين الألفة المريحة في البداية وبين «نسمة وجه جديد» كلما بدأ الروتين يستقر تماماً.
+**Use when:** you are closing the journey with stillness and one lasting image.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد أول ساعتين من اللعب، هل يستطيع اللاعب استحضار أسماء وطباع 75% على الأقل من الشخصيات التي قابلها دون فتح قائمة الدليل؟
-> **شرط الرفض:** إغراق الساعة الأولى بمهمة «سلّم على 15–25 ساكناً»، أو إدخال ثلاث شخصيات جديدة دفعةً واحدة في الليلة ذاتها فتطمس إحداهن الأخرى.
+### 1. Human core
+The last few minutes are what players carry back to their day. A noisy celebration or a cold score screen after a warm twenty-hour journey undoes the calm in seconds. A free flight over the island or slow rowing under the stars lets them notice how attached they became.
 
----
+### 2. In practice
+- Reserve the last **3 to 5 minutes for a quiet playable epilogue** (`Interactive Coda`). Hide the interface and numbers completely, slow the music, and let the player walk, fly, or switch off the shop lights themselves, with no pressure and no final challenge.
+- Offer a silent visual review of the journey: residents in their new places, a flight over visited landmarks, or constellations that draw the faces of friends they said goodbye to.
+- Close with **a gentle physical ritual** the player controls, such as turning off the counter lamp, going back to an aunt's house for evening tea, or crossing the last gate in silence. Roll credits only after they have done it by hand.
+- After the credits, do not throw the player straight into a cold main menu or an annoying rating prompt. Hold a warm still image and soft music for at least several seconds, and let them stay as long as they like.
 
-## 29. بصمة المبدع الصادقة ضد السرد المؤسسي البارد (Authentic Authorial Vulnerability)
+### 3. Dead vs alive
+- **Dead:** the last quest is handed in. Loud carnival music starts over a stats screen: "Congratulations! You earned 142,000 gold. Rating: S+." The player is forced back to the main menu within 5 seconds.
+- **Alive:** in *A Short Hike*, after the warm call on Hawk Peak, Claire jumps and glides over the whole sunny island, back to Aunt May's cabin to tell her about the hike. In *Spiritfarer*, Stella and her cat Daffodil row in silence toward the Everdoor while constellations of the spirits she cared for light the sky.
 
-### 1. الجوهر البشري
-يمتلك لاعبو الألعاب المستقلة على Steam راداراً حاداً يشمّ «المنتج المصمّم عبر لجنة تسويق» في أول خمس دقائق: حوارات معقّمة تخشى إزعاج أحد، وشخصيات مصقولة ترضي كل الأذواق فلا تلامس قلباً واحداً. كل تحفة خالدة في هذا التصنيف تحمل بصمة مبدعٍ صادق وضع مخاوفه الحقيقية، وحزنه، وسخريته الخاصة، وأسئلته الوجودية على الورق بشجاعة بشرية لا تعرف التصنّع ولا تستطيع القوالب المؤسسية استنساخها.
+### 4. In real games
+In *A Short Hike*, the glide down from the peak and the calm walk to the cabin make a quieter climax than reaching the summit (further reading: [GDC 2020 *A Short Hike* postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8)). [Cambridge's Good Death reading](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) notes that *Spiritfarer* concludes with Stella herself going to the Everdoor, accompanied only by the player and her cat Daffodil. *VA-11 Hall-A* closes with quiet daily continuity at the bar counter.
 
-### 2. التنفيذ العملي
-- اكتب قبل بدء الإنتاج «بيان الصدق الشخصي» من صفحة واحدة يجيب فيه المخرج والكاتب بصراحة: *ما القلق الواقعي أو الذكرى أو التناقض الشخصي الذي نحتاج فعلاً أن نحكي عنه في هذه اللعبة؟* واجعل منه بوصلة القرارات لا تقليد قوائم الألعاب الأكثر مبيعاً.
-- استبدل «العواطف العامة المجردة» بتفاصيل ثقافية وشخصية محددة جداً (وصفة طعام من طفولة الكاتب، ضغوط عمل حقيقية مرّ بها الفريق، نكتة محلية دافئة)؛ فالخصوصية الصادقة هي أسرع طريق للعالمية.
-- قاوم غريزة «تلميع الزوايا الحادة» أثناء المراجعة: إذا قال مستشار أو أداة تدقيق إن شخصيةً ما «متناقضة أكثر من اللازم» أو «قاسية قليلاً»، تحقق أولاً ما إذا كانت هذه الخشونة هي بالضبط ما يجعلها حقيقية ومؤثرة.
-- تجنّب لغة «العلاج النفسي المعلّبة» والشعارات الإيجابية الرخيصة التي تشبه عبارات ملصقات المكاتب؛ اكتب كما يتحدث إنسان مرتبك وصادق في الثانية صباحاً مع صديق يثق به.
+### 5. In production
+Add a special `CodaState` to the game manager (`GameFlowManager`) that does only three things. It hides all HUD elements with `ui_layer.fade_out(1.5)`, starts a clean closing track (`coda_theme`), and limits interaction to one warm closing ritual that leads into the credits on a soft fade (Fade 3.0s).
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** حوارات مصاغة بعناية تسويقية مفرطة لتفادي أي احتكاك («نحن جميعاً في رحلة شفاء جميلة، تذكّر أن تحب نفسك يا صديقي!»)، تحاكي ظاهر *Stardew Valley* و*Coffee Talk* لكنها فارغة من أي تجربة حياتية ملموسة خلف الكلمات.
-- **حيّ ✅ (ذائقة بشرية):** يصبّ محمد فهمي قلقه الحقيقي كمطور مستقل وحنينه لمقاهي الليل الدافئة في نبض *Coffee Talk*، ويبث إريك بارون أربع سنوات من الشك الذاتي ورفض العمل المكتبي الخانق في أرواح سكان Pelican Town — فتسمع بين السطور صوت إنسان حيّ يتحدث إليك مباشرة.
+### 6. Limits
+If the silent ending runs past 8 to 10 minutes of slow forced walking, with no pleasant interaction or fresh visual beauty, boredom ruins the calm. Keep it short enough that the player wants one more minute.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في [مقابلة Cheerful Ghost مع إريك بارون](https://cheerfulghost.com/jdodson/posts/1005/interview-w-eric-barone-creator-of-stardew-valley)، يقول المطور إن اهتماماته ومخاوفه الشخصية، كالقلق الوجودي والخوف من الفشل، تسرّبت حتماً إلى الحوارات والقصص، وإنه يريد التواصل مع الناس عبر فهم مشترك. وفي [مقال Coffee Talk Devlog #1 على Game Developer](https://www.gamedeveloper.com/design/coffee-talk-devlog-1-how-the-game-came-to-be-the-seed-the-anxiety-and-the-belief-of-design-by-subtraction)، يروي محمد فهمي كيف وُلدت اللعبة من ليلة ممطرة وكوب لاتيه شاي أخضر تمنّى فيها لعبة تحاكي ذلك الهدوء، وكيف صاحبها قلق حقيقي من ضعف أسلوب اللعب، وهو الصدق نفسه الذي دفع فريق *Spiritfarer* لاستلهام الأرواح من أحبّاء حقيقيين فقدوهم كما ورد في [بودكاست Origin Story](https://www.originstory.show/episodes/nick-guerin).
-
-### 5. تطبيقها في الإنتاج
-أدرج في مراجعة السرد الشهرية «اختبار البصمة الشخصية» (`AuthorialCheck`): اختر 5 مشاهد عشوائياً واسأل الفريق: «هل يمكن لأي استوديو آخر أو مولّد نصوص آلي أن يكتب هذه الصفحة بنفس الشكل؟». أي مشهد إجابته «نعم» يُعاد كتابته بحادثة ملموسة أو تفصيل ثقافي خاص من تجربة الكاتب.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الصدق الشخصي لا يعني تحويل اللعبة إلى «مذكرة اعترافات خاصة مبهمة» لا يفهم رموزها سوى المؤلف وأصدقائه؛ التجربة الذاتية يجب أن تُترجم إلى مواقف بشرية مقروءة يتصل بها الغريب ويجد فيها صدى حياته. كما أن استغلال ألمٍ شخصي لم يلتئم بعد لإغراق اللاعب بالمرارة يضرّ الكاتب واللاعب معاً.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تلمح وراء الحوارات والقرارات الفنية صوت إنسان حقيقي له رأي وهشاشة وذاكرة ثقافية خاصة، لا لجنة تسويق تخشى المخاطرة؟
-> **شرط الرفض:** نصوص ناعمة معقّمة مليئة بعبارات التنمية البشرية الآلية التي يمكن لصقها في عشر ألعاب مختلفة دون تغيير كلمة واحدة.
-
----
-
-## 30. خاتمة تأملية هادئة تبقى في البال لأيام (Quiet Contemplative Epilogue Resonance)
-
-### 1. الجوهر البشري
-اللحظات الخمس الأخيرة هي الطعم الذي يحمله اللاعب معه حين يغلق الحاسوب ويلتفت لحياته اليومية؛ فإذا أنهيت رحلةً دافئة من عشرين ساعة بضوضاء احتفالية مبتذلة أو شاشة أرقام باردة تقطعه فجأة، تتبدد السكينة في ثوانٍ. أما الخاتمة التأملية الهادئة — إطلالة صامتة على العالم الذي أحببته، طيران حرّ فوق الجزيرة، أو تجديف هادئ تحت سماء نجوم — فتمنح اللاعب مساحة أنيقة ليتنفّس ويدرك كم أحبّ هذا المكان.
-
-### 2. التنفيذ العملي
-- خصّص آخر **3 إلى 5 دقائق من التجربة لمرحلة «الخاتمة التفاعلية الهادئة»** (`Interactive Coda`): أخفِ شريط الواجهة والأرقام بالكامل، وأبطئ وتيرة الموسيقى، واترك اللاعب يمشي أو يحلّق أو يغلق أضواء المتجر بنفسه دون أي ضغط أو تحدٍّ أخير.
-- قدّم «مراجعة بصرية صامتة» لرحلة اللاعب: استعراض السكان في أماكنهم الجديدة، أو تحليق يمرّ فوق المعالم التي زارها، أو كوكبة نجوم ترسم وجوه الأصدقاء الذين ودّعهم — الصورة الواحدة هنا تعادل ألف سطر تلخيصي.
-- اختم بـ **طقس إغلاق جسدي لطيف** يتحكم به اللاعب (إطفاء مصباح المنضدة، العودة لبيت العمة لشرب شاي المساء، أو عبور البوابة الأخيرة في صمت) ولا تطلق شارة النهاية إلا بعد أن يتمّ اللاعب هذه الخطوة البسيطة بيده.
-- بعد انتهاء شارة النهاية، تجنّب رمي اللاعب فوراً في قائمة رئيسية باردة أو نافذة تقييم مزعجة؛ اترك صورة ثابتة دافئة وموسيقى خافتة لعدة ثوانٍ تسمح له بالبقاء في المزاج قدر ما يشاء.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):** فور تسليم آخر مهمة في اللعبة، تنبثق فجأة موسيقى ألعاب ملاهٍ صاخبة وشاشة إحصاءات «مبروك! ربحت 142,000 ذهب — التقييم: S+» ثم يعود اللاعب قسراً إلى القائمة الرئيسية خلال 5 ثوانٍ.
-- **حيّ ✅ (ذائقة بشرية):** في *A Short Hike*، بعد المكالمة الدافئة فوق قمة Hawk Peak تقفز كلير لتحلّق حرةً فوق الجزيرة المشمسة كلها عائدةً بهدوء إلى كوخ خالتها ماي لتقصّ عليها نزهتها؛ وفي *Spiritfarer* تجدّف ستيلا مع قطتها دافوديل في صمت نحو Everdoor بينما تضيء السماء بكوكبات كل الأرواح التي رعتها.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-في *A Short Hike* تأتي رحلة العودة الانزلاقية من القمة ثم المشي الهادئ نحو الكوخ تتويجاً أهدأ من بلوغ القمة نفسه، يترك أثراً دافئاً يبقى في الذاكرة (للاستزادة: [GDC 2020 — A Short Hike Postmortem](https://www.youtube.com/watch?v=ZW8gWgpptI8)). وتذكر [قراءة جامعة كامبريدج لمشروع Good Death](https://good-death.english.cam.ac.uk/?reflections=spiritfarer-a-cosy-management-game-about-dying) أن Spiritfarer تُختتم بأن تمضي ستيلا نفسها إلى Everdoor لا يرافقها إلا اللاعب وقطها Daffodil، فيما تغلق *VA-11 Hall-A* حكايتها باستمرارية يومية هادئة ومطمئنة فوق منضدة الحانة تحت أضواء المدينة.
-
-### 5. تطبيقها في الإنتاج
-أضف حالة مشاهد خاصة `CodaState` في مدير اللعبة (`GameFlowManager`) تقوم بثلاث خطوات فقط: إخفاء كل عناصر HUD عبر `ui_layer.fade_out(1.5)`، تفعيل مسار صوتي ختامي نقي (`coda_theme`)، وتقييد التفاعلات بطقس إغلاق واحد دافئ يقود بسلاسة إلى شارة النهاية بتدرج زمني ناعم (Fade 3.0s). تكلفة هندسية شبه معدومة، وأثر باقٍ يرفع تقييم اللاعب على Steam بمجرد إغلاق اللعبة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا طالت الخاتمة الصامتة لأكثر من 8 إلى 10 دقائق من المشي البطيء الإجباري بلا تفاعل ممتع أو جمال بصري متجدد، يتسلل الضجر ويفسد السحر الهادئ. اجعل الخاتمة مكثّفة، شاعرية، وقصيرة بما يكفي ليغلق اللاعب اللعبة وهو يتمنى لو بقيت دقيقة واحدة إضافية.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يضع اللاعب يديه بعيداً عن لوحة المفاتيح بعد شارة النهاية وهو صامت ومبتسم لثوانٍ لأن الخاتمة احترمت هدوء الرحلة ومكافأتها الوجدانية؟
-> **شرط الرفض:** إنهاء اللعبة بشاشة إحصاءات صاخبة، أو قطع المشهد الأخير فجأة إلى القائمة الرئيسية دون لحظة سكون وتأمل تلمّ خيوط الرحلة.
+### 7. Taste test
+> **Ask:** After the credits, do players take their hands off the keyboard and sit quietly for a few seconds?
+>
+> **Reject if:** the game ends on a loud stats screen, or cuts from the last scene to the main menu with no still moment.

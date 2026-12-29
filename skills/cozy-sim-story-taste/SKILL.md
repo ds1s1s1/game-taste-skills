@@ -2,64 +2,68 @@
 name: cozy-sim-story-taste
 description: >-
   Use when designing, writing, critiquing, or revising a cozy, shopkeeping, farming, crafting,
-  bartending, or management sim with story and characters (games like Dave the Diver, Moonlighter,
-  Potion Craft, Cult of the Lamb, Spiritfarer, Stardew Valley, Strange Horticulture, Coffee Talk,
-  VA-11 Hall-A): its daily loop, economy, story, Arabic or English dialogue, palette, UI, or
-  villagers and customers. ذائقة ألعاب المحاكاة الدافئة والمتاجر.
+  bartending, or management sim with story and characters (games like Stardew Valley, Spiritfarer,
+  Dave the Diver, Potion Craft, Moonlighter, Cult of the Lamb, Strange Horticulture, Coffee Talk,
+  Recettear, VA-11 Hall-A, A Short Hike). Covers the daily loop, crafting feel, economy, story,
+  dialogue, palette, UI, and villagers or customers, and any scene in this genre that feels like a
+  spreadsheet, sugary, or AI-written.
 ---
 
-# محاكاة وإدارة بقصة وشخصيات (Story-Driven Cozy Management & Shop Sims)
+# Cozy management sim with story
 
-اللاعب يرجع كل ليلة لأن يديه تعرفان الشغل: طحن، سقي، ترتيب رف، صب كوب. هذا الطقس الهادئ هو ما يسمح للقصة أن تقول أشياء ثقيلة عن الفقد والإيجار والوحدة دون أن يهرب. دفء بلا احتكاك يصير سكّراً، وإدارة بلا ناس تصير جدول بيانات.
+The player comes back every night because their hands know the work: grinding, watering, arranging a shelf, pouring a cup. That quiet ritual is what lets the story say heavy things about loss, rent, and loneliness without scaring them off. Warmth with no friction turns to sugar, and management with no people turns into a spreadsheet.
 
-البوصلة: الحرفة ملموسة باليد، والناس لهم حياة بدونك، والدفء مكتسب.
+**Compass:** the craft is felt in the hands, people have lives without you, and warmth is earned.
 
-**الألعاب المعيارية:** Dave the Diver، Moonlighter، Potion Craft، Cult of the Lamb، Spiritfarer، Stardew Valley، Strange Horticulture، Coffee Talk، Recettear، VA-11 Hall-A، A Short Hike.
+**Benchmark games:** Dave the Diver, Moonlighter, Potion Craft, Cult of the Lamb, Spiritfarer, Stardew Valley, Strange Horticulture, Coffee Talk, Recettear, VA-11 Hall-A, A Short Hike.
 
-رؤية صاحب المشروع تغلب أي ذائقة هنا. إذا تعارضتا فاتبع رؤيته واذكر التعارض في سطر.
+The project owner's vision outranks every entry here. When they conflict, follow the owner and mention the conflict in one line.
 
-## طريقة العمل
+## How to work
 
-1. **حدّد المهمة.** خذ من جدول «ابدأ من هنا» الصف الأقرب لها. إذا لم يناسبك صف، فاقرأ «جدول الفهرس السريع» في أول 45 سطراً من ملف المحور واختر منه.
-2. **اختر من 3 إلى 5 ذوائق واقرأها كاملة.** ملف المحور الواحد يملأ السياق، فاقرأ منه الذوائق المختارة وحدها: ابحث عن `^## 07\.` لتعرف رقم السطر، ثم اقرأ حتى عنوان الذائقة التالية (30 إلى 40 سطراً). من الطرفية:
+1. **Name the task.** Take the closest row in "Start here." If two rows fit, pick the strongest entries across both. If none fits, read the index at the top of a pillar file (its first 40 lines) and choose from there.
+2. **Read 3 to 5 entries in full, and only those.** A single line, icon, or sound needs 1 or 2. A whole pillar file floods the context, so search for `^## 07\.` and read from that line to the next `## ` heading, or use a shell:
    ```bash
    awk '/^## /{p=/^## (07|12)\./} p' references/01_gameplay_taste.md
    ```
-   قبل أن تبدأ العمل اكتب لكل ذائقة سطراً واحداً: رقمها، وما الذي ستفعله بسببها في هذه المهمة بالذات. مكان هذه الأسطر والنسخة الميتة ردك على صاحب المشروع، والملف المسلَّم يبقى نظيفاً.
-3. **اكتب النسخة الميتة أولاً.** سطر أو سطران: كيف سيخرج هذا العمل لو نفّذته بأول فكرة؟ ثم ابنِ نسخة تخالفها في شيء يُرى أو يُسمع أو يُلمس، مستعيناً بقسم «حيّ مقابل ميت» في كل ذائقة اخترتها.
-4. **مرّره على البوابة.** أجب عن [TASTE_GATE.md](./TASTE_GATE.md) وعن قسم «اختبار الذائقة» لكل ذائقة اخترتها، والدليل من المخرج نفسه. أي رفض يعني إعادة بناء الجزء الساقط ثم إعادة الفحص. تنتهي المهمة حين تمر كل البنود التي تنطبق ويصل تقرير التمرير في ردك.
+   Settle what each entry changes in this task; that line goes in the pass report. If an entry changes nothing here, drop it, and open another only if you are left with fewer than 3.
+3. **Write the dead version first.** One or two lines: how would this come out if you shipped your first idea? Then build something that differs from it in a way the player can see, hear, or touch. "Dead vs alive" in each entry shows how big that difference should be.
+4. **Run the gate.** Answer [TASTE_GATE.md](./TASTE_GATE.md) and the "Taste test" of every entry you used, with evidence taken from the output itself. If anything fails, rebuild that part and check again. You are done when every item that applies passes and the pass report is in your reply.
 
-الأرقام داخل الذوائق (توقيتات، نسب، أطوال) نقاط بداية، فاضبطها بالتجربة في لعبتك.
+The pass report, with the entries and the dead version in it, belongs in your reply. The delivered file stays clean.
 
-## ابدأ من هنا
+Numbers in the entries (timings, ratios, lengths) are starting points to test in the game. Engine names are Godot 4; in another engine, use its equivalent.
 
-الصيغة `01: 4` تعني الذائقة 4 في الملف الذي يبدأ بـ `01`.
+## Start here
 
-| المهمة | الذوائق المرشحة |
+`01: 4` means entry 4 in the file that starts with `01`.
+
+| Task | Entries |
 | :--- | :--- |
-| فكرة لعبة أو الحلقة اليومية | 01: 1، 7، 8، 17 · 02: 2 |
-| حرفة أو طبخ أو كيمياء | 01: 2، 21، 29 · 04: 12، 28 |
-| متجر وتسعير ومساومة | 01: 3، 18، 20 · 04: 15 |
-| اقتصاد وتوازن وترقيات | 01: 4، 9، 10، 26، 28 |
-| قصة طويلة 15 إلى 40 ساعة | 02: 12، 21، 28، 30 |
-| وداع أو فقد | 02: 1، 9، 11، 23 · 05: 30 |
-| حوار زبون أو ساكن | 03: 1، 3، 7، 9، 13 |
-| حوار متكرر بعد نفاد الجديد | 03: 19 · 05: 6، 18 |
-| حوار أو تعريب عربي | 03: 27، 28، 29، 30 |
-| لوحة ألوان ومواسم وإضاءة | 04: 1، 3، 6، 27 |
-| واجهة ودفتر وصفات وقوائم | 04: 11، 13، 16، 18 |
-| مكان مأهول | 04: 22، 25، 29، 30 |
-| تصميم شخصية قرية أو زبون | 05: 1، 7، 11، 13، 20 |
-| مراجعة عمل موجود يبدو مملاً أو مولّداً آلياً | 03: 11، 19 · 01: 24، 30 · 02: 29 |
+| Game idea or daily loop | 01: 1, 7, 8, 17 · 02: 2 |
+| Crafting, cooking, or alchemy | 01: 2, 21, 29 · 04: 12, 28 |
+| Shop, pricing, and haggling | 01: 3, 18, 20 · 04: 15 |
+| Economy, balance, and upgrades | 01: 4, 9, 10, 26, 28 |
+| Long story, 15 to 40 hours | 02: 12, 21, 28, 30 |
+| Farewell or loss | 02: 1, 9, 11, 23 · 05: 30 |
+| Customer or resident dialogue | 03: 1, 3, 7, 9, 13 |
+| Repeat dialogue once the new lines run out | 03: 19 · 05: 6, 18 |
+| Arabic dialogue or localization | 03: 27, 28, 29, 30 |
+| Palette, seasons, and lighting | 04: 1, 3, 6, 27 |
+| UI, recipe book, and menus | 04: 11, 13, 16, 18 |
+| A place that feels lived in | 04: 22, 25, 29, 30 |
+| Villager or customer design | 05: 1, 7, 11, 13, 20 |
+| Existing work that feels flat or AI-written | 03: 11, 19 · 01: 24, 30 · 02: 29 |
 
-## الملفات
+## Files
 
-| الملف | المحتوى |
+| File | Contents |
 | :--- | :--- |
-| [01_gameplay_taste.md](./references/01_gameplay_taste.md) | اللعب والأنظمة، 30 ذائقة |
-| [02_story_taste.md](./references/02_story_taste.md) | القصة والسرد، 30 ذائقة |
-| [03_dialogue_taste.md](./references/03_dialogue_taste.md) | الحوار بالعربي والإنجليزي، 30 ذائقة |
-| [04_visuals_ui_env_taste.md](./references/04_visuals_ui_env_taste.md) | الألوان (1 إلى 10)، الواجهات (11 إلى 20)، البيئات والإضاءة (21 إلى 30) |
-| [05_character_taste.md](./references/05_character_taste.md) | الشخصيات، 30 ذائقة |
-| [00_sources_and_benchmarks.md](./references/00_sources_and_benchmarks.md) | الجمهور، الألعاب المعيارية، أسباب موت المقلدات، والمصادر. اقرأه عند اختيار فكرة لعبة كاملة أو للتحقق من مصدر، وتجاوزه في مهمة تخص جزءاً من لعبة قائمة |
-| [TASTE_GATE.md](./TASTE_GATE.md) | بوابة الرفض وتقرير التمرير |
+| [01_gameplay_taste.md](./references/01_gameplay_taste.md) | Play and systems, 30 entries |
+| [02_story_taste.md](./references/02_story_taste.md) | Story and structure, 30 entries |
+| [03_dialogue_taste.md](./references/03_dialogue_taste.md) | Dialogue, plus writing and localizing Arabic, 30 entries |
+| [04_visuals_ui_env_taste.md](./references/04_visuals_ui_env_taste.md) | Color (1 to 10), UI (11 to 20), environments and light (21 to 30) |
+| [05_character_taste.md](./references/05_character_taste.md) | Characters, 30 entries |
+| [00_sources_and_benchmarks.md](./references/00_sources_and_benchmarks.md) | Audience, benchmark games, why imitators die, and the source list. Read it when choosing a whole game idea or checking a source, and skip it for a task inside an existing game |
+| [TASTE_GATE.md](./TASTE_GATE.md) | The rejection gate and the pass report |
+| [references/ar/](./references/ar/) | The same files in Arabic, with the same entry numbers. Use them when the user wants to read the entries in Arabic |

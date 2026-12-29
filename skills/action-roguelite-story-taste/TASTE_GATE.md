@@ -1,63 +1,69 @@
-# بوابة الذائقة: أكشن روقلايت واستكشاف بقصة
+# Taste gate: action roguelite with story
 
-افحص بها كل مخرج قبل عرضه على صاحب المشروع: فكرة، مشهد، حوار، واجهة، شخصية، أو كود يؤثر على ما يراه اللاعب. اقرأ المخرج كأنك لاعب يراه لأول مرة، لا كمن كتبه. الجواب «نعم» يحتاج دليلاً من المخرج نفسه، وما لا دليل عليه يُحسب «لا».
+Run this on every output before the project owner sees it: an idea, a scene, dialogue, UI, a character, or code that affects what the player sees. Read the output like a player meeting it for the first time, not like the one who wrote it. A "yes" needs evidence from the output itself. No evidence counts as "no."
 
-تخطَّ البنود التي لا تنطبق على مهمتك واكتب «لا ينطبق» مع السبب.
+Skip items that do not apply to the task. Write "n/a" and the reason.
 
-## 1. الرفض الفوري
+## 1. Instant rejects
 
-وجود علامة واحدة يكفي لإعادة البناء. بجانب كل علامة الذوائق التي تعالجها (الملف: الرقم).
+One of these is enough to rebuild. The entries that fix each one follow it (file: entry).
 
-1. الضربة تخصم رقماً ولا يصاحبها توقف ولا ارتداد ولا صوت يخص خامة العدو. (`01: 1، 22`)
-2. سلاحان يختلفان في الأرقام واللون فقط. (`01: 13`)
-3. نظام يمكن حذفه (تحمّل، سحر، صياغة) دون أن يتأثر أي نظام آخر. (`01: 6، 7`)
-4. في لقطة قتال ثابتة لا يمكن تحديد البطل ومصدر الخطر في ثانية. (`04: 1، 6، 8`)
-5. غرفة يمكن قلبها أو استبدالها بأخرى دون أن يتغير تكتيك اللاعب. (`01: 10، 27`)
-6. هجوم يقتل ولا يسبقه تلميح بصري أو صوتي. (`01: 2`)
-7. الترقية الدائمة زيادة مئوية صغيرة لازمة لعبور حاجز. (`01: 24`)
-8. إيقاف اللعب لأكثر من ثلاثة أسطر تشرح تاريخ العالم. (`03: 3، 14 · 02: 12`)
-9. كل الشخصيات تتكلم بنفس الوقار البلاغي. (`03: 4، 19`)
-10. بعد الموت تعود الشخصيات لنفس الجملة كأن شيئاً لم يحدث. (`03: 1، 7`)
+1. A hit subtracts a number with no freeze, no recoil, and no sound that belongs to the enemy's material. (`01: 1, 22`)
+2. Two weapons differ only in numbers and color. (`01: 13`)
+3. A system (stamina, magic, crafting) can be deleted without affecting any other system. (`01: 6, 7`)
+4. In a still combat frame, you cannot find the hero and the source of danger within a second. (`04: 1, 6, 8`)
+5. A room can be flipped or swapped with another without changing the player's tactics. (`01: 10, 27`)
+6. An attack kills with no visual or audio tell before it. (`01: 2`)
+7. Permanent progression is a small percentage bump required to get past a wall. (`01: 24`)
+8. Play stops for more than three lines that explain the world's history. (`03: 3, 14 · 02: 12`)
+9. Every character speaks with the same solemn grandeur. (`03: 4, 19`)
+10. After a death, characters go back to the same line as if nothing happened. (`03: 1, 7`)
 
-## 2. بطاقة الفحص
+## 2. Scorecard
 
-عشرة أسئلة، اثنان لكل محور. تمر المهمة إذا كان جواب كل سؤال ينطبق «نعم» مع دليله.
+Ten questions, two per pillar. The task passes when every question that applies gets a "yes" with its evidence.
 
-| # | المحور | السؤال | الدليل المطلوب |
+| # | Pillar | Question | Evidence |
 | :--- | :--- | :--- | :--- |
-| 1 | اللعب | هل يبدأ رد الفعل على الزر في نفس الإطار أو الذي يليه؟ | قِس من الإدخال إلى أول تغيّر مرئي. |
-| 2 | اللعب | هل يعرف اللاعب بعد كل موت ما الذي قتله وماذا يغيّر؟ | جملة اللاعب المتوقعة بعد الموت. |
-| 3 | القصة | هل تكشف الجولة الفاشلة شيئاً جديداً؟ | ما الذي يراه من خسر في أول غرفة؟ |
-| 4 | القصة | هل يفهم اللاعب المكان من شكله قبل أي نص؟ | ثلاثة أدلة بصرية على ما حدث هنا. |
-| 5 | الحوار | هل يُقرأ السطر خلال القتال أو الحركة دون توقف؟ | عدد الكلمات والزمن الظاهر. |
-| 6 | الحوار | هل يعرف المتحدث شيئاً محدداً عن جولة اللاعب الأخيرة؟ | الشرط والسطر الناتج. |
-| 7 | البصريات | هل لون الخطر محجوز للخطر وحده في كل المناطق؟ | ابحث عن أي استعمال آخر له. |
-| 8 | البصريات | هل تُعرف حواف الأرض والضرر من النظرة الأولى؟ | لقطة رمادية بلا مؤثرات. |
-| 9 | الشخصيات | هل يُعرف كل مقاتل من ظله الأسود وحده؟ | صف الظلال جنباً إلى جنب. |
-| 10 | الشخصيات | هل يصدّق الخصم أنه على حق؟ | حجته في جملة، بصوته. |
+| 1 | Gameplay | Does the response to a button start on the same frame or the next one? | Measure from input to the first visible change. |
+| 2 | Gameplay | After every death, does the player know what killed them and what to change? | The sentence you expect them to say. |
+| 3 | Story | Does a failed run reveal something new? | What does someone who lost in the first room see? |
+| 4 | Story | Does the player understand the place from its shape before any text? | Three visual clues to what happened here. |
+| 5 | Dialogue | Can the line be read during combat or movement without stopping? | Word count and time on screen. |
+| 6 | Dialogue | Does the speaker know something specific about the player's last run? | The condition, and the line it produces. |
+| 7 | Visuals | Is the danger color reserved for danger in every area? | Search for any other use of it. |
+| 8 | Visuals | Are ground edges and hazards clear at first glance? | A grayscale screenshot with effects off. |
+| 9 | Characters | Can every fighter be recognized from their black silhouette alone? | The silhouettes side by side. |
+| 10 | Characters | Does the opponent believe they are right? | Their argument in one sentence, in their voice. |
 
-## 3. فحص العربية
+## 3. Text check
 
-لأي نص عربي يراه اللاعب، أصلياً كان أو معرّباً.
+For any text the player reads or hears, in any language.
 
-- اقرأ السطر بصوت مسموع. إذا لم يقله أحد تعرفه بهذا الترتيب، فأعد كتابته من المعنى لا من الكلمات.
-- لا أثر لتراكيب مترجمة: «قم بـ»، «تم + مصدر»، «من قبل»، «بشكل + صفة»، «هل أنت بخير؟» في غير محلها.
-- مستوى اللغة ثابت لكل متحدث، ومفصول بين الواجهة والوثيقة والكلام.
-- التذكير والتأنيث والمثنى والجمع صحيحة في كل متغير يُركّب داخل الجملة.
-- المهيب مكتوب بفصحى قصيرة حيّة، والساخر بلسان أخف، ولا يشتركان في نفس القوالب.
-- السطر العربي مقيس داخل صندوقه الفعلي أثناء الحركة، والأرقام والاتجاه سليمان في RTL.
+- Read each line aloud. If nobody you know would say it in that order, rewrite it from the meaning, not from the words.
+- No line announces its own feeling, theme, or lesson.
+- No speech pattern you would find in any AI draft: "not X, but Y," tidy groups of three, a closing aphorism, everyone finishing their sentences.
+- Each speaker keeps one register, and UI, documents, and speech each keep their own.
+- Strings with variables stay correct for one, many, and every gender the language marks.
+- The solemn speaker uses short, living lines and the sarcastic one a lighter tongue, and they never share sentence patterns.
+- The line was measured inside its real box during movement, in every shipped language, with numbers and text direction correct.
 
-## 4. تقرير التمرير
+For Arabic text, also check:
 
-ضعه في ردك على صاحب المشروع عند نهاية المهمة، خارج الملف المسلَّم:
+- No translated constructions: «قم بـ», «تم» + verbal noun, «من قبل», «بشكل» + adjective, or «هل أنت بخير؟» where nobody would say it.
+- Masculine, feminine, dual, and plural are correct in every string built from variables.
+
+## 4. Pass report
+
+Put it in your reply when the task is finished, outside the delivered file:
 
 ```text
-تقرير الذائقة: action-roguelite-story-taste
-المهمة:
-الذوائق المطبّقة: (مثال 01: 4 ، 03: 12) وما الذي غيّرته كل واحدة
-النسخة الميتة التي تجنّبتها:
-الرفض الفوري: لا علامات / ظهرت العلامة رقم __ وأُصلحت بـ __
-البطاقة: __ من __ (البنود غير المنطبقة: __)
-العربية: مرّ / لا ينطبق / أُصلح __
-ما لم أستطع التحقق منه:
+Taste report: action-roguelite-story-taste
+Task:
+Entries applied: (for example 01: 4, 03: 12) and what each one changed
+Dead version avoided:
+Instant rejects: none / sign __ appeared and was fixed by __
+Scorecard: __ of __ (n/a: __)
+Text check: passed / n/a / fixed __
+Not verified:
 ```

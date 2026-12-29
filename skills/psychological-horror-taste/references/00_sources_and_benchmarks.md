@@ -1,119 +1,110 @@
-# المراجع والألعاب المعيارية — رعب نفسي وبقاء سردي
+# Psychological horror and narrative survival: audience, benchmark games, and sources
 
-> **التصنيف:** Psychological Horror & Narrative Survival Games (`psychological-horror-taste`)  
-> **البوصلة الإبداعية:** الرهبة الممتدة (Dread) فوق الفزعات الرخيصة (Jumpscares)، الهشاشة التفاعلية تحت ندرة الموارد، الإدراك غير الموثوق، الإضاءة والصوت والواجهات الخانقة لكن المقروءة، الظلال الغرائبية للشخصيات، والحكايات التي تلاحق اللاعب لأسابيع بعد إغلاق اللعبة.
+Read this file when you are choosing a whole game concept in this genre, or when you need to check where a claim in the pillar files comes from.
 
----
+## 1. Who plays this and what they pay for
 
-## 1. هوية التصنيف والجمهور على Steam
+This covers psychological horror and narrative survival games: dread over jumpscares, vulnerability under scarce resources, unreliable perception, and light, sound, and UI that oppress but stay readable. The audience is discerning, and quick to refund when it smells a lazy copy or jumpscares made for streamers. It wants its intelligence respected.
 
-جمهور ألعاب **الرعب النفسي والبقاء السردي** على Steam هو من أكثر الجماهير وعياً وتمييزاً في السوق، ومن أسرعها في استرداد الأموال (Refund) عند شمّ رائحة التقليد الكسول أو "فزعات البثوث المباشرة" (Streamer-Bait Jumpscares). ما يبحث عنه هذا اللاعب فعلياً ليس صرخةً تفزعه لنصف ثانية ثم ينساها، بل **تجربة استنزاف نفسي وعاطفي محترمة لذكائه** تتكامل فيها ثلاثة أبعاد:
+- **Dread instead of startle.** Players separate a loud noise with a distorted face from the fear that grows out of waiting, doubt, and an imagination filling the gaps. A jumpscare ends the tension. Dread can hold it for a quarter of an hour in an empty corridor.
+- **Agency under vulnerability.** They dislike passive walking simulators as much as horror that turns into a power fantasy. They want real survival tools (a flickering flashlight, a gun with few bullets and a sound that gives you away, a cramped bag that forces trade-offs, spatial puzzles) and survival that depends on decisions, not on holding `W` through a scripted tunnel.
+- **A story that stays.** The strongest positive Steam reviews in the genre repeat one idea in different words: the player finished the game weeks ago and still thinks about the ending. Guilt, identity, loss, and denial belong in the mechanics, environment, and monsters, not in loose text files on the floor.
 
-1. **الرهبة (Dread) بدل الصدمة اللحظية (Startle Reflex):** يفرّق لاعبو Steam بوعي حاد بين الفزع البيولوجي الرخيص (صوت صاخب + وجه مشوّه مفاجئ) وبين الرهبة النفسية التي تولد من الانتظار والشك وملء خيال اللاعب للفراغات. الفزعة تُنهي التوتر وتُفرّغه، بينما الرهبة تُبقيه مشدوداً لربع ساعة داخل ممرّ خالٍ تماماً.
-2. **الهشاشة ذات الوكالة (Agency Under Vulnerability):** يكره هذا الجمهور "محاكيات المشي" الخالية من اللعب (Passive Walking Simulators) بقدر ما يكره تحول الرعب إلى فانتازيا قوة (Power Fantasy). اللاعب يريد أن يملك أدوات نجاة حقيقية — مصباحاً يرتجف، مسدساً بطلقات معدودة وصوتٍ يفضح موقعه، حقيبة ضيقة تُجبره على المفاضلة، أو ألغازاً مكانية — بحيث يشعر أنه يقاتل للنجاة بقراراته لا بمجرد الضغط على `W` داخل نفق مبرمج.
-3. **الحكاية التي تنغرس تحت الجلد (Lingering Haunting Narrative):** أعظم مراجعات Steam الإيجابية في هذا التصنيف تتكرر فيها جملة واحدة بصيغ مختلفة: *"أنهيتُ اللعبة قبل أسبوعين وما زلت أفكر في نهايتها كل ليلة."* الجمهور يتوق إلى قصص تجسّد الذنب والهوية والفقد والإنكار داخل ميكانيكيات اللعب والبيئة والوحوش نفسها، لا كملفات نصية منفصلة تُرمى على الأرض بلا روح.
+## 2. Benchmark games
 
----
-
-## 2. الألعاب المعيارية القمّة (10 ألعاب)
-
-| اللعبة (Game) | السحر البشري الأساسي (Core Human Magic) | الدرس الحرفي الأهم (Key Craft Lesson) |
+| Game | What players love | What to learn from it |
 | :--- | :--- | :--- |
-| **Signalis** | زواج آسر بين رعب البقاء الكلاسيكي (PS1) ومأساة رومانسية كونية متكررة حول الذاكرة والوعد والانحلال الآلي. | ضيق الحقيبة (6 خانات)، الواجهة التناظرية الباردة، النهاية الخادعة، وتوظيف أسلوب اللعب الصامت في تشكيل النهايات تجعل النظام نفسه يروي المأساة. |
-| **Little Nightmares** | حكاية خرافية كابوسية بلا كلمة واحدة تُرى بعين طفل ضئيل داخل عالم عملاق مشوّه يفيض بالجشع والوحشية. | المقياس المعماري الساحق، الظلال الممتدة، التباين اللوني بين البارد المريض وبقع الدفء القاسية، وظلال الشخصيات الكاريكاتورية تُغني عن أي حوار. |
-| **Darkwood** | رعب بقاء علوي (Top-Down) بلا فزعة رخيصة واحدة، يطحن أعصاب اللاعب بدورة استكشاف نهارية وحصار ليلي خانق. | تقييد الرؤية بمخروط بصر حيّ يكشف ظهرك للمجهول، وربط الإضاءة بالوقود والصوت المحيطي يثبت أن الرعب ينبع من الإدراك المحدود لا من المنظور الأول. |
-| **Alan Wake 2** | ميتا-رعب سريالي مسرحي يجمع التحقيق الجنائي الأرضي بكابوس كاتب يعيد كتابة واقعه في "المكان المظلم". | تحويل التفكير والكتابة إلى ميكانيكيات ملموسة (Mind Place / Writer's Room)، ونحت الظلام بمصادر إضاءة مبرّرة، ودمج الوسائط الحية لإرباك الإدراك. |
-| **Silent Hill 2** | القمة التاريخية للرعب النفسي التراجيدي حيث تتحول البلدة والضباب والوحوش إلى محكمة صامتة لذنب البطل المكبوت. | مبدأ "الشكل يتبع الصدمة" (Form Follows Trauma) في تصميم الوحوش، الحوار الحُلمي المختلّ الاتصال، والراوي غير الموثوق الذي يجعل اللاعب شريكاً في الإنكار. |
-| **SOMA** | رعب فلسفي وجودي في أعماق المحيط يطارد اللاعب بسؤال الوعي والهوية والاستمرارية لسنوات بعد شارة النهاية. | البدء بالفكرة الوجودية لا بالوحش، وبنية "الطبقات الأربع" للسرد التفاعلي، وإثبات أن الرعب الحقيقي يصمد حتى مع تقليل قسوة الموت (Safe Mode). |
-| **OMORI** | تغليف صدمة عائلية ساحقة داخل لعبة RPG لطيفة زاهية الألوان لساعات طويلة قبل تمزيق القناع بوحشية وجعٍ إنساني. | توظيف الرتابة السردية والبهجة الباستيلية كآلية دفاع نفسي (Denial)، واللازمة اللفظية التي ينقلب معناها تدريجياً من طمأنة إلى رعب خالص. |
-| **FAITH: The Unholy Trinity** | رعب ديني ميتافيزيقي برسوم 8-bit متقشفة وأصوات Text-to-Speech مشوّشة تترك خيال اللاعب يرسم الشياطين بنفسه. | مقاومة إغراء الإنتاج المفرط: التقييد البصري الصارم، استخدام الروتوسكوب النادر للصدمة، والصوت الاصطناعي غير البشري يضاعف الغموض والرعب. |
-| **Crow Country** | إحياء ذكي لرعب البقاء الكلاسيكي بروح حديقة ألعاب مهجورة تمزج السخرية السوداء والفساد المؤسسي بألغاز مكانية محكمة. | ربط الألغاز بقراءة البيئة لا بالتشفير المعزول، الحفاظ على إيقاع الغرف الآمنة والاختصارات الدائرية، واحترام اللاعب بتوازن التوتر والوضوح البصري. |
-| **Amnesia: The Bunker** | رعب نظامي (Systemic Horror) داخل مخبأ حرب عالمية شبه مفتوح حيث يسكن وحش ديناميكي الجدران ويطاردك بالصوت والظلام. | كل فعل له تكلفة صوتية؛ منح اللاعب مسدساً لا يقتل الوحش بل يستدعيه، ومولّد كهرباء ينفد وقوده يحولان القرارات اليومية إلى سباق أعصاب مرعب. |
+| **Signalis** | Classic PS1-style survival horror joined to a repeating cosmic love tragedy about memory, a promise, and mechanical decay. | Let the system tell the tragedy: a tight bag (6 slots), a cold analog interface, a fake ending, and a silent reading of play style that shapes the ending. |
+| **Little Nightmares** | A wordless nightmare fairy tale seen by a tiny child in a giant, deformed world of greed and cruelty. | Crushing architectural scale, long shadows, sick cold colors against harsh patches of warmth, and caricatured silhouettes can replace dialogue. |
+| **Darkwood** | Top-down survival horror without a single cheap scare, built on daytime exploration and a suffocating night siege. | Limit sight to a live vision cone that leaves your back exposed. Tie light to fuel, and use ambient sound. Horror comes from limited perception, not from first person. |
+| **Alan Wake 2** | Surreal, theatrical meta-horror that joins grounded criminal investigation to the nightmare of a writer rewriting his reality in the Dark Place. | Turn thinking and writing into tangible mechanics (Mind Place, Writer's Room). Sculpt darkness with motivated light sources. Mix in live media to disturb perception. |
+| **Silent Hill 2** | The town, the fog, and the monsters act as a silent court for the protagonist's repressed guilt. | Form follows trauma in monster design. Use dreamlike dialogue that fails to connect, and an unreliable narrator who makes the player a partner in denial. |
+| **SOMA** | Philosophical horror at the bottom of the ocean, with a question about consciousness, identity, and continuity that follows players for years. | Start from the existential idea, not the monster. Use the four-layer structure for interactive narrative. The horror holds up even when death is softened (Safe Mode). |
+| **OMORI** | A crushing family trauma wrapped for many hours in a cute, brightly colored RPG before the mask is torn off. | Use narrative monotony and pastel cheer as a psychological defense (denial), and a verbal refrain whose meaning slowly turns from comfort to horror. |
+| **FAITH: The Unholy Trinity** | Religious, metaphysical horror in austere 8-bit art with distorted text-to-speech, leaving the player's imagination to draw the demons. | Resist overproduction. Strict visual limits, rare rotoscoped shocks, and an inhuman synthetic voice increase the mystery and fear. |
+| **Crow Country** | A smart revival of classic survival horror in an abandoned theme park, mixing black humor and corporate corruption with tight spatial puzzles. | Tie puzzles to reading the environment, not to isolated codes. Keep the rhythm of safe rooms and looping shortcuts. Balance tension with visual clarity. |
+| **Amnesia: The Bunker** | Systemic horror in a semi-open wartime bunker, where a dynamic monster lives in the walls and hunts by sound and darkness. | Every action has a sound cost. A gun that does not kill the monster but calls it, and a generator that runs out of fuel, turn everyday decisions into a race of nerves. |
 
----
+## 3. Why imitators die
 
-## 3. ليش تموت الألعاب المقلدة في هذا التصنيف؟ (8 أخطاء AI Slop / تقليد أعمى)
+1. **The loud-noise crutch.** Unable to build tension, the developer spikes the volume with a distorted face every 90 seconds. After the third scare players are numb and annoyed instead of afraid, and Steam reviews describe cheap horror for YouTubers.
+2. **The zero-agency ride.** The player walks a linear corridor pressing a button to fire scripted triggers, with no resources, decisions, or real failure. Once they realize they are in a theme park cart, the tension dies.
+3. **Unreadable darkness.** Artistic darkness is confused with a solid black screen where neither door nor wall is visible. Good games sculpt darkness with contrast and motivated light. Copies switch the lights off, and players raise the gamma until the game falls apart.
+4. **Constant ominous wallpaper.** Scary humming and tense music run from the first minute without a break. Within 15 minutes players tune it out, and the rising music also announces danger that silence would have hidden.
+5. **The cheap "it was all in his head" twist.** *Silent Hill 2* or *OMORI* is copied with a closing line that cancels everything that happened and uses mental illness as an empty surprise, with no emotional groundwork or coherent symbolism.
+6. **AI therapy-speak and info-dump notes.** Characters explain their feelings directly and artificially, and four-page notes recite the history of the laboratory. Real people under shock deny, stumble, and escape into small details.
+7. **The generic gore monster.** A bloody, toothy asset has no distinct silhouette and no psychological link to the hero or theme. Its patrol route is predictable within two minutes, so the nightmare becomes an annoying obstacle.
+8. **Corridor and fetch-key padding.** A thin game is stretched with repeated asset-store corridors and random hunts for three identical fuses, with no safe-room rhythm or dramatic escalation.
 
-1. **فخ "قنبلة الفزعة الصوتية" (Loud-Noise Flashbang Crutch):** المطور الكسول يعجز عن بناء التوتر فيرفع مستوى الصوت فجأة مع وجه مشوّه كل 90 ثانية. بعد ثالث فزعة، يتبلّد اللاعب ويشعر بالإهانة والانزعاج لا بالخوف، فتمتلئ مراجعات Steam بوصف "رعب رخيص لليوتيوبرز".
-2. **محاكي المشي المميت للوكالة (Zero-Agency Theme Park Ride):** إجبار اللاعب على السير في ممر خطي وضغط زر التفاعل لتشغيل أحداث مبرمجة (Scripted Triggers) بلا موارد ولا قرارات ولا فشل حقيقي. بمجرد أن يدرك اللاعب أنه راكب عربة في مدينة ملاهٍ، يموت التوتر فوراً.
-3. **العتمة الكسولة غير المقروءة (Pitch-Black "Raise Gamma" Laziness):** الخلط بين الظلام الفني وبين شاشة سوداء مصمتة لا يُرى فيها الباب ولا الجدار. الألعاب العظيمة تنحت الظلام بتباين مدروس ومصادر ضوء مبرّرة، بينما المقلدون يطفئون الإضاءة فقط فيضطر اللاعب لرفع السطوع وتنهار التجربة.
-4. **"ورق الجدران الصوتي" المتواصل (Constant Ominous Sonic Wallpaper):** تشغيل همهمة مرعبة وموسيقى متوترة من الدقيقة الأولى بلا توقف. الدماغ يتأقلم مع الضجيج الثابت خلال 15 دقيقة فيصبح خلفية مملة، والأخطر أن ارتفاع الموسيقى يفضح قدوم الخطر مسبقاً بدلاً من الصمت القاتل.
-5. **كليشيه "كان كل شيء في خياله / تويست المرض النفسي" الرخيص:** محاولة تقليد *Silent Hill 2* أو *OMORI* بإنهاء اللعبة بجملة مبتذلة تلغي كل ما حدث وتستسهل استغلال المرض النفسي كحيلة مفاجأة فارغة بلا تمهيد عاطفي ولا رمزية متماسكة.
-6. **كتابة "المعالج النفسي الاصطناعي" والمذكرات الإنشائية (AI Therapy-Speak & Info-Dump Notes):** حوارات تشرح مشاعر الشخصيات بشكل مباشر ومصطنع (*"أشعر أن ذنبي يمزق روحي في هذا الظلام"*) ومذكرات من أربع صفحات تشرح تاريخ المختبر بجمود. البشر الحقيقيون تحت الصدمة ينكرون، يتلعثمون، ويتهربون في التفاصيل الصغيرة.
-7. **الوحش العشوائي منزوع الصلة بالقصة (Generic Gore Monster Asset-Flip):** رمي مخلوق دموي كثير الأسنان بلا ظل مميز ولا علاقة نفسية بالبطل أو الموضوع، وبمسار دورية آلي يمكن التنبؤ به في دقيقتين فيتحول من كابوس إلى عائق مزعج.
-8. **المطّ والتكرار المملّ لمفاتيح وممرات متشابهة (Corridor & Fetch-Key Padding):** إطالة عمر لعبة رقيقة المحتوى عبر ممرات مكررة من متجر الأصول (Asset Store) وألغاز بحث عشوائية عن ثلاث فيوزات متطابقة بلا إيقاع غرف آمنة ولا تصعيد درامي.
+## 4. Sources
 
----
+### Gameplay and survival systems
 
-## 4. فهرس المصادر الحقيقية الموثّقة (28 رابطاً حقيقياً من البحث)
+1. **[Four Ways to Design for Horror](https://www.gamedeveloper.com/design/four-ways-to-design-for-horror-from-i-amnesia-i-dev-frictional-games)**, Frictional Games (Game Developer).
+   Thomas Grip and the Frictional team explain why horror design starts from the emotional goal (is this scary?) instead of the usual loop of fun. Mechanics are supporting tools that feed fear and systemic tension, not a separate display.
+2. **[The Making of Amnesia: The Bunker](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/)**, Superjump Magazine.
+   An interview with creative lead Fredrik Olsson: limited generator fuel, few bullets that do not kill the monster and serve as a tool, an unscripted stalker, and randomness that prevents a memorized route.
+3. **[Bringing Out the Fear in Players' Imaginations: Interview with Artur Kordas of Darkwood](https://culture.pl/en/article/bringing-out-the-fear-in-players-imaginations-a-chat-with-artur-kordas-co-creator-of-video-game)**, Culture.pl.
+   One of the creators of *Darkwood* on top-down horror without jumpscares, where the distant camera and pixel art leave room for imagination. He mentions the influence of *Twin Peaks*, Stanislaw Lem, and the Strugatsky brothers.
+4. **[Interview: SFB Games, Developer of Crow Country](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country)**, Patch Magazine.
+   Adam Vian on the inspiration of the PS1 era, puzzles that send the character back and forth and make them touch the world, enemies whose poses vary at random, healing that appears when you run out, and an exploration mode without combat.
+5. **[Interview: Adam Vian on Crow Country](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/)**, Source Gaming.
+   Vian on inspiration from *Resident Evil*, *Silent Hill*, and *Final Fantasy VII*, the choice of a theme park, a map that separates required puzzles from secrets, and the exploration mode without attacks.
+6. **[Indie Horror Game Mistakes Revealed by Steam Reviews](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews)**, Steam Page Analyzer.
+   Analysis of 9,566 Steam reviews of indie psychological horror games. The most repeated complaint is short length. Among those most strongly tied to negative reviews are price, walking without interaction, and a scattered story. It has no refund data.
 
-### أولاً: اللعبة وطرق اللعب (Gameplay & Survival Systems)
+### Story and psychological narrative
 
-1. **[Four Ways to Design for Horror — Frictional Games (Game Developer)](https://www.gamedeveloper.com/design/four-ways-to-design-for-horror-from-i-amnesia-i-dev-frictional-games)**  
-   يشرح توماس غريب وفريق Frictional لماذا ينطلق تصميم الرعب من الهدف الشعوري ("هل هذا مخيف؟") بدلاً من حلقة "المتعة" التقليدية. يوضح المقال أن الميكانيكيات في الرعب أدوات مساندة لتغذية الخوف والتوتر النظامي، وليست غاية استعراضية منفصلة.
-2. **[The Making of Amnesia: The Bunker (Superjump Magazine)](https://www.superjumpmagazine.com/the-making-of-amnesia-the-bunker/)**  
-   مقابلة مع قائد الفريق الإبداعي فريدريك أولسون: وقود مولّد محدود، ورصاص قليل لا يقتل الوحش ويُستعمل أداة، ومطارد غير مبرمج المشاهد، وعشوائية تمنع المسار المحفوظ.
-3. **[Bringing Out the Fear in Players' Imaginations: Interview with Artur Kordas of Darkwood (Culture.pl)](https://culture.pl/en/article/bringing-out-the-fear-in-players-imaginations-a-chat-with-artur-kordas-co-creator-of-video-game)**  
-   حوار مع أرتور كورداس، أحد مبتكري *Darkwood*، عن رعب علوي المنظور بلا فزعات قفز، تترك فيه الكاميرا البعيدة والرسوم البكسلية مساحة لخيال اللاعب. ويذكر أثر Twin Peaks وستانيسلاف ليم والأخوين ستروغاتسكي.
-4. **[Interview: SFB Games, Developer of Crow Country (Patch Magazine)](https://patchmagazine.co.uk/blogs/features/interview-sfb-games-developer-of-crow-country)**  
-   مقابلة مع آدم فيان عن إلهام حقبة PS1، وألغاز تدفع الشخصية ذهاباً وإياباً وتجعلها تلمس العالم، وأعداء تتغير هيئاتهم عشوائياً، وعلاج يظهر عند النفاد، ونمط استكشاف بلا قتال.
-5. **[Interview: Adam Vian on Crow Country (Source Gaming)](https://sourcegaming.info/2024/05/07/interview-sfb-games-crow-country/)**  
-   مقابلة مع آدم فيان عن إلهام Resident Evil وSilent Hill وFinal Fantasy VII، واختيار مدينة الملاهي، وخريطة تميّز الألغاز المطلوبة من الأسرار، ونمط الاستكشاف بلا هجوم.
-6. **[Indie Horror Game Mistakes Revealed by Steam Reviews (Steam Page Analyzer)](https://www.steampageanalyzer.com/blog/indie-horror-game-mistakes-steam-reviews)**  
-   تحليل 9,566 مراجعة لألعاب رعب نفسي مستقلة على Steam: أكثر الشكاوى تكراراً قصر اللعبة، ومن أشدها ارتباطاً بالتقييم السلبي السعر والمشي بلا تفاعل وتشتت القصة. ولا يملك بيانات استرداد.
+7. **[The Five Foundational Design Pillars of SOMA](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/)**, Frictional Games Blog.
+   Thomas Grip lists five pillars: everything is story, take the world seriously, the player is responsible, trust the player, and let the themes emerge from play.
+8. **[SOMA and the Lost Layer of Narrative Design](https://www.theastronauts.com/2015/09/soma-and-the-lost-layer-of-narrative-design/)**, The Astronauts.
+   Adrian Chmielarz explains the four-layer framework he developed with Thomas Grip. He praises *SOMA* highly, then faults it for exceptions to its own rules, and considers full commitment to the framework very expensive.
+9. **[How SOMA Creates Existential Dread](https://www.gamedeveloper.com/design/how-i-soma-i-creates-existential-dread)**, Game Developer.
+   Joel Couture interviews Thomas Grip. The dread comes more from copying the character and questions of consciousness than from monsters, and from choices the game does not judge.
+10. **[Why It Took Remedy 13 Years to Create Alan Wake 2: Sam Lake Interview](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/)**, GamesBeat.
+    Sam Lake on the two leads, Saga Anderson and Alan Wake, turning investigation and writing into mechanics, and supernatural horror on one side facing more psychological horror in the Dark Place.
+11. **[Playstyles in Signalis: Style as an Aesthetic Habit](https://gamestudies.org/2502/articles/kalmanlehto/)**, Game Studies.
+    A journal study of play style as an aesthetic practice. It takes *Signalis* as its example and analyzes how hidden statistics decide which ending you reach.
+12. **[OMORI's Fantastical Pacing Problem](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/)**, Intermittent Mechanism.
+    Ian Bryce Jones argues that the long Sweetheart section in the dream world drops the stakes and stops the story. He praises the knife moment and the later cracking of the dream, and finds the isolation (hikikomori) route better paced.
 
-### ثانياً: القصة والسرد (Story & Psychological Narrative)
+### Dialogue, subtext, and voice
 
-7. **[The Five Foundational Design Pillars of SOMA (Frictional Games Blog)](https://frictionalgames.com/2013-12-the-five-foundational-design-pillars-of-soma/)**  
-   مقال لتوماس غريب يعدّد خمس ركائز لـ *SOMA*: كل شيء قصة، وخذ العالم بجدية، واللاعب هو المسؤول، وثق به، ودع الثيمات تخرج من اللعب.
-8. **[SOMA and the Lost Layer of Narrative Design (The Astronauts)](https://www.theastronauts.com/2015/09/soma-and-the-lost-layer-of-narrative-design/)**  
-   مقال لأدريان خميلارز يشرح إطار «الطبقات الأربع» الذي طوّره مع توماس غريب، ويمدح *SOMA* كثيراً ثم يأخذ عليها استثناءاتها من قواعدها، ويرى أن الالتزام الكامل بالإطار مكلف جداً.
-9. **[How SOMA Creates Existential Dread (Game Developer)](https://www.gamedeveloper.com/design/how-i-soma-i-creates-existential-dread)**  
-   مقال لجويل كوتور يحاور توماس غريب: الرهبة في *SOMA* تأتي من نسخ الشخصية وأسئلة الوعي أكثر من الوحوش، ومن اختيارات لا تحكم عليها اللعبة.
-10. **[Why It Took Remedy 13 Years to Create Alan Wake 2: Sam Lake Interview (GamesBeat)](https://gamesbeat.com/why-it-took-remedy-13-years-to-create-the-creepy-detective-tale-of-alan-wake-2-sam-lake-interview/)**  
-    حوار مع سام ليك عن البطلين ساغا أندرسون وآلان ويك، وتحويل التحقيق والكتابة إلى ميكانيكيات، ورعب خارق في جانب يقابله رعب أميل إلى النفسي في المكان المظلم.
-11. **[Playstyles in Signalis: Style as an Aesthetic Habit (Game Studies Journal)](https://gamestudies.org/2502/articles/kalmanlehto/)**  
-    دراسة في دورية *Game Studies* عن أسلوب اللعب بوصفه ممارسة جمالية، تأخذ *Signalis* مثالاً وتحلل كيف تقرر إحصاءات خفية أيَّ نهاية تصل إليها.
-12. **[OMORI's Fantastical Pacing Problem (Intermittent Mechanism)](https://intermittentmechanism.blog/2025/08/30/omoris-fantastical-pacing-problem/)**  
-    نقد من إيان برايس جونز لإيقاع *OMORI*: مقطع سويت هارت الطويل في عالم الحلم يُسقط الرهانات ويوقف السرد. ويمدح لحظة السكين وتصدّع الحلم لاحقاً، ويرى مسار الانعزال (hikikomori) أحسن إيقاعاً.
+13. **[Why the Original Silent Hill 2 Still Defines Psychological Horror](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f)**, Medium.
+    Returns to the long first walk, the fog, Akira Yamaoka's sounds and silence, conversations that do not connect, James's awkward body, and Masahiro Ito's monsters. It sees the lasting unease as doubt about James and those around him.
+14. **[Alan Wake 2 Review: Horror Psychological Thriller as an Art-House Masterpiece](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html)**, PCWorld.
+    Benjamin Kratsch's review praises the storytelling, the performances, and the mix of game, novel, and televised late-night show. It notes that the story develops slowly and keeps the player in doubt for a long time.
+15. **[Alan Wake 2: The Art of Horror](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/)**, GameDaily.
+    Kyle Rowley and Molly Maloney on fear in the game: anticipating the threat before a sudden scare, revealing without explaining, keeping the player near death without repetition, and the theme of dark water and reflections.
+16. **[FAITH: The Unholy Trinity, Minimalism & Uncanny Voice Design](https://www.gamedeveloper.com/design/faith-the-unholy-trinity)**, Game Developer.
+    An interview with Airdorf, creator of *FAITH*: few pixels that serve fear of the unknown, rotoscoped clips that seem impossible on an old machine, and voices from abandoned speech software that he prefers to leave unclear.
+17. **[Signalis: A Love Letter to Silent Hill 2](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a)**, Hannan's Game Corner (Medium).
+    An essay on *Signalis*'s debt to *Silent Hill 2*. It criticizes some literal borrowings and discusses the fake ending, Ariane's diaries, authoritarianism, and the repeating cycles.
 
-### ثالثاً: الحوارات والكتابة (Dialogue, Subtext & Voice)
+### Color, UI, environments, and sound
 
-13. **[Why the Original Silent Hill 2 Still Defines Psychological Horror (Medium)](https://medium.com/@lifeisagame.business/why-the-original-silent-hill-2-still-defines-psychological-horror-2dbcfeeaaf4f)**  
-    مقال يعود إلى المشي الأول الطويل والضباب وأصوات أكيرا ياماوكا وصمته، ومحادثات لا تصل، وجسد جيمس المرتبك، ووحوش ماساهيرو إيتو، ويرى أن القلق الباقي هو الشك في جيمس ومن حوله.
-14. **[Alan Wake 2 Review: Horror Psychological Thriller as an Art-House Masterpiece (PCWorld)](https://www.pcworld.com/article/2131457/alan-wake-2-review-horror-psychological-thriller-as-an-art-house-masterpiece.html)**  
-    مراجعة لبنيامين كراتش تمدح السرد والأداء ومزج اللعبة والرواية وبرنامج ليلي متلفز، وتذكر أن القصة تتطور ببطء وتبقي اللاعب في الشك طويلاً.
-15. **[Alan Wake 2: The Art of Horror (GameDaily)](https://www.gamedaily.biz/alan-wake-2-the-art-of-horror/)**  
-    مقابلة مع كايل راولي ومولي مالوني عن الخوف في *Alan Wake 2*: ترقّب التهديد قبل الفزع المفاجئ، والكشف بلا شرح، وإبقاء اللاعب قريباً من الموت دون تكرار، وثيمة الماء الداكن والانعكاسات.
-16. **[FAITH: The Unholy Trinity — Minimalism & Uncanny Voice Design (Game Developer)](https://www.gamedeveloper.com/design/faith-the-unholy-trinity)**  
-    مقابلة مع أيردورف، مبتكر *FAITH*: بكسلات قليلة تخدم الخوف من المجهول، ومقاطع روتوسكوب تبدو غير ممكنة على جهاز قديم، وأصوات من برامج نطق مهجورة يفضّل تركها غامضة.
-17. **[Signalis: A Love Letter to Silent Hill 2 (Medium)](https://medium.com/hannans-game-corner/signalis-a-love-letter-to-silent-hill-2-77bcccc7eb3a)**  
-    مقال لحنان أزمير عن دَين *Signalis* لـ *Silent Hill 2*: ينتقد بعض اقتباساتها الحرفية، ويتوقف عند النهاية الخادعة، ومدوّنات Ariane، والسلطوية، وتكرار الدورات.
+18. **[Crafting the Bizarre, Off-Kilter Gameworld of Little Nightmares](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-)**, Game Developer.
+    Chris Priestman interviews Dave Mervik: the dollhouse camera, a world built for people larger than Six, exaggerated bodies, doing without inventory and dialogue, and balancing stealth, puzzles, and chases.
+19. **[Alan Wake 2: Lighting as Narrative Language](https://designooor.com/alan-wake-2/)**, Designooor.
+    A visual analysis of how Remedy uses light as narrative language instead of a cosmetic filter, contrasting warm practical sources in the real world with controlled cold neon in the Dark Place. Its main rule: do not leave darkness empty, sculpt it with deliberate edges of light.
+20. **[Light and Shadows in Environments](https://80.lv/articles/light-shadows-in-environments)**, 80.lv.
+    Environment artist Michael Tran on an abandoned corridor scene: shadow as a composition tool that guides the eye and reduces noise, with details on materials, lighting, and debris.
+21. **[How Little Nightmares VR Is Powered by Unity, Lighting, and Design](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design)**, 80.lv.
+    The studio Iconik on the VR version: directing the gaze after losing control of the camera, scale, lighting, locomotion, and sound propagation.
+22. **[Building Alan Wake 2's Oppressive Pacific Northwest Terrains with Gaea](https://blog.quadspinner.com/alan-wake-gaea/)**, QuadSpinner.
+    A post by the makers of Gaea in which the Remedy team says it used the tool for *Alan Wake II*'s terrain, mountains, and textures in a repeatable procedural workflow, then moved them into the Northlight engine.
+23. **[Horror Sound Design Techniques](https://www.asoundeffect.com/horror-sound-design-techniques/)**, A Sound Effect.
+    Nine techniques from sound designer Alessandro Romeo, including pitch bending, stacking two adjacent semitones for dissonance, and octave layers for weight.
+24. **[Silence Is Scary: Sound Design in Horror Games](https://www.wayline.io/blog/silence-is-scary-sound-design-horror-games)**, Wayline.
+    Attacks continuous scary music as sonic wallpaper that numbs the ear and reveals danger early. Strategic silence resets hearing, so creaking wood and distant breathing grow larger and the player's imagination works against them.
 
-### رابعاً: الألوان والواجهات والبيئات والصوت (Visuals, UI, Environment & Sound)
+### Characters and monsters
 
-18. **[Crafting the Bizarre, Off-Kilter Gameworld of Little Nightmares (Game Developer)](https://www.gamedeveloper.com/design/crafting-the-bizarre-off-kilter-gameworld-of-i-little-nightmares-i-)**  
-    مقال لكريس بريستمان يحاور فيه ديف ميرفيك: كاميرا «بيت الدمى»، وعالم مبني لمن هم أكبر من Six، وأجساد مبالغ فيها، والاستغناء عن الحقيبة والحوار، والموازنة بين التسلل والألغاز والمطاردة.
-19. **[Alan Wake 2: Lighting as Narrative Language (Designooor)](https://designooor.com/alan-wake-2/)**  
-    تحليل بصري دقيق لاستخدام Remedy للإضاءة كلغة سردية لا كفلتر تجميلي، عبر التباين بين المصادر العملية الدافئة في العالم الواقعي والنيون البارد المنضبط في المكان المظلم. يبرز القاعدة الذهبية: لا تترك الظلام فراغاً فارغاً بل انحته بحدود ضوئية مقصودة.
-20. **[Light and Shadows in Environments (80.lv)](https://80.lv/articles/light-shadows-in-environments)**  
-    مقابلة مع فنان البيئات مايكل تران عن مشهد ممر مهجور: الظلال أداة تكوين توجّه العين وتقلل التشويش، مع تفاصيل المواد والإضاءة والحطام.
-21. **[How Little Nightmares VR Is Powered by Unity, Lighting, and Design (80.lv)](https://80.lv/articles/how-little-nightmares-vr-is-powered-by-unity-lighting-and-spatial-design)**  
-    مقابلة مع استوديو Iconik عن نسخة الواقع الافتراضي *Little Nightmares VR*: توجيه النظر بعد فقدان الكاميرا، والمقياس، والإضاءة، والتنقل، وانتشار الصوت.
-22. **[Building Alan Wake 2's Oppressive Pacific Northwest Terrains with Gaea (QuadSpinner)](https://blog.quadspinner.com/alan-wake-gaea/)**  
-    تدوينة من صانعي أداة Gaea يذكر فيها فريق Remedy أنه استعملها لصنع تضاريس *Alan Wake II* وجبالها وخاماتها بسير عمل إجرائي قابل للتكرار، ثم نقلها إلى محرك Northlight.
-23. **[Horror Sound Design Techniques (A Sound Effect)](https://www.asoundeffect.com/horror-sound-design-techniques/)**  
-    تسع تقنيات من مصمم الصوت أليساندرو روميو لمؤثرات الرعب، منها ثني طبقة الصوت، وجمع نصفي نغمة متجاورين لتوليد التنافر، وطبقات الأوكتاف للثقل.
-24. **[Silence Is Scary: Sound Design in Horror Games (Wayline)](https://www.wayline.io/blog/silence-is-scary-sound-design-horror-games)**  
-    يهاجم المقال فخ "ورق الجدران الصوتي" المتمثل في الموسيقى المرعبة المتواصلة التي تخدّر أذن اللاعب وتكشف له الخطر مسبقاً. ويشرح كيف يعيد الصمت الاستراتيجي ضبط السمع ليضخّم صرير الخشب والأنفاس البعيدة ويحوّل خيال اللاعب إلى سلاح ضد نفسه.
-
-### خامساً: تصميم الشخصيات والوحوش (Character & Monster Design)
-
-25. **[How Masahiro Ito Created Silent Hill 2's Most Iconic Monsters (Spilled)](https://spilled.gg/how-masahiro-ito-created-silent-hill-2s-most-iconic-monsters/)**  
-    استعراض لتصميم ماساهيرو إيتو وحوش *Silent Hill 2* كتجسيدات نفسية، ولمؤثراته الفنية من فرانسيس بيكون إلى أباكانوفيتش، وكيف تبدو مخلوقاته مهدِّدة وبائسة معاً.
-26. **[The Tricky Design Problem of SOMA's Memorable Monsters (Game Developer)](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters)**  
-    حوار كريس غرافت مع توماس غريب: أراد الفريق وحوشاً مرتبطة بالموضوع وملتبسة النية، لكن الالتباس لم ينجح في الاختبارات فصارت إما مسالمة وإما عدوانية.
-27. **[How Frictional Pacified SOMA's Monsters Without Sacrificing the Scary (Game Developer)](https://www.gamedeveloper.com/design/how-frictional-pacified-i-soma-i-s-monsters-without-sacrificing-the-scary)**  
-    خبر عن «الوضع الآمن» في *SOMA*: يقول غريب إن لقاء الكائنات لم يضف كثيراً إلى الثيمات، وإنها تبقى خطرة في هذا الوضع دون أن تقتلك.
-28. **[How Little Nightmares II Plumbs the Depths of Adolescent Angst (Unreal Engine)](https://www.unrealengine.com/developer-interviews/how-little-nightmares-ii-plumbs-the-depths-of-adolescent-angst)**  
-    مقابلة براين كريسنتي مع فريق Tarsier: موضوع الهروب من الواقع، وتصميم الوحوش بالمبالغة، والضوء والظلال، ومنظور بيت الدمى، وحالات اللعب مثل إمساك اليد، وصوت من منظور طفل.
+25. **[How Masahiro Ito Created Silent Hill 2's Most Iconic Monsters](https://spilled.gg/how-masahiro-ito-created-silent-hill-2s-most-iconic-monsters/)**, Spilled.
+    Reviews Ito's design of the *Silent Hill 2* monsters as psychological embodiments, his artistic influences from Francis Bacon to Abakanowicz, and how his creatures look threatening and miserable at once.
+26. **[The Tricky Design Problem of SOMA's Memorable Monsters](https://www.gamedeveloper.com/design/the-tricky-design-problem-of-i-soma-i-s-memorable-monsters)**, Game Developer.
+    Kris Graft talks with Thomas Grip. The team wanted monsters tied to the theme and ambiguous in intent, but the ambiguity failed in testing, so they became either peaceful or aggressive.
+27. **[How Frictional Pacified SOMA's Monsters Without Sacrificing the Scary](https://www.gamedeveloper.com/design/how-frictional-pacified-i-soma-i-s-monsters-without-sacrificing-the-scary)**, Game Developer.
+    A news item on Safe Mode. Grip says that meeting the creatures did not add much to the themes, and that they stay dangerous in this mode without killing you.
+28. **[How Little Nightmares II Plumbs the Depths of Adolescent Angst](https://www.unrealengine.com/developer-interviews/how-little-nightmares-ii-plumbs-the-depths-of-adolescent-angst)**, Unreal Engine.
+    Brian Crecente interviews the Tarsier team on the theme of escapism, monsters designed through exaggeration, light and shadow, the dollhouse perspective, play situations such as holding hands, and sound from a child's point of view.

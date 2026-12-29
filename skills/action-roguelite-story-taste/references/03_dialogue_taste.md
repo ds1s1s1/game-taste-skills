@@ -1,1163 +1,1030 @@
-# ذائقة الحوارات والكتابة (Dialogue, Subtext & Voice — عربي + إنجليزي) — أكشن روقلايت / استكشاف بقصة وشخصيات قوية
-
-> **ملاحظة تحريرية للوكيل والمصمّم:** لا تقرأ هذا المرجع كمجموعة نصائح أدبية عامة؛ بل استخدمه كـ **مشرط تحريري** قبل كتابة أي سطر حواري أو ملف توطين عربي في ألعاب الأكشن روقلايت والميترويدفينيا. في هذا التصنيف يدُ اللاعب ما زالت ساخنة على أزرار الصدّ والاندفاع، لذا فإن السطر الجيد يجب أن يضرب بدقة سيف ويختفي قبل أن يبرد الأدرينالين. ارجع إلى الذائقة المطابقة لموقف المشهد عبر الفهرس أدناه، ولا تُجز أي نص قبل إخضاعه لـ **اختبار الذائقة (Taste Gate)** في نهايتها.
-
----
-
-## جدول الفهرس السريع (Quick Index)
-
-| # | الذائقة | المصطلح الإنجليزي | متى ترجع لها؟ |
-| :-: | :--- | :--- | :--- |
-| 01 | مصفوفة الحوار التفاعلي الواعي بتفاصيل الجولة | Context-Aware Reactive Dialogue Matrix | عند بناء نظام حوار المقر أو الشخصيات العائدة بعد كل موت وجولة في الروقلايت. |
-| 02 | المقاطعة الزمنية كآلية أكشن وتوتر داخل الحوار | Real-Time Interrupt Dialogue Mechanics | حين تخشى أن تتحول مشاهد القصة إلى استراحة سلبية تفصل اللاعب عن حدة القتال. |
-| 03 | ضغط الجملة الحوارية لتناسب نبض الأكشن الخاطف | Combat-Cadence Dialogue Compression | عند مراجعة طول مربعات النص بين الغرف القتالية أو قبل فتح باب الزعيم. |
-| 04 | اختبار البصمة الصوتية الفريدة بعد حذف أسماء المتحدثين | Speakerless Character Voice Distinctiveness Test | حين تشعر أن شخصيات اللعبة تتكلم كلها بعقل ونبرة كاتب واحد. |
-| 05 | النص التحتي والفجوة الحية بين الكلمة والحقيقة | Subtext & Emotional Friction Under Surface Words | عند كتابة مشاهد الغضب والذنب والخيانة دون السقوط في التصريح الفج بالمشاعر. |
-| 06 | الإيقاع الطباعي والوقفات كتمثيل صوتي صامت | Typographic Cadence, Pauses & Text Shake | في الألعاب الصامتة أو ذات الأصوات التركيبية لتجسيد التوتر عبر حركة الحروف. |
-| 07 | مناوشات الزعماء المتصاعدة عبر جولات الإعادة | Escalating Boss Rematch Banter | عند كتابة سطور دخول الزعماء بعد الموت المتكرر لتحويل الهزيمة إلى ثأر شخصي. |
-| 08 | التعليقات العابرة أثناء الحركة دون إيقاف اللعب | Non-Intrusive In-Action Barks with Cooldown Discipline | عند تصميم سطور القتال والاستكشاف الخاطفة وضبط قواعد التبريد ضد التكرار. |
-| 09 | الدعابة السوداء وتهكّم الصمود تحت وطأة الموت | Gallows Humor & Defiant Wit Under Pressure | حين تثقل القتامة نبرة اللعبة وتحتاج سخرية إنسانية حادة تنقذ الكاريزما. |
-| 10 | اللغة الطقسية المهيبة دون تضخيم بلاغي أجوف | Archaic Liturgical Register Without Purple Prose | عند كتابة عوالم الفانتازيا المظلمة والكنائس والممالك المنهارة بوقار غير مبتذل. |
-| 11 | تطوّر العلاقة عبر تحوّل الألقاب وطريقة المناداة | Relational Arcs Signaled by Shifts in Address | عند بناء تطور عاطفي طويل الأمد بين البطل ورفاقه أو خصومه دون خطابات مباشرة. |
-| 12 | المبارزة النفسية في حوارات المواجهة المغلقة | Adversarial & Confessional Closed-Room Dialogue | عند كتابة مشاهد التحقيق والعلاج النفسي أو المواجهة الكلامية بين شخصيتين. |
-| 13 | التنصّت على حوارات جانبية لا تخاطب البطل | Eavesdropped Ambient Cast Conversations | لإشعار اللاعب أن شخصيات المقر والعالم تملك حياة وعلاقات مستقلة عنه. |
-| 14 | شطب الحوار الشارح الذي يكرر ما تراه العين | Anti-Exposition Rule: Never Narrate the Obvious | في جولة التنقيح النهائية لقصّ كل سطر يصف ما يظهر أصلاً في الشاشة أو اللعب. |
-| 15 | إشراك البطل الصامت في الحوار عبر ردود الفعل الجسدية | Expressive Silent-Protagonist Dialogue Participation | حين يكون بطلك أبكم أو صامتاً وتريد أن يشعر اللاعب بحضوره وسط المحادثة. |
-| 16 | التواصل غير المتكافئ واللغة الغريبة كأداة دهشة | Asymmetric Comprehension & Alien Speech Framing | عند تصميم كائنات قديمة أو نصوص أثرية تمنح اللاعب لذة فك الشيفرة والغموض. |
-| 17 | خيارات الكذب والمراوغة والتحدّي في الردود | Deceptive, Defiant & Attitude-Driven Dialogue Choices | عند تصميم شجرة خيارات تعبّر عن مزاج البطل ومقاومته لا مجرد أسئلة معلوماتية. |
-| 18 | التباين الإيقاعي بين الحديث اليومي والضربة العاطفية | Tonal Contrast Between Mundane Banter and Emotional Gut-Punch | عند التحضير للحظة انكسار أو صدمة عاطفية لتصل بأقصى أثر دون افتعال ميلودرامي. |
-| 19 | كسر بصمة الذكاء الاصطناعي ومتلازمة الصوت الواحد | Anti-AI Slop: Breaking Uniform Cadence & Literal Emotion | عند تطهير المسودات من القوالب البلاغية المتماثلة واللغة الاصطناعية الميتة. |
-| 20 | توجيه الأداء الصوتي المرن للحوارات المعيارية المترابطة | Voice Direction Pipeline for Modular Reactive Lines | قبل جلسات التسجيل الصوتي لتفادي اللحام الصوتي النشاز في الجمل المركّبة. |
-| 21 | الجمل الأيقونية المستحقة ضد الشعارات المفتعلة | Earned Iconic Lines vs. Forced Catchphrases | عند كتابة سطر الذروة قبل زعيم مصيري أو لحظة كشف لتبقى عالقة في ذاكرة اللاعب. |
-| 22 | كلمات الوداع والاعتراف الأخير بعد سقوط الخصم | Dying Words & Post-Defeat Humanizing Reckonings | عند كتابة السطر الأخير للزعيم المهزوم لقلب مشاعر النصر إلى تأمل وتعاطف. |
-| 23 | صمود منطق الحوار أمام ترتيب الاستكشاف غير الخطي | Order-Agnostic Dialogue Continuity | في الميترويدفينيا المفتوحة والروقلايت لمنع تضارب الذكريات مهما تغيّر مسار اللاعب. |
-| 24 | الالتفات للتفاصيل الصغيرة في عتاد البطل ومظهره | Micro-Reactive Recognition of Player Gear & Keepsakes | لكتابة ردود فعل حميمة على التمائم والأسلحة والندوب التي يختارها اللاعب بنفسه. |
-| 25 | توطين العربية: معضلة الازدواج اللغوي وبناء الفصحى الحية | Arabic Localization: Overcoming Diglossia with Living MSA | عند تحديد النبرة العربية للعبة لتجنب جمود نشرات الأخبار وتشتّت اللهجات المحلية. |
-| 26 | توطين العربية: الإبداع التوطيني للسخرية والكنايات بدل الحرفية | Arabic Transcreation of Banter, Wit & Idioms | عند ترجمة النكات القاتمة والردود اللاذعة والأمثال الإنجليزية دون قتل روحها. |
-| 27 | توطين العربية: هندسة الجنس والمثنى وملفات السياق البرمجي | Arabic Gender, Dual Morphology & Context-Tagged Strings | عند بناء جدول السلاسل النصية والمتغيرات البرمجية لتفادي فضائح التأنيث والتذكير. |
-| 28 | توطين العربية: تمييز الطبقات الصوتية للشخصيات داخل العربية | Arabic Register Differentiation Across Character Archetypes | عند ضبط السجل اللغوي العربي لكل نموذج شخصية (الإله، القاتل، الحكيم، الطفل). |
-| 29 | توطين العربية: إيقاع القراءة واتجاه RTL داخل مربعات الأكشن | Arabic RTL Typography & Timed-Dialogue Box Economy | عند ضبط الخطوط العربية واتجاه RTL ومؤقتات المقاطعة داخل واجهة اللعب السريع. |
-| 30 | كتاب سياق الحوار كمرجع حي لحماية النبرة بين الفرق | Dialogue Context Bible Protecting Voice & Subtext | عند تأسيس قاعدة البيانات المشتركة بين الكتّاب والممثلين ومهندسي التوطين. |
-
----
-
-## 01. مصفوفة الحوار التفاعلي الواعي بتفاصيل الجولة (Context-Aware Reactive Dialogue Matrix)
-
-### 1. الجوهر البشري
-في ألعاب الأكشن روقلايت، يعود اللاعب إلى المقر بعد الموت وهو يحمل آثار المعركة على أعصابه: السلاح الذي خانه، الزعيم الذي سحقه بضربة أخيرة، أو الغرفة التي أفلت منها برمقٍ واحد. حين تلتفت إليه شخصية في المقر وتعلّق تحديداً على "تلك الضربة الأخيرة من الوحش الفلاني" بدل جملة ترحيب مكررة، يختفي الإحساس بأن اللعبة آلة صمّاء وتتحوّل إلى بيت يسكنه أناس يراقبونك بعيون حقيقية. هذه الملاحظة الدقيقة هي التي تحوّل الموت المتكرر من عقوبة روتينية إلى شغف لاكتشاف كيف ستعلّق الشخصيات على فوضى جولتك الأخيرة.
-
-### 2. التنفيذ العملي
-- **هرم الأولويات الخماسي (5-Tier Priority Queue):** رتّب الحوارات المتاحة عند كل عودة في سلّم صارم: (1) حدث قصصي مفصلي جديد، (2) رد فعل على سبب الموت الأخير أو زعيم بعينه، (3) تعليق على سلاح أو بناء غريب استُخدم للتو، (4) تطور علاقة شخصية، (5) جملة طوارئ عامة (`Fallback`) لا تظهر إلا بعد نفاد كل الطبقات العليا.
-- **ذاكرة الجولات القصيرة والطويلة:** خزّن لكل جولة آخر 8 متغيرات دقيقة (`last_killer_id`, `last_weapon_id`, `run_duration`, `hp_on_boss_entry`, `streak_losses_to_same_boss`, `first_time_biome`) لتوليد شروط مركّبة من متغيرين على الأقل.
-- **نسبة 3:1 بين الخاص والعام:** مقابل كل جملة عامة مخصصة للـ `Fallback`، اكتب 3 جمل مشروطة بأحداث لعب فعلية حتى لا يلمس اللاعب "قاع الصندوق" خلال أول 20 ساعة.
-- **عدم تكرار الشرط الواحد مرتين متتاليتين:** ضع علامة `consumed_once` على تعليقات الإنجازات الأولى، وعداد `cooldown_runs = 5` على التعليقات المتكررة لسبب الموت نفسه.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *بالعربية (ترجمة آلية ميتة):* «مرحباً بك مجدداً أيها المحارب! أنا آسف لأنك خسرت في جولتك الأخيرة. لا تستسلم وحاول مرة أخرى بقوة أكبر!»
-  - *بالإنجليزية:* `"Welcome back, warrior! I am sorry you died in your last run. Don't give up and try again with more strength!"`
-- **حيّ ✅ (ذائقة بشرية):**
-  - *بالعربية الحية (شخصية ساخرة بعد موتك بالسم في المصنع):* «رائحة الزئبق تسبقك بخطوتين... دعني أحزر: ظننت أن الرمح يمنحك مسافة كافية، أليس كذلك؟»
-  - *بالإنجليزية:* `"Smell of mercury walks in two steps ahead of you. Let me guess—thought the spear bought you enough reach?"`
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** أكثر من 22 ألف سطر منطوق تردّ على حالة علاقاتك وسبب موت *Zagreus* وما يحمله؛ إذا قتلك الكلب أو سقطت في الحمم في *Asphodel* يعلّق *Hypnos* بسخرية بريئة تشخصن وفاتك وتخفف غضب الخسارة. ويذكر خبر [Dive Into the Dialogue of Hades at GDC 2021](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021) أن هذا الحوار كله مؤدى صوتياً.
-- **Hades (تراكم التفاصيل العائلية):** يوضح *Greg Kasavin* في [ScreenHub — Supergiant's Unique Approach to Narrative](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/) أن سر تعلّق اللاعبين بالطاقم ليس حجم القصة الملحمية، بل إدراك الشخصيات لتفاصيل صغيرة متغيرة في أدائك تجعل العالم يردّ عليك كما يردّ صديق لاحظ كدمة جديدة على وجهك.
-
-### 5. تطبيقها في الإنتاج
-في *Godot 4* أو أي محرك مستقل، لا تكتب شجرة `if/else` متضخمة داخل سكربت كل شخصية؛ ابنِ `DialogueRule` كـ `Resource` (أو صف في جدول CSV/JSON يُستورد تلقائياً) يحمل `priority: int`, `conditions: Dictionary`, `once_only: bool`, `cooldown_runs: int`. يرفع `RunTelemetry` في نهاية كل جولة قاموس حقائق مسطّحاً (`RunFacts`) إلى `DialogueDirector`، الذي يفرز السطور المؤهلة لكل شخصية في المقر مرة واحدة أثناء شاشة التحميل، فلا يستهلك أداءً ولا يضخّم نطاق الإنتاج.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا طاردت المصفوفة كل تفصيل تافه (مثل التعليق على فتح صندوق عادي) فستُغرق اللاعب بمحادثات عشوائية تقطع تقدّم القصة الرئيسية وتضخّم تكلفة الكتابة والتسجيل الصوتي بلا عائد عاطفي. كما أن تأخير جملة تفاعلية مهمة 6 جولات بسبب تزاحم الأولويات يجعل تعليق الشخصية على موت قديم يبدو كأنها مصابة بفقدان ذاكرة متأخر.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا مات اللاعب ثلاث مرات متتالية بثلاث طرق مختلفة وعاد للحديث مع الشخصية نفسها في المقر، هل سيشعر في كل مرة أنها شاهدت ما حدث له للتو فعلاً؟
-> **شرط الرفض:** إذا كررت الشخصية جملة عامة تصلح لأي جولة وأي موت ("حظاً أوفر في المرة القادمة") مرتين خلال أول 5 جولات، فالمصفوفة ميتة وتحتاج إعادة بناء للشروط والأولويات.
-
----
-
-## 02. المقاطعة الزمنية كآلية أكشن وتوتر داخل الحوار (Real-Time Interrupt Dialogue Mechanics)
-
-### 1. الجوهر البشري
-اللاعب الذي خرج للتو من معركة ضارية بسرعة 60 إطاراً في الثانية يملك إيقاعاً عصبياً مشدوداً؛ فإذا ألقت اللعبة عليه فجأة مشهداً حوارياً طويلاً بلا تفاعل حقيقي سوى ضغط زر "التالي"، ينكسر التوتر ويبدأ بالإسراع الأعمى لتخطي النص. تحويل الحوار نفسه إلى ساحة قرار زمني حي — حيث يمكنك مقاطعة كاذب قبل أن يكمل جملته، أو كبح غضبك والانتظار لسماع زلّة لسان قد تنقذ حياتك — يُبقي القصة مشتعلة بنار الأكشن نفسها. عندها يصبح الصمت شجاعة، والمقاطعة ضربة سيف بالكلام.
-
-### 2. التنفيذ العملي
-- **نافذة المقاطعة الحمراء (The Red Interrupt Window):** أظهر خيار المقاطعة العدواني فوراً أثناء كتابة سطر المتحدث داخل شريط زمني يتقلص خلال 2.2 إلى 3.5 ثوانٍ، بينما لا تنفتح خيارات الرد الهادئ أو الاعتراف العميق إلا بعد انتهاء الشريط وسماع الجملة كاملة.
-- **مكافأة الصبر مقابل ثمن الاندفاع:** اجعل لكل خيار عاقبة حقيقية وملموسة؛ المقاطعة تمنحك سيطرة لحظية وتكشف نفاد صبر البطل أو تسرّع الاشتباك، بينما الانتظار قد يكشف معلومة مخفية، نقطة ضعف لزعيم، أو خطأً نفسياً يقع فيه الخصم.
-- **قطع الحرف في منتصف الكلمة (Mid-Syllable Cutoff):** عند ضغط المقاطعة، أوقف سطر المتحدث فوراً بشرطة قاطعة (`—`) مع صوت خافت لارتباك أو سحب نَفَس، وبدّل تعبير وجهه ليشعر اللاعب بوزن فظاظته.
-- **تقييد الاستخدام بالمشاهد المشحونة:** لا تضع مؤقت المقاطعة في دردشة مريحة مع حدّاد المقر؛ احصره في الاستجوابات، التهديدات، والمواجهات التي يغلي تحتها الصراع.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *بالعربية:* يفرغ الخصم من فقرتين كاملتين بلا أي تفاعل، ثم تظهر قائمة جامدة: `[1. سأقتلك] [2. أخبرني المزيد عن خطتك] [3. وداعاً]`.
-  - *بالإنجليزية:* Static 3-option menu after two full paragraphs: `[1. I will kill you] [2. Tell me more about your plan] [3. Goodbye]`.
-- **حيّ ✅ (ذائقة بشرية):**
-  - *بالعربية الحية:*
-    الخصم (والنص يتدفق): «اسمعني، لم أكن أعلم أن الطفلة كانت داخل المستودع حين أعطيت إشارة الحر—»
-    *(مؤقت أحمر مشتعل 2.5 ثانية: **[اقطعه: "كذبتَ في الجملة الأولى."]** — أو انتظر ليتمّ اعترافه باسم المحرّض الحقيقي).*
-  - *بالإنجليزية:*
-    Enemy (typing live): `"Listen, I didn't know the kid was inside the warehouse when I gave the burn or—"`
-    *(Burning red bar 2.5s: **[INTERRUPT: "You lied on the first word."]** — or wait to hear who actually ordered it).*
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Katana ZERO:** ابتكر *Justin Stander* شريطاً زمنياً أسفل المشهد يمتلئ بالأحمر أولاً، ويتيح لـ *Zero* قطع كلام طبيبه النفسي أو ضحاياه في لحظتها؛ يشرح التقرير في [How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes) كيف حوّل هذا القرار البسيط مشاهد الكلام إلى امتداد عضلي للتوتر القتالي وكشف اضطراب البطل دون أن يشعر اللاعب بلحظة سلبية.
-- **Katana ZERO (بنية التموضع الأخلاقي):** يحلل مقال [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e) كيف تجعل سرعة المقاطعة اللاعب شريكاً في عدوانية *Zero*؛ إذ كثيراً ما يندفع اللاعب لقطع كلام ضحية خائفة بدافع إيقاع الأكشن، ثم يكتشف متأخراً أنه قطع معلومة إنسانية كانت ستغيّر رؤيته للمجزرة.
+# Action roguelite with story: dialogue
+
+30 entries. Read the index, then only the entries you need.
+
+| # | Entry | Use when |
+| ---: | :--- | :--- |
+| 01 | [Make hub characters react to the last run](#01-make-hub-characters-react-to-the-last-run) | You are building the dialogue system for a hub, or for characters who return after every death and run. |
+| 02 | [Let players interrupt a speaker in real time](#02-let-players-interrupt-a-speaker-in-real-time) | You worry that story scenes will become passive breaks that cut the player off from the fight. |
+| 03 | [Cut lines down to combat tempo](#03-cut-lines-down-to-combat-tempo) | You are reviewing the length of text boxes between combat rooms or just before a boss door. |
+| 04 | [Test every voice with the names removed](#04-test-every-voice-with-the-names-removed) | You suspect that all your characters talk with one writer's mind and tone. |
+| 05 | [Write around the feeling](#05-write-around-the-feeling) | You are writing anger, guilt, or betrayal and want to avoid characters announcing their emotions. |
+| 06 | [Perform the line with pauses, speed, and shake](#06-perform-the-line-with-pauses-speed-and-shake) | Your game is silent or uses synthetic voices, and the text itself has to carry the tension. |
+| 07 | [Escalate boss banter with every rematch](#07-escalate-boss-banter-with-every-rematch) | You are writing boss entrance lines for players who will die to that boss many times. |
+| 08 | [Put combat barks on strict cooldowns](#08-put-combat-barks-on-strict-cooldowns) | You are writing quick combat and exploration lines and setting the rules that stop them repeating. |
+| 09 | [Use gallows humor as a pressure valve](#09-use-gallows-humor-as-a-pressure-valve) | The game's tone has become so grim that the hero is losing their charm. |
+| 10 | [Build solemn speech from concrete nouns](#10-build-solemn-speech-from-concrete-nouns) | You are writing dark fantasy, churches, or fallen kingdoms and want gravity without cliché. |
+| 11 | [Change how they address the hero](#11-change-how-they-address-the-hero) | You are building a long emotional arc between the hero and allies or rivals without direct speeches. |
+| 12 | [Write closed-room scenes as duels](#12-write-closed-room-scenes-as-duels) | You are writing an interrogation, a therapy session, or a verbal confrontation between two characters. |
+| 13 | [Let the hub cast talk without the hero](#13-let-the-hub-cast-talk-without-the-hero) | You want hub and world characters to have lives and relationships that do not depend on the player. |
+| 14 | [Cut lines that describe what players see](#14-cut-lines-that-describe-what-players-see) | You are doing the final edit and cutting lines that repeat what the screen or the play already shows. |
+| 15 | [Give the silent hero a body in conversation](#15-give-the-silent-hero-a-body-in-conversation) | Your hero is mute or silent and you want the player to feel their presence in a conversation. |
+| 16 | [Let ancient speech be only partly understood](#16-let-ancient-speech-be-only-partly-understood) | You are designing ancient beings or relic texts that the player should enjoy deciphering. |
+| 17 | [Write choices as attitudes](#17-write-choices-as-attitudes) | You are designing a choice tree that should express the hero's mood and resistance. |
+| 18 | [Hide the painful line inside small talk](#18-hide-the-painful-line-inside-small-talk) | You are preparing an emotional break or shock and want it to land without melodrama. |
+| 19 | [Strip machine-written patterns from your drafts](#19-strip-machine-written-patterns-from-your-drafts) | You are cleaning drafts of matching rhetorical templates and lifeless synthetic language. |
+| 20 | [Record whole lines and direct every actor](#20-record-whole-lines-and-direct-every-actor) | You are preparing voice sessions and want to avoid audible seams in assembled sentences. |
+| 21 | [Earn the line players will quote](#21-earn-the-line-players-will-quote) | You are writing the climax line before a fateful boss or a reveal, and want players to remember it. |
+| 22 | [Let a dying boss drop the mask](#22-let-a-dying-boss-drop-the-mask) | You are writing a defeated boss's last line and want victory to turn into reflection. |
+| 23 | [Make dialogue survive any exploration order](#23-make-dialogue-survive-any-exploration-order) | Your metroidvania or roguelite is open enough that players can reach bosses and areas in any order. |
+| 24 | [Have characters notice what the hero wears](#24-have-characters-notice-what-the-hero-wears) | You are writing reactions to charms, weapons, and scars that the player chose or earned. |
+| 25 | [Localize into living Standard Arabic](#25-localize-into-living-standard-arabic) | You are choosing the Arabic tone of your game, between stiff news-anchor language and narrow local dialects. |
+| 26 | [Recreate jokes and idioms for Arabic players](#26-recreate-jokes-and-idioms-for-arabic-players) | You are localizing dark jokes, biting replies, and English idioms into Arabic. |
+| 27 | [Tag gender and number for Arabic strings](#27-tag-gender-and-number-for-arabic-strings) | You are building the string table and variables, before anything goes to an Arabic translator. |
+| 28 | [Give each archetype its own Arabic register](#28-give-each-archetype-its-own-arabic-register) | You are setting the Arabic voice of each character type: the god, the killer, the sage, the child. |
+| 29 | [Rebuild the dialogue box for Arabic reading](#29-rebuild-the-dialogue-box-for-arabic-reading) | You are setting Arabic fonts, right-to-left layout, and interrupt timers in a fast game's interface. |
+| 30 | [Keep one context bible for all dialogue](#30-keep-one-context-bible-for-all-dialogue) | You are setting up the shared database for writers, actors, and localizers. |
+
+## 01. Make hub characters react to the last run
+
+**Use when:** you are building the dialogue system for a hub, or for characters who return after every death and run.
+
+### 1. Human core
+A player walks back into the hub still annoyed by the weapon that failed them or the boss that landed the last hit. When someone there mentions that exact hit, the hub becomes a place where people were watching, and the player wants to hear what they will say about the next disaster.
+
+### 2. In practice
+- **Five-tier priority queue:** on each return, rank the available lines strictly: (1) a new major story event, (2) a reaction to the last cause of death or a specific boss, (3) a comment on the weapon or odd build just used, (4) a step in a personal relationship, (5) a generic `Fallback`, only when every tier above is empty.
+- **Run memory:** store up to 8 precise variables per run, starting with `last_killer_id`, `last_weapon_id`, `run_duration`, `hp_on_boss_entry`, `streak_losses_to_same_boss`, and `first_time_biome`. Build conditions from at least two of them.
+- **3:1 specific to generic:** for every `Fallback` line, write 3 lines conditioned on real play events, so nobody runs out in the first 20 hours.
+- **No condition twice in a row:** mark first-time comments `consumed_once`, and put `cooldown_runs = 5` on repeatable comments about the same cause of death.
+
+### 3. Dead vs alive
+The player just died to poison in the factory, holding a spear.
+- **Dead:** "Welcome back, warrior! I'm sorry you fell on your last run. Don't give up. Try again with more strength!"
+- **Alive:** "I could smell the mercury before you got to the door. Let me guess. You thought the spear gave you enough reach."
+
+### 4. In real games
+- *Hades* has more than 22,000 spoken lines that respond to your relationships, how Zagreus died, and what he carries. If the dog kills you or you fall in the lava in Asphodel, Hypnos jokes innocently about that death, which takes the edge off. [Dive Into the Dialogue of Hades at GDC 2021](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021) notes that all of this dialogue is voiced.
+- Greg Kasavin explains in [ScreenHub — Supergiant's Unique Approach to Narrative](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/) that players attach to the cast because characters notice small, changing details of their play, more than because of the epic plot.
+
+### 5. In production
+In Godot 4 or elsewhere, replace the `if/else` tree in each character script with a `DialogueRule` `Resource` (or a row in an auto-imported CSV/JSON table) with `priority: int`, `conditions: Dictionary`, `once_only: bool`, and `cooldown_runs: int`. When a run ends, `RunTelemetry` sends a flat dictionary of facts (`RunFacts`) to `DialogueDirector`, which sorts the eligible lines for each hub character once, during the loading screen.
+
+### 6. Limits
+Reacting to trivia, such as opening an ordinary chest, buries the story in chatter and inflates writing and voice costs. If a crowded queue delays a comment by 6 runs, the character seems to have just remembered an old death.
+
+### 7. Taste test
+> **Ask:** If the player dies three times in a row, three different ways, will the same character seem to have seen each one?
+>
+> **Reject if:** a character uses a generic line that fits any run and any death ("Better luck next time") twice within the first 5 runs. Rebuild the conditions and priorities.
+
+## 02. Let players interrupt a speaker in real time
+
+**Use when:** you worry that story scenes will become passive breaks that cut the player off from the fight.
+
+### 1. Human core
+Someone who has just left a fight at 60 frames per second is still wound up, and will mash through a long scene with only a "Next" button. Let them cut off a liar mid-sentence, or hear a slip of the tongue only if they hold their temper, and the scene keeps the fight's tension.
+
+### 2. In practice
+- **Red interrupt window:** show the aggressive option while the line is still typing, on a bar that shrinks over 2.2 to 3.5 seconds. Calm or revealing replies open only after the full line has been heard.
+- **Both choices cost something:** interrupting gives momentary control, exposes the hero's impatience, or starts the fight sooner. Waiting may reveal hidden information, a boss's weak point, or the opponent's mistake.
+- **Mid-syllable cutoff:** on interrupt, stop the line dead with a dash mid-word, play a faint stumble or caught breath, and change the speaker's expression, so the rudeness registers.
+- **Charged scenes only:** use the timer for interrogations, threats, and confrontations, never for friendly chat with the hub blacksmith.
+
+### 3. Dead vs alive
+- **Dead:** the enemy delivers two full paragraphs with no input, then a static menu appears: "1. I will kill you. 2. Tell me more about your plan. 3. Goodbye."
+- **Alive:** the line types out: "Listen, I didn't know the kid was in the warehouse when I gave the burn ord-" A red bar burns down for 2.5 seconds beside **[INTERRUPT: "You lied on the first word."]** If the player waits, he finishes and names who really gave the order.
+
+### 4. In real games
+- In *Katana ZERO*, Justin Stander put a timed bar under the scene that fills with red first and lets Zero cut off his psychiatrist or his victims. [How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes) explains how this carries combat tension into talking scenes and exposes the hero's disturbed state.
+- [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e) analyzes how fast interruption makes the player complicit in Zero's aggression: they often cut off a frightened victim out of action rhythm, then learn too late that they silenced a detail that would have changed how they saw the massacre.
+
+### 5. In production
+Add a separate `interrupt_timer` to `DialogueBox` that runs alongside the text reveal in `RichTextLabel` (`visible_characters`). Give each line two optional fields: `interrupt_choice_id` and `interrupt_window_sec`. In Arabic (RTL), drain the bar toward the right or the center. Ignore presses for the first 0.45 seconds (`input_grace_sec`), so the player reads two clear words and a late press from the previous room does not cut the line.
+
+### 6. Limits
+If an average reader, in Arabic or any language, cannot finish the option before the bar ends, the system is a lottery that players disable or resent. If every line can be interrupted, quiet emotional ones included, the mechanic loses its threat and tires people.
+
+### 7. Taste test
+> **Ask:** In playtests, did the player feel torn between shutting the speaker up now and hearing the rest?
+>
+> **Reject if:** the player can always interrupt everyone without losing information or an emotional note, or is made to wait although both options lead to the same canned reply. Redesign the consequences.
 
-### 5. تطبيقها في الإنتاج
-أضف في `DialogueBox` مؤقتاً منفصلاً (`interrupt_timer`) يعمل بالتوازي مع تدفّق الحروف في `RichTextLabel` (`visible_characters`)، واجعل لكل سطر في ملف الحوار حقلين اختياريين: `interrupt_choice_id` و`interrupt_window_sec`. في الواجهة العربية (RTL)، تأكّد أن شريط التقلص ينسحب بسلاسة نحو اليمين أو المركز وألا يضغط اللاعب المقاطعة قبل أن يقرأ كلمتين واضحتين؛ امنح القارئ 0.45 ثانية حماية (`input_grace_sec`) حتى لا يقطع الجملة بالخطأ من ضغطة زر متأخرة من الغرفة السابقة.
+## 03. Cut lines down to combat tempo
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كان المؤقت قصيراً جداً بحيث لا يلحق القارئ العادي (أو القارئ باللغة العربية) قراءة خيار المقاطعة نفسه، يتحول النظام من توتر درامي إلى يانصيب مستفز يدفع اللاعب لتعطيله أو كره المشاهد. وإذا أصبحت كل جملة في اللعبة قابلة للمقاطعة حتى لحظات الهدوء العاطفي، فقدت الآلية رهبتها وأرهقت أعصاب اللاعب.
+**Use when:** you are reviewing the length of text boxes between combat rooms or just before a boss door.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل شعر اللاعب أثناء اختبار اللعب بـ "وخزة قرار" حقيقية بين رغبته في إسكات المتحدث فوراً وفضوله لمعرفة بقية الجملة؟
-> **شرط الرفض:** إذا استطاع اللاعب مقاطعة الجميع دائماً دون أن يخسر معلومة أو نغمة عاطفية، أو إذا أُجبر على الانتظار لأن الخيارين يؤديان لنفس الرد الآلي، فالآلية زينة ميتة ويجب إعادة تصميم عواقبها.
+### 1. Human core
+In a fast action game the eye picks up text the way it picks up a sword glint. More than three lines in a combat room or at a boss gate feels like a handbrake at full sprint. A two-second line that carries tone, history, and threat can last the player through two minutes of fighting.
 
----
+### 2. In practice
+- **Two-line ceiling:** in active play areas, no bubble exceeds 18 to 22 English words per screen (12 to 16 in Arabic, about 14 as a target). If the meaning needs more, split it into a quick exchange.
+- **Enter late, leave early:** delete greetings ("Hello, how are you today?") and sign-offs ("Well, see you later, my friend"). Start inside the tension and end on an open note that sends the player moving.
+- **Double load:** every line reveals character and moves the stakes of the scene. Strike any line that does only one job, whether dry information or decoration.
+- **Stopwatch pass:** read every box aloud and aim for 3 seconds. If a line right before a fight takes more than 3.5, cut 30% of its words. This is stricter than the word ceiling, and before a fight it wins.
 
-## 03. ضغط الجملة الحوارية لتناسب نبض الأكشن الخاطف (Combat-Cadence Dialogue Compression)
+### 3. Dead vs alive
+At the boss door, a prisoner speaks.
+- **Dead:** "Welcome, stranger, to the ancient Temple of Ash. It has been a long time since anyone dared enter, and I must warn you that the guardian behind this door is very strong and will show you no mercy."
+- **Alive:** "Hear the chains? He hasn't eaten since the king fell."
 
-### 1. الجوهر البشري
-في ألعاب الاستكشاف والأكشن السريع، عين اللاعب تلتقط المعنى باللمح كما تلتقط لمعان سيف عدو قبل الضربة؛ أي فقرة تزيد عن ثلاثة أسطر داخل غرفة قتال أو عند بوابة زعيم تشعره بأنك سحبت مكابح اليد وهو يركض بأقصى سرعته. الكاتب المحترف لا يكتب أقل لأنه يبخل بالقصة، بل لأنه يقطّر المعنى حتى يصبح السطر الواحد محمّلاً بالنبرة والماضي والتهديد معاً. حين تنتهي الجملة في ثانيتين وتترك أثراً يستمر دقيقتين داخل المعركة، تكون قد احترمت نبض التصنيف.
+### 4. In real games
+- In *Hades*, talk during a run is a short exchange when you pick up a boon. The god appears, shows a flash of personality or family jealousy in seconds, and the fight resumes before your hands cool. [Hades' Fast-Paced Storytelling — Game Developer](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling) observes that the first boon teaches the player from the start that talking to the gods pays.
+- The rules on brevity in [8 Key Principles of Writing Effective Game Dialogue](https://www.gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue) match the text boxes in *Celeste* and *Hollow Knight*, where Theo and Quirrel deliver their warmest moments in a handful of words.
 
-### 2. التنفيذ العملي
-- **قاعدة الـ 14 كلمة / سطرين كحد أقصى للقطة (The Two-Line Ceiling):** لا تسمح لأي فقاعة حوارية في مناطق اللعب النشط بتجاوز 12–16 كلمة عربية (أو 18–22 كلمة إنجليزية) في الشاشة الواحدة؛ إذا طال المعنى، اقسمه إلى تبادل قصير سريع الإيقاع لا كتلة متراصة.
-- **الدخول متأخراً والخروج مبكراً (Enter Late, Leave Early):** احذف التحيات ("مرحباً، كيف حالك اليوم؟") والختاميات ("حسناً، أراك لاحقاً يا صديقي") تماماً؛ ابدأ السطر من قلب التوتر وأنهِه على نبرة معلّقة تدفع اللاعب للحركة.
-- **قانون الفعل الواحد والحمولة المزدوجة:** يجب أن يؤدي كل سطر حواري وظيفتين في آنٍ واحد: يكشف طبع الشخصية ويحرّك رهانات المشهد؛ أي سطر يؤدي وظيفة واحدة فقط (معلومة جافة أو تجميل أدبي) يُشطب فوراً.
-- **مراجعة "القراءة بصوت عالٍ في 3 ثوانٍ":** اقرأ كل مربع نص بصوت عالٍ بساعة إيقاف؛ إذا احتاج أكثر من 3.5 ثوانٍ في مشهد يسبق قتالاً مباشراً، فاقطع منه 30% من الكلمات.
+### 5. In production
+Set a hard limit in your dialogue table linter (`lint_dialogue.py`): `MAX_CHARS_COMBAT_BOX = 95` characters for Arabic and `110` for English. Have it warn about any text past two lines at 1080p in the real dialogue box. Tag every scene with a `pacing_zone`: `hub_relaxed`, `pre_boss_tight`, or `mid_run_flash`. The hub allows 4 to 6 quick exchanges. `pre_boss_tight` allows 2 at most.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop):**
-  - *بالعربية (إطالة وتكرار حشوي):* «أهلاً بك أيها الغريب في معبد الرماد القديم. لقد مرّ وقت طويل منذ أن تجرأ أحد على الدخول إلى هنا، وأريد أن أحذرك من أن الحارس الذي ينتظرك خلف هذا الباب قوي جداً ولن يرحمك أبداً.»
-  - *بالإنجليزية:* `"Welcome, stranger, to the ancient Temple of Ash. It has been a long time since anyone dared enter here, and I want to warn you that the guardian behind this door is very strong and will show you no mercy."`
-- **حيّ ✅ (ذائقة بشرية):**
-  - *بالعربية الحية (ضربة واحدة خاطفة):* «تسمع صرير السلاسل خلف الباب؟ ذلك هو الحارس... وهو جائع منذ سقط الملك.»
-  - *بالإنجليزية:* `"Hear the chains scraping behind that gate? He hasn't eaten since the king fell."`
+### 6. Limits
+Compress too far and people sound like military telegrams, or like riddles with no answer. After a great boss, in a camp or a quiet hub, let the dialogue breathe. The change of rhythm makes the warmth noticeable.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** حوارات الجولة تبادلات قصيرة عند التقاط هدايا الآلهة (*Boons*)؛ يظهر الإله، يرمي لمحة من شخصيته أو غيرته العائلية في ثوانٍ، ثم تعود المعركة دون أن يبرد إيقاع يد اللاعب. ويلاحظ [Hades' Fast-Paced Storytelling — Game Developer](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling) أن هذه البركة الأولى تعلّم اللاعب من البداية أن الحديث مع الآلهة ينفعه.
-- **Hollow Knight & Celeste:** تتقاطع قواعد الإيجاز في [8 Key Principles of Writing Effective Game Dialogue](https://www.gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue) مع تصميم مربعات النص في *Celeste* و*Hollow Knight*؛ حيث يقدّم *Quirrel* أو *Theo* أعمق لحظات الدفء الإنساني في جمل مقطّرة لا تتعدى بضع كلمات، فتبدو كل كلمة ثمينة مثل قطرة ماء في متاهة.
+### 7. Taste test
+> **Ask:** Mid-run, can a player read the whole box in one glance without lifting a finger off movement or wanting to mash skip?
+>
+> **Reject if:** more than 20% of dialogue boxes outside the hub run past 3 consecutive lines, or the opening line contains an empty formal greeting. Cut it now.
 
-### 5. تطبيقها في الإنتاج
-ضع حداً برمجياً قاسياً (`MAX_CHARS_COMBAT_BOX = 95` حرفاً للعربية، و`110` للإنجليزية) في أداة فحص جدول الحوارات (`lint_dialogue.py`)، واجعل الأداة تُصدر تحذيراً فورياً لكل سطر يتجاوز سطرين على دقة 1080p في صندوق الحوار الفعلي. أضف وسم `pacing_zone` لكل مشهد (`hub_relaxed`، `pre_boss_tight`، `mid_run_flash`) بحيث يُسمح في المقر بـ 4–6 تبادلات سريعة، بينما يُفرض في `pre_boss_tight` سقف 2 تبادل كحد أقصى.
+## 04. Test every voice with the names removed
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الضغط المفرط الذي يحذف حرارة النفس البشري يحوّل الحوار إلى برقيات عسكرية باردة أو ألغاز غامضة بلا معنى. في اللحظات النادرة التي يربح فيها اللاعب استراحة عاطفية حقيقية بعد زعيم عظيم (كمشهد المخيم أو المقر الهادئ)، يحق للحوار أن يتنفس قليلاً ليكسر الإيقاع ويجعل الدفء ملموساً.
+**Use when:** you suspect that all your characters talk with one writer's mind and tone.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يستطيع لاعب في منتصف جولة أكشن حماسية قراءة مربع النص كاملاً بنظرة واحدة دون أن يرفع إصبعه عن زر الحركة أو يشعر برغبة في النقر السريع للتخطي؟
-> **شرط الرفض:** إذا تجاوزت 20% من مربعات الحوار خارج المقر 3 أسطر متلاصقة، أو إذا احتوت الجملة الافتتاحية على تحية بروتوكولية فارغة، فالنص مترهّل ويحتاج مقصاً تحريرياً فورياً.
+### 1. Human core
+If five characters share the same sentence length, politeness, and rhythm, the player hears one author in five hats. A fighter who measures everything by the weight of a weapon, or an old woman who dodges questions with a sarcastic proverb, can be heard even in a game with no voice acting.
 
----
+### 2. In practice
+- **Voice DNA card:** before writing a line, fix four limits for each main character: (1) average sentence length (clipped, 4 to 6 words, or flowing, 12+), (2) source of metaphors (smithing, ritual, trade, anatomy, the street), (3) handling of questions (dodge, answer with a question, interrupt), (4) one quiet grammatical habit (opening with a correction, dropping the subject).
+- **Blackout test:** paste 3 lines from each of 5 characters into one document, strip names and portraits, and shuffle. If a colleague who did not write it cannot place 80% of the lines right away, the voices have failed.
+- **Contrast inside the scene:** never pair two characters with the same verbal rhythm. Give a dry, terse hero a theatrical chatterbox, or someone cautious who talks in circles.
+- **Forbidden words:** list 5 words each character would never say because of upbringing and class: no "strategically speaking" from a wounded fighter, no modern jokes from a strict monk.
 
-## 04. اختبار البصمة الصوتية الفريدة بعد حذف أسماء المتحدثين (Speakerless Character Voice Distinctiveness Test)
+### 3. Dead vs alive
+Three characters warn about the corridor ahead.
+- **Dead:** Commander: "We must be very careful, the path ahead is full of danger." / Thief: "You're right, there's danger all around us." / Scholar: "Yes, caution is needed. The coming threats are very serious."
+- **Alive:** Commander: "Shield first. A neck that goes round that corner stays there." / Thief: "You smell the traps, or is your nose still blocked from the last room?" / Scholar: "Three gears, one turn every four seconds. If you are fond of your fingers, wait for the second click."
 
-### 1. الجوهر البشري
-الشخصيات الخالدة في ألعاب الأكشن الاستكشافية لا تُعرف من صورها المرسومة فقط، بل من الطريقة التي تقطع بها الجملة وتختار بها استعارتها: مقاتلٌ يحسب كل شيء بوزن السلاح، عجوزٌ يتهرب من الجواب بمثلٍ ساخر، أو طفلٌ شجاع يخلط الرهبة بفضول ساذج. عندما تتكلم خمس شخصيات بنفس طول الجملة وبنفس الفصحى المهذبة وبنفس الإيقاع المتزن، يستنتج عقل اللاعب لا شعورياً أنه لا يتحدث مع بشر بل مع "المؤلف يرتدي خمس قبعات". البصمة الصوتية هي ما يجعل سطراً واحداً يُسمَع بنبرة صاحبه داخل رأس اللاعب حتى في لعبة بلا تمثيل صوتي.
+### 4. In real games
+- In *Hades*, Dionysus (unhurried, overfriendly, full of "man") cannot be confused with curt, dry Thanatos or stiff, grand Hades, which fits the principle of distinct voices in [(301) Game Writing — GDC Vault](<https://gdcvault.com/play/1015167/(301)-Game-Writing>). In *Nine Sols*, Yi's cold sentences carry guilt and scientific calculation, while Shuanshuan's innocent open questions crack his hardness.
+- [8 Key Principles of Writing Effective Game Dialogue](https://www.gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue) shows the effect of a distinct vocabulary. In *Hollow Knight*, two words from arrogant Zote separate him from sharp, composed Hornet or humming Cornifer.
 
-### 2. التنفيذ العملي
-- **بطاقة الحمض النووي اللغوي (Voice DNA Card):** قبل كتابة سطر واحد، حدّد لكل شخصية رئيسية أربعة قيود ملموسة: (1) متوسط طول الجملة (مقطّعة 4–6 كلمات / متدفقة 12+ كلمة)، (2) الحقل الدلالي لمجازاتها (حدادة، طقوس، تجارة، تشريح، شوارع)، (3) علاقتها بالأسئلة (تراوغ، تجيب بسؤال، تقاطع)، (4) لازمة نحوية خفية غير مبتذلة (مثل البدء بالاستدراك أو إسقاط الفاعل).
-- **اختبار التعمية القاسي (The Blackout Script Test):** انسخ 3 أسطر لكل شخصية من 5 شخصيات في مستند واحد، احذف الأسماء والصور، واخلط الترتيب؛ أعطِ الورقة لزميل لم يكتبها، فإن لم ينسب 80% من السطور لأصحابها فوراً فالبصمات متشابهة وفاشلة.
-- **التباين الثلاثي في المشهد الواحد:** لا تضع شخصيتين بنفس الإيقاع اللفظي في مشهد واحد؛ إذا كان البطل مقتضباً وجافاً، اجعل رفيقه أو خصمه ثرثاراً مسرحياً أو حذراً كثير الالتفاف.
-- **مراجعة المفردات المحظورة:** ضع قائمة من 5 كلمات يُمنع على كل شخصية نطقها أبداً لأنها تناقض تربيتها وطبقتها (فالمحارب الجريح لا يقول "من الناحية الاستراتيجية"، والراهب المتزمت لا يطلق نكاتاً معاصرة).
+### 5. In production
+Give each character half a page at most in `character_voice_sheet.md`: one anchor line, 6 favorite words, 5 forbidden words. Run the blackout test first on every new scene, especially with several writers or a translator. Require localizers to keep the contrast in rhythm instead of melting everyone into one translation style.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — ثلاث شخصيات بصوت واحد ميت):**
-  - *القائد:* «علينا أن نتوخى الحذر الشديد لأن الطريق أمامنا محفوف بالمخاطر.»
-  - *اللص:* «أنت محق، يجب أن ننتبه جيداً لأن المخاطر تحيط بنا في هذا المكان.»
-  - *العالمة:* «نعم، الحذر واجب هنا لأن التهديدات القادمة ستكون خطيرة للغاية.»
-  - *بالإنجليزية:* All three saying variations of `"We must be very careful because the path ahead is full of danger."`
-- **حيّ ✅ (ذائقة بشرية — نفس التحذير بثلاث بصمات لا تُخطئها الأذن):**
-  - *القائد (جاف، عسكري):* «الدرع أولاً. من يمدّ عنقه خلف المنعطف لا يعود به.»
-  - *اللص (ساخر، خفيف):* «شممتَ رائحة الفخاخ أم أن أنفك ما زال مسدوداً من الغرفة الماضية؟»
-  - *العالمة (باردة، قياسية):* «ثلاثة مسنّنات تتحرك كل أربع ثوانٍ... إن كنتَ تفضّل الاحتفاظ بأصابعك، انتظر الصوت الثاني.»
-  - *بالإنجليزية:* Commander: `"Shield up. Stick your neck past that corner and it stays there."` / Thief: `"Smell the tripwires, or is your nose still plugged from last room?"` / Scholar: `"Three gears cycle every four seconds. Keep your fingers—step on the second click."`
+### 6. Limits
+A character who ends every sentence with the same tic, or speaks incomprehensibly to be different, becomes a running joke with no credibility when tragedy arrives. Build the voice from how they think.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades & Nine Sols:** في *Hades* يستحيل خلط سطر لـ *Dionysus* المتمهل المليء بـ "man" والودّ المفرط مع جفاف *Thanatos* القاطع أو فخامة *Hades* المتصلّبة، وهو ما يرسّخ مبدأ تمييز الأصوات في محاضرة [(301) Game Writing — GDC Vault](<https://gdcvault.com/play/1015167/(301)-Game-Writing>). بالمثل في *Nine Sols*، ينطق *Yi* بجمل باردة مقطّرة مشحونة بالذنب والحساب العلمي، بينما يندفع *Shuanshuan* بأسئلة بريئة مفتوحة تنكسر أمامها صلابة البطل.
-- **Hollow Knight:** يظهر أثر المعجم المتفرّد في [8 Key Principles of Writing Effective Game Dialogue](https://www.gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue)؛ إذ تكفي كلمتان من *Zote* المتغطرس لتمييزه عن رزانة *Hornet* الحادة أو حماسة *Cornifer* الدندنية دون الحاجة للنظر إلى اسم المتحدث.
+### 7. Taste test
+> **Ask:** With names and portraits removed from a scene of three characters, can you identify each speaker from sentence rhythm and vocabulary alone?
+>
+> **Reject if:** you can swap two characters' lines without hearing something wrong at once. Rewrite the scene starting from who those two people are.
 
-### 5. تطبيقها في الإنتاج
-أدرج في مستند تصميم الشخصيات (`character_voice_sheet.md`) جدولاً قصيراً لا يتجاوز نصف صفحة لكل شخصية يضم: جملة مرجعية واحدة (Anchor Line)، معجم 6 كلمات مفضلة، و5 كلمات محظورة. عند مراجعة أي مشهد جديد (خصوصاً عند العمل مع أكثر من كاتب أو مترجم عربي)، مرّر النص على **اختبار التعمية** أولاً، وألزم الموطّن العربي بالحفاظ على نفس التباين الإيقاعي بين الشخصيات بدلاً من صهرها جميعاً في أسلوب ترجمة واحد.
+## 05. Write around the feeling
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-السقوط في الكاريكاتير المبالغ فيه — كأن تنهي شخصية كل جملة بنفس اللازمة المصطنعة أو تتحدث بلغة غريبة غير مفهومة لمجرد "الاختلاف" — يحوّل الشخصية الحية إلى نكتة مكررة تفقد مصداقيتها في اللحظات المأساوية. الصوت الأصيل ينبع من طريقة تفكير الشخصية لا من حيلة لفظية سطحية.
+**Use when:** you are writing anger, guilt, or betrayal and want to avoid characters announcing their emotions.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا حذفت أسماء المتحدثين وصورهم من مشهد يجمع ثلاث شخصيات وقرأته من جديد، هل تستطيع تمييز كل متحدث من إيقاع جملته ومفرداته وحدها؟
-> **شرط الرفض:** إذا أمكنك تبديل سطور شخصيتين مع بعضهما دون أن تشعر بنشاز فوري، فالشخصيتان بلا بصمة صوتية ويجب إعادة كتابة المشهد من جذور شخصيتيهما.
+### 1. Human core
+People who are afraid, betrayed, or guilty rarely describe it with a therapist's precision. They change the subject, pick at a trivial detail, get rude, or turn very polite while planning harm. When the line says one thing and the wound is somewhere else, the player finds the wound alone and believes it.
 
----
+### 2. In practice
+- **Two-pass draft:** first write what the character means ("You betrayed me and I'm afraid you'll die"). Delete all of it, then rewrite through a substitute action or physical subject: the broken weapon, the undressed wound, the dinner that went cold.
+- **No named emotions:** ban direct statements such as "I'm so sad," "You make me feel guilty," `"I feel betrayed"`, and `"I am angry right now"`. The one rare exception is a character lying to themselves.
+- **Body against words:** pair the line with a small movement or object that contradicts it: "Leave, I don't care," from someone tightening a bowstring until it nearly snaps.
+- **Oblique answer:** answer a wounding question ("Did you know she would fall?") without a yes or no, in words that expose more than a confession: "The gate closed on schedule. That was my job."
 
-## 05. النص التحتي والفجوة الحية بين الكلمة والحقيقة (Subtext & Emotional Friction Under Surface Words)
+### 3. Dead vs alive
+A sister meets the climber who let her brother fall and came home wearing his ring.
+- **Dead:** "I feel so angry and betrayed right now because you left my brother to die there! I will never forgive you!"
+- **Alive:** "Still wearing his ring. No, keep it. A hand that let go of his rope shouldn't have to be empty."
 
-### 1. الجوهر البشري
-البشر في لحظات الخوف أو الخيانة أو الذنب نادراً ما يلقون خطاباً يشرح مشاعرهم بدقة طبيب نفسي؛ بل يغيّرون الموضوع، يعلّقون على تفصيل تافه، يهاجمون بفظاظة ليخفوا وجعاً، أو يبالغون في التهذيب وهم يضمرون الخنجر. هذه المسافة المشحونة بين ما يُقال على السطح وما يغلي في الأعماق هي الـ **Subtext**؛ وهي التي تجعل اللاعب يشعر بذكاء اللعبة وصدق شخصياتها لأنه هو من "يكتشف" الجرح الحقيقي بعاطفته لا بإملاء الكاتب. كلما صرّحت الشخصية بشعورها حرفياً، ماتت اللحظة وتبخّر أثرها.
+### 4. In real games
+- On the surface, Zero's sessions with his psychiatrist in *Katana ZERO* are about reports, doses, and the plan. Underneath are distrust and buried guilt. [How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes) explains that interrupts keep you thinking about what cutting someone off might cause, so a session plays like a duel of nerves.
+- [8 Key Principles of Writing Effective Game Dialogue](https://www.gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue) asks for implied meaning beneath the literal line. In *Celeste*, Madeline hides her fear of failure behind her stubborn claim that she is simply climbing a mountain. In *Nine Sols*, Yi hides late tenderness for his sister and the child behind dry science, and his actions give him away.
 
-### 2. التنفيذ العملي
-- **قانون الطبقات المزدوجة في المسودة:** اكتب مسودة المشهد الأولى بما تعنيه الشخصية فعلاً ("أنت خنتني وأنا خائف أن تموت")، ثم امسحها كلها وأعد كتابتها عبر سلوك بديل أو موضوع مادي (السلاح المكسور، الجرح غير المضمد، العشاء الذي برد).
-- **الحذف الإجباري لأسماء المشاعر المباشرة:** امنع تماماً استخدام عبارات التصريح المباشر ("أشعر بالغضب"، "أنا حزين جداً"، "أنت تجعلني أشعر بالذنب"، `"I feel betrayed"`, `"I am angry right now"`) إلا في حالة نادرة جداً تكذب فيها الشخصية على نفسها.
-- **مؤشر الجسد والموضوع الموازي:** اربط الجملة السطحية بحركة جسدية صغيرة أو شيء في الغرفة يناقضها (شخصية تقول "لا يهمني إن رحلت" وهي تشدّ رباط قوسها حتى يكاد ينقطع).
-- **الإجابة المنحرفة (Oblique Response):** عندما يطرح طرف سؤالاً جارحاً ("هل كنتَ تعلم أنها ستسقط؟")، اجعل الطرف الآخر لا يجيب بنعم أو لا؛ بل يرد بردّ يكشف الحقيقة أشدّ من الاعتراف ("البوابة أُغلقت في موعدها. هذا ما طُلب مني.").
+### 5. In production
+Add a required `subtext_intent` column beside `dialogue_text` in the dialogue table. The two must never match. If the intent says "wants her to stay, too proud to ask" and the line says "Please don't go," reject it and write something like "The storm will have your bridge by dawn. Do what you like." It also tells voice actors and localizers which hidden tone to play.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — تصريح عاطفي فج وترجمة خشبية):**
-  - *بالعربية:* «أنا أشعر بالغضب الشديد والخيانة الآن لأنك تركت أخي يموت هناك! لن أسامحك أبداً على ما فعلته بي!»
-  - *بالإنجليزية:* `"I feel so angry and betrayed right now because you left my brother to die there! I will never forgive you for what you did to me!"`
-- **حيّ ✅ (ذائقة بشرية — جرح يقطر تحت قشرة باردة):**
-  - *بالعربية الحية:* «ما زلتَ تحتفظ بخاتمه على إصبعك... لا بأس، خذه. الأصابع التي تُفلت حبل أخيك لا يليق بها أن تبقى فارغة.»
-  - *بالإنجليزية:* `"Still wearing his ring, huh? Keep it. Hands that let go of a rope shouldn't stay empty."`
+### 6. Limits
+Disguise everything and the player no longer knows what the character wants or what the conflict is. A rare moment, such as the climax of the last act after hours of holding back, deserves one open outburst.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Katana ZERO:** في جلسات *Zero* مع طبيبه النفسي، يدور السطح حول "التقارير والجرعة الطبية والالتزام بالخطة"، بينما يغلي تحت كل كلمة انعدام ثقة قاتل وذنب مكبوت؛ ويشرح [How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes) أن نظام المقاطعة يبقيك تفكّر في أثر قطع الكلام وما قد يسببه، فتصير الجلسة مبارزة أعصاب.
-- **Celeste & Nine Sols:** يدعو مقال [8 Key Principles of Writing Effective Game Dialogue](https://www.gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue) إلى أن تحمل الجملة معنى مضمراً لا مجرد ظاهرها؛ وفي *Celeste* تخفي *Madeline* خوفها من الفشل خلف إصرارها العنيد على "مجرد تسلق جبل"، بينما يُخفي *Yi* في *Nine Sols* حنانه المتأخر تجاه أخته والطفل خلف صرامة علمية جافة تفضح نفسها في أفعاله لا خطبه.
+### 7. Taste test
+> **Ask:** Does every important emotional scene have at least one line that says one thing while the player immediately understands something deeper or opposite?
+>
+> **Reject if:** a character explains their state to the player with lines like "I feel..." or "The reason I'm angry is..." Strike it and rebuild on an action or a concrete object.
 
-### 5. تطبيقها في الإنتاج
-أضف عموداً إلزامياً في جدول الحوار (`subtext_intent`) بجانب عمود النص المنطوق (`dialogue_text`). يجب ألا يتطابق العمودان أبداً؛ فإذا كان عمود `subtext_intent` يقول "يطلب منها ألا تذهب لكنه يكابر"، وعمود `dialogue_text` يقول "أرجوكِ لا تذهبي"، يرفض المحرر السطر تلقائياً ويُعيد صياغته ليقول مثلاً: "العاصفة ستأكل جسركِ قبل الفجر... لكن افعلي ما تشائين." هذا العمود ينقذ الممثلين الصوتيين والموطّنين العرب أيضاً لأنهم يعرفون النبرة الخفية المطلوبة للأداء.
+## 06. Perform the line with pauses, speed, and shake
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في التمويه والرمز حتى عجز اللاعب عن فهم ماذا تريد الشخصية أو ما هو الصراع أصلاً، يتحول الـ *Subtext* إلى ضبابية متكلفة تنفّر اللاعبين. كما أن بعض اللحظات القليلة النادرة (كذروة الفصل الأخير بعد ساعات من الكتمان) تستحق انفجاراً صريحاً واحداً لأن الكتمان الطويل قبله هو الذي شحنه بالمعنى.
+**Use when:** your game is silent or uses synthetic voices, and the text itself has to carry the tension.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل توجد في كل مشهد عاطفي مهم جملة واحدة على الأقل تقول شيئاً على السطح بينما يفهم اللاعب فوراً أنها تعني شيئاً أعمق أو مناقضاً في الداخل؟
-> **شرط الرفض:** إذا استعملت الشخصية جملاً من نوع "أنا أشعر بـ..." أو "السبب في غضبي هو..." لتشرح حالتها النفسية للاعب، فالمشهد مصاب بمتلازمة الكتابة الآلية ويجب شطب السطر وإعادة بنائه على فعل أو رمز ملموس.
+### 1. Human core
+Most indie metroidvanias cannot afford to record thousands of lines, yet in *Celeste* or *Katana ZERO* you feel you heard the gasp and the hesitation before a lie. Text that appears over time can act. A 0.45 second pause before one word, or a slight shake with a shift in synth pitch, can beat an average voice performance.
 
----
+### 2. In practice
+- **Five tags, no more:** `[pause=0.35]` for hesitation or a breath, `[speed=0.4]` for a whisper or weakness, `[speed=2.2]` for a rush or panic, `[shake]` for anger or trembling, `[wave]` for mockery, hallucination, or sorcery. Tune the numbers per line. Do not add tags.
+- **Synth voice blips:** give each character a base pitch, a narrow random range (`±6%`), and a different waveform. Silence the blips completely on punctuation and pauses. Players should tell child, elder, and machine apart in under two seconds.
+- **One shaking word per sentence:** never shake or redden the whole sentence. Put the effect on the single word that wounds: the forbidden name, the threat, the lie.
+- **Arabic shakes by the word:** if your engine breaks the joins between Arabic letters (ligatures) when it moves them singly, apply `[shake]` and `[wave]` at `word-level`, or use a text shaper with full HarfBuzz support such as Godot 4's `TextServerAdvanced`.
 
-## 06. الإيقاع الطباعي والوقفات كتمثيل صوتي صامت (Typographic Cadence, Pauses & Text Shake)
+### 3. Dead vs alive
+- **Dead:** the whole line appears at once, or types at one flat speed with the same beep every character uses: "You... are not... who I was waiting for! Get out of here right now!"
+- **Alive:** `"You're... [pause=0.45][speed=0.55]not him. [pause=0.6][speed=1.4]Get away from that [shake]door[/shake]."` The blip pitch drops on "not him," then sharpens suddenly on "Get away."
 
-### 1. الجوهر البشري
-معظم ألعاب الميترويدفينيا والأكشن المستقلة لا تملك ميزانية تسجيل صوتي كامل لآلاف السطور؛ ومع ذلك، تشعر وأنت تقرأ سطراً في *Celeste* أو *Katana ZERO* أنك "سمعتَ" شهقة الشخصية، ارتجاف صوتها، وتردّدها قبل الكذب. السر يكمن في أن الحرف المتدفق على الشاشة ليس نصاً ورقياً جامداً، بل **جسد يؤدّي تمثيلاً صامتاً بالزمن والحركة والصوت الإيقاعي**. وقفةٌ مدتها 0.45 ثانية قبل كلمة واحدة، أو اهتزازٌ دقيق في كلمة الغضب مع تغيّر طبقة النغمة التركيبية، يصنعان تمثيلاً أصدق بمرات من تمثيل صوتي بشري متوسّط.
+### 4. In real games
+- [How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes) shows how the game colors and moves its text (wavy purple for a condescending or frightened speaker, trembling red for an angry one) and shakes the screen to convey emotion, panic attacks under the drug Chronos, and killers' sarcasm, with no human voice.
+- In *Celeste*, the text trembles and slows in time with rhythmic breathing and a distinctive blip when Madeline has a panic attack on the gondola. *Hollow Knight* plays short unintelligible vocalizations as text appears, such as Cornifer's humming or Hornet's sharp "Shaw!", which fix each character in the player's ear.
 
-### 2. التنفيذ العملي
-- **قاموس الوسوم الزمنية المنضبط (Micro-Tag Vocabulary):** اكتفِ بـ 5 وسوم فقط في خط الإنتاج حتى لا تنفلت الفوضى البصرية: `[pause=0.35]` للتردد أو التقاط النفس، `[speed=0.4]` للهمس أو الوهن، `[speed=2.2]` للاندفاع أو الذعر، `[shake]` للغضب أو الارتجاف، و`[wave]` للسخرية أو الهلوسة أو السحر.
-- **الإيقاع المركّب للصوت التركيبي (Synth Voice Blips):** خصّص لكل شخصية تردداً أساسياً (Pitch Base) ومدى عشوائية ضيقاً (`±6%`) وموجة مختلفة، مع إسكات الصوت تماماً عند علامات الترقيم والوقفات؛ هكذا يميز اللاعب صوت الصغير عن العجوز عن الآلة في أقل من ثانيتين.
-- **قاعدة "كلمة واحدة مهتزة في الجملة":** لا تجعل الجملة كلها تهتز أو تتلون بالأحمر؛ ركّز الاهتزاز واللون على **الكلمة القاتلة الوحيدة** في السطر (الاسم المحرّم، التهديد، الكذبة) لتضرب العين كطعنة.
-- **التزامن العربي المتصل في التشكيل والحروف:** في النصوص العربية لا تطبّق `[shake]` أو `[wave]` على مستوى الحرف المنفرد إذا كان محركك يفصل اتصال الحروف (Ligatures)؛ طبّق التأثير على الكلمة المتصلة كاملة (`word-level`) أو استخدم مشكّل نصوص يدعم HarfBuzz كاملاً (مثل *Godot 4 TextServerAdvanced*).
+### 5. In production
+In Godot 4, use `RichTextLabel` with a custom `RichTextEffect` for `shake`/`wave`, and a small parser that pulls `[pause=x]` and `[speed=x]` into an array of events tied to a word or letter index before display. The first confirm press completes the line (`instant_reveal`), so replays never wait on slow pauses. Only a second press advances, so nobody loses a sentence.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — تدفق حروف آلي ثابت السرعة بلا حياة):**
-  - *بالعربية:* يظهر النص كله دفعة واحدة أو بسرعة ثابتة ميتة مع صوت نقر واحد لكل الشخصيات: «أنت... لستَ... من كنتُ أنتظره! اخرج من هنا فوراً!»
-  - *بالإنجليزية:* Flat uniform typewriter speed with identical beep for every character: `"You... are not... who I was waiting for! Get out of here right now!"`
-- **حيّ ✅ (ذائقة بشرية — أداء طباعي ينبض كصوت حي):**
-  - *بالعربية الحية:* `«أنتَ...` `[pause=0.45]` `[speed=0.55]` `لستَ هو.` `[pause=0.6]` `[speed=1.4]` `[shake]` `لا تلمس ذلك الباب!»` *(مع هبوط طبقة الصوت عند "لستَ هو" ثم حدة مفاجئة عند "لا تلمس")*.
-  - *بالإنجليزية:* `"You're...` `[pause=0.45]` `[speed=0.55]` `not him.` `[pause=0.6]` `[speed=1.4]` `[shake]` `Get off that door!"`
+### 6. Limits
+Text that jumps, changes color, and shakes in every ordinary line tires the eye and hurts readability, above all for players sensitive to motion. Very slow text (`[speed=0.3]`) with no instant skip kills patience on repeated runs.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Katana ZERO:** يستعرض مقال [How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes) كيف توظّف اللعبة تلوين النص وتحريكه (أرجواني متموّج للمتعالي أو الخائف، وأحمر مرتجف للغاضب) واهتزاز الشاشة لنقل الانفعال ونوبات الهلع تحت تأثير عقار *Chronos* وسخرية القتلة دون حرف صوتي بشري واحد، ما يحفظ حرارة الإخراج السينمائي في بيكسل آرت مكثف.
-- **Celeste & Hollow Knight:** في *Celeste* يرتجف النص وتتباطأ حروفه بالتزامن مع صوت تنفّس إيقاعي ونبرة *blip* مميزة حين تصاب *Madeline* بنوبة هلع داخل الجندول، بينما تستخدم *Hollow Knight* نداءات صوتية مصغّرة غير مفهومة (مثل همهمة *Cornifer* أو صيحة *Hornet* القاطعة *"Shaw!"*) متزامنة مع ظهور النص لتثبيت الشخصية في الذاكرة السمعية فوراً.
+### 7. Taste test
+> **Ask:** With the sound off, can you tell from the letters alone where the character hesitated and where they exploded?
+>
+> **Reject if:** every line runs at the same fixed speed like an old typewriter, or joined Arabic letters come apart under shake or color. Fix it before you ship.
 
-### 5. تطبيقها في الإنتاج
-في *Godot 4* استخدم `RichTextLabel` مع `RichTextEffect` مخصص للـ `shake`/`wave`، ومحلل وسوم بسيط (Parser) يستخرج `[pause=x]` و`[speed=x]` إلى مصفوفة أحداث مرتبطة بفهرس الكلمة/الحرف قبل العرض. تأكّد أن ضغط زر التأكيد يكمّل السطر فوراً (`instant_reveal`) دون أن يُعلّق اللاعب خلف وقفات بطيئة عند الإعادة، لكن لا تقفز للسطر التالي إلا بالضغطة الثانية حتى لا يُفوّت اللاعب الجملة.
+## 07. Escalate boss banter with every rematch
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الإفراط في الحركات الطباعية (نص يقفز ويتلوّن ويهتز في كل جملة عادية) يحوّل الحوار إلى إعلان سيرك متعب للعين ويفسد قابلية القراءة خصوصاً لذوي الحساسية الحركية. كما أن التبطيء الشديد في التدفق (`[speed=0.3]`) دون زر تسريع فوري يقتل صبر اللاعب في الجولات المتكررة.
+**Use when:** you are writing boss entrance lines for players who will die to that boss many times.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أغلقت الصوت وشاهدت مشهداً متوتراً من لعبتك صامتاً، هل يمكنك استشعار أين ترددت الشخصية وأين انفجرت غضباً بمجرد حركة الحروف ووقفاتها؟
-> **شرط الرفض:** إذا بدت جميع الجمل بنفس السرعة الثابتة كطابعة قديمة، أو إذا تفككت الحروف العربية المتصلة عند تطبيق تأثير الاهتزاز أو التلوين، فالتنفيذ مكسور ويجب إصلاحه قبل الشحن.
+### 1. Human core
+A player may lose to one boss five or ten times. If attempt seven opens with the same speech about defiling his hall, he is a recording to skip. If he mocks the stubbornness, changes tone when he nearly loses, and later admits the player's skill, the defeats build a feud.
 
----
+### 2. In practice
+- **Five-stage rematch arc:** write each major boss 5 sets of very short lines (one line, plus a quick reply or silence): (1) first meeting: dread and identity; (2) early loss: mockery; (3) reached phase two: wary respect; (4) beaten in an earlier run: rivalry or bitterness; (5) a weapon or odd state (`Low HP`, or gear that was his).
+- **Three-second rematch rule:** the first introduction may run 8 to 12 seconds. From the second attempt on, the exchange takes 2.5 to 3.5 seconds, spoken while the hero walks in or the boss raises his weapon, without taking control away.
+- **Notice new tactics:** if the player swapped weapons or parried a lot last time, write a line that says so.
+- **Closing reserve:** after those, rotate 3 extra lines of 3 to 5 words at random, never the same one twice running.
 
-## 07. مناوشات الزعماء المتصاعدة عبر جولات الإعادة (Escalating Boss Rematch Banter)
+### 3. Dead vs alive
+- **Dead:** attempts 1 and 8 are identical: "Foolish intruder! You made a grave mistake entering the Flame Sanctum, and I shall make you regret it!"
+- **Alive:** Attempt 1: "New sword. It hasn't met real steel yet." / Attempt 3, after a close loss: "One more second and you'd have had my shoulder. Show me what you learned." / Attempt 6, after the player beat him in an earlier run: "You brought the iron collar back. Good. I wasn't going to let that be our last word."
 
-### 1. الجوهر البشري
-في ألعاب الروقلايت والميترويدفينيا الصعبة، سيموت اللاعب أمام الزعيم نفسه خمس أو عشر مرات؛ وإذا أعاد الزعيم في المرة السابعة نفس الخطاب المسرحي الأول ("كيف تجرؤ على تدنيس قاعتي أيها الفاني!")، يتبخر الوهم الدرامي ويتحول الزعيم إلى تمثال مبرمج مزعج تضغط زر التخطي لإسكاته. أما حين يلاحظ الزعيم عودتك — يسخر من عنادك، يغيّر لهجته حين تقترب من هزيمته لأول مرة، أو يعترف بمهارتك في الجولات اللاحقة — فإن المعركة تتحول إلى خصومة شخصية حية تتصاعد عبر الهزائم نفسها.
+### 4. In real games
+- In *Hades*, the openers of Megaera and of Theseus and Asterius move from surprise and contempt to personal irritation and family sniping once you beat them, bring a certain weapon, or return after defeating Hades. Kasavin says responsiveness is a constant goal of their narrative design ([How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death)). [Dive Into the Dialogue of Hades at GDC 2021](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021) covers how that huge script was optimized for voice production.
+- In *Hollow Knight*, Hornet's rematch entrance is a confident stance and a sharp cry. In *Nine Sols*, a second meeting carries what you now know of the boss's tragedy and ideology, and puts you straight back into the parry rhythm.
 
-### 2. التنفيذ العملي
-- **سلّم المواجهات الخماسي لكل زعيم (5-Stage Rematch Arc):** اكتب لكل زعيم رئيسي 5 شرائح سطور قصيرة جداً (سطر واحد للزعيم + رد خاطف أو صمت من البطل): (1) اللقاء الأول (رهبة وكشف هوية)، (2) العودة بعد الخسارة المبكرة (استهزاء وتقليل)، (3) العودة بعد الوصول للمرحلة الثانية من القتال (اعتراف حذر بالتهديد)، (4) العودة بعد أول انتصار سابق عليه في جولات الروقلايت (منافسة ندية أو مرارة)، (5) سطر مشروط بسلاح أو حالة غريبة (`Low HP` / عتاد يخصه).
-- **قاعدة الـ 3 ثوانٍ في الإعادة (Rematch Speed Rule):** المشهد الأول للزعيم قد يدوم 8–12 ثانية مع تقديم سينمائي، أما من المحاولة الثانية فصاعداً فلا يجوز أن يتجاوز التبادل 2.5 إلى 3.5 ثوانٍ — ويفضّل أن يُنطق أثناء دخول البطل الساحة أو رفع الزعيم سلاحه دون إيقاف التحكم.
-- **الاعتراف بتغيير تكتيك اللاعب:** كافئ اللاعب الذي بدّل سلاحه أو استعمل الصدّ المتكرر في المحاولة السابقة بسطر يلتقط ذلك؛ هذه التفصيلة الصغيرة تصنع صدمة بهجة لا تُنسى.
-- **مخزون إضافي صغير يختم الحلقة:** بعد استهلاك السطور الخمسة، أضف 3 جمل مقتضبة جداً (3–5 كلمات) تدور عشوائياً مع إيقاف التكرار المتتالي.
+### 5. In production
+Keep a permanent save record per boss (`boss_history[boss_id]`): `attempts`, `wins`, `reached_phase_2`, `last_death_phase`, `last_player_weapon`. In `enter_arena()`, if `attempts > 1`, play `fast_intro`: the hero keeps moving while a speech bubble sits over the boss, with no camera lock or repeated cinematic.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — شريط كاسيت مكرر في كل محاولة):**
-  - *بالعربية (المحاولة 1 والمحاولة 8 نفس النص):* «أيها الدخيل الحقير! لقد أخطأتَ بدخولك عرين اللهب، وسأجعلك تندم على هذه اللحظة!»
-  - *بالإنجليزية (Run 1 and Run 8 identical):* `"Foolish intruder! You made a grave mistake entering the Flame Sanctum, and I shall make you regret this moment!"`
-- **حيّ ✅ (ذائقة بشرية — تصاعد عبر المحاولات):**
-  - *المحاولة 1 (عربي):* «السيف الذي تحمله جديد... لم يذق طعم الفولاذ الحقيقي بعد.» / *EN:* `"Fresh blade. Never tasted real steel yet."`
-  - *المحاولة 3 بعد خسارة قريبة (عربي):* «ثانية واحدة إضافية في المرة الماضية وكنتَ قطعتَ كتفي... هاتِ ما تعلمتَه.» / *EN:* `"One more second last time and you'd have had my shoulder. Show me what you learned."`
-  - *المحاولة 6 بعد انتصارك عليه في جولة سابقة (عربي):* «أعدتَ الطوق المعدني؟ جيد... لم أكن لأسمح لتلك الهزيمة أن تكون كلمتنا الأخيرة.» / *EN:* `"Brought the iron collar again? Good. Wasn't letting last time be our final word."`
+### 6. Limits
+Lock control for 10 seconds on every attempt and the player will curse the best dialogue ever written. Never make a solemn, silent boss (such as the Hollow Knight) joke on every attempt.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** في معارك *Megaera* و*Theseus & Asterius*، تتبدل السطور التمهيدية باستمرار مع كل عودة: من دهشة وازدراء في الجولات الأولى، إلى غيظ شخصي وتراشق عائلي حين تتغلب عليهم أو تجلب سلاحاً معيناً أو تعود بعد هزيمة *Hades* نفسه. ويقول *Kasavin* إن الاستجابة هدف دائم لتصميمهم السردي ([How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death))، ويتناول خبر [Dive Into the Dialogue of Hades at GDC 2021](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021) كيف حُسّن هذا النص الضخم للإنتاج الصوتي.
-- **Hollow Knight & Nine Sols:** في *Hollow Knight* يقتصر دخول *Hornet* في الإعادة على وقفة واثقة وصيحتها القاطعة مع تقليص المقدمات لاحترام وقت اللاعب، بينما في *Nine Sols* يحمل كل لقاء ثانٍ مع الزعماء ثقل معرفتك المتزايدة بمأساتهم وأيديولوجيتهم، فتختصر اللعبة الإعادة وتضعك في قلب الصدّ الإيقاعي فوراً.
+### 7. Taste test
+> **Ask:** After 4 straight losses to one boss, do his words keep up with the history without adding one second of waiting?
+>
+> **Reject if:** the boss repeats his opening on the second and third attempt, or the player must skip the scene by hand on every return.
 
-### 5. تطبيقها في الإنتاج
-أضف لكل زعيم سجلاً دائماً في ملف الحفظ (`boss_history[boss_id]`): `attempts`, `wins`, `reached_phase_2`, `last_death_phase`, `last_player_weapon`. في سكربت دخول الساحة (`enter_arena()`), إذا كان `attempts > 1` شغّل نسخة الإعادة السريعة (`fast_intro`) التي تسمح بحركة البطل أثناء فقاعة كلام فوق رأس الزعيم بدلاً من قفل الكاميرا بمشهد سينمائي متكرر.
+## 08. Put combat barks on strict cooldowns
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت مناوشات الإعادة تُقفل تحكم اللاعب 10 ثوانٍ في كل محاولة، فسيلعن اللاعب أروع حوار في العالم لأنه يريد الانتقام الآن لا قراءة مسرحية. كما أن تحويل زعيم مهيب صامت (مثل *The Hollow Knight*) إلى خصم ثرثار يمازحك في كل محاولة يدمّر رهبته المأساوية تماماً.
+**Use when:** you are writing quick combat and exploration lines and setting the rules that stop them repeating.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا هُزم اللاعب أمام الزعيم نفسه 4 مرات متتالية، هل يتغير كلام الزعيم ليواكب تاريخهما المتصاعد دون أن يضيف ثانية واحدة من الانتظار الممل؟
-> **شرط الرفض:** إذا أعاد الزعيم الجملة التمهيدية نفسها في المحاولة الثانية والثالثة أو أجبر اللاعب على تخطي المشهد يدوياً في كل عودة، فالتصميم يخذل إيقاع التصنيف ويجب اختصاره وتنويعه.
+### 1. Human core
+A short remark as the hero clears a trap or finds a secret door keeps the character present without freezing the screen. Hear it on every critical hit or coin and players mute the whole game. The cooldown matters as much as the writing.
 
----
+### 2. In practice
+- **Five-word limit:** a combat bark is 2 to 5 words (up to 6 in Arabic). Eyes and ears are busy with parries and positioning.
+- **Two cooldowns:** leave at least 14 to 20 seconds between any two barks, and at least 90 to 120 seconds between barks for the same event, such as surviving at low health or killing a certain enemy. Keep an `LRU` log that blocks a line until at least 8 different lines have played and 5 minutes have passed.
+- **Probability gate:** fire at 100% only for rare events with dramatic weight, such as entering a new area for the first time or finishing a boss on your last breath. Common events (critical hits, loot) fire at 15% to 25%.
+- **Combat audio comes first:** if an enemy is playing a dangerous telegraph (`telegraph_sfx`), delay or cancel the bark at once. A charming line must never cover a warning.
 
-## 08. التعليقات العابرة أثناء الحركة دون إيقاف اللعب (Non-Intrusive In-Action Barks with Cooldown Discipline)
+### 3. Dead vs alive
+- **Dead:** every 5 seconds: "Take that! That was a really strong hit! I will defeat you all!"
+- **Alive:** after surviving on 5% health, at most once every 3 minutes and never the same line inside 5: "Closer than I'd like." On breaking a heavy enemy's armor: "There. Rust gives eventually."
 
-### 1. الجوهر البشري
-القتال والاستكشاف المستمر يحتاجان نبضاً حياً لا ينقطع بصندوق نص يجمّد الشاشة؛ جملة عابرة مقتضبة ينطقها البطل أو الرفيق وهو يقفز فوق فخ، أو ينجو من ضربة بقشرة صحة، أو يكتشف باباً سرياً، تُبقي الشخصية تتنفس بجانبك وسط الأدرينالين. لكن الفارق بين السحر والجنون هنا خيط رفيع جداً: إذا كرر البطل الجملة نفسها كلما نفّذ ضربة حرجة أو التقط عملة، تتحول الشخصية من رفيق حي إلى ببغاء مكسور يدفع اللاعب لكتم صوت اللعبة بالكامل. الانضباط الصارم في التبريد والاحتمالية هو نصف فن الـ *Barks*.
+### 4. In real games
+- In *Hades*, combat lines from Zagreus and the gods are short and spaced out, so they add flavor without competing with projectiles or grating after 50 hours. They belong to a huge script optimized for voice production, according to [Dive Into the Dialogue of Hades at GDC 2021](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021), and to the bickering between gods that [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling) says draws players in.
+- In *Dead Cells*, the silent Beheaded comments sparingly. A small bubble flashes over his head as he examines a corpse or a sarcastic sign, and it does not stop his run or repeat in ordinary combat rooms.
 
-### 2. التنفيذ العملي
-- **قاعدة الخمس كلمات القصوى (5-Word Bark Limit):** الـ *Bark* أثناء القتال ليس حواراً، بل زفرة أو ومضة خاطر (2 إلى 6 كلمات فقط بالعربية)، لأن عين اللاعب وأذنه منشغلتان بالصدّ والتموضع ولا تتحملان جملة مركّبة.
-- **مصفوفة التبريد المزدوجة (Global + Category Cooldown):** فرض تبريد عام لا يقل عن 14–20 ثانية بين أي تعليقين متتاليين، وتبريد فئوي لا يقل عن 90–120 ثانية لنفس الحدث (مثل النجاة بدم منخفض أو قتل عدو معين)، مع سجل `LRU` يمنع تكرار السطر نفسه قبل مرور 8 سطور مختلفة على الأقل.
-- **احتمالية الإطلاق المتدرجة (Probability Gating):** لا تُطلق تعليقاً بنسبة 100% إلا في الأحداث النادرة ذات الوزن الدرامي (دخول منطقة جديدة لأول مرة، إنهاء زعيم برمق أخير)؛ أما أحداث اللعب المتكررة (ضربة حرجة، جمع غنيمة) فتُضبط باحتمالية 15%–25% فقط.
-- **احترام أولوية الإشارات القتالية الصوتية:** إذا كان العدو يطلق صوت تلغراف هجوم خطير (`telegraph_sfx`)، أَخّر أو ألغِ الـ *Bark* فوراً؛ لا يجوز لجملة ظريفة أن تغطي على صوت تحذير يكلّف اللاعب حياته.
+### 5. In production
+Build one central `BarkManager` that receives signals (`on_low_hp`, `on_parry_streak`, `on_secret_found`) and passes them through three checks: `global_cooldown_ready && category_cooldown_ready && !boss_telegraph_active`. Show the text in a small, high-contrast `WorldSpaceLabel` over the character for 1.8 to 2.4 seconds, then fade it. Add accessibility options for a larger font and a semi-transparent backing.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — ببغاء قتالي يصرخ بعد كل ضربة):**
-  - *بالعربية (تتكرر كل 5 ثوانٍ):* «لقد وجهتُ ضربة قوية جداً! سأهزمكم جميعاً أيها الأشرار!»
-  - *بالإنجليزية:* `"Take that! That was a really strong hit! I will defeat you all!"`
-- **حيّ ✅ (ذائقة بشرية — ومضة خاطفة نادرة بروح الشخصية):**
-  - *بالعربية الحية (بعد النجاة بـ 5% صحة فقط، مرة واحدة كل 3 دقائق):* «كانت قريبة... أكثر مما أحب.» *(أو عند كسر درع عدو ثقيل):* «أخيراً... انفتح الصدأ.»
-  - *بالإنجليزية:* *(After surviving on 5% HP, once every 3 minutes):* `"Closer than I'd like."` *(On shattering heavy armor):* `"Finally—cracked the rust."`
+### 6. Limits
+Barks that tell players what they just did ("I found a key!", "My health is low!") insult them, and they ruin forests and ruins that depend on silence and isolation. In areas built on exploration horror or quiet tension, switch combat barks off completely.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** سطور *Zagreus* والآلهة أثناء القتال قصيرة متباعدة، فتبقى نكهة حيوية دون أن تزاحم قراءة المقذوفات أو تصير مزعجة بعد 50 ساعة. وهي جزء من نص ضخم حُسّن للإنتاج الصوتي كما يذكر خبر [Dive Into the Dialogue of Hades at GDC 2021](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021)، ومن تلاسن الآلهة الذي يشدّ اللاعبين بحسب [Hades' Fast-Paced Storytelling](https://www.gamedeveloper.com/design/hades-fast-paced-storytelling).
-- **Dead Cells:** تعاملت *Motion Twin* مع تعليقات البطل الصامت *The Beheaded* بأقصى درجات الاقتصاد: فقاعة صغيرة خاطفة تظهر وتختفي فوق رأسه وهو يتحرك عند فحص جثة أو لافتة ساخرة، فلا توقف زخم الجري ثانية واحدة ولا تكرر نفسها في الغرف القتالية العادية.
+### 7. Taste test
+> **Ask:** Over 45 straight minutes of combat, does each bark land as a smile or a light presence, without the tester having to tune out a line they heard minutes ago?
+>
+> **Reject if:** any combat bark plays twice within 5 minutes, a bubble hides an enemy projectile, or a bark's audio covers a parry cue. Tighten the cooldowns at once.
 
-### 5. تطبيقها في الإنتاج
-ابنِ عقدة مركزية `BarkManager` تستقبل الإشارات (`on_low_hp`, `on_parry_streak`, `on_secret_found`) وتمرّرها عبر بوابة فحص ثلاثية: `global_cooldown_ready && category_cooldown_ready && !boss_telegraph_active`. اعرض النص في `WorldSpaceLabel` صغير عالي التباين يطفو فوق الشخصية لمدة 1.8–2.4 ثانية ويخفت تدريجياً، وضع خياراً في إعدادات الوصول لتكبير الخط أو إظهار خلفية شبه شفافة خلفه.
+## 09. Use gallows humor as a pressure valve
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-التعليقات المتكررة التي تشرح للاعب ما فعله للتو ("لقد وجدتُ مفتاحاً!"، "دمي منخفض!") تُشعر اللاعب بالإهانة والاستخفاف بذكائه، وتدمر صمت الغابات أو الأطلال التي تحتاج رهبة وعزلة. في مناطق الرعب الاستكشافي أو التوتر الأثري الصامت، أطفئ الـ *Barks* القتالية بالكامل.
+**Use when:** the game's tone has become so grim that the hero is losing their charm.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا لعب مختبر 45 دقيقة متواصلة من القتال، هل سيمرّ كل تعليق عابر بابتسامة أو حضور خفيف دون أن يضطر لتجاهل جملة سمعها قبل دقائق؟
-> **شرط الرفض:** إذا تكرر أي تعليق قتالي مرتين خلال 5 دقائق، أو إذا حجبت فقاعة الكلام رؤية مقذوف عدو أو غطّى صوتها على إشارة صدّ، فالنظام فاشل ويحتاج تشديد التبريد فوراً.
+### 1. Human core
+Constant gloom goes numb, then becomes funny by accident. Someone who laughs bitterly at dying again and again shows courage and takes nothing from the tragedy. When that person later stops joking, the player knows something has broken.
 
----
+### 2. In practice
+- **Mock the ordeal, never the stakes:** the hero can mock their own pain, the stupidity of their last death, or an opponent's vanity. They never wink at the camera over a real loss or a companion's death.
+- **Deadpan and dry:** one short sentence, straight face, no exclamation marks, no explanation. The laugh comes from the gap between the situation and the flat comment.
+- **80/20 split:** in a dark or tense game, keep wit to 15% to 20% of the dialogue, so it gives room to breathe and does not turn into superhero quips.
+- **Dignity while bleeding:** for each joke, decide whether it comes from a person trying to keep their mind together or a writer showing off at the scene's expense. Delete the second kind.
 
-## 09. الدعابة السوداء وتهكّم الصمود تحت وطأة الموت (Gallows Humor & Defiant Wit Under Pressure)
+### 3. Dead vs alive
+- **Dead:** "Whoa! A giant demon from hell? Well... THAT just happened! There goes my Tuesday!"
+- **Alive:** the hero climbs out of the blood pool in the hub for the sixth time: "Upside of dying six times: the headache leaves before I get used to it. I can still taste the spear, though."
 
-### 1. الجوهر البشري
-الكتابة القاتمة المتجهمة من الدقيقة الأولى حتى الأخيرة لا تبدو "عميقة" كما يظن المبتدئون؛ بل تصبح ثقيلةً ومملّة ومضحكة عن غير قصد لأن الأعصاب البشرية تتبلّد أمام الكآبة المستمرة. في ألعاب الروقلايت والأكشن التي يموت فيها اللاعب مراراً داخل عالم مكسور، تأتي الدعابة السوداء وتهكّم الصمود كصمّام أمان إنساني: شخصية تضحك بمرارة على عبثية موتها المتكرر لا تقلل من جدية المأساة، بل تثبت شجاعتها وصدقها. المفارقة الساخرة الجافة هي التي تفتح قلب اللاعب للبطل، وحين ينكسر البطل لاحقاً ويصمت عن المزاح، تكون الصدمة مضاعفة.
+### 4. In real games
+- In *Hades*, Supergiant humanizes the Greek underworld with Zagreus's calm sarcasm, Hades's dry bureaucracy, and Hypnos's naivety. The pain of the broken family stays intact, and players grow fond of a world they keep failing in. The summary of the talk [Breathing Life into Greek Myth — GDC Vault](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth) says the team began by finding a distinct voice for each character.
+- In *Katana ZERO*, absurd, darkly sarcastic scenes with the neighbors and poisonous conversations balance Zero's addiction and bloody missions. Justin Stander counts the mix of frantic killing missions and quiet narrative moments among the game's strengths ([Katana ZERO Developer Justin Stander Interview — Red Bull](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)). In *Dead Cells*, the Beheaded's mocking gestures, such as kicking corpses or shrugging, lighten its repeated gloomy prisons.
 
-### 2. التنفيذ العملي
-- **السخرية من الموقف لا من القصة (Mock the Ordeal, Never the Stakes):** اجعل البطل يسخر من ألمه الشخصي، من غباء موته الأخير، أو من غرور خصمه؛ لكن لا تجعله يغمز للكاميرا بسخرية تافهة تهدم جدية الخسارة الحقيقية أو موت رفيق.
-- **اقتصاد النكتة (Dry Deadpan Over Loud Jokes):** أفضل دعابة سوداء في الأكشن تأتي بوجه جاد وجملة جافة قصيرة لا تحمل علامات تعجب ولا شروحات؛ التناقض بين هول الموقف وبرود التعليق هو الذي يصنع الضحكة الخاطفة.
-- **نسبة التوزيع 80/20:** إذا كانت النبرة العامة قاتمة أو متوترة، فاجعل ومضات التهكّم لا تتجاوز 15%–20% من الحوارات حتى تعمل كفراغ للتنفس لا كمهرجان نكات مراهقة ("Marvel Quip Slop").
-- **اختبار الكرامة تحت النزف:** اسأل عن كل نكتة: هل يقولها شخص يحاول حماية عقله من الانهيار، أم كاتب يستعرض خفّة دمه على حساب المشهد؟ احذف الثانية بلا تردد.
+### 5. In production
+Put a red line in the tone guide: no breaking the fourth wall with contemporary pop culture jokes (`"Well, that just happened"`) in fantasy or serious noir, unless the whole game is a comedy. Place dark jokes after repeated deaths or when the player examines something absurd in the environment. Remove them completely at the peak of an emotional loss, so the missing jokes alone tell the player this is serious.
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — تهريج كرتوني يكسر هيبة العالم):**
-  - *بالعربية:* «يا إلهي! وحش عملاق من الجحيم؟ حسناً... هذا بالتأكيد سيُفسد يومي! هل هناك مقهى قريب هنا؟ هههه!»
-  - *بالإنجليزية:* `"Whoa! A giant demon from hell? Well... THAT just happened! Definitely ruining my Tuesday!"`
-- **حيّ ✅ (ذائقة بشرية — سخرية صمود حادة تليق بعالم قاسٍ):**
-  - *بالعربية الحية (بعد النهوض من بركة دم في المقر للمرة السادسة):* «الجيد في الموت ست مرات أن الصداع يزول قبل أن أعتاد عليه... السيئ أنني ما زلت أتذكر طعم الرمح.»
-  - *بالإنجليزية:* `"Good thing about dying six times: the headache fades fast. Bad thing: I still remember the taste of the spear."`
+### 6. Limits
+A clever line right after the death of someone the player loves, or in the middle of rising horror, drains the tension and shows the writing is afraid of sincerity. Sarcasm about everything teaches the player not to care who lives or dies.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** أنسنت *Supergiant* الجحيم الإغريقي عبر تهكّم *Zagreus* الهادئ وبيروقراطية *Hades* الجافة وسذاجة *Hypnos*؛ هذه الروح الساخرة لم تُضعف وجع العائلة المفككة، بل جعلت اللاعب يحب العالم بصدق حين يتعثر فيه مراراً. ويذكر ملخص محاضرة [Breathing Life into Greek Myth — GDC Vault](https://www.gdcvault.com/play/1026975/Breathing-Life-into-Greek-Myth) أن الفريق بدأ بإيجاد صوت متفرد لكل شخصية.
-- **Katana ZERO & Dead Cells:** يوازن تسلل العبثية والسخرية القاتمة مع جيران *Zero* وحواراته المسمومة ثقلَ إدمانه ودموية مهماته، بينما تمنح إيماءات *The Beheaded* الساخرة (مثل ركل الجثث أو هز الكتفين باستهتار) روحاً متمردة تنقذ *Dead Cells* من كآبة السجون المتكررة. ويعدّ *Justin Stander* المزج بين مهمات القتل المحمومة واللحظات السردية الهادئة من نقاط قوة لعبته ([Katana ZERO Developer Justin Stander Interview — Red Bull](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview)).
+### 7. Taste test
+> **Ask:** Does the joke come from an exhausted character facing a cruel world, and is the danger still frightening after it?
+>
+> **Reject if:** the line sounds like a commercial superhero movie looking down on its own world ("Oh great, another monster!") or spoils a sincere moment of grief. Delete it immediately.
 
-### 5. تطبيقها في الإنتاج
-ضع في "دليل النبرة" خطاً أحمر واضحاً: **ممنوع كسر الجدار الرابع بنكات ثقافة البوب المعاصرة (`"Well, that just happened"`)** في عوالم الفانتازيا أو النوار الجاد، ما لم تكن اللعبة هزلية بالكامل. خصّص خيارات الدعابة السوداء لمرحلة ما بعد الموت المتكرر أو عند فحص تفاصيل عبثية في البيئة، واسحبها تماماً عند ذروة الخسارة العاطفية ليعرف اللاعب من غياب المزاح وحده أن الأمر صار خطيراً بحق.
+## 10. Build solemn speech from concrete nouns
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أطلق البطل نكتة ذكية فور موت شخصية يحبها اللاعب أو وسط مشهد رعب متصاعد، فإنه يفرّغ التوتر ويثبت أن الكتابة تخاف من الصدق العاطفي. كما أن السخرية المستمرة من كل شيء تجعل اللاعب لا يبالي بمن يعيش أو يموت في قصتك.
+**Use when:** you are writing dark fantasy, churches, or fallen kingdoms and want gravity without cliché.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تنبع السخرية في المشهد من طبيعة الشخصية المرهَقة أمام قسوة عالمها، وتترك هيبة الخطر سليمة بعدها؟
-> **شرط الرفض:** إذا بدت الجملة كتعليق ساخر من فيلم بطل خارق تجاري يتعالى على العالم ("آه، عظيم، وحش آخر!") أو أفسدت لحظة حزن صادقة، فاحذفها فوراً.
+### 1. Human core
+Gothic fantasy often mistakes solemnity for a pile of huge adjectives. The reader laughs, or senses a writer shouting ornament over an empty line. Real ritual language, whether Andalusian religious tradition, old Arabic, or tragic literature, is harsh and brief, and it uses things you can touch: salt, ash, wax, iron, a broken knee.
 
----
+### 2. In practice
+- **Concrete nouns over abstract adjectives:** delete 70% of the inflating adjectives (*eternal, tremendous, legendary, pitch-black, infinite*) and replace them with heavy physical nouns: nail, shroud, ember, rust, oil, bell, bone.
+- **Ritual cadence:** use quiet grammatical parallels in short, firmly closed sentences, 8 to 12 words at most. Aim for a carving on temple stone and avoid the essay.
+- **Clear on first reading:** the player must grasp the tragic meaning at once. History and fate may stay obscure. Vocabulary may not, because nobody opens a dictionary in an action game.
+- **No costume-drama openers:** in English, cut "O thou" and "Lo." In Arabic, cut repeated «يا أيها» ("O you who...") and «ألا إنّ» ("Verily, lo"), the stock phrases of cartoonish historical TV. Arabic gravity comes from an exact verb, firm syntax, and brevity.
 
-## 10. اللغة الطقسية المهيبة دون تضخيم بلاغي أجوف (Archaic Liturgical Register Without Purple Prose)
+### 3. Dead vs alive
+A gatekeeper stops the player at a cathedral door.
+- **Dead:** "O cursed knight who treads the shadowed paths of eternal dark! Infinite torment and supreme sin shall devour thy shattered soul in this desolate chasm of doom!"
+- **Alive:** "Wax still runs down your helm. The sins of those who sent you have not cooled. Kneel, or raise your edge."
 
-### 1. الجوهر البشري
-أكبر خطيئة يقع فيها كتّاب الفانتازيا المظلمة والميترويدفينيا القوطية هي الظن بأن الهيبة تعني تكديس الصفات الضخمة والمفردات المعجمية الميتة ("الظلام الدامس السرمدي المتدفق من هاوية الهلاك الأبدي!"). هذا التضخيم الأجوف (*Purple Prose*) لا يثير الرهبة، بل يضحك القارئ ويُشعره بأن الكاتب يصرخ بالزخرف ليخفي فراغ المعنى. اللغة الطقسية الحقيقية — في التراث الديني الأندلسي أو العربي القديم أو الأدب المأساوي — قاسية، مقتضبة، وتضرب بصور مادية ملموسة (الملح، الرماد، الشمع، الحديد، الركبة المكسورة) فتخلق وقاراً يرتجف له الصدر بلا صراخ.
+### 4. In real games
+- Two interviews about *Blasphemous*, [How Language Barriers and Cultural Influences Led to Blasphemous 2 — Epic Games](https://store.epicgames.com/news/how-language-barriers-and-cultural-influences-led-to-the-creation-of-blasphemous-2) and [Interview with The Game Kitchen — DarkRPGs](https://darkrpgs.home.blog/2019/09/20/interview-with-the-game-kitchen-the-spanish-team-behind-the-dark-metroidvania-blasphemous/), show how the team drew its ritual language from a specific cultural root, Seville's heritage and the Andalusian Baroque. Its lines are heavy with thorns, tears, ash, and penance, where a copy of generic English fantasy would have been dull.
+- In *Hollow Knight*, the Seer and the fallen rulers of Hallownest reduce a kingdom's tragedy to a few sensory words about light, dream, void, and broken shells, without one grand speech.
 
-### 2. التنفيذ العملي
-- **قانون الاسم المادي ضد الصفة المجردة (Concrete Nouns Over Abstract Adjectives):** احذف 70% من الصفات التضخيمية ("سرمدي، مهول، أسطوري، دامس، لا نهائي") واستبدلها بأسماء حسية مادية ثقيلة: المسمار، الكفن، الجمر، الصدأ، الزيت، الجرس، العظم.
-- **الإيقاع الثنائي والمتوازي المنضبط (Ritual Cadence Without Bloat):** استعمل التوازي النحوي الهادئ في جمل قصيرة محكمة الإيقاف (8–12 كلمة) تشبه نقشاً محفوراً على حجر معبد لا مقالة إنشائية طويلة.
-- **الوضوح الدلالي تحت الوقار:** يجب أن يفهم اللاعب المعنى المأساوي للسطر من القراءة الأولى؛ الغموض المقبول هو غموض **التاريخ والمصير** لا غموض الكلمات المعجمية المستغلقة التي تجبره على فتح قاموس وسط لعبة أكشن.
-- **حذف "يا أيها" و"ألا إنّ" المتكررة في العربية:** لا تتكئ على قوالب المسلسلات التاريخية الكرتونية لافتعال الفخامة؛ الفخامة العربية الأصيلة تأتي من دقة الفعل وجزالة التركيب وإيجاز الإسناد لا من الصراخ الخطابي.
+### 5. In production
+Write a closed World Material Lexicon for each ritual world: 20 to 30 sensory words from its environment and cultural root. For a world of salt, pottery, and oil, that could be salt, crack, lamp, clay, and staff. Every writer and localizer builds from it. Add a ban list of 15 worn-out fantasy words in each language: `abyss`, `eternal darkness`, `destiny`, and in Arabic «الهاوية الأبدية» ("the eternal abyss"), «الظلام الدامس» ("pitch darkness"), «القدر المحتوم» ("inescapable fate").
 
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — تضخيم بلاغي أجوف كإنشاء مدرسي):**
-  - *بالعربية:* «يا أيها الفارس الملعون الذي يسير في دروب الظلام السرمدي القاتم! إن الألم اللانهائي والخطيئة العظمى سوف يبتلعان روحك الممزقة في هذه الهاوية الأبدية الموحشة!»
-  - *بالإنجليزية:* `"O cursed knight who treads the shadowed paths of eternal dark abyss! Infinite torment and supreme sin shall devour thy shattered soul in this desolate chasm of doom!"`
-- **حيّ ✅ (ذائقة بشرية — وقار طقسي مادي يلسع كالحديد البارد):**
-  - *بالعربية الحية:* «ما زال الشمع يذوب على خوذتك... ولم تبرد ذنوب من أرسلك بعد. اركع، أو ارفع حدّك.»
-  - *بالإنجليزية:* `"Wax still runs down your helm, and the guilt of those who sent you has not cooled. Kneel, or raise your edge."`
+### 6. Limits
+If every baker and blacksmith speaks like a priest, class differences vanish and the world becomes a stiff play with no warmth. Keep the ritual register for priests, kings, inscriptions, and oaths. Give common people and fighters a language closer to dirt and blood.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Blasphemous:** يكشف حوارا [How Language Barriers and Cultural Influences Led to Blasphemous 2 — Epic Games](https://store.epicgames.com/news/how-language-barriers-and-cultural-influences-led-to-the-creation-of-blasphemous-2) و[Interview with The Game Kitchen — DarkRPGs](https://darkrpgs.home.blog/2019/09/20/interview-with-the-game-kitchen-the-spanish-team-behind-the-dark-metroidvania-blasphemous/) كيف استلهم الفريق لغته الطقسية من جذر ثقافي حقيقي محدد (التراث الإشبيلي والباروك الأندلسي)، فجاءت العبارات ثقيلة بالصور الحسية — الأشواك والدموع والرماد والكفارة — بدل استنساخ فانتازيا إنجليزية عامة ومملة.
-- **Hollow Knight:** في *Hallownest* يختزل *The Seer* والملوك الساقطون مأساة مملكة كاملة في بضع كلمات حسية عن النور والحلم والفراغ والأصداف المكسورة، بلا خطبة رنانة واحدة؛ فيتشكل جلال تاريخي حقيقي يرسخ في الذاكرة لسنوات.
+### 7. Taste test
+> **Ask:** Delete every adjective from the line. Do the nouns and verbs that remain still give the reader a solemn picture?
+>
+> **Reject if:** the line collapses once words like *eternal*, *dark*, *great*, or *cursed* are gone, or it sounds like a stilted dubbed historical series. Recarve it from solid, physical images.
 
-### 5. تطبيقها في الإنتاج
-أنشئ لكل عالم طقسي "معجم مادي مغلق" (*World Material Lexicon*) من 20 إلى 30 كلمة حسية تنبع من بيئة اللعبة وجذرها الثقافي (مثلاً في عالم ملح وفخار وزيت: الملح، الشق، السراج، الطين، المنسأة)، وألزم كل كاتب وموطّن بالبناء من هذا المعجم مع منع قائمة من 15 كلمة فانتازيا مستهلكة (`abyss`, `eternal darkness`, `destiny`, "الهاوية الأبدية"، "الظلام الدامس"، "القدر المحتوم").
+## 11. Change how they address the hero
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحدّث كل بائع خبز أو حدّاد عادي في العالم بنفس اللغة الكهنوتية المهيبة، اختفى التباين الاجتماعي وتحول العالم بأكمله إلى مسرحية متكلفة بلا دفء إنساني. احصر السجل الطقسي في الكهنة والملوك والنقوش والأقسام، واترك للعامة والمحاربين لغة أقرب للتراب والدم.
+**Use when:** you are building a long emotional arc between the hero and allies or rivals without direct speeches.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا حذفت كل الصفات من السطر الطقسي وبقيت الأسماء والأفعال وحدها، هل يظل السطر يحمل صورة بصرية مهيبة تهزّ القارئ؟
-> **شرط الرفض:** إذا انهار السطر وتحول إلى فراغ بمجرد حذف كلمات مثل "أبدي / مظلم / عظيم / ملعون"، أو إذا شابه لغة مسلسلات تاريخية مدبلجة متكلفة، فالنص *Purple Prose* ميت ويجب إعادة نحته بصور مادية صلبة.
+### 1. Human core
+Friends do not announce that their trust reached 4 out of 5. You notice when "stranger" becomes your first name, or a nickname only a friend would dare use, and you notice harder when the cold title returns after a betrayal. Over dozens of short runs, the form of address is a relationship meter the player hears in one word.
 
+### 2. In practice
+- **Four-stage ladder:** write four forms of address in advance for each key relationship: (1) professional or hostile distance ("intruder," "you there"), (2) conditional respect ("new blade," "kid"), (3) warmth (first name, or a nickname from a shared event), (4) a rift: a deliberate return to the first cold title.
+- **Earn every step:** tie each move to a real play event (sharing a weapon, surviving a brutal fight, handing over a keepsake), never to a counter of three chats.
+- **Use what Arabic offers:** a bare title is cold: «أيها القاتل» ("you, killer"). Dropping the vocative particle is warm: «سالم، اجلس» ("Salem, sit"). So is a measured possessive: «يا صاحبي» ("my friend"), «يا ولدي» ("my boy"). A sharp nickname can carry mockery and affection together.
+- **Let the first change slip by:** said casually, or after one second of hesitation, with no explanation.
 
----
-
-## 11. تطوّر العلاقة عبر تحوّل الألقاب وطريقة المناداة (Relational Arcs Signaled by Shifts in Address)
-
-### 1. الجوهر البشري
-في الحياة الحقيقية، لا يقف صديقان فجأة ليقول أحدهما للآخر: "لقد ارتفع مستوى ثقتي بك إلى 4 من 5!"؛ بل يدرك الإنسان أن الجليد ذاب في اللحظة التي يسقط فيها اللقب الرسمي البارد ("أيها الغريب"، "سيد"، "يا فتى") ويحلّ محله الاسم الأول، أو كنية ساخرة لا يجرؤ عليها إلا قريب، أو يعود اللقب الرسمي فجأة بعد خيانة كصفعة صامتة. في ألعاب الأكشن روقلايت والميترويدفينيا التي تمتد عبر عشرات الجولات القصيرة، يُعدّ تبدّل صيغة المناداة أسرع وأصدق عدّاد عاطفي غير مرئي يشعر به اللاعب في قلبه فور نطق الكلمة الأولى من السطر.
-
-### 2. التنفيذ العملي
-- **سلّم المناداة رباعي المراحل (4-Stage Address Ladder):** حدّد لكل علاقة محورية أربع صيغ مناداة متصاعدة ومكتوبة مسبقاً: (1) مسافة مهنية أو عدائية ("الدخيل"، "الظل"، "يا هذا")، (2) اعتراف مشروط ("السيف الجديد"، "يا فتى")، (3) ألفة دافئة أو كنية مشتركة (الاسم الأول أو لقب مبني على موقف عاشاه معاً)، (4) صدع أو ارتداد عاطفي (العودة المتعمّدة للقب الأول البارد بعد خلاف).
-- **لا تغيّر اللقب قبل لحظة مستحقة:** اربط الانتقال من درجة إلى أخرى بحدث لعب حقيقي (مشاركة سلاح، النجاة من معركة قاسية، تسليم تذكار ثمين) وليس بمجرد عدّاد حديث آلي يتكرر ثلاث مرات.
-- **العربية كنز لصيغ المناداة:** استثمر مرونة العربية بين جفاف النداء المجرّد أو اللقب الوظيفي ("أيها القاتل")، ودفء حذف أداة النداء ("سالم، اجلس") أو إضافة ياء الملكية المحسوبة ("يا صاحبي" / "يا ولدي") أو كنية حادة تقطر سخرية ومودة معاً.
-- **صدمة لحظة التحوّل الأولى:** في السطر الأول الذي تغيّر فيه الشخصية صيغة المناداة، اجعل التحوّل يمرّ بعفوية مدهشة أو يتبعه تردد لثانية واحدة دون أن تشرح الشخصية أنها صارت تحبك الآن.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — تصريح رقمي مبتذل بنمو العلاقة):**
-  - *بالعربية:* «لقد كنا غرباء في البداية أيها البطل، ولكنني الآن أعتبرك صديقاً عزيزاً وأثق بك كثيراً!»
-  - *بالإنجليزية:* `"We were strangers at first, hero, but now I consider you a dear friend and trust you very much!"`
-- **حيّ ✅ (ذائقة بشرية — تحوّل لقب واحد يختزل عشر ساعات من الرفقة):**
-  - *الجولة 1 (عربي):* «أبقِ سيفك بعيداً عن منضدتي، أيها القاتل.» / *EN:* `"Keep your blade off my counter, killer."`
-  - *الجولة 12 بعد نجاتك معه (عربي):* «اجلس يا رامي... الشاي ما زال ساخناً، وجرح كتفك يقطر على البلاط.» / *EN:* `"Sit down, Rami. Tea's still hot, and your shoulder's dripping on my floor."`
-  - *عند خيانته لاحقاً (عربي):* «أبقِ سيفك بعيداً... أيها القاتل.» / *EN:* `"Keep your blade back... killer."`
+### 3. Dead vs alive
+- **Dead:** "We were strangers at first, hero, but now I consider you a dear friend and trust you very much!"
+- **Alive:** Run 1: "Keep your blade off my counter, killer." / Run 12, after you survive a fight together: "Sit down, Rami. Tea's still hot, and your shoulder is dripping on my floor." / After a later betrayal: "Keep your blade off my counter... killer."
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** يوضح *Greg Kasavin* في [ScreenHub — Supergiant's Unique Approach to Narrative](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/) أن ألعابهم تسعى إلى لحظة أن يلاحظ أحدهم تغيّراً صغيراً فيك. وفي بيت هاديس يُقاس الدفء المتراكم بتغيّر النبرة وطريقة مخاطبة *Zagreus*؛ من جفاء *Hades* بكلمة `"Boy"` القاسية، إلى تحول لهجة *Achilles* و*Megaera* و*Thanatos* مع الهدايا والمواجهات، حتى يصير سماع اسمك بنبرة مختلفة أعظم مكافأة درامية.
-- **Nine Sols:** يظهر جوهر علاقة *Yi* بالطفل *Shuanshuan* في الجليد الذي يذوب تدريجياً في طريقة مناداته ورده عليه، من تجاهل بارد وتصنيف وظيفي ("البشري") إلى حنوّ حذر يحمي الطفل في قلب عالم *Taopunk* القاسي. ويقول *Shihwei Yang* إن شخصياتهم تشارك حياتها الداخلية علناً بخلاف أبطال السولزلايك الصامتين ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
+### 4. In real games
+- Greg Kasavin explains in [ScreenHub — Supergiant's Unique Approach to Narrative](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/) that their games aim for the moment when someone notices a small change in you. In *Hades*, warmth shows in how people address Zagreus, from his father's harsh `"Boy"` to the shifting tone of Achilles, Megaera, and Thanatos after gifts and fights.
+- In *Nine Sols*, Yi's way of addressing the child Shuanshuan thaws from cold dismissal and a functional label (the human) to cautious tenderness. Shihwei Yang says their characters share their inner lives openly, unlike silent soulslike heroes ([Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview)).
 
-### 5. تطبيقها في الإنتاج
-لا تُدخل صيغة المناداة عبر تركيب نصوص عشوائي (`"مرحباً " + title`) لأن ذلك يدمّر العربية (التعريف والتنكير وأدوات النداء والمذكر والمؤنث) ويجعل التمثيل الصوتي مقطّعاً. بدلاً من ذلك، اربط كل مستوى علاقة (`rel_tier: 0..3`) بمجموعة سطور مكتوبة كاملةً بصيغة النداء الخاصة بتلك المرحلة، وسجّل في ملف الشخصيات جدول `Address Evolution` حتى لا يقع كاتب أو موطّن في خطأ استخدام اسم قديم في فصل متأخر.
+### 5. In production
+Never insert the address by joining strings (`"Hello " + title`). It breaks Arabic, where definiteness, vocative particles, and gender all change around the name, and it makes voice acting choppy. Tie each relationship level (`rel_tier: 0..3`) to a set of complete lines written with that stage's address. Keep an `Address Evolution` table in the character file, so no writer or localizer uses an old name in a late chapter.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تخطّت الشخصية المراحل بسرعة مفرطة (تناديك "يا أخي" في الدقيقة العاشرة) بدت العلاقة رخيصة ومجانية. وإذا استخدمت ألقاباً مصطنعة ثقيلة ("يا صاحب الندبة السماوية") في كل جملة، صارت المناداة نفسها ضوضاء متكلفة تفقد حرارتها الإنسانية.
+### 6. Limits
+A character who calls you "brother" in minute ten makes the bond cheap. A heavy invented title ("Bearer of the Celestial Scar") in every sentence becomes noise.
 
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يتغير الاسم أو اللقب الذي تناديك به الشخصيات الرئيسية بوضوح بين الساعة الأولى والساعة العاشرة بما يعكس ما عشتماه معاً فعلاً؟
-> **شرط الرفض:** إذا استمرت كل الشخصيات بمناداتك بنفس اللقب البارد ("أيها المسافر / أيها البطل") طوال اللعبة رغم أنك أنقذت حياتها مراراً، أو أعلنت الصداقة بخطاب مباشر بدل تبدّل اللهجة، فالقوس العاطفي ميت.
+### 7. Taste test
+> **Ask:** Between hour one and hour ten, does the name the main characters use for you clearly change to reflect what you went through together?
+>
+> **Reject if:** everyone still uses the same cold title ("traveler," "hero") after you have saved their lives repeatedly, or friendship is declared in a speech instead of a change in address.
 
----
-
-## 12. المبارزة النفسية في حوارات المواجهة المغلقة (Adversarial & Confessional Closed-Room Dialogue)
+## 12. Write closed-room scenes as duels
 
-### 1. الجوهر البشري
-بعض أعظم لحظات التشويق في ألعاب الأكشن القصصية لا تحدث بسيفين في ساحة واسعة، بل حول طاولة ضيقة في غرفة مغلقة بين شخصين يحمل كل منهما سرّاً يكفي لقتل الآخر. عندما يغلق الباب وتُنزع الأسلحة، يجب ألا تهدأ اللعبة وتستريح؛ بل يتحول الكلام نفسه إلى مبارزة بالسلاح الأبيض: السؤال فخ، الصمت صدّ، الاعتراف الجزئي طعم، والغضب خطأ تكتيكي يكشف ثغرتك. اللاعب الذي يعشق قراءة حركات الزعيم في القتال سيعشق بالدرجة نفسها قراءة كذبة الخصم وارتباكه في غرفة استجواب أو جلسة علاج نفسي متوترة.
-
-### 2. التنفيذ العملي
-- **قاعدة الأجندتين المتصادمتين (Clashing Hidden Agendas):** قبل كتابة مشهد الغرفة المغلقة، اكتب في سطرين هدف كل طرف الخفي: الطرف (أ) يريد انتزاع اعتراف أو الحفاظ على السيطرة، والطرف (ب) يريد اختبار ولاء الآخر أو إخفاء جريمة. لا تكتب أبداً مشهداً مغلقاً يتفق فيه الطرفان على كل شيء.
-- **الإيقاع الثلاثي للتصعيد (Probe -> Deflect -> Snap):** هيكل المشهد في 6 إلى 9 تبادلات قصيرة مقسّمة لثلاث نبضات: جسّ نبض هادئ مغطّى بلطف بارد، مراوغة وتصادم مصالح، ثم ضربة كاشفة تترك أثراً دائماً على اللعب أو الموقف النفسي.
-- **كسر التوازن بالحركة الجسدية الدقيقة (Micro-Blocking):** استثمر لغة الغرفة أثناء الكلام: إشعال سيجارة، دفع كوب شاي، وضع ملف أو سلاح على الطاولة، أو اقتراب الكاميرا تدريجياً 5% مع كل كذبة تُكشف.
-- **أثر ملموس بعد فتح الباب:** اجعل نتيجة المبارزة الكلامية تنعكس على الغرفة التالية (حليف يشك فيك، زعيم يبدأ المعركة غاضباً بنمط أسرع، أو مفتاح غرفة سرية لا يُعطى إلا لمن لم يبتلع الطُعم).
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — محاضرة معلوماتية باردة بلا صراع):**
-  - *بالعربية:* الطبيب: «أخبرني عن مهمتك الأخيرة يا زيد.» / البطل: «ذهبتُ إلى الميناء وقتلتُ الهدف وأخذتُ الملف.» / الطبيب: «ممتاز، سأعطيك الآن جرعتك والمهمة التالية.»
-  - *بالإنجليزية:* Doctor: `"Tell me about your last mission."` / Hero: `"I went to the docks, killed the target, and took the file."` / Doctor: `"Great, here is your dose and the next mission."`
-- **حيّ ✅ (ذائقة بشرية — فخاخ نفسية ومراوغة حادة):**
-  - *بالعربية الحية:*
-    الطبيب *(يقلب الملف دون أن يرفع عينيه)*: «وصلتَ للميناء متأخراً أربع دقائق.»
-    البطل: «الأبواب كانت مقفلة من الداخل.»
-    الطبيب *(يرفع نظره أخيراً)*: «غريب... الحارس الذي نجا يقول إنك وقفتَ تتحدث مع الهدف قبل أن تضربه. عمّ كنتما تتحدثان يا زيد؟»
-  - *بالإنجليزية:*
-    Doctor *(turning the file without looking up)*: `"You reached the docks four minutes late."`
-    Hero: `"Doors were bolted from inside."`
-    Doctor *(finally looks up)*: `"Strange. The guard who survived says you stopped to talk to the target first. What did he tell you, Zaid?"`
+**Use when:** you are writing an interrogation, a therapy session, or a verbal confrontation between two characters.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Katana ZERO:** تُعدّ جلسات العلاج النفسي بين *Zero* وطبيبه المعيار الذهبي في هذا التصنيف؛ طقس "الكلام ثم الجرعة ثم الملف" يتحوّل إلى معركة شكّ وخداع متصاعدة يتلاعب فيها الطبيب بذاكرة البطل بينما يحاول اللاعب الكذب والمقاطعة والنجاة من الفخ. وتستطيع مقاطعة أي سطر منطوق، حتى إقفال الخط في وجه الطبيب، كما يصف [How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes) و[Katana ZERO Developer Justin Stander Interview — Red Bull](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview).
-- **Celeste & Nine Sols:** في *Celeste* تتحول مواجهات *Madeline* مع *Badeline* داخل الفندق والمرآة إلى مبارزة نفسية عارية تضرب مواطن ضعفها مباشرة دون رحمة، بينما تضع *Nine Sols* البطل *Yi* في حوارات مواجهة مشحونة مع *Sol* القدامى قبل القتال فتجعل تصادم الأيديولوجيا لا يقل توتراً عن صدام السيوف.
+### 1. Human core
+Two people at a narrow table, each holding a secret that could kill the other, can be as tense as a boss arena. A question is a trap, silence is a parry, a partial confession is bait, and anger is a tactical error. Players who enjoy reading a windup will enjoy reading a lie.
 
-### 5. تطبيقها في الإنتاج
-أدرج لكل مشهد مواجهة مغلقة متغيرَين بسيطَين داخل المشهد (`tension_level: int` و`lies_caught: int`) يغيّران الإضاءة الخافتة، صوت الساعة أو النبض الموسيقي في الخلفية (`AudioBus` low-pass filter)، وتعابير الصورة الشخصية (*Portrait Emotes*). لا تتوسع في شجرة تشعبات ضخمة تدمّر الميزانية؛ يكفي 3 نقاط انعطاف محلية داخل الغرفة تفضي إلى مسارين واضحين في نهايتها (ثقة مشروطة مقابل تصدّع مكشوف).
+### 2. In practice
+- **Clashing hidden agendas:** before the scene, write each side's secret goal in two lines. A wants a confession or control. B wants to test loyalty or hide a crime. Never write a closed room where both sides agree on everything.
+- **Probe -> Deflect -> Snap:** build 6 to 9 short exchanges in three beats: a calm probe under cold courtesy, evasion and colliding interests, then a revealing blow with a lasting effect on play or on the relationship.
+- **Small physical moves:** light a cigarette, push a teacup, put a file or a weapon on the table, or bring the camera 5% closer with each lie caught.
+- **Pay off outside the door:** the result changes the next room. An ally suspects you, a boss starts angry with a faster pattern, or a secret key goes only to someone who did not take the bait.
 
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا استمرت جلسة الغرفة المغلقة أكثر من دقيقتين من القراءة الجامدة بلا قرار ولا تصعيد ولا تغيير حسي في الإضاءة أو الكاميرا، يشعر لاعب الأكشن أنه محبوس في رواية مرئية (*Visual Novel*) لم يطلبها. كما أن حشر مواجهات نفسية مصطنعة مع شخصيات ثانوية غير مؤثرة يفرّغ الأسلوب من هيبته.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يخرج اللاعب من مشهد الغرفة المغلقة وهو يشعر بنفس ارتفاع الأدرينالين وتضارب الشكوك الذي يشعر به بعد النجاة من كمين؟
-> **شرط الرفض:** إذا كان المشهد عبارة عن سؤال وإجابة تعاونية لنقل المعلومات ("اذهب إلى المنطقة ب واضغط الرافعة") بلا أجندة مخفية ولا فخ كلامي واحد، فالمشهد ميت ويجب حقنه بصراع مصالح حقيقي.
-
----
-
-## 13. التنصّت على حوارات جانبية لا تخاطب البطل (Eavesdropped Ambient Cast Conversations)
-
-### 1. الجوهر البشري
-أسوأ علامة على "عالم بلاستيكي" في الألعاب أن تقف الشخصيات في المقر كتماثيل شمعية صامتة لا تتحرك ولا تنطق إلا حين يضغط البطل زر التحدث أمامها؛ عندها يدرك اللاعب فوراً أن العالم كله ديكور مرسوم من أجله وحده. على العكس، حين تدخل المقر أو تعبر ساحة معبد فتسمع شخصيتين تتشاجران بهمس، أو تتبادلان سخرية حول ماضٍ لا يخصك، ثم تسكتان فجأة أو تغيّران الموضوع حين تقترب — يرتعش العالم بالحياة فوراً، وتشعر أنك ضيف حقيقي داخل مجتمع يملك تاريخه وجروحه المستقلة عنك.
-
-### 2. التنفيذ العملي
-- **مسافة التقاط ثلاثية النطاق (3-Zone Spatial Trigger):** شغّل الحوار الجانبي تلقائياً دون إيقاف اللعب عندما يدخل اللاعب نطاق 350–450 بكسل (فقاعات نص عائمة فوق المتحدثين مع تخفيض خفيف للموسيقى)، واسمح له بالوقوف والاستماع أو متابعة الركض بحرية كاملة.
-- **ممنوع الدوران حول البطل طوال الوقت:** 60% على الأقل من الحوارات الجانبية يجب أن تدور حول علاقة الشخصيتين ببعضهما (مؤونة ناقصة، غيرة قديمة، خوف مشترك، دين غير مسدّد) لا حول مديح البطل أو التحدث عن بطولاته.
-- **اقتصاد اللقطة (3 إلى 4 تبادلات خاطفة):** يجب أن يكتمل التبادل الجانبي خلال 10 إلى 14 ثانية فقط حتى يتمكن اللاعب المارّ من التقاطه كله أثناء مروره نحو بوابة الجولة دون أن يضطر للتسمّر في مكانه طويلاً.
-- **رد فعل "لقد سمعنا!" الاختياري:** إذا ضغط اللاعب زر التحدث مع إحدى الشخصيتين فوراً بعد انتهاء التنصت، خصّص سطراً صغيراً مرتبكاً أو ساخراً يعترف بأنه كان يسترق السمع؛ هذه اللمسة الدقيقة تصنع سحراً بشرياً لا يُضاهى.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — شخصيتان تتحدثان للبطل من وراء ظهره لشرح القصة):**
-  - *بالعربية:* الحارس 1: «هل سمعتَ؟ البطل المختار قد وصل أخيراً ليحرر مملكتنا من الملك الظالم!» / الحارس 2: «نعم، ويقال إنه يحتاج ثلاثة مفاتيح قديمة لفتح البوابة الشرقية!»
-  - *بالإنجليزية:* Guard 1: `"Did you hear? The chosen hero has finally arrived to free our kingdom!"` / Guard 2: `"Yes, and legend says he needs three ancient keys to open the East Gate!"`
-- **حيّ ✅ (ذائقة بشرية — حياة حقيقية لا تنتظر إذن البطل):**
-  - *بالعربية الحية:*
-    الحدّادة *(تطرق قطعة حديد)*: «لا تلمس المبرد الصغير... ما زلتَ تدين لي بثمن آخر سكين كسرتَه.»
-    الكشّاف *(يضحك بخفوت)*: «سددتُه حين أخرجتُ أخاك من المستنقع حيّاً.»
-    الحدّادة *(تتوقف عن الطرق ثانية واحدة)*: «...خذه. وأعِدْه قبل الفجر.»
-  - *بالإنجليزية:*
-    Smith *(hammering)*: `"Don't touch the fine file. You still owe me for the last knife you snapped."`
-    Scout *(quiet laugh)*: `"Paid that off when I dragged your brother out of the bog."`
-    Smith *(pauses one beat)*: `"...Take it. Back before dawn."`
+### 3. Dead vs alive
+- **Dead:** Doctor: "Tell me about your last mission, Zaid." / Hero: "I went to the docks, killed the target, and took the file." / Doctor: "Great. Here is your dose and the next mission."
+- **Alive:** Doctor (turning pages, eyes down): "You reached the docks four minutes late." / Hero: "Doors were bolted from the inside." / Doctor (finally looking up): "Strange. The guard who lived says you stood and talked to the target first. What about, Zaid?"
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** في قاعة *House of Hades*، يمشي *Zagreus* مراراً ليشهد محادثات حيّة متشابكة بين *Achilles* و*Nyx* أو *Dusa* و*Megaera* أو *Hades* و*Cerberus*؛ وهذا التفاعل الجانبي يبني إحساساً نادراً بأن طاقم البيت عائلة حقيقية تتطور علاقاتها حتى حين لا يكون اللاعب طرفاً في الجملة. وكل هذه المحادثات مؤداة صوتياً كما يذكر خبر [Dive Into the Dialogue of Hades at GDC 2021](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021).
-- **Nine Sols:** في الـ *Four Seasons Pavilion*، تبرز العلاقة الحيّة بين شخصيات المقر مثل *Ruyi* و*Kuafu* و*Shuanshuan* عبر تفاعلات عابرة وتصرفات يومية مستقلة في عالم يقول فريقه إنه بناه ليحمل كل جانب فيه، حتى الشخصيات، توازن الطاوية والسايبربنك ([Nine Sols: How We Brought a Taopunk World to Life — Xbox Wire](https://news.xbox.com/en-us/2024/09/27/nine-sols-how-we-brought-a-taopunk-world-to-life/))، ما يحوّل المقر إلى ملاذ دافئ يوازي قسوة العالم الخارجي.
-
-### 5. تطبيقها في الإنتاج
-أضف عقدة `AmbientPairTrigger` في مشهد المقر تربط معرفَين (`actor_a`, `actor_b`) بمصفوفة مشاهد جانبية مُرتّبة بالتسلسل (`pair_id_01`, `pair_id_02`) مع علم `played_once`. في كل عودة للمقر، يختار `HubDirector` ثنائياً واحداً فقط في الغرفة ليقف بوضعية محادثة متقابلة (`facing_each_other`) بدلاً من تشغيل ثلاث محادثات جانبية متداخلة تشوّش السمع والقراءة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تداخلت فقاعات التنصّت مع نافذة حوار رئيسية أو مع متجر يشتري منه اللاعب، تحولت الحياة إلى فوضى نصية متراكبة. وإذا أخفيت معلومة إجبارية لإكمال اللعبة داخل حديث جانبي يمكن تفويته بالركض السريع، عاقبت اللاعب على سرعته الطبيعية.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل شاهد اللاعب في المقر شخصيتين تتحدثان عن أمر يخصهما وحدهما دون ذكر اسم البطل أو مهمته؟
-> **شرط الرفض:** إذا كانت كل الشخصيات تقف صامتة كأجهزة صرّاف آلي تنتظر الضغط على زر `E`، أو إذا لم تتحدث مع بعضها إلا لتمدح البطل وتلقّنه أهداف المرحلة، فالعالم ميت درامياً.
-
----
-
-## 14. شطب الحوار الشارح الذي يكرر ما تراه العين (Anti-Exposition Rule: Never Narrate the Obvious)
-
-### 1. الجوهر البشري
-أسرع ما يقتل هيبة ألعاب الاستكشاف والأكشن هو "الرفيق المعلّق الرياضي" الذي يشرح للاعب بعبارات بلهاء ما تراه عيناه بالفعل: "انظر، الجسر مكسور! يبدو أنه يجب علينا إيجاد طريق آخر!" أو "لقد أخرج الزعيم سيفاً نارياً، احذر من النار!". هذا الحوار الشارح لا يساعد اللاعب؛ بل يُشعره أن اللعبة تعامله كطفل لا يثق المطور ببصره، ويحرق سحر الاكتشاف الشخصي. القاعدة الحديدية للمحترفين: إذا كانت الصورة أو الصوت أو الميكانيكية تقولها بالفعل، فكل كلمة تكررها هي جريمة بحق الإيقاع.
-
-### 2. التنفيذ العملي
-- **جولة "مقصّ المرئي" الإلزامية (The Visual-Redundancy Pass):** قبل اعتماد أي مشهد، ضع لقطة الشاشة أو تخطيط الغرفة بجانب النص واشطب كل جملة تصف حالة فيزيائية ظاهرة ("الباب مقفل"، "الغرفة مظلمة"، "هذا الوحش ضخم"، "أشعر بالبرد هنا والثلج يتساقط").
-- **نقل الكلام من "ماذا نرى" إلى "ماذا نعني":** بدلاً من وصف الباب المكسور ("الباب محطم تماماً، لا بد أن شيئاً كبيراً مرّ من هنا")، اجعل الشخصية تكشف رد فعلها الشخصي أو تاريخها معه ("هذه الخدوش الثلاثة... لم يمت الكلب الحارس إذن.").
-- **قاعدة الـ 0% شرح ميكانيكي داخل لسان الشخصيات:** لا تجعل حكيم المعبد يقول "اضغط زر L1 لصدّ الهجمات الحمراء!"؛ اعزل التلميحات التقنية في أيقونات بصرية صامتة أو كتيّب واجهة منفصل، ودع الشخصيات تتكلم ككائنات حية داخل العالم لا كدليل تشغيل.
-- **استبدال التفسير التاريخي بالندبة المادية:** إذا أردت إخبار اللاعب أن المدينة احترقت في حرب أهلية، لا تكتب فقرة شرح على لسان حارس؛ أظهر لافتة محترقة من الجانب الداخلي للأسوار، ودع الحارس يقول أربع كلمات فقط: "النار بدأت من الداخل."
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — وصف للبديهي وإغراق شرحي مميت):**
-  - *بالعربية:* «يا إلهي! انظر إلى هذا التمثال المحطم الضخم! لقد كانت هذه القلعة في يوم من الأيام مركز إمبراطورية عظيمة قبل أن يدمرها الطاعون قبل مئة عام. والآن الباب مغلق وعلينا البحث عن الرافعة!»
-  - *بالإنجليزية:* `"Oh no! Look at this huge broken statue! This fortress was once the seat of a mighty empire before the plague destroyed it a hundred years ago. Now the gate is locked and we must find the lever!"`
-- **حيّ ✅ (ذائقة بشرية — صمت أمام المشهد + طعنة معنى واحدة):**
-  - *بالعربية الحية (واللاعب يرى بنفسه التمثال المحطم والباب المقفل):* «لم يكسروا وجهه... كسروا يديه فقط. كانوا يخافون مما يمسك به.»
-  - *بالإنجليزية:* `"They didn't break his face—just his hands. Even dead, they didn't trust what he held."`
+### 4. In real games
+- In *Katana ZERO*, the ritual of talk, dose, and file between Zero and his psychiatrist becomes an escalating fight of suspicion. The doctor manipulates the hero's memory while the player lies and interrupts. You can cut off any spoken line, even by hanging up on him, as described in [How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes) and [Katana ZERO Developer Justin Stander Interview — Red Bull](https://www.redbull.com/int-en/katana-zero-developer-justin-stander-interview).
+- In *Celeste*, Badeline's confrontations with Madeline, in the mirror and the hotel, go straight for her weak points. In *Nine Sols*, Yi faces the older Sols in charged conversations before each fight, so ideologies clash before swords do.
 
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight:** حين تصل إلى *City of Tears* وتتساقط الأمطار الزرقاء الأبدية فوق *Hollow Knight Memorial*، وثقت *Team Cherry* ببصرك: لا يظهر رفيق يشرح لك أن "المدينة حزينة والمطر يأتي من البحيرة فوقها"، بل يكتفي نقش التمثال بكلمات قليلة وتتركك اللعبة تكتشف مصدر المطر بنفسك بعد ساعات. وبهذا الأسلوب تثير اللعبة سؤال «ماذا حدث هنا؟» الذي تصفه تدوينة [Hollow Knight, Metroidvanias, and Storytelling — Mechanics of Magic](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/).
-- **Katana ZERO & Celeste:** ينبّه مقال [8 Key Principles of Writing Effective Game Dialogue](https://www.gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue) إلى أن الحوار العابر ليس عكازاً يحلّ محل السرد البصري؛ وفي *Katana ZERO* و*Celeste* لا ينطق أي سطر لوصف عقبة واضحة أمامك، بل يضرب مباشرة في الصراع الداخلي ويكشف ما تعجز الكاميرا وحدها عن قوله.
-
-### 5. تطبيقها في الإنتاج
-أدرج بنداً ثابتاً في قائمة مراجعة كل مشهد (`Scene Review Checklist`): **اختبار كتم الحوار (Mute-Play Test)**؛ العب الغرفة بدون قراءة سطر واحد منها، ثم اسأل: "ما الذي فهمه اللاعب من البيئة؟". كل معلومة وصلت بالصورة وحدها يُمنع منعاً باتاً إعادة ذكرها في النص، ويُعاد توجيه النص فقط نحو النية، الذاكرة، أو التناقض الخفي.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-حذف الشرح المبتذل لا يعني حرمان اللاعب من الوضوح المكاني حين يكون الهدف غامضاً عمداً أو مصمماً بشكل رديء؛ إذا اضطر اللاعب للتوهان 20 دقيقة لأنه لا يفهم وظيفة آلية أساسية، فالحل ليس حشر شرح صوتي ممل بل إصلاح التصميم البصري والإشارات الضوئية في المرحلة نفسها.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا حذفت كل جملة تصف شيئاً يراه اللاعب بعينيه على الشاشة الآن أو يعرفه من التجربة المباشرة، كم سطراً سيبقى من حواراتك؟
-> **شرط الرفض:** إذا وُجدت في اللعبة جملة من قبيل "انظر، الجسر سقط!" أو "يبدو أنني بحاجة لمفتاح لفتح هذا الباب المغلق"، فالنص يعامل اللاعب بسذاجة ويجب شطبه فوراً.
-
----
-
-## 15. إشراك البطل الصامت في الحوار عبر ردود الفعل الجسدية (Expressive Silent-Protagonist Dialogue Participation)
-
-### 1. الجوهر البشري
-البطل الصامت في ألعاب الميترويدفينيا والروقلايت (مثل *The Knight* أو *The Penitent One* أو *The Beheaded*) سلاح فني عظيم لأنه يترك للاعب مساحة للتقمّص والغموض، لكنه ينقلب بسرعة إلى فشل محرج حين يقف جامداً كعمود خشبي بينما تلقي الشخصيات أمامه مونولوجات طويلة كأنها تتحدث مع جدار. السر في إحياء البطل الصامت هو **تفاعل المرآة**: أن يردّ المتحدث على نظرة البطل، أو تردده، أو وضعه يده على مقبض السيف، وأن يمتلك البطل نفسه 5–6 حركات جسدية دقيقة داخل المشهد تجعله شريكاً حقيقياً في المحادثة دون أن ينطق بحرف واحد.
-
-### 2. التنفيذ العملي
-- **حزمة الإيماءات الحوارية الست (6-Beat Silent Body Kit):** زوّد نموذج البطل بست حركات صغيرة خاطفة (0.3–0.6 ثانية) قابلة للاستدعاء داخل شجرة الحوار: (1) إمالة رأس فضولية، (2) خطوة للوراء أو وضع اليد على السيف، (3) إيماءة موافقة بطيئة، (4) هزّ كتفين أو تدوير الرأس باستهتار، (5) مدّ اليد لتسلّم غرض، (6) تنكيس الرأس أو ثبات صامت ثقيل.
-- **الانعكاس اللفظي من الطرف الآخر (Mirrored Reaction Lines):** اكتب في ردود الشخصيات اعترافاً مباشراً بلغة جسد البطل وصمته ("لا تنظر إليّ هكذا..."، "قبضتك على السيف تجيبني قبل لسانك"، "أهذا كل ما ستقوله؟ حسناً...").
-- **توظيف الصمت كاختيار فاعل:** اسمح للبطل الصامت بأن يختار بين فعلَين جسديين داخل الحوار (مثلاً: `[أومئ بصمت]` مقابل `[ارفع سلاحك]` أو `[أدِر ظهرك]`) فتصبح الحركة نفسها جملة حوارية لها عاقبة.
-- **توجيه الجسد قبل السطر:** شغّل حركة البطل قبل ظهور جملة الردّ بـ 0.25 ثانية؛ هذا الفارق الزمني الضئيل يجعل عقل اللاعب يرى السبب والنتيجة كحوار حي متبادل.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — مونولوج أحادي يتجاهل وجود البطل تماماً):**
-  - *بالعربية:* التاجر (والبطل متجمد بلا حركة): «أهلاً بك. أنا أبيع التمائم منذ عشرين عاماً. هذه التميمة تزيد الهجوم وهذه تزيد الدفاع. اشترِ ما تريد وارحل.»
-  - *بالإنجليزية:* Merchant (hero frozen in idle pose): `"Welcome. I have sold charms for twenty years. This increases attack and this increases defense. Buy what you want and leave."`
-- **حيّ ✅ (ذائقة بشرية — حوار كامل بطرف صامت حاضر بقوة):**
-  - *بالعربية الحية:*
-    *(البطل يحدّق في التميمة المكسورة ويميل برأسه قليلاً — حركة `tilt_head`).*
-    التاجر *(يضحك بجفاف)*: «عينك وقعت عليها فوراً، أليس كذلك؟»
-    *(البطل يمدّ كفّه بصمت — حركة `offer_palm`).*
-    التاجر *(يتراجع خطوة)*: «لا تبتزّني بنظرتك الفارغة هذه... لن أبيعها بذهب، بل بما ستجده في قاع البئر.»
-  - *بالإنجليزية:*
-    *(Hero tilts head toward the cracked charm.)*
-    Merchant *(dry chuckle)*: `"Eye went straight to it, didn't it?"`
-    *(Hero extends an open palm in silence.)*
-    Merchant *(steps back)*: `"Don't try that hollow stare on me. Not for gold—bring me what's at the bottom of the well."`
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Dead Cells & Hollow Knight:** في *Dead Cells* يمتلك *The Beheaded* شخصية وقحة لا تُنسى دون حرف صوتي عبر تحريك جسده: يركل باباً، يلوّح بإصبع ساخر، ويهزّ كتفيه أمام تعليقات الآخرين؛ بينما في *Hollow Knight* تلتقط شخصيات مثل *Hornet* و*Cloth* و*Quirrel* صمت *The Knight* وثباته في عباراتهم فتمنحه ثقلاً وجودياً يطابق مبدأ التفاعل الحي المذكور في [8 Key Principles of Writing Effective Game Dialogue](https://www.gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue).
-- **Blasphemous:** يصنع نذر الصمت لـ *The Penitent One* تبايناً درامياً مهيباً مع زعماء وشهود مأزومين يفرغون ألمهم أمام سكونه الحديدي، فتتحول إيماءاته الطقسية (الركوع، رفع سيف *Mea Culpa*) إلى ردود أبلغ من أي خطبة. و*Esdras* مثال واضح: يحدّثك عن رحلتك ثلاث مرات قبل أن يقاتلك كما يذكر [Boss Design ft. Blasphemous — Snouk Design Notes](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/).
-
-### 5. تطبيقها في الإنتاج
-أضف أمراً بسيطاً في لغة سطور الحوار مثل `@hero_anim(hand_on_hilt)` و`@wait(0.3)` ينفّذه مشغّل المشاهد على `AnimationPlayer` الخاص بالبطل مباشرة. تكلفة رسم 6 حركات قصيرة (3–5 إطارات لكل حركة في بيكسل آرت أو حركة معصم/رأس بسيطة في 2D/3D) ضئيلة جداً في الإنتاج، لكنها تضاعف حيوية كل مشهد حواري في اللعبة بالكامل.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في ردود الفعل الجسدية الهزلية في لعبة مأساوية رصينة (مثل قفز البطل أو تعبيرات كرتونية مبالغ فيها)، حطّمت وقار عالمك. كما أن استخدام حيلة "تريد أن تقول لي إن الملك خاننا؟" لترجمة كل فكرة للبطل الصامت على لسان غيره يبدو مصطنعاً وساذجاً؛ احترم صمت البطل ودع الغموض يعمل لصالحك.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا شاهدتَ حواراً بين بطلك الصامت وإحدى الشخصيات، هل تشعر أن البطل "شارك" في توجيه المشهد بصمته وحركته لا أنه مجرد كاميرا تستمع لخطبة؟
-> **شرط الرفض:** إذا بقي البطل في وضعية الوقوف الافتراضية (`idle`) طوال 100% من الحوارات، ولم تعلّق أي شخصية أبداً على نظرته أو حركته أو صمته، فالبطل الصامت ميت درامياً.
-
----
-
-## 16. التواصل غير المتكافئ واللغة الغريبة كأداة دهشة (Asymmetric Comprehension & Alien Speech Framing)
-
-### 1. الجوهر البشري
-في ألعاب الاستكشاف الأثري والميترويدفينيا، أجمل شعور ليس أن تفهم كل شيء في الدقيقة الأولى، بل أن تقف أمام كائن قديم أو نقش محفور وتفهم منه **30% فقط** في البداية — ما يكفي لإشعال فضولك وتخمين المعنى من النبرة والرموز — ثم تعود إليه بعد ساعات ومعك مفتاح ثقافي أو لغوي فتنهار دهشتك حين تنكشف لك الجملة كاملة. العالم الذي تتحدث فيه كل الحضارات المنقرضة والآلهة الغريبة نفس لغة البطل بسلاسة تامة يبدو صغيراً ومصطنعاً؛ أما التفاوت اللغوي المدروس فيوسّع الكون ويحوّل القراءة نفسها إلى مغامرة استكشافية.
-
-### 2. التنفيذ العملي
-- **قاعدة الوضوح الجزئي (30%–70% Signal Ratio):** إذا قدّمت لغة غريبة أو متكسّرة، اترك فيها 30%–40% من الإشارات المفهومة (أسماء مألوفة، إشارات مكانية، نبرة عاطفية أو رسوم *Pictograms*) حتى يشعر اللاعب بمتعة الفك والاستنتاج لا بإحباط ضوضاء عشوائية تامة.
-- **التشفير الحقيقي القابل للفك (Consistent Cipher / Morphemes):** إن استعملت حروفاً أو رموزاً خيالية (كما في *Tunic*) أو مفردات غريبة مكررة، اجعل لها بنية حقيقية ثابتة (`Root + Pattern`) كي يلتقط اللاعب الذكي تكرّر كلمة "نور" أو "موت" عبر النقوش ويشعر بعبقرية الاكتشاف.
-- **الترجمة التدريجية غير التامة:** اربط تطور الفهم بعنصر لعب (تميمة ترجمة، التقاء بمؤرخ، جمع شظايا معجم)، واحرص حتى بعد الترجمة على بقاء "غرابة نحوية" خفيفة تُشعر اللاعب بأن هذا الكائن لا يفكر بذهن بشري عادي.
-- **العربية الغريبة الأصيلة:** عند كتابة كلام كائن غريب أو عتيق بالعربية، لا تُفسد النحو بأخطاء عشوائية مضحكة؛ استخدم تقديماً وتأخيراً غريباً، أو استعارات حسية غير بشرية (حشرات تصف الزمن بالانسلاخ، آلات تصف الحزن بتأكسد الأسلاك)، أو عبارات مبتورة مع رموز مدمجة.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — كائن فضائي/قديم يتحدث كموظف خدمة عملاء أو رطانة بلا معنى):**
-  - *بالعربية (كلام مألوف ميت):* «مرحباً أيها الزائر. أنا كائن قديم من البُعد السابع. لقد تعطّل مولّد الطاقة وأحتاج مساعدتك لإصلاحه.» *(أو العكس: رموز عشوائية `#$%@&!` لا يمكن فهم شيء منها أبداً).*
-  - *بالإنجليزية:* `"Hello visitor. I am an ancient being from the seventh dimension. Our generator broke and I need your help."`
-- **حيّ ✅ (ذائقة بشرية — غرابة ملموسة تفتح شهية الاستكشاف):**
-  - *بالعربية الحية (كائن نباتي-ميكانيكي بلغة مكسّرة قابلة للاستنتاج):* «...جذرٌ... يمشي... بلا تراب؟ [رمز: شمس مكسورة]... الصدأ يأكل الأغنية تحت الحجر... أَطْفِئْ — لا — أَشْعِلْ... النبضَ الثالث.»
-  - *بالإنجليزية:* `"...Root... walks... without soil? [GLYPH: BROKEN SUN]... Rust eats the song under stone... Snuff—no—wake... the third pulse."`
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight & Tunic:** في الأولى تخلق الأصوات الغريبة المميزة لكل قبيلة (لغة *Mantis*، همهمات *Grubs*، تمتمات *Mosskin*) والنقوش المبتورة إحساساً أثرياً ساحراً، ولا عجب أن تصف تدوينة [Hollow Knight, Metroidvanias, and Storytelling — Mechanics of Magic](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) عالمها بأنه معقد ومخبأ لمن ينقّب. بينما حوّلت *Tunic* لغتها المرسومة داخل كتيّب اللعبة كله إلى أعظم لغز استكشافي تتفتح فيه الكلمات والأسرار مع نمو فهم اللاعب.
-- **Hyper Light Drifter:** يبيّن مقال [Hyper Light Drifter and a World Without Words — Medium](https://medium.com/@thepirakaslayer/hyper-light-drifter-and-a-world-without-words-1920ea8148d6) كيف نجحت اللعبة في نقل مأساة كاملة عبر متتاليات *Pictograms* صامتة تغني عن أي ترجمة مباشرة وتجبر خيال اللاعب على سدّ الفجوات بشعور شخصي عميق.
-
-### 5. تطبيقها في الإنتاج
-صمّم نظام `GlyphInline` بسيط داخل `RichTextLabel` (`[img=24]res://ui/glyphs/sun.png[/img]`) لعرض رموز متسقة داخل الجمل العربية والإنجليزية دون الحاجة لتأليف خط أبجدي كامل إذا كان فريقك صغيراً. اربط كل نص مشفّر بمعرف `comprehension_flag`؛ قبل امتلاك اللاعب للأداة يعرض النص الجزئي/الرمزي، وبعدها يكشف ترجمة أدق لكنها تحافظ على غرابة الاستعارة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-لا تُخفِ تعليمات قتالية مصيرية أو توجيهات بقاء حرجة خلف لغة مشفّرة لا تُفهم إلا بعد ثلاث ساعات؛ الغموض اللغوي مخصّص لبناء الدهشة والتاريخ والأسرار الاختيارية. وإذا تحدّث نصف طاقم اللعبة بلغة مكسّرة مرهقة للقراءة، سئم اللاعب وتوقف عن الاكتراث بمعرفة ما يقولونه.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يخرج اللاعب من لقاء كائن غريب أو قراءة نقش عتيق بشعور "أفهم نصف ما يقصده... وأريد بشدة أن أعرف الباقي"؟
-> **شرط الرفض:** إذا تحدث المخلوق القديم بلغة عصرية سلسة تشبه بقية البشر في المدينة، أو إذا كان النص المشفّر مجرد حروف عشوائية لا تمنح أي خيط دلالي ولا تتطور مع الاستكشاف، فالآلية فاشلة.
-
----
-
-## 17. خيارات الكذب والمراوغة والتحدّي في الردود (Deceptive, Defiant & Attitude-Driven Dialogue Choices)
-
-### 1. الجوهر البشري
-في معظم الألعاب المقلدة، تتحول خيارات الحوار إلى نموذج استبيان بيروقراطي بارد: `[1. موافق]`، `[2. رافض]`، `[3. أخبرني المزيد عن التاريخ]`. هذا التصميم يقتل الإحساس بأن البطل إنسان له أعصاب وكبرياء وعيوب. في ألعاب الأكشن القصصية ذات الشخصية القوية، لا يختار اللاعب بين "طيب" و"شرير" كآلة، بل يختار **الوضعية النفسية للبطل تحت الضغط**: هل يكذب بدم بارد؟ هل يراوغ بسخرية لاذعة؟ هل يبصق التحدي في وجه من يهدده؟ أم يبتلع إهانته بصمت بارد ليحصل على ما يريد؟ هذه الخيارات تجعل الحوار نفسه امتداداً لأسلوب لعبك.
-
-### 2. التنفيذ العملي
-- **حذف ثلاثية الاستبيان الميتة:** امنع تماماً خيارات (`نعم / لا / أخبرني المزيد`) بصيغتها الحرفية؛ استبدل كل خيار بجملة قصيرة مشحونة بموقف ونبرة (3 إلى 7 كلمات فقط) تعبّر عما سيفعله البطل نفسياً.
-- **مصفوفة المواقف الأربعة (Attitude Palette):** وزّع الخيارات المتاحة في اللحظات المحورية (2 إلى 3 خيارات كحد أقصى للسرعة) على نكهات متمايزة حقيقية: **تحدٍّ حاد**، **كذبة باردة/مراوغة**، **صدق جريح**، أو **صمت متعمد**.
-- **الوفاء الدقيق بين نص الخيار والنص المنطوق:** لا تكتب خياراً يبدو هادئاً ("سأفكر في الأمر") ثم ينفجر البطل بالصراخ والشتم؛ اجعل صياغة الخيار نفسه تقطر بالنبرة الحقيقية التي سيسمعها اللاعب، ويفضّل في الألعاب السريعة أن ينطق البطل نفس السطر المختار حرفياً أو نسخة أدق منه مباشرة.
-- **كشف الكذب كمكافأة درامية:** عندما يختار اللاعب الكذب على شخصية ذكية، دعها أحياناً تكتشف كذبته وتبتسم ببرود أو تذكرها له بعد ثلاث ساعات؛ حين يدرك اللاعب أن كذبته حُفظت في ذاكرة اللعبة سيبدأ بالتفكير بجدية في كل ردّ.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — قائمة خدمات حكومية ميتة):**
-  - *بالعربية:* `[1. نعم، أنا من أخذ المفتاح]` / `[2. لا، لم آخذ المفتاح]` / `[3. ما هو هذا المفتاح؟]`
-  - *بالإنجليزية:* `[1. Yes, I took the key.]` / `[2. No, I didn't take the key.]` / `[3. What is this key?]`
-- **حيّ ✅ (ذائقة بشرية — ثلاثة مواقف حية تشكل شخصية البطل):**
-  - *بالعربية الحية:*
-    - `[1. (مراوغة) "مفتاح؟ ظننتُ أنكم لا تقفلون أقفاص الموتى."]`
-    - `[2. (تحدٍّ) "أخذتُه... إن كنتَ تريده فتعالَ وانتزعه من جيبي."]`
-    - `[3. (كذبة باردة) "الحارس الأعرج أخذه قبل أن أصل. اسأله إن وجدتَه."]`
-  - *بالإنجليزية:*
-    - `[1. "A key? Thought you didn't lock cages for dead men."]`
-    - `[2. "Took it. Want it back, come reach into my pocket."]`
-    - `[3. "The limping guard grabbed it before I got here. Ask him if you find him."]`
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Katana ZERO:** تضع اللعبة خيارات وقحة وكاذبة ومتمردة في وجه الطبيب النفسي وموظفة الاستقبال والقتلة؛ يمكنك الكذب حول الكوابيس أو إهانة الطبيب أو الالتزام ببرود، فتتغير ردود الأفعال. ويذكر [How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes) أن *Stander* تعمّد أن تكون الخيارات صغيرة حتى لا ترهق اللاعب، ويتناول الثيمة أيضاً [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e).
-- **Nine Sols:** رغم أن *Yi* شخصية محددة الملامح وليس صفحة بيضاء، تمنح اختياراته المحدودة في اللحظات الحرجة (كطريقة التعامل مع مصائر بعض الـ *Sols* أو وعوده للطفل) وزناً أخلاقياً حقيقياً يعبّر عن صراعه بين برود الانتقام وبقايا الرحمة.
-
-### 5. تطبيقها في الإنتاج
-لا تبنِ نظام "نقاط أخلاقية (Karma Meter)" ساذجاً يجمع `+10 طيب / -10 شرير`، فهذا يقتل صدق الخيارات؛ بل خزّن وسوماً سردية نوعية صغيرة (`lied_to_warden = true`, `provoked_captain = true`) لا يتجاوز عددها 12–15 وسماً عبر اللعبة كلها، واستدعِها في 2–3 مواقف لاحقة مؤثرة لتضرب اللاعب بشعور المراقبة الحقيقية دون تفجير نطاق الكتابة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت خياراتك الثلاثة تعيد كلها نفس الردّ الحرفي من الطرف الآخر ("حسناً، على أي حال...") فسيكتشف اللاعب الخدعة خلال دقائق ويفقد ثقته بنظام الحوار كله؛ يجب أن يختلف على الأقل السطر الردّي المباشر التالي ليعترف بموقفك حتى لو عاد المسار العام إلى نفس النقطة بعد ذلك.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تشعر وأنت تقرأ خيارات الرد أنك تختار **أسلوب صمود البطل ومزاجه**، لا أنك تضغط أزرار تنقّل في قائمة معلومات؟
-> **شرط الرفض:** إذا احتوت أكثر من 25% من قوائم الخيارات على "أخبرني المزيد عن X" أو "نعم / لا" بصيغة جافة بلا نبرة، فالقوائم ميتة ويجب إعادة صياغتها كمواقف درامية.
-
----
-
-## 18. التباين الإيقاعي بين الحديث اليومي والضربة العاطفية (Tonal Contrast Between Mundane Banter and Emotional Gut-Punch)
-
-### 1. الجوهر البشري
-لا شيء يُخدّر القلب أسرع من الميلودراما المستمرة؛ إذا كان كل مشهد في لعبتك صراخاً ومأساةً وبكاءً على أطلال العالم، فلن يتأثر اللاعب حين تحدث الكارثة الحقيقية لأن سمعه العاطفي احترق منذ الساعة الأولى. أعظم الكتّاب يبنون الضربة العاطفية داخل **إطار يومي دافئ وعادي**: شخصيتان تتذمران من طعم الحساء، أو تتشاحنان على من سرق المعطف، أو تضحكان على ذكرى صغيرة تافهة... وفجأة، في السطر الرابع وبنبرة هادئة تماماً، تنزلق جملة صادقة واحدة تكشف الفقد أو الموت القادم فتضرب الصدر كطلقة غير متوقعة. اليوميّ البسيط هو الذي يمنح المأساة وزناً بشرياً يُبكي اللاعب.
-
-### 2. التنفيذ العملي
-- **قاعدة "ثلاث نبضات دافئة ثم الشرخ" (3 Warm Beats -> 1 Fracture):** في المشاهد الهادئة بين الغارات، ابدأ بثلاثة تبادلات مادية صغيرة يومية (تصليح حذاء، مذاق قهوة، نكتة عابرة عن الطقس)، ثم اسحب البساط بجملة واحدة قصيرة تلامس الجرح الحقيقي دون موسيقى صاخبة أو تمهيد مسرحي.
-- **الصوت الخافت في لحظة الانكسار:** عندما تصل الضربة العاطفية، **اخفض** درجة الصخب اللغوي بدلاً من رفعها؛ لا علامات تعجب، لا استعارات ضخمة — بل جملة قصيرة عارية بصدق قاسٍ ("لم أجد اسمه على قائمة العائدين.").
-- **العودة المتعمدة للتفصيل اليومي بعد الضربة:** بعد أن تلقى الجملة الموجعة وتمرّ ثانية صمت (`[pause=0.6]`)، اجعل الشخصية تعود فوراً إلى تفاصيلها اليومية ("على أي حال... الحساء برد. كُل قبل أن تخرج.")؛ هذا الكتمان البشري يضاعف غصة الحلق ثلاث مرات.
-- **منع الموسيقى الحزينة الفجّة قبل الأوان:** أبقِ موسيقى المقر الهادئة أو أصوات النار والطرق كما هي حتى لحظة الشرخ تماماً، ثم أطفئ طبقة إيقاعية واحدة فقط بدلاً من إطلاق كمان حزين مبتذل يفضح اللحظة مسبقاً.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — ميلودراما صارخة منذ الكلمة الأولى):**
-  - *بالعربية:* «آه يا صديقي! إن حياتنا مليئة بالألم والفقدان! أخشى أنني لن أراك مجدداً بعد هذه المعركة القاسية، وقلبي يتمزق حزناً على كل من فقدناهم!»
-  - *بالإنجليزية:* `"Oh my friend! Our lives are full of pain and loss! I fear I will never see you again after this cruel battle, and my heart is breaking for everyone we lost!"`
-- **حيّ ✅ (ذائقة بشرية — تفاصيل يومية دافئة تخبّئ طعنة هادئة):**
-  - *بالعربية الحية:*
-    الرفيق *(يرتق كمّ سترته)*: «أصلحتُ لك الحزام... المرة القادمة لا تقفز على حديدٍ مسنّن ببطنك.»
-    البطل: «أنتِ تبالغين، كان جرحاً سطحياً.»
-    الرفيق *(يتوقف الخيط في يدها ثانية واحدة)*: «أعرف... لكنني لم أعد أملك قماشاً يكفي لسترِ من لا يعودون. خذ الحزام... وعُد قبل أن تبرد النار.»
-  - *بالإنجليزية:*
-    Ally *(stitching a torn strap)*: `"Fixed your belt. Next time, don't land belly-first on jagged iron."`
-    Hero: `"You're exaggerating. Barely scratched me."`
-    Ally *(needle pauses one beat)*: `"I know. I'm just running out of spare cloth for people who don't come back. Take it. Be back before the coals die."`
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** تجعل تفاصيل الحياة اليومية في القصر (تنظيف *Dusa*، بيروقراطية السجلات، شكوى *Achilles* الهادئة) لحظات الانكسار الحقيقية، كقصة *Orpheus & Eurydice* أو مواجهة *Persephone*، صادقةً وموجعة لأننا عشنا معهم يومياتهم أولاً. ويقول *Kasavin* إنه ركّز الكتابة على الشخصيات ومنح كلاً منها شخصية واهتمامات واضحة ([ScreenHub — Supergiant's Unique Approach to Narrative](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/))، وإنه يريدك أن تشعر بأن اللعبة منتبهة ([How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death)).
-- **Celeste & Nine Sols:** في *Celeste* تبدأ جلسة النار بين *Madeline* و*Theo* بسيلفي مضحك ومزاح عادي عن وسائل التواصل، ثم تنزلق فجأة إلى اعتراف عارٍ بالاكتئاب ونوبات الهلع يمسّ القلب؛ وبالمثل في *Nine Sols* تجعل ألعاب الطاولة والرسم البسيط مع *Shuanshuan* كل صدمة مأساوية لاحقة أشد إيلاماً بمرات.
-
-### 5. تطبيقها في الإنتاج
-صمّم جدول إيقاع المقر (`Hub Pacing Table`) بحيث يضم بعد كل جولتين قتاليتين "مشهد دفء عادي" قصير لا يتجاوز 20 ثانية (طعام، إصلاح عتاد، مزاح يومي)، واجعل المشاهد ذات الضربة العاطفية الكبرى تبدأ دائماً داخل **نفس القالب البصري والمكاني اليومي** بلا انتقال قسري إلى مشهد سينمائي معتم؛ المفاجأة البصرية والسمعية هي نصف قوّة الضربة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا طالت الثرثرة اليومية بلا مبرر وبلا شحنة تحتية (5 دقائق عن أنواع الشاي دون رابط نفسي بالقصة)، ملّ اللاعب من البطء. كما أن تكرار خدعة "حديث عادي ثم اعتراف موجع" في كل لقاء يحوّل الصدق إلى قالب ميكانيكي مكشوف يفقد عنصر المباغتة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تملك شخصياتك القتالية تفاصيل يومية عادية صغيرة تتحدث عنها بين الجولات، تجعل لحظة الألم الصامتة حين تأتي تصدم اللاعب على حين غرة؟
-> **شرط الرفض:** إذا كانت الشخصيات لا تتحدث أبداً إلا عن "المصير والمعركة والظلام والألم" بنبرة تراجيدية موحدة من البداية للنهاية، فالعاطفة محروقة ومفتعلة.
-
----
-
-## 19. كسر بصمة الذكاء الاصطناعي ومتلازمة الصوت الواحد (Anti-AI Slop: Breaking Uniform Cadence & Literal Emotion)
-
-### 1. الجوهر البشري
-اللاعب اليوم صار يشمّ رائحة "كتابة الـ AI Slop" في أول ثلاثين ثانية: جمل متساوية الطول بشكل مريب، توازن بلاغي ثلاثي متكرر ("ليس مجرد سيف، بل رمز للأمل والشجاعة والتضحية")، شخصيات تصرّح بمشاعرها بصدق ساذج، وخواتيم خطابية درامية مصقولة أكثر من اللازم. الكتابة البشرية الحية غير متماثلة، خشنة الحواف أحياناً، تقطع نفسها، تترك جملة ناقصة، وتُخطئ التقدير لأن المتحدث إنسان من لحم وأعصاب لا نموذجاً لغوياً يحاول إرضاء الجميع. تطهير النص من هذه البصمة الآلية هو خط الدفاع الأول عن روح لعبتك.
-
-### 2. التنفيذ العملي
-- **القائمة السوداء لقوالب AI (The AI-Slop Kill List):** ابحث بالـ `grep` واحذف بلا رحمة كل الصيغ التالية في المسودات العربية والإنجليزية:
-  - صيغة النفي-الإثبات المبتذلة: `"It's not just X—it's Y"` / «الأمر لا يتعلق بـ X فحسب، بل بـ Y!».
-  - التثليث البلاغي المصطنع: «القوة، الشجاعة، والأمل» / «في هذا العالم المليء بالأسرار والظلال والمخاطر».
-  - الكلمات المتورمة الميتة: `"echoes"`, `"whispers"`, `"tapestry"`, `"testament"`, `"delve"`, `"shattered"`, «أصداء الماضي»، «همسات القدر»، «نسيج المصير»، «شهادة على...».
-- **كسر التماثل الإيقاعي (Asymmetric Rhythm Injection):** بعد كتابة مشهد، راقب طول الجمل المتتالية؛ إذا جاءت أربع جمل متتالية بين 10 و14 كلمة فاكسرها عمداً: جملة من كلمتين، ثم جملة مقطوعة في منتصفها، ثم جملة سريعة، ثم صمت.
-- **حذف الجملة الختامية "الحكيمة" (Cut the Thesis Line):** يميل الذكاء الاصطناعي والكاتب القلق إلى ختم كل مشهد بجملة تلخّص العِبرة («وهكذا ندرك أن الانتقام لا يعيد الموتى...»). احذف آخر سطر من 70% من مسوداتك وستكتشف أن المشهد صار فجأة أعمق وأحدّ.
-- **حقن العيب البشري والتفصيل النوعي:** استبدل كل عبارة مجردة عامة ("أشعر بثقل الماضي") بتفصيل حسي ضيق محدد ("ما زال صوت صرير ذلك الباب يوقظني عند الثالثة فجراً").
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — كل علامات البصمة الآلية في سطرين):**
-  - *بالعربية:* «هذه المعركة ليست مجرد صراع على البقاء، بل هي شهادة على أصداء الماضي وهمسات القدر. أشعر بثقل الخيانة والغضب في قلبي، لكن الأمل والعزيمة والتضحية ستنير طريقنا في هذا الظلام!»
-  - *بالإنجليزية:* `"This battle isn't just a fight for survival—it's a testament to the echoes of the past and whispers of fate. I feel the weight of betrayal, yet hope, courage, and sacrifice will light our path!"`
-- **حيّ ✅ (ذائقة بشرية — حادّة، غير مصقولة، بلا حكمة زائفة):**
-  - *بالعربية الحية:* «وفّر خطبك للمدينة. أنا هنا لأنني وعدتُه ألا أترك جثته للغربان... ثم أغلق هذا الباب ورائي للأبد.»
-  - *بالإنجليزية:* `"Save the speech for the city. I'm here because I promised not to leave him for the crows—then I'm shutting this door behind me."`
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades & Katana ZERO:** تعدّ محاضرة [(301) Game Writing — GDC Vault](<https://gdcvault.com/play/1015167/(301)-Game-Writing>) إيجاد صوت متفرد لكل شخصية تحدياً أساسياً، ويدعو مقال [8 Key Principles of Writing Effective Game Dialogue](https://www.gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue) إلى الإيجاز وتمييز الشخصيات؛ وفي *Katana ZERO* يتقطع كلام الشخصيات بالعصبية والفظاظة والانحراف غير المتوقع، بينما تنجح *Hades* في جعل آلهة الأولمب يتحدثون بشذرات شخصية متقلبة وغيورة تفتقد الكمال البلاغي البارد فتبدو حية فوراً.
-- **Celeste:** حين تنهار *Madeline* لا تلقي خطبة متوازنة عن "رحلة الشفاء والأمل"، بل تقول جملاً مرتبكة، متناقضة، وقصيرة تفضح ذعرها البشري الحقيقي دون أي تلميع خطابي.
-
-### 5. تطبيقها في الإنتاج
-أضف سكريبت فحص آلي بسيط (`check_ai_slop.py`) ضمن مسار مراجعة النصوص يرصد تكرار العبارات المحظورة (`ليست مجرد ... بل`, `أصداء`, `همسات القدر`, `أشعر بـ`, `not just .* it's`, `testament to`, `tapestry`) ويرفع تنبيهاً للمحرر البشري عند ظهورها. لكن الأهم من السكريبت هو **جلسة القراءة المسرحية (Table Read)**: اقرأ الحوار بصوت عالٍ مع شخص آخر؛ اللسان البشري يفضح الجملة الآلية فوراً بالتعثّر أو الابتسامة المحرَجة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في تقطيع الجمل وتخشينها حتى فقد النص سلاسته ووضوحه، أو إذا حاولت كسر القواعد لمجرد الاستعراض حتى مع شخصية متكلمة رصينة (كقاضٍ أو ملك مثقف يفترض فعلاً أن يتكلم بتوازن بلاغي)، خسرت تنوع الأصوات. التوازن البلاغي مقبول فقط حين يكون **سمة شخصية محددة** تسخر منها شخصيات أخرى، لا حين يكون صوت اللعبة كلها.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا قرأتَ 10 سطور عشوائية من حواراتك بصوت عالٍ دون ذكر مصدرها، هل سيجزم مستمع خبير بأنها كُتبت بيد إنسان عاش الشخصية لا بنموذج لغوي يرصّ العبارات الجاهزة؟
-> **شرط الرفض:** إذا تكرر قالب "ليس مجرد X بل Y"، أو التثليث البلاغي المصطنع، أو خواتيم الحِكم التلخيصية في أكثر من مشهد واحد، فالنص مصاب بـ *AI Slop* ويحتاج إعادة كتابة بشرية كاملة.
-
----
-
-## 20. توجيه الأداء الصوتي المرن للحوارات المعيارية المترابطة (Voice Direction Pipeline for Modular Reactive Lines)
-
-### 1. الجوهر البشري
-حين تقرر إضافة تمثيل صوتي (كامل أو جزئي) للعبة أكشن روقلايت تعتمد حوارات تفاعلية ديناميكية، يبرز عدوّ خفي يدمّر الانغماس في لحظة: **اللحام الصوتي النشاز (Audio Stitching Seam)** — حيث تسمع جملة بدأت بنبرة دافئة، ثم فجأة تلتصق بها كلمة سلاح أو اسم زعيم مُسجّلة في يوم آخر بنبرة أعلى وإيقاع تنفس مختلف، فتبدو الشخصية كروبوت محطة قطار يقرأ رقم الرحلة! الكتابة للصوت التفاعلي تختلف جذرياً عن الكتابة للورق؛ إذ يجب أن تُكتب الجملة وتُوجَّه للممثل من البداية لإيقاع التنفس البشري الحقيقي وربط المشاهد بسلاسة غير محسوسة.
-
-### 2. التنفيذ العملي
-- **حظر لصق المتغيرات داخل منتصف الجملة المنطوقة:** لا تسجّل أبداً `"لقد هُزمتَ على يد [اسم_الزعيم] باستخدام [اسم_السلاح]"` كمقاطع ملصقة؛ في العربية خصوصاً يفضح الإعراب والتنغيم والوصل الصوتي أي لصق فوراً. سجّل كل جملة كوحدة نفسية واحدة كاملة، أو افصل العبارتين بوقفة درامية حقيقية (`0.35–0.5s`) تبرر تغيّر النبرة.
-- **بطاقة التوجيه الثلاثية للممثل (3-Field Recording Script):** بجانب كل سطر في ملف التسجيل (`VO_Script.csv`)، أضف ثلاثة حقول إلزامية: (1) **السياق الفيزيائي** ("يلهث بعد ركض / يهمس عبر باب مغلق / يبتسم بسخرية باردة")، (2) **السطر السابق الذي يرد عليه** حتى يلتقط الممثل إيقاع الإجابة الصحيح، (3) **حدّ المدة الزمنية (`Max Sec`)** حتى لا يطيل الممثل سطراً قتالياً خاطفاً إلى 6 ثوانٍ.
-- **التقاطع الإيقاعي مع مؤثرات اللعب:** اكتب الجمل التي تُنطق وسط القتال بمقاطع قصيرة حادة منفتحة المخارج وتنتهي بقوة واضحة دون خفوت ناعم يضيع تحت صوت السيوف والانفجارات.
-- **البديل الذكي للفرق الصغيرة (Partial Expressive VO):** إذا كانت الميزانية لا تكفي لـ 15 ألف سطر كامل، لا تُسجّل تمثيلاً رخيصاً مسطحاً؛ سجّل 8–12 تعبيراً صوتياً قصيراً عالي الجودة لكل شخصية (ضحكة جافة، تنهيدة، همهمة غضب، نداء قتالي) تُشغَّل عند بداية كل مربع نص كما تفعل *Hollow Knight* أو *Blasphemous* في نسخها المختصرة، فتكسب 80% من الأثر بـ 10% من التكلفة.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — تركيب صوتي مقطّع وأداء منبت عن المشهد):**
-  - *ملف التسجيل:* `"لقد سقطتَ مجدداً في "` + `[غابة_الرماد.wav]` + `" بسبب "` + `[السهم_السام.wav]` *(نبرة متقطعة كآلة ردّ آلي، وبلا أي ملاحظة للممثل عن حالته النفسية).*
-  - *بالإنجليزية:* Stitched robot segments `"You fell again in "` + `[Ash_Forest.wav]` + `" because of "` + `[Poison_Arrow.wav]` with flat announcer cadence.
-- **حيّ ✅ (ذائقة بشرية — وحدة نَفَس كاملة وتوجيه سياقي دقيق):**
-  - *ملف التسجيل:*
-    `[السياق: سخرية دافئة متعبة، يرد على بطل ينفض الرماد عن كتفيه | المدة القصوى: 3.2ث]`
-    *عربي:* «رمادُ الغابة ما زال في شعرك... وسهامهم ما زالت لا تعرف المزاح، أليس كذلك؟»
-    *EN:* `"Forest ash still in your hair. Guess their archers still don't joke around."`
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** أعلن خبر [Dive Into the Dialogue of Hades at GDC 2021](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021) أن *Greg Kasavin* و*Darren Korb* سيتناولان كيف حُسّن النص الضخم ليناسب الإنتاج الصوتي، في لقاء بين تصميم السرد وهندسة الصوت. والنتيجة في اللعبة محادثة متقطعة عبر عشرات الجولات تبقى سلسة، لا يتداخل فيها صوتان في اللحظة نفسها.
-- **Blasphemous:** أضاف التمثيل الصوتي، خصوصاً الدبلجة الإسبانية التي وصلت لاحقاً، ثقلاً إلى الجمل الطقسية بمخارج ووقفات تحمل روح المكان. وعن المؤثرات الثقافية وراء السلسلة انظر [How Language Barriers and Cultural Influences Led to Blasphemous 2 — Epic Games](https://store.epicgames.com/news/how-language-barriers-and-cultural-influences-led-to-the-creation-of-blasphemous-2).
-
-### 5. تطبيقها في الإنتاج
-أدرج لكل سطر صوتي في `AudioStreamPlayer` معرّف قناة (`VoiceChannel`) مع قاعدة قطع ذكية (`Interrupt Priority`): الحوار القصصي يقطع الـ *Bark* القتالي بـ `fade_out = 0.08s` كي لا يتكلم الممثل فوق نفسه، بينما يرفض الـ *Bark* الجديد التشغيل إذا كان السطر الحالي أعلى أولوية. وحافظ في التوجيه العربي على معادلة مستوى الصوت (`-14 LUFS`) وضبط وضوح مخارج الحروف الحلقية والمطبقة (ع، ح، ق، ص، ط) فوق طبقة الموسيقى عبر `Ducking` تلقائي بمقدار `-3.5 dB` أثناء نطق الجملة.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-تسجيل تمثيل صوتي كامل بممثلين غير متقنين أو بأصوات ذكاء اصطناعي رخيصة مسطحة أسوأ بكثير من لعبة صامتة بإيقاع طباعي حيّ؛ الصوت الميت يفضح نفسه في أول ثلاث ثوانٍ ويدمّر أجمل نص مكتوب. كما أن عدم توحيد بيئة التسجيل (`Room Tone` و`EQ`) بين جلسة وأخرى يُشعر اللاعب بأن الشخصية انتقلت فجأة من قصر إلى حمام صدى في وسط المشهد.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أغمضتَ عينيك واستمعتَ لخمسة سطور تفاعلية متتالية داخل المقر وأثناء القتال، هل تسمع إنساناً يتنفس داخل المكان نفسه دون أي قفزة نشاز في النبرة أو اللحام الصوتي؟
-> **شرط الرفض:** إذا سمعتَ لصقاً آلياً لكلمات متغيرة داخل الجملة، أو تضارباً بين نبرة الممثل الهادئة ولحظة موت عاجلة في المشهد، فالتوجيه الصوتي مكسور ويجب إعادة التسجيل أو التحول لتعبيرات صوتية قصيرة مركّزة.
-
-
----
-
-## 21. الجمل الأيقونية المستحقة ضد الشعارات المفتعلة (Earned Iconic Lines vs. Forced Catchphrases)
-
-### 1. الجوهر البشري
-يعرف اللاعبون الجملة الأيقونية الخالدة من الشعار التسويقي المفتعل بحدسٍ لا يخطئ: الشعار المفتعل يُلقى في وجهك من الدقيقة الأولى كملصق ترويجي ("الموت مجرد بداية!" أو "الظلام لن ينتصر!") ويُكرر حتى التقيؤ، بينما الجملة الأيقونية الحقيقية تأتي عاريةً، قصيرةً، ومشحونة بساعات كاملة من اللعب الصامت والمعاناة حتى تنفجر في ذروتها كطلقة تبقى محفورة في الذاكرة لسنوات. سرّ الخلود ليس في فخامة الكلمات بل في **ثمن الصراع الذي دُفع قبل أن تُنطق**. الكاتب العظيم يصنع اللحظة التي تستحق الجملة، لا الجملة التي تطلب التصفيق.
-
-### 2. التنفيذ العملي
-- **قاعدة الـ 3 إلى 7 كلمات للذروة (Iconic Economy):** أعظم الجمل الخالدة في الأكشن والاستكشاف نادرة وطويلة الأثر لكنها قصيرة اللفظ (3–7 كلمات)؛ كلما زاد عدد الكلمات حول النواة القاتلة، خفّت حدّتها وتشتت وقعها.
-- **ممنوع التكرار القسري (Zero Catchphrase Spam):** لا تجعل الجملة الأيقونية تُنطق أكثر من مرتين في اللعبة كلها — مرةً عابرةً مبكرة تبدو عادية أو غامضة، ومرةً ثانية في ذروة الصراع بعد أن يتغيّر معناها بالكامل بفضل ما اكتشفه اللاعب.
-- **البناء الصامت قبل النطق (The Earned Runway):** لا ترمِ جملة مصيرية إلا بعد أن يقطع اللاعب اختباراً جسدياً أو أخلاقياً حقيقياً (هزيمة شاقة، كشف خيانة، عبور هاوية)؛ الجملة التي تأتي في الإعلان الترويجي قبل أن يهتم اللاعب بالشخصية تبدو فارغة.
-- **اختبار الصدى بعد أسبوع:** اسأل نفسك: هل هذه الجملة مقتبسة لأنها **تُلخّص المفارقة المؤلمة في قلب اللعبة**، أم لأنها جملة تحفيزية عامة تصلح لخلفية هاتف أو إعلان رياضي؟ احذف كل جملة تصلح لأكثر من لعبة واحدة.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — شعار تسويقي متضخم يصلح لأي لعبة أكشن):**
-  - *بالعربية:* «حين يسقط النور، سأنهض من الرماد! لأن الأبطال الحقيقيين لا يموتون أبداً!»
-  - *بالإنجليزية:* `"When the light falls, I will rise from the ashes! Because true heroes never die!"`
-- **حيّ ✅ (ذائقة بشرية — سطر عارٍ يلسع لأنك دفعت ثمنه عبر اللعبة):**
-  - *بالعربية الحية (يقوله الرفيق الذي أبقيتَه حيّاً فقط ليفتح لك البوابة الأخيرة):* «ألم أقل لك... لا أحد يخرج من هنا بيدين نظيفتين؟» *(أو جملة الزعيم الأخير الصامت طوال اللعبة حين يكسر صمته لأول مرة):* «لا ثمنَ أغلى من التاج... إلا من يرتديه.»
-  - *بالإنجليزية:* `"Told you—nobody walks out of here with clean hands."` / `"No cost too great."`
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hollow Knight & Hotline Miami:** جملة `"No cost too great"` في *Hollow Knight* (خمس كلمات فقط) تهزّ اللاعبين إلى اليوم لأنها لم تُطبع كشعار دعائي، بل وُجدت وسط جثث الأبناء المرفوضين في *The Abyss* ففضحت مأساة الملك الباهت بأكملها. وبالمثل يطرح سؤال `"Do you like hurting other people?"` في *Hotline Miami*، والذي يرتبط إرثه بتحليل [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e)، طعنةً أخلاقية صارت أيقونة لأنها تضرب لذة اللاعب نفسه أثناء اللعب.
-- **Hades & Katana ZERO:** يذكّر مقال [8 Key Principles of Writing Effective Game Dialogue](https://www.gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue) بأن أغلب اللاعبين لن يتذكروا سطراً مما كتبت بعد أسبوع. وما ينجو من الجمل يولد غالباً من توتر درامي متراكم لا من التنميق؛ مثل جملة *Hades* المقتضبة بعد أول انتصار لـ *Zagreus* عليه أو ترديد عبارة *"There is no escape"* التي يتحول معناها من تهديد إلى تحدٍّ وجودي.
-
-### 5. تطبيقها في الإنتاج
-اختر في مرحلة التخطيط السردي **جملتين أو ثلاث جمل محورية فقط** للعبة بأكملها، وثبّتها في قمة وثيقة القصة كـ `Anchor Lines`. صمّم إخراج اللحظة المحيطة بها بعناية: وقفة صوتية قصيرة (`0.4s` صمت موسيقي)، تباين لوني أو تقريب طفيف للكاميرا، مع منع أي عنصر واجهة (`HUD`) مزعج من تغطية الشاشة أثناء ظهورها.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-محاولة جعل كل سطر في اللعبة "جملة أيقونية قابلة للاقتباس" يحوّل الشخصيات إلى تماثيل تتبادل الحِكم الفلسفية في كل غرفة ويقتل عفوية الحديث اليومي. الجملة الأيقونية لا تلمع إلا لأن 95% من الحوار قبلها بسيط، طبيعي، وعادي.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تنتمي جملة الذروة في لعبتك حصرياً لقصة هذا العالم وجرحه المحدد، بحيث لا يمكن نقلها إلى لعبة أكشن أخرى دون أن تفقد معناها؟
-> **شرط الرفض:** إذا بدت الجملة كشعار تحفيزي عام يصلح لملصق أي لعبة فانتازيا ("الظلام قادم، لكن أملي أقوى!"), فاشطبها فوراً.
-
----
-
-## 22. كلمات الوداع والاعتراف الأخير بعد سقوط الخصم (Dying Words & Post-Defeat Humanizing Reckonings)
-
-### 1. الجوهر البشري
-في اللحظة التي تسقط فيها شريط صحة زعيم أذاقك المرّ عشر مرات متتالية، يعيش اللاعب نشوة غضب وانتصار خام. لكن ألعاب الميترويدفينيا والروقلايت العظيمة لا تترك هذه اللحظة تمرّ كشطب اسم من قائمة؛ بل تستثمر الثواني الستّ التي يتهاوى فيها الزعيم على ركبتيه لترمي سطراً أخيراً يقلب طعم النصر في فمك: خوفاً صغيراً، اعترافاً بأنه كان يحمي شيئاً ما، أو راحةً غريبة من انتهاء عذابه. فجأةً، يتحول الانتصار العضلي إلى وخزة ضمير إنسانية تجعل اللاعب يحدّق في الشاشة صامتاً وهو لا يريد مغادرة الغرفة بعد.
-
-### 2. التنفيذ العملي
-- **قاعدة "كسر القناع الأخير" (Mask-Drop Rule):** اجعل جملة الموت تكشف الوجه الذي أخفاه الزعيم طوال المعركة؛ الجلاد المتعجرف يعترف بالإنهاك، الحارس المتوحش ينطق باسم الشخص الذي أقسم على حمايته، أو المتعصّب يشكّ لثانية واحدة في صدق من أرسله.
-- **ممنوع خطب الاحتضار الطويلة (Anti-Opera Dying Limit):** المحتضر الذي يتنفس دماً لا يلقي محاضرة تاريخية من ثلاث فقرات! احصر كلمات الوداع في **سطرين مقطّعين فقط** (10–18 كلمة إجمالاً) تتخللها وقفات نَفَس ثقيلة (`[pause=0.55]` و`[speed=0.45]`).
-- **فترة الصمت الذهبي بعد السقوط (Post-Kill Decompression):** بعد الضربة القاضية وتوقّف الضربة الكبير (*Hit-Stop*)، اخفض موسيقى المعركة فوراً إلى طبقة خافتة أو صوت ريح فقط لمدة 3–5 ثوانٍ قبل أن يظهر سطر الوداع، فلا تُدفن الكلمات تحت ضجيج القتال.
-- **عدم الإلغاء القسري لمسؤولية البطل:** لا تحوّل كل زعيم إلى ضحية مسكينة تماماً لتستدرّ الدمع الرخيص؛ أبقِ جريمته قائمة واجعل تعاطفك معه مُرّاً ومعقداً، لا تبريراً ساذجاً.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — وعيد كرتوني أو خطبة احتضار مملة):**
-  - *بالعربية:* «مستحيل! كيف استطعتَ هزيمتي وأنا الأقوى في المملكة؟! تباً لك أيها الحقير، لكن سيدي سينتقم منك وسيدمرك تماماً! آاااه!»
-  - *بالإنجليزية:* `"Impossible! How could you defeat me when I am the strongest?! Curse you, fool—my master will avenge me and destroy you! Aargh!"`
-- **حيّ ✅ (ذائقة بشرية — سطران عاريان يقلبان نشوة النصر إلى غصّة):**
-  - *بالعربية الحية (القائد الذي ظل يسدّ الجسر بشراسة صامتة):*
-    «سقطَ السيفُ أخيراً... `[pause=0.55]` إن عبرتَ البوابة... `[pause=0.45]` لا تفتح الغرفة الثالثة. `[pause=0.6]` لقد وعدتُها ألا يراها أحدٌ هكذا.»
-  - *بالإنجليزية:*
-    `"Blade finally dropped... [pause=0.55] If you cross the gate... [pause=0.45] don't open the third room. [pause=0.6] Promised her nobody'd see her like that."`
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Blasphemous:** بُنيت مواجهات مثل *Esdras* و*Crisanta* من مأساتهم وإيمانهم المكسور؛ فحين ينهار الخصم أو يتوقف القتال عند كشف الحقيقة عن أخته، تتحول الضربات التي تبادلتماها للتو إلى وجع مشترك وإنسانية ثقيلة بالذنب. وفي تحليل [Boss Design ft. Blasphemous — Snouk Design Notes](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/) أن ظهور الرفيقة في الطور الأخير يقلب إيقاع معركة *Esdras*.
-- **Nine Sols & Hollow Knight:** زعماء الـ *Sols* ليسوا وحوشاً بلا وجه، بل رفاق قدماء للبطل *Yi* يحمل كل منهم خياراً مأساوياً؛ وكلماتهم الأخيرة بعد سقوطهم تترك جرحاً أخلاقياً يتردد صداه في المقر. ويصف كاتب [Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview) خصوم اللعبة بأنهم أشرار ذوو حضور آسر. وفي *Hollow Knight* يكفي صوت الأنين الخافت والانكسار الجسدي حين يبدأ *The Hollow Knight* بطعن نفسه وسط المعركة ليغيّر مشاعر اللاعب من الحماس القتالي إلى الحزن الخالص.
-
-### 5. تطبيقها في الإنتاج
-افصل في آلة حالات الزعيم (`BossStateMachine`) بين حالة `STATE_DEATH_BLOW` (التأثير الحركي القاطع) وحالة `STATE_DYING_RECKONING` (جلوس الزعيم على ركبته لثوانٍ مع تعطيل الأعداء الصغار وفتح سطر الوداع)، ثم `STATE_REWARD_DROP` (تسليم الغنيمة أو القدرة). لا تُسقط الغنائم اللامعة والأرقام المتطايرة فوق وجه الزعيم وهو ينطق كلماته الأخيرة فتسرق عين اللاعب وتفسد هيبة اللحظة!
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تباكى كل زعيم في اللعبة بكلمات وداع حزينة، فقدت التقنية تأثيرها وتحوّلت إلى ابتزاز عاطفي متوقع وممل. بعض الخصوم يستحقون موتاً جافاً خاطفاً أو صمتاً بارداً أو ضحكةً ساخرة، حتى تبقى لحظات الوداع الإنسانية نادرةً وقاتلة الأثر حين تحدث.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** بعد هزيمة زعيم رئيسي، هل توقّف اللاعب ثانيتين يتأمل ما قاله الزعيم قبل سقوطه بدلاً من الركض فوراً لالتقاط النقود؟
-> **شرط الرفض:** إذا صرخ الزعيم عند موته بسطر وعيد كرتوني ("مستحيل! كيف هزمتني!") أو ألقى مونولوجاً طويلاً يشرح خطة الشرير الأكبر بينما الغنائم تلمع وتدور بجانبه، فاللحظة مقتولة.
-
----
-
-## 23. صمود منطق الحوار أمام ترتيب الاستكشاف غير الخطي (Order-Agnostic Dialogue Continuity)
-
-### 1. الجوهر البشري
-الجمال الحقيقي للميترويدفينيا والروقلايت هو الحرية: لاعبٌ يهزم زعيم الجبل قبل الغابة، وآخر يكتشف الممر السري في الساعة الثانية، وثالثٌ يصل للزعيم الأخير قبل أن يتحدث مع الحدّاد مرتين. لكن هذه الحرية تتحول إلى كابوس سردي فاضح حين تتحدث شخصية في المقر وكأنك لم تزر القلعة بعد بينما أنت تحمل تاج ملكها على رأسك! لا شيء يمزّق الإيمان بعالم اللعبة أسرع من شخصية تعاني من "فقدان ذاكرة خطي" يفترض أن كل اللاعبين ساروا على سكة قطار واحدة.
-
-### 2. التنفيذ العملي
-- **الكتابة بحالات الحقائق لا برقم الفصل (State-Driven, Not Chapter-Driven):** لا تربط سطراً حوارياً بـ `if chapter == 3`؛ اربطه مباشرةً بمجموعة الحقائق التي حققها اللاعب (`has_defeated_warden && !met_oracle`) حتى يعمل السطر بدقة مهما كان ترتيب الاكتشاف.
-- **تطعيم الـ "قبل/بعد" بنهايات مرنة (Branch-Safe Framing):** في السطور التي تذكر منطقة أو زعيمَين يمكن زيارتهما بأي ترتيب، اكتب الحوار الأساسي متمحوراً حول **الدافع والعلاقة**، وضع السطر الوحيد الذي يشير للزعيم الآخر داخل شرط منفصل (`if boss_b_dead -> variant_after` else `variant_before`).
-- **قاعدة التقادم الصامت (Stale-Line Expiration):** أضف لكل سطر حواري حقل `invalidate_if`؛ فمثلاً سطر "احذر من الحارس الذي يسدّ الجسر" يجب أن يُلغى فوراً من قائمة الانتظار بمجرد موت ذلك الحارس، حتى لا تنطقه الشخصية بعد ثلاث جولات وكأنها لم تسمع بموته.
-- **مصفوفة فحص المسارات المقلوبة (Reverse-Order QA Matrix):** اختبر اللعبة دائماً بثلاثة مسارات متطرفة قبل الإطلاق: (1) لاعب خارق ينهي الزعيم الأخير من المحاولة الثانية، (2) لاعب يتعثر 25 مرة في المنطقة الأولى، (3) لاعب يفتح المناطق بترتيب عكسي.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — تجاهل فاضح لما فعله اللاعب فعلياً):**
-  - *بالعربية (واللاعب قد قتل للتو "قائد البرج" وأخذ سيفه، يعود للمقر فتقول له الشخصية سطراً مؤجلاً قديماً):* «اسمع، إذا ذهبتَ يوماً إلى البرج فاحذر من قائده؛ لم يتمكن أحد من هزيمته بعد!»
-  - *بالإنجليزية:* `"If you ever go to the Tower, watch out for its captain—nobody has beaten him yet!"` *(while player holds the captain's sword).*
-- **حيّ ✅ (ذائقة بشرية — إلغاء السطر القديم + اعتراف فوري بالمسار غير المتوقع):**
-  - *بالعربية الحية (بفضل `invalidate_if: captain_dead` يُشطب التحذير القديم تلقائياً ويُفعّل سطر المسار العكسي):* «كنتُ سأحذرك من قائد البرج... لكن الخدش الأزرق على سيفك يقول إنني تأخرتُ كثيراً.»
-  - *بالإنجليزية:* `"Was going to warn you about the Tower captain... then I saw the blue notch on your blade. Guess I'm late."`
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** تبقى قصة *Zagreus* متماسكة سواء وصل إلى السطح في المحاولة العاشرة أو السبعين، أو بنى علاقته مع *Achilles* قبل *Megaera* أو العكس. يذكر خبر [Dive Into the Dialogue of Hades at GDC 2021](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021) أن *Early Access* ساعدت في تشكيل السرد، وينقل تقرير [How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death) أن الأحداث المكتوبة سلفاً تُختار بحسب ظرف اللاعب.
-- **Hollow Knight & Nine Sols:** في *Hollow Knight* يمكنك لقاء *Hornet* وفتح مناطق *Deepnest* و*City of Tears* و*Crystal Peak* بترتيبات مختلفة جذرياً دون أن ينهار منطق حوارات *Elderbug* أو *Quirrel*، لأن ردودهم مشروطة بما فُتح فعلياً في الخريطة لا بمسار خطي مفروض.
-
-### 5. تطبيقها في الإنتاج
-أضف في أداة التحقق من الحوارات (`validate_dialogue_graph.py`) قاعدة إلزامية: **كل سطر يحتوي في نصه على اسم زعيم أو منطقة مستقبلية يجب أن يملك شرط `invalidate_if`**، وإلا يرفضه الفاحص قبل الدمج. كما أضف أداة اختبار سريع في محرر *Godot* (`DebugWorldStatePreset`) تتيح للكاتب تبديل الأعلام السردية بضغطة زر ("زعيم 3 ميت، زعيم 1 حي") وقراءة كل الحوارات المتاحة في المقر خلال دقيقتين.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-محاولة كتابة 16 تنويعة مختلفة لكل جملة ثانوية لتغطية كل تبديل رياضي ممكن بين 4 زعماء ستفجّر ميزانية الكتابة والتوطين (`4! = 24` مساراً) دون داعٍ. الحل الذكي هو **إبطال السطور المتقادمة تلقائياً** + كتابة 2–3 سطور اعتراف مختصرة للمفاجآت الكبرى فقط (كالانتصار المبكر أو كسر الترتيب الشهير).
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا كسر اللاعب الترتيب المتوقع للمناطق أو هزم زعيماً متأخراً مبكراً، هل تتفادى الشخصيات أي تناقض زمني بل وتكافئ بعضها هذا الكسر بلمحة اعتراف ذكية؟
-> **شرط الرفض:** إذا نصحتك شخصية بالاستعداد لزعيمٍ قتلتَه قبل عشر دقائق، أو عرّفتك على صديق قابلته بالفعل، فنظام الشروط السردية مثقوب ويجب سدّه بـ `invalidate_if`.
-
----
-
-## 24. الالتفات للتفاصيل الصغيرة في عتاد البطل ومظهره (Micro-Reactive Recognition of Player Gear & Keepsakes)
-
-### 1. الجوهر البشري
-في ألعاب الروقلايت والميترويدفينيا، يختار اللاعب سلاحه وتمائمه وبناءه بعناية تعكس شخصيته وأسلوبه؛ هذه الخيارات ليست أرقام ضرر فحسب، بل هويته المرئية داخل العالم. عندما يقترب من شخصية في المقر أو يدخل على زعيم، فتلتفت الشخصية فجأة وتلاحظ التميمة التي أهدتك إياها أختها، أو تسخر من السلاح الثقيل الذي تحمله، أو تلاحظ الندبة الجديدة التي أصبت بها في المنطقة السابقة — تنفجر لحظة سحر حميمية تشعر اللاعب بأنه **مرئيّ حقاً**، وأن قراراته الميكانيكية في قائمة العتاد لها وجود حي داخل القصة.
-
-### 2. التنفيذ العملي
-- **قاعدة "سلاح واحد، تميمة واحدة، حالة واحدة" (1-1-1 Micro-Reaction Budget):** بدل إغراق الإنتاج بمئات التفاعلات، اكتب لكل شخصية مهمة في المقر 3 سطور قصيرة خاطفة فقط: (1) رد فعل على ارتداء تميمتها أو تذكار غريمها، (2) رد فعل على سلاح له تاريخ معها، (3) رد فعل على حالة ظاهرة على البطل (خروج بندبة/لعنة، صحة متدنية جداً، أو ثراء غير عادي من العملات).
-- **الملاحظة العابرة لا الاستعراض الدعائي:** اجعل التعليق يمرّ كنصف جملة طبيعية مدمجة في الافتتاح أو كـ *Bark* جانبي، لا كدرس يشرح إحصائيات السلاح ("إن سيف الصاعقة يزيد الضرر بنسبة 20%!").
-- **تفاعل التمائم الموروثة مع الزعماء:** أكبر شرارة عاطفية تأتي حين يرتدي اللاعب تميمةً تخصّ قريباً أو حليفاً قديماً للزعيم؛ سطر واحد من الزعيم يلاحظ تلك التميمة قبل بدء القتال يحفر المعركة في قلب اللاعب للأبد.
-- **الأولوية المؤقتة الواحدة:** اعرض تعليق العتاد مرة واحدة فقط (`once_only = true`) عند أول لقاء بهذا الغرض كي يظل مفاجأة نادرة لا إعلاناً يتكرر كلما دخلت الغرفة بالسلاح نفسه.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — قراءة آلية من قائمة العتاد):**
-  - *بالعربية:* «أرى أنك ترتدي الآن [خاتم الجليد]! إنه عنصر مفيد جداً يقلل ضرر الصقيع ويساعدك في المعارك القادمة!»
-  - *بالإنجليزية:* `"I see you are now equipping the [Frost Ring]! That is a very useful item that reduces cold damage!"`
-- **حيّ ✅ (ذائقة بشرية — نظرة حميمية تكشف علاقة خفية):**
-  - *بالعربية الحية (الحدّاد يلاحظ ارتداءك لخاتم ابنته المفقودة):*
-    «توقّف... أرِني يدك اليسرى. `[pause=0.45]` ما زال النقش على الحافة سليماً... أين وجدتَ هذا الخاتم؟»
-  - *بالإنجليزية:*
-    `"Hold on—let me see your left hand. [pause=0.45] Edge engraving's still intact... Where did you pull that ring from?"`
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **Hades:** في حوار [ScreenHub — Supergiant's Unique Approach to Narrative](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/) يذكر التقرير أن *Dionysus* يعلّق بحماس على مخزونك من النكتار وأن *Ares* قد يهتم بسلاحك، ويقول *Kasavin* إن هذه الاستجابة تجعل الشخصيات أكثر حياة. وتفاعلها مع التذكارات (*Keepsakes*) والأسلحة الجهنمية التي يحملها *Zagreus* من صميم الشعور بأن العالم يتابع اختياراتك الصغيرة.
-- **Hollow Knight:** تتغير ردود فعل شخصيات مثل *Dung Defender* و*White Lady* و*Leg Eater* عندما تزورهم وأنت ترتدي تمائم (*Charms*) بعينها مثل *Defender's Crest* أو *Kingsoul*، ما يكافئ فضول اللاعب ويجعل نظام الـ *Charms* جزءاً حياً من القصة لا مجرد أرقام بناء. إنها من التفاصيل المخبأة في الشخصيات التي تتحدث عنها تدوينة [Hollow Knight, Metroidvanias, and Storytelling — Mechanics of Magic](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/).
-
-### 5. تطبيقها في الإنتاج
-اجعل `PlayerLoadout` يصدّر مجموعة وسوم ثابتة بسيطة (`equipped_tags: Array[StringName]`, مثل `"charm_sister_ring"`, `"weapon_heavy_axe"`, `"status_cursed"`) إلى `DialogueDirector`. بهذا لا تحتاج كل شخصية لتفحّص بنية المخزون المعقدة، بل تكتفي شرطية السطر بـ `requires_tag: "charm_sister_ring"` مع `priority: 75` و`once_only: true`.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا علّقت الشخصيات على كل سلاح عادي أو درع اشتريته من المتجر، تحوّل السحر إلى ثرثرة مزعجة تُخفي ردود الفعل القوية وسط الضجيج. احصر هذه اللمسة في **الأغراض ذات التاريخ العاطفي أو التمائم المميزة** (10 إلى 15 غرضاً في اللعبة كلها) ليظل اكتشاف التفاعل هدية نادرة يشاركها اللاعبون بدهشة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يوجد في لعبتك على الأقل 5 لحظات تلاحظ فيها شخصيةٌ تميمةً أو سلاحاً ترتديه فتكشف لك وجهاً خفياً من ماضيها لم تكن لتعرفه لولا اختيارك؟
-> **شرط الرفض:** إذا بدت الشخصيات عمياء تماماً عما يحمله البطل في يده، أو علّقت على العتاد بشرح إحصائياته الميكانيكية مثل قائمة المتجر، فاللمسة الحميمية غائبة.
-
----
-
-## 25. توطين العربية: معضلة الازدواج اللغوي وبناء الفصحى الحية (Arabic Localization: Overcoming Diglossia with Living MSA)
-
-### 1. الجوهر البشري
-المأزق الأكبر الذي يذبح الحوار العربي في الألعاب هو **معضلة الازدواج اللغوي (Diglossia)**: حين يترجم الموطّن حوار أكشن حميماً أو ساخراً إلى "فصحى نشرات الأخبار الخشبية" («إنني في غاية الغضب الآن، وسأقوم بتدميرك بكل تأكيد!»)، يشعر اللاعب العربي فوراً بالغربة والضحك المحرَج لأن أحداً لا يتكلم هكذا في العالم الحقيقي؛ وعلى النقيض، حين تُكتب لعبة فانتازيا كاملة بلهجة محلية ضيقة جداً، تتعثر خارج إقليمها وتفقد هيبتها. الحل الذي يتقنه أساتذة الكتابة العربية للألعاب هو **الفصحى البيضاء الحيّة (Living Modern Standard Arabic)**: فصحى نقية سليمة يفهمها كل قارئ من المغرب إلى الخليج، لكنها خالية من الحشو الإنشائي، مقصوصة الزوائد، وقريبة من حرارة النَفَس اليومي وإيقاع اللسان الحي.
-
-### 2. التنفيذ العملي
-- **مجزرة الأفعال المساعدة المترجمة (Kill English Calque Verbs):** احذف تماماً التراكيب التي تفضح الترجمة الحرفية من الإنجليزية: «أقوم بـ...» (قل «أفعل» مباشرة)، «إنه لشيء رائع أن...»، «في الواقع»، «بكل تأكيد»، «هل أنت جاد؟» المستهلكة، «لقد حان الوقت لكي...»، «دعني أخبرك شيئاً...».
-- **الإيجاز الفعلي والاسم العاري:** العربية بطبيعتها أقصر وأحدّ من الإنجليزية إذا أُعيد بناؤها من الفعل لا من القالب الإنجليزي؛ بدل `"I am going to make sure you pay for this"` -> لا تكتب «سوف أتأكد من أنك ستدفع ثمن هذا!»، بل اكتب: «ستدفع ثمنها... مضاعفاً.»
-- **الاستفهام المجرّد والوقفات الطبيعية:** في الحوار السريع، يميل الكلام العربي الحيّ للتخفف من «هل» و«لماذا» الثقيلتين أحياناً لصالح نبرة السؤال القصيرة المباشرة («تظن أنني سأصدقك؟» بدل «هل تظن أنني سوف أصدق ما تقوله؟»)، مع استخدام الهمزة (`أجئتَ وحدك؟`) في المقامات الجادة.
-- **حسم خيار اللهجة مبكراً بوعي فني:** استخدم **الفصحى البيضاء الحية** كقاعدة ذهبية لألعاب الفانتازيا والخيال العلمي والميترويدفينيا؛ ولا تلجأ للهجة محكية إلا إذا كانت اللعبة تدور فعلاً في بيئة عربية واقعية معاصرة محددة، أو لطعم خفيف جداً ومفهوم عموماً في شخصية شعبية محددة.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — فصحى نشرات أخبار مترجمة حرفياً عن الإنجليزية):**
-  - *النص الإنجليزي:* `"Look, I don't care what they told you. You're not walking out of here alive."`
-  - *ترجمة عربية ميتة ❌:* «انظر، أنا لا أهتم بما أخبروك به. أنت لن تخرج من هنا على قيد الحياة.»
-- **حيّ ✅ (ذائقة بشرية — فصحى بيضاء حية بنبض سيف):**
-  - *عربي حيّ ✅:* «لا يعنيني ما باعوه لك من وعود... لن تعبر هذا الباب حيّاً.»
-  - *ومثال آخر — الإنجليزي:* `"Seriously? You broke the bridge again?"`
-  - *ميت ❌:* «هل أنت جاد؟ لقد قمتَ بكسر الجسر مرة أخرى؟»
-  - *حيّ ✅:* «أتمزح؟ كسرتَ الجسر مجدداً؟»
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **معضلة الازدواج اللغوي في توطين الألعاب:** يفكك دليل [Arabic Game Localization: Dialects, Directionality, and Cultural Sensitivity — LocPick](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity) أسباب نفور اللاعبين العرب من الفصحى الجافة المترجمة آلياً، ويشرح كيف تتطلب ألعاب القصة والحوار توازناً دقيقاً يبقي النص مفهوماً عبر العالم العربي دون أن يتحول إلى لغة وثائق رسمية ميتة.
-- **توطين إيقاع الأكشن والحوار السريع:** ألعاب الشخصيات السريعة مثل *Hades* و*Katana ZERO* و*Nine Sols* يحتاج حوارها إلى روح عربية طبيعية تحفظ حرارة المواجهة وخفّة التبادل، لا إلى نقل معجمي من القاموس. وينبّه [Arabic Game Localization Guide — LocalizeDirect](https://www.localizedirect.com/posts/arabic-game-localization/) إلى أن الفصحى قد تبدو في بعض المواضع أرسمَ من أن تنقل المعنى المقصود.
-
-### 5. تطبيقها في الإنتاج
-أدرج في دليل التوطين العربي (`ar_style_guide.md`) صفحة واحدة اسمها **"قائمة الحظر الترجمي"** تضم 20 قالباً مترجماً حرفياً ممنوعاً (مثل «انظر، ...» ترجمةً لـ `Look,`، و«أقصد، ...» لـ `I mean,`، و«قمتُ بـ...»)، وألزم المراجع اللغوي بقراءة كل مشهد عربي **بصوت مسموع من دون النظر للنص الإنجليزي**؛ أي جملة تُشعر القارئ أنها كانت إنجليزية قبل دقيقتين تُعاد كتابتها فوراً من الصفر.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الهروب المتطرّف من "جمود الفصحى" نحو خلط عشوائي لعدة لهجات محلية داخل المشهد الواحد (جملة مصرية ثم خليجية ثم فصحى في لسان الشخصية نفسها) يُربك اللاعب ويُشعره بركاكة هاوية. كما أن استخدام ألفاظ فصحى معجمية مهجورة ("ثكلتك أمك"، "ويحك يا هذا") في لعبة سايبربنك نوار مثل *Katana ZERO* يخلق نشازاً مضحكاً يدمّر الأجواء فوراً.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا قرأ لاعب عربي من الرياض أو القاهرة أو الدار البيضاء الحوار دون أن يعرف اللغة الأصلية للعبة، هل سيشعر أنه كُتب بالعربية أصلاً بنبض حي وسلس؟
-> **شرط الرفض:** إذا ظهرت عبارات مثل «انظر، أنا أشعر بـ...» أو «لقد قمتُ بتدمير...» أو «هل أنت جاد؟» متكررة عبر النصوص، فالتوطين ترجمة حرفية ميتة ويجب إعادة تحريره بفصحى بيضاء حية.
-
----
-
-## 26. توطين العربية: الإبداع التوطيني للسخرية والكنايات بدل الحرفية (Arabic Transcreation of Banter, Wit & Idioms)
-
-### 1. الجوهر البشري
-السخرية والكنايات والتلاعب اللفظي هي أول ضحايا الترجمة الحرفية؛ لأن النكتة التي تضحكك بالإنجليزية تموت تماماً وتصبح جملة عبثية باردة إذا نُقلت كلمةً بكلمة إلى العربية («إنها تمطر قططاً وكلاباً» أو «اكسر ساقاً!»). في ألعاب مثل *Hades* و*Dead Cells* و*Katana ZERO*، نصف كاريزما الشخصيات قائم على سرعة البديهة واللدغات الساخرة. **الإبداع التوطيني (Transcreation)** يعني ألا تسأل "ما معنى هذه الكلمة في القاموس؟"، بل تسأل: "لو كانت هذه الشخصية الساخرة تتكلم العربية فعلاً في هذا المأزق، ماذا كانت ستقذف في وجه خصمها لتصنع نفس الضحكة أو اللسعة؟".
-
-### 2. التنفيذ العملي
-- **قاعدة "انقل الشرارة لا القشرة" (Translate the Spark, Not the Lexicon):** فكّك السطر الساخر أولاً إلى وظيفته الشعورية (تهكّم مرير، تورية على الموت، استهزاء بغرور الخصم)، ثم ابنِ في العربية كناية أو تورية أصيلة تؤدي الوظيفة نفسها بإيقاع لا يزيد عن نفس عدد الكلمات.
-- **استثمار كنز الكنايات العربية الحيّة:** العربية زاخرة بكنايات حادّة ملموسة يفهمها الجميع بلا تعقيد («أوسع من ثقب إبرة»، «عاد بخفّي حنين» عند التهكم الكلاسيكي، «سلاحه ألسنته»، «كمن يشتري الهواء»، «لا ناقة لي فيها»، «انكسر ظهر السيف»)؛ استلهم روحها أو اصنع كنايات من خامة عالم اللعبة نفسه (الرماد، الصدأ، العظم، الدم).
-- **الحفاظ على توقيت الضربة الساخرة (Punchline Placement):** في النكات الجافة، الكلمة القاتلة يجب أن تأتي في **آخر الجملة تماماً** بعد وقفة خفيفة؛ إذا قدّمتها في منتصف الجملة العربية بحجة القواعد المدرسية، ماتت الضحكة قبل أن تولد.
-- **مراجعة التورية المزدوجة في أسماء القدرات والـ Barks:** حين تعتمد نكتة على تورية صوتية إنجليزية مستحيلة النقل (Pun)، لا تشرح النكتة بين قوسين أبداً، بل ابتكر تورية عربية بديلة تشتق من سلاح الشخصية أو عنصرها (النار/الظل/السم).
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — ترجمة حرفية تقتل السخرية والكاريزما):**
-  - *الإنجليزي:* `"Well, look what the cat dragged in. Still allergic to dodging?"`
-  - *ترجمة حرفية ميتة ❌:* «حسناً، انظر ماذا جرّت القطة إلى الداخل. هل ما زلتَ تعاني من حساسية تجاه المراوغة؟»
-- **حيّ ✅ (ذائقة بشرية — إبداع توطيني يلسع بنفس الروح والإيقاع):**
-  - *عربي حيّ ✅:* «أهلاً بمن لفظه النهر مجدداً... ما زلتَ تصدّ السهام بوجهك؟»
-  - *ومثال ثانٍ — الإنجليزي (تورية نارية عند هزيمة خصم متعجرف):* `"Guess you couldn't handle the heat—bit off more than you could chew."`
-  - *ميت ❌:* «أظن أنك لم تستطع تحمّل الحرارة — لقد قضمتَ أكثر مما تستطيع مضغه.»
-  - *حيّ ✅:* «احترقتَ قبل أن تشتعل... بلعتَ لقمةً أوسع من حلقك.»
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **منهجية الإبداع التوطيني للعربية:** يوضح مقال [Of Games Localization into Arabic — Saudisoft](https://localization.saudisoft.com/of-games-localization-into-arabic/) أن النكات والكنايات والتعابير الثقافية في الألعاب الحديثة لا تُترجم بل يُعاد خلقها (*Transcreation*) لتطابق الوقع النفسي لدى اللاعب العربي، ومحذراً من ترجمة الأمثال كلمةً بكلمة، فالمطلوب نص يبدو كأنه كُتب بالعربية أصلاً.
-- **معيار الصناعة في توطين الشخصيات:** يؤكد دليل [A Step-by-Step Guide to Game Localization — Keywords Studios](https://www.keywordsstudios.com/en/about-us/news-events/news/a-step-by-step-guide-to-game-localization/) أن ألعاب الأكشن المليئة بالـ *Banter* (مثل *Hades* و*Katana ZERO* و*Dead Cells*) تحتاج توطيناً ثقافياً لا ترجمة حرفية، والدليل يجعل من غاياته أن تبقى المراجع مفهومة والدعابة حية، وهذا يعني عملياً أن يُسمح للمترجم بإعادة صياغة السخرية وتبديل الاستعارات حفاظاً على شخصية المتحدث.
-
-### 5. تطبيقها في الإنتاج
-ضع في جدول التوطين عموداً صغيراً بعنوان `transcreation_ok` (علامة `YES` على سطور السخرية والـ *Barks* واللافتات الهزلية)، ومعه ملاحظة قصيرة تشرح **المعنى الضمني والضحكة المقصودة** (`Intent: teasing player for dying to arrows repeatedly`). بهذه الطريقة لا يخشى الموطّن العربي أن يعاقبه المراجع الآلي لأن كلماته لا تطابق النص الإنجليزي حرفياً، بل يُقاس عمله بمدى إضحاكه ولسعته بالعربية.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-الإبداع التوطيني ليس رخصةً لتحريف حقائق القصة أو إضافة نكات شعبية معاصرة وميمز إنترنت رخيصة تفسد عالم الفانتازيا أو تتقادم بعد عامين. التزم ببيئة العالم وزمنه: السخرية في *Hades* أولمبية جافة، وفي *Katana ZERO* نوار قاسٍ، ولا يجوز حشو إفيهات شارعية حديثة داخل معبد قديم.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل تضحك أو تبتسم بخبث عند قراءة السطر الساخر بالعربية وحدها، تماماً كما يفعل القارئ الإنجليزي مع النسخة الأصلية؟
-> **شرط الرفض:** إذا بدت الجملة العربية ككناية إنجليزية ممسوخة ("جرّت القطة"، "قضمتَ أكثر مما تمضغ"، "كسر الجليد") تحتاج من اللاعب ترجمتها عكسياً في رأسه إلى الإنجليزية ليفهم النكتة، فالتوطين فاشل ويجب إعادة خلقه عربياً.
-
----
-
-## 27. توطين العربية: هندسة الجنس والمثنى وملفات السياق البرمجي (Arabic Gender, Dual Morphology & Context-Tagged Strings)
-
-### 1. الجوهر البشري
-اللغة الإنجليزية تخدع المبرمجين لأن الضمير `"You"` واحد للمذكر والمؤنث والمثنى والجمع، ولأن الصفة `"Ready"` لا تتغير بتغير الفاعل؛ فحين يُرمى ملف نصي إنجليزي مجرد (`"You were brave, friend"`) إلى مترجم عربي دون تحديد من المتكلم ومن المخاطب وكم عددهم، تقع الفضائح الصرفية فوراً: بطلةٌ أنثى تُخاطَب بصيغة المذكر ("أنتَ جاهز يا بطل!")، أو عدوان اثنان يُشار إليهما بـ "2 أعداء" بدلاً من المثنى السليم، أو جملة مقطوعة إلى متغيرات مكسورة الإعراب. هذه الأخطاء الصغيرة لا تبدو "تقنية" للاعب العربي — بل تصرخ في وجهه: **«هذه اللعبة لم تُصنع لك ولم يحترمك مطوّروها!»**.
-
-### 2. التنفيذ العملي
-- **إلزامية وسوم الهوية في كل صف (Speaker / Listener / Gender Tags):** لا تصدّر أي ملف حوار للتوطين دون أربعة أعمدة إلزامية لكل سطر: `speaker_id` (وجنسه)، `listener_id` (وجنسه/عدده)، `scene_context`، و`variable_types`؛ هكذا يعرف الموطّن فوراً إن كان المتحدث يوجه كلامه لرجل أم لامرأة أم لمجموعة.
-- **قواعد الجمع الستة في العربية (CLDR Arabic 6 Plural Forms):** في النصوص التفاعلية التي تحمل أرقاماً (عدد الجولات، التمائم، الأعداء، الزعماء المهزومين)، لا تعتمد صيغة المفرد/الجمع الثنائية الإنجليزية أبداً؛ طبّق نظام العربية الكامل في المحرك: صفر (`zero`)، واحد (`one` — «جولة واحدة»)، مثنى (`two` — «جولتان»)، قلة `3–10` (`few` — «5 جولات»)، كثرة `11–99` (`many` — «15 جولةً»)، وما فوق (`other` — «100 جولة»).
-- **تجنّب المتغيرات المركّبة داخل جملة مُعربة (Zero Mid-Sentence Concatenation):** لا تكتب في الكود `"هزمتَ " + boss_name + " بسلاح " + weapon_name` لأن دخول الـ التعريف، التذكير والتأنيث، وحروف الجر قد ينتج ركاكة فاضحة؛ اجعل المتغير في موضع مستقل (`الخصم: {boss}`) أو اكتب قوالب صرفية كاملة للجنسين (`{gender:m:جاهز|f:جاهزة}`) إن كان للاعب اختيار جنس البطل.
-- **مراجعة "البطل غير محدد الجنس" بحكمة عربية:** إذا كان بطلك كائناً غامضاً بلا جنس بيولوجي (مثل *The Knight* في *Hollow Knight*)، ثبّت اختياراً صرفياً متسقاً واحداً عبر اللعبة كلها (مثل مخاطبته باللقب المذكر «الفارس» أو «الشبح» بثبات تام) بدلاً من التذبذب العشوائي بين المذكر والمؤنث بين مشهد وآخر.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — فضيحة صرفية من ملف نصي بلا سياق ولا مثنى):**
-  - *بالعربية (عند مخاطبة بطلة أنثى وبعد هزيمة زعيمين):* «أنتَ كنتَ شجاعاً جداً! لقد هزمتَ 2 زعماء وتبقى لك 1 جولات!»
-  - *في الكود المكسور:* `"You were brave! Defeated {n} bosses, {m} runs left!"` بدون `CLDR plural` ولا `gender_branch`.
-- **حيّ ✅ (ذائقة بشرية — دقة صرفية عربية مصممة هندسياً من اليوم الأول):**
-  - *بالعربية الحية (بفضل وسوم `listener_gender=F` وقواعد `CLDR` الستة):* «كنتِ أشجع مما توقعتُ... أسقطتِ زعيمَين، ولم يبقَ أمامكِ سوى جولة واحدة.»
-  - *في ملف التنسيق (`ICU MessageFormat`):* `{listener_gender, select, female{كنتِ أشجع مما توقعتُ...} other{كنتَ أشجع مما توقعتُ...}}` + `{boss_count, plural, =1{أسقطتَ زعيماً واحداً} =2{أسقطتَ زعيمَين} few{أسقطتَ # زعماء} many{أسقطتَ # زعيماً} other{أسقطتَ # زعيم}}`.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **بنية العربية الصرفية في توطين الألعاب:** يفصّل دليل [Arabic Game Localization: Dialects, Directionality, and Cultural Sensitivity — LocPick](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity) حتمية دعم الجنس النحوي والمثنى وصيغ الجمع العربية المتعددة داخل خط إنتاج اللعبة، لأن تغافلها يُخرج اللاعب من الانغماس في أول شاشة مكافآت أو حوار تفاعلي (كما يحدث عند توطين أنظمة التفاعلات الدقيقة في ألعاب كـ *Hades* و*Celeste* و*Nine Sols*).
-- **توثيق السياق البرمجي للموطّنين:** يشدد مقال [A Step-by-Step Guide to Game Localization — Game Developer](https://www.gamedeveloper.com/business/a-step-by-step-guide-to-game-localization) على أن السلسلة النصية التي تصل المترجم بلا سياق تحتمل عدة تأويلات، فزوّده بلقطات الشاشة وتعليقات توضح من يتكلم وأين، ودليل أسلوب ومسرد مصطلحات.
-
-### 5. تطبيقها في الإنتاج
-في *Godot 4* استخدم ملفات `.po` القياسية مع رأس `Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);` واستدعِ `tr_n()` لكل سلسلة تحتوي عدّاداً. وإذا كان للعبة بطل قابل لاختيار الجنس، ابنِ دالة مساعدة صغيرة `tr_gender(key, gender)` تحسم الصيغة من مفاتيح `KEY_M` / `KEY_F` دون لصق أجزاء كلمات عشوائية.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا كانت لعبتك تملك بطلاً واحداً ثابت الجنس (مثل *Zagreus* أو *Yi* أو *Madeline*) فلا تضيّع وقتك في بناء نظام تبديل جنس مزدوج لكل سطر؛ فقط وثّق جنس البطل وجنس كل شخصية أخرى بوضوح في جدول التصدير ليخرج النص سليماً 100% بتكلفة صفرية تقريباً.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** اختبر اللعبة بالأرقام `0, 1, 2, 3, 11, 100` وبمخاطبة شخصيات من الجنسين؛ هل يخرج كل سطر عربي سليماً صرفياً من دون «2 أعداء» أو تذكير لأنثى؟
-> **شرط الرفض:** إذا ظهر خطأ واحد في تذكير بطلة أنثى، أو صيغة «1 جولات / 2 زعماء»، أو كلمة ملصقة بمتغير مكسور التعريف («سيف الـالرماد»)، فالنسخة العربية غير جاهزة للشحن.
-
----
-
-## 28. توطين العربية: تمييز الطبقات الصوتية للشخصيات داخل العربية (Arabic Register Differentiation Across Character Archetypes)
-
-### 1. الجوهر البشري
-حتى حين يتفادى الموطّن أخطاء الترجمة الحرفية، يقع كثير من الألعاب المترجمة للعربية في فخّ قاتل آخر: **تسطيح الطبقات اللغوية (Register Flattening)**. فالإله المتغطرس، والقاتل الساخر، والحكيم الكسير، والطفل الفضولي — كلهم في الإنجليزية يملكون معجماً وطبقات صوتية متباينة، لكنهم في النسخة العربية يُصهرون جميعاً في قالب فصحى متوسط رتيب واحد! العربية لغةٌ غنية بالسجلات الصوتية إلى حد مذهل؛ ومن الخسارة الفنية الفادحة ألا تستثمر هذا الثراء لتجعل لكل نموذج شخصية في لعبتك موسيقاه العربية الفريدة.
-
-### 2. التنفيذ العملي
-- **سلم السجلات العربية الخمسة (The 5 Arabic Character Registers):** عيّن لكل شخصية قبل التوطين سجلاً عربياً صريحاً من خمسة مستويات:
-  1. **السجل الملوكي/الطقسي (High Liturgical):** جمل موجزة محكمة الإسناد، أفعال جزلة (`توطّأ، انطفأ، أقسم، ارتدّ`)، حذف حشو الكلام، وصور حسية ثقيلة (مناسب لكبار الآلهة وكهنة *Blasphemous* أو *Hades*).
-  2. **السجل الحادّ الساخر (Sharp Urban Living MSA):** جمل قصيرة مبتورة، استفهام مباشر بلا «هل»، كنايات لاذعة، إيقاع سريع (مناسب لأبطال مثل *Zagreus* أو قتلة *Katana ZERO*).
-  3. **السجل التقني/العلمي الجاف (Cold Analytical):** مصطلحات قياسية دقيقة، حياد عاطفي مقصود، جمل شرطية باردة (مناسب لـ *Yi* في *Nine Sols* أو علماء المنشآت).
-  4. **السجل الدافئ المكسور (Intimate/Weary):** وقفات كثيرة، ألفاظ حسية يومية دافئة، جمل ناعمة غير خطابية (مناسب للرفقاء الجرحى وحلفاء المقر).
-  5. **السجل الطفولي/العفوي (Innocent/Curious):** مفردات بسيطة ملموسة، أسئلة متلاحقة، دهشة مباشرة بلا تكلّف بلاغي (مناسب لـ *Shuanshuan* أو مخلوقات صغيرة بريئة).
-- **ضبط طول الجملة كأداة تمييز سجلي:** المقاتل المقتضب لا تتجاوز جملته 6 كلمات عربية، بينما النبيل المتعجرف يمدّ جملته بتركيب شرطي متعالٍ يبرز غروره.
-- **ممنوع تبديل السجل إلا عند كسر درامي مقصود:** إذا نطق الإله المتعالي فجأة بجملة بسيطة مكسورة من ثلاث كلمات في لحظة هزيمة، ستصعق القارئ العربي بقوة التباين.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — ثلاث شخصيات متناقضة تنطق بنفس الفصحى المسطّحة):**
-  - *الإله الجبار:* «أنتَ لن تنجح في عبور هذه القاعة لأن قوتي أكبر من قوتك.»
-  - *القاتل الساخر:* «أنتَ لن تنجح في عبور هذه القاعة لأنني أسرع منك.»
-  - *الطفل الخائف:* «أخشى أنك لن تنجح في عبور هذه القاعة لأن الوحش قوي جداً.»
-  - *بالإنجليزية (flattened):* All three sharing identical flat textbook cadence.
-- **حيّ ✅ (ذائقة بشرية — نفس الفكرة بثلاث طبقات عربية متباينة فوراً):**
-  - *الإله المتعجرف (ملوكي موجز):* «ما خُلقتْ هذه العتبة لتطأها قدمٌ فانية... ارتدّ، أو صِرْ رماداً.» / *EN:* `"This threshold was not laid for mortal feet. Turn back, or turn to ash."`
-  - *القاتل الساخر (فصحى حية لاذعة):* «تتحدى حظك مجدداً؟ راهنتُ مع الحارس أنك لن تصل حتى العمود الثاني.» / *EN:* `"Pushing your luck again? Bet the guard you wouldn't make the second pillar."`
-  - *الطفل الخائف (بسيط حسي):* «لا تدخل هناك! سمعتُه يأكل الحديد بأسنانه... أرجوك لا تذهب!» / *EN:* `"Don't go in there! I heard it chewing iron—please don't go!"`
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **تنوع النبرة داخل التوطين العربي:** يوضح مقال [Of Games Localization into Arabic — Saudisoft](https://localization.saudisoft.com/of-games-localization-into-arabic/) أن المترجم يحتاج أن يعرف لكل سطر من يقوله لمن وكيف وأين ومتى، وأن نبرة كل شخصية يجب أن تبقى متسقة في الأداء الصوتي، حتى يشعر اللاعب العربي بالمسافة السمعية بين الملك واللص والحكيم.
-- **تطبيق معايير الأصوات المتعددة:** يؤكد دليل [A Step-by-Step Guide to Game Localization — Keywords Studios](https://www.keywordsstudios.com/en/about-us/news-events/news/a-step-by-step-guide-to-game-localization/) ضرورة تزويد المترجمين قبل البدء بنبرة النص وأوصاف الشخصيات وخريطة علاقاتها، وهو ما يحفظ التباين العبقري بين طاقم *Hades* المتنوع أو وقار *Blasphemous* الباروكي أمام دفء *Nine Sols* الإنساني.
-
-### 5. تطبيقها في الإنتاج
-أضف عمود `ar_register` في جدول التوطين يحمل رمزاً صريحاً (`LITURGICAL` / `SHARP_MSA` / `ANALYTICAL` / `INTIMATE` / `INNOCENT`) بجانب كل شخصية، وخصص مراجعاً عربياً واحداً لكل شخصية رئيسية (لا تقسم سطور الشخصية الواحدة على ثلاثة مترجمين مختلفين!) كي تحافظ الشخصية على نفس جذرها اللغوي وإيقاعها من أول جولة حتى شارة النهاية.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا أفرطت في تفخيم السجل الملوكي حتى صار مقعّراً غير مفهوم للجيل الشاب، أو بسّطت السجل الطفولي حتى صار ساذجاً بأخطاء لغوية متعمّدة، خرجت عن الذائقة السليمة. المعيار هو **سجل عربي واضح ومقروء بسرعة الأكشن** مع اختلاف ملموس في اختيار الفعل وطول النفس والاستعارة.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا أخذتَ سطراً عربياً من الإله وسطراً من اللص وسطراً من الطفل وأخفيت أسماءهم، هل تدرك فوراً طبقة كل متحدث من المفردات والإيقاع العربيين؟
-> **شرط الرفض:** إذا بدت جميع الشخصيات في النسخة العربية كأنها تتكلم بنفس "فصحى المترجم الواحد" المتوسطة والمؤدبة، فالسجل اللغوي مسطّح ويجب إعادة ضبط أصوات الشخصيات.
-
----
-
-## 29. توطين العربية: إيقاع القراءة واتجاه RTL داخل مربعات الأكشن (Arabic RTL Typography & Timed-Dialogue Box Economy)
-
-### 1. الجوهر البشري
-يمكن لأروع حوار عربي مكتوب بيد شاعر أن يُذبح في ثانية واحدة بسبب خط مكسور، حروف منفصلة معكوسة (`م ل ا س ل ا`)، علامات ترقيم تقفز إلى يمين السطر بدلاً من يساره، أو مؤقت مقاطعة زمني صُمّم على سرعة القراءة الإنجليزية فينتهي قبل أن ينهي اللاعب العربي قراءة الكلمة الثالثة! في ألعاب الأكشن السريعة، الطباعة العربية وتصميم صندوق الحوار باتجاه اليمين-إلى-اليسار (*RTL*) ليسا شأناً تقنياً ثانوياً، بل هما **أداة الإيقاع الحسي المباشرة** التي تحدد إن كان اللاعب سيلتهم الجملة بلمحة عين وسط القتال أم سيضطر لإيقاف اللعب لفك طلاسم الخط.
-
-### 2. التنفيذ العملي
-- **عكس التكوين البصري الكامل لصندوق الحوار (Full RTL Box Mirroring):** لا تعكس محاذاة النص وحدها؛ اعكس موضع صورة المتحدث (*Portrait*) لتصبح على **اليمين** حيث تبدأ عين القارئ العربي، واجعل تدفق الحروف والسطور وأيقونة "التالي" ومؤشر خيارات الرد تتحرك بسلاسة من اليمين إلى اليسار.
-- **قواعد الخط العربي المقروء بسرعة الأكشن:**
-  - امنع خطوط الرقعة المتشابكة أو الخطوط الديوانية الزخرفية في مربعات الأكشن؛ اختر خطاً عربياً حديثاً واضح الفتحات ومتوازن السماكة (مثل *Cairo* أو *IBM Plex Sans Arabic* أو خط بيكسل عربي مصمم يدوياً بدقة 16px+ مع حركات واضحة).
-  - ارفع حجم الخط العربي بمقدار **+12% إلى +18%** وارتفاع السطر (`line_height`) إلى **1.45–1.6×** مقارنةً باللاتيني، لأن النقاط والحروف الصاعدة والهابطة والتشكيل الجزئي تحتاج تنفّساً عمودياً كي لا تتلاصق الأسطر وتعمي العين.
-- **معايرة مؤقتات المقاطعة ومدة الفقاعات (RTL Reading Budget):** اضبط مدة فقاعات الـ *Barks* العائمة ومؤقتات المقاطعة (مثل *Katana ZERO*) بناءً على **عدد الكلمات العربية الفعلي** (`base 1.2s + 0.32s per word`) مع هامش `+15%` للخطوط ذات التشكيل أو المصطلحات النادرة، ولا تنسخ مؤقت النسخة الإنجليزية الثابت عمياء.
-- **ضبط النصوص ثنائية الاتجاه (`BiDi`) والأرقام وعلامات الترقيم:** استعمل رموز عزل الاتجاه (`RLI ... PDI`) عند إدخال أرقام أو أسماء أزرار إنجليزية (`[R1]`، `+25%`) داخل جملة عربية حتى لا تنقلب علامات التعجب والنقاط أو تبتلع الكلمات ترتيبها.
-- **التشكيل الوظيفي الخفيف فقط:** لا تشكّل كل حرف (فالتشكيل الكامل يثقل القراءة السريعة ويُغرق الشاشة بالنقاط)؛ ضع التشكيل فقط حيث يمنع التباساً في المعنى أو يغيّر الصوت الدرامي (`قُتِلَ` مقابل `قَتَلَ`، `عُدْ` مقابل `عَدّ`).
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — كارثة RTL تقليدية تطرد اللاعب العربي من الدقيقة الأولى):**
-  - *الشكل على الشاشة:* صورة المتحدث على اليسار، النص العربي محاذٍ لليسار بحجم 11px متلاصق الأسطر، علامة الاستفهام قافزة إلى يمين الجملة (`؟أنت هنا ماذا تفعل`)، زر الإدخال مكسور (`اضغط [X] لـ 50% ضرر` مقلوبة)، ومؤقت المقاطعة ينتهي في 1.5 ثانية قبل إكمال قراءة الخيار.
-  - *بالإنجليزية (equivalent failure):* Left-aligned clipped text box with overlapping line ascenders and broken punctuation mirroring.
-- **حيّ ✅ (ذائقة بشرية — صندوق RTL مصمّم لقراءة الأكشن الخاطفة):**
-  - *الشكل على الشاشة:* صورة الشخصية على اليمين تتجه بنظرها نحو النص، خط عربي نقي بحجم أكبر 15% و`line_height: 1.55`، سطران كحد أقصى بهوامش مريحة، علامات الترقيم والاختصارات معزولة بـ `BiDi` سليم (`اضغط ⁨[L1]⁩ للصدّ قبل الوميض الأحمر.`)، وتدفق حروف متصل عبر `HarfBuzz` دون تفكك حرف واحد، مع مؤقت مقاطعة محسوب على عدد كلمات السطر العربي.
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **ضوابط RTL والخطوط العربية في الألعاب:** يضع دليلا [Arabic Game Localization Guide — LocalizeDirect](https://www.localizedirect.com/posts/arabic-game-localization/) و[Arabic Game Localization: Dialects, Directionality, and Cultural Sensitivity — LocPick](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity) قائمة واضحة لمشاكل اتصال الحروف (*Ligatures*)، وعكس الواجهة (*UI Mirroring*)، وطول النصوص العربية مقارنة بالإنجليزية. ويستشهد دليل LocalizeDirect بنسخة *Minecraft Legends* العربية التي جعلتها أخطاء الترجمة والتخطيط غير قابلة للعب، والخطر أكبر في ألعاب القراءة السريعة مثل *Katana ZERO* و*Hades* و*Celeste*.
-
-### 5. تطبيقها في الإنتاج
-في *Godot 4* فعّل `TextServerAdvanced` (المبني على *ICU* و*HarfBuzz* افتراضياً) وتأكّد من تفعيل `layout_direction = LAYOUT_DIRECTION_LOCALE` على عقد `Control` الجذرية حتى تنعكس حاويات `HBoxContainer` تلقائياً للعربية دون إعادة بناء المشاهد يدوياً. والأهم: أنشئ مشهد اختبار طباعة آلي (`rtl_stress_test.tscn`) يعرض أطول 10 جمل عربية مع أرقام وأيقونات أزرار وتأثير `shake` و`typewriter`، وافحصه على دقتَي `1080p` و`720p` (شاشة Steam Deck) قبل أي بناء إطلاق.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-لا تعكس عناصر اللعب الفيزيائية أو اتجاه حركة الشخصية أو أزرار الـ D-Pad عند التبديل إلى RTL (اليسار يبقى يساراً على يد التحكم!)؛ العكس يخصّ **تدفق القراءة والقوائم وصناديق الحوار** فقط. كما أن اختيار خط عربي شديد الرقة (*Thin Weight*) يختفي فوق خلفيات المعارك المضيئة حتى لو كان جميلاً على خلفية بيضاء.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** هل يقرأ لاعب عربي على شاشة `720p` مربع حوارٍ سريعاً أو خيار مقاطعة زمنية خلال 2.5 ثانية بنفس سلاسة وراحة القارئ الإنجليزي دون حرف منفصل أو نقطة مقلوبة؟
-> **شرط الرفض:** إذا انفصل حرف واحد أثناء تدفق الـ *Typewriter*، أو تداخلت نقاط السطر الأعلى مع الأسفل، أو قفزت علامة الاستفهام/التعجب لبداية الجملة، أو انتهى المؤقت قبل قراءة الخيارات العربية، فالواجهة مكسورة وتُرفض فوراً.
-
----
-
-## 30. كتاب سياق الحوار كمرجع حي لحماية النبرة بين الفرق (Dialogue Context Bible Protecting Voice & Subtext)
-
-### 1. الجوهر البشري
-حتى أعظم فكرة حوارية تتآكل وتتحوّل إلى خليط باهت عبر شهور الإنتاج: يكتب المخرج الفصل الأول بنبرة لاذعة جافة، ثم يكتب كاتب ثانٍ مهمات جانبية بنبرة عاطفية مبالغة، ثم يتسلّم الممثل الصوتي والموطّن العربي جدول Excel صمّاء من 3,000 سطر لا يعرفون فيه هل الشخصية تسخر أم تبكي أم تكذب! **كتاب سياق الحوار (Dialogue Context Bible)** هو الجهاز المناعي الذي يحمي روح لعبتك ونبرتها ونصّها التحتي عبر كل الأيدي التي تلمس النص — من أول مسودة حتى آخر لغة موطّنة — ليبدو العالم كله نابضاً بقلب واحد متماسك.
-
-### 2. التنفيذ العملي
-- **بنية السجل ذي الأعمدة السبعة (7-Column Living Dialogue Sheet):** اجعل مصدر الحقيقة الوحيد للحوارات (`dialogue_master.csv`) يضمّ لكل سطر سبعة أعمدة لا يغيب منها شيء:
-  1. `string_id` (معرف ثابت دلالي مثل `HUB_SMITH_DEATH_POISON_01`).
-  2. `speaker_id` و`listener_id` (مع الجنس والعدد).
-  3. `scene_trigger` (متى وأين يظهر السطر وحالة اللاعب الميكانيكية وقتها).
-  4. `subtext_and_tone` (ما تشعر به الشخصية حقاً في الداخل، لا ما تقوله فقط: *"تخفي ذعرها خلف سخرية باردة"*).
-  5. `max_chars / max_sec` (سقف الصندوق والمدة الزمنية).
-  6. `en_text` و`ar_text` (مع أعمدة `ar_register` و`transcreation_ok`).
-  7. `vo_direction` (التوجيه الفيزيائي للممثل والسطر السابق للرد عليه).
-- **قسم "الخطوط الحمراء للنبرة" في الصفحة الأولى:** دوّن في نصف صفحة واحدة 5 أشياء **تُمنع** في هذه اللعبة (مثلاً: ممنوع السخرية الميتا-حديثة، ممنوع شرح الميكانيكيات بلسان الشخصيات، ممنوع التصريح العاطفي المباشر، ممنوع كسر السجل العربي المختار)، مع 3 أمثلة "ميت ❌ / حيّ ✅" من داخل لعبتك نفسها.
-- **حماية الـ Glossary للمصطلحات والألقاب:** جمّع أسماء المناطق والزعماء والقدرات والألقاب في مسرد مغلق (`World_Glossary`) يُعتمد قبل ترجمة أول سطر، حتى لا تتحول قدرة *Soul* إلى "روح" في مشهد و"نفس" في مشهد و"جوهر" في القائمة.
-- **التحديث الحي عند كل مرحلة تطوير:** كتاب السياق ليس ملف PDF يُكتب في الشهر الأول ويُنسى في مجلد مهجور؛ يُحدّث عند كل تعديل في مسار شخصية أو زعيم ليعكس كيف تطورت علاقتهما فعلياً في اللعب.
-
-### 3. حيّ ✅ مقابل ميت / AI Slop ❌
-- **ميت ❌ (AI Slop — جدول تصدير أعمى يدمّر المعنى عند التمثيل والتوطين):**
-  - *الصف في الملف:* `LINE_402 | "Fine. Take it."` *(بلا متحدث، بلا مخاطب، بلا سياق: هل هي موافقة لطيفة؟ استسلام غاضب؟ أم سخرية من لص؟ فيؤديها الممثل بلطف ويترجمها الموطّن: «جيد. خذه.» فتفسد لحظة الذروة!).*
-  - *بالإنجليزية:* Bare spreadsheet row `LINE_402 | "Fine. Take it."` with zero speaker, emotion, or subtext metadata.
-- **حيّ ✅ (ذائقة بشرية — سطر مسلّح بالسياق يحمي النبرة عبر كل الفرق):**
-  - *الصف في الملف:*
-    `ID: BOSS2_RECKON_04 | Speaker: WARDEN (M, LITURGICAL) -> Listener: HERO (M) | Trigger: Post-defeat, Hero wears Sister's Ring | Subtext: Broken pride; realizes Hero earned the ring, speaking through blood | MaxChars: 45 | VO: Whispered, exhaling, bitter peace`
-    *EN:* `"Fine. Take it."` -> *AR:* «ليكن... خذه. أنتَ أولى به.»
-
-### 4. أمثلة موثّقة من ألعاب التصنيف
-- **معيار ملفات السياق في الصناعة:** يؤكد دليلا [A Step-by-Step Guide to Game Localization — Game Developer](https://www.gamedeveloper.com/business/a-step-by-step-guide-to-game-localization) و[A Step-by-Step Guide to Game Localization — Keywords Studios](https://www.keywordsstudios.com/en/about-us/news-events/news/a-step-by-step-guide-to-game-localization/) أن غياب السياق مصدر متكرر لأخطاء التوطين، ويوصيان بدليل أسلوب ومسرد مصطلحات. واجمعهما مع أوصاف الشخصيات في كتاب واحد (`Localization & Narrative Bible`)، خصوصاً حين تنتقل اللعبة من فريق مستقل صغير إلى ممثلين وموطّنين متعددين.
-- **اتساق الصوت عبر آلاف السطور (Hades, Nine Sols & Ori):** في *Hades* و*Nine Sols* وحتى في التوجيه السردي المقتضب لـ *Ori and the Will of the Wisps*، يظهر أثر التوثيق المركزي الموحد في بقاء كل شخصية وفية لنبرتها ولعلاقتها ومصطلحاتها من أول مشهد حتى النهاية السرية دون أي نشاز صوتي أو لغوي.
-
-### 5. تطبيقها في الإنتاج
-احفظ `dialogue_master.csv` و`world_glossary.csv` و`voice_bible.md` داخل مستودع Git نفسه بجانب كود اللعبة (`res://data/narrative/`), واصنع أداة استيراد واحدة تحوّل الـ CSV مباشرة إلى موارد *Godot* وتُصدّر نسخة الموطّنين والممثلين بكامل أعمدة السياق تلقائياً. بهذا تمنع تماماً فوضى "نسخ الملفات المتفرقة بالبريد الإلكتروني" وتضمن أن أي تعديل على النص التحتي أو القاموس ينعكس فوراً على كل الفرق.
-
-### 6. حدود الاستخدام (متى تخرب اللعبة؟)
-إذا تحوّل كتاب السياق إلى موسوعة بيروقراطية من 120 صفحة لا يقرأها أحد من الفريق، فقد قيمته العملية؛ الكتاب الحي يجب أن يكون **مضغوطاً، قابلاً للبحث في 5 ثوانٍ، ومرتبطاً مباشرة بجدول السطور الفعلي** لا وثائق نظرية منفصلة عن خط الإنتاج.
-
-### 7. اختبار الذائقة (Taste Gate)
-> **سؤال الفحص:** إذا سلّمتَ ممثلاً صوتياً أو موطّناً عربياً سطراً عشوائياً من جدولك (مثل `"أنتَ محق."`) دون أن يشاهد اللعبة بعد، هل يخبره ملف السياق فوراً هل يقولها بسخرية أم انكسار أم كذب، وبأي سجل لغوي ولأي جنس؟
-> **شرط الرفض:** إذا احتوى جدول التوطين أو التسجيل على نصوص عارية بلا أعمدة `speaker` و`listener` و`subtext_and_tone` و`glossary`، فإن نبرة لعبتك مكشوفة للتدمير ويجب بناء كتاب السياق قبل أي تسجيل أو ترجمة.
+### 5. In production
+Give each closed-room scene two variables, `tension_level: int` and `lies_caught: int`. Let them drive the dim lighting, the clock or musical pulse in the background (an `AudioBus` with a low-pass filter), and the portrait expressions. Skip the giant tree. Three local turning points and two clear endings (conditional trust, or an open crack) are enough.
+
+### 6. Limits
+After two minutes of static reading with no decision, escalation, or change in light or camera, an action player feels locked in a visual novel. Duels forced onto minor characters drain the technique of its weight.
+
+### 7. Taste test
+> **Ask:** Does the player leave the room as wired and suspicious as after surviving an ambush?
+>
+> **Reject if:** the scene is a cooperative question and answer that delivers information ("Go to area B and pull the lever") with no hidden agenda and no verbal trap.
+
+## 13. Let the hub cast talk without the hero
+
+**Use when:** you want hub and world characters to have lives and relationships that do not depend on the player.
+
+### 1. Human core
+Characters who stand like wax figures until someone presses the talk button tell the player that the world is a set. Walk in on two of them bickering in whispers about a past that has nothing to do with you, see them stop as you approach, and you feel like a guest in a community with its own wounds.
+
+### 2. In practice
+- **Distance trigger:** start the side conversation automatically when the player comes within 350 to 450 pixels. Float text bubbles over the speakers and dip the music slightly. Play never pauses, so the player can stop to listen or keep running.
+- **Not about the hero:** at least 60% of side conversations concern the two speakers: short supplies, old jealousy, a shared fear, an unpaid debt. No praise for the hero's exploits.
+- **Short enough to catch in passing:** 3 to 4 quick exchanges, finished in 10 to 14 seconds, so a player heading for the run gate hears all of it.
+- **Optional "we saw you":** if the player talks to either speaker right after eavesdropping, play a small awkward or sarcastic line that acknowledges it.
+
+### 3. Dead vs alive
+- **Dead:** Guard 1: "Did you hear? The chosen hero has finally arrived to free our kingdom from the cruel king!" / Guard 2: "Yes, and they say he needs three ancient keys to open the East Gate!"
+- **Alive:** Smith (hammering): "Not the fine file. You still owe me for the last knife you snapped." / Scout (quiet laugh): "I paid that off when I pulled your brother out of the bog." / Smith (the hammer stops for a second): "...Take it. Back before dawn."
+
+### 4. In real games
+- In the House of Hades, Zagreus keeps walking past conversations between Achilles and Nyx, Dusa and Megaera, or Hades and Cerberus. They make the household a family whose relationships move on without the player. All are voiced, according to [Dive Into the Dialogue of Hades at GDC 2021](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021).
+- In the Four Seasons Pavilion of *Nine Sols*, Ruyi, Kuafu, and Shuanshuan show their bonds through passing interactions and daily habits, which makes the hub a warm refuge from the harsh world outside. The team says every part of that world, characters included, was built to balance Taoism and cyberpunk ([Nine Sols: How We Brought a Taopunk World to Life — Xbox Wire](https://news.xbox.com/en-us/2024/09/27/nine-sols-how-we-brought-a-taopunk-world-to-life/)).
+
+### 5. In production
+Add an `AmbientPairTrigger` node to the hub scene. It links two IDs (`actor_a`, `actor_b`) to an ordered array of side scenes (`pair_id_01`, `pair_id_02`), each with a `played_once` flag. On every return, `HubDirector` picks one pair per room and poses them `facing_each_other`. Three overlapping conversations cannot be heard or read.
+
+### 6. Limits
+Bubbles over a main dialogue window or an open shop are clutter. Never hide information required to finish the game in a side conversation, which punishes normal running speed.
+
+### 7. Taste test
+> **Ask:** Has the player seen two hub characters discuss something that concerns only them, without naming the hero or the mission?
+>
+> **Reject if:** everyone stands silent like a cash machine waiting for the `E` key, or they talk to each other only to praise the hero and dictate the level's objectives.
+
+## 14. Cut lines that describe what players see
+
+**Use when:** you are doing the final edit and cutting lines that repeat what the screen or the play already shows.
+
+### 1. Human core
+"Look, the bridge is broken! We must find another way!" tells the player the developer does not trust their eyes, and it takes away a discovery they were about to make. If the image, the sound, or the mechanic already says it, the line only slows them down.
+
+### 2. In practice
+- **Visual redundancy pass:** before approving a scene, put the screenshot or room layout beside the text. Strike every sentence that describes a visible physical state: "the door is locked," "it's dark in here," "that monster is huge," "I'm cold" while snow falls.
+- **From what we see to what it means:** replace "The door is smashed, something big came through here" with a personal reaction or a history: "Three scratches. So the guard dog didn't die."
+- **0% mechanics in characters' mouths:** no temple sage says "Press L1 to parry red attacks!" Put technical hints in silent icons or a separate interface manual.
+- **A scar instead of a history lesson:** if the city burned in a civil war, show a sign scorched on the inner side of the wall. The guard says four words: "The fire started inside."
+
+### 3. Dead vs alive
+The player is looking at a broken statue beside a locked gate.
+- **Dead:** "Oh no! Look at this huge broken statue! This fortress was once the seat of a mighty empire before the plague destroyed it a hundred years ago. Now the gate is locked and we must find the lever!"
+- **Alive:** "They left the face alone. They only broke the hands. Whatever he was holding scared them."
+
+### 4. In real games
+- In the City of Tears, *Hollow Knight* shows endless blue rain falling on the Hollow Knight memorial and trusts your eyes. No companion explains that the city is sad or that a lake sits above it. The inscription says a few words, and you find the source of the rain yourself hours later. The post [Hollow Knight, Metroidvanias, and Storytelling (Mechanics of Magic)](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) describes how the game makes you wonder what happened here.
+- [8 Key Principles of Writing Effective Game Dialogue](https://www.gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue) warns that barks are no crutch to replace visual storytelling. In *Katana ZERO* and *Celeste*, lines go to the inner conflict, which the camera cannot show, and leave obvious obstacles undescribed.
+
+### 5. In production
+Add a fixed item to the `Scene Review Checklist`: the Mute-Play Test. Play the room without reading a single line, then write down what the player understood from the environment. Anything that came through the image alone may not be repeated in the text. Point the text at intention, memory, or a hidden contradiction.
+
+### 6. Limits
+Cutting exposition does not excuse a confusing space. If players wander for 20 minutes because they do not understand a basic mechanism, a voiced explanation is the wrong fix. Repair the visual design and the light cues in the level.
+
+### 7. Taste test
+> **Ask:** Delete every sentence that describes something the player can see right now or knows from direct experience. How many lines are left?
+>
+> **Reject if:** the game contains a line like "Look, the bridge collapsed!" or "It seems I need a key to open this locked door." Strike it immediately.
+
+## 15. Give the silent hero a body in conversation
+
+**Use when:** your hero is mute or silent and you want the player to feel their presence in a conversation.
+
+### 1. Human core
+A silent hero leaves room for the player, until they stand like a post through someone's monologue. Two things fix it: a few small gestures, and a speaker who reacts to the look, the hesitation, or the hand on the hilt.
+
+### 2. In practice
+- **Six-beat body kit:** give the hero six quick movements (0.3 to 0.6 seconds each) that the dialogue tree can call: (1) a curious head tilt, (2) a step back or a hand on the sword, (3) a slow nod, (4) a shrug or dismissive head turn, (5) a hand held out to take something, (6) a lowered head or a heavy stillness.
+- **Mirrored lines:** let characters answer the body language: "Don't look at me like that." "Your grip on that sword answered before you could." "That's all you have to say? Fine."
+- **Silence as a choice:** offer physical actions in the dialogue, such as `[Nod in silence]` against `[Raise your weapon]` or `[Turn your back]`. The movement becomes a line with a consequence.
+- **Body before the line:** play the gesture about 0.25 seconds before the reply appears, so the player reads cause and effect.
+
+### 3. Dead vs alive
+- **Dead:** the merchant talks while the hero stands frozen: "Welcome. I have sold charms for twenty years. This one increases attack, this one defense. Buy what you want and leave."
+- **Alive:** the hero tilts their head at the cracked charm (`tilt_head`). Merchant (dry laugh): "Went straight to that one, didn't you?" The hero holds out an open hand (`offer_palm`). Merchant (stepping back): "Don't try that empty stare on me. Not for gold. Bring me what's at the bottom of the well."
+
+### 4. In real games
+- In *Dead Cells*, the Beheaded is rude and memorable without a voice. He kicks a door, wags a sarcastic finger, and shrugs at what others say. In *Hollow Knight*, Hornet, Cloth, and Quirrel pick up on the Knight's silence and stillness, which matches the principle of live interaction in [8 Key Principles of Writing Effective Game Dialogue](https://www.gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue).
+- In *Blasphemous*, the Penitent One's vow of silence contrasts with bosses and witnesses who pour out their pain, and his ritual gestures (kneeling, raising the Mea Culpa sword) act as his replies. Esdras speaks to you about your journey three times before he fights you, as [Boss Design ft. Blasphemous — Snouk Design Notes](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/) notes.
+
+### 5. In production
+Add simple commands to your dialogue lines, such as `@hero_anim(hand_on_hilt)` and `@wait(0.25)`, which the scene player runs directly on the hero's `AnimationPlayer`. Six short movements are cheap (3 to 5 frames each in pixel art, or a simple wrist or head motion in 2D/3D), and every conversation reuses them.
+
+### 6. Limits
+Comic jumps or cartoon faces break a serious tragedy. Having others translate every thought ("You're trying to tell me the king betrayed us?") sounds naive and contrived. Leave some of the silence unexplained.
+
+### 7. Taste test
+> **Ask:** In a conversation with the silent hero, do their silence and movement steer the scene, or are they a camera listening to a speech?
+>
+> **Reject if:** the hero stays in the default `idle` pose for 100% of conversations, and no character ever comments on their look, movement, or silence.
+
+## 16. Let ancient speech be only partly understood
+
+**Use when:** you are designing ancient beings or relic texts that the player should enjoy deciphering.
+
+### 1. Human core
+Understanding about 30% of an inscription is enough to guess at it from tone and symbols, and to want to come back. When the player returns hours later with a cultural or linguistic key and the whole sentence opens, reading has become exploration. If every extinct civilization speaks the hero's language fluently, the world feels small.
+
+### 2. In practice
+- **Partial clarity:** in strange or broken speech, keep 30% to 40% of the signals readable (familiar names, spatial cues, emotional tone, pictograms) and let the other 60% to 70% stay strange. Pure noise only frustrates.
+- **A real, solvable cipher:** if you use invented letters or repeated foreign words, give them a fixed structure (`Root + Pattern`), so an attentive player spots the word for light or death recurring across inscriptions.
+- **Gradual, incomplete translation:** tie understanding to play (a translation charm, meeting a historian, collecting lexicon fragments). Even after translation, leave a slight grammatical strangeness that shows this being does not think like a human.
+- **Strange without errors:** do not fake strangeness with random grammar mistakes, which read as funny (in Arabic above all). Use odd word order, truncated phrases with embedded symbols, or inhuman sensory metaphors: insects describe time as molting, machines describe grief as wires oxidizing.
+
+### 3. Dead vs alive
+- **Dead:** "Hello, visitor. I am an ancient being from the seventh dimension. Our generator broke and I need your help." The opposite failure is `#$%@&!`, symbols nobody can ever read.
+- **Alive:** a creature half plant, half machine: "...Root... walks... without soil? [GLYPH: BROKEN SUN] Rust eats the song under the stone. Snuff... no. Wake... the third pulse."
+
+### 4. In real games
+- In *Hollow Knight*, each tribe has distinctive sounds (the Mantis language, the hums of the Grubs, the mutters of the Mosskin), and the inscriptions are cut short. The post [Hollow Knight, Metroidvanias, and Storytelling (Mechanics of Magic)](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) describes its world as complex and hidden for those who dig. *Tunic* turned the drawn language of its in-game manual into a huge exploration puzzle that opens as the player's understanding grows.
+- [Hyper Light Drifter and a World Without Words — Medium](https://medium.com/@thepirakaslayer/hyper-light-drifter-and-a-world-without-words-1920ea8148d6) shows how that game tells a whole tragedy through silent sequences of pictograms, which leave the player's imagination to fill the gaps.
+
+### 5. In production
+A small team does not need a full invented font. Build a simple `GlyphInline` system in `RichTextLabel` (`[img=24]res://ui/glyphs/sun.png[/img]`) that shows consistent symbols inside sentences in any language. Give each coded text a `comprehension_flag`. Before the player owns the key, show the partial, symbolic version. Afterward, show a more exact translation that keeps the strange metaphor.
+
+### 6. Limits
+Never hide vital combat or survival instructions behind a language the player can read only three hours later. Keep it for wonder, history, and optional secrets. If half the cast speaks in tiring fragments, players stop caring what they say.
+
+### 7. Taste test
+> **Ask:** After meeting the strange being or reading the inscription, does the player feel they understood half of it and badly want the rest?
+>
+> **Reject if:** the ancient creature speaks smooth modern language like everyone in town, or the coded text is random letters that offer no clue and never develop as the player explores.
+
+## 17. Write choices as attitudes
+
+**Use when:** you are designing a choice tree that should express the hero's mood and resistance.
+
+### 1. Human core
+"Agree / Refuse / Tell me more about the history" is a survey form. A person under threat lies coldly, dodges with a joke, spits defiance, or swallows the insult to get what they want. Let the player pick that stance, and the conversation becomes an extension of how they play.
+
+### 2. In practice
+- **Delete the survey trio:** ban literal `yes / no / tell me more` options. Replace each with a short line of 3 to 7 words that carries a position and a tone.
+- **Attitude palette:** at key moments offer 2 to 3 options at most, each a different flavor: sharp defiance, a cold lie or dodge, wounded honesty, deliberate silence.
+- **The option matches the spoken line:** never write a calm option ("I'll think about it") that makes the hero scream insults. In fast games, have the hero say the chosen line word for word, or a slightly sharper version.
+- **Catch the lie sometimes:** when the player lies to a smart character, let them occasionally see through it, smile coldly, or bring it up three hours later. Once players know the game remembers, they weigh every reply.
+
+### 3. Dead vs alive
+A jailer asks about a missing key.
+- **Dead:** "1. Yes, I took the key." / "2. No, I didn't take the key." / "3. What is this key?"
+- **Alive:** Dodge: "You lock cages on dead men?" / Defiance: "Took it. Reach in and get it." / Cold lie: "Ask the guard with the limp."
+
+### 4. In real games
+- *Katana ZERO* offers rude, lying, and rebellious options with the psychiatrist, the receptionist, and the killers. You can lie about the nightmares, insult the doctor, or stay cold, and reactions change. [How Katana ZERO Brought Action Into Cutscenes](https://www.rockpapershotgun.com/how-katana-zero-brought-action-into-cutscenes) says Stander kept the choices small on purpose so they would not exhaust the player. [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e) also covers the theme.
+- In *Nine Sols*, Yi is a defined character. His limited choices at critical moments (the fate of certain Sols, his promises to the child) still carry moral weight, between cold revenge and what mercy he has left.
+
+### 5. In production
+Skip the karma meter that adds `+10` good or `-10` evil, because players start farming points and stop meaning their answers. Store small, specific story tags (`lied_to_warden = true`, `provoked_captain = true`), 12 to 15 at most in the whole game. Recall them in 2 to 3 strong later scenes. The player feels watched, and the writing scope stays under control.
+
+### 6. Limits
+If all three options get the same literal reply ("Well, anyway..."), players spot the trick within minutes and stop trusting the whole system. At minimum, the very next line must acknowledge the stance, even if the path then rejoins the main route.
+
+### 7. Taste test
+> **Ask:** Reading the options, do you feel you are choosing how the hero holds up and what mood they are in, or pressing navigation buttons in an information menu?
+>
+> **Reject if:** more than 25% of choice menus contain "Tell me more about X" or a dry "yes / no" with no tone. Rewrite them as positions.
+
+## 18. Hide the painful line inside small talk
+
+**Use when:** you are preparing an emotional break or shock and want it to land without melodrama.
+
+### 1. Human core
+If every scene is screaming and weeping over the ruins, players are numb by the time the real disaster arrives. Two people grumbling about the soup, or fighting over who took the coat, give the player someone to lose. Then one honest sentence, said just as quietly, carries the loss.
+
+### 2. In practice
+- **3 warm beats -> 1 fracture:** in quiet scenes between raids, open with three small physical exchanges (mending a boot, the taste of coffee, a joke about the weather). Then say one short sentence that touches the wound, with no loud music and no theatrical setup.
+- **Go quieter at the break:** no exclamation marks and no grand metaphors. A bare line: "His name wasn't on the list of who came back."
+- **Return to the everyday:** after the line, hold a second of silence (`[pause=0.6]` or longer), then go straight back: "Anyway. Soup's getting cold. Eat before you go." The restraint makes it hurt more.
+- **No early violin:** keep the calm hub music, the fire, or the hammering as it was until the fracture, then remove one rhythmic layer.
+
+### 3. Dead vs alive
+- **Dead:** "Oh, my friend! Our lives are full of pain and loss! I fear I will never see you again after this cruel battle, and my heart is breaking for everyone we lost!"
+- **Alive:** Ally (stitching a strap): "Fixed your belt. Next time, don't land on spikes belly first." / Hero: "It barely scratched me." / Ally: "It scratched the belt. That's good leather." (The needle stops for one second.) "I'm running out of cloth to cover the ones who don't come back." / "Here. Be home before the coals die."
+
+### 4. In real games
+- In *Hades*, daily life in the palace (Dusa's cleaning, the bureaucracy of records, Achilles' quiet complaint) makes the breaking points, such as the story of Orpheus and Eurydice or the confrontation with Persephone, hurt more. Kasavin says he focused the writing on the characters and gave each a clear personality and interests ([ScreenHub — Supergiant's Unique Approach to Narrative](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/)), and that he wants you to feel the game is paying attention ([How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death)).
+- In *Celeste*, Madeline and Theo's campfire scene starts with a funny selfie and jokes about social media, then slides into a confession of depression and panic attacks. In *Nine Sols*, board games and simple drawing with Shuanshuan make every later tragedy hurt more.
+
+### 5. In production
+Build a `Hub Pacing Table` with one ordinary warm scene after every two combat runs, 20 seconds at most: food, gear repair, everyday jokes. Start the big emotional scenes in the same visual setup and place, without cutting to a dark cinematic, so nothing warns the player.
+
+### 6. Limits
+Small talk with nothing underneath, such as 5 minutes on types of tea, bores people. Use "ordinary chat, then painful confession" at every meeting and it stops surprising anyone.
+
+### 7. Taste test
+> **Ask:** Do your fighters have small everyday things to talk about between runs, so that the quiet painful moment catches the player off guard?
+>
+> **Reject if:** characters only ever talk about fate, battle, darkness, and pain in one tragic tone from start to finish.
+
+## 19. Strip machine-written patterns from your drafts
+
+**Use when:** you are cleaning drafts of matching rhetorical templates and lifeless synthetic language.
+
+### 1. Human core
+Players spot generated writing within thirty seconds: suspiciously equal sentences, groups of three abstractions, characters who state their feelings, a polished moral at the end. People interrupt themselves, leave sentences unfinished, and misjudge things, because they are not trying to please everyone.
+
+### 2. In practice
+- **Kill list:** run `grep` over English and Arabic drafts and delete:
+  - The denial followed by an upgrade: `not\s+just .* it's`, and in Arabic «ليست مجرد ... بل» ("no mere ..., but rather").
+  - Artificial triplets: "strength, courage, and hope," "a world full of secrets, shadows, and dangers."
+  - Swollen words: `echoes`, `whispers`, `shattered`, `tapestr(y|ies)`, `testaments? to`, `delv(e|es|ing)`, and in Arabic «أصداء الماضي» ("echoes of the past"), «همسات القدر» ("whispers of fate").
+- **Asymmetric rhythm:** when four sentences in a row run 10 to 14 words, break them on purpose: a two-word sentence, one cut off in the middle, a quick one, then silence.
+- **Cut the thesis line:** anxious writers and language models close scenes with the lesson ("And so we learn that revenge does not bring back the dead"). Delete the last line from 70% of your drafts and see how much sharper they get.
+- **Add a flaw and a specific detail:** replace "I feel the weight of the past" with "That door still wakes me at three in the morning."
+
+### 3. Dead vs alive
+- **Dead:** "This battle is more than a fight for survival. It carries the echoes of the past and the whispers of fate. I feel the weight of betrayal, yet hope, courage, and sacrifice will light our path!"
+- **Alive:** "Save the speech for the city. I told him I wouldn't leave him for the crows. After that, I'm shutting this door."
+
+### 4. In real games
+- The talk [(301) Game Writing — GDC Vault](<https://gdcvault.com/play/1015167/(301)-Game-Writing>) counts finding a distinct voice for each character as a core challenge, and [8 Key Principles of Writing Effective Game Dialogue](https://www.gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue) asks for brevity and distinct characters. In *Katana ZERO*, speech is broken up by nerves, rudeness, and unexpected swerves. In *Hades*, the Olympians talk in moody, jealous fragments without rhetorical polish.
+- In *Celeste*, when Madeline falls apart she gives no balanced speech about healing. Her sentences are short, confused, and contradictory, and they expose her panic.
+
+### 5. In production
+Add a small `check_ai_slop.py` to the text review pipeline. It flags the patterns above, plus Arabic `أصداء` ("echoes") and `أشعر بـ` ("I feel ..."), for a human editor. The table read matters more than the script. Read the dialogue aloud with another person, and the machine-made sentence shows itself when someone stumbles or gives an embarrassed smile.
+
+### 6. Limits
+Chop and roughen everything and the text loses clarity. A judge or an educated king may well speak in balanced sentences. Balanced rhetoric is acceptable as one character's trait, which others can mock. It must not be the voice of the whole game.
+
+### 7. Taste test
+> **Ask:** If you read 10 random lines of your dialogue aloud without naming the source, would an expert listener be sure that a person who knew the character wrote them?
+>
+> **Reject if:** the denial-and-upgrade template, artificial triplets, or summarizing morals appear in more than one scene. The text then needs a full human rewrite.
+
+## 20. Record whole lines and direct every actor
+
+**Use when:** you are preparing voice sessions and want to avoid audible seams in assembled sentences.
+
+### 1. Human core
+A sentence starts warm, then a weapon name recorded on another day, louder and with a different breath, is stuck to it, and the character sounds like a train station announcement.
+
+### 2. In practice
+- **No variables inside a spoken sentence:** never record "You were defeated by [boss] using [weapon]" as pasted segments. Arabic exposes it at once, because case endings, intonation, and the links between words change. Record each sentence whole, or separate two phrases with a real dramatic pause (`0.35–0.5s`) that justifies the change of tone.
+- **Three-field script:** beside every line in `VO_Script.csv`, require (1) the physical context ("panting after a sprint," "whispering through a closed door"), (2) the previous line it answers, (3) a duration limit (`Max Sec`), so nobody stretches a quick combat line to 6 seconds.
+- **Write for the noise:** combat lines use short, sharp, open syllables and end firmly. A soft fade disappears under swords and explosions.
+- **Partial voice for small teams:** if you cannot afford 15,000 full lines, record 8 to 12 short, high-quality expressions per character (dry laugh, sigh, angry hum, battle call) and play one at the start of each text box, as *Hollow Knight* does. That keeps most of the effect for a small part of the cost.
+
+### 3. Dead vs alive
+- **Dead:** "You fell again in " + `[Ash_Forest.wav]` + " because of " + `[Poison_Arrow.wav]`, in a flat announcer cadence, with no direction for the actor.
+- **Alive:** Context: tired, warm sarcasm, to a hero brushing ash off their shoulders. Max 3.2 seconds. Line: "Still got forest in your hair. And their archers still can't take a joke."
+
+### 4. In real games
+- [Dive Into the Dialogue of Hades at GDC 2021](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021) announced that Greg Kasavin and Darren Korb would cover how the huge script was optimized for voice production. In the game, a conversation spread over dozens of runs stays smooth, and two voices never overlap.
+- In *Blasphemous*, voice acting, especially the Spanish dub that arrived later, adds weight to the ritual lines through articulation and pauses. For the cultural influences behind the series, see [How Language Barriers and Cultural Influences Led to Blasphemous 2 — Epic Games](https://store.epicgames.com/news/how-language-barriers-and-cultural-influences-led-to-the-creation-of-blasphemous-2).
+
+### 5. In production
+Give every voice line in `AudioStreamPlayer` a channel ID (`VoiceChannel`) and an `Interrupt Priority`. Story dialogue cuts a combat bark with `fade_out = 0.08s`, so one actor's lines never overlap. A new bark does not play over a higher-priority line. Hold Arabic voice at a consistent level from line to line. Measure the loudness of the whole mix against your platform's recommendation (Sony's ASWG-R001 asks for `-24 LUFS` on home consoles and `-18 LUFS` on portables). Apply `Ducking` of `-3.5 dB` to the music during each line, so the throat and emphatic consonants (ع، ح، ق، ص، ط) stay clear.
+
+### 6. Limits
+Weak actors or cheap flat AI voices are worse than a silent game with lively text rhythm, and players hear it in three seconds. Different `Room Tone` and `EQ` between sessions move a character from a palace to an echoing bathroom mid-scene.
+
+### 7. Taste test
+> **Ask:** With your eyes closed, do five reactive lines in a row, in the hub and in combat, sound like one person breathing in one place, with no seam?
+>
+> **Reject if:** you hear a variable word pasted into a sentence, or a calm reading over an urgent death. Record again, or switch to short, focused vocal expressions.
+
+## 21. Earn the line players will quote
+
+**Use when:** you are writing the climax line before a fateful boss or a reveal, and want players to remember it.
+
+### 1. Human core
+"Death is only the beginning!" in the first minute is a poster. A line lasts when the player has already paid for it with hours of struggle. Build the moment that deserves the line first.
+
+### 2. In practice
+- **3 to 7 words:** the lines people remember are short. Every extra word around the core weakens the hit.
+- **Twice at most:** the line is spoken no more than two times in the whole game: once early, when it sounds ordinary or obscure, and once at the climax, when what the player has discovered changes its meaning completely.
+- **Silent runway:** deliver it only after a real physical or moral test: a hard defeat, a betrayal exposed, an abyss crossed. A line from the trailer, before the player cares about the character, is empty.
+- **One week later:** check whether people would quote the line because it sums up the painful paradox at the heart of this game, or because it would suit a phone wallpaper or a sports ad. Delete any line that fits more than one game.
+
+### 3. Dead vs alive
+- **Dead:** "When the light falls, I will rise from the ashes! Because true heroes never die!"
+- **Alive:** early on, a companion wipes a knife and mutters: "Nobody leaves here with clean hands." Hours later, the player has kept that companion alive only so they can open the last gate. They hold up their palms and say it again.
+
+### 4. In real games
+- `"No cost too great"` in *Hollow Knight* is four words. It still shakes players because it sits among the bodies of the rejected children in the Abyss and exposes the Pale King's whole tragedy. `"Do you like hurting other people?"` in *Hotline Miami* stings because it targets the player's own pleasure while playing. [Katana ZERO and the Metalanguage of Violence](https://medium.com/@jpnogueira/katana-zero-and-the-metalanguage-of-violence-675929b4547e) deals with that game's legacy.
+- [8 Key Principles of Writing Effective Game Dialogue](https://www.gamedeveloper.com/game-platforms/8-key-principles-of-writing-effective-game-dialogue) reminds writers that most players will not remember a line of theirs after a week. What survives usually comes from built-up tension: Hades' terse words after Zagreus first defeats him, or "There is no escape," which turns from a threat into a challenge. (That one repeats as a refrain, a rare exception to the limit of two.)
+
+### 5. In production
+In narrative planning, choose only two or three pivotal lines for the whole game and pin them at the top of the story document as `Anchor Lines`. Direct the moment around each one: a short pause (`0.4s` of musical silence), a color contrast or a slight camera push, and no `HUD` element covering the screen while the line is up.
+
+### 6. Limits
+If every line tries to be quotable, characters become statues trading philosophy in every room. The big line stands out because 95% of the dialogue before it is simple and ordinary.
+
+### 7. Taste test
+> **Ask:** Does your climax line belong only to this world and its specific wound, so that it would lose its meaning in another action game?
+>
+> **Reject if:** it sounds like a motivational slogan for any fantasy poster ("Darkness is coming, but my hope is stronger!"). Strike it.
+
+## 22. Let a dying boss drop the mask
+
+**Use when:** you are writing a defeated boss's last line and want victory to turn into reflection.
+
+### 1. Human core
+When a boss who beat you ten times finally falls, you feel raw triumph. In the few seconds while he sinks to his knees, one line can change the taste of it: a small fear, something he was protecting, relief that it is over. The player stays in the room a little longer.
+
+### 2. In practice
+- **Drop the mask:** the last line shows the face he hid during the fight. The arrogant executioner admits exhaustion, the savage guard names the person he swore to protect, the fanatic doubts for one second whoever sent him.
+- **No opera:** a man breathing blood does not give a three-paragraph lecture. Allow two broken lines, 10 to 18 words in total, with heavy breath pauses (`[pause=0.55]`, `[speed=0.45]`).
+- **Silence after the kill:** after the final blow and its big hit-stop, drop the battle music at once to a faint layer or wind for 3 to 5 seconds before the line appears.
+- **Keep his guilt:** do not turn every boss into a helpless victim for cheap tears. His crime stands, and the player's sympathy stays bitter and complicated.
+
+### 3. Dead vs alive
+The commander who silently held the bridge falls.
+- **Dead:** "Impossible! How could you defeat me when I am the strongest?! Curse you, fool! My master will avenge me and destroy you! Aargh!"
+- **Alive:** "You'll cross the gate now. `[pause=0.55]` Don't open the third room. `[pause=0.6]` I promised her nobody would look."
+
+### 4. In real games
+- *Blasphemous* builds fights such as Esdras and Crisanta from their tragedy and broken faith. When the opponent collapses, or the fight stops as the truth about his sister comes out, the blows you just traded become shared pain. [Boss Design ft. Blasphemous — Snouk Design Notes](https://snoukdesignnotes.blog/2021/06/30/boss-design-ft-blasphemous/) notes that a companion's arrival in the last phase overturns the rhythm of the Esdras fight.
+- In *Nine Sols*, the Sols are Yi's old companions, each carrying a tragic choice, and their last words echo back at the hub. The writer of the [Nine Sols Interview — PCGamesN](https://www.pcgamesn.com/nine-sols/interview) describes the game's opponents as villains with a captivating presence. In *Hollow Knight*, the Hollow Knight's faint moans and the moment it starts stabbing itself mid-fight turn excitement into grief.
+
+### 5. In production
+Split the end of the fight in `BossStateMachine` into three states: `STATE_DEATH_BLOW` (the final impact), `STATE_DYING_RECKONING` (the boss kneels for a few seconds, minor enemies are disabled, the last line plays), and `STATE_REWARD_DROP` (loot or ability). Shining loot and flying numbers over his face would steal the player's eye from his last words.
+
+### 6. Limits
+If every boss weeps on the way out, it becomes predictable emotional blackmail. Give some opponents a quick dry death, a cold silence, or a mocking laugh, so the human farewells stay rare.
+
+### 7. Taste test
+> **Ask:** After a major boss, did the player stop for two seconds to think about what he said, instead of running to the coins?
+>
+> **Reject if:** he dies shouting a cartoon threat ("Impossible! How did you beat me!"), or gives a long monologue about the bigger villain's plan while loot spins and shines beside him.
+
+## 23. Make dialogue survive any exploration order
+
+**Use when:** your metroidvania or roguelite is open enough that players can reach bosses and areas in any order.
+
+### 1. Human core
+One player beats the mountain boss before the forest. Another reaches the final boss before talking to the blacksmith twice. If a hub character speaks as though you have never seen the castle while you are wearing its king's crown, the world stops being believable.
+
+### 2. In practice
+- **Facts, not chapters:** never tie a line to `if chapter == 3`. Tie it to what the player has done (`has_defeated_warden && !met_oracle`), so it works in any order.
+- **Branch-safe framing:** when two areas or bosses can come in either order, build the main dialogue on motive and relationship. Put the single line that mentions the other boss in its own condition (`if boss_b_dead -> variant_after`, else `variant_before`).
+- **Stale lines expire:** give every line an `invalidate_if` field. "Watch out for the guard on the bridge" leaves the queue the moment that guard dies, so nobody says it three runs later.
+- **Reverse-order QA:** before launch, always test three extreme routes: (1) an expert who beats the final boss on the second attempt, (2) a player who fails 25 times in the first area, (3) the areas in reverse order.
+
+### 3. Dead vs alive
+The player returns to the hub holding the Tower captain's sword.
+- **Dead:** "If you ever go to the Tower, watch out for its captain. Nobody has beaten him yet!"
+- **Alive:** `invalidate_if: captain_dead` removes the warning and enables the reverse-order line: "I was going to warn you about the Tower captain. Then I saw whose sword that is. I'm late, aren't I?"
+
+### 4. In real games
+- In *Hades*, the story holds together whether Zagreus reaches the surface on attempt ten or seventy, and whether he befriends Achilles or Megaera first. [Dive Into the Dialogue of Hades at GDC 2021](https://www.gamedeveloper.com/audio/dive-into-the-dialogue-of-i-hades-i-at-gdc-2021) mentions that Early Access helped shape the narrative. [How Supergiant Weaves Narrative Rewards Into Hades' Cycle of Perpetual Death](https://www.gamedeveloper.com/design/how-supergiant-weaves-narrative-rewards-into-i-hades-i-cycle-of-perpetual-death) reports that prewritten events are selected by the player's circumstances.
+- In *Hollow Knight*, you can meet Hornet and open Deepnest, the City of Tears, and Crystal Peak in very different orders without breaking what Elderbug or Quirrel say, because their replies depend on what is actually open on the map.
+
+### 5. In production
+Add a mandatory rule to `validate_dialogue_graph.py`: any line that names a future boss or area must have an `invalidate_if` condition, or the validator rejects it before the merge. Add a quick tool to the Godot editor (`DebugWorldStatePreset`) that lets a writer flip story flags with one click ("boss 3 dead, boss 1 alive") and read every available hub line within two minutes.
+
+### 6. Limits
+Do not write 16 variants of every minor line to cover each combination of 4 living or dead bosses, let alone all `4! = 24` orders. Expire stale lines automatically, and write 2 to 3 short acknowledgments for the big surprises only, such as an early win or a famous sequence break.
+
+### 7. Taste test
+> **Ask:** If the player breaks the expected order or beats a late boss early, do characters avoid every contradiction, and do some of them acknowledge it?
+>
+> **Reject if:** a character tells you to prepare for a boss you killed ten minutes ago, or introduces a friend you have already met.
+
+## 24. Have characters notice what the hero wears
+
+**Use when:** you are writing reactions to charms, weapons, and scars that the player chose or earned.
+
+### 1. Human core
+Players pick weapons and charms to fit how they see themselves. When a character stops at the ring their sister once wore, or mocks the huge axe on your back, a choice made in the equipment menu gains a place in the story, and the player feels seen.
+
+### 2. In practice
+- **1-1-1 budget:** skip the hundreds of reactions. Write 3 short lines for each important hub character: (1) to their own charm or a rival's keepsake, (2) to a weapon with a history for them, (3) to a visible state (a scar or curse, very low health, unusual wealth).
+- **In passing:** the comment is half a natural sentence in the greeting, or a side bark. It never explains stats ("The Thunder Sword increases damage by 20%!").
+- **Inherited charms and bosses:** the strongest reaction comes when the player wears something that belonged to a boss's relative or old ally. One line before the fight, noticing it, is enough.
+- **Once only:** show each gear comment a single time (`once_only = true`), at the first meeting with that item, so it stays a surprise.
+
+### 3. Dead vs alive
+The blacksmith's daughter is missing. The player walks in wearing her ring.
+- **Dead:** "I see you are now equipping the [Frost Ring]! That is a very useful item that reduces cold damage!"
+- **Alive:** "Wait. Show me your left hand. `[pause=0.45]` The engraving hasn't even worn down. Where did you get this ring?"
+
+### 4. In real games
+- [ScreenHub — Supergiant's Unique Approach to Narrative](https://www.screenhub.com.au/news/features/hades-greg-kasavin-breaks-down-supergiants-unique-approach-to-narrative-262459-1429512/) reports that in *Hades* Dionysus comments happily on your stock of nectar and Ares may take an interest in your weapon. Kasavin says this responsiveness makes the characters more alive. Reactions to the Keepsakes and Infernal Arms that Zagreus carries do the same for small choices.
+- In *Hollow Knight*, the Dung Defender, the White Lady, and Leg Eater react differently when you visit wearing charms such as Defender's Crest or Kingsoul, which rewards curiosity and ties the charm system to the story. These are the kind of details hidden in characters that [Hollow Knight, Metroidvanias, and Storytelling (Mechanics of Magic)](https://mechanicsofmagic.com/2023/05/29/hollow-knight-metroidvanias-and-storytelling/) talks about.
+
+### 5. In production
+Have `PlayerLoadout` export a simple set of fixed tags (`equipped_tags: Array[StringName]`, such as `"charm_sister_ring"`, `"weapon_heavy_axe"`, `"status_cursed"`) to `DialogueDirector`. Characters never have to search the inventory. The line's condition needs only `requires_tag: "charm_sister_ring"`, with `priority: 75` and `once_only: true`.
+
+### 6. Limits
+Comments on every ordinary weapon or shop armor bury the strong reactions in chatter. Keep this for items with an emotional history and distinctive charms, 10 to 15 in the whole game, so that finding a reaction is something players tell each other about.
+
+### 7. Taste test
+> **Ask:** Are there at least 5 moments in your game where a character notices a charm or weapon you wear and reveals a hidden side of their past you would otherwise have missed?
+>
+> **Reject if:** characters are blind to what the hero carries, or comment on gear by explaining its stats like a shop menu.
+
+## 25. Localize into living Standard Arabic
+
+**Use when:** you are choosing the Arabic tone of your game, between stiff news-anchor language and narrow local dialects.
+
+### 1. Human core
+Arabic has a gap between the written standard (MSA) and the dialects people speak. Translate a sarcastic line into news-bulletin Arabic and players laugh for the wrong reason, because nobody talks like that. Write a fantasy epic in one narrow dialect and it stumbles outside that region. The working answer is living MSA: correct, understood from Morocco to the Gulf, trimmed, and close to the rhythm of speech.
+
+### 2. In practice
+- **Kill calque verbs:** ban phrases that expose a literal translation from English: «أقوم بـ» ("I perform the act of...", use the plain verb), «في الواقع» ("actually"), «بكل تأكيد» ("certainly"), «لقد حان الوقت لكي» ("the time has come to"), «دعني أخبرك شيئاً» ("let me tell you something").
+- **Rebuild from the verb:** for `"I am going to make sure you pay for this"`, a literal «سوف أتأكد من أنك ستدفع ثمن هذا!» is dead. Write «ستدفع ثمنها... مضاعفاً.» ("You'll pay for it... double.").
+- **Bare questions:** fast speech often drops the question word «هل»: «تظن أنني سأصدقك؟» ("You think I'll believe you?"). In serious scenes, use the one-letter prefix: `أجئتَ وحدك؟` ("Did you come alone?").
+- **Decide on dialect early:** living MSA is the default for fantasy, science fiction, and metroidvanias. Use a dialect only for a specific, realistic, contemporary Arab setting, or as a light, widely understood flavor for one working-class character.
+
+### 3. Dead vs alive
+English: "Look, I don't care what they told you. You're not walking out of here alive."
+- **Dead:** «انظر، أنا لا أهتم بما أخبروك به. أنت لن تخرج من هنا على قيد الحياة.» (word for word, starting with a literal command to look at something)
+- **Alive:** «لا يعنيني ما باعوه لك من وعود... لن تعبر هذا الباب حيّاً.» ("Whatever promises they sold you mean nothing to me... you won't cross this door alive.")
+
+### 4. In real games
+- [Arabic Game Localization: Dialects, Directionality, and Cultural Sensitivity — LocPick](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity) breaks down why Arab players reject dry, machine-translated MSA, and how story games need a balance that is understood across the Arab world without reading like official documents.
+- [Arabic Game Localization Guide — LocalizeDirect](https://www.localizedirect.com/posts/arabic-game-localization/) warns that MSA can sound too formal in places to carry the intended meaning. Fast character games such as *Hades*, *Katana ZERO*, and *Nine Sols* are where that hurts most.
+
+### 5. In production
+Add one page to `ar_style_guide.md`: a ban list of 20 literal templates, such as «انظر» for `Look,`, «أقصد» for `I mean,`, and «قمتُ بـ» ("I performed..."). Require the Arabic reviewer to read every scene aloud without seeing the English. Any sentence that feels like it was English two minutes ago gets rewritten from zero.
+
+### 6. Limits
+Do not flee stiffness by mixing dialects in one character's mouth (an Egyptian sentence, a Gulf one, then MSA). It reads as amateur. Archaic curses such as «ثكلتك أمك» ("may your mother mourn you") in a neon noir like *Katana ZERO* are unintentionally funny.
+
+### 7. Taste test
+> **Ask:** Would a player in Riyadh, Cairo, or Casablanca, not knowing the game's original language, believe the dialogue was written in Arabic?
+>
+> **Reject if:** phrases like «انظر، أنا أشعر بـ» ("Look, I feel..."), «لقد قمتُ بتدمير» ("I have performed the destruction of..."), or «هل أنت جاد؟» ("Are you serious?") keep appearing.
+
+## 26. Recreate jokes and idioms for Arabic players
+
+**Use when:** you are localizing dark jokes, biting replies, and English idioms into Arabic.
+
+### 1. Human core
+Jokes die first in literal translation. "Break a leg" in word-for-word Arabic is a threat. In *Hades*, *Dead Cells*, or *Katana ZERO*, half of a character's charm is speed and sting. Transcreation asks what this person would throw at the opponent if they spoke Arabic in the same mess.
+
+### 2. In practice
+- **Carry the spark:** first reduce the line to its function (bitter mockery, a pun on death, a jab at vanity). Then build an Arabic image that does the same job in no more words than the original.
+- **Use living Arabic idioms:** «عاد بخفّي حنين» ("came back with Hunayn's slippers," empty-handed), «لا ناقة لي فيها» ("I have no camel in this," not my business), «كمن يشتري الهواء» ("like someone buying air"). Or invent one from the game's own materials: ash, rust, bone, blood.
+- **Punchline last:** in dry jokes, the killing word comes at the very end, after a light pause. Moving it to the middle to satisfy textbook grammar kills the laugh.
+- **Replace impossible puns:** when a skill name or bark depends on an English pun, never explain it in brackets. Make a new Arabic pun from the character's weapon or element (fire, shadow, poison).
+
+### 3. Dead vs alive
+English: "Well, look what the cat dragged in. Still allergic to dodging?"
+- **Dead:** «حسناً، انظر ماذا جرّت القطة إلى الداخل. هل ما زلتَ تعاني من حساسية تجاه المراوغة؟» (a real cat and a medical allergy)
+- **Alive:** «أهلاً بمن لفظه النهر مجدداً... ما زلتَ تصدّ السهام بوجهك؟» ("Welcome to the one the river spat out again... still blocking arrows with your face?")
+
+For "bit off more than you could chew," the literal «قضمتَ أكثر مما تستطيع مضغه» falls flat. «بلعتَ لقمةً أوسع من حلقك» ("you swallowed a bite wider than your throat") stings.
+
+### 4. In real games
+- [Of Games Localization into Arabic — Saudisoft](https://localization.saudisoft.com/of-games-localization-into-arabic/) explains that jokes, idioms, and cultural expressions in modern games are recreated to match their effect on the Arab player. It warns against translating proverbs word for word, since the text should read as if written in Arabic.
+- [A Step-by-Step Guide to Game Localization — Keywords Studios](https://www.keywordsstudios.com/en/about-us/news-events/news/a-step-by-step-guide-to-game-localization/) counts understandable references and living humor among localization's goals. For banter-heavy games like the three above, that means letting the translator rephrase sarcasm and swap metaphors to protect the speaker's personality.
+
+### 5. In production
+Add a small `transcreation_ok` column to the localization table (`YES` on sarcastic lines, barks, and comic signs), with a short note on the implied meaning and the intended laugh (`Intent: teasing player for dying to arrows repeatedly`). The localizer need not fear an automatic check that wants a literal match. Judge those lines by whether they are funny in Arabic.
+
+### 6. Limits
+Transcreation gives no license to change story facts or add internet memes that break a fantasy world and age within two years. Stay in the setting: dry and Olympian in *Hades*, harsh noir in *Katana ZERO*, and no modern street jokes in an ancient temple.
+
+### 7. Taste test
+> **Ask:** Reading only the Arabic line, do you laugh or smirk the way an English reader does at the original?
+>
+> **Reject if:** it reads like a deformed English idiom ("the cat dragged," "bit more than you chew," "break the ice") that the player must translate back into English to get the joke.
+
+## 27. Tag gender and number for Arabic strings
+
+**Use when:** you are building the string table and variables, before anything goes to an Arabic translator.
+
+### 1. Human core
+English "you" covers a man, a woman, two people, and a crowd, and "ready" never changes. In Arabic, verbs, adjectives, and pronouns all change, and there is a separate dual form for exactly two. Send bare strings and a heroine gets addressed as a man. To an Arab player that reads as a game that was not made for them.
+
+### 2. In practice
+- **Four required columns:** never export dialogue without `speaker_id` (and gender), `listener_id` (gender and number), `scene_context`, and `variable_types`.
+- **Six plural forms (CLDR):** any text with a count needs all six: `zero`, `one` («جولة واحدة», one run), `two` («جولتان», two runs, no digit), `few` for `3–10` («5 جولات»), `many` for `11–99` («15 جولةً»), `other` («100 جولة»).
+- **No joining mid-sentence:** never code `"You defeated " + boss_name + " with " + weapon_name`. The article, gender, and prepositions break. Put the variable in its own slot (`الخصم: {boss}`, "Opponent: {boss}") or write full templates for both genders (`{gender:m:جاهز|f:جاهزة}`, "ready") if the player chooses the hero's gender.
+- **Genderless heroes:** for a being like the Knight in *Hollow Knight*, fix one form for the whole game, such as the masculine title «الفارس» ("the knight") or «الشبح» ("the ghost"). Never drift between scenes.
+
+### 3. Dead vs alive
+A heroine has just beaten two bosses and has one run left.
+- **Dead:** «أنتَ كنتَ شجاعاً جداً! لقد هزمتَ 2 زعماء وتبقى لك 1 جولات!» (she is addressed as a man, "2" takes the wrong plural instead of the dual, and "1" takes a plural noun) The source was `"You were brave! Defeated {n} bosses, {m} runs left!"` with no `CLDR plural` and no `gender_branch`.
+- **Alive:** «كنتِ أشجع مما توقعتُ... أسقطتِ زعيمَين، ولم يبقَ أمامكِ سوى جولة واحدة.» ("You were braver than I expected... you took down two bosses, and only one run is left.") With `listener_gender=F`, `ICU MessageFormat` nests the count inside the gender: `{listener_gender, select, female{{boss_count, plural, zero{لم تُسقطي زعيماً} one{أسقطتِ زعيماً واحداً} two{أسقطتِ زعيمَين} few{أسقطتِ # زعماء} many{أسقطتِ # زعيماً} other{أسقطتِ # زعيم}}} other{...}}`
+
+### 4. In real games
+- [Arabic Game Localization: Dialects, Directionality, and Cultural Sensitivity — LocPick](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity) details why gender, the dual, and multiple plurals must be supported in the pipeline. Ignoring them throws the player out at the first reward screen.
+- [A Step-by-Step Guide to Game Localization — Game Developer](https://www.gamedeveloper.com/business/a-step-by-step-guide-to-game-localization) stresses that a string without context has several readings. Supply screenshots, comments on who speaks and where, a style guide, and a glossary.
+
+### 5. In production
+In Godot 4, use standard `.po` files with the header `Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);` and call `tr_n()` for every string with a counter. If players choose the hero's gender, write a small `tr_gender(key, gender)` helper that picks `KEY_M` / `KEY_F`.
+
+### 6. Limits
+If the hero's gender is fixed (Zagreus, Yi, Madeline), skip the switch and document everyone's gender in the export table.
+
+### 7. Taste test
+> **Ask:** With the numbers `0, 1, 2, 3, 11, 100` and listeners of both genders, is every Arabic line grammatically correct?
+>
+> **Reject if:** you find one heroine addressed as a man, one «1 جولات» or «2 زعماء» (digit plus wrong plural), or one variable glued to a broken article («سيف الـالرماد», "sword of the the-ash").
+
+## 28. Give each archetype its own Arabic register
+
+**Use when:** you are setting the Arabic voice of each character type: the god, the killer, the sage, the child.
+
+### 1. Human core
+A god, a sarcastic killer, a broken sage, and a curious child can each sound different in English, then all come out in the same polite, middling MSA. Arabic has a wide range of registers, and a flat translation throws it away.
+
+### 2. In practice
+- **Five registers:** assign one to every character before localization starts.
+  1. **High liturgical:** brief, firmly built sentences, weighty verbs such as «توطّأ» ("trod"), «أقسم» ("swore") and «ارتدّ» ("turned back"), heavy sensory images. For great gods and the priests of *Blasphemous* or *Hades*.
+  2. **Sharp living MSA:** clipped sentences, questions without «هل» (the question word), biting images, fast rhythm. For Zagreus or the killers of *Katana ZERO*.
+  3. **Cold analytical:** exact terms, deliberate neutrality, cold conditional sentences. For Yi in *Nine Sols* or facility scientists.
+  4. **Intimate, weary:** many pauses, warm everyday words, soft sentences without oratory. For wounded companions and hub allies.
+  5. **Innocent, curious:** simple concrete words, questions one after another, open wonder. For Shuanshuan or small creatures.
+- **Length marks register:** a terse fighter stays within 6 Arabic words. An arrogant noble stretches a sentence with a condescending conditional.
+- **Break register only on purpose:** at his defeat, the haughty god says one broken three-word sentence.
+
+### 3. Dead vs alive
+Three characters warn the player away from the same hall.
+- **Dead:** God: «أنتَ لن تنجح في عبور هذه القاعة لأن قوتي أكبر من قوتك.» ("You will not succeed in crossing this hall because my power is greater than yours.") The killer and the child say the same sentence with a different ending.
+- **Alive:**
+  - God: «ما خُلقتْ هذه العتبة لتطأها قدمٌ فانية... ارتدّ، أو صِرْ رماداً.» ("This threshold was not made for mortal feet. Turn back, or be ash.")
+  - Killer: «تتحدى حظك مجدداً؟ راهنتُ مع الحارس أنك لن تصل حتى العمود الثاني.» ("Pushing your luck again? I bet the guard you wouldn't make the second pillar.")
+  - Child: «لا تدخل هناك! سمعتُه يأكل الحديد بأسنانه... أرجوك لا تذهب!» ("Don't go in there! I heard it eating iron with its teeth... please don't go!")
+
+### 4. In real games
+- [Of Games Localization into Arabic — Saudisoft](https://localization.saudisoft.com/of-games-localization-into-arabic/) explains that a translator needs to know, for every line, who says it to whom, how, where, and when, and that each character's tone must stay consistent in voice acting.
+- [A Step-by-Step Guide to Game Localization — Keywords Studios](https://www.keywordsstudios.com/en/about-us/news-events/news/a-step-by-step-guide-to-game-localization/) stresses giving translators the tone, character descriptions, and a map of relationships before they start. That is what protects contrasts like those in the *Hades* cast.
+
+### 5. In production
+Add an `ar_register` column to the localization table with an explicit code for each character: `LITURGICAL` / `SHARP_MSA` / `ANALYTICAL` / `INTIMATE` / `INNOCENT`. Assign one Arabic reviewer per main character. Never split one character among three translators.
+
+### 6. Limits
+Royal language so ornate that young players cannot follow it has failed. So has a child who speaks in deliberate grammar mistakes. Every register must be readable at action speed, with the difference in verb choice, breath length, and metaphor.
+
+### 7. Taste test
+> **Ask:** With names hidden, can you tell the god's Arabic line from the thief's and the child's by vocabulary and rhythm alone?
+>
+> **Reject if:** everyone in the Arabic version speaks one translator's polite, average MSA.
+
+## 29. Rebuild the dialogue box for Arabic reading
+
+**Use when:** you are setting Arabic fonts, right-to-left layout, and interrupt timers in a fast game's interface.
+
+### 1. Human core
+Arabic runs right to left in joined letters. A font that splits them, a question mark on the wrong side, or a timer tuned to English can ruin a good line before the player reaches the third word.
+
+### 2. In practice
+- **Mirror the whole box:** move the portrait to the right, where the Arabic reader's eye starts. Text flow, the "next" icon, and the choice cursor all run right to left.
+- **Readable fonts:** no tangled Ruqʿah or ornamental Diwani styles in action boxes. Use a clear modern face (*Cairo*, *IBM Plex Sans Arabic*) or a hand-made Arabic pixel font at 16px+.
+- **More size and air:** raise the Arabic font size by +12% to +18% over the Latin and set `line_height` to 1.45–1.6×, because dots, ascenders, descenders, and vowel marks need vertical room.
+- **Arabic timing:** time barks and interrupt windows from the real Arabic word count (`base 1.2s + 0.32s per word`), plus a `+15%` margin for text with vowel marks or rare terms. Never copy the English timer.
+- **Isolate mixed text (`BiDi`):** wrap numbers and button names (`[R1]`, `+25%`) in direction isolates (`RLI ... PDI`), so punctuation does not flip and words keep their order.
+- **Light vowel marks only:** add them where they prevent confusion: `قُتِلَ` ("was killed") against `قَتَلَ` ("killed"), `عُدْ` ("come back") against `عَدّ` ("counted"). Marking every letter slows reading.
+
+### 3. Dead vs alive
+- **Dead:** portrait on the left, text left-aligned at 11px with lines touching, the question mark jumping to the right of the sentence (`؟أنت هنا ماذا تفعل`, "?you here what are doing"), and an interrupt timer that ends in 1.5 seconds, before the option can be read.
+- **Alive:** portrait on the right, facing the text. A clean font 15% larger, `line_height: 1.55`, two lines at most. `[L1]` sits correctly inside «اضغط [L1] للصدّ» ("press [L1] to parry"). Letters stay joined through `HarfBuzz`, and the timer follows the Arabic word count.
+
+### 4. In real games
+[Arabic Game Localization Guide — LocalizeDirect](https://www.localizedirect.com/posts/arabic-game-localization/) and [Arabic Game Localization: Dialects, Directionality, and Cultural Sensitivity — LocPick](https://locpick.com/blog/arabic-game-localization-dialects-directionality-cultural-sensitivity) list the problems: joined letters (ligatures), UI mirroring, and Arabic text length against English. LocalizeDirect cites the Arabic version of *Minecraft Legends*, which translation and layout errors made unplayable. The risk is higher in fast-reading games such as *Katana ZERO*, *Hades*, and *Celeste*.
+
+### 5. In production
+In Godot 4, enable `TextServerAdvanced` (built on ICU and HarfBuzz by default) and set `layout_direction = LAYOUT_DIRECTION_APPLICATION_LOCALE` on root `Control` nodes, so `HBoxContainer` mirrors by itself. Build a test scene (`rtl_stress_test.tscn`) with the 10 longest Arabic lines, numbers, button icons, and the `shake` and `typewriter` effects. Check it at `1080p` and `720p` (close to the Steam Deck's 1280x800 screen) before any release build.
+
+### 6. Limits
+Mirror reading flow, menus, and dialogue boxes only. Never mirror the physical game, character movement, or the D-pad. Left stays left on a controller. Avoid thin weights, which vanish over bright battle backgrounds.
+
+### 7. Taste test
+> **Ask:** On a `720p` screen, can an Arab player read a quick box or interrupt option in 2.5 seconds, as comfortably as an English reader?
+>
+> **Reject if:** one letter separates during the typewriter effect, dots from one line touch the next, a question or exclamation mark jumps to the start of the sentence, or the timer ends before the Arabic options can be read.
+
+## 30. Keep one context bible for all dialogue
+
+**Use when:** you are setting up the shared database for writers, actors, and localizers.
+
+### 1. Human core
+The director writes chapter one dry, a second writer makes the side quests sentimental, and the actor and the Arabic localizer receive 3,000 bare rows where sarcasm, tears, and lies look the same. A context bible carries tone and subtext through every hand.
+
+### 2. In practice
+- **Seven column groups:** keep one source of truth, `dialogue_master.csv`. Every line has:
+  1. `string_id`: stable and meaningful, such as `HUB_SMITH_DEATH_POISON_01`.
+  2. `speaker_id` and `listener_id`, with gender and number.
+  3. `scene_trigger`: when and where it appears, and the player's mechanical state.
+  4. `subtext_and_tone`: what the character really feels ("hides panic behind cold sarcasm").
+  5. `max_chars / max_sec`: box and time limits.
+  6. `en_text` and `ar_text`, with `ar_register` and `transcreation_ok`.
+  7. `vo_direction`: physical direction for the actor, and the line being answered.
+- **Red lines on page one:** in half a page, list 5 things this game forbids (modern meta sarcasm, mechanics explained by characters, direct emotional statements, breaking the chosen Arabic register), plus 3 dead and alive examples from your own game.
+- **Closed glossary:** approve a `World_Glossary` of areas, bosses, abilities, and titles before translating the first line. Otherwise the ability *Soul* becomes «روح» ("spirit") in one scene, «نفس» ("self") in another, and «جوهر» ("essence") in the menu.
+- **Keep it alive:** update it with every change to a character or boss arc.
+
+### 3. Dead vs alive
+- **Dead:** `LINE_402 | "Fine. Take it."` No speaker, listener, or context. The actor reads it kindly, the localizer writes «جيد. خذه.» ("Good. Take it."), and the climax is ruined.
+- **Alive:** `ID: BOSS2_RECKON_04 | Speaker: WARDEN (M, LITURGICAL) -> Listener: HERO (M) | Trigger: Post-defeat, Hero wears Sister's Ring | Subtext: Broken pride; realizes Hero earned the ring, speaking through blood | MaxChars: 45 | VO: Whispered, exhaling, bitter peace`. The same English line now becomes «ليكن... خذه. أنتَ أولى به.» ("So be it... take it. You have the better claim.")
+
+### 4. In real games
+- Both [A Step-by-Step Guide to Game Localization — Game Developer](https://www.gamedeveloper.com/business/a-step-by-step-guide-to-game-localization) and [A Step-by-Step Guide to Game Localization — Keywords Studios](https://www.keywordsstudios.com/en/about-us/news-events/news/a-step-by-step-guide-to-game-localization/) name missing context as a frequent source of localization errors and recommend a style guide and a glossary. Combine them with character descriptions in one `Localization & Narrative Bible`, above all when a small team hands over to several actors and localizers.
+- *Hades*, *Nine Sols*, and even the sparse narration of *Ori and the Will of the Wisps* show the consistency to aim for: each character keeps their tone, relationships, and terms from the first scene to the secret ending.
+
+### 5. In production
+Keep `dialogue_master.csv`, `world_glossary.csv`, and `voice_bible.md` in the game's own Git repository (`res://data/narrative/`). Build one import tool that turns the CSV into Godot resources and exports the localizer and actor versions with every context column. No files travel by email, and a change to subtext or a term reaches every team at once.
+
+### 6. Limits
+A 120-page encyclopedia that nobody reads is worthless. Keep the bible compact, searchable in 5 seconds, and tied directly to the real line table.
+
+### 7. Taste test
+> **Ask:** Hand an actor or an Arabic localizer one random line ("You're right.") before they have seen the game. Does the file tell them at once whether it is sarcastic, broken, or a lie, in which register, and to which gender?
+>
+> **Reject if:** the localization or recording table holds bare text without `speaker_id`, `listener_id`, and `subtext_and_tone`, or has no `World_Glossary` behind it. Build the bible before any recording or translation.

@@ -3,65 +3,70 @@ name: psychological-horror-taste
 description: >-
   Use when designing, writing, critiquing, or revising a psychological horror or narrative
   survival-horror game (games like Signalis, Silent Hill 2, SOMA, Darkwood, Alan Wake 2, OMORI,
-  Little Nightmares, FAITH, Crow Country, Amnesia: The Bunker): its dread and resource loop,
-  story, Arabic or English dialogue, lighting, sound, UI, monsters, or characters.
-  ذائقة ألعاب الرعب النفسي والبقاء.
+  Little Nightmares, FAITH, Crow Country, Amnesia: The Bunker). Covers the dread and resource
+  loop, stalkers and monsters, puzzles, story, dialogue, notes, lighting, sound, UI, and
+  characters, and any scene in this genre that leans on jumpscares, vague prophecy, or AI-written
+  fear.
 ---
 
-# رعب نفسي وبقاء سردي (Psychological Horror & Narrative Survival)
+# Psychological horror and narrative survival
 
-الفزعة تنتهي في نصف ثانية وتفرّغ التوتر معها. ما يبحث عنه هذا اللاعب هو الرهبة: ممر فاضٍ يمشيه ببطء لأنه يعرف ثمن الصوت، وحقيبة ضيقة تجبره أن يترك شيئاً يحتاجه، وقصة يفهم في آخرها أن الوحش كان يعرف عنه شيئاً. يكره الوقوف متفرجاً بقدر ما يكره أن يصير أقوى من خوفه.
+A jumpscare is over in half a second and takes the tension with it. This player is after dread: an empty corridor they walk slowly because they know what noise costs, a small bag that makes them leave behind something they need, and a story that ends with the understanding that the monster knew something about them. They hate standing by as a spectator as much as they hate growing stronger than their fear.
 
-البوصلة: الخوف من قرار اللاعب نفسه، والوحش شكل الجرح، والظلام يُقرأ.
+**Compass:** fear comes from the player's own decision, the monster is the shape of the wound, and the darkness can be read.
 
-**الألعاب المعيارية:** Signalis، Little Nightmares، Darkwood، Alan Wake 2، Silent Hill 2، SOMA، OMORI، FAITH: The Unholy Trinity، Crow Country، Amnesia: The Bunker.
+**Benchmark games:** Signalis, Little Nightmares, Darkwood, Alan Wake 2, Silent Hill 2, SOMA, OMORI, FAITH: The Unholy Trinity, Crow Country, Amnesia: The Bunker.
 
-رؤية صاحب المشروع تغلب أي ذائقة هنا. إذا تعارضتا فاتبع رؤيته واذكر التعارض في سطر.
+The project owner's vision outranks every entry here. When they conflict, follow the owner and mention the conflict in one line.
 
-## طريقة العمل
+## How to work
 
-1. **حدّد المهمة.** خذ من جدول «ابدأ من هنا» الصف الأقرب لها. إذا لم يناسبك صف، فاقرأ «جدول الفهرس السريع» في أول 45 سطراً من ملف المحور واختر منه.
-2. **اختر من 3 إلى 5 ذوائق واقرأها كاملة.** ملف المحور الواحد يملأ السياق، فاقرأ منه الذوائق المختارة وحدها: ابحث عن `^## 07\.` لتعرف رقم السطر، ثم اقرأ حتى عنوان الذائقة التالية (30 إلى 40 سطراً). من الطرفية:
+1. **Name the task.** Take the closest row in "Start here." If two rows fit, pick the strongest entries across both. If none fits, read the index at the top of a pillar file (its first 40 lines) and choose from there.
+2. **Read 3 to 5 entries in full, and only those.** A single line, icon, or sound needs 1 or 2. A whole pillar file floods the context, so search for `^## 07\.` and read from that line to the next `## ` heading, or use a shell:
    ```bash
    awk '/^## /{p=/^## (07|12)\./} p' references/01_gameplay_taste.md
    ```
-   قبل أن تبدأ العمل اكتب لكل ذائقة سطراً واحداً: رقمها، وما الذي ستفعله بسببها في هذه المهمة بالذات. مكان هذه الأسطر والنسخة الميتة ردك على صاحب المشروع، والملف المسلَّم يبقى نظيفاً.
-3. **اكتب النسخة الميتة أولاً.** سطر أو سطران: كيف سيخرج هذا العمل لو نفّذته بأول فكرة؟ ثم ابنِ نسخة تخالفها في شيء يُرى أو يُسمع أو يُلمس، مستعيناً بقسم «حيّ مقابل ميت» في كل ذائقة اخترتها.
-4. **مرّره على البوابة.** أجب عن [TASTE_GATE.md](./TASTE_GATE.md) وعن قسم «اختبار الذائقة» لكل ذائقة اخترتها، والدليل من المخرج نفسه. أي رفض يعني إعادة بناء الجزء الساقط ثم إعادة الفحص. تنتهي المهمة حين تمر كل البنود التي تنطبق ويصل تقرير التمرير في ردك.
+   Settle what each entry changes in this task; that line goes in the pass report. If an entry changes nothing here, drop it, and open another only if you are left with fewer than 3.
+3. **Write the dead version first.** One or two lines: how would this come out if you shipped your first idea? Then build something that differs from it in a way the player can see, hear, or touch. "Dead vs alive" in each entry shows how big that difference should be.
+4. **Run the gate.** Answer [TASTE_GATE.md](./TASTE_GATE.md) and the "Taste test" of every entry you used, with evidence taken from the output itself. If anything fails, rebuild that part and check again. You are done when every item that applies passes and the pass report is in your reply.
 
-الأرقام داخل الذوائق (توقيتات، نسب، أطوال) نقاط بداية، فاضبطها بالتجربة في لعبتك.
+The pass report, with the entries and the dead version in it, belongs in your reply. The delivered file stays clean.
 
-## ابدأ من هنا
+Numbers in the entries (timings, ratios, lengths) are starting points to test in the game. Engine names are Godot 4; in another engine, use its equivalent.
 
-الصيغة `01: 4` تعني الذائقة 4 في الملف الذي يبدأ بـ `01`.
+## Start here
 
-| المهمة | الذوائق المرشحة |
+`01: 4` means entry 4 in the file that starts with `01`.
+
+| Task | Entries |
 | :--- | :--- |
-| فكرة لعبة رعب أو الحلقة الأساسية | 01: 1، 2، 5، 10 · 02: 1 |
-| موارد وحقيبة وسلاح | 01: 3، 6، 11، 20 · 04: 13 |
-| غرفة آمنة وخريطة وإيقاع | 01: 7، 16، 23 · 04: 15 |
-| لغز | 01: 9، 12، 13 |
-| سلوك وحش أو مطارد | 01: 15، 17، 21 · 05: 13، 22 |
-| شكل وحش | 05: 1، 2، 4، 7، 17 |
-| كشف أو تويست نفسي | 02: 2، 8، 27، 30 |
-| نهايات | 02: 7، 11، 15 · 01: 25 · 05: 30 |
-| حوار شخصية تحت الصدمة | 03: 1، 4، 5، 13 |
-| مذكرات وتسجيلات ونصوص فحص | 03: 14، 17، 25 · 02: 14 |
-| حوار أو تعريب عربي | 03: 26، 27، 28، 29، 30 |
-| إضاءة وظلام | 04: 1، 21، 23، 24 |
-| صوت وصمت | 04: 27، 28، 29 · 01: 2 |
-| واجهة رعب | 04: 11، 12، 17، 19 |
-| بطل أو حليف مريب | 05: 5، 8، 9، 20 |
-| مراجعة عمل موجود يبدو مملاً أو مولّداً آلياً | 03: 5، 23 · 01: 1، 18 · 02: 27 |
+| Horror game idea or core loop | 01: 1, 2, 5, 10 · 02: 1 |
+| Resources, bag, and weapon | 01: 3, 6, 11, 20 · 04: 13 |
+| Safe room, map, and pacing | 01: 7, 16, 23 · 04: 15 |
+| Puzzle | 01: 9, 12, 13 |
+| One full scare sequence or level | 01: 1, 2 · 04: 26, 27 |
+| Monster or stalker behavior | 01: 15, 17, 21 · 05: 13, 22 |
+| Monster shape | 05: 1, 2, 4, 7, 17 |
+| Psychological reveal or twist | 02: 2, 8, 27, 30 |
+| Endings | 02: 7, 11, 15 · 01: 25 · 05: 30 |
+| Dialogue of a character in shock | 03: 1, 4, 5, 13 |
+| Notes, recordings, and inspect text | 03: 14, 17, 25 · 02: 14 |
+| Arabic dialogue or localization | 03: 26, 27, 28, 29, 30 |
+| Light and darkness | 04: 1, 21, 23, 24 |
+| Sound and silence | 04: 27, 28, 29 · 01: 2 |
+| Horror UI | 04: 11, 12, 17, 19 |
+| Hero or a doubtful ally | 05: 5, 8, 9, 20 |
+| Existing work that feels flat or AI-written | 03: 5, 23 · 01: 1, 18 · 02: 27 |
 
-## الملفات
+## Files
 
-| الملف | المحتوى |
+| File | Contents |
 | :--- | :--- |
-| [01_gameplay_taste.md](./references/01_gameplay_taste.md) | اللعب والأنظمة، 30 ذائقة |
-| [02_story_taste.md](./references/02_story_taste.md) | القصة والسرد، 30 ذائقة |
-| [03_dialogue_taste.md](./references/03_dialogue_taste.md) | الحوار بالعربي والإنجليزي، 30 ذائقة |
-| [04_visuals_ui_env_taste.md](./references/04_visuals_ui_env_taste.md) | الألوان (1 إلى 10)، الواجهات (11 إلى 20)، البيئات والإضاءة (21 إلى 30) |
-| [05_character_taste.md](./references/05_character_taste.md) | الشخصيات، 30 ذائقة |
-| [00_sources_and_benchmarks.md](./references/00_sources_and_benchmarks.md) | الجمهور، الألعاب المعيارية، أسباب موت المقلدات، والمصادر. اقرأه عند اختيار فكرة لعبة كاملة أو للتحقق من مصدر، وتجاوزه في مهمة تخص جزءاً من لعبة قائمة |
-| [TASTE_GATE.md](./TASTE_GATE.md) | بوابة الرفض وتقرير التمرير |
+| [01_gameplay_taste.md](./references/01_gameplay_taste.md) | Play and systems, 30 entries |
+| [02_story_taste.md](./references/02_story_taste.md) | Story and structure, 30 entries |
+| [03_dialogue_taste.md](./references/03_dialogue_taste.md) | Dialogue, plus writing and localizing Arabic, 30 entries |
+| [04_visuals_ui_env_taste.md](./references/04_visuals_ui_env_taste.md) | Color (1 to 10), UI (11 to 20), environments and light (21 to 30) |
+| [05_character_taste.md](./references/05_character_taste.md) | Characters, 30 entries |
+| [00_sources_and_benchmarks.md](./references/00_sources_and_benchmarks.md) | Audience, benchmark games, why imitators die, and the source list. Read it when choosing a whole game idea or checking a source, and skip it for a task inside an existing game |
+| [TASTE_GATE.md](./TASTE_GATE.md) | The rejection gate and the pass report |
+| [references/ar/](./references/ar/) | The same files in Arabic, with the same entry numbers. Use them when the user wants to read the entries in Arabic |
