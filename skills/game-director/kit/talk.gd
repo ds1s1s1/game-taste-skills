@@ -210,4 +210,6 @@ func _pause(seconds: float, may_skip := false) -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	if busy and _box.visible and _choices.get_child_count() == 0 and (event.is_action_pressed(advance) or (event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT)):
 		_skip = true
+		if _sound():
+			_sound().play("ui_move", null, -8.0)
 		get_viewport().set_input_as_handled()

@@ -53,6 +53,7 @@ People talk slowly and bots read fast. Press on like a person would, and the len
 
 ```gdscript
 func listen() -> void:                       # goes through a dialogue of Talk
+	await wait(0.5)                              # it often starts a moment after the press
 	while get_node("/root/Talk").busy:
 		await wait(1.2)
 		if buttons().size() > 0:

@@ -56,5 +56,6 @@ func _process(delta: float) -> void:
 		hero.get_child(0).act("swing", Vector2.RIGHT)
 		foe.body.act("hurt", Vector2.LEFT)
 		Feel.hit(foe, 0.8 if foe.hp % 4 == 0 else 0.35, Vector2.RIGHT)
+		Feel.pop("Struck", foe.global_position)  # it starts small and grows: its size is the full one
 	if Input.is_action_just_pressed("dash"):
 		Feel.refuse(hero)

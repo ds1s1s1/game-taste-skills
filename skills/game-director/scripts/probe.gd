@@ -486,13 +486,14 @@ func _read_texts() -> void:
 		if rec.is_empty() or rec.text != s:
 			if not rec.is_empty():
 				_close_text(rec)
-			var px: float = _font_px(c) * c.get_global_transform_with_canvas().get_scale().y * scale.y
-			rec = {"text": s, "node": String(c.name), "type": c.get_class(), "from": snappedf(t, 0.01), "to": t, "px": snappedf(px * 1080.0 / root.get_texture().get_height(), 0.1),
+			rec = {"text": s, "node": String(c.name), "type": c.get_class(), "from": snappedf(t, 0.01), "to": t, "px": 0.0,
 				"full": -1.0, "contrast": -1.0, "looked": 0, "cut": _is_cut(c, rect, screen), "plain": _is_engine_font(c), "digits": s.strip_edges().is_valid_float()}
 			texts[id] = rec
 			if s.length() > 12:
 				event("text", s.left(60))
 		rec.to = t
+		var px: float = _font_px(c) * c.get_global_transform_with_canvas().get_scale().y * scale.y
+		rec.px = maxf(rec.px, snappedf(px * 1080.0 / root.get_texture().get_height(), 0.1))  # some texts grow when they appear
 		if rec.full < 0.0 and _all_shown(c):
 			rec.full = t
 		if rec.full >= 0.0 and rec.looked < 4:  # a few times, because many texts fade in
