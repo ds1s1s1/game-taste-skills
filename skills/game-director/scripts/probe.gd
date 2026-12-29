@@ -89,7 +89,7 @@ func _run_bot() -> void:
 	await process_frame
 	await bot.play()
 	if ended == "":
-		ended = "bot finished"
+		ended = "the bot gave up" if marks.any(func(m): return m.k == "fail") else "the bot finished"
 		await create_timer(0.5, true, false, true).timeout
 		finish()
 
@@ -366,7 +366,8 @@ func _find_hero() -> Node:
 		return n
 	for name_ in ["player*", "hero*"]:
 		for c in root.find_children("*", "", true, false):
-			if String(c.name).to_lower().match(name_) and (c is Node2D or c is Node3D):
+			var file: String = c.get_script().resource_path.get_file().to_lower() if c.get_script() else ""
+			if (String(c.name).to_lower().match(name_) or file.match(name_)) and (c is Node2D or c is Node3D):
 				return c
 	return null
 
@@ -395,11 +396,14 @@ func _measure_hero(look: Dictionary) -> void:
 	var a := without.get_data()
 	var b := with.get_data()
 	var rows: Array = []
+	var corners := PackedVector2Array()
 	var far: Array = []
 	for i in range(0, a.size(), 3):
 		var d := Vector3(a[i] - b[i], a[i + 1] - b[i + 1], a[i + 2] - b[i + 2]).length() / 441.7
 		if d > 0.05:
 			rows.append(i / 1440)
+			var at := Vector2(i / 3 % 480, i / 1440)
+			corners.append_array([at, at + Vector2.RIGHT, at + Vector2.DOWN, at + Vector2.ONE])
 			far.append(d)
 	if rows.size() < 6:
 		look["hero"] = 0.0
@@ -407,6 +411,17 @@ func _measure_hero(look: Dictionary) -> void:
 	far.sort()
 	look["hero"] = snappedf(far[int(far.size() * 0.8)], 0.001)
 	look["hero_size"] = snappedf((rows[int(rows.size() * 0.99)] - rows[int(rows.size() * 0.01)] + 1) / 270.0, 0.001)
+	# a circle, a box or a diamond fills the string you would tie around it; a body with a head, arms and feet does not
+	var string := Geometry2D.convex_hull(corners)
+	var inside := 0.0
+	for i in string.size() - 1:
+		inside += string[i].cross(string[i + 1]) / 2.0
+	look["hero_plain"] = snappedf(rows.size() / maxf(1.0, absf(inside)), 0.01)
+	var box := Rect2(corners[0], Vector2.ZERO)
+	for c in corners:
+		box = box.expand(c)
+	look["hero_box"] = snappedf(rows.size() / box.get_area(), 0.01)
+	look["hero_wide"] = snappedf(box.size.x / box.size.y, 0.01)
 
 
 func _show(parts: Array[RID], flat: bool, on: bool) -> void:

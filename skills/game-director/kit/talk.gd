@@ -134,8 +134,8 @@ func _line(who: String, words: String) -> void:
 		_text.visible_characters = i + 1
 		_place(c.get("node"))
 		var ch := words[i]
-		if who != "" and i % 3 == 0 and ch != " " and has_node("/root/Sound"):
-			get_node("/root/Sound").play("voice", c.get("node"), -4.0, float(c.get("pitch", 1.0)), "Voice")
+		if who != "" and i % 3 == 0 and ch != " " and _sound():
+			_sound().play("voice", c.get("node"), -4.0, float(c.get("pitch", 1.0)), "Voice")
 		if _skip:
 			break
 		var beat := speed
@@ -163,7 +163,7 @@ func _ask(options: Array) -> String:
 		b.text = options[i].substr(2).get_slice("->", 0).strip_edges()
 		b.alignment = HORIZONTAL_ALIGNMENT_LEFT
 		b.pressed.connect(func(): _picked = i)
-		b.focus_entered.connect(func(): if has_node("/root/Sound"): get_node("/root/Sound").play("ui_move"))
+		b.focus_entered.connect(func(): if _sound(): _sound().play("ui_move"))
 		_choices.add_child(b)
 	_place(null)
 	_box.show()
@@ -171,8 +171,8 @@ func _ask(options: Array) -> String:
 	_choices.get_child(0).grab_focus()
 	while _picked < 0:
 		await get_tree().process_frame
-	if has_node("/root/Sound"):
-		get_node("/root/Sound").play("ui_ok")
+	if _sound():
+		_sound().play("ui_ok")
 	for b in _choices.get_children():
 		b.queue_free()
 	_text.show()
@@ -180,8 +180,15 @@ func _ask(options: Array) -> String:
 	return options[_picked].get_slice("->", 1).strip_edges() if "->" in options[_picked] else ""
 
 
+func _sound() -> Node:
+	var s := get_node_or_null("/root/Sound")
+	return s if s and s.has_method("hush") else null
+
+
 # over the speaker's head when they have a body on screen, at the bottom when they do not
 func _place(node) -> void:
+	if not is_instance_valid(node):  # they may have left with their scene
+		node = null
 	var screen := get_viewport().get_visible_rect().size
 	var wide := minf(screen.x * 0.62, 760.0) if node == null else minf(screen.x * 0.36, 420.0)
 	_text.custom_minimum_size.x = minf(wide, _text.get_theme_font("font").get_string_size(_text.text, HORIZONTAL_ALIGNMENT_LEFT, -1, _text.get_theme_font_size("font_size")).x + 4.0)

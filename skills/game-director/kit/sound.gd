@@ -104,7 +104,7 @@ func music(what := "", seconds := 2.0) -> void:
 		_fade(_song, -60.0, seconds, true)
 		_song = null
 	if _files.has("music_" + what):
-		_song = _start_loop(_files["music_" + what][0], "Music", seconds, -4.0, "music_" + what)
+		_song = _start_loop(_files["music_" + what][0], "Music", seconds, -6.0, "music_" + what)
 	elif what != "":
 		_missing("music_" + what)
 

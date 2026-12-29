@@ -41,8 +41,8 @@ func hit(target: Node, power := 0.5, dir := Vector2.ZERO, sound := "hit") -> voi
 		squash(target, 0.12 + power * 0.3)
 	if target is Node2D:
 		burst(target.global_position, dir, power)
-	if has_node("/root/Sound"):
-		get_node("/root/Sound").play(sound if power < 0.75 else sound + "_heavy", target)
+	if _sound():
+		_sound().play(sound if power < 0.75 else sound + "_heavy", target)
 	rumble(power)
 
 
@@ -97,6 +97,7 @@ func squash(item: CanvasItem, amount := 0.2, seconds := 0.28) -> void:
 	item.scale = rest * Vector2(1.0 + amount, 1.0 - amount)
 	var tw := item.create_tween().set_ignore_time_scale(true)
 	tw.tween_property(item, "scale", rest, seconds).set_trans(Tween.TRANS_ELASTIC).set_ease(Tween.EASE_OUT)
+	tw.finished.connect(item.remove_meta.bind("feel_scale"))  # it may turn around or grow before the next time
 	item.set_meta("feel_tween", tw)
 
 
@@ -150,8 +151,8 @@ func pop(text: String, at: Vector2, color := Color.WHITE, size := 22) -> void:
 
 ## Every press gets an answer, also when the answer is no.
 func refuse(item: Node) -> void:
-	if has_node("/root/Sound"):
-		get_node("/root/Sound").play("refuse")
+	if _sound():
+		_sound().play("refuse")
 	if not (item is CanvasItem) or item.has_meta("feel_no"):
 		return
 	item.set_meta("feel_no", true)
@@ -183,6 +184,12 @@ func _process(delta: float) -> void:
 	_move_camera(offset, roll)
 
 
+# the Sound of the kit, not something else with that name
+func _sound() -> Node:
+	var s := get_node_or_null("/root/Sound")
+	return s if s and s.has_method("hush") else null
+
+
 # Adds only the change, so a game that moves its own camera offset keeps working.
 func _move_camera(offset: Vector2, roll: float) -> void:
 	var c: Node = get_viewport().get_camera_2d()
@@ -194,8 +201,8 @@ func _move_camera(offset: Vector2, roll: float) -> void:
 		_last_roll = 0.0
 	if c is Camera2D:
 		c.offset += offset - _last_offset
-		c.ignore_rotation = false
-		c.rotation += roll - _last_roll
+		if not c.ignore_rotation:
+			c.rotation += roll - _last_roll
 	elif c is Camera3D:
 		c.h_offset += (offset.x - _last_offset.x) * 0.01
 		c.v_offset -= (offset.y - _last_offset.y) * 0.01

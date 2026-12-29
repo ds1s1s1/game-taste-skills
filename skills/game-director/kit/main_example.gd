@@ -25,6 +25,7 @@ func _ready() -> void:
 	Stage.light(hero, Vector2(0, -40), Color("ffcf8a"), 300.0, {"energy": 0.8})
 	room.add_child(hero)
 	Look.follow(hero, 1.5, Rect2(-28, -160, 1456, 960))
+	Look.grade(Color("1b2440"), Color("ffe2b8"), 0.35)
 
 
 func _physics_process(delta: float) -> void:

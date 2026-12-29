@@ -85,6 +85,7 @@ func _ready() -> void:
 	r.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	r.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(r)
+	hide()  # a game that never asks for a look keeps its own
 
 
 func grade(shadows: Color, lights: Color, strength := 0.5, seconds := 0.0) -> void:
@@ -102,6 +103,8 @@ func follow(who: Node2D, zoom := 1.5, area := Rect2()) -> Camera2D:
 	if not is_instance_valid(_camera):
 		_camera = Camera2D.new()
 		_camera.process_priority = 100
+		_camera.ignore_rotation = false  # Feel.shake tilts it a little
+		_camera.ready.connect(_camera.make_current)  # the game may have a camera already
 		(get_tree().current_scene if get_tree().current_scene else who.get_parent()).add_child.call_deferred(_camera)
 	_target = who
 	_was = who.global_position
@@ -126,6 +129,7 @@ func _process(delta: float) -> void:
 
 
 func set_to(values: Dictionary, seconds := 0.0) -> void:
+	show()
 	for k in values:
 		if seconds <= 0.0:
 			_mat.set_shader_parameter(k, values[k])

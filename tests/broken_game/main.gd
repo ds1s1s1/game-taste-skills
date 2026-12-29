@@ -8,7 +8,7 @@ var enemy: Dummy
 func _ready() -> void:
 	player.name = "Player"
 	player.position = Vector2(300, 400)
-	player.draw.connect(func(): player.draw_rect(Rect2(-18, -18, 36, 36), Color(0.33, 0.33, 0.36)))  # nearly the color of the floor
+	player.draw.connect(func(): player.draw_rect(Rect2(-18, -18, 36, 36), Color(0.37, 0.37, 0.4)))  # nearly the color of the floor
 	add_child(player)
 	spawn()
 	label("This help text is far too small to read", Vector2.ZERO).add_theme_font_size_override("font_size", 9)

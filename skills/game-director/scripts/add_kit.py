@@ -9,7 +9,7 @@ Fonts: book (story, letters), narrow (action), round (cozy), pixel, typewriter (
 Sounds: see `python make_sounds.py list`. The interface sounds are always added.
 Nothing that is already in the project is overwritten. Run it again to add more. It imports the project when it finds Godot.
 """
-import argparse, os, re, shutil, subprocess, sys
+import argparse, importlib.util, os, re, shutil, subprocess, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -23,6 +23,10 @@ ACTIONS = {  # keys, mouse button, gamepad buttons, gamepad axis
     "move_left": (["A", "left"], 0, [13], (0, -1)), "move_right": (["D", "right"], 0, [14], (0, 1)),
     "move_up": (["W", "up"], 0, [11], (1, -1)), "move_down": (["S", "down"], 0, [12], (1, 1)),
     "use": (["E", "space", "enter"], 0, [0], None), "attack": (["J"], 1, [2], None), "dash": (["shift", "K"], 0, [1], None), "pause": (["escape"], 0, [6], None)}
+
+
+def write(file, text):
+    file.write_bytes(text.encode("utf-8"))  # the same line ends on every system
 
 
 def new_project(folder, name):
@@ -40,7 +44,7 @@ def new_project(folder, name):
         lines.append(f'{action}={{\n"deadzone": 0.4,\n"events": [{", ".join(ev)}]\n}}')
     folder.mkdir(parents=True, exist_ok=True)
     title = name.replace('"', "'")
-    (folder / "project.godot").write_text(f'''config_version=5
+    write(folder / "project.godot", f'''config_version=5
 
 [application]
 
@@ -65,17 +69,28 @@ window/stretch/aspect="expand"
 renderer/rendering_method="gl_compatibility"
 textures/canvas_textures/default_texture_filter=1
 environment/defaults/default_clear_color=Color(0.05, 0.05, 0.07, 1)
-''', encoding="utf-8", newline="\n")
+''')
     if not (folder / "main.tscn").exists():
-        (folder / "main.tscn").write_text('[gd_scene load_steps=2 format=3]\n\n[ext_resource type="Script" path="res://main.gd" id="1"]\n\n[node name="Main" type="Node2D"]\nscript = ExtResource("1")\n', encoding="utf-8")
-        shutil.copy(KIT / "main_example.gd", folder / "main.gd")
+        write(folder / "main.tscn", '[gd_scene load_steps=2 format=3]\n\n[ext_resource type="Script" path="res://main.gd" id="1"]\n\n[node name="Main" type="Node2D"]\nscript = ExtResource("1")\n')
+        if not (folder / "main.gd").exists():
+            shutil.copyfile(KIT / "main_example.gd", folder / "main.gd")
 
 
-def import_project(project):
+def taken_names(project, text):
+    """Names the game already uses for a class or an autoload of its own. Godot refuses the second one of a name."""
+    section = re.search(r"^\[autoload\]\n(.*?)(?=^\[|\Z)", text, re.M | re.S)
+    names = {n for n, path in re.findall(r'^(\w+)="\*?([^"]*)"', section[1] if section else "", re.M) if not path.startswith("res://kit/")}
+    for f in project.rglob("*.gd"):
+        if not {".godot", ".taste", "kit"} & set(f.relative_to(project).parts[:-1]):
+            names.update(re.findall(r"^class_name\s+(\w+)", f.read_text(encoding="utf-8", errors="replace"), re.M))
+    return names
+
+
+def import_project(project, godot):
     """Twice: the theme needs the font that the first import makes."""
-    godot = next((g for g in map(lambda g: g and shutil.which(g), (os.environ.get("GODOT"), "godot", "godot4")) if g), None)
+    godot = next((g for g in map(lambda g: g and shutil.which(g), (godot, os.environ.get("GODOT"), "godot", "godot4")) if g), None)
     if not godot:
-        return "Import the project once before playing (Godot was not found; set GODOT)."
+        return "Not imported: Godot was not found. Set GODOT or add --godot path, or open the project in the editor once."
     for _ in range(2):
         said = subprocess.run([godot, "--headless", "--path", str(project), "--import"], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=300, stdin=subprocess.DEVNULL)
     wrong = [l for l in (said.stdout + said.stderr).splitlines() if "ERROR" in l]
@@ -102,6 +117,7 @@ def main():
     p.add_argument("--font", choices=sorted(f.stem for f in (KIT / "fonts").glob("*.ttf")))
     p.add_argument("--font-size", type=int, default=26)
     p.add_argument("--sounds", nargs="*", default=[])
+    p.add_argument("--godot")
     a = p.parse_args()
     project = Path(a.project).resolve()
     settings = project / "project.godot"
@@ -110,38 +126,51 @@ def main():
             sys.exit(f"{project} has no project.godot. To start a project there: --new \"Name of the game\"")
         new_project(project, a.new)
     text = settings.read_text(encoding="utf-8").replace("\r\n", "\n")
-    done = []
+    done, left_out = [], []
+    taken = taken_names(project, text)
     for part in [o for o in ORDER if o in a.only]:
+        if PARTS[part] in taken:
+            left_out.append(f"{PARTS[part]}: the game already has something with this name")
+            continue
         to = project / "kit" / f"{part}.gd"
         to.parent.mkdir(exist_ok=True)
         if not to.exists():
-            shutil.copy(KIT / f"{part}.gd", to)
+            shutil.copyfile(KIT / f"{part}.gd", to)
             done.append(PARTS[part])
         text = put(text, "autoload", PARTS[part], f'"*res://kit/{part}.gd"')
-        if part == "stage" and not (project / "kit" / "figure.gd").exists():
-            shutil.copy(KIT / "figure.gd", project / "kit" / "figure.gd")
-    if a.font:
+        if part == "stage" and "Figure" in taken:
+            left_out.append("Figure: the game already has a class with this name")
+        elif part == "stage" and not (project / "kit" / "figure.gd").exists():
+            shutil.copyfile(KIT / "figure.gd", project / "kit" / "figure.gd")
+    if a.font and (project / "kit" / "theme.tres").exists():
+        left_out.append("the font: kit/theme.tres exists, change its default_font there")
+    elif a.font:
         for f in (f"{a.font}.ttf", f"{a.font}-OFL.txt"):
             (project / "fonts").mkdir(exist_ok=True)
-            shutil.copy(KIT / "fonts" / f, project / "fonts" / f)
+            if not (project / "fonts" / f).exists():
+                shutil.copyfile(KIT / "fonts" / f, project / "fonts" / f)
         theme = project / "kit" / "theme.tres"
         theme.parent.mkdir(exist_ok=True)
-        theme.write_text(f'[gd_resource type="Theme" load_steps=2 format=3]\n\n[ext_resource type="FontFile" path="res://fonts/{a.font}.ttf" id="1"]\n\n[resource]\n'
-                         f'default_font = ExtResource("1")\ndefault_font_size = {a.font_size}\n', encoding="utf-8")
+        write(theme, f'[gd_resource type="Theme" load_steps=2 format=3]\n\n[ext_resource type="FontFile" path="res://fonts/{a.font}.ttf" id="1"]\n\n[resource]\n'
+                         f'default_font = ExtResource("1")\ndefault_font_size = {a.font_size}\n')
         text = put(text, "gui", "theme/custom", '"res://kit/theme.tres"')
         done.append(f"font {a.font}")
-    settings.write_text(text, encoding="utf-8", newline="\n")
-    if "sound" in a.only:
+    write(settings, text)
+    if "sound" in a.only and "Sound" not in taken and importlib.util.find_spec("numpy") is None:
+        left_out.append("all sounds: they are made with numpy. `pip install numpy`, then run this again")
+    elif "sound" in a.only and "Sound" not in taken:
         audio = project / "audio"
         want = [s for s in dict.fromkeys(["ui_move", "ui_ok", "ui_back", "refuse", "voice", *a.sounds])
                 if not (audio / f"{s}_1.wav").exists() and not (audio / f"{s.replace(':', '_')}.wav").exists()]
         if want:
-            made = subprocess.run([sys.executable, str(HERE / "make_sounds.py"), str(audio), *want], capture_output=True, text=True)
+            made = subprocess.run([sys.executable, str(HERE / "make_sounds.py"), str(audio), *want], capture_output=True, text=True, encoding="utf-8")
             if made.returncode:
                 sys.exit(made.stderr.strip()[-600:])
             done.append(f"{len(want)} sounds")
     print("Added: " + (", ".join(done) or "nothing new") + ". How to use each part is at the top of its file in res://kit/.")
-    print(import_project(project))
+    if left_out:
+        print("Left out:\n" + "\n".join(f"- {x}" for x in left_out))
+    print(import_project(project, a.godot))
 
 
 if __name__ == "__main__":

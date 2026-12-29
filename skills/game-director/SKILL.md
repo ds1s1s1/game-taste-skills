@@ -17,7 +17,7 @@ The owner's vision outranks everything here. Ask at most one question, and only 
 
 ## The tools
 
-`D` is the folder of this file. They need Python 3 and Godot 4.4 or later (`GODOT` environment variable, or `--godot path`). `make_sounds.py` also needs `numpy`.
+`D` is the folder of this file. They need Python 3.9 and Godot 4.4 or later (`GODOT` environment variable, or `--godot path`). Sounds are made with `numpy`. The game plays unseen on Windows, and on Linux with `xvfb`. A Mac cannot hide it: tell the owner that a window opens and moves the pointer, then add `--show`.
 
 | Command | What it gives |
 | :--- | :--- |
@@ -25,15 +25,15 @@ The owner's vision outranks everything here. Ask at most one question, and only 
 | `... --bot <project>/.taste/bot.gd` | Your own bot plays the game to its end |
 | `... --film` | Also a video with sound, and a measure of the mix |
 | `python D/scripts/add_kit.py <folder> --new "Name" --font narrow --sounds hit parry rain music:hunt` | Starts a project that runs, with input, a lit room, a figure, and the whole kit |
-| `python D/scripts/add_kit.py <project> --sounds ...` | Adds the kit to a game that exists: `Stage` and `Figure` (places and people drawn by code), `Feel`, `Sound`, `Talk`, `Settings`, `Look`. Overwrites nothing |
-| `python D/scripts/make_sounds.py list` | 45 sounds in four variations each, 10 loops, 7 pieces of music |
+| `python D/scripts/add_kit.py <project> --sounds ...` | Adds the kit to a game that exists: `Stage` and `Figure` (places and people drawn by code), `Feel`, `Sound`, `Talk`, `Settings`, `Look`. Overwrites nothing, and says what it left out |
+| `python D/scripts/make_sounds.py list` | 43 sounds in four variations each, 10 loops, 7 pieces of music |
 | `python D/scripts/read_lines.py <project>` | Every text in the game, with the lines that read as written by a machine |
 
 Another engine: the method below holds. Take twelve screenshots across one run yourself, put them on one sheet, and answer the same questions.
 
 **What do you have in front of you?**
 - Nothing yet: start at 1.
-- A game that exists: play it first (step 4), write down its three worst faults, then make the page of step 1 from what the game already is. Improve what is there. Do not rebuild it in your own taste.
+- A game that exists: play it first (step 4), write down its three worst faults, then make the page of step 1 from what the game already is. Improve what is there and do not rebuild it in your own taste. Placeholders are nobody's taste: circles and boxes for people, a grid for a floor, the engine's font. Those go in the first round.
 - A question ("is it good?"): play it, look, answer with pictures and numbers. Change nothing.
 
 ## 1. One page: `TASTE.md` in the project
@@ -48,7 +48,7 @@ Write it before any code, read it at the start of every session, keep it under 4
 - **Never.** Three things this game does not do, which every other game of its kind does.
 - **Log.** One line for each decision and why.
 
-Then open the genre skill next to this one, if it is installed (`action-roguelite-story-taste`, `cozy-sim-story-taste`, `psychological-horror-taste`, `narrative-mystery-taste`, `noir-detective-taste`), and take the 3 to 5 entries for the task. They hold the taste of the genre; this file holds the work.
+Then open the genre skill next to this one, if it is installed (`action-roguelite-story-taste`, `cozy-sim-story-taste`, `psychological-horror-taste`, `narrative-mystery-taste`, `noir-detective-taste`), and take the 3 to 5 entries for the task (search for the heading and read that part, not the whole file). They hold the taste of the genre; this file holds the work.
 
 ## 2. Ten seconds that are finished
 

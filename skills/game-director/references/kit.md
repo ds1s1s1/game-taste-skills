@@ -13,7 +13,7 @@ Fonts: `book` stories and letters, `narrow` action, `round` cozy, `pixel`, `type
 
 ## Stage: a place without an artist
 
-2D, seen from a little above or from the side. Everything is drawn by code, takes light, and stands on its feet.
+2D. The floor is seen from above and people and things stand up on it, so it suits an arena, a dungeon, a room and a street alike. For a side view use `wall()` and `thing()` without a floor. Everything is drawn by code, takes light, and stands on its feet.
 
 ```gdscript
 Stage.ink = Color("1a1020"); Stage.line = 2.5      # one line for the whole game; 0 looks like cut paper
@@ -101,9 +101,11 @@ var where := await Talk.say("res://talk/mira.txt")   # the last label it passed
 
 ## Settings: pause and options
 
-It opens by itself with the action `pause`, Escape or Start, and works with keyboard, mouse and gamepad: volume, music, shake, flashes, text speed, text size, full screen. It is saved. `Settings.can_pause = false` on a title screen. `Settings.words["title"] = "..."` to translate.
+It opens by itself with the action `pause`, Escape or Start, and works with keyboard, mouse and gamepad: volume, music, shake, flashes, text speed, text size, full screen. It is saved. It changes nothing until the player moves something in it. `Settings.can_pause = false` on a title screen. A game with a pause menu of its own does not need it: name the other parts with `--only`. `Settings.words["title"] = "..."` to translate.
 
 ## Look: the light over the picture
+
+Nothing shows until the first call.
 
 ```gdscript
 Look.grade(Color("14213d"), Color("ffd6a5"), 0.5)     # dark parts lean to blue, light parts to amber

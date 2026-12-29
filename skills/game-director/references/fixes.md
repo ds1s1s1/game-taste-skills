@@ -16,11 +16,12 @@ The report names a fault. This is the first thing to try. Numbers are starting p
 | Flat rhythm | Each room has the same job | One room with a single strong enemy, one with none, one with a clock. Make the quiet before the end longer than you dare |
 | Text too small, hard to see | Sizes that suit an editor window | 26 or more at 1080p for reading, 20 for labels. A dark plate behind words that lie on the picture |
 | Text cut off | Fixed sizes; a longer language | Containers, `autowrap_mode`, `custom_minimum_size`, and one test with `--language ar` or `de` |
-| Text leaves too early | A timer that is the same for all lines | `Talk` keeps a line for its length. Or 0.24 seconds per word plus 0.4 |
+| Text leaves too early | A timer that is the same for all lines | `Talk` waits for a press. Without it: 0.24 seconds per word plus 0.4 |
 | Engine's default font | Nobody chose | One font for reading, at most one for titles. `add_kit.py --font` has seven, all free to ship |
 | Default gray, one flat color, no light and dark | The place was never made | See "A place in an hour" |
 | Most of the screen is black | Darkness instead of light | Horror needs an edge that can be read: a rim, a window, a wet floor. Raise the ambient light until you see the walls, then lower it until you are not sure |
 | Player is a dot, every picture is the same | The whole map on one screen, a camera that never moves | `Look.follow(hero, 1.6, area)` and a place two or three screens wide. Then give each part of it its own light |
+| Player is a plain shape | The shape from the first day stayed | Hide the old `_draw`, add a `Figure` as a child, and give each kind of enemy its own build, head and height. Collision and speed stay as they are |
 | It opens with a page of text | Fear that nobody will understand | Cut it to one line. Put the first key next to the first thing it is for, and take it away once it was pressed |
 | Too short, too long | The middle was never written, or everything was kept | Go back to the curve in `TASTE.md`: which piece of 20 to 30 seconds is missing, or does the same job twice? |
 | Player gets lost | Hero and floor share a value | The hero is the lightest or the darkest thing on the screen, all the time. Then an outline, then a pool of light |

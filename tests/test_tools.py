@@ -12,7 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SCRIPTS = HERE.parent / "skills" / "game-director" / "scripts"
 FAULTS = ["Buttons that nothing answers", "Hits on Dummy land softly", "The game is silent", "text is too small", "text is hard to see", "text is cut off",
-          "text leaves before anyone can read it", "engine's default gray", "The player cannot be seen", "default font", "No light and dark", "nothing is asked of the player"]
+          "text leaves before anyone can read it", "engine's default gray", "The player gets lost", "The player is a plain shape", "default font", "No light and dark", "nothing is asked of the player"]
 
 
 def tool(name, *args):
@@ -49,6 +49,30 @@ def kit(tmp):
     return wrong
 
 
+def careful(tmp):
+    """What belongs to the user stays as it is."""
+    game = tmp / "my game \u0644\u0639\u0628\u0629"
+    game.mkdir()
+    before = 'config_version=5\n\n[autoload]\n\nSound="*res://mine.gd"\n'
+    (game / "project.godot").write_text(before, encoding="utf-8")
+    (game / "mine.gd").write_text("extends Node\n", encoding="utf-8")
+    (game / "other.gd").write_text("class_name Look\nextends Node\n", encoding="utf-8")
+    wrong = []
+    code, said = tool("playtest.py", game, "--scene", "res://x.tscn", "--out", game)
+    if code == 0 or (game / "project.godot").read_text(encoding="utf-8") != before:
+        wrong.append(f"playtest.py --out wrote over a project: {said[-500:]}")
+    code, said = tool("add_kit.py", game, "--font", "narrow")
+    settings = (game / "project.godot").read_text(encoding="utf-8")
+    if code or "Sound: the game already" not in said or "Look: the game already" not in said or 'Sound="*res://mine.gd"' not in settings or "Look=" in settings or "Talk=" not in settings:
+        wrong.append(f"add_kit.py took a name that was taken: {said[-800:]}")
+    theme = game / "kit" / "theme.tres"
+    theme.write_text("mine", encoding="utf-8")
+    tool("add_kit.py", game, "--font", "round")
+    if theme.read_text(encoding="utf-8") != "mine":
+        wrong.append("add_kit.py wrote over the theme")
+    return wrong
+
+
 def lines(_):
     code, said = tool("read_lines.py", HERE / "kit_game", "--all")
     return [] if code == 0 and "guard.txt" in said else [f"read_lines.py: {code}\n{said[-800:]}"]
@@ -56,7 +80,7 @@ def lines(_):
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d, ThreadPoolExecutor(3) as pool:
-        wrong = [w for one in pool.map(lambda f: f(Path(d)), (broken, kit, lines)) for w in one]
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d, ThreadPoolExecutor(4) as pool:
+        wrong = [w for one in pool.map(lambda f: f(Path(d)), (broken, kit, careful, lines)) for w in one]
     print("\n".join(wrong) or "The tools find what they should.")
     sys.exit(bool(wrong))

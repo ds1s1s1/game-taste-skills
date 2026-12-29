@@ -46,7 +46,7 @@ func play() -> void:
 | `await look(Vector2(300, 0))` | Turns the view in a game that captures the mouse (3D) |
 | `await walk(who, where, [left, right, up, down], near, limit)` | Holds the right keys until it is there (2D) |
 | `find("Player")` · `find_all("enemies")` | By node name, class name or group |
-| `reading()` · `says("part of a text")` · `buttons()` | What the player can read and press now. `says` finds the words anywhere on the screen, so give it a phrase that stands in one place only |
+| `reading()` · `says("part of a text")` · `buttons()` | What the player can read and press now. `says` finds the words anywhere on the screen, so give it a phrase that stands in one place only. It reads `Label`, `RichTextLabel` and buttons: words painted with `draw_string()` stay invisible to the bot and to the report |
 | `shot("why")` · `note("...")` · `done("...")` · `fail("...")` | Pictures and words for the report |
 
 People talk slowly and bots read fast. Press on like a person would, and the length of the run means something:

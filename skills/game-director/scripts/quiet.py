@@ -1,20 +1,32 @@
 """Runs a program without a window on the user's screen: a window station of its own on Windows, Xvfb on Linux.
-macOS has neither, so there the window shows."""
-import os, shutil, subprocess, sys, time
+macOS has neither, so there the window shows. Ask can_hide() first."""
+import os, shutil, signal, subprocess, sys, time
+
+
+def can_hide():
+    return sys.platform == "win32" or (sys.platform.startswith("linux") and shutil.which("xvfb-run") is not None)
 
 
 def run(command, seconds, log, env=None):
     """Returns the exit code, or 124 when the time is up. Output goes to the open file `log`."""
     if sys.platform == "win32":
         return _windows(command, seconds, log, env)
-    if sys.platform.startswith("linux") and shutil.which("xvfb-run"):
+    if can_hide():
         x11 = [] if "--headless" in command else ["--display-driver", "x11"]  # Godot would rather open a window on the Wayland desktop
         command = ["xvfb-run", "-a", "-s", "-screen 0 1920x1080x24", command[0], *x11, *command[1:]]
         env = {**(env or os.environ), "WAYLAND_DISPLAY": "none"}  # and it may not fall back to it either
+    p = subprocess.Popen(command, stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, env=env, start_new_session=True)
     try:
-        return subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, timeout=seconds, env=env).returncode
+        return p.wait(seconds)
     except subprocess.TimeoutExpired:
         return 124
+    finally:  # the whole group: xvfb-run alone would leave the game running
+        for how in (signal.SIGTERM, signal.SIGKILL):
+            try:
+                os.killpg(p.pid, how)
+                p.wait(5)
+            except (OSError, subprocess.TimeoutExpired):
+                pass
 
 
 def _windows(command, seconds, log, env):

@@ -2,34 +2,50 @@ extends CanvasLayer
 ## Pause and options, for keyboard, mouse and gamepad. Add as an autoload named "Settings".
 ## Opens with the action "pause" (or Escape / Start when there is no such action). Saves by itself.
 ## Settings.can_pause = false during a title screen or a scene that must not stop.
+## Changes nothing in the game until the player moves something here; only that is saved.
 
-const FILE := "user://settings.cfg"
-const DEFAULTS := {"sound": 0.9, "music": 0.8, "shake": 1.0, "flashes": 1.0, "text speed": 1.0, "text size": 1.0, "fullscreen": false}
+const FILE := "user://kit_settings.cfg"
+var values := {"sound": 1.0, "music": 1.0, "shake": 1.0, "flashes": 1.0, "text speed": 1.0, "text size": 1.0, "fullscreen": false}
 
-var values := DEFAULTS.duplicate()
 var can_pause := true
 var words := {"title": "Paused", "resume": "Resume", "quit": "Quit game", "sound": "Sound", "music": "Music", "shake": "Screen shake", "flashes": "Flashes", "text speed": "Text speed", "text size": "Text size", "fullscreen": "Full screen"}
 
 var _panel: Control
 var _first: Button
 var _was_paused := false
+var _was_focused: Control
+var _was_mouse := Input.MOUSE_MODE_VISIBLE
+var _chosen := {}  # what the player has changed, now or on another day
 var _base_size := 0
 
 
 func _ready() -> void:
 	layer = 100
 	process_mode = PROCESS_MODE_ALWAYS
+	_load.call_deferred()  # after the autoloads that make the buses
+
+
+func _load() -> void:
+	values.sound = minf(db_to_linear(AudioServer.get_bus_volume_db(0)), 1.0)
+	if AudioServer.get_bus_index("Music") >= 0:
+		values.music = minf(db_to_linear(AudioServer.get_bus_volume_db(AudioServer.get_bus_index("Music"))), 1.0)
+	values.fullscreen = _is_full()
 	var f := ConfigFile.new()
 	if f.load(FILE) == OK:
-		for k in values:
-			values[k] = f.get_value("settings", k, values[k])
-	_apply.call_deferred()
+		for k in f.get_section_keys("settings"):
+			if values.has(k):
+				values[k] = f.get_value("settings", k)
+				_chosen[k] = values[k]
+				_apply(k)
 
 
 func open() -> void:
 	if _panel:
 		return
 	_was_paused = get_tree().paused
+	_was_focused = get_viewport().gui_get_focus_owner()
+	_was_mouse = Input.mouse_mode
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	get_tree().paused = true
 	_build()
 	_first.grab_focus()
@@ -41,9 +57,12 @@ func close() -> void:
 	_panel.queue_free()
 	_panel = null
 	get_tree().paused = _was_paused
+	Input.mouse_mode = _was_mouse
+	if is_instance_valid(_was_focused) and _was_focused.is_visible_in_tree():
+		_was_focused.grab_focus()
 	var f := ConfigFile.new()
-	for k in values:
-		f.set_value("settings", k, values[k])
+	for k in _chosen:
+		f.set_value("settings", k, _chosen[k])
 	f.save(FILE)
 
 
@@ -109,29 +128,43 @@ func _button(list: Node, text: String, then: Callable) -> Button:
 
 func _set_value(value, key: String) -> void:
 	values[key] = value
-	_apply()
-	if has_node("/root/Sound"):
-		get_node("/root/Sound").play("ui_move")
+	_chosen[key] = value
+	_apply(key)
+	var s := get_node_or_null("/root/Sound")
+	if s and s.has_method("hush"):
+		s.play("ui_move")
 
 
-func _apply() -> void:
-	AudioServer.set_bus_volume_db(0, linear_to_db(maxf(values.sound, 0.0001)))
-	var music := AudioServer.get_bus_index("Music")
-	if music >= 0:
-		AudioServer.set_bus_volume_db(music, linear_to_db(maxf(values.music, 0.0001)))
-	if has_node("/root/Feel"):
-		var feel := get_node("/root/Feel")
-		feel.shake_scale = values.shake
-		feel.flash_scale = values.flashes
-	if has_node("/root/Talk"):
-		get_node("/root/Talk").pace = values["text speed"]
-	var theme := ThemeDB.get_project_theme()
-	if theme == null:
-		theme = ThemeDB.get_default_theme()
-	if _base_size == 0:
-		_base_size = theme.default_font_size if theme.default_font_size > 0 else 24
-	theme.default_font_size = int(_base_size * values["text size"])
-	if DisplayServer.get_name() != "headless":
-		var full: bool = get_window().mode in [Window.MODE_FULLSCREEN, Window.MODE_EXCLUSIVE_FULLSCREEN]
-		if values.fullscreen != full:
-			get_window().mode = Window.MODE_FULLSCREEN if values.fullscreen else Window.MODE_WINDOWED
+func _apply(key: String) -> void:
+	var feel := get_node_or_null("/root/Feel")
+	var talk := get_node_or_null("/root/Talk")
+	match key:
+		"sound":
+			AudioServer.set_bus_volume_db(0, linear_to_db(maxf(values.sound, 0.0001)))
+		"music":
+			var music := AudioServer.get_bus_index("Music")
+			if music >= 0:
+				AudioServer.set_bus_volume_db(music, linear_to_db(maxf(values.music, 0.0001)))
+		"shake":
+			if feel and "shake_scale" in feel:
+				feel.shake_scale = values.shake
+		"flashes":
+			if feel and "flash_scale" in feel:
+				feel.flash_scale = values.flashes
+		"text speed":
+			if talk and "pace" in talk:
+				talk.pace = values["text speed"]
+		"text size":
+			var theme := ThemeDB.get_project_theme()
+			if theme == null:
+				theme = ThemeDB.get_default_theme()
+			if _base_size == 0:
+				_base_size = theme.default_font_size if theme.default_font_size > 0 else 24
+			theme.default_font_size = int(_base_size * values["text size"])
+		"fullscreen":
+			if DisplayServer.get_name() != "headless" and values.fullscreen != _is_full():
+				get_window().mode = Window.MODE_FULLSCREEN if values.fullscreen else Window.MODE_WINDOWED
+
+
+func _is_full() -> bool:
+	return get_window().mode in [Window.MODE_FULLSCREEN, Window.MODE_EXCLUSIVE_FULLSCREEN]

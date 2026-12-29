@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Plays a Godot 4 project without touching it, then says what the player saw, heard and waited for.
+"""Plays a Godot 4 project without changing its files (Godot may add .import and .uid files, as the editor does), then says what the player saw, heard and waited for.
 
   python playtest.py <project> [--bot mash|idle|path/to/bot.gd] [--seconds 60] [--length 240] [--scene res://x.tscn]
                      [--seed 1] [--runs 3] [--size 1280x720] [--language en] [--film] [--realtime] [--keep-save] [--godot path/to/godot] [--out folder]
@@ -8,7 +8,8 @@ Writes <project>/.taste/<bot>/: sheet.png (look at this first), report.md, data.
 The sheet of the run before stays as before.png, the very first one as first.png.
 --runs 3 plays seeds 1, 2 and 3 side by side and says how each one ended
 --film adds film.mp4 with sound (film.avi when ffmpeg is missing) and measures how loud the mix is. It takes about four times as long.
-Needs Python 3.9+ and Godot 4.4 or later. Nothing to install. The game runs unseen and silent, faster than real time.
+Needs Python 3.9+ and Godot 4.4 or later. The game runs unseen and silent, faster than real time.
+On Linux that needs xvfb. On macOS nothing can hide the window: add --show, and leave the mouse alone while it plays.
 """
 import argparse, json, os, re, shutil, statistics, subprocess, sys
 from collections import Counter, defaultdict
@@ -195,6 +196,9 @@ def analyse(d, log):
             facts.append(f"The player: {size:.0%} of the height of the screen, stands out from what is behind by {seen:.2f} (0 to 1)")
             if size < 0.065:
                 add(3 if size < 0.05 else 2, "The player is a dot", f"{size:.1%} of the height of the screen. One hero on one screen wants 9 to 20%. Bring the camera in and let the place be larger than the screen, or draw the hero larger")
+            plain, box, wide = (statistics.median(l[k] for l in looks if k in l) for k in ("hero_plain", "hero_box", "hero_wide"))
+            if box > 0.88 or plain > 0.85 and 0.8 < wide < 1.25:  # a box or a capsule; a circle or a diamond. A person in a robe is as smooth, but taller than wide
+                add(3, "The player is a plain shape", "a circle, a box or a diamond is a placeholder that stands where a character should be, and probably the others are the same. In 2D: `Figure.make({...})` from the kit as a child, one build and head for each kind. Defend it only if the whole game is made of such shapes on purpose")
             if seen < 0.12:
                 add(3, "The player gets lost in the picture", f"it differs from what is behind it by {seen:.2f}; 0.2 or more reads at a glance")
         elif len(hero) >= 3:
@@ -278,7 +282,7 @@ def play_many(a, out):
     def one(seed):
         folder = out / f"seed_{seed}"
         line = [sys.executable, __file__, a.project, "--bot", a.bot, "--seconds", str(a.seconds), "--length", str(a.length), "--seed", str(seed), "--size", a.size, "--language", a.language, "--out", str(folder)]
-        line += [x for x, on in (("--realtime", a.realtime), ("--film", a.film)) if on] + (["--scene", a.scene] if a.scene else []) + (["--godot", a.godot] if a.godot else [])
+        line += [x for x, on in (("--realtime", a.realtime), ("--film", a.film)) if on] + (["--scene", a.scene] if a.scene else []) + (["--godot", a.godot] if a.godot else []) + (["--show"] if a.show else [])
         said = subprocess.run(line, capture_output=True, text=True, encoding="utf-8", stdin=subprocess.DEVNULL, env={**os.environ, "TASTE_IMPORTED": "1"})
         if not (folder / "data.json").exists():
             return False, f"seed {seed}: did not run. {(said.stdout + said.stderr).strip()[-300:]}"
@@ -309,18 +313,26 @@ def main():
     p.add_argument("--realtime", action="store_true", help="for games timed by the clock or by the length of a sound")
     p.add_argument("--keep-save", action="store_true", help="go on from the save of the last playtest")
     p.add_argument("--language", default="en", help="the player's system language, whatever this computer speaks; ar and he also mirror the menus")
+    p.add_argument("--show", action="store_true", help="agree to a window on the screen where it cannot be hidden: macOS, and Linux without xvfb")
     p.add_argument("--godot")
-    p.add_argument("--out")
+    p.add_argument("--out", help="a new folder, or one of an earlier playtest")
     a = p.parse_args()
     project = Path(a.project).resolve()
     if not (project / "project.godot").exists():
         sys.exit(f"{project} has no project.godot")
+    if not a.scene and "run/main_scene=" not in (project / "project.godot").read_text(encoding="utf-8", errors="replace"):
+        sys.exit("The project has no main scene. Name the one to play: --scene res://...")
+    if not a.show and not quiet.can_hide():
+        sys.exit("Here the game can only play in a window on your screen, and it moves your mouse while it does. "
+                 + ("Install xvfb to hide it, or add" if sys.platform.startswith("linux") else "Add") + " --show to go ahead.")
     godot = find_godot(a.godot)
     bot = HERE / f"bot_{a.bot}.gd" if a.bot in ("mash", "idle") else Path(a.bot).resolve()
     if not bot.exists():
         sys.exit(f"No bot at {bot}")
     home = project / ".taste"
     out = Path(a.out).resolve() if a.out else home / bot.stem.removeprefix("bot_")
+    if out.exists() and any(out.iterdir()) and not (out / "config.json").exists():
+        sys.exit(f"{out} is not empty and holds no earlier playtest. Old files are deleted there, so choose another folder.")
     (out / "shots").mkdir(parents=True, exist_ok=True)
     last = (out / "report.md").read_text(encoding="utf-8") if (out / "report.md").exists() else ""
     if (out / "sheet.png").exists():  # the first sheet stays for good, the last one for one more run
@@ -343,6 +355,8 @@ def main():
         shutil.rmtree(saves)
     saves.mkdir(exist_ok=True)
     env = {**os.environ, "APPDATA": str(saves), "XDG_DATA_HOME": str(saves), "XDG_CONFIG_HOME": str(saves)}
+    if sys.platform == "darwin":
+        env["HOME"] = str(saves)
     config = out / "config.json"
     config.write_text(json.dumps({"out": out.as_posix(), "seconds": a.seconds, "seed": a.seed, "scene": a.scene, "bot": bot.as_posix(),
                                   "shots": a.shots, "hidden": sys.platform == "win32"}), encoding="utf-8")
@@ -350,6 +364,10 @@ def main():
     # new pictures, sounds and class names only exist for the game after an import
     stamp = home / ".imported" if home.exists() else out / ".imported"
     newest = max((f.stat().st_mtime for f in project.rglob("*") if f.is_file() and not {".godot", ".taste", ".git"} & set(f.relative_to(project).parts)), default=0)
+    if "TASTE_IMPORTED" not in os.environ and list(project.glob("*.csproj")):
+        built = subprocess.run(["dotnet", "build", str(project)], capture_output=True, text=True, encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL) if shutil.which("dotnet") else None
+        if built is None or built.returncode:
+            sys.exit("The C# code could not be built:\n" + (built.stdout[-1500:] if built else "dotnet was not found"))
     if "TASTE_IMPORTED" not in os.environ and (not (project / ".godot").exists() or not stamp.exists() or stamp.stat().st_mtime < newest):
         with open(out / "import.log", "w", encoding="utf-8") as f:
             quiet.run([godot, "--headless", "--path", str(project), "--import"], 300, f, env)

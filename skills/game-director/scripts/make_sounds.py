@@ -398,6 +398,7 @@ def main():
             save(folder / f"{w}.wav", LOOPS[w](), .4, True)
         else:
             save(folder / f"music_{w[6:]}.wav", song(w[6:]), .55, True)
+    sys.stdout.reconfigure(encoding="utf-8")
     print(f"{len(want)} sounds in {folder}")
 
 
