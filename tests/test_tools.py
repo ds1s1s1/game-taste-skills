@@ -88,7 +88,11 @@ def lines(_):
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d, ThreadPoolExecutor(4) as pool:
-        wrong = [w for one in pool.map(lambda f: f(Path(d)), (broken, kit, careful, lines)) for w in one]
+    d = tempfile.mkdtemp()
+    try:
+        with ThreadPoolExecutor(4) as pool:
+            wrong = [w for one in pool.map(lambda f: f(Path(d)), (broken, kit, careful, lines)) for w in one]
+    finally:
+        shutil.rmtree(d, ignore_errors=True)
     print("\n".join(wrong) or "The tools find what they should.")
     sys.exit(bool(wrong))
