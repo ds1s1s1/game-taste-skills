@@ -26,7 +26,7 @@ Stage.light(room, Vector2(900, 300), Color("ffb454"), 320, {"flicker": 0.2, "sha
 Stage.air(self, Rect2(0, 0, 1400, 760), "dust")
 ```
 
-- `room()` gives a floor, four walls that stop you, and returns the node to put people and things under: whoever stands lower is in front. `ground()` and `wall()` build other shapes, and a street or a forest.
+- `room()` gives a floor, four walls that stop you, and returns the node to put people and things under: whoever stands lower is in front. `ground()` and `wall()` build other shapes, and a street or a forest. Walls and large things stop a body that moves with `move_and_slide()`; `{"solid": false}` lets it through. A body seen from above needs `motion_mode = CharacterBody2D.MOTION_MODE_FLOATING`, or it sticks to them.
 - Surfaces: boards, tiles, stone, earth, grass, carpet, metal, water (it moves), brick, plaster, panel. `wear` from 0 to 1 is how old it is.
 - Things: table, counter, crate, barrel, shelf, locker, bench, stool, bed, lamp, candle, plant, tree, bush, rock, pillar, sign, rug, window, door, fence, grave, puddle, grass, stove, kettle, cup, book, papers, bones, statue, banner. Options: `color second size wide lift solid light reach`.
 - Air: dust, motes, rain, snow, steam, embers, leaves.
@@ -54,7 +54,7 @@ Feel.hit(boss, 1.0, direction, "break")
 Feel.refuse(self)                      # not now: a small shake and a dull click
 Feel.squash(cup, 0.15)                 # a thing that was touched
 Feel.burst(at, direction, 0.4, Color("7fb069"))   # give it the color of the material
-Feel.pop("Parried", at)
+Feel.pop("Parried", at)                # `at` is a global position, here and in burst
 Feel.shake(0.3); Feel.freeze(0.06)
 ```
 

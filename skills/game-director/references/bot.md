@@ -65,6 +65,9 @@ Rules:
 - **It presses buttons, it does not call the game.** A bot that calls `enemy.die()` proves nothing.
 - **It plays like a person**, not like a perfect one. Wait 0.2 seconds before you react, miss sometimes with `randf()`. If a careless bot wins every time, there is no fight.
 - **It knows nothing the player cannot see.** If it has to read a variable to know what to do next, the game does not show it.
+- What the player sees, the bot may read: a red ring on the floor is `enemy.state == "wind_up"`. Then it steps aside, as a person would.
+- **It dies all the time?** Find out first whether the run can be finished at all: fill the hero's health up every second in the bot, `note("helped")`, and play to the end. Then take the help away. If a bot that steps aside and strikes back still loses three times out of three, the game is too hard for its first minute: fewer enemies, a longer warning.
+- Three seeds of a long game take minutes. Start them in the background and go on working.
 - Take a `shot()` at each moment you promised in `TASTE.md`.
 - Games that follow the real clock or the end of a sound need `--realtime`.
 - `--bot idle` does nothing at all. Use it for the first scene: does the game invite you to play, or just wait?

@@ -12,7 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SCRIPTS = HERE.parent / "skills" / "game-director" / "scripts"
 FAULTS = ["Buttons that nothing answers", "Hits on Dummy land softly", "The game is silent", "text is too small", "text is hard to see", "text is cut off",
-          "text leaves before anyone can read it", "engine's default gray", "The player gets lost", "The player is a plain shape", "default font", "No light and dark", "nothing is asked of the player"]
+          "text leaves before anyone can read it", "engine's default gray", "The player gets lost", "The player is a plain shape", "The enemies cannot be seen", "default font", "No light and dark", "nothing is asked of the player"]
 
 
 def tool(name, *args):

@@ -72,6 +72,7 @@ var _camera: Camera2D
 var _target: Node2D
 var _ahead := Vector2.ZERO
 var _was := Vector2.ZERO
+var _moving := {}  # value: the Tween that changes it
 
 
 func _ready() -> void:
@@ -131,24 +132,38 @@ func _process(delta: float) -> void:
 func set_to(values: Dictionary, seconds := 0.0) -> void:
 	show()
 	for k in values:
+		if not CODE.contains(" %s " % k):
+			push_error("Look: no value '%s'. There are: shadows lights strength glow pixels levels lines split wobble paper vignette grain contrast saturation" % k)
+			continue
+		if _moving.has(k):  # the last wish wins
+			_moving[k].kill()
+			_moving.erase(k)
 		if seconds <= 0.0:
 			_mat.set_shader_parameter(k, values[k])
 		else:
 			var from = _mat.get_shader_parameter(k)
 			if from == null:
 				from = RenderingServer.shader_get_parameter_default(_mat.shader.get_rid(), k)
-			_mat.set_shader_parameter(k, from)
-			create_tween().tween_property(_mat, "shader_parameter/" + k, values[k], seconds)
+			if from == null:  # headless: there is no shader to ask
+				from = values[k]
+			_moving[k] = create_tween().set_ignore_time_scale(true)
+			_moving[k].tween_method(func(v): _mat.set_shader_parameter(k, v), from, values[k], seconds)
 
 
 func shut(seconds := 0.35) -> void:
-	set_to({"shut": 1.0}, seconds)
-	await get_tree().create_timer(seconds, true, false, true).timeout
+	await _fade(1.0, seconds)
 
 
 func open(seconds := 0.45) -> void:
-	set_to({"shut": 0.0}, seconds)
-	await get_tree().create_timer(seconds, true, false, true).timeout
+	await _fade(0.0, seconds)
+
+
+# waits for the picture itself: a clock beside it runs ahead when the game stutters, and the screen stays half dark
+func _fade(to: float, seconds: float) -> void:
+	set_to({"shut": to}, seconds)
+	var tw: Tween = _moving.get("shut")
+	while tw and tw.is_running():
+		await get_tree().process_frame
 
 
 func go(scene: String) -> void:

@@ -130,7 +130,8 @@ def analyse(d, log):
                 add(1, "Flat rhythm", "every 10 seconds has about the same amount of movement; there is no peak and no rest")
 
     # text
-    skips = [p["t"] for p in d["presses"] if TALK.search(p["a"])]
+    # what the player sent away was not too fast; your own bot does that with any button, the masher only counts when it presses "next"
+    skips = [p["t"] for p in d["presses"] if TALK.search(p["a"]) or d["own_bot"] and not re.search("move|left|right|up|down", p["a"])]
     texts = [x for x in d["texts"] if not x["digits"] and len(x["text"].strip()) > 1]
     unique = {x["text"]: x for x in texts}.values()
     if len(unique) < 3:
@@ -203,6 +204,11 @@ def analyse(d, log):
                 add(3, "The player gets lost in the picture", f"it differs from what is behind it by {seen:.2f}; 0.2 or more reads at a glance")
         elif len(hero) >= 3:
             add(3, "The player cannot be seen", "taking it out changes nothing the eye would catch")
+        foe = [l["foe"] for l in looks if "foe" in l]
+        if len(foe) >= 3:
+            facts.append(f"The nearest enemy stands out from what is behind by {statistics.median(foe):.2f} (0 to 1)")
+            if statistics.median(foe) < 0.12:
+                add(3, "The enemies cannot be seen", f"the nearest one differs from what is behind it by {statistics.median(foe):.2f}. In a fight they are as readable as the hero. One that hides still gives itself away: eyes, an edge of light, a sound")
         grids = [l["grid"] for l in looks]
         if len(grids) >= 6 and end >= 40:
             change = max(statistics.fmean(abs(x - y) for x, y in zip(a, b)) / 255 for a in grids for b in grids)

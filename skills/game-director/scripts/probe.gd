@@ -313,7 +313,7 @@ func take_due_shots() -> void:
 		var file := "%03d_%06.1f.jpg" % [shots.size(), t]
 		var look := _look(img)
 		if shots.size() < 24:
-			_measure_hero(look)
+			_measure_people(look)
 		shots.append({"file": file, "t": snappedf(t, 0.01), "why": s.why, "look": look})
 		img.save_jpg(out.path_join("shots").path_join(file), 0.9)
 
@@ -372,11 +372,32 @@ func _find_hero() -> Node:
 	return null
 
 
-# takes the hero out of the picture for one drawing, without the game noticing: what changed is the hero, and how well it can be seen
-func _measure_hero(look: Dictionary) -> void:
-	var n := _find_hero()
-	if n == null or paused or not n.is_visible_in_tree():
+func _nearest_foe(hero: Node) -> Node:
+	var best: Node2D = null
+	for n in _hp:
+		var body = n if not is_instance_valid(n) or n is Node2D else n.get_parent()  # health is often a node of its own
+		if not is_instance_valid(body) or not (body is Node2D and hero is Node2D) or float(n.get(_hp[n].prop)) <= 0.0:
+			continue
+		if body == hero or hero.is_ancestor_of(body) or body.is_ancestor_of(hero) or not body.is_visible_in_tree():
+			continue
+		if not root.get_visible_rect().has_point(body.get_global_transform_with_canvas().origin):
+			continue
+		if best == null or hero.global_position.distance_to(body.global_position) < hero.global_position.distance_to(best.global_position):
+			best = body
+	return best
+
+
+func _measure_people(look: Dictionary) -> void:
+	var hero := _find_hero()
+	if hero == null or paused:
 		return
+	for who in [["hero", hero], ["foe", _nearest_foe(hero)]]:
+		if who[1] and who[1].is_visible_in_tree():
+			_measure(look, who[0], who[1])
+
+
+# takes somebody out of the picture for one drawing, without the game noticing: what changed is them, and how well they can be seen
+func _measure(look: Dictionary, who: String, n: Node) -> void:
 	var parts: Array[RID] = []
 	if n is Node2D:
 		parts.append(n.get_canvas_item())
@@ -406,22 +427,22 @@ func _measure_hero(look: Dictionary) -> void:
 			corners.append_array([at, at + Vector2.RIGHT, at + Vector2.DOWN, at + Vector2.ONE])
 			far.append(d)
 	if rows.size() < 6:
-		look["hero"] = 0.0
+		look[who] = 0.0
 		return
 	far.sort()
-	look["hero"] = snappedf(far[int(far.size() * 0.8)], 0.001)
-	look["hero_size"] = snappedf((rows[int(rows.size() * 0.99)] - rows[int(rows.size() * 0.01)] + 1) / 270.0, 0.001)
+	look[who] = snappedf(far[int(far.size() * 0.8)], 0.001)
+	look[who + "_size"] = snappedf((rows[int(rows.size() * 0.99)] - rows[int(rows.size() * 0.01)] + 1) / 270.0, 0.001)
 	# a circle, a box or a diamond fills the string you would tie around it; a body with a head, arms and feet does not
 	var string := Geometry2D.convex_hull(corners)
 	var inside := 0.0
 	for i in string.size() - 1:
 		inside += string[i].cross(string[i + 1]) / 2.0
-	look["hero_plain"] = snappedf(rows.size() / maxf(1.0, absf(inside)), 0.01)
+	look[who + "_plain"] = snappedf(rows.size() / maxf(1.0, absf(inside)), 0.01)
 	var box := Rect2(corners[0], Vector2.ZERO)
 	for c in corners:
 		box = box.expand(c)
-	look["hero_box"] = snappedf(rows.size() / box.get_area(), 0.01)
-	look["hero_wide"] = snappedf(box.size.x / box.size.y, 0.01)
+	look[who + "_box"] = snappedf(rows.size() / box.get_area(), 0.01)
+	look[who + "_wide"] = snappedf(box.size.x / box.size.y, 0.01)
 
 
 func _show(parts: Array[RID], flat: bool, on: bool) -> void:

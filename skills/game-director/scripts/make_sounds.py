@@ -388,7 +388,7 @@ def main():
         want = [*SHORT, *LOOPS, *("music:" + s for s in SONGS)]
     wrong = [w for w in want if w not in SHORT and w not in LOOPS and w.removeprefix("music:") not in SONGS]
     if wrong:
-        sys.exit(f"No recipe for: {' '.join(wrong)}. See: python make_sounds.py list")
+        sys.exit(f"No recipe for: {' '.join(wrong)}. There are: {' '.join([*SHORT, *LOOPS, *('music:' + s for s in SONGS)])}")
     folder.mkdir(parents=True, exist_ok=True)
     for w in want:
         if w in SHORT:
