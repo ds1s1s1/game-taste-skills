@@ -14,7 +14,7 @@ func _ready() -> void:
 	label("This help text is far too small to read", Vector2.ZERO).add_theme_font_size_override("font_size", 9)
 	label("You can hardly see this line", Vector2(200, 160)).modulate = Color(0.36, 0.36, 0.36)
 	var fast := label("This long sentence leaves the screen before anybody could have read it to the end", Vector2(200, 100))
-	get_tree().create_timer(3.0).timeout.connect(fast.queue_free)
+	get_tree().create_timer(1.5).timeout.connect(fast.queue_free)
 	var cut := label("The second half of this sentence does not fit into its box", Vector2(200, 220))
 	cut.autowrap_mode = TextServer.AUTOWRAP_WORD
 	cut.clip_text = true

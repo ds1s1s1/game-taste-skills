@@ -130,8 +130,9 @@ def analyse(d, log):
                 add(1, "Flat rhythm", "every 10 seconds has about the same amount of movement; there is no peak and no rest")
 
     # text
-    # what the player sent away was not too fast; your own bot does that with any button, the masher only counts when it presses "next"
-    skips = [p["t"] for p in d["presses"] if TALK.search(p["a"]) or d["own_bot"] and not re.search("move|left|right|up|down", p["a"])]
+    # what the player sent away was not too fast. Your own bot may do that with any button, right at that moment
+    skips = [p["t"] for p in d["presses"] if TALK.search(p["a"])]
+    others = [p["t"] for p in d["presses"] if d["own_bot"] and not re.search("move|left|right|up|down", p["a"])]
     texts = [x for x in d["texts"] if not x["digits"] and len(x["text"].strip()) > 1]
     unique = {x["text"]: x for x in texts}.values()
     if len(unique) < 3:
@@ -154,7 +155,7 @@ def analyse(d, log):
     for x in longest.values():
         words = len(x["text"].split())
         shown = x["to"] - x["from"]
-        if words >= 4 and not PROMPT.match(x["text"]) and x["text"].rstrip()[-1] not in "—–-" and x["type"] != "Button" and x["to"] < end - 0.5 and shown < words * 0.24 + 0.4 and not any(-0.25 <= x["to"] - s <= 0.35 for s in skips):
+        if words >= 4 and not PROMPT.match(x["text"]) and x["text"].rstrip()[-1] not in "—–-" and x["type"] != "Button" and x["to"] < end - 0.5 and shown < words * 0.24 + 0.4 and not any(-0.25 <= x["to"] - s <= 0.35 for s in skips) and not any(-0.2 <= x["to"] - s <= 0.05 for s in others):
             fast.append((round(shown, 1), round(words * 0.24 + 0.4, 1), x["text"]))
     if fast:
         add(2, count(fast, "text leaves", "texts leave") + " before anyone can read it", "; ".join(f"{a} s, needs {b} s: \"{c[:50]}\"" for a, b, c in sorted(fast)[:5]))
@@ -200,15 +201,15 @@ def analyse(d, log):
             plain, box, wide = (statistics.median(l[k] for l in looks if k in l) for k in ("hero_plain", "hero_box", "hero_wide"))
             if box > 0.88 or plain > 0.85 and 0.8 < wide < 1.25:  # a box or a capsule; a circle or a diamond. A person in a robe is as smooth, but taller than wide
                 add(3, "The player is a plain shape", "a circle, a box or a diamond is a placeholder that stands where a character should be, and probably the others are the same. In 2D: `Figure.make({...})` from the kit as a child, one build and head for each kind. Defend it only if the whole game is made of such shapes on purpose")
-            if seen < 0.12:
-                add(3, "The player gets lost in the picture", f"it differs from what is behind it by {seen:.2f}; 0.2 or more reads at a glance")
+            if seen < 0.2:
+                add(3 if seen < 0.12 else 2, "The player gets lost in the picture", f"it differs from what is behind it by {seen:.2f}; 0.2 or more reads at a glance")
         elif len(hero) >= 3:
             add(3, "The player cannot be seen", "taking it out changes nothing the eye would catch")
         foe = [l["foe"] for l in looks if "foe" in l]
         if len(foe) >= 3:
             facts.append(f"The nearest enemy stands out from what is behind by {statistics.median(foe):.2f} (0 to 1)")
-            if statistics.median(foe) < 0.12:
-                add(3, "The enemies cannot be seen", f"the nearest one differs from what is behind it by {statistics.median(foe):.2f}. In a fight they are as readable as the hero. One that hides still gives itself away: eyes, an edge of light, a sound")
+            if statistics.median(foe) < 0.2:
+                add(3 if statistics.median(foe) < 0.12 else 2, "The enemies are hard to see", f"the nearest one differs from what is behind it by {statistics.median(foe):.2f}. In a fight they are as readable as the hero. One that hides still gives itself away: eyes, an edge of light, a sound")
         grids = [l["grid"] for l in looks]
         if len(grids) >= 6 and end >= 40:
             change = max(statistics.fmean(abs(x - y) for x, y in zip(a, b)) / 255 for a in grids for b in grids)

@@ -24,7 +24,7 @@ The report names a fault. This is the first thing to try. Numbers are starting p
 | Player is a plain shape | The shape from the first day stayed | Hide the old `_draw`, add a `Figure` as a child, and give each kind of enemy its own build, head and height. Collision and speed stay as they are |
 | It opens with a page of text | Fear that nobody will understand | Cut it to one line. Put the first key next to the first thing it is for, and take it away once it was pressed |
 | Too short, too long | The middle was never written, or everything was kept | Go back to the curve in `TASTE.md`: which piece of 20 to 30 seconds is missing, or does the same job twice? |
-| Player gets lost, enemies cannot be seen | Figures and floor share a value | The hero is the lightest or the darkest thing on the screen, all the time. Then an outline, then a pool of light. Enemies: a lighter `ink`, eyes that glow, a small light of their own in the color of danger |
+| Player gets lost, enemies are hard to see | Figures and floor share a value | The hero is the lightest or the darkest thing on the screen, all the time. Then an outline, then a pool of light. Enemies: a lighter `ink`, eyes that glow, a small light of their own in the color of danger |
 | Too many colors | Every object got its own | Three colors with a job. Everything else is a shade of the place |
 | Too heavy, nodes pile up | Searching the tree in `_process`; bullets that are never freed | Look with the profiler, free what leaves the screen |
 
