@@ -150,6 +150,19 @@ func wall(parent: Node, area: Rect2, kind := "plaster", color := Color("3c4350")
 	return w
 
 
+## Nobody walks out of this area. For a street or a forest, which has no walls of its own.
+func edge(parent: Node, area: Rect2) -> StaticBody2D:
+	var body := StaticBody2D.new()
+	for side in [[Vector2.RIGHT, area.position.x], [Vector2.LEFT, -area.end.x], [Vector2.DOWN, area.position.y], [Vector2.UP, -area.end.y]]:
+		var line_ := CollisionShape2D.new()
+		line_.shape = WorldBoundaryShape2D.new()
+		line_.shape.normal = side[0]
+		line_.shape.distance = side[1]
+		body.add_child(line_)
+	parent.add_child(body)
+	return body
+
+
 func thing(parent: Node, kind: String, at: Vector2, look := {}) -> Node2D:
 	if kind not in THINGS:
 		push_error("Stage: no thing called '%s'. There are: %s" % [kind, ", ".join(THINGS)])
