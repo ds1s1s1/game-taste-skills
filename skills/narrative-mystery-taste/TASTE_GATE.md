@@ -2,7 +2,7 @@
 
 Run this on every output before the project owner sees it: an idea, a scene, dialogue, UI, a character, or code that affects what the player sees. Read the output like a player meeting it for the first time, not like the one who wrote it. A "yes" needs evidence from the output itself. No evidence counts as "no."
 
-Skip items that do not apply to the task. Write "n/a" and the reason.
+Skip items that do not apply to the task. Write "n/a" and the reason. Scale the rest to the piece: a test sized for a whole game ("three earlier scenes") becomes one for a single scene. With no picture or build to look at, answer visual and feel items from the description and mark them "on paper." An item that applies but cannot be met is a known miss, never "n/a."
 
 ## 1. Instant rejects
 
@@ -53,7 +53,17 @@ For Arabic text, also check:
 - No translated constructions: «قم بـ», «تم» + verbal noun, «من قبل», «بشكل» + adjective, or «هل أنت بخير؟» where nobody would say it.
 - Masculine, feminine, dual, and plural are correct in every string built from variables.
 
-## 4. Pass report
+## 4. Clarity check
+
+An original idea that only its writer can follow is a defect. Read the finished piece as someone who has nothing but this page.
+
+- **One main idea.** Say the piece in one sentence with one new rule in it. Cut every extra mechanic, document, or symbol it still works without. A small human habit is not an extra. Over a word limit, cut explanations first, then the second-best idea, and never the setup of the main beat.
+- **Taught before it hurts.** Any rule, limit, or count that can punish the player is shown to them first, in safety. Name the moment.
+- **Reaches everyone.** A player who misses the clever detail still gets the main beat, and it does not depend on an earlier scene that exists only in your head.
+- **Adds up.** Walk through it once in order: times, distances, counts, who knows what, and why each person acts. A rule holds in the first phase and at the edges, and causes are physical enough to explain in a sentence.
+- **Ready to hand over.** Someone could build or perform it without asking what a line means. Plain words, and none of this library's terms.
+
+## 5. Pass report
 
 Put it in your reply when the task is finished, outside the delivered file:
 
@@ -65,5 +75,6 @@ Dead version avoided:
 Instant rejects: none / sign __ appeared and was fixed by __
 Scorecard: __ of __ (n/a: __)
 Text check: passed / n/a / fixed __
-Not verified:
+Clarity check: passed / fixed __
+Known misses and not verified:
 ```

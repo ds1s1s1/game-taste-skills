@@ -22,14 +22,14 @@ The project owner's vision outranks every entry here. When they conflict, follow
 
 ## How to work
 
-1. **Name the task.** Take the closest row in "Start here." If two rows fit, pick the strongest entries across both. If none fits, read the index at the top of a pillar file (its first 40 lines) and choose from there.
-2. **Read 3 to 5 entries in full, and only those.** A single line, icon, or sound needs 1 or 2. A whole pillar file floods the context, so search for `^## 07\.` and read from that line to the next `## ` heading, or use a shell:
+1. **Name the task.** Take the closest row in "Start here." If two rows fit, or none does, choose by title before you open anything: `grep '^## [0-9]' references/0[1-5]_*.md` lists all 150 titles. Still 3 to 5 in total.
+2. **Read 3 to 5 entries, and only those.** A single line, icon, or sound needs 1 or 2. A whole pillar file floods the context, so search for `^## 07\.` and read from that line to the next `## ` heading, or use a shell. This prints entries 07 and 12 without their game examples and production notes; drop `&& !s` when you want those, for example to implement the entry in an engine:
    ```bash
-   awk '/^## /{p=/^## (07|12)\./} p' references/01_gameplay_taste.md
+   awk '/^## /{p=/^## (07|12)\./; s=0} /^### /{s=/^### [45]\./} p && !s' references/01_gameplay_taste.md
    ```
    Settle what each entry changes in this task; that line goes in the pass report. If an entry changes nothing here, drop it, and open another only if you are left with fewer than 3.
-3. **Write the dead version first.** One or two lines: how would this come out if you shipped your first idea? Then build something that differs from it in a way the player can see, hear, or touch. "Dead vs alive" in each entry shows how big that difference should be.
-4. **Run the gate.** Answer [TASTE_GATE.md](./TASTE_GATE.md) and the "Taste test" of every entry you used, with evidence taken from the output itself. If anything fails, rebuild that part and check again. You are done when every item that applies passes and the pass report is in your reply.
+3. **Write the dead version first.** One or two lines: how would this come out if you shipped your first idea? Then build something that differs from it in a way the player can see, hear, or touch. Make one strong difference, not five small ones: each entry should sharpen the main idea, not bring its own mechanic. Entries often describe a system for a whole game; for one scene or page, take only the part that fits. Never reuse an entry's own example. "Dead vs alive" in each entry shows how big that difference should be.
+4. **Run the gate.** Answer [TASTE_GATE.md](./TASTE_GATE.md) and the "Taste test" of every entry you used, with evidence taken from the output itself. If anything fails, rebuild that part and check again. You are done when every item that applies passes, or is named in the report as a known miss with its reason, and the pass report is in your reply.
 
 The pass report, with the entries and the dead version in it, belongs in your reply. The delivered file stays clean.
 
@@ -44,6 +44,7 @@ Numbers in the entries (timings, ratios, lengths) are starting points to test in
 | New game idea or core loop | 01: 1, 2, 3, 22 · 02: 25 |
 | The first 15 minutes | 02: 6 · 01: 15, 23 · 05: 4 |
 | Twist or reveal | 02: 1, 5, 27, 28 · 01: 6 |
+| One scene of discovery | 02: 5, 28 · 04: 22, 27 |
 | Ending | 02: 10, 22, 30 · 01: 30 |
 | Dialogue scene between two characters | 03: 5, 8, 10, 24 |
 | Dialogue while walking | 03: 1, 2, 14, 22 · 01: 16 |
