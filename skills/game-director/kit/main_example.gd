@@ -5,8 +5,8 @@ var hero := CharacterBody2D.new()
 
 
 func _ready() -> void:
-	Stage.dark(self, Color("4a5070"))
-	var room := Stage.room(self, Rect2(0, 0, 1400, 760), {"floor": "boards", "wall": "plaster", "colors": [Color("6b4632"), Color("8a5d42"), Color("5a6478")]})
+	Stage.dark(self, Color("7a80a4"))
+	var room := Stage.room(self, Rect2(0, 0, 1400, 760), {"floor": "boards", "wall": "plaster", "colors": [Color("8a5d42"), Color("ad7a55"), Color("7d8aa3")]})
 	Stage.thing(room, "lamp", Vector2(240, 220))
 	Stage.thing(room, "table", Vector2(760, 330), {"color": Color("8a5a3a")})
 	Stage.thing(room, "candle", Vector2(760, 331), {"lift": 62.0})

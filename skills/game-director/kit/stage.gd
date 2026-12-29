@@ -5,7 +5,7 @@ extends Node
 ##   Stage.wall(self, Rect2(...), "brick", Color("6b4238"), {"height": 90})     solid; the rectangle is what it covers of the floor
 ##   Stage.thing(self, "lamp", Vector2(300, 400), {"light": Color("ffb454")})   see THINGS for all of them. Also: color, second, size, wide, solid,
 ##                                                                              and lift: how high above its place it lies, for a cup on a counter
-##   Stage.light(self, at, Color("ffb454"), 320.0, {"flicker": 0.2})            Stage.dark(self, Color("20253a")) first, or no light will show
+##   Stage.light(self, at, Color("ffb454"), 320.0, {"flicker": 0.2})            Stage.dark(self, Color("7a80a4")) first, or no light will show
 ##   Stage.air(self, Rect2(...), "dust")                                        dust, rain, snow, steam, embers, leaves, motes
 ## One style for the whole game, set once before you build anything:
 ##   Stage.ink = Color("1a1020");  Stage.line = 3.0     outlines; 0 is a cut-paper look
@@ -17,6 +17,7 @@ const THINGS := ["table", "counter", "crate", "barrel", "shelf", "locker", "benc
 
 var ink := Color(0.07, 0.06, 0.09)
 var line := 2.0
+var _night: CanvasModulate
 
 const GROUND := "
 shader_type canvas_item;
@@ -204,12 +205,17 @@ func light(parent: Node, at: Vector2, color := Color("ffb454"), reach := 300.0, 
 	return l
 
 
-## Turns the ambient light down to this color. Lights only show in the dark.
-func dark(parent: Node, color := Color("2a3050")) -> CanvasModulate:
-	var m := CanvasModulate.new()
-	m.color = color
-	parent.add_child(m)
-	return m
+## Turns the ambient light down to this color. Lights only show in the dark. It multiplies: give floor and walls the colors they have by day.
+func dark(parent: Node, color := Color("7078a0")) -> CanvasModulate:
+	_night = CanvasModulate.new()
+	_night.color = color
+	parent.add_child(_night)
+	return _night
+
+
+## How much brighter people are than the dark place they stand in, as on a stage. Figure uses it.
+func lift() -> float:
+	return clampf(0.62 / maxf(_night.color.get_luminance(), 0.01), 1.0, 1.5) if is_instance_valid(_night) else 1.0
 
 
 func air(parent: Node, area: Rect2, kind := "dust", look := {}) -> CPUParticles2D:

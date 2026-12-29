@@ -104,6 +104,10 @@ func act(what: String, dir := Vector2.ZERO) -> void:
 
 func _process(delta: float) -> void:
 	_t += delta * pace
+	var stage := get_node_or_null("/root/Stage")
+	if stage and stage.has_method("lift"):
+		var l: float = stage.lift()
+		self_modulate = Color(l, l, l, self_modulate.a)
 	if _last == Vector2.INF:
 		_last = global_position
 	var moved := (global_position - _last) / maxf(delta, 0.0001)

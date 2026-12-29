@@ -19,6 +19,9 @@ func _ready() -> void:
 	cut.autowrap_mode = TextServer.AUTOWRAP_WORD
 	cut.clip_text = true
 	cut.size = Vector2(260, 26)
+	var empty := label("", Vector2(800, 200))
+	empty.size = Vector2(300, 80)
+	empty.add_theme_stylebox_override("normal", StyleBoxFlat.new())
 
 
 func label(words: String, at: Vector2) -> Label:

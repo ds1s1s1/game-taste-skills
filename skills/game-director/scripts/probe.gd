@@ -46,6 +46,7 @@ var _started_ms := 0
 var _cpu: Array = []          # ms the game's own scripts and physics took, frame by frame
 var _work_us := 0
 var _off := {}                # texts that never came on screen
+var _blank := {}              # labels that show their plate but no words
 var _saved := false
 var _mouse_origin := Vector2i(0, 0)
 var _mouse_want := Vector2(-1, -1)
@@ -465,10 +466,14 @@ func _read_texts() -> void:
 	var screen := root.get_visible_rect()
 	for c in _text_nodes(root):
 		var s := _text_of(c)
+		var rect: Rect2 = c.get_global_transform_with_canvas() * Rect2(Vector2.ZERO, c.size)
 		if s.strip_edges() == "":
+			var plate = c.get_theme_stylebox("normal")
+			if not c is Button and plate is StyleBoxFlat and plate.bg_color.a > 0.2 and screen.intersection(rect).get_area() > screen.get_area() * 0.01:
+				var where := "%s (%d x %d at %d, %d)" % [c.name, rect.size.x, rect.size.y, rect.position.x, rect.position.y]
+				_blank[where] = _blank.get(where, 0) + 1
 			continue
 		var id: int = c.get_instance_id()
-		var rect: Rect2 = c.get_global_transform_with_canvas() * Rect2(Vector2.ZERO, c.size)
 		if not screen.intersects(rect):
 			_off[s.left(80)] = true
 			continue
@@ -682,7 +687,7 @@ func _save() -> void:
 	f.store_string(JSON.stringify({"ended": ended, "seconds": snappedf(t, 0.01), "real_seconds": (Time.get_ticks_msec() - _started_ms) / 1000.0,
 		"frames": frame, "events": events, "presses": presses, "marks": marks, "shots": shots, "strip": strip, "texts": text_log, "actions": actions,
 		"cpu_ms": _cpu, "nodes_start": _first_nodes, "nodes_peak": _peak_nodes, "nodes_end": int(Performance.get_monitor(Performance.OBJECT_NODE_COUNT)),
-		"orphans": int(Performance.get_monitor(Performance.OBJECT_ORPHAN_NODE_COUNT)), "off_screen": _off.keys(), "mouse_off": float(_mouse_bad) / maxi(1, _mouse_frames),
+		"orphans": int(Performance.get_monitor(Performance.OBJECT_ORPHAN_NODE_COUNT)), "off_screen": _off.keys(), "blank": _blank, "mouse_off": float(_mouse_bad) / maxi(1, _mouse_frames),
 		"has_hp": not _hp.is_empty() or events.any(func(e): return e.k == "damage"),
 		"size": [root.get_texture().get_width(), root.get_texture().get_height()], "name": ProjectSettings.get_setting("application/config/name", "")}))
 

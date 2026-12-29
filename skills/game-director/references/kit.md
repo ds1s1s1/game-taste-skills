@@ -17,7 +17,7 @@ Fonts: `book` stories and letters, `narrow` action, `round` cozy, `pixel`, `type
 
 ```gdscript
 Stage.ink = Color("1a1020"); Stage.line = 2.5      # one line for the whole game; 0 looks like cut paper
-Stage.dark(self, Color("4a5070"))                  # first: lights only show in the dark
+Stage.dark(self, Color("7a80a4"))                  # first: lights only show in the dark. It multiplies, so floors and walls get their colors of the day
 var room := Stage.room(self, Rect2(0, 0, 1400, 760), {"floor": "tiles", "wall": "brick", "colors": [dark_floor, light_floor, wall]})
 Stage.thing(room, "counter", Vector2(420, 330), {"wide": 300, "color": Color("7a4a32"), "second": Color("c99a62")})
 Stage.thing(room, "cup", Vector2(440, 331), {"lift": 76})          # lies on the counter
@@ -115,7 +115,7 @@ await Look.shut(0.4)                                  # the same in two halves, 
 await Look.open(0.6)
 ```
 
-A whole look at once: `Look.style("tape")`. There are clean, dream, storybook, print, pixel, tape, noir, cold. Choose one early, then grade it in your own colors: it changes how every shape must be drawn. All values can be set one by one: `glow pixels levels lines split wobble paper vignette grain contrast saturation strength`.
+A whole look at once: `Look.style("tape")`. There are clean, dream, storybook, print, pixel, tape, noir, cold. Choose one early, then grade it in your own colors: it changes how every shape must be drawn. All values can be set one by one: `exposure glow pixels levels lines split wobble paper vignette grain contrast saturation strength`.
 
 The camera: `Look.follow(hero, 1.6, Rect2(0, 0, 2400, 900))`. The place should be larger than the screen, so that there is something to find.
 

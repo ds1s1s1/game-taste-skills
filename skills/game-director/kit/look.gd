@@ -17,6 +17,7 @@ uniform float contrast = 1.06;
 uniform float saturation = 1.0;
 uniform float vignette = 0.28;
 uniform float grain = 0.025;
+uniform float exposure = 1.0;
 uniform float glow = 0.2;
 uniform float pixels = 0.0;
 uniform float levels = 0.0;
@@ -37,6 +38,7 @@ void fragment() {
 		c.r = textureLod(screen, at + away, 0.0).r;
 		c.b = textureLod(screen, at - away, 0.0).b;
 	}
+	c *= exposure;
 	vec3 soft = textureLod(screen, at, 3.0).rgb * 0.45 + textureLod(screen, at, 5.0).rgb * 0.55;
 	c += max(soft - 0.25, 0.0) * glow * 1.6;
 	float l = dot(c, vec3(0.299, 0.587, 0.114));
@@ -133,7 +135,7 @@ func set_to(values: Dictionary, seconds := 0.0) -> void:
 	show()
 	for k in values:
 		if not CODE.contains(" %s " % k):
-			push_error("Look: no value '%s'. There are: shadows lights strength glow pixels levels lines split wobble paper vignette grain contrast saturation" % k)
+			push_error("Look: no value '%s'. There are: shadows lights strength exposure glow pixels levels lines split wobble paper vignette grain contrast saturation" % k)
 			continue
 		if _moving.has(k):  # the last wish wins
 			_moving[k].kill()

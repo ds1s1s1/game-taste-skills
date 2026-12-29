@@ -146,6 +146,9 @@ def analyse(d, log):
     cut = [x for x in unique if x["cut"]]
     if cut:
         add(3, count(cut, "text is", "texts are") + " cut off", "; ".join(f"\"{x['text'][:50]}\"" for x in cut[:5]))
+    blank = [name for name, n in d["blank"].items() if n > 3]
+    if blank:
+        add(3, "An empty box stands on the screen", ", ".join(blank[:5]) + ": a label without words still draws its plate, and hides what is behind it. Hide the label, not only its text")
     if d["off_screen"]:
         facts.append(f"Texts that were on but never inside the screen: " + "; ".join(f"\"{s[:50]}\"" for s in d["off_screen"][:5]))
     fast, longest = [], {}
@@ -184,6 +187,8 @@ def analyse(d, log):
         facts.append(f"Picture (median of {len(looks)} shots): {med('dark'):.0%} near black, {med('flat'):.0%} one flat color, {med('hues'):.0f} hue families, light from {med('p5'):.2f} to {med('p95'):.2f}")
         if med("dark") > 0.8:
             add(2, "Most of the screen is black", f"{med('dark'):.0%} of the picture on a typical shot. Keep an edge that can be read")
+        elif med("p95") < 0.3:
+            add(3 if med("p95") < 0.2 else 2, "The picture is too dark", f"its brightest parts reach {med('p95'):.2f} (0 to 1); on a normal screen in a lit room that is mud. Night is a bright spot in a dim place, not everything dark: aim for 0.4 where the player looks")
         if med("engine_gray") > 0.3:
             add(3, "The background is the engine's default gray", f"{med('engine_gray'):.0%} of a typical shot")
         elif med("flat") > 0.6 and med("dark") <= 0.8:
