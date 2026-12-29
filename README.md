@@ -90,7 +90,7 @@ The advice works in any engine. Where an entry names a node or a property, it us
 
 1. **Route.** `SKILL.md` is a short table that maps a task (boss, twist, shop, safe room) to entry numbers. The agent opens only those, so a library of 750 entries costs you a few pages of context.
 2. **Write the dead version first.** The agent states in a line or two what its first idea would have produced, then builds something that differs from it in a way the player can see, hear, or touch.
-3. **Pass the gate.** `TASTE_GATE.md` has ten instant rejects and ten questions, and every "yes" needs evidence from the work itself. Whatever fails is rebuilt.
+3. **Pass the gate.** `TASTE_GATE.md` has ten instant rejects and ten questions, and every "yes" needs evidence from the work itself. A last check asks whether someone who has only that page could follow it and build it. Whatever fails is rebuilt.
 4. **Report.** You get a short list of the entries used, what each one changed, and what could not be verified.
 
 Your vision for your game outranks every entry. When the two conflict, the agent follows you and says so in one line. Numbers in the entries (milliseconds, ratios, line lengths) are starting points to test, not laws.
@@ -124,7 +124,7 @@ The whole library also exists in Arabic, with the same entry numbers, in each sk
 ```text
 skills/<name>/
   SKILL.md                 routing table: task -> entry numbers
-  TASTE_GATE.md            instant rejects, ten questions, text check
+  TASTE_GATE.md            instant rejects, ten questions, text and clarity checks
   references/
     00_sources_and_benchmarks.md
     01_gameplay_taste.md

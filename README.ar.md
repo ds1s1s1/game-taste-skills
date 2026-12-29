@@ -110,7 +110,7 @@ git clone https://github.com/ds1s1s1/game-taste-skills ~/.gemini/config/plugins/
 
 <div dir="rtl">
 
-بوابة الرفض ملف مستقل في كل مهارة، اسمه `TASTE_GATE.md`. فيه عشر علامات رفض فوري، وعشرة أسئلة كل جواب فيها يحتاج دليلاً، وفحص للنص المكتوب، ومنه العربية.
+بوابة الرفض ملف مستقل في كل مهارة، اسمه `TASTE_GATE.md`. فيه عشر علامات رفض فوري، وعشرة أسئلة كل جواب فيها يحتاج دليلاً، وفحص للنص المكتوب، ومنه العربية، وفحص للوضوح: هل يفهم العمل من لا يملك إلا صفحته؟
 
 مثال من تجربة فعلية: طلبنا نظام حوار لشخصية تستقبل البطلة بعد كل موت. شرط الرفض في الذائقة <code dir="ltr">03: 1</code> أسقط السطر الاحتياطي العام «أهلاً بعودتك»، فصار لكل نوع عدو جمل تخصه، من الرائحة والصوت وما يقطر من ملابسها.
 
@@ -143,7 +143,7 @@ git clone https://github.com/ds1s1s1/game-taste-skills ~/.gemini/config/plugins/
 ```text
 skills/<name>/
   SKILL.md                 routing table: task -> entry numbers
-  TASTE_GATE.md            instant rejects, ten questions, text check
+  TASTE_GATE.md            instant rejects, ten questions, text and clarity checks
   references/
     00_sources_and_benchmarks.md
     01_gameplay_taste.md
