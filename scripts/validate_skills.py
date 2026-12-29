@@ -3,13 +3,15 @@
 
 Checks:
 - plugin.json and .claude-plugin/*.json validity
-- All 5 expected skills exist with SKILL.md (valid YAML frontmatter), TASTE_GATE.md,
-  references/00_sources_and_benchmarks.md, and references/01..05 pillar files.
-- Each pillar file has 30 taste entries numbered in order (## 01. ... ## 30.),
+- All 5 expected skills exist with SKILL.md (valid YAML frontmatter).
+- Both editions (English in references/, Arabic in references/ar/) have TASTE_GATE.md,
+  00_sources_and_benchmarks.md, and the 01..05 pillar files.
+- Each pillar file has 30 entries numbered in order (## 01. ... ## 30.),
   each entry has all 7 mandatory sections, >= 130 words, a unique title,
   and at least one source URL.
-- Every URL cited in a pillar file is listed in that skill's 00_sources file.
-- Relative links and taste references (`01: 4`) in SKILL.md and TASTE_GATE.md resolve.
+- Every URL cited in a pillar file is listed in that edition's 00_sources file.
+- Entry N cites the same URLs in both editions, and the English index matches the headings.
+- Relative links and entry references (`01: 4`) in SKILL.md and TASTE_GATE.md resolve.
 """
 
 from __future__ import annotations
@@ -37,8 +39,20 @@ PILLAR_FILES = [
     "05_character_taste.md",
 ]
 
-# Mandatory section markers (7 sections per taste entry)
-REQUIRED_SECTIONS = [
+# Mandatory section markers (7 sections per entry), by edition
+SECTIONS_EN = [
+    (s, re.escape(s))
+    for s in (
+        "1. Human core",
+        "2. In practice",
+        "3. Dead vs alive",
+        "4. In real games",
+        "5. In production",
+        "6. Limits",
+        "7. Taste test",
+    )
+]
+SECTIONS_AR = [
     ("core", r"الجوهر البشري"),
     ("execution", r"التنفيذ العملي|كيف تشتغل"),
     ("alive_vs_dead", r"حيّ.*ميت|حي.*ميت|AI Slop"),
@@ -51,7 +65,8 @@ REQUIRED_SECTIONS = [
 TASTE_HEADING_RE = re.compile(r"^##\s+(\d{1,2})\.\s+(.+)$", re.MULTILINE)
 URL_RE = re.compile(r"https?://[^\s\)\]>\"'`]+")
 REL_LINK_RE = re.compile(r"\]\((\./[^)]+)\)")
-TASTE_REF_RE = re.compile(r"\b0[1-5]: (\d+(?:، \d+)*)")
+TASTE_REF_RE = re.compile(r"\b0[1-5]: (\d+(?:[,،] \d+)*)")
+INDEX_ROW_RE = re.compile(r"^\| (\d\d) \| \[(.+?)\]\(#(\S+?)\) \|", re.MULTILINE)
 
 
 def cited_urls(text: str) -> set[str]:
@@ -66,7 +81,7 @@ def validate_refs(path: Path) -> list[str]:
         if not (path.parent / rel).exists()
     ]
     for group in TASTE_REF_RE.findall(text):
-        for num in group.split("، "):
+        for num in re.split(r"[,،] ", group):
             if not 1 <= int(num) <= 30:
                 errors.append(f"{path.parent.name}/{path.name}: taste reference {num} out of range")
     return errors
@@ -84,6 +99,22 @@ def validate_frontmatter(skill_md: Path, expected_name: str) -> list[str]:
     if not re.search(r"^description:\s*\S+", fm, re.MULTILINE):
         errors.append(f"{skill_md}: missing frontmatter description")
     return errors
+
+
+def entry_urls(path: Path) -> dict[int, set[str]]:
+    text = path.read_text(encoding="utf-8")
+    parts = TASTE_HEADING_RE.split(text)
+    return {int(parts[i]): cited_urls(parts[i + 2]) for i in range(1, len(parts), 3)}
+
+
+def validate_index(path: Path) -> list[str]:
+    text = path.read_text(encoding="utf-8")
+    rows = [(n, title, anchor) for n, title, anchor in INDEX_ROW_RE.findall(text)]
+    expected = [
+        (n, title, re.sub(r"[^\w\- ]", "", f"{n} {title}".lower()).replace(" ", "-"))
+        for n, title in TASTE_HEADING_RE.findall(text)
+    ]
+    return [f"{path.name}: index row {e[0]} does not match its heading" for e in expected if e not in rows]
 
 
 def validate_pillar(path: Path, min_tastes: int = 30, min_words: int = 130) -> tuple[list[str], dict]:
@@ -131,7 +162,7 @@ def validate_pillar(path: Path, min_tastes: int = 30, min_words: int = 130) -> t
         if not URL_RE.search(body):
             errors.append(f"{path.name} #{num:02d} ({title[:40]}): no source URL")
 
-        for sec_key, sec_pattern in REQUIRED_SECTIONS:
+        for sec_key, sec_pattern in SECTIONS_AR if path.parent.name == "ar" else SECTIONS_EN:
             if not re.search(rf"^### .*(?:{sec_pattern})", body, re.MULTILINE):
                 errors.append(
                     f"{path.name} #{num:02d} ({title[:40]}): missing section '{sec_key}'"
@@ -155,7 +186,7 @@ def main() -> int:
         return validate_single_file(Path(sys.argv[1]))
 
     all_errors: list[str] = []
-    report: dict = {"skills": {}, "totals": {"tastes": 0, "words": 0, "urls": 0}}
+    report: dict = {"skills": {}, "totals": {"tastes": 0, "words": 0, "urls": set()}}
 
     plugin_json = ROOT / "plugin.json"
     if not plugin_json.exists():
@@ -177,7 +208,7 @@ def main() -> int:
 
     for skill in SKILLS:
         sdir = ROOT / "skills" / skill
-        srep = {"pillars": {}, "tastes": 0, "words": 0, "urls": 0}
+        srep = {"tastes": 0, "words": 0, "urls": set()}
         if not sdir.exists():
             all_errors.append(f"Missing skill dir: {sdir}")
             report["skills"][skill] = srep
@@ -190,44 +221,52 @@ def main() -> int:
             all_errors.extend(validate_frontmatter(skill_md, skill))
             all_errors.extend(validate_refs(skill_md))
 
-        gate_md = sdir / "TASTE_GATE.md"
-        if not gate_md.exists() or len(gate_md.read_text(encoding="utf-8").split()) < 150:
-            all_errors.append(f"{skill}: missing or too short TASTE_GATE.md")
-        else:
-            all_errors.extend(validate_refs(gate_md))
+        for lang, refs_dir, gate_md in (
+            ("en", sdir / "references", sdir / "TASTE_GATE.md"),
+            ("ar", sdir / "references" / "ar", sdir / "references" / "ar" / "TASTE_GATE.md"),
+        ):
+            where = f"{skill}/{lang}"
+            if not gate_md.exists() or len(gate_md.read_text(encoding="utf-8").split()) < 150:
+                all_errors.append(f"{where}: missing or too short TASTE_GATE.md")
+            else:
+                all_errors.extend(validate_refs(gate_md))
 
-        listed: set[str] = set()
-        sources_md = sdir / "references" / "00_sources_and_benchmarks.md"
-        if not sources_md.exists():
-            all_errors.append(f"{skill}: missing references/00_sources_and_benchmarks.md")
-        else:
-            stext = sources_md.read_text(encoding="utf-8")
-            listed = cited_urls(stext)
-            surls = len(listed)
-            if surls < 8:
-                all_errors.append(f"{skill}: 00_sources_and_benchmarks.md has only {surls} URLs (< 8)")
-            srep["urls"] += surls
+            listed: set[str] = set()
+            sources_md = refs_dir / "00_sources_and_benchmarks.md"
+            if not sources_md.exists():
+                all_errors.append(f"{where}: missing 00_sources_and_benchmarks.md")
+            else:
+                listed = cited_urls(sources_md.read_text(encoding="utf-8"))
+                if len(listed) < 8:
+                    all_errors.append(f"{where}: 00_sources_and_benchmarks.md has only {len(listed)} URLs (< 8)")
 
-        for pf in PILLAR_FILES:
-            p_path = sdir / "references" / pf
-            perrs, pstats = validate_pillar(p_path)
-            all_errors.extend([f"{skill}/{e}" for e in perrs])
-            if p_path.exists():
-                for url in sorted(cited_urls(p_path.read_text(encoding="utf-8")) - listed):
-                    all_errors.append(f"{skill}/{pf}: URL not listed in 00_sources: {url}")
-            srep["pillars"][pf] = pstats
-            srep["tastes"] += pstats["tastes"]
-            srep["words"] += pstats["words"]
-            srep["urls"] += pstats["urls"]
+            for pf in PILLAR_FILES:
+                p_path = refs_dir / pf
+                perrs, pstats = validate_pillar(p_path)
+                all_errors.extend([f"{where}/{e}" for e in perrs])
+                if not p_path.exists():
+                    continue
+                urls = entry_urls(p_path)
+                for url in sorted(set().union(*urls.values()) - listed):
+                    all_errors.append(f"{where}/{pf}: URL not listed in 00_sources: {url}")
+                if lang == "en":
+                    all_errors.extend([f"{where}/{e}" for e in validate_index(p_path)])
+                    srep["tastes"] += pstats["tastes"]
+                    srep["words"] += pstats["words"]
+                    srep["urls"] |= listed
+                elif (sdir / "references" / pf).exists():
+                    en_urls = entry_urls(sdir / "references" / pf)
+                    for num in sorted(n for n in urls if urls[n] != en_urls.get(n)):
+                        all_errors.append(f"{skill}/{pf} #{num:02d}: links differ between English and Arabic")
 
         report["skills"][skill] = srep
         report["totals"]["tastes"] += srep["tastes"]
         report["totals"]["words"] += srep["words"]
-        report["totals"]["urls"] += srep["urls"]
+        report["totals"]["urls"] |= srep["urls"]
 
-    print(json.dumps({"totals": report["totals"], "error_count": len(all_errors), "skills": {
-        k: {"tastes": v["tastes"], "words": v["words"], "urls": v["urls"]} for k, v in report["skills"].items()
-    }}, ensure_ascii=False, indent=2))
+    # Counts describe the English edition; URLs are unique
+    print(json.dumps({"totals": report["totals"], "error_count": len(all_errors), "skills": report["skills"]},
+                     ensure_ascii=False, indent=2, default=len))
 
     if all_errors:
         print("\nERRORS:")

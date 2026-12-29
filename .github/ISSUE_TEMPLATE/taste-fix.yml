@@ -1,10 +1,10 @@
-name: تصحيح ذائقة / Fix an entry
-description: رابط ميت، أو كلام منسوب لمصدر ما قاله، أو مثال غير دقيق
+name: Fix an entry
+description: A dead link, a claim the source does not make, or a wrong detail about a game
 body:
   - type: dropdown
     id: skill
     attributes:
-      label: المهارة / Skill
+      label: Skill
       options:
         - narrative-mystery-taste
         - noir-detective-taste
@@ -16,25 +16,27 @@ body:
   - type: input
     id: number
     attributes:
-      label: رقم الذائقة / Entry number
+      label: Entry number
       placeholder: "03: 23"
     validations:
       required: true
   - type: dropdown
     id: kind
     attributes:
-      label: نوع المشكلة / Problem
+      label: What is wrong
       options:
-        - رابط ميت / Dead link
-        - المصدر لا يقول هذا / The source does not say this
-        - وصف اللعبة غير دقيق / Wrong detail about a game
-        - صياغة عربية / Arabic wording
-        - غير ذلك / Other
+        - Dead link
+        - The source does not say this
+        - Wrong detail about a game
+        - English wording
+        - Arabic wording
+        - Something else
     validations:
       required: true
   - type: textarea
     id: details
     attributes:
-      label: التفاصيل، مع الرابط الصحيح إن وجد / Details, with the right link if you have it
+      label: Details, with the right link if you have it
+      description: English or Arabic, both are fine.
     validations:
       required: true
