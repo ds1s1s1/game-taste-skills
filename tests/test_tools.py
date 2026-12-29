@@ -50,6 +50,8 @@ def kit(tmp):
     hits = re.search(r"Damage to \S+ \(10\): a sound (\d+)%, a jolt of the camera (\d+)%, a frozen moment (\d+)%, a flash or burst (\d+)%", text)
     if not hits or min(map(int, hits.groups())) < 90:
         wrong.append("kit_game: Feel.hit is not answered on every channel: " + "; ".join(re.findall(r"Damage to.*", text)))
+    if re.search(r'hard to see.*"Press E"', text):
+        wrong.append("kit_game: a clear text in a wide label was called hard to see")
     if "Mix: typical loudness" not in text:
         wrong.append("kit_game: the film has no sound to measure")
     return wrong

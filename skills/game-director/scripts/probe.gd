@@ -487,7 +487,7 @@ func _read_texts() -> void:
 			if not rec.is_empty():
 				_close_text(rec)
 			rec = {"text": s, "node": String(c.name), "type": c.get_class(), "from": snappedf(t, 0.01), "to": t, "px": 0.0,
-				"full": -1.0, "contrast": -1.0, "looked": 0, "cut": _is_cut(c, rect, screen), "plain": _is_engine_font(c), "digits": s.strip_edges().is_valid_float()}
+				"full": -1.0, "contrast": -1.0, "looked": 0, "next": 0.0, "cut": _is_cut(c, rect, screen), "plain": _is_engine_font(c), "digits": s.strip_edges().is_valid_float()}
 			texts[id] = rec
 			if s.length() > 12:
 				event("text", s.left(60))
@@ -496,11 +496,13 @@ func _read_texts() -> void:
 		rec.px = maxf(rec.px, snappedf(px * 1080.0 / root.get_texture().get_height(), 0.1))  # some texts grow when they appear
 		if rec.full < 0.0 and _all_shown(c):
 			rec.full = t
-		if rec.full >= 0.0 and rec.looked < 4:  # a few times, because many texts fade in
+		if rec.full >= 0.0 and rec.looked < 5 and t >= rec.next:  # a few times, further and further apart: the text fades in, or the whole screen does
+			rec.next = t + 0.15 * pow(2.0, rec.looked)
 			rec.looked += 1
 			if img == null:
 				img = _picture()
-			rec.contrast = maxf(rec.contrast, _contrast(img, Rect2(rect.position * scale, rect.size * scale)))
+			var ink: Rect2 = c.get_global_transform_with_canvas() * _ink(c)
+			rec.contrast = maxf(rec.contrast, _contrast(img, Rect2(ink.position * scale, ink.size * scale)))
 	for id in texts.keys():
 		if not seen.has(id):
 			_close_text(texts[id])
@@ -557,6 +559,19 @@ func _is_cut(c: Control, rect: Rect2, screen: Rect2) -> bool:
 	if (rect.position.x < -4.0 or rect.end.x > screen.end.x + 4.0) and c.size.x <= c.get_combined_minimum_size().x + 1.0:
 		return true
 	return c is Label and c.get_visible_line_count() < c.get_line_count()
+
+
+# where the letters are: a label is often as wide as the screen, and two words in it are less than nothing
+func _ink(c: Control) -> Rect2:
+	var all := Rect2(Vector2.ZERO, c.size)
+	if not c is Label or not c.has_method("get_character_bounds"):
+		return all
+	var ink := Rect2()
+	for i in mini(c.text.length(), 200):
+		var one: Rect2 = c.get_character_bounds(i)
+		if one.has_area():
+			ink = ink.merge(one) if ink.has_area() else one
+	return ink if ink.has_area() else all
 
 
 func _contrast(img: Image, r: Rect2) -> float:

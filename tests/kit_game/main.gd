@@ -23,6 +23,15 @@ func _ready() -> void:
 			place.free()
 	Look.style("clean")
 	Look.grade(Color("1b2440"), Color("ffd9a0"), 0.3)
+	var layer := CanvasLayer.new()
+	var wide := Label.new()  # two clear words in a label as large as the screen
+	wide.name = "Wide"
+	wide.text = "Press E"
+	wide.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	wide.set_anchors_preset(Control.PRESET_TOP_WIDE)
+	wide.custom_minimum_size.y = 200.0
+	layer.add_child(wide)
+	add_child(layer)
 	Stage.dark(self, Color("8088a8"))
 	var room := Stage.room(self, Rect2(0, 0, 1800, 760), {"floor": "stone", "wall": "brick", "colors": [Color("5d6470"), Color("767e8b"), Color("5a3a34")]})
 	var x := 60.0

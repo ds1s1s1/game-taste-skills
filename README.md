@@ -156,14 +156,16 @@ The same request went to the same small model twice: once plain, once with this 
 
 | | Without: serious / other | With: serious / other |
 | --- | --- | --- |
-| Action roguelite | 3 / 3 | 0 / 2 |
-| Cozy tea shop | 0 / 7 | 1 / 2 |
-| Horror at the pool | 3 / 5 | 1 / 2 |
+| Action roguelite | 3 / 3 | 0 / 1 |
+| Cozy tea shop | 0 / 6 | 1 / 2 |
+| Horror at the pool | 2 / 4 | 1 / 2 |
+
+Two faults of the left column were false alarms, a clock and a meter behind the title page, and are not counted. A second bot, written for each game by the model that made it, played the three games on the right to their end in 9 of 9 runs.
 
 What this does not prove:
 
 - **That the games are fun.** No person has played them yet. Test yours on [real people](skills/game-director/references/people.md).
-- **That you get all you asked for.** The horror game can be played to its end, but it takes about a minute and a half, and the request said four.
+- **That you get the length you asked for.** By the estimate of the report, the tea shop takes the four minutes of its request. The horror game takes one and a half instead of four, and the action game five or more instead of three.
 - **Anything about games it has never seen.** The skill was tuned on earlier tries at these same three requests, and the faults are counted by its own tool.
 - **That a strong model needs it for the looks.** Claude Opus at high effort made finished, handsome games from these requests without any skill. There the report still found faults the model had missed, and that is what the skill is for.
 
